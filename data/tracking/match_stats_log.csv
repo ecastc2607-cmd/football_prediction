@@ -7199,3 +7199,7 @@ BL1,2026,11.0,2026-11-28T14:30:00Z,1. FSV Mainz 05,1. FC Union Berlin,1. FSV Mai
 BL1,2026,11.0,2026-11-28T14:30:00Z,1. FSV Mainz 05,1. FC Union Berlin,1. FC Union Berlin,False,4.0,12.0,1.0,0.0,48.0,4.0,10.0,2.0
 BL1,2026,11.0,2026-11-28T14:30:00Z,SC Paderborn 07,FC Schalke 04,SC Paderborn 07,True,2.0,7.0,0.0,0.0,56.0,11.0,24.0,5.0
 BL1,2026,11.0,2026-11-28T14:30:00Z,SC Paderborn 07,FC Schalke 04,FC Schalke 04,False,3.0,8.0,2.0,0.0,44.0,3.0,8.0,2.0
+PL,2026,12.0,2026-11-28T15:00:00Z,Manchester United FC,Brentford FC,Manchester United FC,True,5.0,9.0,3.0,0.0,59.0,8.0,25.0,2.0
+PL,2026,12.0,2026-11-28T15:00:00Z,Manchester United FC,Brentford FC,Brentford FC,False,5.0,17.0,1.0,0.0,41.0,4.0,12.0,1.0
+PL,2026,12.0,2026-11-28T15:00:00Z,Leeds United FC,Coventry City FC,Leeds United FC,True,9.0,12.0,1.0,0.0,54.0,6.0,22.0,1.0
+PL,2026,12.0,2026-11-28T15:00:00Z,Leeds United FC,Coventry City FC,Coventry City FC,False,3.0,11.0,1.0,0.0,46.0,3.0,8.0,1.0
