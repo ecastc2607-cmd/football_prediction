@@ -40917,3 +40917,35 @@ game_id,side,minute,added_time,half,type,subtype,player
 4732613,home,52.0,0,2,Woodwork,,Giovanni Simeone
 4732613,home,62.0,0,2,Goal,Field Goal,Che Adams
 4732613,home,87.0,0,2,Yellow Card,,Saúl Coco
+4741986,away,1.0,0,1,Yellow Card,,Boubacar Kamara
+4741986,away,9.0,0,1,Yellow Card,,Alysson Edward
+4741986,away,16.0,0,1,Goal,Field Goal,Alysson Edward
+4741986,home,18.0,0,1,Goal,Field Goal,Emersonn
+4741986,away,27.0,0,1,Goal,Field Goal,João Gomes
+4741986,home,31.0,0,1,Woodwork,,Emersonn
+4741986,away,38.0,0,1,Yellow Card,,João Gomes
+4741986,away,55.0,0,2,Yellow Card,,John McGinn
+4741986,home,56.0,0,2,Goal,Field Goal,Leif Davis
+4741986,home,69.0,0,2,Yellow Card,,Emersonn
+4741986,away,84.0,0,2,Yellow Card,,Matty Cash
+4741986,home,90.0,0,2,Yellow Card,,Sasa Lukic
+4750778,away,5.0,0,1,Goal,Penalty,Alex Grimaldo
+4750778,away,7.0,0,1,Goal,Field Goal,Lee Kang-in
+4750778,home,26.0,0,1,Goal,Field Goal,Martim Neto
+4750778,away,41.0,0,1,Goal,Field Goal,Julian Alvarez
+4750778,away,43.0,0,1,Yellow Card,,Marc Pubill
+4750778,home,48.0,0,2,Goal,Field Goal,Buba Sangaré
+4750778,home,54.0,0,2,Yellow Card,,Buba Sangaré
+4750778,home,67.0,0,2,Yellow Card,,Roy Revivo
+4750778,away,85.0,0,2,Yellow Card,,Alex Grimaldo
+4750778,away,90.0,0,2,Yellow Card,,Marcos Llorente
+4750778,home,90.0,3,2,Yellow Card,,Ezequiel Ponce
+4755333,home,42.0,0,1,Goal,Field Goal,Grischa Prömel
+4755333,home,45.0,0,1,Yellow Card,,Luca Jaquez
+4755333,away,45.0,2,1,Goal,Field Goal,Ansgar Knauff
+4755333,home,49.0,0,2,Yellow Card,,Atakan Karazor
+4755333,home,53.0,0,2,Goal,Field Goal,Luca Jaquez
+4755333,away,62.0,0,2,Goal,Field Goal,Younes Ebnoutalib
+4755333,away,64.0,0,2,Yellow Card,,Robin Koch
+4755333,home,87.0,0,2,Yellow Card,,Jeff Chabot
+4755333,home,90.0,1,2,Yellow Card,,Maximilian Mittelstadt
