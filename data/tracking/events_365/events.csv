@@ -40859,3 +40859,15 @@ game_id,side,minute,added_time,half,type,subtype,player
 4755331,away,65.0,0,2,Yellow Card,,Frederik Ronnow
 4755331,home,85.0,0,2,Goal,Field Goal,Phillip Tietz
 4755331,home,90.0,2,2,Goal,Field Goal,Anthony Caci
+4755328,home,21.0,0,1,Goal,Field Goal,Jano ter Horst
+4755328,home,39.0,0,1,Goal,Field Goal,Stefano Marino
+4755328,home,45.0,4,1,Goal,Field Goal,Stefano Marino
+4755328,away,45.0,4,1,Yellow Card,,Loris Karius
+4755328,home,55.0,0,2,Goal,Field Goal,Steffen Tigges
+4755328,home,57.0,0,2,Goal,Field Goal,Stefano Marino
+4755328,away,59.0,0,2,Goal,Field Goal,Adil Aouchiche
+4755328,home,67.0,0,2,Woodwork,,Laurin Curda
+4755328,home,73.0,0,2,Goal,Field Goal,Deniz Zeitler
+4755328,away,85.0,0,2,Yellow Card,,Mertcan Ayhan
+4755328,home,85.0,0,2,Goal,Penalty,Gabriel Vidović
+4755328,home,90.0,5,2,Goal,Field Goal,Felix Götze
