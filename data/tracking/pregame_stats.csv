@@ -1903,3 +1903,173 @@ fetched_at,competition,game_id,utc_date,home_team,away_team,side,stat_id,group,n
 2026-11-28T14:30:38Z,BL1,4755333,2026-11-28T17:30:00Z,Stuttgart,Eintracht Frankfurt,away,171,2,Saques de Esquina,5.42,Últimos 12 partidos
 2026-11-28T14:30:38Z,BL1,4755333,2026-11-28T17:30:00Z,Stuttgart,Eintracht Frankfurt,away,174,2,Tarjetas,2.33,Últimos 12 partidos
 2026-11-28T14:30:38Z,BL1,4755333,2026-11-28T17:30:00Z,Stuttgart,Eintracht Frankfurt,away,175,2,Penales convertidos/penales ejecutados,0/1,Últimos 12 partidos
+2026-11-28T16:45:31Z,SA,4732617,2026-11-28T19:45:00Z,Inter Milan,Genoa,home,141,1,Partidos ganados,12 (75%),Últimos 16 partidos
+2026-11-28T16:45:31Z,SA,4732617,2026-11-28T19:45:00Z,Inter Milan,Genoa,home,142,1,Ambos equipos marcaron,9 (56%),Últimos 16 partidos
+2026-11-28T16:45:31Z,SA,4732617,2026-11-28T19:45:00Z,Inter Milan,Genoa,home,143,1,Más de 2.5 goles,11 (69%),Últimos 16 partidos
+2026-11-28T16:45:31Z,SA,4732617,2026-11-28T19:45:00Z,Inter Milan,Genoa,home,144,1,Marcó primero,9 (56%),Últimos 16 partidos
+2026-11-28T16:45:31Z,SA,4732617,2026-11-28T19:45:00Z,Inter Milan,Genoa,home,146,1,Recibió gol primero,7 (44%),Últimos 16 partidos
+2026-11-28T16:45:31Z,SA,4732617,2026-11-28T19:45:00Z,Inter Milan,Genoa,home,148,1,Empató o Ganó,14 (88%),Últimos 16 partidos
+2026-11-28T16:45:31Z,SA,4732617,2026-11-28T19:45:00Z,Inter Milan,Genoa,home,149,1,Vencedor al entretiempo,5 (31%),Últimos 16 partidos
+2026-11-28T16:45:31Z,SA,4732617,2026-11-28T19:45:00Z,Inter Milan,Genoa,home,150,1,Valla invicta,7 (44%),Últimos 16 partidos
+2026-11-28T16:45:31Z,SA,4732617,2026-11-28T19:45:00Z,Inter Milan,Genoa,home,153,2,Goles convertidos,2.56,Últimos 16 partidos
+2026-11-28T16:45:31Z,SA,4732617,2026-11-28T19:45:00Z,Inter Milan,Genoa,home,156,2,Goles recibidos,1.31,Últimos 16 partidos
+2026-11-28T16:45:31Z,SA,4732617,2026-11-28T19:45:00Z,Inter Milan,Genoa,home,159,2,Goles esperados,2.45,Últimos 16 partidos
+2026-11-28T16:45:31Z,SA,4732617,2026-11-28T19:45:00Z,Inter Milan,Genoa,home,162,2,Goles esperados recibidos,1.24,Últimos 16 partidos
+2026-11-28T16:45:31Z,SA,4732617,2026-11-28T19:45:00Z,Inter Milan,Genoa,home,165,2,Remates,20.06,Últimos 16 partidos
+2026-11-28T16:45:31Z,SA,4732617,2026-11-28T19:45:00Z,Inter Milan,Genoa,home,168,2,Remates al arco,6.88,Últimos 16 partidos
+2026-11-28T16:45:31Z,SA,4732617,2026-11-28T19:45:00Z,Inter Milan,Genoa,home,171,2,Saques de Esquina,6,Últimos 16 partidos
+2026-11-28T16:45:31Z,SA,4732617,2026-11-28T19:45:00Z,Inter Milan,Genoa,home,174,2,Tarjetas,1.62,Últimos 16 partidos
+2026-11-28T16:45:31Z,SA,4732617,2026-11-28T19:45:00Z,Inter Milan,Genoa,home,175,2,Penales convertidos/penales ejecutados,4/4,Últimos 16 partidos
+2026-11-28T16:45:31Z,SA,4732617,2026-11-28T19:45:00Z,Inter Milan,Genoa,away,141,1,Partidos ganados,6 (46%),Últimos 13 partidos
+2026-11-28T16:45:31Z,SA,4732617,2026-11-28T19:45:00Z,Inter Milan,Genoa,away,142,1,Ambos equipos marcaron,7 (54%),Últimos 13 partidos
+2026-11-28T16:45:31Z,SA,4732617,2026-11-28T19:45:00Z,Inter Milan,Genoa,away,143,1,Más de 2.5 goles,6 (46%),Últimos 13 partidos
+2026-11-28T16:45:31Z,SA,4732617,2026-11-28T19:45:00Z,Inter Milan,Genoa,away,144,1,Marcó primero,6 (46%),Últimos 13 partidos
+2026-11-28T16:45:31Z,SA,4732617,2026-11-28T19:45:00Z,Inter Milan,Genoa,away,146,1,Recibió gol primero,7 (54%),Últimos 13 partidos
+2026-11-28T16:45:31Z,SA,4732617,2026-11-28T19:45:00Z,Inter Milan,Genoa,away,148,1,Empató o Ganó,7 (54%),Últimos 13 partidos
+2026-11-28T16:45:31Z,SA,4732617,2026-11-28T19:45:00Z,Inter Milan,Genoa,away,149,1,Vencedor al entretiempo,6 (46%),Últimos 13 partidos
+2026-11-28T16:45:31Z,SA,4732617,2026-11-28T19:45:00Z,Inter Milan,Genoa,away,150,1,Valla invicta,3 (23%),Últimos 13 partidos
+2026-11-28T16:45:31Z,SA,4732617,2026-11-28T19:45:00Z,Inter Milan,Genoa,away,153,2,Goles convertidos,1.31,Últimos 13 partidos
+2026-11-28T16:45:31Z,SA,4732617,2026-11-28T19:45:00Z,Inter Milan,Genoa,away,156,2,Goles recibidos,1.31,Últimos 13 partidos
+2026-11-28T16:45:31Z,SA,4732617,2026-11-28T19:45:00Z,Inter Milan,Genoa,away,159,2,Goles esperados,1.08,Últimos 13 partidos
+2026-11-28T16:45:31Z,SA,4732617,2026-11-28T19:45:00Z,Inter Milan,Genoa,away,162,2,Goles esperados recibidos,1.13,Últimos 13 partidos
+2026-11-28T16:45:31Z,SA,4732617,2026-11-28T19:45:00Z,Inter Milan,Genoa,away,165,2,Remates,12.62,Últimos 13 partidos
+2026-11-28T16:45:31Z,SA,4732617,2026-11-28T19:45:00Z,Inter Milan,Genoa,away,168,2,Remates al arco,3.77,Últimos 13 partidos
+2026-11-28T16:45:31Z,SA,4732617,2026-11-28T19:45:00Z,Inter Milan,Genoa,away,171,2,Saques de Esquina,4.31,Últimos 13 partidos
+2026-11-28T16:45:31Z,SA,4732617,2026-11-28T19:45:00Z,Inter Milan,Genoa,away,174,2,Tarjetas,1.77,Últimos 13 partidos
+2026-11-28T16:45:31Z,SA,4732617,2026-11-28T19:45:00Z,Inter Milan,Genoa,away,175,2,Penales convertidos/penales ejecutados,0/1,Últimos 13 partidos
+2026-11-28T16:45:31Z,FL1,4735192,2026-11-28T19:45:00Z,PSG,Lorient,home,141,1,Partidos ganados,11 (69%),Últimos 16 partidos
+2026-11-28T16:45:31Z,FL1,4735192,2026-11-28T19:45:00Z,PSG,Lorient,home,142,1,Ambos equipos marcaron,11 (69%),Últimos 16 partidos
+2026-11-28T16:45:31Z,FL1,4735192,2026-11-28T19:45:00Z,PSG,Lorient,home,143,1,Más de 2.5 goles,12 (75%),Últimos 16 partidos
+2026-11-28T16:45:31Z,FL1,4735192,2026-11-28T19:45:00Z,PSG,Lorient,home,144,1,Marcó primero,10 (62%),Últimos 16 partidos
+2026-11-28T16:45:31Z,FL1,4735192,2026-11-28T19:45:00Z,PSG,Lorient,home,146,1,Recibió gol primero,6 (38%),Últimos 16 partidos
+2026-11-28T16:45:31Z,FL1,4735192,2026-11-28T19:45:00Z,PSG,Lorient,home,148,1,Empató o Ganó,14 (88%),Últimos 16 partidos
+2026-11-28T16:45:31Z,FL1,4735192,2026-11-28T19:45:00Z,PSG,Lorient,home,149,1,Vencedor al entretiempo,9/16 (56%),Últimos 16 partidos
+2026-11-28T16:45:31Z,FL1,4735192,2026-11-28T19:45:00Z,PSG,Lorient,home,150,1,Valla invicta,4 (25%),Últimos 16 partidos
+2026-11-28T16:45:31Z,FL1,4735192,2026-11-28T19:45:00Z,PSG,Lorient,home,153,2,Goles convertidos,2.5,Últimos 16 partidos
+2026-11-28T16:45:31Z,FL1,4735192,2026-11-28T19:45:00Z,PSG,Lorient,home,156,2,Goles recibidos,1.19,Últimos 16 partidos
+2026-11-28T16:45:31Z,FL1,4735192,2026-11-28T19:45:00Z,PSG,Lorient,home,159,2,Goles esperados,2.19,Últimos 16 partidos
+2026-11-28T16:45:31Z,FL1,4735192,2026-11-28T19:45:00Z,PSG,Lorient,home,162,2,Goles esperados recibidos,1.34,Últimos 16 partidos
+2026-11-28T16:45:31Z,FL1,4735192,2026-11-28T19:45:00Z,PSG,Lorient,home,165,2,Remates,18.38,Últimos 16 partidos
+2026-11-28T16:45:31Z,FL1,4735192,2026-11-28T19:45:00Z,PSG,Lorient,home,168,2,Remates al arco,8.06,Últimos 16 partidos
+2026-11-28T16:45:31Z,FL1,4735192,2026-11-28T19:45:00Z,PSG,Lorient,home,171,2,Saques de Esquina,4.62,Últimos 16 partidos
+2026-11-28T16:45:31Z,FL1,4735192,2026-11-28T19:45:00Z,PSG,Lorient,home,174,2,Tarjetas,1,Últimos 16 partidos
+2026-11-28T16:45:31Z,FL1,4735192,2026-11-28T19:45:00Z,PSG,Lorient,home,175,2,Penales convertidos/penales ejecutados,3/4,Últimos 16 partidos
+2026-11-28T16:45:31Z,FL1,4735192,2026-11-28T19:45:00Z,PSG,Lorient,away,141,1,Partidos ganados,5 (42%),Últimos 12 partidos
+2026-11-28T16:45:31Z,FL1,4735192,2026-11-28T19:45:00Z,PSG,Lorient,away,142,1,Ambos equipos marcaron,4 (33%),Últimos 12 partidos
+2026-11-28T16:45:31Z,FL1,4735192,2026-11-28T19:45:00Z,PSG,Lorient,away,143,1,Más de 2.5 goles,4 (33%),Últimos 12 partidos
+2026-11-28T16:45:31Z,FL1,4735192,2026-11-28T19:45:00Z,PSG,Lorient,away,144,1,Marcó primero,6 (50%),Últimos 12 partidos
+2026-11-28T16:45:31Z,FL1,4735192,2026-11-28T19:45:00Z,PSG,Lorient,away,146,1,Recibió gol primero,4 (33%),Últimos 12 partidos
+2026-11-28T16:45:31Z,FL1,4735192,2026-11-28T19:45:00Z,PSG,Lorient,away,148,1,Empató o Ganó,9 (75%),Últimos 12 partidos
+2026-11-28T16:45:31Z,FL1,4735192,2026-11-28T19:45:00Z,PSG,Lorient,away,149,1,Vencedor al entretiempo,2/11 (18%),Últimos 12 partidos
+2026-11-28T16:45:31Z,FL1,4735192,2026-11-28T19:45:00Z,PSG,Lorient,away,150,1,Valla invicta,7 (58%),Últimos 12 partidos
+2026-11-28T16:45:31Z,FL1,4735192,2026-11-28T19:45:00Z,PSG,Lorient,away,153,2,Goles convertidos,1.08,Últimos 12 partidos
+2026-11-28T16:45:31Z,FL1,4735192,2026-11-28T19:45:00Z,PSG,Lorient,away,156,2,Goles recibidos,0.75,Últimos 12 partidos
+2026-11-28T16:45:31Z,FL1,4735192,2026-11-28T19:45:00Z,PSG,Lorient,away,159,2,Goles esperados,1.09,Últimos 12 partidos
+2026-11-28T16:45:31Z,FL1,4735192,2026-11-28T19:45:00Z,PSG,Lorient,away,162,2,Goles esperados recibidos,0.93,Últimos 12 partidos
+2026-11-28T16:45:31Z,FL1,4735192,2026-11-28T19:45:00Z,PSG,Lorient,away,165,2,Remates,10.18,Últimos 12 partidos
+2026-11-28T16:45:31Z,FL1,4735192,2026-11-28T19:45:00Z,PSG,Lorient,away,168,2,Remates al arco,2.82,Últimos 12 partidos
+2026-11-28T16:45:31Z,FL1,4735192,2026-11-28T19:45:00Z,PSG,Lorient,away,171,2,Saques de Esquina,3.64,Últimos 12 partidos
+2026-11-28T16:45:31Z,FL1,4735192,2026-11-28T19:45:00Z,PSG,Lorient,away,174,2,Tarjetas,1.36,Últimos 12 partidos
+2026-11-28T16:45:31Z,FL1,4735192,2026-11-28T19:45:00Z,PSG,Lorient,away,175,2,Penales convertidos/penales ejecutados,1/3,Últimos 12 partidos
+2026-11-28T16:45:31Z,FL1,4735193,2026-11-28T19:45:00Z,OGC Nice,Troyes,home,141,1,Partidos ganados,5 (45%),Últimos 11 partidos
+2026-11-28T16:45:31Z,FL1,4735193,2026-11-28T19:45:00Z,OGC Nice,Troyes,home,142,1,Ambos equipos marcaron,7 (64%),Últimos 11 partidos
+2026-11-28T16:45:31Z,FL1,4735193,2026-11-28T19:45:00Z,OGC Nice,Troyes,home,143,1,Más de 2.5 goles,7 (64%),Últimos 11 partidos
+2026-11-28T16:45:31Z,FL1,4735193,2026-11-28T19:45:00Z,OGC Nice,Troyes,home,144,1,Marcó primero,5 (45%),Últimos 11 partidos
+2026-11-28T16:45:31Z,FL1,4735193,2026-11-28T19:45:00Z,OGC Nice,Troyes,home,146,1,Recibió gol primero,5 (45%),Últimos 11 partidos
+2026-11-28T16:45:31Z,FL1,4735193,2026-11-28T19:45:00Z,OGC Nice,Troyes,home,148,1,Empató o Ganó,7 (64%),Últimos 11 partidos
+2026-11-28T16:45:31Z,FL1,4735193,2026-11-28T19:45:00Z,OGC Nice,Troyes,home,149,1,Vencedor al entretiempo,3 (27%),Últimos 11 partidos
+2026-11-28T16:45:31Z,FL1,4735193,2026-11-28T19:45:00Z,OGC Nice,Troyes,home,150,1,Valla invicta,2 (18%),Últimos 11 partidos
+2026-11-28T16:45:31Z,FL1,4735193,2026-11-28T19:45:00Z,OGC Nice,Troyes,home,153,2,Goles convertidos,1.55,Últimos 11 partidos
+2026-11-28T16:45:31Z,FL1,4735193,2026-11-28T19:45:00Z,OGC Nice,Troyes,home,156,2,Goles recibidos,1.36,Últimos 11 partidos
+2026-11-28T16:45:31Z,FL1,4735193,2026-11-28T19:45:00Z,OGC Nice,Troyes,home,159,2,Goles esperados,1.32,Últimos 11 partidos
+2026-11-28T16:45:31Z,FL1,4735193,2026-11-28T19:45:00Z,OGC Nice,Troyes,home,162,2,Goles esperados recibidos,1.57,Últimos 11 partidos
+2026-11-28T16:45:31Z,FL1,4735193,2026-11-28T19:45:00Z,OGC Nice,Troyes,home,165,2,Remates,11.64,Últimos 11 partidos
+2026-11-28T16:45:31Z,FL1,4735193,2026-11-28T19:45:00Z,OGC Nice,Troyes,home,168,2,Remates al arco,4.27,Últimos 11 partidos
+2026-11-28T16:45:31Z,FL1,4735193,2026-11-28T19:45:00Z,OGC Nice,Troyes,home,171,2,Saques de Esquina,5.09,Últimos 11 partidos
+2026-11-28T16:45:31Z,FL1,4735193,2026-11-28T19:45:00Z,OGC Nice,Troyes,home,174,2,Tarjetas,2.18,Últimos 11 partidos
+2026-11-28T16:45:31Z,FL1,4735193,2026-11-28T19:45:00Z,OGC Nice,Troyes,home,175,2,Penales convertidos/penales ejecutados,2/2,Últimos 11 partidos
+2026-11-28T16:45:31Z,FL1,4735193,2026-11-28T19:45:00Z,OGC Nice,Troyes,away,141,1,Partidos ganados,3 (27%),Últimos 11 partidos
+2026-11-28T16:45:31Z,FL1,4735193,2026-11-28T19:45:00Z,OGC Nice,Troyes,away,142,1,Ambos equipos marcaron,4 (36%),Últimos 11 partidos
+2026-11-28T16:45:31Z,FL1,4735193,2026-11-28T19:45:00Z,OGC Nice,Troyes,away,143,1,Más de 2.5 goles,4 (36%),Últimos 11 partidos
+2026-11-28T16:45:31Z,FL1,4735193,2026-11-28T19:45:00Z,OGC Nice,Troyes,away,144,1,Marcó primero,3 (27%),Últimos 11 partidos
+2026-11-28T16:45:31Z,FL1,4735193,2026-11-28T19:45:00Z,OGC Nice,Troyes,away,146,1,Recibió gol primero,6 (55%),Últimos 11 partidos
+2026-11-28T16:45:31Z,FL1,4735193,2026-11-28T19:45:00Z,OGC Nice,Troyes,away,148,1,Empató o Ganó,5 (45%),Últimos 11 partidos
+2026-11-28T16:45:31Z,FL1,4735193,2026-11-28T19:45:00Z,OGC Nice,Troyes,away,149,1,Vencedor al entretiempo,2 (18%),Últimos 11 partidos
+2026-11-28T16:45:31Z,FL1,4735193,2026-11-28T19:45:00Z,OGC Nice,Troyes,away,150,1,Valla invicta,3 (27%),Últimos 11 partidos
+2026-11-28T16:45:31Z,FL1,4735193,2026-11-28T19:45:00Z,OGC Nice,Troyes,away,153,2,Goles convertidos,0.91,Últimos 11 partidos
+2026-11-28T16:45:31Z,FL1,4735193,2026-11-28T19:45:00Z,OGC Nice,Troyes,away,156,2,Goles recibidos,1.64,Últimos 11 partidos
+2026-11-28T16:45:31Z,FL1,4735193,2026-11-28T19:45:00Z,OGC Nice,Troyes,away,159,2,Goles esperados,1.09,Últimos 11 partidos
+2026-11-28T16:45:31Z,FL1,4735193,2026-11-28T19:45:00Z,OGC Nice,Troyes,away,162,2,Goles esperados recibidos,1.35,Últimos 11 partidos
+2026-11-28T16:45:31Z,FL1,4735193,2026-11-28T19:45:00Z,OGC Nice,Troyes,away,165,2,Remates,13.64,Últimos 11 partidos
+2026-11-28T16:45:31Z,FL1,4735193,2026-11-28T19:45:00Z,OGC Nice,Troyes,away,168,2,Remates al arco,3.64,Últimos 11 partidos
+2026-11-28T16:45:31Z,FL1,4735193,2026-11-28T19:45:00Z,OGC Nice,Troyes,away,171,2,Saques de Esquina,5.82,Últimos 11 partidos
+2026-11-28T16:45:31Z,FL1,4735193,2026-11-28T19:45:00Z,OGC Nice,Troyes,away,174,2,Tarjetas,1.91,Últimos 11 partidos
+2026-11-28T16:45:31Z,FL1,4735193,2026-11-28T19:45:00Z,OGC Nice,Troyes,away,175,2,Penales convertidos/penales ejecutados,2/1,Últimos 11 partidos
+2026-11-28T16:45:31Z,FL1,4735195,2026-11-28T19:45:00Z,Le Mans,Lille,home,141,1,Partidos ganados,2 (18%),Últimos 11 partidos
+2026-11-28T16:45:31Z,FL1,4735195,2026-11-28T19:45:00Z,Le Mans,Lille,home,142,1,Ambos equipos marcaron,9 (82%),Últimos 11 partidos
+2026-11-28T16:45:31Z,FL1,4735195,2026-11-28T19:45:00Z,Le Mans,Lille,home,143,1,Más de 2.5 goles,7 (64%),Últimos 11 partidos
+2026-11-28T16:45:31Z,FL1,4735195,2026-11-28T19:45:00Z,Le Mans,Lille,home,144,1,Marcó primero,4 (36%),Últimos 11 partidos
+2026-11-28T16:45:31Z,FL1,4735195,2026-11-28T19:45:00Z,Le Mans,Lille,home,146,1,Recibió gol primero,7 (64%),Últimos 11 partidos
+2026-11-28T16:45:31Z,FL1,4735195,2026-11-28T19:45:00Z,Le Mans,Lille,home,148,1,Empató o Ganó,7 (64%),Últimos 11 partidos
+2026-11-28T16:45:31Z,FL1,4735195,2026-11-28T19:45:00Z,Le Mans,Lille,home,149,1,Vencedor al entretiempo,2 (18%),Últimos 11 partidos
+2026-11-28T16:45:31Z,FL1,4735195,2026-11-28T19:45:00Z,Le Mans,Lille,home,150,1,Valla invicta,0 (0%),Últimos 11 partidos
+2026-11-28T16:45:31Z,FL1,4735195,2026-11-28T19:45:00Z,Le Mans,Lille,home,153,2,Goles convertidos,1.36,Últimos 11 partidos
+2026-11-28T16:45:31Z,FL1,4735195,2026-11-28T19:45:00Z,Le Mans,Lille,home,156,2,Goles recibidos,1.91,Últimos 11 partidos
+2026-11-28T16:45:31Z,FL1,4735195,2026-11-28T19:45:00Z,Le Mans,Lille,home,159,2,Goles esperados,1.55,Últimos 11 partidos
+2026-11-28T16:45:31Z,FL1,4735195,2026-11-28T19:45:00Z,Le Mans,Lille,home,162,2,Goles esperados recibidos,1.71,Últimos 11 partidos
+2026-11-28T16:45:31Z,FL1,4735195,2026-11-28T19:45:00Z,Le Mans,Lille,home,165,2,Remates,11.09,Últimos 11 partidos
+2026-11-28T16:45:31Z,FL1,4735195,2026-11-28T19:45:00Z,Le Mans,Lille,home,168,2,Remates al arco,4.09,Últimos 11 partidos
+2026-11-28T16:45:31Z,FL1,4735195,2026-11-28T19:45:00Z,Le Mans,Lille,home,171,2,Saques de Esquina,3.09,Últimos 11 partidos
+2026-11-28T16:45:31Z,FL1,4735195,2026-11-28T19:45:00Z,Le Mans,Lille,home,174,2,Tarjetas,2.55,Últimos 11 partidos
+2026-11-28T16:45:31Z,FL1,4735195,2026-11-28T19:45:00Z,Le Mans,Lille,home,175,2,Penales convertidos/penales ejecutados,1/2,Últimos 11 partidos
+2026-11-28T16:45:31Z,FL1,4735195,2026-11-28T19:45:00Z,Le Mans,Lille,away,141,1,Partidos ganados,7 (47%),Últimos 15 partidos
+2026-11-28T16:45:31Z,FL1,4735195,2026-11-28T19:45:00Z,Le Mans,Lille,away,142,1,Ambos equipos marcaron,7 (47%),Últimos 15 partidos
+2026-11-28T16:45:31Z,FL1,4735195,2026-11-28T19:45:00Z,Le Mans,Lille,away,143,1,Más de 2.5 goles,6 (40%),Últimos 15 partidos
+2026-11-28T16:45:31Z,FL1,4735195,2026-11-28T19:45:00Z,Le Mans,Lille,away,144,1,Marcó primero,8 (53%),Últimos 15 partidos
+2026-11-28T16:45:31Z,FL1,4735195,2026-11-28T19:45:00Z,Le Mans,Lille,away,146,1,Recibió gol primero,6 (40%),Últimos 15 partidos
+2026-11-28T16:45:31Z,FL1,4735195,2026-11-28T19:45:00Z,Le Mans,Lille,away,148,1,Empató o Ganó,11 (73%),Últimos 15 partidos
+2026-11-28T16:45:31Z,FL1,4735195,2026-11-28T19:45:00Z,Le Mans,Lille,away,149,1,Vencedor al entretiempo,5 (33%),Últimos 15 partidos
+2026-11-28T16:45:31Z,FL1,4735195,2026-11-28T19:45:00Z,Le Mans,Lille,away,150,1,Valla invicta,6 (40%),Últimos 15 partidos
+2026-11-28T16:45:31Z,FL1,4735195,2026-11-28T19:45:00Z,Le Mans,Lille,away,153,2,Goles convertidos,1.2,Últimos 15 partidos
+2026-11-28T16:45:31Z,FL1,4735195,2026-11-28T19:45:00Z,Le Mans,Lille,away,156,2,Goles recibidos,1.07,Últimos 15 partidos
+2026-11-28T16:45:31Z,FL1,4735195,2026-11-28T19:45:00Z,Le Mans,Lille,away,159,2,Goles esperados,1.18,Últimos 15 partidos
+2026-11-28T16:45:31Z,FL1,4735195,2026-11-28T19:45:00Z,Le Mans,Lille,away,162,2,Goles esperados recibidos,1.34,Últimos 15 partidos
+2026-11-28T16:45:31Z,FL1,4735195,2026-11-28T19:45:00Z,Le Mans,Lille,away,165,2,Remates,11,Últimos 15 partidos
+2026-11-28T16:45:31Z,FL1,4735195,2026-11-28T19:45:00Z,Le Mans,Lille,away,168,2,Remates al arco,4.4,Últimos 15 partidos
+2026-11-28T16:45:31Z,FL1,4735195,2026-11-28T19:45:00Z,Le Mans,Lille,away,171,2,Saques de Esquina,3.53,Últimos 15 partidos
+2026-11-28T16:45:31Z,FL1,4735195,2026-11-28T19:45:00Z,Le Mans,Lille,away,174,2,Tarjetas,1.47,Últimos 15 partidos
+2026-11-28T16:45:31Z,FL1,4735195,2026-11-28T19:45:00Z,Le Mans,Lille,away,175,2,Penales convertidos/penales ejecutados,1/1,Últimos 15 partidos
+2026-11-28T16:45:31Z,FL1,4735196,2026-11-28T19:45:00Z,Le Havre,Strasbourg,home,141,1,Partidos ganados,0 (0%),Últimos 11 partidos
+2026-11-28T16:45:31Z,FL1,4735196,2026-11-28T19:45:00Z,Le Havre,Strasbourg,home,142,1,Ambos equipos marcaron,7 (64%),Últimos 11 partidos
+2026-11-28T16:45:31Z,FL1,4735196,2026-11-28T19:45:00Z,Le Havre,Strasbourg,home,143,1,Más de 2.5 goles,6 (55%),Últimos 11 partidos
+2026-11-28T16:45:31Z,FL1,4735196,2026-11-28T19:45:00Z,Le Havre,Strasbourg,home,144,1,Marcó primero,3 (27%),Últimos 11 partidos
+2026-11-28T16:45:31Z,FL1,4735196,2026-11-28T19:45:00Z,Le Havre,Strasbourg,home,146,1,Recibió gol primero,7 (64%),Últimos 11 partidos
+2026-11-28T16:45:31Z,FL1,4735196,2026-11-28T19:45:00Z,Le Havre,Strasbourg,home,148,1,Empató o Ganó,2 (18%),Últimos 11 partidos
+2026-11-28T16:45:31Z,FL1,4735196,2026-11-28T19:45:00Z,Le Havre,Strasbourg,home,149,1,Vencedor al entretiempo,0 (0%),Últimos 11 partidos
+2026-11-28T16:45:31Z,FL1,4735196,2026-11-28T19:45:00Z,Le Havre,Strasbourg,home,150,1,Valla invicta,1 (9%),Últimos 11 partidos
+2026-11-28T16:45:31Z,FL1,4735196,2026-11-28T19:45:00Z,Le Havre,Strasbourg,home,153,2,Goles convertidos,0.91,Últimos 11 partidos
+2026-11-28T16:45:31Z,FL1,4735196,2026-11-28T19:45:00Z,Le Havre,Strasbourg,home,156,2,Goles recibidos,2.27,Últimos 11 partidos
+2026-11-28T16:45:31Z,FL1,4735196,2026-11-28T19:45:00Z,Le Havre,Strasbourg,home,159,2,Goles esperados,1.38,Últimos 11 partidos
+2026-11-28T16:45:31Z,FL1,4735196,2026-11-28T19:45:00Z,Le Havre,Strasbourg,home,162,2,Goles esperados recibidos,1.76,Últimos 11 partidos
+2026-11-28T16:45:31Z,FL1,4735196,2026-11-28T19:45:00Z,Le Havre,Strasbourg,home,165,2,Remates,15.18,Últimos 11 partidos
+2026-11-28T16:45:31Z,FL1,4735196,2026-11-28T19:45:00Z,Le Havre,Strasbourg,home,168,2,Remates al arco,4.82,Últimos 11 partidos
+2026-11-28T16:45:31Z,FL1,4735196,2026-11-28T19:45:00Z,Le Havre,Strasbourg,home,171,2,Saques de Esquina,4.55,Últimos 11 partidos
+2026-11-28T16:45:31Z,FL1,4735196,2026-11-28T19:45:00Z,Le Havre,Strasbourg,home,174,2,Tarjetas,2,Últimos 11 partidos
+2026-11-28T16:45:31Z,FL1,4735196,2026-11-28T19:45:00Z,Le Havre,Strasbourg,home,175,2,Penales convertidos/penales ejecutados,2/2,Últimos 11 partidos
+2026-11-28T16:45:31Z,FL1,4735196,2026-11-28T19:45:00Z,Le Havre,Strasbourg,away,141,1,Partidos ganados,3 (27%),Últimos 11 partidos
+2026-11-28T16:45:31Z,FL1,4735196,2026-11-28T19:45:00Z,Le Havre,Strasbourg,away,142,1,Ambos equipos marcaron,8 (73%),Últimos 11 partidos
+2026-11-28T16:45:31Z,FL1,4735196,2026-11-28T19:45:00Z,Le Havre,Strasbourg,away,143,1,Más de 2.5 goles,9 (82%),Últimos 11 partidos
+2026-11-28T16:45:31Z,FL1,4735196,2026-11-28T19:45:00Z,Le Havre,Strasbourg,away,144,1,Marcó primero,4 (36%),Últimos 11 partidos
+2026-11-28T16:45:31Z,FL1,4735196,2026-11-28T19:45:00Z,Le Havre,Strasbourg,away,146,1,Recibió gol primero,7 (64%),Últimos 11 partidos
+2026-11-28T16:45:31Z,FL1,4735196,2026-11-28T19:45:00Z,Le Havre,Strasbourg,away,148,1,Empató o Ganó,4 (36%),Últimos 11 partidos
+2026-11-28T16:45:31Z,FL1,4735196,2026-11-28T19:45:00Z,Le Havre,Strasbourg,away,149,1,Vencedor al entretiempo,3 (27%),Últimos 11 partidos
+2026-11-28T16:45:31Z,FL1,4735196,2026-11-28T19:45:00Z,Le Havre,Strasbourg,away,150,1,Valla invicta,0 (0%),Últimos 11 partidos
+2026-11-28T16:45:31Z,FL1,4735196,2026-11-28T19:45:00Z,Le Havre,Strasbourg,away,153,2,Goles convertidos,1.64,Últimos 11 partidos
+2026-11-28T16:45:31Z,FL1,4735196,2026-11-28T19:45:00Z,Le Havre,Strasbourg,away,156,2,Goles recibidos,2.09,Últimos 11 partidos
+2026-11-28T16:45:31Z,FL1,4735196,2026-11-28T19:45:00Z,Le Havre,Strasbourg,away,159,2,Goles esperados,1.26,Últimos 11 partidos
+2026-11-28T16:45:31Z,FL1,4735196,2026-11-28T19:45:00Z,Le Havre,Strasbourg,away,162,2,Goles esperados recibidos,1.54,Últimos 11 partidos
+2026-11-28T16:45:31Z,FL1,4735196,2026-11-28T19:45:00Z,Le Havre,Strasbourg,away,165,2,Remates,12.82,Últimos 11 partidos
+2026-11-28T16:45:31Z,FL1,4735196,2026-11-28T19:45:00Z,Le Havre,Strasbourg,away,168,2,Remates al arco,4.91,Últimos 11 partidos
+2026-11-28T16:45:31Z,FL1,4735196,2026-11-28T19:45:00Z,Le Havre,Strasbourg,away,171,2,Saques de Esquina,3,Últimos 11 partidos
+2026-11-28T16:45:31Z,FL1,4735196,2026-11-28T19:45:00Z,Le Havre,Strasbourg,away,174,2,Tarjetas,2.09,Últimos 11 partidos
+2026-11-28T16:45:31Z,FL1,4735196,2026-11-28T19:45:00Z,Le Havre,Strasbourg,away,175,2,Penales convertidos/penales ejecutados,1/2,Últimos 11 partidos
