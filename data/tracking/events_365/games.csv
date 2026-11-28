@@ -4975,3 +4975,6 @@ game_id,competition,start_utc,home_team,away_team,home_goals,away_goals,ht_home_
 4896645,COL,2026-11-28T01:40:00Z,Millonarios,America de Cali,0,0,0.0,0.0,True,2026-11-28T03:49:42Z
 4750781,PD,2026-11-28T13:00:00Z,Real Betis,Rayo Vallecano,0,1,0.0,0.0,True,2026-11-28T15:00:32Z
 4732618,SA,2026-11-28T14:00:00Z,Frosinone,Parma,3,0,0.0,0.0,True,2026-11-28T15:55:32Z
+4755329,BL1,2026-11-28T14:30:00Z,1. FC Köln,SV 07 Elversberg,5,0,3.0,0.0,True,2026-11-28T16:25:31Z
+4755330,BL1,2026-11-28T14:30:00Z,Hamburger SV,Bayern Munich,0,0,0.0,0.0,True,2026-11-28T16:25:31Z
+4755331,BL1,2026-11-28T14:30:00Z,Mainz 05,Union Berlin,2,1,0.0,1.0,True,2026-11-28T16:25:31Z
