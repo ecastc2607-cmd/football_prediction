@@ -41015,3 +41015,8 @@ game_id,side,minute,added_time,half,type,subtype,player
 4732612,away,90.0,1,2,Woodwork,,Pedro Gonçalves
 4732612,home,90.0,3,2,Yellow Card,,Jurgen Ekkelenkamp
 4732612,away,90.0,4,2,Yellow Card,,Cher Ndour
+4741988,away,5.0,0,1,Goal,Field Goal,Dominik Szoboszlai
+4741988,home,25.0,0,1,Goal,Own Goal,Jeremie Frimpong
+4741988,home,70.0,0,2,Yellow Card,,Jack Grealish
+4741988,home,78.0,0,2,Yellow Card,,Vitaliy Mykolenko
+4741988,away,88.0,0,2,Yellow Card,,Trey Nyoni
