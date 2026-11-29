@@ -2787,3 +2787,37 @@ fetched_at,competition,game_id,utc_date,home_team,away_team,side,stat_id,group,n
 2026-11-29T16:45:29Z,FL1,4735194,2026-11-29T19:45:00Z,Lyon,Monaco,away,171,2,Saques de Esquina,4.19,Últimos 16 partidos
 2026-11-29T16:45:29Z,FL1,4735194,2026-11-29T19:45:00Z,Lyon,Monaco,away,174,2,Tarjetas,1.69,Últimos 16 partidos
 2026-11-29T16:45:29Z,FL1,4735194,2026-11-29T19:45:00Z,Lyon,Monaco,away,175,2,Penales convertidos/penales ejecutados,1/1,Últimos 16 partidos
+2026-11-29T17:00:24Z,PD,4750773,2026-11-29T20:00:00Z,Real Sociedad,Sevilla,home,141,1,Partidos ganados,8 (47%),Últimos 17 partidos
+2026-11-29T17:00:24Z,PD,4750773,2026-11-29T20:00:00Z,Real Sociedad,Sevilla,home,142,1,Ambos equipos marcaron,12 (71%),Últimos 17 partidos
+2026-11-29T17:00:24Z,PD,4750773,2026-11-29T20:00:00Z,Real Sociedad,Sevilla,home,143,1,Más de 2.5 goles,13 (76%),Últimos 17 partidos
+2026-11-29T17:00:24Z,PD,4750773,2026-11-29T20:00:00Z,Real Sociedad,Sevilla,home,144,1,Marcó primero,10 (59%),Últimos 17 partidos
+2026-11-29T17:00:24Z,PD,4750773,2026-11-29T20:00:00Z,Real Sociedad,Sevilla,home,146,1,Recibió gol primero,6 (35%),Últimos 17 partidos
+2026-11-29T17:00:24Z,PD,4750773,2026-11-29T20:00:00Z,Real Sociedad,Sevilla,home,148,1,Empató o Ganó,10 (59%),Últimos 17 partidos
+2026-11-29T17:00:24Z,PD,4750773,2026-11-29T20:00:00Z,Real Sociedad,Sevilla,home,149,1,Vencedor al entretiempo,7 (41%),Últimos 17 partidos
+2026-11-29T17:00:24Z,PD,4750773,2026-11-29T20:00:00Z,Real Sociedad,Sevilla,home,150,1,Valla invicta,3 (18%),Últimos 17 partidos
+2026-11-29T17:00:24Z,PD,4750773,2026-11-29T20:00:00Z,Real Sociedad,Sevilla,home,153,2,Goles convertidos,1.88,Últimos 17 partidos
+2026-11-29T17:00:24Z,PD,4750773,2026-11-29T20:00:00Z,Real Sociedad,Sevilla,home,156,2,Goles recibidos,1.65,Últimos 17 partidos
+2026-11-29T17:00:24Z,PD,4750773,2026-11-29T20:00:00Z,Real Sociedad,Sevilla,home,159,2,Goles esperados,1.6,Últimos 17 partidos
+2026-11-29T17:00:24Z,PD,4750773,2026-11-29T20:00:00Z,Real Sociedad,Sevilla,home,162,2,Goles esperados recibidos,1.7,Últimos 17 partidos
+2026-11-29T17:00:24Z,PD,4750773,2026-11-29T20:00:00Z,Real Sociedad,Sevilla,home,165,2,Remates,15.71,Últimos 17 partidos
+2026-11-29T17:00:24Z,PD,4750773,2026-11-29T20:00:00Z,Real Sociedad,Sevilla,home,168,2,Remates al arco,5.29,Últimos 17 partidos
+2026-11-29T17:00:24Z,PD,4750773,2026-11-29T20:00:00Z,Real Sociedad,Sevilla,home,171,2,Saques de Esquina,6.94,Últimos 17 partidos
+2026-11-29T17:00:24Z,PD,4750773,2026-11-29T20:00:00Z,Real Sociedad,Sevilla,home,174,2,Tarjetas,2.47,Últimos 17 partidos
+2026-11-29T17:00:24Z,PD,4750773,2026-11-29T20:00:00Z,Real Sociedad,Sevilla,home,175,2,Penales convertidos/penales ejecutados,1/1,Últimos 17 partidos
+2026-11-29T17:00:24Z,PD,4750773,2026-11-29T20:00:00Z,Real Sociedad,Sevilla,away,141,1,Partidos ganados,6 (43%),Últimos 14 partidos
+2026-11-29T17:00:24Z,PD,4750773,2026-11-29T20:00:00Z,Real Sociedad,Sevilla,away,142,1,Ambos equipos marcaron,9 (64%),Últimos 14 partidos
+2026-11-29T17:00:24Z,PD,4750773,2026-11-29T20:00:00Z,Real Sociedad,Sevilla,away,143,1,Más de 2.5 goles,8 (57%),Últimos 14 partidos
+2026-11-29T17:00:24Z,PD,4750773,2026-11-29T20:00:00Z,Real Sociedad,Sevilla,away,144,1,Marcó primero,9 (64%),Últimos 14 partidos
+2026-11-29T17:00:24Z,PD,4750773,2026-11-29T20:00:00Z,Real Sociedad,Sevilla,away,146,1,Recibió gol primero,4 (29%),Últimos 14 partidos
+2026-11-29T17:00:24Z,PD,4750773,2026-11-29T20:00:00Z,Real Sociedad,Sevilla,away,148,1,Empató o Ganó,10 (71%),Últimos 14 partidos
+2026-11-29T17:00:24Z,PD,4750773,2026-11-29T20:00:00Z,Real Sociedad,Sevilla,away,149,1,Vencedor al entretiempo,5 (36%),Últimos 14 partidos
+2026-11-29T17:00:24Z,PD,4750773,2026-11-29T20:00:00Z,Real Sociedad,Sevilla,away,150,1,Valla invicta,5 (36%),Últimos 14 partidos
+2026-11-29T17:00:24Z,PD,4750773,2026-11-29T20:00:00Z,Real Sociedad,Sevilla,away,153,2,Goles convertidos,1.5,Últimos 14 partidos
+2026-11-29T17:00:24Z,PD,4750773,2026-11-29T20:00:00Z,Real Sociedad,Sevilla,away,156,2,Goles recibidos,1.43,Últimos 14 partidos
+2026-11-29T17:00:24Z,PD,4750773,2026-11-29T20:00:00Z,Real Sociedad,Sevilla,away,159,2,Goles esperados,1.32,Últimos 14 partidos
+2026-11-29T17:00:24Z,PD,4750773,2026-11-29T20:00:00Z,Real Sociedad,Sevilla,away,162,2,Goles esperados recibidos,1.2,Últimos 14 partidos
+2026-11-29T17:00:24Z,PD,4750773,2026-11-29T20:00:00Z,Real Sociedad,Sevilla,away,165,2,Remates,14.5,Últimos 14 partidos
+2026-11-29T17:00:24Z,PD,4750773,2026-11-29T20:00:00Z,Real Sociedad,Sevilla,away,168,2,Remates al arco,4.79,Últimos 14 partidos
+2026-11-29T17:00:24Z,PD,4750773,2026-11-29T20:00:00Z,Real Sociedad,Sevilla,away,171,2,Saques de Esquina,3.86,Últimos 14 partidos
+2026-11-29T17:00:24Z,PD,4750773,2026-11-29T20:00:00Z,Real Sociedad,Sevilla,away,174,2,Tarjetas,3.07,Últimos 14 partidos
+2026-11-29T17:00:24Z,PD,4750773,2026-11-29T20:00:00Z,Real Sociedad,Sevilla,away,175,2,Penales convertidos/penales ejecutados,3/4,Últimos 14 partidos
