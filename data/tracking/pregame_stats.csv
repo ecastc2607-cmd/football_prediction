@@ -2515,3 +2515,37 @@ fetched_at,competition,game_id,utc_date,home_team,away_team,side,stat_id,group,n
 2026-11-29T12:15:33Z,PD,4750779,2026-11-29T15:15:00Z,Deportivo A Coruña,FC Barcelona,away,171,2,Saques de Esquina,6.17,Últimos 18 partidos
 2026-11-29T12:15:33Z,PD,4750779,2026-11-29T15:15:00Z,Deportivo A Coruña,FC Barcelona,away,174,2,Tarjetas,1.22,Últimos 18 partidos
 2026-11-29T12:15:33Z,PD,4750779,2026-11-29T15:15:00Z,Deportivo A Coruña,FC Barcelona,away,175,2,Penales convertidos/penales ejecutados,5/8,Últimos 18 partidos
+2026-11-29T13:15:24Z,FL1,4735191,2026-11-29T16:15:00Z,Toulouse,Rennes,home,141,1,Partidos ganados,3 (27%),Últimos 11 partidos
+2026-11-29T13:15:24Z,FL1,4735191,2026-11-29T16:15:00Z,Toulouse,Rennes,home,142,1,Ambos equipos marcaron,6 (55%),Últimos 11 partidos
+2026-11-29T13:15:24Z,FL1,4735191,2026-11-29T16:15:00Z,Toulouse,Rennes,home,143,1,Más de 2.5 goles,6 (55%),Últimos 11 partidos
+2026-11-29T13:15:24Z,FL1,4735191,2026-11-29T16:15:00Z,Toulouse,Rennes,home,144,1,Marcó primero,5 (45%),Últimos 11 partidos
+2026-11-29T13:15:24Z,FL1,4735191,2026-11-29T16:15:00Z,Toulouse,Rennes,home,146,1,Recibió gol primero,5 (45%),Últimos 11 partidos
+2026-11-29T13:15:24Z,FL1,4735191,2026-11-29T16:15:00Z,Toulouse,Rennes,home,148,1,Empató o Ganó,8 (73%),Últimos 11 partidos
+2026-11-29T13:15:24Z,FL1,4735191,2026-11-29T16:15:00Z,Toulouse,Rennes,home,149,1,Vencedor al entretiempo,2 (18%),Últimos 11 partidos
+2026-11-29T13:15:24Z,FL1,4735191,2026-11-29T16:15:00Z,Toulouse,Rennes,home,150,1,Valla invicta,2 (18%),Últimos 11 partidos
+2026-11-29T13:15:24Z,FL1,4735191,2026-11-29T16:15:00Z,Toulouse,Rennes,home,153,2,Goles convertidos,1.45,Últimos 11 partidos
+2026-11-29T13:15:24Z,FL1,4735191,2026-11-29T16:15:00Z,Toulouse,Rennes,home,156,2,Goles recibidos,1.36,Últimos 11 partidos
+2026-11-29T13:15:24Z,FL1,4735191,2026-11-29T16:15:00Z,Toulouse,Rennes,home,159,2,Goles esperados,1.62,Últimos 11 partidos
+2026-11-29T13:15:24Z,FL1,4735191,2026-11-29T16:15:00Z,Toulouse,Rennes,home,162,2,Goles esperados recibidos,1.2,Últimos 11 partidos
+2026-11-29T13:15:24Z,FL1,4735191,2026-11-29T16:15:00Z,Toulouse,Rennes,home,165,2,Remates,12.45,Últimos 11 partidos
+2026-11-29T13:15:24Z,FL1,4735191,2026-11-29T16:15:00Z,Toulouse,Rennes,home,168,2,Remates al arco,4.73,Últimos 11 partidos
+2026-11-29T13:15:24Z,FL1,4735191,2026-11-29T16:15:00Z,Toulouse,Rennes,home,171,2,Saques de Esquina,4.36,Últimos 11 partidos
+2026-11-29T13:15:24Z,FL1,4735191,2026-11-29T16:15:00Z,Toulouse,Rennes,home,174,2,Tarjetas,2.09,Últimos 11 partidos
+2026-11-29T13:15:24Z,FL1,4735191,2026-11-29T16:15:00Z,Toulouse,Rennes,home,175,2,Penales convertidos/penales ejecutados,2/2,Últimos 11 partidos
+2026-11-29T13:15:24Z,FL1,4735191,2026-11-29T16:15:00Z,Toulouse,Rennes,away,141,1,Partidos ganados,5 (33%),Últimos 15 partidos
+2026-11-29T13:15:24Z,FL1,4735191,2026-11-29T16:15:00Z,Toulouse,Rennes,away,142,1,Ambos equipos marcaron,10 (67%),Últimos 15 partidos
+2026-11-29T13:15:24Z,FL1,4735191,2026-11-29T16:15:00Z,Toulouse,Rennes,away,143,1,Más de 2.5 goles,11 (73%),Últimos 15 partidos
+2026-11-29T13:15:24Z,FL1,4735191,2026-11-29T16:15:00Z,Toulouse,Rennes,away,144,1,Marcó primero,7 (47%),Últimos 15 partidos
+2026-11-29T13:15:24Z,FL1,4735191,2026-11-29T16:15:00Z,Toulouse,Rennes,away,146,1,Recibió gol primero,6 (40%),Últimos 15 partidos
+2026-11-29T13:15:24Z,FL1,4735191,2026-11-29T16:15:00Z,Toulouse,Rennes,away,148,1,Empató o Ganó,10 (67%),Últimos 15 partidos
+2026-11-29T13:15:24Z,FL1,4735191,2026-11-29T16:15:00Z,Toulouse,Rennes,away,149,1,Vencedor al entretiempo,5 (33%),Últimos 15 partidos
+2026-11-29T13:15:24Z,FL1,4735191,2026-11-29T16:15:00Z,Toulouse,Rennes,away,150,1,Valla invicta,4 (27%),Últimos 15 partidos
+2026-11-29T13:15:24Z,FL1,4735191,2026-11-29T16:15:00Z,Toulouse,Rennes,away,153,2,Goles convertidos,1.67,Últimos 15 partidos
+2026-11-29T13:15:24Z,FL1,4735191,2026-11-29T16:15:00Z,Toulouse,Rennes,away,156,2,Goles recibidos,1.8,Últimos 15 partidos
+2026-11-29T13:15:24Z,FL1,4735191,2026-11-29T16:15:00Z,Toulouse,Rennes,away,159,2,Goles esperados,1.76,Últimos 15 partidos
+2026-11-29T13:15:24Z,FL1,4735191,2026-11-29T16:15:00Z,Toulouse,Rennes,away,162,2,Goles esperados recibidos,1.92,Últimos 15 partidos
+2026-11-29T13:15:24Z,FL1,4735191,2026-11-29T16:15:00Z,Toulouse,Rennes,away,165,2,Remates,16.13,Últimos 15 partidos
+2026-11-29T13:15:24Z,FL1,4735191,2026-11-29T16:15:00Z,Toulouse,Rennes,away,168,2,Remates al arco,5.67,Últimos 15 partidos
+2026-11-29T13:15:24Z,FL1,4735191,2026-11-29T16:15:00Z,Toulouse,Rennes,away,171,2,Saques de Esquina,5.27,Últimos 15 partidos
+2026-11-29T13:15:24Z,FL1,4735191,2026-11-29T16:15:00Z,Toulouse,Rennes,away,174,2,Tarjetas,1.93,Últimos 15 partidos
+2026-11-29T13:15:24Z,FL1,4735191,2026-11-29T16:15:00Z,Toulouse,Rennes,away,175,2,Penales convertidos/penales ejecutados,6/6,Últimos 15 partidos
