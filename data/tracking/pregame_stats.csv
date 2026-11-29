@@ -2719,3 +2719,71 @@ fetched_at,competition,game_id,utc_date,home_team,away_team,side,stat_id,group,n
 2026-11-29T15:30:33Z,BL1,4755335,2026-11-29T18:30:00Z,Borussia Dortmund,Bayer Leverkusen,away,171,2,Saques de Esquina,7.19,Últimos 16 partidos
 2026-11-29T15:30:33Z,BL1,4755335,2026-11-29T18:30:00Z,Borussia Dortmund,Bayer Leverkusen,away,174,2,Tarjetas,1.94,Últimos 16 partidos
 2026-11-29T15:30:33Z,BL1,4755335,2026-11-29T18:30:00Z,Borussia Dortmund,Bayer Leverkusen,away,175,2,Penales convertidos/penales ejecutados,3/3,Últimos 16 partidos
+2026-11-29T16:45:29Z,SA,4732619,2026-11-29T19:45:00Z,Como,Juventus,home,141,1,Partidos ganados,11 (69%),Últimos 16 partidos
+2026-11-29T16:45:29Z,SA,4732619,2026-11-29T19:45:00Z,Como,Juventus,home,142,1,Ambos equipos marcaron,8 (50%),Últimos 16 partidos
+2026-11-29T16:45:29Z,SA,4732619,2026-11-29T19:45:00Z,Como,Juventus,home,143,1,Más de 2.5 goles,7 (44%),Últimos 16 partidos
+2026-11-29T16:45:29Z,SA,4732619,2026-11-29T19:45:00Z,Como,Juventus,home,144,1,Marcó primero,9/15 (60%),Últimos 16 partidos
+2026-11-29T16:45:29Z,SA,4732619,2026-11-29T19:45:00Z,Como,Juventus,home,146,1,Recibió gol primero,5/15 (33%),Últimos 16 partidos
+2026-11-29T16:45:29Z,SA,4732619,2026-11-29T19:45:00Z,Como,Juventus,home,148,1,Empató o Ganó,13 (81%),Últimos 16 partidos
+2026-11-29T16:45:29Z,SA,4732619,2026-11-29T19:45:00Z,Como,Juventus,home,149,1,Vencedor al entretiempo,8/15 (53%),Últimos 16 partidos
+2026-11-29T16:45:29Z,SA,4732619,2026-11-29T19:45:00Z,Como,Juventus,home,150,1,Valla invicta,5 (31%),Últimos 16 partidos
+2026-11-29T16:45:29Z,SA,4732619,2026-11-29T19:45:00Z,Como,Juventus,home,153,2,Goles convertidos,2.4,Últimos 16 partidos
+2026-11-29T16:45:29Z,SA,4732619,2026-11-29T19:45:00Z,Como,Juventus,home,156,2,Goles recibidos,0.8,Últimos 16 partidos
+2026-11-29T16:45:29Z,SA,4732619,2026-11-29T19:45:00Z,Como,Juventus,home,159,2,Goles esperados,1.87,Últimos 16 partidos
+2026-11-29T16:45:29Z,SA,4732619,2026-11-29T19:45:00Z,Como,Juventus,home,162,2,Goles esperados recibidos,1.09,Últimos 16 partidos
+2026-11-29T16:45:29Z,SA,4732619,2026-11-29T19:45:00Z,Como,Juventus,home,165,2,Remates,17.2,Últimos 16 partidos
+2026-11-29T16:45:29Z,SA,4732619,2026-11-29T19:45:00Z,Como,Juventus,home,168,2,Remates al arco,6.27,Últimos 16 partidos
+2026-11-29T16:45:29Z,SA,4732619,2026-11-29T19:45:00Z,Como,Juventus,home,171,2,Saques de Esquina,5.2,Últimos 16 partidos
+2026-11-29T16:45:29Z,SA,4732619,2026-11-29T19:45:00Z,Como,Juventus,home,174,2,Tarjetas,1.13,Últimos 16 partidos
+2026-11-29T16:45:29Z,SA,4732619,2026-11-29T19:45:00Z,Como,Juventus,home,175,2,Penales convertidos/penales ejecutados,1/2,Últimos 16 partidos
+2026-11-29T16:45:29Z,SA,4732619,2026-11-29T19:45:00Z,Como,Juventus,away,141,1,Partidos ganados,10 (62%),Últimos 16 partidos
+2026-11-29T16:45:29Z,SA,4732619,2026-11-29T19:45:00Z,Como,Juventus,away,142,1,Ambos equipos marcaron,8 (50%),Últimos 16 partidos
+2026-11-29T16:45:29Z,SA,4732619,2026-11-29T19:45:00Z,Como,Juventus,away,143,1,Más de 2.5 goles,8 (50%),Últimos 16 partidos
+2026-11-29T16:45:29Z,SA,4732619,2026-11-29T19:45:00Z,Como,Juventus,away,144,1,Marcó primero,9/16 (56%),Últimos 16 partidos
+2026-11-29T16:45:29Z,SA,4732619,2026-11-29T19:45:00Z,Como,Juventus,away,146,1,Recibió gol primero,7/16 (44%),Últimos 16 partidos
+2026-11-29T16:45:29Z,SA,4732619,2026-11-29T19:45:00Z,Como,Juventus,away,148,1,Empató o Ganó,14 (88%),Últimos 16 partidos
+2026-11-29T16:45:29Z,SA,4732619,2026-11-29T19:45:00Z,Como,Juventus,away,149,1,Vencedor al entretiempo,6/16 (38%),Últimos 16 partidos
+2026-11-29T16:45:29Z,SA,4732619,2026-11-29T19:45:00Z,Como,Juventus,away,150,1,Valla invicta,7 (44%),Últimos 16 partidos
+2026-11-29T16:45:29Z,SA,4732619,2026-11-29T19:45:00Z,Como,Juventus,away,153,2,Goles convertidos,2.12,Últimos 16 partidos
+2026-11-29T16:45:29Z,SA,4732619,2026-11-29T19:45:00Z,Como,Juventus,away,156,2,Goles recibidos,0.88,Últimos 16 partidos
+2026-11-29T16:45:29Z,SA,4732619,2026-11-29T19:45:00Z,Como,Juventus,away,159,2,Goles esperados,1.7,Últimos 16 partidos
+2026-11-29T16:45:29Z,SA,4732619,2026-11-29T19:45:00Z,Como,Juventus,away,162,2,Goles esperados recibidos,0.87,Últimos 16 partidos
+2026-11-29T16:45:29Z,SA,4732619,2026-11-29T19:45:00Z,Como,Juventus,away,165,2,Remates,16.19,Últimos 16 partidos
+2026-11-29T16:45:29Z,SA,4732619,2026-11-29T19:45:00Z,Como,Juventus,away,168,2,Remates al arco,5.62,Últimos 16 partidos
+2026-11-29T16:45:29Z,SA,4732619,2026-11-29T19:45:00Z,Como,Juventus,away,171,2,Saques de Esquina,7.06,Últimos 16 partidos
+2026-11-29T16:45:29Z,SA,4732619,2026-11-29T19:45:00Z,Como,Juventus,away,174,2,Tarjetas,1.5,Últimos 16 partidos
+2026-11-29T16:45:29Z,SA,4732619,2026-11-29T19:45:00Z,Como,Juventus,away,175,2,Penales convertidos/penales ejecutados,3/3,Últimos 16 partidos
+2026-11-29T16:45:29Z,FL1,4735194,2026-11-29T19:45:00Z,Lyon,Monaco,home,141,1,Partidos ganados,5 (42%),Últimos 12 partidos
+2026-11-29T16:45:29Z,FL1,4735194,2026-11-29T19:45:00Z,Lyon,Monaco,home,142,1,Ambos equipos marcaron,4 (33%),Últimos 12 partidos
+2026-11-29T16:45:29Z,FL1,4735194,2026-11-29T19:45:00Z,Lyon,Monaco,home,143,1,Más de 2.5 goles,5 (42%),Últimos 12 partidos
+2026-11-29T16:45:29Z,FL1,4735194,2026-11-29T19:45:00Z,Lyon,Monaco,home,144,1,Marcó primero,5 (42%),Últimos 12 partidos
+2026-11-29T16:45:29Z,FL1,4735194,2026-11-29T19:45:00Z,Lyon,Monaco,home,146,1,Recibió gol primero,7 (58%),Últimos 12 partidos
+2026-11-29T16:45:29Z,FL1,4735194,2026-11-29T19:45:00Z,Lyon,Monaco,home,148,1,Empató o Ganó,8 (67%),Últimos 12 partidos
+2026-11-29T16:45:29Z,FL1,4735194,2026-11-29T19:45:00Z,Lyon,Monaco,home,149,1,Vencedor al entretiempo,5 (42%),Últimos 12 partidos
+2026-11-29T16:45:29Z,FL1,4735194,2026-11-29T19:45:00Z,Lyon,Monaco,home,150,1,Valla invicta,7 (58%),Últimos 12 partidos
+2026-11-29T16:45:29Z,FL1,4735194,2026-11-29T19:45:00Z,Lyon,Monaco,home,153,2,Goles convertidos,1.17,Últimos 12 partidos
+2026-11-29T16:45:29Z,FL1,4735194,2026-11-29T19:45:00Z,Lyon,Monaco,home,156,2,Goles recibidos,1.08,Últimos 12 partidos
+2026-11-29T16:45:29Z,FL1,4735194,2026-11-29T19:45:00Z,Lyon,Monaco,home,159,2,Goles esperados,1.17,Últimos 12 partidos
+2026-11-29T16:45:29Z,FL1,4735194,2026-11-29T19:45:00Z,Lyon,Monaco,home,162,2,Goles esperados recibidos,1.13,Últimos 12 partidos
+2026-11-29T16:45:29Z,FL1,4735194,2026-11-29T19:45:00Z,Lyon,Monaco,home,165,2,Remates,12.08,Últimos 12 partidos
+2026-11-29T16:45:29Z,FL1,4735194,2026-11-29T19:45:00Z,Lyon,Monaco,home,168,2,Remates al arco,4.92,Últimos 12 partidos
+2026-11-29T16:45:29Z,FL1,4735194,2026-11-29T19:45:00Z,Lyon,Monaco,home,171,2,Saques de Esquina,5.33,Últimos 12 partidos
+2026-11-29T16:45:29Z,FL1,4735194,2026-11-29T19:45:00Z,Lyon,Monaco,home,174,2,Tarjetas,1.58,Últimos 12 partidos
+2026-11-29T16:45:29Z,FL1,4735194,2026-11-29T19:45:00Z,Lyon,Monaco,home,175,2,Penales convertidos/penales ejecutados,0/1,Últimos 12 partidos
+2026-11-29T16:45:29Z,FL1,4735194,2026-11-29T19:45:00Z,Lyon,Monaco,away,141,1,Partidos ganados,10 (62%),Últimos 16 partidos
+2026-11-29T16:45:29Z,FL1,4735194,2026-11-29T19:45:00Z,Lyon,Monaco,away,142,1,Ambos equipos marcaron,12 (75%),Últimos 16 partidos
+2026-11-29T16:45:29Z,FL1,4735194,2026-11-29T19:45:00Z,Lyon,Monaco,away,143,1,Más de 2.5 goles,9 (56%),Últimos 16 partidos
+2026-11-29T16:45:29Z,FL1,4735194,2026-11-29T19:45:00Z,Lyon,Monaco,away,144,1,Marcó primero,10 (62%),Últimos 16 partidos
+2026-11-29T16:45:29Z,FL1,4735194,2026-11-29T19:45:00Z,Lyon,Monaco,away,146,1,Recibió gol primero,6 (38%),Últimos 16 partidos
+2026-11-29T16:45:29Z,FL1,4735194,2026-11-29T19:45:00Z,Lyon,Monaco,away,148,1,Empató o Ganó,15 (94%),Últimos 16 partidos
+2026-11-29T16:45:29Z,FL1,4735194,2026-11-29T19:45:00Z,Lyon,Monaco,away,149,1,Vencedor al entretiempo,10 (62%),Últimos 16 partidos
+2026-11-29T16:45:29Z,FL1,4735194,2026-11-29T19:45:00Z,Lyon,Monaco,away,150,1,Valla invicta,4 (25%),Últimos 16 partidos
+2026-11-29T16:45:29Z,FL1,4735194,2026-11-29T19:45:00Z,Lyon,Monaco,away,153,2,Goles convertidos,1.94,Últimos 16 partidos
+2026-11-29T16:45:29Z,FL1,4735194,2026-11-29T19:45:00Z,Lyon,Monaco,away,156,2,Goles recibidos,1.06,Últimos 16 partidos
+2026-11-29T16:45:29Z,FL1,4735194,2026-11-29T19:45:00Z,Lyon,Monaco,away,159,2,Goles esperados,1.39,Últimos 16 partidos
+2026-11-29T16:45:29Z,FL1,4735194,2026-11-29T19:45:00Z,Lyon,Monaco,away,162,2,Goles esperados recibidos,1.06,Últimos 16 partidos
+2026-11-29T16:45:29Z,FL1,4735194,2026-11-29T19:45:00Z,Lyon,Monaco,away,165,2,Remates,12.06,Últimos 16 partidos
+2026-11-29T16:45:29Z,FL1,4735194,2026-11-29T19:45:00Z,Lyon,Monaco,away,168,2,Remates al arco,4.81,Últimos 16 partidos
+2026-11-29T16:45:29Z,FL1,4735194,2026-11-29T19:45:00Z,Lyon,Monaco,away,171,2,Saques de Esquina,4.19,Últimos 16 partidos
+2026-11-29T16:45:29Z,FL1,4735194,2026-11-29T19:45:00Z,Lyon,Monaco,away,174,2,Tarjetas,1.69,Últimos 16 partidos
+2026-11-29T16:45:29Z,FL1,4735194,2026-11-29T19:45:00Z,Lyon,Monaco,away,175,2,Penales convertidos/penales ejecutados,1/1,Últimos 16 partidos
