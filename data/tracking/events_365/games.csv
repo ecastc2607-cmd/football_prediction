@@ -5000,3 +5000,6 @@ game_id,competition,start_utc,home_team,away_team,home_goals,away_goals,ht_home_
 4732614,SA,2026-11-29T14:00:00Z,Sassuolo,Napoli,0,0,0.0,0.0,True,2026-11-29T15:55:29Z
 4735198,FL1,2026-11-29T14:00:00Z,Auxerre,Olympique de Marseille,0,2,0.0,2.0,True,2026-11-29T16:00:34Z
 4741990,PL,2026-11-29T14:05:00Z,Brighton,Newcastle United,0,1,0.0,1.0,True,2026-11-29T16:00:34Z
+4741982,PL,2026-11-29T14:05:00Z,Sunderland,Tottenham,0,2,0.0,1.0,True,2026-11-29T16:05:23Z
+4741987,PL,2026-11-29T14:05:00Z,Fulham,Bournemouth,1,2,1.0,1.0,True,2026-11-29T16:05:23Z
+4741989,PL,2026-11-29T14:05:00Z,Crystal Palace,Hull City,2,3,0.0,1.0,True,2026-11-29T16:05:23Z

@@ -41049,3 +41049,34 @@ game_id,side,minute,added_time,half,type,subtype,player
 4741990,home,63.0,0,2,Woodwork,,Maxim de Cuyper
 4741990,away,68.0,0,2,Yellow Card,,Yoane Wissa
 4741990,home,90.0,1,2,Yellow Card,,Charalampos Kostoulas
+4741982,home,12.0,0,1,Red Card,,Thomas Meunier
+4741982,away,23.0,0,1,Yellow Card,,Micky van de Ven
+4741982,away,35.0,0,1,Goal,Field Goal,James Maddison
+4741982,away,61.0,0,2,Yellow Card,,Rodrigo Bentancur
+4741982,home,64.0,0,2,Yellow Card,,Enzo Le Fee
+4741982,home,66.0,0,2,Yellow Card,,Trai Hume
+4741982,away,70.0,0,2,Goal,Field Goal,James Maddison
+4741987,away,21.0,0,1,Goal,Field Goal,Marcus Tavernier
+4741987,home,28.0,0,1,Goal,Penalty,Rodrigo Muniz
+4741987,away,31.0,0,1,Yellow Card,,Tyler Adams
+4741987,home,38.0,0,1,Yellow Card,,Shea Charles
+4741987,home,41.0,0,1,Yellow Card,,Ryan Sessegnon
+4741987,away,50.0,0,2,Goal Disallowed,Var,Eli Kroupi
+4741987,away,52.0,0,2,Yellow Card,,Eli Kroupi
+4741987,away,62.0,0,2,Goal,Field Goal,Justin Kluivert
+4741987,away,66.0,0,2,Yellow Card,,Adrien Truffert
+4741987,away,80.0,0,2,Yellow Card,,Justin Kluivert
+4741987,away,90.0,6,2,Yellow Card,,Marco Rose
+4741987,away,90.0,6,2,Red Card,Second Yellow Card,Justin Kluivert
+4741987,away,90.0,6,2,Red Card,,Marco Rose
+4741989,home,13.0,0,1,Woodwork,,Dwight McNeil
+4741989,away,33.0,0,1,Yellow Card,,Brooke Norton-Cuffy
+4741989,away,38.0,0,1,Goal,Field Goal,Oliver McBurnie
+4741989,away,48.0,0,2,Goal,Field Goal,Sorba Thomas
+4741989,away,61.0,0,2,Yellow Card,,Nobel Mendy
+4741989,away,63.0,0,2,Yellow Card,,Sorba Thomas
+4741989,away,80.0,0,2,Goal,Field Goal,Regan Slater
+4741989,home,90.0,0,2,Goal,Field Goal,Jørgen Strand Larsen
+4741989,away,90.0,1,2,Yellow Card,,John Egan
+4741989,home,90.0,2,2,Yellow Card,,Anan Khalaili
+4741989,home,90.0,5,2,Goal,Field Goal,Adam Wharton
