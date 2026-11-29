@@ -41080,3 +41080,11 @@ game_id,side,minute,added_time,half,type,subtype,player
 4741989,away,90.0,1,2,Yellow Card,,John Egan
 4741989,home,90.0,2,2,Yellow Card,,Anan Khalaili
 4741989,home,90.0,5,2,Goal,Field Goal,Adam Wharton
+4755334,home,11.0,0,1,Goal,Field Goal,Igor Matanovic
+4755334,away,23.0,0,1,Yellow Card,,Neil El Aynaoui
+4755334,away,38.0,0,1,Yellow Card,,Ezechiel Banzuzi
+4755334,home,43.0,0,1,Goal,Penalty,Maximilian Eggestein
+4755334,away,53.0,0,2,Goal,Penalty,Christopher Nkunku
+4755334,away,61.0,0,2,Yellow Card,,Brajan Gruda
+4755334,away,64.0,0,2,Woodwork,,Rômulo
+4755334,away,90.0,3,2,Goal,Field Goal,Christoph Baumgartner
