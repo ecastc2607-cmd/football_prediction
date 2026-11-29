@@ -2175,3 +2175,37 @@ fetched_at,competition,game_id,utc_date,home_team,away_team,side,stat_id,group,n
 2026-11-29T08:30:30Z,SA,4732612,2026-11-29T11:30:00Z,Udinese,Fiorentina,away,171,2,Saques de Esquina,4.71,Últimos 14 partidos
 2026-11-29T08:30:30Z,SA,4732612,2026-11-29T11:30:00Z,Udinese,Fiorentina,away,174,2,Tarjetas,1.79,Últimos 14 partidos
 2026-11-29T08:30:30Z,SA,4732612,2026-11-29T11:30:00Z,Udinese,Fiorentina,away,175,2,Penales convertidos/penales ejecutados,0/0,Últimos 14 partidos
+2026-11-29T09:00:35Z,PL,4741988,2026-11-29T12:00:00Z,Everton,Liverpool,home,141,1,Partidos ganados,7 (50%),Últimos 14 partidos
+2026-11-29T09:00:35Z,PL,4741988,2026-11-29T12:00:00Z,Everton,Liverpool,home,142,1,Ambos equipos marcaron,5 (36%),Últimos 14 partidos
+2026-11-29T09:00:35Z,PL,4741988,2026-11-29T12:00:00Z,Everton,Liverpool,home,143,1,Más de 2.5 goles,6 (43%),Últimos 14 partidos
+2026-11-29T09:00:35Z,PL,4741988,2026-11-29T12:00:00Z,Everton,Liverpool,home,144,1,Marcó primero,6/14 (43%),Últimos 14 partidos
+2026-11-29T09:00:35Z,PL,4741988,2026-11-29T12:00:00Z,Everton,Liverpool,home,146,1,Recibió gol primero,7/14 (50%),Últimos 14 partidos
+2026-11-29T09:00:35Z,PL,4741988,2026-11-29T12:00:00Z,Everton,Liverpool,home,148,1,Empató o Ganó,11 (79%),Últimos 14 partidos
+2026-11-29T09:00:35Z,PL,4741988,2026-11-29T12:00:00Z,Everton,Liverpool,home,149,1,Vencedor al entretiempo,4 (29%),Últimos 14 partidos
+2026-11-29T09:00:35Z,PL,4741988,2026-11-29T12:00:00Z,Everton,Liverpool,home,150,1,Valla invicta,6 (43%),Últimos 14 partidos
+2026-11-29T09:00:35Z,PL,4741988,2026-11-29T12:00:00Z,Everton,Liverpool,home,153,2,Goles convertidos,1.43,Últimos 14 partidos
+2026-11-29T09:00:35Z,PL,4741988,2026-11-29T12:00:00Z,Everton,Liverpool,home,156,2,Goles recibidos,1.07,Últimos 14 partidos
+2026-11-29T09:00:35Z,PL,4741988,2026-11-29T12:00:00Z,Everton,Liverpool,home,159,2,Goles esperados,1.57,Últimos 14 partidos
+2026-11-29T09:00:35Z,PL,4741988,2026-11-29T12:00:00Z,Everton,Liverpool,home,162,2,Goles esperados recibidos,1.41,Últimos 14 partidos
+2026-11-29T09:00:35Z,PL,4741988,2026-11-29T12:00:00Z,Everton,Liverpool,home,165,2,Remates,14.43,Últimos 14 partidos
+2026-11-29T09:00:35Z,PL,4741988,2026-11-29T12:00:00Z,Everton,Liverpool,home,168,2,Remates al arco,5.21,Últimos 14 partidos
+2026-11-29T09:00:35Z,PL,4741988,2026-11-29T12:00:00Z,Everton,Liverpool,home,171,2,Saques de Esquina,4.57,Últimos 14 partidos
+2026-11-29T09:00:35Z,PL,4741988,2026-11-29T12:00:00Z,Everton,Liverpool,home,174,2,Tarjetas,1.86,Últimos 14 partidos
+2026-11-29T09:00:35Z,PL,4741988,2026-11-29T12:00:00Z,Everton,Liverpool,home,175,2,Penales convertidos/penales ejecutados,0/0,Últimos 14 partidos
+2026-11-29T09:00:35Z,PL,4741988,2026-11-29T12:00:00Z,Everton,Liverpool,away,141,1,Partidos ganados,10 (59%),Últimos 17 partidos
+2026-11-29T09:00:35Z,PL,4741988,2026-11-29T12:00:00Z,Everton,Liverpool,away,142,1,Ambos equipos marcaron,9 (53%),Últimos 17 partidos
+2026-11-29T09:00:35Z,PL,4741988,2026-11-29T12:00:00Z,Everton,Liverpool,away,143,1,Más de 2.5 goles,11 (65%),Últimos 17 partidos
+2026-11-29T09:00:35Z,PL,4741988,2026-11-29T12:00:00Z,Everton,Liverpool,away,144,1,Marcó primero,9/16 (56%),Últimos 17 partidos
+2026-11-29T09:00:35Z,PL,4741988,2026-11-29T12:00:00Z,Everton,Liverpool,away,146,1,Recibió gol primero,6/16 (38%),Últimos 17 partidos
+2026-11-29T09:00:35Z,PL,4741988,2026-11-29T12:00:00Z,Everton,Liverpool,away,148,1,Empató o Ganó,14 (82%),Últimos 17 partidos
+2026-11-29T09:00:35Z,PL,4741988,2026-11-29T12:00:00Z,Everton,Liverpool,away,149,1,Vencedor al entretiempo,7 (41%),Últimos 17 partidos
+2026-11-29T09:00:35Z,PL,4741988,2026-11-29T12:00:00Z,Everton,Liverpool,away,150,1,Valla invicta,6 (35%),Últimos 17 partidos
+2026-11-29T09:00:35Z,PL,4741988,2026-11-29T12:00:00Z,Everton,Liverpool,away,153,2,Goles convertidos,2.29,Últimos 17 partidos
+2026-11-29T09:00:35Z,PL,4741988,2026-11-29T12:00:00Z,Everton,Liverpool,away,156,2,Goles recibidos,1.29,Últimos 17 partidos
+2026-11-29T09:00:35Z,PL,4741988,2026-11-29T12:00:00Z,Everton,Liverpool,away,159,2,Goles esperados,1.82,Últimos 17 partidos
+2026-11-29T09:00:35Z,PL,4741988,2026-11-29T12:00:00Z,Everton,Liverpool,away,162,2,Goles esperados recibidos,1.36,Últimos 17 partidos
+2026-11-29T09:00:35Z,PL,4741988,2026-11-29T12:00:00Z,Everton,Liverpool,away,165,2,Remates,16.88,Últimos 17 partidos
+2026-11-29T09:00:35Z,PL,4741988,2026-11-29T12:00:00Z,Everton,Liverpool,away,168,2,Remates al arco,5.59,Últimos 17 partidos
+2026-11-29T09:00:35Z,PL,4741988,2026-11-29T12:00:00Z,Everton,Liverpool,away,171,2,Saques de Esquina,6.29,Últimos 17 partidos
+2026-11-29T09:00:35Z,PL,4741988,2026-11-29T12:00:00Z,Everton,Liverpool,away,174,2,Tarjetas,1.71,Últimos 17 partidos
+2026-11-29T09:00:35Z,PL,4741988,2026-11-29T12:00:00Z,Everton,Liverpool,away,175,2,Penales convertidos/penales ejecutados,2/2,Últimos 17 partidos
