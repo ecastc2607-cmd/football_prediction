@@ -41140,3 +41140,13 @@ game_id,side,minute,added_time,half,type,subtype,player
 4732615,home,74.0,0,2,Yellow Card,,Leonardo Balerdi
 4732615,home,90.0,1,2,Goal,Field Goal,Santiago Castro
 4732615,home,90.0,4,2,Yellow Card,,Niccolò Pisilli
+4750780,away,3.0,0,1,Goal,Penalty,Georges Mikautadze
+4750780,away,10.0,0,1,Yellow Card,,Santi Comesaña
+4750780,home,30.0,0,1,Goal,Field Goal,Ferran Jutglà
+4750780,away,34.0,0,1,Yellow Card,,Georges Mikautadze
+4750780,away,54.0,0,2,Goal,Field Goal,Georges Mikautadze
+4750780,away,71.0,0,2,Yellow Card,,Pape Gueye
+4750780,away,76.0,0,2,Yellow Card,,Santiago Mouriño
+4750780,away,84.0,0,2,Yellow Card,,Carlos Maciá
+4750780,away,90.0,1,2,Yellow Card,,Ayoze Pérez
+4750780,home,90.0,5,2,Yellow Card,,Marcos Alonso
