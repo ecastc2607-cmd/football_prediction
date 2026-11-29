@@ -2311,3 +2311,139 @@ fetched_at,competition,game_id,utc_date,home_team,away_team,side,stat_id,group,n
 2026-11-29T11:00:34Z,FL1,4735198,2026-11-29T14:00:00Z,Auxerre,Olympique de Marseille,away,171,2,Saques de Esquina,4,Últimos 15 partidos
 2026-11-29T11:00:34Z,FL1,4735198,2026-11-29T14:00:00Z,Auxerre,Olympique de Marseille,away,174,2,Tarjetas,1.8,Últimos 15 partidos
 2026-11-29T11:00:34Z,FL1,4735198,2026-11-29T14:00:00Z,Auxerre,Olympique de Marseille,away,175,2,Penales convertidos/penales ejecutados,3/5,Últimos 15 partidos
+2026-11-29T11:05:30Z,PL,4741982,2026-11-29T14:05:00Z,Sunderland,Tottenham,home,141,1,Partidos ganados,7 (37%),Últimos 19 partidos
+2026-11-29T11:05:30Z,PL,4741982,2026-11-29T14:05:00Z,Sunderland,Tottenham,home,142,1,Ambos equipos marcaron,9 (47%),Últimos 19 partidos
+2026-11-29T11:05:30Z,PL,4741982,2026-11-29T14:05:00Z,Sunderland,Tottenham,home,143,1,Más de 2.5 goles,6 (32%),Últimos 19 partidos
+2026-11-29T11:05:30Z,PL,4741982,2026-11-29T14:05:00Z,Sunderland,Tottenham,home,144,1,Marcó primero,8/18 (44%),Últimos 19 partidos
+2026-11-29T11:05:30Z,PL,4741982,2026-11-29T14:05:00Z,Sunderland,Tottenham,home,146,1,Recibió gol primero,8/18 (44%),Últimos 19 partidos
+2026-11-29T11:05:30Z,PL,4741982,2026-11-29T14:05:00Z,Sunderland,Tottenham,home,148,1,Empató o Ganó,12 (63%),Últimos 19 partidos
+2026-11-29T11:05:30Z,PL,4741982,2026-11-29T14:05:00Z,Sunderland,Tottenham,home,149,1,Vencedor al entretiempo,4 (21%),Últimos 19 partidos
+2026-11-29T11:05:30Z,PL,4741982,2026-11-29T14:05:00Z,Sunderland,Tottenham,home,150,1,Valla invicta,7 (37%),Últimos 19 partidos
+2026-11-29T11:05:30Z,PL,4741982,2026-11-29T14:05:00Z,Sunderland,Tottenham,home,153,2,Goles convertidos,1.11,Últimos 19 partidos
+2026-11-29T11:05:30Z,PL,4741982,2026-11-29T14:05:00Z,Sunderland,Tottenham,home,156,2,Goles recibidos,1.37,Últimos 19 partidos
+2026-11-29T11:05:30Z,PL,4741982,2026-11-29T14:05:00Z,Sunderland,Tottenham,home,159,2,Goles esperados,1.81,Últimos 19 partidos
+2026-11-29T11:05:30Z,PL,4741982,2026-11-29T14:05:00Z,Sunderland,Tottenham,home,162,2,Goles esperados recibidos,1.38,Últimos 19 partidos
+2026-11-29T11:05:30Z,PL,4741982,2026-11-29T14:05:00Z,Sunderland,Tottenham,home,165,2,Remates,14.42,Últimos 19 partidos
+2026-11-29T11:05:30Z,PL,4741982,2026-11-29T14:05:00Z,Sunderland,Tottenham,home,168,2,Remates al arco,4.79,Últimos 19 partidos
+2026-11-29T11:05:30Z,PL,4741982,2026-11-29T14:05:00Z,Sunderland,Tottenham,home,171,2,Saques de Esquina,4.84,Últimos 19 partidos
+2026-11-29T11:05:30Z,PL,4741982,2026-11-29T14:05:00Z,Sunderland,Tottenham,home,174,2,Tarjetas,1.89,Últimos 19 partidos
+2026-11-29T11:05:30Z,PL,4741982,2026-11-29T14:05:00Z,Sunderland,Tottenham,home,175,2,Penales convertidos/penales ejecutados,4/5,Últimos 19 partidos
+2026-11-29T11:05:30Z,PL,4741982,2026-11-29T14:05:00Z,Sunderland,Tottenham,away,141,1,Partidos ganados,5 (38%),Últimos 13 partidos
+2026-11-29T11:05:30Z,PL,4741982,2026-11-29T14:05:00Z,Sunderland,Tottenham,away,142,1,Ambos equipos marcaron,5 (38%),Últimos 13 partidos
+2026-11-29T11:05:30Z,PL,4741982,2026-11-29T14:05:00Z,Sunderland,Tottenham,away,143,1,Más de 2.5 goles,5 (38%),Últimos 13 partidos
+2026-11-29T11:05:30Z,PL,4741982,2026-11-29T14:05:00Z,Sunderland,Tottenham,away,144,1,Marcó primero,5/13 (38%),Últimos 13 partidos
+2026-11-29T11:05:30Z,PL,4741982,2026-11-29T14:05:00Z,Sunderland,Tottenham,away,146,1,Recibió gol primero,6/13 (46%),Últimos 13 partidos
+2026-11-29T11:05:30Z,PL,4741982,2026-11-29T14:05:00Z,Sunderland,Tottenham,away,148,1,Empató o Ganó,8 (62%),Últimos 13 partidos
+2026-11-29T11:05:30Z,PL,4741982,2026-11-29T14:05:00Z,Sunderland,Tottenham,away,149,1,Vencedor al entretiempo,4 (31%),Últimos 13 partidos
+2026-11-29T11:05:30Z,PL,4741982,2026-11-29T14:05:00Z,Sunderland,Tottenham,away,150,1,Valla invicta,5 (38%),Últimos 13 partidos
+2026-11-29T11:05:30Z,PL,4741982,2026-11-29T14:05:00Z,Sunderland,Tottenham,away,153,2,Goles convertidos,1.38,Últimos 13 partidos
+2026-11-29T11:05:30Z,PL,4741982,2026-11-29T14:05:00Z,Sunderland,Tottenham,away,156,2,Goles recibidos,1.15,Últimos 13 partidos
+2026-11-29T11:05:30Z,PL,4741982,2026-11-29T14:05:00Z,Sunderland,Tottenham,away,159,2,Goles esperados,1.34,Últimos 13 partidos
+2026-11-29T11:05:30Z,PL,4741982,2026-11-29T14:05:00Z,Sunderland,Tottenham,away,162,2,Goles esperados recibidos,1.07,Últimos 13 partidos
+2026-11-29T11:05:30Z,PL,4741982,2026-11-29T14:05:00Z,Sunderland,Tottenham,away,165,2,Remates,16.23,Últimos 13 partidos
+2026-11-29T11:05:30Z,PL,4741982,2026-11-29T14:05:00Z,Sunderland,Tottenham,away,168,2,Remates al arco,5.38,Últimos 13 partidos
+2026-11-29T11:05:30Z,PL,4741982,2026-11-29T14:05:00Z,Sunderland,Tottenham,away,171,2,Saques de Esquina,7.85,Últimos 13 partidos
+2026-11-29T11:05:30Z,PL,4741982,2026-11-29T14:05:00Z,Sunderland,Tottenham,away,174,2,Tarjetas,1.85,Últimos 13 partidos
+2026-11-29T11:05:30Z,PL,4741982,2026-11-29T14:05:00Z,Sunderland,Tottenham,away,175,2,Penales convertidos/penales ejecutados,0/0,Últimos 13 partidos
+2026-11-29T11:05:30Z,PL,4741987,2026-11-29T14:05:00Z,Fulham,Bournemouth,home,141,1,Partidos ganados,4 (29%),Últimos 14 partidos
+2026-11-29T11:05:30Z,PL,4741987,2026-11-29T14:05:00Z,Fulham,Bournemouth,home,142,1,Ambos equipos marcaron,8 (57%),Últimos 14 partidos
+2026-11-29T11:05:30Z,PL,4741987,2026-11-29T14:05:00Z,Fulham,Bournemouth,home,143,1,Más de 2.5 goles,5 (36%),Últimos 14 partidos
+2026-11-29T11:05:30Z,PL,4741987,2026-11-29T14:05:00Z,Fulham,Bournemouth,home,144,1,Marcó primero,8 (57%),Últimos 14 partidos
+2026-11-29T11:05:30Z,PL,4741987,2026-11-29T14:05:00Z,Fulham,Bournemouth,home,146,1,Recibió gol primero,5 (36%),Últimos 14 partidos
+2026-11-29T11:05:30Z,PL,4741987,2026-11-29T14:05:00Z,Fulham,Bournemouth,home,148,1,Empató o Ganó,9 (64%),Últimos 14 partidos
+2026-11-29T11:05:30Z,PL,4741987,2026-11-29T14:05:00Z,Fulham,Bournemouth,home,149,1,Vencedor al entretiempo,4 (29%),Últimos 14 partidos
+2026-11-29T11:05:30Z,PL,4741987,2026-11-29T14:05:00Z,Fulham,Bournemouth,home,150,1,Valla invicta,4 (29%),Últimos 14 partidos
+2026-11-29T11:05:30Z,PL,4741987,2026-11-29T14:05:00Z,Fulham,Bournemouth,home,153,2,Goles convertidos,1.21,Últimos 14 partidos
+2026-11-29T11:05:30Z,PL,4741987,2026-11-29T14:05:00Z,Fulham,Bournemouth,home,156,2,Goles recibidos,1.14,Últimos 14 partidos
+2026-11-29T11:05:30Z,PL,4741987,2026-11-29T14:05:00Z,Fulham,Bournemouth,home,159,2,Goles esperados,1.56,Últimos 14 partidos
+2026-11-29T11:05:30Z,PL,4741987,2026-11-29T14:05:00Z,Fulham,Bournemouth,home,162,2,Goles esperados recibidos,1.18,Últimos 14 partidos
+2026-11-29T11:05:30Z,PL,4741987,2026-11-29T14:05:00Z,Fulham,Bournemouth,home,165,2,Remates,13.93,Últimos 14 partidos
+2026-11-29T11:05:30Z,PL,4741987,2026-11-29T14:05:00Z,Fulham,Bournemouth,home,168,2,Remates al arco,4.79,Últimos 14 partidos
+2026-11-29T11:05:30Z,PL,4741987,2026-11-29T14:05:00Z,Fulham,Bournemouth,home,171,2,Saques de Esquina,6.43,Últimos 14 partidos
+2026-11-29T11:05:30Z,PL,4741987,2026-11-29T14:05:00Z,Fulham,Bournemouth,home,174,2,Tarjetas,1.86,Últimos 14 partidos
+2026-11-29T11:05:30Z,PL,4741987,2026-11-29T14:05:00Z,Fulham,Bournemouth,home,175,2,Penales convertidos/penales ejecutados,0/0,Últimos 14 partidos
+2026-11-29T11:05:30Z,PL,4741987,2026-11-29T14:05:00Z,Fulham,Bournemouth,away,141,1,Partidos ganados,11 (65%),Últimos 17 partidos
+2026-11-29T11:05:30Z,PL,4741987,2026-11-29T14:05:00Z,Fulham,Bournemouth,away,142,1,Ambos equipos marcaron,9 (53%),Últimos 17 partidos
+2026-11-29T11:05:30Z,PL,4741987,2026-11-29T14:05:00Z,Fulham,Bournemouth,away,143,1,Más de 2.5 goles,13 (76%),Últimos 17 partidos
+2026-11-29T11:05:30Z,PL,4741987,2026-11-29T14:05:00Z,Fulham,Bournemouth,away,144,1,Marcó primero,12 (71%),Últimos 17 partidos
+2026-11-29T11:05:30Z,PL,4741987,2026-11-29T14:05:00Z,Fulham,Bournemouth,away,146,1,Recibió gol primero,5 (29%),Últimos 17 partidos
+2026-11-29T11:05:30Z,PL,4741987,2026-11-29T14:05:00Z,Fulham,Bournemouth,away,148,1,Empató o Ganó,14 (82%),Últimos 17 partidos
+2026-11-29T11:05:30Z,PL,4741987,2026-11-29T14:05:00Z,Fulham,Bournemouth,away,149,1,Vencedor al entretiempo,12 (71%),Últimos 17 partidos
+2026-11-29T11:05:30Z,PL,4741987,2026-11-29T14:05:00Z,Fulham,Bournemouth,away,150,1,Valla invicta,7 (41%),Últimos 17 partidos
+2026-11-29T11:05:30Z,PL,4741987,2026-11-29T14:05:00Z,Fulham,Bournemouth,away,153,2,Goles convertidos,2.12,Últimos 17 partidos
+2026-11-29T11:05:30Z,PL,4741987,2026-11-29T14:05:00Z,Fulham,Bournemouth,away,156,2,Goles recibidos,1,Últimos 17 partidos
+2026-11-29T11:05:30Z,PL,4741987,2026-11-29T14:05:00Z,Fulham,Bournemouth,away,159,2,Goles esperados,1.78,Últimos 17 partidos
+2026-11-29T11:05:30Z,PL,4741987,2026-11-29T14:05:00Z,Fulham,Bournemouth,away,162,2,Goles esperados recibidos,1.21,Últimos 17 partidos
+2026-11-29T11:05:30Z,PL,4741987,2026-11-29T14:05:00Z,Fulham,Bournemouth,away,165,2,Remates,15.94,Últimos 17 partidos
+2026-11-29T11:05:30Z,PL,4741987,2026-11-29T14:05:00Z,Fulham,Bournemouth,away,168,2,Remates al arco,5.76,Últimos 17 partidos
+2026-11-29T11:05:30Z,PL,4741987,2026-11-29T14:05:00Z,Fulham,Bournemouth,away,171,2,Saques de Esquina,5.59,Últimos 17 partidos
+2026-11-29T11:05:30Z,PL,4741987,2026-11-29T14:05:00Z,Fulham,Bournemouth,away,174,2,Tarjetas,2.47,Últimos 17 partidos
+2026-11-29T11:05:30Z,PL,4741987,2026-11-29T14:05:00Z,Fulham,Bournemouth,away,175,2,Penales convertidos/penales ejecutados,3/4,Últimos 17 partidos
+2026-11-29T11:05:30Z,PL,4741989,2026-11-29T14:05:00Z,Crystal Palace,Hull City,home,141,1,Partidos ganados,6 (35%),Últimos 17 partidos
+2026-11-29T11:05:30Z,PL,4741989,2026-11-29T14:05:00Z,Crystal Palace,Hull City,home,142,1,Ambos equipos marcaron,10 (59%),Últimos 17 partidos
+2026-11-29T11:05:30Z,PL,4741989,2026-11-29T14:05:00Z,Crystal Palace,Hull City,home,143,1,Más de 2.5 goles,11 (65%),Últimos 17 partidos
+2026-11-29T11:05:30Z,PL,4741989,2026-11-29T14:05:00Z,Crystal Palace,Hull City,home,144,1,Marcó primero,4 (24%),Últimos 17 partidos
+2026-11-29T11:05:30Z,PL,4741989,2026-11-29T14:05:00Z,Crystal Palace,Hull City,home,146,1,Recibió gol primero,12 (71%),Últimos 17 partidos
+2026-11-29T11:05:30Z,PL,4741989,2026-11-29T14:05:00Z,Crystal Palace,Hull City,home,148,1,Empató o Ganó,9 (53%),Últimos 17 partidos
+2026-11-29T11:05:30Z,PL,4741989,2026-11-29T14:05:00Z,Crystal Palace,Hull City,home,149,1,Vencedor al entretiempo,4 (24%),Últimos 17 partidos
+2026-11-29T11:05:30Z,PL,4741989,2026-11-29T14:05:00Z,Crystal Palace,Hull City,home,150,1,Valla invicta,4 (24%),Últimos 17 partidos
+2026-11-29T11:05:30Z,PL,4741989,2026-11-29T14:05:00Z,Crystal Palace,Hull City,home,153,2,Goles convertidos,1.59,Últimos 17 partidos
+2026-11-29T11:05:30Z,PL,4741989,2026-11-29T14:05:00Z,Crystal Palace,Hull City,home,156,2,Goles recibidos,1.71,Últimos 17 partidos
+2026-11-29T11:05:30Z,PL,4741989,2026-11-29T14:05:00Z,Crystal Palace,Hull City,home,159,2,Goles esperados,1.41,Últimos 17 partidos
+2026-11-29T11:05:30Z,PL,4741989,2026-11-29T14:05:00Z,Crystal Palace,Hull City,home,162,2,Goles esperados recibidos,1.77,Últimos 17 partidos
+2026-11-29T11:05:30Z,PL,4741989,2026-11-29T14:05:00Z,Crystal Palace,Hull City,home,165,2,Remates,11.47,Últimos 17 partidos
+2026-11-29T11:05:30Z,PL,4741989,2026-11-29T14:05:00Z,Crystal Palace,Hull City,home,168,2,Remates al arco,4.24,Últimos 17 partidos
+2026-11-29T11:05:30Z,PL,4741989,2026-11-29T14:05:00Z,Crystal Palace,Hull City,home,171,2,Saques de Esquina,3.12,Últimos 17 partidos
+2026-11-29T11:05:30Z,PL,4741989,2026-11-29T14:05:00Z,Crystal Palace,Hull City,home,174,2,Tarjetas,1.88,Últimos 17 partidos
+2026-11-29T11:05:30Z,PL,4741989,2026-11-29T14:05:00Z,Crystal Palace,Hull City,home,175,2,Penales convertidos/penales ejecutados,3/4,Últimos 17 partidos
+2026-11-29T11:05:30Z,PL,4741989,2026-11-29T14:05:00Z,Crystal Palace,Hull City,away,141,1,Partidos ganados,3 (21%),Últimos 14 partidos
+2026-11-29T11:05:30Z,PL,4741989,2026-11-29T14:05:00Z,Crystal Palace,Hull City,away,142,1,Ambos equipos marcaron,6 (43%),Últimos 14 partidos
+2026-11-29T11:05:30Z,PL,4741989,2026-11-29T14:05:00Z,Crystal Palace,Hull City,away,143,1,Más de 2.5 goles,4 (29%),Últimos 14 partidos
+2026-11-29T11:05:30Z,PL,4741989,2026-11-29T14:05:00Z,Crystal Palace,Hull City,away,144,1,Marcó primero,5 (36%),Últimos 14 partidos
+2026-11-29T11:05:30Z,PL,4741989,2026-11-29T14:05:00Z,Crystal Palace,Hull City,away,146,1,Recibió gol primero,7 (50%),Últimos 14 partidos
+2026-11-29T11:05:30Z,PL,4741989,2026-11-29T14:05:00Z,Crystal Palace,Hull City,away,148,1,Empató o Ganó,10 (71%),Últimos 14 partidos
+2026-11-29T11:05:30Z,PL,4741989,2026-11-29T14:05:00Z,Crystal Palace,Hull City,away,149,1,Vencedor al entretiempo,3 (21%),Últimos 14 partidos
+2026-11-29T11:05:30Z,PL,4741989,2026-11-29T14:05:00Z,Crystal Palace,Hull City,away,150,1,Valla invicta,5 (36%),Últimos 14 partidos
+2026-11-29T11:05:30Z,PL,4741989,2026-11-29T14:05:00Z,Crystal Palace,Hull City,away,153,2,Goles convertidos,1,Últimos 14 partidos
+2026-11-29T11:05:30Z,PL,4741989,2026-11-29T14:05:00Z,Crystal Palace,Hull City,away,156,2,Goles recibidos,0.93,Últimos 14 partidos
+2026-11-29T11:05:30Z,PL,4741989,2026-11-29T14:05:00Z,Crystal Palace,Hull City,away,159,2,Goles esperados,1.01,Últimos 14 partidos
+2026-11-29T11:05:30Z,PL,4741989,2026-11-29T14:05:00Z,Crystal Palace,Hull City,away,162,2,Goles esperados recibidos,1.43,Últimos 14 partidos
+2026-11-29T11:05:30Z,PL,4741989,2026-11-29T14:05:00Z,Crystal Palace,Hull City,away,165,2,Remates,10.36,Últimos 14 partidos
+2026-11-29T11:05:30Z,PL,4741989,2026-11-29T14:05:00Z,Crystal Palace,Hull City,away,168,2,Remates al arco,3.21,Últimos 14 partidos
+2026-11-29T11:05:30Z,PL,4741989,2026-11-29T14:05:00Z,Crystal Palace,Hull City,away,171,2,Saques de Esquina,4.93,Últimos 14 partidos
+2026-11-29T11:05:30Z,PL,4741989,2026-11-29T14:05:00Z,Crystal Palace,Hull City,away,174,2,Tarjetas,2.57,Últimos 14 partidos
+2026-11-29T11:05:30Z,PL,4741989,2026-11-29T14:05:00Z,Crystal Palace,Hull City,away,175,2,Penales convertidos/penales ejecutados,1/1,Últimos 14 partidos
+2026-11-29T11:05:30Z,PL,4741990,2026-11-29T14:05:00Z,Brighton,Newcastle United,home,141,1,Partidos ganados,10 (59%),Últimos 17 partidos
+2026-11-29T11:05:30Z,PL,4741990,2026-11-29T14:05:00Z,Brighton,Newcastle United,home,142,1,Ambos equipos marcaron,4 (24%),Últimos 17 partidos
+2026-11-29T11:05:30Z,PL,4741990,2026-11-29T14:05:00Z,Brighton,Newcastle United,home,143,1,Más de 2.5 goles,8 (47%),Últimos 17 partidos
+2026-11-29T11:05:30Z,PL,4741990,2026-11-29T14:05:00Z,Brighton,Newcastle United,home,144,1,Marcó primero,10 (59%),Últimos 17 partidos
+2026-11-29T11:05:30Z,PL,4741990,2026-11-29T14:05:00Z,Brighton,Newcastle United,home,146,1,Recibió gol primero,5 (29%),Últimos 17 partidos
+2026-11-29T11:05:30Z,PL,4741990,2026-11-29T14:05:00Z,Brighton,Newcastle United,home,148,1,Empató o Ganó,14 (82%),Últimos 17 partidos
+2026-11-29T11:05:30Z,PL,4741990,2026-11-29T14:05:00Z,Brighton,Newcastle United,home,149,1,Vencedor al entretiempo,7 (41%),Últimos 17 partidos
+2026-11-29T11:05:30Z,PL,4741990,2026-11-29T14:05:00Z,Brighton,Newcastle United,home,150,1,Valla invicta,11 (65%),Últimos 17 partidos
+2026-11-29T11:05:30Z,PL,4741990,2026-11-29T14:05:00Z,Brighton,Newcastle United,home,153,2,Goles convertidos,2.18,Últimos 17 partidos
+2026-11-29T11:05:30Z,PL,4741990,2026-11-29T14:05:00Z,Brighton,Newcastle United,home,156,2,Goles recibidos,0.76,Últimos 17 partidos
+2026-11-29T11:05:30Z,PL,4741990,2026-11-29T14:05:00Z,Brighton,Newcastle United,home,159,2,Goles esperados,1.99,Últimos 17 partidos
+2026-11-29T11:05:30Z,PL,4741990,2026-11-29T14:05:00Z,Brighton,Newcastle United,home,162,2,Goles esperados recibidos,1.05,Últimos 17 partidos
+2026-11-29T11:05:30Z,PL,4741990,2026-11-29T14:05:00Z,Brighton,Newcastle United,home,165,2,Remates,18.41,Últimos 17 partidos
+2026-11-29T11:05:30Z,PL,4741990,2026-11-29T14:05:00Z,Brighton,Newcastle United,home,168,2,Remates al arco,5.65,Últimos 17 partidos
+2026-11-29T11:05:30Z,PL,4741990,2026-11-29T14:05:00Z,Brighton,Newcastle United,home,171,2,Saques de Esquina,5.76,Últimos 17 partidos
+2026-11-29T11:05:30Z,PL,4741990,2026-11-29T14:05:00Z,Brighton,Newcastle United,home,174,2,Tarjetas,2.47,Últimos 17 partidos
+2026-11-29T11:05:30Z,PL,4741990,2026-11-29T14:05:00Z,Brighton,Newcastle United,home,175,2,Penales convertidos/penales ejecutados,2/2,Últimos 17 partidos
+2026-11-29T11:05:30Z,PL,4741990,2026-11-29T14:05:00Z,Brighton,Newcastle United,away,141,1,Partidos ganados,5 (36%),Últimos 14 partidos
+2026-11-29T11:05:30Z,PL,4741990,2026-11-29T14:05:00Z,Brighton,Newcastle United,away,142,1,Ambos equipos marcaron,9 (64%),Últimos 14 partidos
+2026-11-29T11:05:30Z,PL,4741990,2026-11-29T14:05:00Z,Brighton,Newcastle United,away,143,1,Más de 2.5 goles,8 (57%),Últimos 14 partidos
+2026-11-29T11:05:30Z,PL,4741990,2026-11-29T14:05:00Z,Brighton,Newcastle United,away,144,1,Marcó primero,6 (43%),Últimos 14 partidos
+2026-11-29T11:05:30Z,PL,4741990,2026-11-29T14:05:00Z,Brighton,Newcastle United,away,146,1,Recibió gol primero,8 (57%),Últimos 14 partidos
+2026-11-29T11:05:30Z,PL,4741990,2026-11-29T14:05:00Z,Brighton,Newcastle United,away,148,1,Empató o Ganó,9 (64%),Últimos 14 partidos
+2026-11-29T11:05:30Z,PL,4741990,2026-11-29T14:05:00Z,Brighton,Newcastle United,away,149,1,Vencedor al entretiempo,2 (14%),Últimos 14 partidos
+2026-11-29T11:05:30Z,PL,4741990,2026-11-29T14:05:00Z,Brighton,Newcastle United,away,150,1,Valla invicta,3 (21%),Últimos 14 partidos
+2026-11-29T11:05:30Z,PL,4741990,2026-11-29T14:05:00Z,Brighton,Newcastle United,away,153,2,Goles convertidos,1.43,Últimos 14 partidos
+2026-11-29T11:05:30Z,PL,4741990,2026-11-29T14:05:00Z,Brighton,Newcastle United,away,156,2,Goles recibidos,1.64,Últimos 14 partidos
+2026-11-29T11:05:30Z,PL,4741990,2026-11-29T14:05:00Z,Brighton,Newcastle United,away,159,2,Goles esperados,1.42,Últimos 14 partidos
+2026-11-29T11:05:30Z,PL,4741990,2026-11-29T14:05:00Z,Brighton,Newcastle United,away,162,2,Goles esperados recibidos,1.41,Últimos 14 partidos
+2026-11-29T11:05:30Z,PL,4741990,2026-11-29T14:05:00Z,Brighton,Newcastle United,away,165,2,Remates,14.43,Últimos 14 partidos
+2026-11-29T11:05:30Z,PL,4741990,2026-11-29T14:05:00Z,Brighton,Newcastle United,away,168,2,Remates al arco,4.29,Últimos 14 partidos
+2026-11-29T11:05:30Z,PL,4741990,2026-11-29T14:05:00Z,Brighton,Newcastle United,away,171,2,Saques de Esquina,5.71,Últimos 14 partidos
+2026-11-29T11:05:30Z,PL,4741990,2026-11-29T14:05:00Z,Brighton,Newcastle United,away,174,2,Tarjetas,2.64,Últimos 14 partidos
+2026-11-29T11:05:30Z,PL,4741990,2026-11-29T14:05:00Z,Brighton,Newcastle United,away,175,2,Penales convertidos/penales ejecutados,0/1,Últimos 14 partidos
