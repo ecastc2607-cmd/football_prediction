@@ -2685,3 +2685,37 @@ fetched_at,competition,game_id,utc_date,home_team,away_team,side,stat_id,group,n
 2026-11-29T14:30:36Z,PD,4750780,2026-11-29T17:30:00Z,Celta Vigo,Villarreal,away,171,2,Saques de Esquina,5.67,Últimos 19 partidos
 2026-11-29T14:30:36Z,PD,4750780,2026-11-29T17:30:00Z,Celta Vigo,Villarreal,away,174,2,Tarjetas,2.5,Últimos 19 partidos
 2026-11-29T14:30:36Z,PD,4750780,2026-11-29T17:30:00Z,Celta Vigo,Villarreal,away,175,2,Penales convertidos/penales ejecutados,3/3,Últimos 19 partidos
+2026-11-29T15:30:33Z,BL1,4755335,2026-11-29T18:30:00Z,Borussia Dortmund,Bayer Leverkusen,home,141,1,Partidos ganados,12 (71%),Últimos 17 partidos
+2026-11-29T15:30:33Z,BL1,4755335,2026-11-29T18:30:00Z,Borussia Dortmund,Bayer Leverkusen,home,142,1,Ambos equipos marcaron,10 (59%),Últimos 17 partidos
+2026-11-29T15:30:33Z,BL1,4755335,2026-11-29T18:30:00Z,Borussia Dortmund,Bayer Leverkusen,home,143,1,Más de 2.5 goles,11 (65%),Últimos 17 partidos
+2026-11-29T15:30:33Z,BL1,4755335,2026-11-29T18:30:00Z,Borussia Dortmund,Bayer Leverkusen,home,144,1,Marcó primero,12 (71%),Últimos 17 partidos
+2026-11-29T15:30:33Z,BL1,4755335,2026-11-29T18:30:00Z,Borussia Dortmund,Bayer Leverkusen,home,146,1,Recibió gol primero,4 (24%),Últimos 17 partidos
+2026-11-29T15:30:33Z,BL1,4755335,2026-11-29T18:30:00Z,Borussia Dortmund,Bayer Leverkusen,home,148,1,Empató o Ganó,16 (94%),Últimos 17 partidos
+2026-11-29T15:30:33Z,BL1,4755335,2026-11-29T18:30:00Z,Borussia Dortmund,Bayer Leverkusen,home,149,1,Vencedor al entretiempo,5 (29%),Últimos 17 partidos
+2026-11-29T15:30:33Z,BL1,4755335,2026-11-29T18:30:00Z,Borussia Dortmund,Bayer Leverkusen,home,150,1,Valla invicta,7 (41%),Últimos 17 partidos
+2026-11-29T15:30:33Z,BL1,4755335,2026-11-29T18:30:00Z,Borussia Dortmund,Bayer Leverkusen,home,153,2,Goles convertidos,2,Últimos 17 partidos
+2026-11-29T15:30:33Z,BL1,4755335,2026-11-29T18:30:00Z,Borussia Dortmund,Bayer Leverkusen,home,156,2,Goles recibidos,0.94,Últimos 17 partidos
+2026-11-29T15:30:33Z,BL1,4755335,2026-11-29T18:30:00Z,Borussia Dortmund,Bayer Leverkusen,home,159,2,Goles esperados,1.74,Últimos 17 partidos
+2026-11-29T15:30:33Z,BL1,4755335,2026-11-29T18:30:00Z,Borussia Dortmund,Bayer Leverkusen,home,162,2,Goles esperados recibidos,1.26,Últimos 17 partidos
+2026-11-29T15:30:33Z,BL1,4755335,2026-11-29T18:30:00Z,Borussia Dortmund,Bayer Leverkusen,home,165,2,Remates,15.82,Últimos 17 partidos
+2026-11-29T15:30:33Z,BL1,4755335,2026-11-29T18:30:00Z,Borussia Dortmund,Bayer Leverkusen,home,168,2,Remates al arco,5.59,Últimos 17 partidos
+2026-11-29T15:30:33Z,BL1,4755335,2026-11-29T18:30:00Z,Borussia Dortmund,Bayer Leverkusen,home,171,2,Saques de Esquina,6.06,Últimos 17 partidos
+2026-11-29T15:30:33Z,BL1,4755335,2026-11-29T18:30:00Z,Borussia Dortmund,Bayer Leverkusen,home,174,2,Tarjetas,1.71,Últimos 17 partidos
+2026-11-29T15:30:33Z,BL1,4755335,2026-11-29T18:30:00Z,Borussia Dortmund,Bayer Leverkusen,home,175,2,Penales convertidos/penales ejecutados,0/0,Últimos 17 partidos
+2026-11-29T15:30:33Z,BL1,4755335,2026-11-29T18:30:00Z,Borussia Dortmund,Bayer Leverkusen,away,141,1,Partidos ganados,11 (69%),Últimos 16 partidos
+2026-11-29T15:30:33Z,BL1,4755335,2026-11-29T18:30:00Z,Borussia Dortmund,Bayer Leverkusen,away,142,1,Ambos equipos marcaron,6 (38%),Últimos 16 partidos
+2026-11-29T15:30:33Z,BL1,4755335,2026-11-29T18:30:00Z,Borussia Dortmund,Bayer Leverkusen,away,143,1,Más de 2.5 goles,11 (69%),Últimos 16 partidos
+2026-11-29T15:30:33Z,BL1,4755335,2026-11-29T18:30:00Z,Borussia Dortmund,Bayer Leverkusen,away,144,1,Marcó primero,11 (69%),Últimos 16 partidos
+2026-11-29T15:30:33Z,BL1,4755335,2026-11-29T18:30:00Z,Borussia Dortmund,Bayer Leverkusen,away,146,1,Recibió gol primero,5 (31%),Últimos 16 partidos
+2026-11-29T15:30:33Z,BL1,4755335,2026-11-29T18:30:00Z,Borussia Dortmund,Bayer Leverkusen,away,148,1,Empató o Ganó,12 (75%),Últimos 16 partidos
+2026-11-29T15:30:33Z,BL1,4755335,2026-11-29T18:30:00Z,Borussia Dortmund,Bayer Leverkusen,away,149,1,Vencedor al entretiempo,10 (62%),Últimos 16 partidos
+2026-11-29T15:30:33Z,BL1,4755335,2026-11-29T18:30:00Z,Borussia Dortmund,Bayer Leverkusen,away,150,1,Valla invicta,8 (50%),Últimos 16 partidos
+2026-11-29T15:30:33Z,BL1,4755335,2026-11-29T18:30:00Z,Borussia Dortmund,Bayer Leverkusen,away,153,2,Goles convertidos,2.56,Últimos 16 partidos
+2026-11-29T15:30:33Z,BL1,4755335,2026-11-29T18:30:00Z,Borussia Dortmund,Bayer Leverkusen,away,156,2,Goles recibidos,1.19,Últimos 16 partidos
+2026-11-29T15:30:33Z,BL1,4755335,2026-11-29T18:30:00Z,Borussia Dortmund,Bayer Leverkusen,away,159,2,Goles esperados,2.3,Últimos 16 partidos
+2026-11-29T15:30:33Z,BL1,4755335,2026-11-29T18:30:00Z,Borussia Dortmund,Bayer Leverkusen,away,162,2,Goles esperados recibidos,1.2,Últimos 16 partidos
+2026-11-29T15:30:33Z,BL1,4755335,2026-11-29T18:30:00Z,Borussia Dortmund,Bayer Leverkusen,away,165,2,Remates,19.06,Últimos 16 partidos
+2026-11-29T15:30:33Z,BL1,4755335,2026-11-29T18:30:00Z,Borussia Dortmund,Bayer Leverkusen,away,168,2,Remates al arco,7.12,Últimos 16 partidos
+2026-11-29T15:30:33Z,BL1,4755335,2026-11-29T18:30:00Z,Borussia Dortmund,Bayer Leverkusen,away,171,2,Saques de Esquina,7.19,Últimos 16 partidos
+2026-11-29T15:30:33Z,BL1,4755335,2026-11-29T18:30:00Z,Borussia Dortmund,Bayer Leverkusen,away,174,2,Tarjetas,1.94,Últimos 16 partidos
+2026-11-29T15:30:33Z,BL1,4755335,2026-11-29T18:30:00Z,Borussia Dortmund,Bayer Leverkusen,away,175,2,Penales convertidos/penales ejecutados,3/3,Últimos 16 partidos
