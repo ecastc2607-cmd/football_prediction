@@ -2549,3 +2549,71 @@ fetched_at,competition,game_id,utc_date,home_team,away_team,side,stat_id,group,n
 2026-11-29T13:15:24Z,FL1,4735191,2026-11-29T16:15:00Z,Toulouse,Rennes,away,171,2,Saques de Esquina,5.27,Últimos 15 partidos
 2026-11-29T13:15:24Z,FL1,4735191,2026-11-29T16:15:00Z,Toulouse,Rennes,away,174,2,Tarjetas,1.93,Últimos 15 partidos
 2026-11-29T13:15:24Z,FL1,4735191,2026-11-29T16:15:00Z,Toulouse,Rennes,away,175,2,Penales convertidos/penales ejecutados,6/6,Últimos 15 partidos
+2026-11-29T13:30:34Z,PL,4741992,2026-11-29T16:30:00Z,Arsenal,Manchester City,home,141,1,Partidos ganados,13 (72%),Últimos 18 partidos
+2026-11-29T13:30:34Z,PL,4741992,2026-11-29T16:30:00Z,Arsenal,Manchester City,home,142,1,Ambos equipos marcaron,9 (50%),Últimos 18 partidos
+2026-11-29T13:30:34Z,PL,4741992,2026-11-29T16:30:00Z,Arsenal,Manchester City,home,143,1,Más de 2.5 goles,10 (56%),Últimos 18 partidos
+2026-11-29T13:30:34Z,PL,4741992,2026-11-29T16:30:00Z,Arsenal,Manchester City,home,144,1,Marcó primero,14 (78%),Últimos 18 partidos
+2026-11-29T13:30:34Z,PL,4741992,2026-11-29T16:30:00Z,Arsenal,Manchester City,home,146,1,Recibió gol primero,4 (22%),Últimos 18 partidos
+2026-11-29T13:30:34Z,PL,4741992,2026-11-29T16:30:00Z,Arsenal,Manchester City,home,148,1,Empató o Ganó,17 (94%),Últimos 18 partidos
+2026-11-29T13:30:34Z,PL,4741992,2026-11-29T16:30:00Z,Arsenal,Manchester City,home,149,1,Vencedor al entretiempo,8 (44%),Últimos 18 partidos
+2026-11-29T13:30:34Z,PL,4741992,2026-11-29T16:30:00Z,Arsenal,Manchester City,home,150,1,Valla invicta,9 (50%),Últimos 18 partidos
+2026-11-29T13:30:34Z,PL,4741992,2026-11-29T16:30:00Z,Arsenal,Manchester City,home,153,2,Goles convertidos,1.94,Últimos 18 partidos
+2026-11-29T13:30:34Z,PL,4741992,2026-11-29T16:30:00Z,Arsenal,Manchester City,home,156,2,Goles recibidos,0.78,Últimos 18 partidos
+2026-11-29T13:30:34Z,PL,4741992,2026-11-29T16:30:00Z,Arsenal,Manchester City,home,159,2,Goles esperados,1.64,Últimos 18 partidos
+2026-11-29T13:30:34Z,PL,4741992,2026-11-29T16:30:00Z,Arsenal,Manchester City,home,162,2,Goles esperados recibidos,0.92,Últimos 18 partidos
+2026-11-29T13:30:34Z,PL,4741992,2026-11-29T16:30:00Z,Arsenal,Manchester City,home,165,2,Remates,15.06,Últimos 18 partidos
+2026-11-29T13:30:34Z,PL,4741992,2026-11-29T16:30:00Z,Arsenal,Manchester City,home,168,2,Remates al arco,5.28,Últimos 18 partidos
+2026-11-29T13:30:34Z,PL,4741992,2026-11-29T16:30:00Z,Arsenal,Manchester City,home,171,2,Saques de Esquina,5.11,Últimos 18 partidos
+2026-11-29T13:30:34Z,PL,4741992,2026-11-29T16:30:00Z,Arsenal,Manchester City,home,174,2,Tarjetas,1.39,Últimos 18 partidos
+2026-11-29T13:30:34Z,PL,4741992,2026-11-29T16:30:00Z,Arsenal,Manchester City,home,175,2,Penales convertidos/penales ejecutados,2/2,Últimos 18 partidos
+2026-11-29T13:30:34Z,PL,4741992,2026-11-29T16:30:00Z,Arsenal,Manchester City,away,141,1,Partidos ganados,10 (59%),Últimos 17 partidos
+2026-11-29T13:30:34Z,PL,4741992,2026-11-29T16:30:00Z,Arsenal,Manchester City,away,142,1,Ambos equipos marcaron,11 (65%),Últimos 17 partidos
+2026-11-29T13:30:34Z,PL,4741992,2026-11-29T16:30:00Z,Arsenal,Manchester City,away,143,1,Más de 2.5 goles,13 (76%),Últimos 17 partidos
+2026-11-29T13:30:34Z,PL,4741992,2026-11-29T16:30:00Z,Arsenal,Manchester City,away,144,1,Marcó primero,9 (53%),Últimos 17 partidos
+2026-11-29T13:30:34Z,PL,4741992,2026-11-29T16:30:00Z,Arsenal,Manchester City,away,146,1,Recibió gol primero,8 (47%),Últimos 17 partidos
+2026-11-29T13:30:34Z,PL,4741992,2026-11-29T16:30:00Z,Arsenal,Manchester City,away,148,1,Empató o Ganó,13 (76%),Últimos 17 partidos
+2026-11-29T13:30:34Z,PL,4741992,2026-11-29T16:30:00Z,Arsenal,Manchester City,away,149,1,Vencedor al entretiempo,7 (41%),Últimos 17 partidos
+2026-11-29T13:30:34Z,PL,4741992,2026-11-29T16:30:00Z,Arsenal,Manchester City,away,150,1,Valla invicta,4 (24%),Últimos 17 partidos
+2026-11-29T13:30:34Z,PL,4741992,2026-11-29T16:30:00Z,Arsenal,Manchester City,away,153,2,Goles convertidos,2.29,Últimos 17 partidos
+2026-11-29T13:30:34Z,PL,4741992,2026-11-29T16:30:00Z,Arsenal,Manchester City,away,156,2,Goles recibidos,1.41,Últimos 17 partidos
+2026-11-29T13:30:34Z,PL,4741992,2026-11-29T16:30:00Z,Arsenal,Manchester City,away,159,2,Goles esperados,1.8,Últimos 17 partidos
+2026-11-29T13:30:34Z,PL,4741992,2026-11-29T16:30:00Z,Arsenal,Manchester City,away,162,2,Goles esperados recibidos,1.16,Últimos 17 partidos
+2026-11-29T13:30:34Z,PL,4741992,2026-11-29T16:30:00Z,Arsenal,Manchester City,away,165,2,Remates,14.71,Últimos 17 partidos
+2026-11-29T13:30:34Z,PL,4741992,2026-11-29T16:30:00Z,Arsenal,Manchester City,away,168,2,Remates al arco,5.29,Últimos 17 partidos
+2026-11-29T13:30:34Z,PL,4741992,2026-11-29T16:30:00Z,Arsenal,Manchester City,away,171,2,Saques de Esquina,5.76,Últimos 17 partidos
+2026-11-29T13:30:34Z,PL,4741992,2026-11-29T16:30:00Z,Arsenal,Manchester City,away,174,2,Tarjetas,1.29,Últimos 17 partidos
+2026-11-29T13:30:34Z,PL,4741992,2026-11-29T16:30:00Z,Arsenal,Manchester City,away,175,2,Penales convertidos/penales ejecutados,0/0,Últimos 17 partidos
+2026-11-29T13:30:34Z,BL1,4755332,2026-11-29T16:30:00Z,Hoffenheim,FC Augsburg,home,141,1,Partidos ganados,7 (44%),Últimos 16 partidos
+2026-11-29T13:30:34Z,BL1,4755332,2026-11-29T16:30:00Z,Hoffenheim,FC Augsburg,home,142,1,Ambos equipos marcaron,10 (62%),Últimos 16 partidos
+2026-11-29T13:30:34Z,BL1,4755332,2026-11-29T16:30:00Z,Hoffenheim,FC Augsburg,home,143,1,Más de 2.5 goles,11 (69%),Últimos 16 partidos
+2026-11-29T13:30:34Z,BL1,4755332,2026-11-29T16:30:00Z,Hoffenheim,FC Augsburg,home,144,1,Marcó primero,10 (62%),Últimos 16 partidos
+2026-11-29T13:30:34Z,BL1,4755332,2026-11-29T16:30:00Z,Hoffenheim,FC Augsburg,home,146,1,Recibió gol primero,6 (38%),Últimos 16 partidos
+2026-11-29T13:30:34Z,BL1,4755332,2026-11-29T16:30:00Z,Hoffenheim,FC Augsburg,home,148,1,Empató o Ganó,9 (56%),Últimos 16 partidos
+2026-11-29T13:30:34Z,BL1,4755332,2026-11-29T16:30:00Z,Hoffenheim,FC Augsburg,home,149,1,Vencedor al entretiempo,8 (50%),Últimos 16 partidos
+2026-11-29T13:30:34Z,BL1,4755332,2026-11-29T16:30:00Z,Hoffenheim,FC Augsburg,home,150,1,Valla invicta,3 (19%),Últimos 16 partidos
+2026-11-29T13:30:34Z,BL1,4755332,2026-11-29T16:30:00Z,Hoffenheim,FC Augsburg,home,153,2,Goles convertidos,1.75,Últimos 16 partidos
+2026-11-29T13:30:34Z,BL1,4755332,2026-11-29T16:30:00Z,Hoffenheim,FC Augsburg,home,156,2,Goles recibidos,1.44,Últimos 16 partidos
+2026-11-29T13:30:34Z,BL1,4755332,2026-11-29T16:30:00Z,Hoffenheim,FC Augsburg,home,159,2,Goles esperados,1.81,Últimos 16 partidos
+2026-11-29T13:30:34Z,BL1,4755332,2026-11-29T16:30:00Z,Hoffenheim,FC Augsburg,home,162,2,Goles esperados recibidos,1.23,Últimos 16 partidos
+2026-11-29T13:30:34Z,BL1,4755332,2026-11-29T16:30:00Z,Hoffenheim,FC Augsburg,home,165,2,Remates,18,Últimos 16 partidos
+2026-11-29T13:30:34Z,BL1,4755332,2026-11-29T16:30:00Z,Hoffenheim,FC Augsburg,home,168,2,Remates al arco,5.56,Últimos 16 partidos
+2026-11-29T13:30:34Z,BL1,4755332,2026-11-29T16:30:00Z,Hoffenheim,FC Augsburg,home,171,2,Saques de Esquina,7.19,Últimos 16 partidos
+2026-11-29T13:30:34Z,BL1,4755332,2026-11-29T16:30:00Z,Hoffenheim,FC Augsburg,home,174,2,Tarjetas,2.19,Últimos 16 partidos
+2026-11-29T13:30:34Z,BL1,4755332,2026-11-29T16:30:00Z,Hoffenheim,FC Augsburg,home,175,2,Penales convertidos/penales ejecutados,1/3,Últimos 16 partidos
+2026-11-29T13:30:34Z,BL1,4755332,2026-11-29T16:30:00Z,Hoffenheim,FC Augsburg,away,141,1,Partidos ganados,5 (42%),Últimos 12 partidos
+2026-11-29T13:30:34Z,BL1,4755332,2026-11-29T16:30:00Z,Hoffenheim,FC Augsburg,away,142,1,Ambos equipos marcaron,10 (83%),Últimos 12 partidos
+2026-11-29T13:30:34Z,BL1,4755332,2026-11-29T16:30:00Z,Hoffenheim,FC Augsburg,away,143,1,Más de 2.5 goles,10 (83%),Últimos 12 partidos
+2026-11-29T13:30:34Z,BL1,4755332,2026-11-29T16:30:00Z,Hoffenheim,FC Augsburg,away,144,1,Marcó primero,9 (75%),Últimos 12 partidos
+2026-11-29T13:30:34Z,BL1,4755332,2026-11-29T16:30:00Z,Hoffenheim,FC Augsburg,away,146,1,Recibió gol primero,3 (25%),Últimos 12 partidos
+2026-11-29T13:30:34Z,BL1,4755332,2026-11-29T16:30:00Z,Hoffenheim,FC Augsburg,away,148,1,Empató o Ganó,8 (67%),Últimos 12 partidos
+2026-11-29T13:30:34Z,BL1,4755332,2026-11-29T16:30:00Z,Hoffenheim,FC Augsburg,away,149,1,Vencedor al entretiempo,6 (50%),Últimos 12 partidos
+2026-11-29T13:30:34Z,BL1,4755332,2026-11-29T16:30:00Z,Hoffenheim,FC Augsburg,away,150,1,Valla invicta,2 (17%),Últimos 12 partidos
+2026-11-29T13:30:34Z,BL1,4755332,2026-11-29T16:30:00Z,Hoffenheim,FC Augsburg,away,153,2,Goles convertidos,2.42,Últimos 12 partidos
+2026-11-29T13:30:34Z,BL1,4755332,2026-11-29T16:30:00Z,Hoffenheim,FC Augsburg,away,156,2,Goles recibidos,1.92,Últimos 12 partidos
+2026-11-29T13:30:34Z,BL1,4755332,2026-11-29T16:30:00Z,Hoffenheim,FC Augsburg,away,159,2,Goles esperados,1.88,Últimos 12 partidos
+2026-11-29T13:30:34Z,BL1,4755332,2026-11-29T16:30:00Z,Hoffenheim,FC Augsburg,away,162,2,Goles esperados recibidos,1.89,Últimos 12 partidos
+2026-11-29T13:30:34Z,BL1,4755332,2026-11-29T16:30:00Z,Hoffenheim,FC Augsburg,away,165,2,Remates,16.75,Últimos 12 partidos
+2026-11-29T13:30:34Z,BL1,4755332,2026-11-29T16:30:00Z,Hoffenheim,FC Augsburg,away,168,2,Remates al arco,6.83,Últimos 12 partidos
+2026-11-29T13:30:34Z,BL1,4755332,2026-11-29T16:30:00Z,Hoffenheim,FC Augsburg,away,171,2,Saques de Esquina,5.17,Últimos 12 partidos
+2026-11-29T13:30:34Z,BL1,4755332,2026-11-29T16:30:00Z,Hoffenheim,FC Augsburg,away,174,2,Tarjetas,1.58,Últimos 12 partidos
+2026-11-29T13:30:34Z,BL1,4755332,2026-11-29T16:30:00Z,Hoffenheim,FC Augsburg,away,175,2,Penales convertidos/penales ejecutados,2/2,Últimos 12 partidos
