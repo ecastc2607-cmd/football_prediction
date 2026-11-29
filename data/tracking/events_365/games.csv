@@ -4998,3 +4998,5 @@ game_id,competition,start_utc,home_team,away_team,home_goals,away_goals,ht_home_
 4741988,PL,2026-11-29T12:00:00Z,Everton,Liverpool,1,1,1.0,1.0,True,2026-11-29T13:55:26Z
 4750772,PD,2026-11-29T13:00:00Z,Valencia,Osasuna,1,1,0.0,0.0,True,2026-11-29T14:55:27Z
 4732614,SA,2026-11-29T14:00:00Z,Sassuolo,Napoli,0,0,0.0,0.0,True,2026-11-29T15:55:29Z
+4735198,FL1,2026-11-29T14:00:00Z,Auxerre,Olympique de Marseille,0,2,0.0,2.0,True,2026-11-29T16:00:34Z
+4741990,PL,2026-11-29T14:05:00Z,Brighton,Newcastle United,0,1,0.0,1.0,True,2026-11-29T16:00:34Z
