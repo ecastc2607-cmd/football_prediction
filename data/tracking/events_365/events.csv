@@ -41198,3 +41198,8 @@ game_id,side,minute,added_time,half,type,subtype,player
 4732616,home,77.0,0,2,Yellow Card,,Kialonda Gaspar
 4732616,away,78.0,0,2,Penalty Miss,,Franck Kessié
 4732616,away,88.0,0,2,Yellow Card,,Gianluca Gaetano
+4732620,away,8.0,0,1,Goal,Field Goal,Adrien Rabiot
+4732620,home,12.0,0,1,Yellow Card,,Daniel Maldini
+4732620,away,58.0,0,2,Yellow Card,,Diego Moreira
+4732620,away,75.0,0,2,Woodwork,,Diego Moreira
+4732620,home,90.0,1,2,Yellow Card,,Nicola Grandu
