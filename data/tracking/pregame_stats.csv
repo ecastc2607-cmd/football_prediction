@@ -2855,3 +2855,37 @@ fetched_at,competition,game_id,utc_date,home_team,away_team,side,stat_id,group,n
 2026-11-29T20:30:30Z,COL,4896637,2026-11-29T23:30:00Z,Independiente Medellin,Once Caldas,away,171,2,Saques de Esquina,5.56,Últimos 49 partidos
 2026-11-29T20:30:30Z,COL,4896637,2026-11-29T23:30:00Z,Independiente Medellin,Once Caldas,away,174,2,Tarjetas,2.63,Últimos 49 partidos
 2026-11-29T20:30:30Z,COL,4896637,2026-11-29T23:30:00Z,Independiente Medellin,Once Caldas,away,175,2,Penales convertidos/penales ejecutados,7/9,Últimos 49 partidos
+2026-11-30T14:30:29Z,SA,4732616,2026-11-30T17:30:00Z,Lecce,Atalanta,home,141,1,Partidos ganados,3 (23%),Últimos 13 partidos
+2026-11-30T14:30:29Z,SA,4732616,2026-11-30T17:30:00Z,Lecce,Atalanta,home,142,1,Ambos equipos marcaron,5 (38%),Últimos 13 partidos
+2026-11-30T14:30:29Z,SA,4732616,2026-11-30T17:30:00Z,Lecce,Atalanta,home,143,1,Más de 2.5 goles,8 (62%),Últimos 13 partidos
+2026-11-30T14:30:29Z,SA,4732616,2026-11-30T17:30:00Z,Lecce,Atalanta,home,144,1,Marcó primero,3 (23%),Últimos 13 partidos
+2026-11-30T14:30:29Z,SA,4732616,2026-11-30T17:30:00Z,Lecce,Atalanta,home,146,1,Recibió gol primero,10 (77%),Últimos 13 partidos
+2026-11-30T14:30:29Z,SA,4732616,2026-11-30T17:30:00Z,Lecce,Atalanta,home,148,1,Empató o Ganó,4 (31%),Últimos 13 partidos
+2026-11-30T14:30:29Z,SA,4732616,2026-11-30T17:30:00Z,Lecce,Atalanta,home,149,1,Vencedor al entretiempo,2 (15%),Últimos 13 partidos
+2026-11-30T14:30:29Z,SA,4732616,2026-11-30T17:30:00Z,Lecce,Atalanta,home,150,1,Valla invicta,2 (15%),Últimos 13 partidos
+2026-11-30T14:30:29Z,SA,4732616,2026-11-30T17:30:00Z,Lecce,Atalanta,home,153,2,Goles convertidos,0.92,Últimos 13 partidos
+2026-11-30T14:30:29Z,SA,4732616,2026-11-30T17:30:00Z,Lecce,Atalanta,home,156,2,Goles recibidos,2.08,Últimos 13 partidos
+2026-11-30T14:30:29Z,SA,4732616,2026-11-30T17:30:00Z,Lecce,Atalanta,home,159,2,Goles esperados,1.26,Últimos 13 partidos
+2026-11-30T14:30:29Z,SA,4732616,2026-11-30T17:30:00Z,Lecce,Atalanta,home,162,2,Goles esperados recibidos,1.69,Últimos 13 partidos
+2026-11-30T14:30:29Z,SA,4732616,2026-11-30T17:30:00Z,Lecce,Atalanta,home,165,2,Remates,12.31,Últimos 13 partidos
+2026-11-30T14:30:29Z,SA,4732616,2026-11-30T17:30:00Z,Lecce,Atalanta,home,168,2,Remates al arco,4.46,Últimos 13 partidos
+2026-11-30T14:30:29Z,SA,4732616,2026-11-30T17:30:00Z,Lecce,Atalanta,home,171,2,Saques de Esquina,4.69,Últimos 13 partidos
+2026-11-30T14:30:29Z,SA,4732616,2026-11-30T17:30:00Z,Lecce,Atalanta,home,174,2,Tarjetas,1.92,Últimos 13 partidos
+2026-11-30T14:30:29Z,SA,4732616,2026-11-30T17:30:00Z,Lecce,Atalanta,home,175,2,Penales convertidos/penales ejecutados,0/0,Últimos 13 partidos
+2026-11-30T14:30:29Z,SA,4732616,2026-11-30T17:30:00Z,Lecce,Atalanta,away,141,1,Partidos ganados,7 (41%),Últimos 17 partidos
+2026-11-30T14:30:29Z,SA,4732616,2026-11-30T17:30:00Z,Lecce,Atalanta,away,142,1,Ambos equipos marcaron,10 (59%),Últimos 17 partidos
+2026-11-30T14:30:29Z,SA,4732616,2026-11-30T17:30:00Z,Lecce,Atalanta,away,143,1,Más de 2.5 goles,10 (59%),Últimos 17 partidos
+2026-11-30T14:30:29Z,SA,4732616,2026-11-30T17:30:00Z,Lecce,Atalanta,away,144,1,Marcó primero,8 (47%),Últimos 17 partidos
+2026-11-30T14:30:29Z,SA,4732616,2026-11-30T17:30:00Z,Lecce,Atalanta,away,146,1,Recibió gol primero,8 (47%),Últimos 17 partidos
+2026-11-30T14:30:29Z,SA,4732616,2026-11-30T17:30:00Z,Lecce,Atalanta,away,148,1,Empató o Ganó,12 (71%),Últimos 17 partidos
+2026-11-30T14:30:29Z,SA,4732616,2026-11-30T17:30:00Z,Lecce,Atalanta,away,149,1,Vencedor al entretiempo,5 (29%),Últimos 17 partidos
+2026-11-30T14:30:29Z,SA,4732616,2026-11-30T17:30:00Z,Lecce,Atalanta,away,150,1,Valla invicta,4 (24%),Últimos 17 partidos
+2026-11-30T14:30:29Z,SA,4732616,2026-11-30T17:30:00Z,Lecce,Atalanta,away,153,2,Goles convertidos,1.59,Últimos 17 partidos
+2026-11-30T14:30:29Z,SA,4732616,2026-11-30T17:30:00Z,Lecce,Atalanta,away,156,2,Goles recibidos,1.59,Últimos 17 partidos
+2026-11-30T14:30:29Z,SA,4732616,2026-11-30T17:30:00Z,Lecce,Atalanta,away,159,2,Goles esperados,1.6,Últimos 17 partidos
+2026-11-30T14:30:29Z,SA,4732616,2026-11-30T17:30:00Z,Lecce,Atalanta,away,162,2,Goles esperados recibidos,1.6,Últimos 17 partidos
+2026-11-30T14:30:29Z,SA,4732616,2026-11-30T17:30:00Z,Lecce,Atalanta,away,165,2,Remates,14.76,Últimos 17 partidos
+2026-11-30T14:30:29Z,SA,4732616,2026-11-30T17:30:00Z,Lecce,Atalanta,away,168,2,Remates al arco,5.53,Últimos 17 partidos
+2026-11-30T14:30:29Z,SA,4732616,2026-11-30T17:30:00Z,Lecce,Atalanta,away,171,2,Saques de Esquina,4.94,Últimos 17 partidos
+2026-11-30T14:30:29Z,SA,4732616,2026-11-30T17:30:00Z,Lecce,Atalanta,away,174,2,Tarjetas,1.18,Últimos 17 partidos
+2026-11-30T14:30:29Z,SA,4732616,2026-11-30T17:30:00Z,Lecce,Atalanta,away,175,2,Penales convertidos/penales ejecutados,3/3,Últimos 17 partidos
