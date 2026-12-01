@@ -2991,3 +2991,37 @@ fetched_at,competition,game_id,utc_date,home_team,away_team,side,stat_id,group,n
 2026-12-01T17:00:45Z,PL,4741977,2026-12-01T20:00:00Z,Coventry,Ipswich,away,171,2,Saques de Esquina,3.29,Últimos 14 partidos
 2026-12-01T17:00:45Z,PL,4741977,2026-12-01T20:00:00Z,Coventry,Ipswich,away,174,2,Tarjetas,1.93,Últimos 14 partidos
 2026-12-01T17:00:45Z,PL,4741977,2026-12-01T20:00:00Z,Coventry,Ipswich,away,175,2,Penales convertidos/penales ejecutados,2/2,Últimos 14 partidos
+2026-12-01T20:20:33Z,COL,4896646,2026-12-01T23:20:00Z,Atlético Bucaramanga,Deportivo Cali,home,141,1,Partidos ganados,15 (33%),Últimos 46 partidos
+2026-12-01T20:20:33Z,COL,4896646,2026-12-01T23:20:00Z,Atlético Bucaramanga,Deportivo Cali,home,142,1,Ambos equipos marcaron,28 (61%),Últimos 46 partidos
+2026-12-01T20:20:33Z,COL,4896646,2026-12-01T23:20:00Z,Atlético Bucaramanga,Deportivo Cali,home,143,1,Más de 2.5 goles,24 (52%),Últimos 46 partidos
+2026-12-01T20:20:33Z,COL,4896646,2026-12-01T23:20:00Z,Atlético Bucaramanga,Deportivo Cali,home,144,1,Marcó primero,21 (46%),Últimos 46 partidos
+2026-12-01T20:20:33Z,COL,4896646,2026-12-01T23:20:00Z,Atlético Bucaramanga,Deportivo Cali,home,146,1,Recibió gol primero,20 (43%),Últimos 46 partidos
+2026-12-01T20:20:33Z,COL,4896646,2026-12-01T23:20:00Z,Atlético Bucaramanga,Deportivo Cali,home,148,1,Empató o Ganó,33 (72%),Últimos 46 partidos
+2026-12-01T20:20:33Z,COL,4896646,2026-12-01T23:20:00Z,Atlético Bucaramanga,Deportivo Cali,home,149,1,Vencedor al entretiempo,13 (28%),Últimos 46 partidos
+2026-12-01T20:20:33Z,COL,4896646,2026-12-01T23:20:00Z,Atlético Bucaramanga,Deportivo Cali,home,150,1,Valla invicta,13 (28%),Últimos 46 partidos
+2026-12-01T20:20:33Z,COL,4896646,2026-12-01T23:20:00Z,Atlético Bucaramanga,Deportivo Cali,home,153,2,Goles convertidos,1.52,Últimos 46 partidos
+2026-12-01T20:20:33Z,COL,4896646,2026-12-01T23:20:00Z,Atlético Bucaramanga,Deportivo Cali,home,156,2,Goles recibidos,1.15,Últimos 46 partidos
+2026-12-01T20:20:33Z,COL,4896646,2026-12-01T23:20:00Z,Atlético Bucaramanga,Deportivo Cali,home,159,2,Goles esperados,1.02,Últimos 46 partidos
+2026-12-01T20:20:33Z,COL,4896646,2026-12-01T23:20:00Z,Atlético Bucaramanga,Deportivo Cali,home,162,2,Goles esperados recibidos,0.96,Últimos 46 partidos
+2026-12-01T20:20:33Z,COL,4896646,2026-12-01T23:20:00Z,Atlético Bucaramanga,Deportivo Cali,home,165,2,Remates,12.24,Últimos 46 partidos
+2026-12-01T20:20:33Z,COL,4896646,2026-12-01T23:20:00Z,Atlético Bucaramanga,Deportivo Cali,home,168,2,Remates al arco,4.22,Últimos 46 partidos
+2026-12-01T20:20:33Z,COL,4896646,2026-12-01T23:20:00Z,Atlético Bucaramanga,Deportivo Cali,home,171,2,Saques de Esquina,3.78,Últimos 46 partidos
+2026-12-01T20:20:33Z,COL,4896646,2026-12-01T23:20:00Z,Atlético Bucaramanga,Deportivo Cali,home,174,2,Tarjetas,2.72,Últimos 46 partidos
+2026-12-01T20:20:33Z,COL,4896646,2026-12-01T23:20:00Z,Atlético Bucaramanga,Deportivo Cali,home,175,2,Penales convertidos/penales ejecutados,2/5,Últimos 46 partidos
+2026-12-01T20:20:33Z,COL,4896646,2026-12-01T23:20:00Z,Atlético Bucaramanga,Deportivo Cali,away,141,1,Partidos ganados,20 (43%),Últimos 46 partidos
+2026-12-01T20:20:33Z,COL,4896646,2026-12-01T23:20:00Z,Atlético Bucaramanga,Deportivo Cali,away,142,1,Ambos equipos marcaron,20 (43%),Últimos 46 partidos
+2026-12-01T20:20:33Z,COL,4896646,2026-12-01T23:20:00Z,Atlético Bucaramanga,Deportivo Cali,away,143,1,Más de 2.5 goles,16 (35%),Últimos 46 partidos
+2026-12-01T20:20:33Z,COL,4896646,2026-12-01T23:20:00Z,Atlético Bucaramanga,Deportivo Cali,away,144,1,Marcó primero,27 (59%),Últimos 46 partidos
+2026-12-01T20:20:33Z,COL,4896646,2026-12-01T23:20:00Z,Atlético Bucaramanga,Deportivo Cali,away,146,1,Recibió gol primero,13 (28%),Últimos 46 partidos
+2026-12-01T20:20:33Z,COL,4896646,2026-12-01T23:20:00Z,Atlético Bucaramanga,Deportivo Cali,away,148,1,Empató o Ganó,36 (78%),Últimos 46 partidos
+2026-12-01T20:20:33Z,COL,4896646,2026-12-01T23:20:00Z,Atlético Bucaramanga,Deportivo Cali,away,149,1,Vencedor al entretiempo,20 (43%),Últimos 46 partidos
+2026-12-01T20:20:33Z,COL,4896646,2026-12-01T23:20:00Z,Atlético Bucaramanga,Deportivo Cali,away,150,1,Valla invicta,20 (43%),Últimos 46 partidos
+2026-12-01T20:20:33Z,COL,4896646,2026-12-01T23:20:00Z,Atlético Bucaramanga,Deportivo Cali,away,153,2,Goles convertidos,1.3,Últimos 46 partidos
+2026-12-01T20:20:33Z,COL,4896646,2026-12-01T23:20:00Z,Atlético Bucaramanga,Deportivo Cali,away,156,2,Goles recibidos,0.78,Últimos 46 partidos
+2026-12-01T20:20:33Z,COL,4896646,2026-12-01T23:20:00Z,Atlético Bucaramanga,Deportivo Cali,away,159,2,Goles esperados,0.96,Últimos 46 partidos
+2026-12-01T20:20:33Z,COL,4896646,2026-12-01T23:20:00Z,Atlético Bucaramanga,Deportivo Cali,away,162,2,Goles esperados recibidos,0.86,Últimos 46 partidos
+2026-12-01T20:20:33Z,COL,4896646,2026-12-01T23:20:00Z,Atlético Bucaramanga,Deportivo Cali,away,165,2,Remates,12.04,Últimos 46 partidos
+2026-12-01T20:20:33Z,COL,4896646,2026-12-01T23:20:00Z,Atlético Bucaramanga,Deportivo Cali,away,168,2,Remates al arco,4.37,Últimos 46 partidos
+2026-12-01T20:20:33Z,COL,4896646,2026-12-01T23:20:00Z,Atlético Bucaramanga,Deportivo Cali,away,171,2,Saques de Esquina,4.3,Últimos 46 partidos
+2026-12-01T20:20:33Z,COL,4896646,2026-12-01T23:20:00Z,Atlético Bucaramanga,Deportivo Cali,away,174,2,Tarjetas,2.87,Últimos 46 partidos
+2026-12-01T20:20:33Z,COL,4896646,2026-12-01T23:20:00Z,Atlético Bucaramanga,Deportivo Cali,away,175,2,Penales convertidos/penales ejecutados,6/8,Últimos 46 partidos
