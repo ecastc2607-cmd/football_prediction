@@ -3025,3 +3025,37 @@ fetched_at,competition,game_id,utc_date,home_team,away_team,side,stat_id,group,n
 2026-12-01T20:20:33Z,COL,4896646,2026-12-01T23:20:00Z,Atlético Bucaramanga,Deportivo Cali,away,171,2,Saques de Esquina,4.3,Últimos 46 partidos
 2026-12-01T20:20:33Z,COL,4896646,2026-12-01T23:20:00Z,Atlético Bucaramanga,Deportivo Cali,away,174,2,Tarjetas,2.87,Últimos 46 partidos
 2026-12-01T20:20:33Z,COL,4896646,2026-12-01T23:20:00Z,Atlético Bucaramanga,Deportivo Cali,away,175,2,Penales convertidos/penales ejecutados,6/8,Últimos 46 partidos
+2026-12-01T22:30:31Z,COL,4896642,2026-12-02T01:30:00Z,America de Cali,Millonarios,home,141,1,Partidos ganados,29 (51%),Últimos 57 partidos
+2026-12-01T22:30:31Z,COL,4896642,2026-12-02T01:30:00Z,America de Cali,Millonarios,home,142,1,Ambos equipos marcaron,27 (47%),Últimos 57 partidos
+2026-12-01T22:30:31Z,COL,4896642,2026-12-02T01:30:00Z,America de Cali,Millonarios,home,143,1,Más de 2.5 goles,26 (46%),Últimos 57 partidos
+2026-12-01T22:30:31Z,COL,4896642,2026-12-02T01:30:00Z,America de Cali,Millonarios,home,144,1,Marcó primero,25 (44%),Últimos 57 partidos
+2026-12-01T22:30:31Z,COL,4896642,2026-12-02T01:30:00Z,America de Cali,Millonarios,home,146,1,Recibió gol primero,26 (46%),Últimos 57 partidos
+2026-12-01T22:30:31Z,COL,4896642,2026-12-02T01:30:00Z,America de Cali,Millonarios,home,148,1,Empató o Ganó,46 (81%),Últimos 57 partidos
+2026-12-01T22:30:31Z,COL,4896642,2026-12-02T01:30:00Z,America de Cali,Millonarios,home,149,1,Vencedor al entretiempo,19 (33%),Últimos 57 partidos
+2026-12-01T22:30:31Z,COL,4896642,2026-12-02T01:30:00Z,America de Cali,Millonarios,home,150,1,Valla invicta,23 (40%),Últimos 57 partidos
+2026-12-01T22:30:31Z,COL,4896642,2026-12-02T01:30:00Z,America de Cali,Millonarios,home,153,2,Goles convertidos,1.49,Últimos 57 partidos
+2026-12-01T22:30:31Z,COL,4896642,2026-12-02T01:30:00Z,America de Cali,Millonarios,home,156,2,Goles recibidos,0.86,Últimos 57 partidos
+2026-12-01T22:30:31Z,COL,4896642,2026-12-02T01:30:00Z,America de Cali,Millonarios,home,159,2,Goles esperados,1.14,Últimos 57 partidos
+2026-12-01T22:30:31Z,COL,4896642,2026-12-02T01:30:00Z,America de Cali,Millonarios,home,162,2,Goles esperados recibidos,0.87,Últimos 57 partidos
+2026-12-01T22:30:31Z,COL,4896642,2026-12-02T01:30:00Z,America de Cali,Millonarios,home,165,2,Remates,12.56,Últimos 57 partidos
+2026-12-01T22:30:31Z,COL,4896642,2026-12-02T01:30:00Z,America de Cali,Millonarios,home,168,2,Remates al arco,4.61,Últimos 57 partidos
+2026-12-01T22:30:31Z,COL,4896642,2026-12-02T01:30:00Z,America de Cali,Millonarios,home,171,2,Saques de Esquina,4,Últimos 57 partidos
+2026-12-01T22:30:31Z,COL,4896642,2026-12-02T01:30:00Z,America de Cali,Millonarios,home,174,2,Tarjetas,2.96,Últimos 57 partidos
+2026-12-01T22:30:31Z,COL,4896642,2026-12-02T01:30:00Z,America de Cali,Millonarios,home,175,2,Penales convertidos/penales ejecutados,14/15,Últimos 57 partidos
+2026-12-01T22:30:31Z,COL,4896642,2026-12-02T01:30:00Z,America de Cali,Millonarios,away,141,1,Partidos ganados,22 (40%),Últimos 55 partidos
+2026-12-01T22:30:31Z,COL,4896642,2026-12-02T01:30:00Z,America de Cali,Millonarios,away,142,1,Ambos equipos marcaron,32 (58%),Últimos 55 partidos
+2026-12-01T22:30:31Z,COL,4896642,2026-12-02T01:30:00Z,America de Cali,Millonarios,away,143,1,Más de 2.5 goles,25 (45%),Últimos 55 partidos
+2026-12-01T22:30:31Z,COL,4896642,2026-12-02T01:30:00Z,America de Cali,Millonarios,away,144,1,Marcó primero,30 (55%),Últimos 55 partidos
+2026-12-01T22:30:31Z,COL,4896642,2026-12-02T01:30:00Z,America de Cali,Millonarios,away,146,1,Recibió gol primero,18 (33%),Últimos 55 partidos
+2026-12-01T22:30:31Z,COL,4896642,2026-12-02T01:30:00Z,America de Cali,Millonarios,away,148,1,Empató o Ganó,42 (76%),Últimos 55 partidos
+2026-12-01T22:30:31Z,COL,4896642,2026-12-02T01:30:00Z,America de Cali,Millonarios,away,149,1,Vencedor al entretiempo,16 (29%),Últimos 55 partidos
+2026-12-01T22:30:31Z,COL,4896642,2026-12-02T01:30:00Z,America de Cali,Millonarios,away,150,1,Valla invicta,19 (35%),Últimos 55 partidos
+2026-12-01T22:30:31Z,COL,4896642,2026-12-02T01:30:00Z,America de Cali,Millonarios,away,153,2,Goles convertidos,1.6,Últimos 55 partidos
+2026-12-01T22:30:31Z,COL,4896642,2026-12-02T01:30:00Z,America de Cali,Millonarios,away,156,2,Goles recibidos,1,Últimos 55 partidos
+2026-12-01T22:30:31Z,COL,4896642,2026-12-02T01:30:00Z,America de Cali,Millonarios,away,159,2,Goles esperados,1.27,Últimos 55 partidos
+2026-12-01T22:30:31Z,COL,4896642,2026-12-02T01:30:00Z,America de Cali,Millonarios,away,162,2,Goles esperados recibidos,0.82,Últimos 55 partidos
+2026-12-01T22:30:31Z,COL,4896642,2026-12-02T01:30:00Z,America de Cali,Millonarios,away,165,2,Remates,15.37,Últimos 55 partidos
+2026-12-01T22:30:31Z,COL,4896642,2026-12-02T01:30:00Z,America de Cali,Millonarios,away,168,2,Remates al arco,5.56,Últimos 55 partidos
+2026-12-01T22:30:31Z,COL,4896642,2026-12-02T01:30:00Z,America de Cali,Millonarios,away,171,2,Saques de Esquina,5.76,Últimos 55 partidos
+2026-12-01T22:30:31Z,COL,4896642,2026-12-02T01:30:00Z,America de Cali,Millonarios,away,174,2,Tarjetas,3.11,Últimos 55 partidos
+2026-12-01T22:30:31Z,COL,4896642,2026-12-02T01:30:00Z,America de Cali,Millonarios,away,175,2,Penales convertidos/penales ejecutados,7/9,Últimos 55 partidos
