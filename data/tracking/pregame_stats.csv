@@ -3093,3 +3093,139 @@ fetched_at,competition,game_id,utc_date,home_team,away_team,side,stat_id,group,n
 2026-12-02T15:00:41Z,PD,4750685,2026-12-02T18:00:00Z,Real Sociedad,Real Madrid,away,171,2,Saques de Esquina,6.71,Últimos 17 partidos
 2026-12-02T15:00:41Z,PD,4750685,2026-12-02T18:00:00Z,Real Sociedad,Real Madrid,away,174,2,Tarjetas,2,Últimos 17 partidos
 2026-12-02T15:00:41Z,PD,4750685,2026-12-02T18:00:00Z,Real Sociedad,Real Madrid,away,175,2,Penales convertidos/penales ejecutados,3/5,Últimos 17 partidos
+2026-12-02T16:30:37Z,PL,4741974,2026-12-02T19:30:00Z,Manchester City,Leeds United,home,141,1,Partidos ganados,10 (56%),Últimos 18 partidos
+2026-12-02T16:30:37Z,PL,4741974,2026-12-02T19:30:00Z,Manchester City,Leeds United,home,142,1,Ambos equipos marcaron,12 (67%),Últimos 18 partidos
+2026-12-02T16:30:37Z,PL,4741974,2026-12-02T19:30:00Z,Manchester City,Leeds United,home,143,1,Más de 2.5 goles,14 (78%),Últimos 18 partidos
+2026-12-02T16:30:37Z,PL,4741974,2026-12-02T19:30:00Z,Manchester City,Leeds United,home,144,1,Marcó primero,10 (56%),Últimos 18 partidos
+2026-12-02T16:30:37Z,PL,4741974,2026-12-02T19:30:00Z,Manchester City,Leeds United,home,146,1,Recibió gol primero,8 (44%),Últimos 18 partidos
+2026-12-02T16:30:37Z,PL,4741974,2026-12-02T19:30:00Z,Manchester City,Leeds United,home,148,1,Empató o Ganó,14 (78%),Últimos 18 partidos
+2026-12-02T16:30:37Z,PL,4741974,2026-12-02T19:30:00Z,Manchester City,Leeds United,home,149,1,Vencedor al entretiempo,7 (39%),Últimos 18 partidos
+2026-12-02T16:30:37Z,PL,4741974,2026-12-02T19:30:00Z,Manchester City,Leeds United,home,150,1,Valla invicta,4 (22%),Últimos 18 partidos
+2026-12-02T16:30:37Z,PL,4741974,2026-12-02T19:30:00Z,Manchester City,Leeds United,home,153,2,Goles convertidos,2.28,Últimos 18 partidos
+2026-12-02T16:30:37Z,PL,4741974,2026-12-02T19:30:00Z,Manchester City,Leeds United,home,156,2,Goles recibidos,1.44,Últimos 18 partidos
+2026-12-02T16:30:37Z,PL,4741974,2026-12-02T19:30:00Z,Manchester City,Leeds United,home,159,2,Goles esperados,1.76,Últimos 18 partidos
+2026-12-02T16:30:37Z,PL,4741974,2026-12-02T19:30:00Z,Manchester City,Leeds United,home,162,2,Goles esperados recibidos,1.2,Últimos 18 partidos
+2026-12-02T16:30:37Z,PL,4741974,2026-12-02T19:30:00Z,Manchester City,Leeds United,home,165,2,Remates,14.72,Últimos 18 partidos
+2026-12-02T16:30:37Z,PL,4741974,2026-12-02T19:30:00Z,Manchester City,Leeds United,home,168,2,Remates al arco,5.28,Últimos 18 partidos
+2026-12-02T16:30:37Z,PL,4741974,2026-12-02T19:30:00Z,Manchester City,Leeds United,home,171,2,Saques de Esquina,5.61,Últimos 18 partidos
+2026-12-02T16:30:37Z,PL,4741974,2026-12-02T19:30:00Z,Manchester City,Leeds United,home,174,2,Tarjetas,1.44,Últimos 18 partidos
+2026-12-02T16:30:37Z,PL,4741974,2026-12-02T19:30:00Z,Manchester City,Leeds United,home,175,2,Penales convertidos/penales ejecutados,0/0,Últimos 18 partidos
+2026-12-02T16:30:37Z,PL,4741974,2026-12-02T19:30:00Z,Manchester City,Leeds United,away,141,1,Partidos ganados,6 (43%),Últimos 14 partidos
+2026-12-02T16:30:37Z,PL,4741974,2026-12-02T19:30:00Z,Manchester City,Leeds United,away,142,1,Ambos equipos marcaron,7 (50%),Últimos 14 partidos
+2026-12-02T16:30:37Z,PL,4741974,2026-12-02T19:30:00Z,Manchester City,Leeds United,away,143,1,Más de 2.5 goles,5 (36%),Últimos 14 partidos
+2026-12-02T16:30:37Z,PL,4741974,2026-12-02T19:30:00Z,Manchester City,Leeds United,away,144,1,Marcó primero,8 (57%),Últimos 14 partidos
+2026-12-02T16:30:37Z,PL,4741974,2026-12-02T19:30:00Z,Manchester City,Leeds United,away,146,1,Recibió gol primero,4 (29%),Últimos 14 partidos
+2026-12-02T16:30:37Z,PL,4741974,2026-12-02T19:30:00Z,Manchester City,Leeds United,away,148,1,Empató o Ganó,11 (79%),Últimos 14 partidos
+2026-12-02T16:30:37Z,PL,4741974,2026-12-02T19:30:00Z,Manchester City,Leeds United,away,149,1,Vencedor al entretiempo,4 (29%),Últimos 14 partidos
+2026-12-02T16:30:37Z,PL,4741974,2026-12-02T19:30:00Z,Manchester City,Leeds United,away,150,1,Valla invicta,6 (43%),Últimos 14 partidos
+2026-12-02T16:30:37Z,PL,4741974,2026-12-02T19:30:00Z,Manchester City,Leeds United,away,153,2,Goles convertidos,1.57,Últimos 14 partidos
+2026-12-02T16:30:37Z,PL,4741974,2026-12-02T19:30:00Z,Manchester City,Leeds United,away,156,2,Goles recibidos,1.07,Últimos 14 partidos
+2026-12-02T16:30:37Z,PL,4741974,2026-12-02T19:30:00Z,Manchester City,Leeds United,away,159,2,Goles esperados,1.66,Últimos 14 partidos
+2026-12-02T16:30:37Z,PL,4741974,2026-12-02T19:30:00Z,Manchester City,Leeds United,away,162,2,Goles esperados recibidos,1.1,Últimos 14 partidos
+2026-12-02T16:30:37Z,PL,4741974,2026-12-02T19:30:00Z,Manchester City,Leeds United,away,165,2,Remates,13.93,Últimos 14 partidos
+2026-12-02T16:30:37Z,PL,4741974,2026-12-02T19:30:00Z,Manchester City,Leeds United,away,168,2,Remates al arco,4.43,Últimos 14 partidos
+2026-12-02T16:30:37Z,PL,4741974,2026-12-02T19:30:00Z,Manchester City,Leeds United,away,171,2,Saques de Esquina,4.36,Últimos 14 partidos
+2026-12-02T16:30:37Z,PL,4741974,2026-12-02T19:30:00Z,Manchester City,Leeds United,away,174,2,Tarjetas,1.79,Últimos 14 partidos
+2026-12-02T16:30:37Z,PL,4741974,2026-12-02T19:30:00Z,Manchester City,Leeds United,away,175,2,Penales convertidos/penales ejecutados,1/1,Últimos 14 partidos
+2026-12-02T16:30:37Z,PL,4741975,2026-12-02T19:30:00Z,Liverpool,Sunderland,home,141,1,Partidos ganados,10 (56%),Últimos 18 partidos
+2026-12-02T16:30:37Z,PL,4741975,2026-12-02T19:30:00Z,Liverpool,Sunderland,home,142,1,Ambos equipos marcaron,10 (56%),Últimos 18 partidos
+2026-12-02T16:30:37Z,PL,4741975,2026-12-02T19:30:00Z,Liverpool,Sunderland,home,143,1,Más de 2.5 goles,11 (61%),Últimos 18 partidos
+2026-12-02T16:30:37Z,PL,4741975,2026-12-02T19:30:00Z,Liverpool,Sunderland,home,144,1,Marcó primero,10/17 (59%),Últimos 18 partidos
+2026-12-02T16:30:37Z,PL,4741975,2026-12-02T19:30:00Z,Liverpool,Sunderland,home,146,1,Recibió gol primero,6/17 (35%),Últimos 18 partidos
+2026-12-02T16:30:37Z,PL,4741975,2026-12-02T19:30:00Z,Liverpool,Sunderland,home,148,1,Empató o Ganó,15 (83%),Últimos 18 partidos
+2026-12-02T16:30:37Z,PL,4741975,2026-12-02T19:30:00Z,Liverpool,Sunderland,home,149,1,Vencedor al entretiempo,7 (39%),Últimos 18 partidos
+2026-12-02T16:30:37Z,PL,4741975,2026-12-02T19:30:00Z,Liverpool,Sunderland,home,150,1,Valla invicta,6 (33%),Últimos 18 partidos
+2026-12-02T16:30:37Z,PL,4741975,2026-12-02T19:30:00Z,Liverpool,Sunderland,home,153,2,Goles convertidos,2.22,Últimos 18 partidos
+2026-12-02T16:30:37Z,PL,4741975,2026-12-02T19:30:00Z,Liverpool,Sunderland,home,156,2,Goles recibidos,1.28,Últimos 18 partidos
+2026-12-02T16:30:37Z,PL,4741975,2026-12-02T19:30:00Z,Liverpool,Sunderland,home,159,2,Goles esperados,1.8,Últimos 18 partidos
+2026-12-02T16:30:37Z,PL,4741975,2026-12-02T19:30:00Z,Liverpool,Sunderland,home,162,2,Goles esperados recibidos,1.32,Últimos 18 partidos
+2026-12-02T16:30:37Z,PL,4741975,2026-12-02T19:30:00Z,Liverpool,Sunderland,home,165,2,Remates,17.11,Últimos 18 partidos
+2026-12-02T16:30:37Z,PL,4741975,2026-12-02T19:30:00Z,Liverpool,Sunderland,home,168,2,Remates al arco,5.44,Últimos 18 partidos
+2026-12-02T16:30:37Z,PL,4741975,2026-12-02T19:30:00Z,Liverpool,Sunderland,home,171,2,Saques de Esquina,6.44,Últimos 18 partidos
+2026-12-02T16:30:37Z,PL,4741975,2026-12-02T19:30:00Z,Liverpool,Sunderland,home,174,2,Tarjetas,1.67,Últimos 18 partidos
+2026-12-02T16:30:37Z,PL,4741975,2026-12-02T19:30:00Z,Liverpool,Sunderland,home,175,2,Penales convertidos/penales ejecutados,2/2,Últimos 18 partidos
+2026-12-02T16:30:37Z,PL,4741975,2026-12-02T19:30:00Z,Liverpool,Sunderland,away,141,1,Partidos ganados,7 (35%),Últimos 20 partidos
+2026-12-02T16:30:37Z,PL,4741975,2026-12-02T19:30:00Z,Liverpool,Sunderland,away,142,1,Ambos equipos marcaron,9 (45%),Últimos 20 partidos
+2026-12-02T16:30:37Z,PL,4741975,2026-12-02T19:30:00Z,Liverpool,Sunderland,away,143,1,Más de 2.5 goles,6 (30%),Últimos 20 partidos
+2026-12-02T16:30:37Z,PL,4741975,2026-12-02T19:30:00Z,Liverpool,Sunderland,away,144,1,Marcó primero,8/19 (42%),Últimos 20 partidos
+2026-12-02T16:30:37Z,PL,4741975,2026-12-02T19:30:00Z,Liverpool,Sunderland,away,146,1,Recibió gol primero,9/19 (47%),Últimos 20 partidos
+2026-12-02T16:30:37Z,PL,4741975,2026-12-02T19:30:00Z,Liverpool,Sunderland,away,148,1,Empató o Ganó,12 (60%),Últimos 20 partidos
+2026-12-02T16:30:37Z,PL,4741975,2026-12-02T19:30:00Z,Liverpool,Sunderland,away,149,1,Vencedor al entretiempo,4 (20%),Últimos 20 partidos
+2026-12-02T16:30:37Z,PL,4741975,2026-12-02T19:30:00Z,Liverpool,Sunderland,away,150,1,Valla invicta,7 (35%),Últimos 20 partidos
+2026-12-02T16:30:37Z,PL,4741975,2026-12-02T19:30:00Z,Liverpool,Sunderland,away,153,2,Goles convertidos,1.05,Últimos 20 partidos
+2026-12-02T16:30:37Z,PL,4741975,2026-12-02T19:30:00Z,Liverpool,Sunderland,away,156,2,Goles recibidos,1.4,Últimos 20 partidos
+2026-12-02T16:30:37Z,PL,4741975,2026-12-02T19:30:00Z,Liverpool,Sunderland,away,159,2,Goles esperados,1.75,Últimos 20 partidos
+2026-12-02T16:30:37Z,PL,4741975,2026-12-02T19:30:00Z,Liverpool,Sunderland,away,162,2,Goles esperados recibidos,1.38,Últimos 20 partidos
+2026-12-02T16:30:37Z,PL,4741975,2026-12-02T19:30:00Z,Liverpool,Sunderland,away,165,2,Remates,14.05,Últimos 20 partidos
+2026-12-02T16:30:37Z,PL,4741975,2026-12-02T19:30:00Z,Liverpool,Sunderland,away,168,2,Remates al arco,4.6,Últimos 20 partidos
+2026-12-02T16:30:37Z,PL,4741975,2026-12-02T19:30:00Z,Liverpool,Sunderland,away,171,2,Saques de Esquina,4.65,Últimos 20 partidos
+2026-12-02T16:30:37Z,PL,4741975,2026-12-02T19:30:00Z,Liverpool,Sunderland,away,174,2,Tarjetas,1.95,Últimos 20 partidos
+2026-12-02T16:30:37Z,PL,4741975,2026-12-02T19:30:00Z,Liverpool,Sunderland,away,175,2,Penales convertidos/penales ejecutados,4/5,Últimos 20 partidos
+2026-12-02T16:30:37Z,PL,4741976,2026-12-02T19:30:00Z,Hull City,Nottingham Forest,home,141,1,Partidos ganados,4 (27%),Últimos 15 partidos
+2026-12-02T16:30:37Z,PL,4741976,2026-12-02T19:30:00Z,Hull City,Nottingham Forest,home,142,1,Ambos equipos marcaron,7 (47%),Últimos 15 partidos
+2026-12-02T16:30:37Z,PL,4741976,2026-12-02T19:30:00Z,Hull City,Nottingham Forest,home,143,1,Más de 2.5 goles,5 (33%),Últimos 15 partidos
+2026-12-02T16:30:37Z,PL,4741976,2026-12-02T19:30:00Z,Hull City,Nottingham Forest,home,144,1,Marcó primero,6 (40%),Últimos 15 partidos
+2026-12-02T16:30:37Z,PL,4741976,2026-12-02T19:30:00Z,Hull City,Nottingham Forest,home,146,1,Recibió gol primero,7 (47%),Últimos 15 partidos
+2026-12-02T16:30:37Z,PL,4741976,2026-12-02T19:30:00Z,Hull City,Nottingham Forest,home,148,1,Empató o Ganó,11 (73%),Últimos 15 partidos
+2026-12-02T16:30:37Z,PL,4741976,2026-12-02T19:30:00Z,Hull City,Nottingham Forest,home,149,1,Vencedor al entretiempo,4 (27%),Últimos 15 partidos
+2026-12-02T16:30:37Z,PL,4741976,2026-12-02T19:30:00Z,Hull City,Nottingham Forest,home,150,1,Valla invicta,5 (33%),Últimos 15 partidos
+2026-12-02T16:30:37Z,PL,4741976,2026-12-02T19:30:00Z,Hull City,Nottingham Forest,home,153,2,Goles convertidos,1.13,Últimos 15 partidos
+2026-12-02T16:30:37Z,PL,4741976,2026-12-02T19:30:00Z,Hull City,Nottingham Forest,home,156,2,Goles recibidos,1,Últimos 15 partidos
+2026-12-02T16:30:37Z,PL,4741976,2026-12-02T19:30:00Z,Hull City,Nottingham Forest,home,159,2,Goles esperados,1.03,Últimos 15 partidos
+2026-12-02T16:30:37Z,PL,4741976,2026-12-02T19:30:00Z,Hull City,Nottingham Forest,home,162,2,Goles esperados recibidos,1.38,Últimos 15 partidos
+2026-12-02T16:30:37Z,PL,4741976,2026-12-02T19:30:00Z,Hull City,Nottingham Forest,home,165,2,Remates,10.4,Últimos 15 partidos
+2026-12-02T16:30:37Z,PL,4741976,2026-12-02T19:30:00Z,Hull City,Nottingham Forest,home,168,2,Remates al arco,3.33,Últimos 15 partidos
+2026-12-02T16:30:37Z,PL,4741976,2026-12-02T19:30:00Z,Hull City,Nottingham Forest,home,171,2,Saques de Esquina,4.93,Últimos 15 partidos
+2026-12-02T16:30:37Z,PL,4741976,2026-12-02T19:30:00Z,Hull City,Nottingham Forest,home,174,2,Tarjetas,2.67,Últimos 15 partidos
+2026-12-02T16:30:37Z,PL,4741976,2026-12-02T19:30:00Z,Hull City,Nottingham Forest,home,175,2,Penales convertidos/penales ejecutados,1/1,Últimos 15 partidos
+2026-12-02T16:30:37Z,PL,4741976,2026-12-02T19:30:00Z,Hull City,Nottingham Forest,away,141,1,Partidos ganados,3 (23%),Últimos 13 partidos
+2026-12-02T16:30:37Z,PL,4741976,2026-12-02T19:30:00Z,Hull City,Nottingham Forest,away,142,1,Ambos equipos marcaron,6 (46%),Últimos 13 partidos
+2026-12-02T16:30:37Z,PL,4741976,2026-12-02T19:30:00Z,Hull City,Nottingham Forest,away,143,1,Más de 2.5 goles,5 (38%),Últimos 13 partidos
+2026-12-02T16:30:37Z,PL,4741976,2026-12-02T19:30:00Z,Hull City,Nottingham Forest,away,144,1,Marcó primero,6 (46%),Últimos 13 partidos
+2026-12-02T16:30:37Z,PL,4741976,2026-12-02T19:30:00Z,Hull City,Nottingham Forest,away,146,1,Recibió gol primero,6 (46%),Últimos 13 partidos
+2026-12-02T16:30:37Z,PL,4741976,2026-12-02T19:30:00Z,Hull City,Nottingham Forest,away,148,1,Empató o Ganó,6 (46%),Últimos 13 partidos
+2026-12-02T16:30:37Z,PL,4741976,2026-12-02T19:30:00Z,Hull City,Nottingham Forest,away,149,1,Vencedor al entretiempo,3 (23%),Últimos 13 partidos
+2026-12-02T16:30:37Z,PL,4741976,2026-12-02T19:30:00Z,Hull City,Nottingham Forest,away,150,1,Valla invicta,1 (8%),Últimos 13 partidos
+2026-12-02T16:30:37Z,PL,4741976,2026-12-02T19:30:00Z,Hull City,Nottingham Forest,away,153,2,Goles convertidos,0.92,Últimos 13 partidos
+2026-12-02T16:30:37Z,PL,4741976,2026-12-02T19:30:00Z,Hull City,Nottingham Forest,away,156,2,Goles recibidos,1.46,Últimos 13 partidos
+2026-12-02T16:30:37Z,PL,4741976,2026-12-02T19:30:00Z,Hull City,Nottingham Forest,away,159,2,Goles esperados,1.44,Últimos 13 partidos
+2026-12-02T16:30:37Z,PL,4741976,2026-12-02T19:30:00Z,Hull City,Nottingham Forest,away,162,2,Goles esperados recibidos,1.33,Últimos 13 partidos
+2026-12-02T16:30:37Z,PL,4741976,2026-12-02T19:30:00Z,Hull City,Nottingham Forest,away,165,2,Remates,15.38,Últimos 13 partidos
+2026-12-02T16:30:37Z,PL,4741976,2026-12-02T19:30:00Z,Hull City,Nottingham Forest,away,168,2,Remates al arco,3.62,Últimos 13 partidos
+2026-12-02T16:30:37Z,PL,4741976,2026-12-02T19:30:00Z,Hull City,Nottingham Forest,away,171,2,Saques de Esquina,4,Últimos 13 partidos
+2026-12-02T16:30:37Z,PL,4741976,2026-12-02T19:30:00Z,Hull City,Nottingham Forest,away,174,2,Tarjetas,2.54,Últimos 13 partidos
+2026-12-02T16:30:37Z,PL,4741976,2026-12-02T19:30:00Z,Hull City,Nottingham Forest,away,175,2,Penales convertidos/penales ejecutados,2/2,Últimos 13 partidos
+2026-12-02T16:30:37Z,PL,4741978,2026-12-02T19:30:00Z,Chelsea,Crystal Palace,home,141,1,Partidos ganados,7 (47%),Últimos 15 partidos
+2026-12-02T16:30:37Z,PL,4741978,2026-12-02T19:30:00Z,Chelsea,Crystal Palace,home,142,1,Ambos equipos marcaron,9 (60%),Últimos 15 partidos
+2026-12-02T16:30:37Z,PL,4741978,2026-12-02T19:30:00Z,Chelsea,Crystal Palace,home,143,1,Más de 2.5 goles,9 (60%),Últimos 15 partidos
+2026-12-02T16:30:37Z,PL,4741978,2026-12-02T19:30:00Z,Chelsea,Crystal Palace,home,144,1,Marcó primero,10 (67%),Últimos 15 partidos
+2026-12-02T16:30:37Z,PL,4741978,2026-12-02T19:30:00Z,Chelsea,Crystal Palace,home,146,1,Recibió gol primero,5 (33%),Últimos 15 partidos
+2026-12-02T16:30:37Z,PL,4741978,2026-12-02T19:30:00Z,Chelsea,Crystal Palace,home,148,1,Empató o Ganó,9 (60%),Últimos 15 partidos
+2026-12-02T16:30:37Z,PL,4741978,2026-12-02T19:30:00Z,Chelsea,Crystal Palace,home,149,1,Vencedor al entretiempo,3 (20%),Últimos 15 partidos
+2026-12-02T16:30:37Z,PL,4741978,2026-12-02T19:30:00Z,Chelsea,Crystal Palace,home,150,1,Valla invicta,3 (20%),Últimos 15 partidos
+2026-12-02T16:30:37Z,PL,4741978,2026-12-02T19:30:00Z,Chelsea,Crystal Palace,home,153,2,Goles convertidos,2.07,Últimos 15 partidos
+2026-12-02T16:30:37Z,PL,4741978,2026-12-02T19:30:00Z,Chelsea,Crystal Palace,home,156,2,Goles recibidos,1.8,Últimos 15 partidos
+2026-12-02T16:30:37Z,PL,4741978,2026-12-02T19:30:00Z,Chelsea,Crystal Palace,home,159,2,Goles esperados,1.41,Últimos 15 partidos
+2026-12-02T16:30:37Z,PL,4741978,2026-12-02T19:30:00Z,Chelsea,Crystal Palace,home,162,2,Goles esperados recibidos,1.58,Últimos 15 partidos
+2026-12-02T16:30:37Z,PL,4741978,2026-12-02T19:30:00Z,Chelsea,Crystal Palace,home,165,2,Remates,14,Últimos 15 partidos
+2026-12-02T16:30:37Z,PL,4741978,2026-12-02T19:30:00Z,Chelsea,Crystal Palace,home,168,2,Remates al arco,5.4,Últimos 15 partidos
+2026-12-02T16:30:37Z,PL,4741978,2026-12-02T19:30:00Z,Chelsea,Crystal Palace,home,171,2,Saques de Esquina,5.13,Últimos 15 partidos
+2026-12-02T16:30:37Z,PL,4741978,2026-12-02T19:30:00Z,Chelsea,Crystal Palace,home,174,2,Tarjetas,1.93,Últimos 15 partidos
+2026-12-02T16:30:37Z,PL,4741978,2026-12-02T19:30:00Z,Chelsea,Crystal Palace,home,175,2,Penales convertidos/penales ejecutados,3/3,Últimos 15 partidos
+2026-12-02T16:30:37Z,PL,4741978,2026-12-02T19:30:00Z,Chelsea,Crystal Palace,away,141,1,Partidos ganados,6 (33%),Últimos 18 partidos
+2026-12-02T16:30:37Z,PL,4741978,2026-12-02T19:30:00Z,Chelsea,Crystal Palace,away,142,1,Ambos equipos marcaron,11 (61%),Últimos 18 partidos
+2026-12-02T16:30:37Z,PL,4741978,2026-12-02T19:30:00Z,Chelsea,Crystal Palace,away,143,1,Más de 2.5 goles,12 (67%),Últimos 18 partidos
+2026-12-02T16:30:37Z,PL,4741978,2026-12-02T19:30:00Z,Chelsea,Crystal Palace,away,144,1,Marcó primero,4 (22%),Últimos 18 partidos
+2026-12-02T16:30:37Z,PL,4741978,2026-12-02T19:30:00Z,Chelsea,Crystal Palace,away,146,1,Recibió gol primero,13 (72%),Últimos 18 partidos
+2026-12-02T16:30:37Z,PL,4741978,2026-12-02T19:30:00Z,Chelsea,Crystal Palace,away,148,1,Empató o Ganó,9 (50%),Últimos 18 partidos
+2026-12-02T16:30:37Z,PL,4741978,2026-12-02T19:30:00Z,Chelsea,Crystal Palace,away,149,1,Vencedor al entretiempo,4 (22%),Últimos 18 partidos
+2026-12-02T16:30:37Z,PL,4741978,2026-12-02T19:30:00Z,Chelsea,Crystal Palace,away,150,1,Valla invicta,4 (22%),Últimos 18 partidos
+2026-12-02T16:30:37Z,PL,4741978,2026-12-02T19:30:00Z,Chelsea,Crystal Palace,away,153,2,Goles convertidos,1.61,Últimos 18 partidos
+2026-12-02T16:30:37Z,PL,4741978,2026-12-02T19:30:00Z,Chelsea,Crystal Palace,away,156,2,Goles recibidos,1.78,Últimos 18 partidos
+2026-12-02T16:30:37Z,PL,4741978,2026-12-02T19:30:00Z,Chelsea,Crystal Palace,away,159,2,Goles esperados,1.38,Últimos 18 partidos
+2026-12-02T16:30:37Z,PL,4741978,2026-12-02T19:30:00Z,Chelsea,Crystal Palace,away,162,2,Goles esperados recibidos,1.74,Últimos 18 partidos
+2026-12-02T16:30:37Z,PL,4741978,2026-12-02T19:30:00Z,Chelsea,Crystal Palace,away,165,2,Remates,11.33,Últimos 18 partidos
+2026-12-02T16:30:37Z,PL,4741978,2026-12-02T19:30:00Z,Chelsea,Crystal Palace,away,168,2,Remates al arco,4.17,Últimos 18 partidos
+2026-12-02T16:30:37Z,PL,4741978,2026-12-02T19:30:00Z,Chelsea,Crystal Palace,away,171,2,Saques de Esquina,3.22,Últimos 18 partidos
+2026-12-02T16:30:37Z,PL,4741978,2026-12-02T19:30:00Z,Chelsea,Crystal Palace,away,174,2,Tarjetas,1.83,Últimos 18 partidos
+2026-12-02T16:30:37Z,PL,4741978,2026-12-02T19:30:00Z,Chelsea,Crystal Palace,away,175,2,Penales convertidos/penales ejecutados,3/4,Últimos 18 partidos
