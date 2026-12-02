@@ -3059,3 +3059,37 @@ fetched_at,competition,game_id,utc_date,home_team,away_team,side,stat_id,group,n
 2026-12-01T22:30:31Z,COL,4896642,2026-12-02T01:30:00Z,America de Cali,Millonarios,away,171,2,Saques de Esquina,5.76,Últimos 55 partidos
 2026-12-01T22:30:31Z,COL,4896642,2026-12-02T01:30:00Z,America de Cali,Millonarios,away,174,2,Tarjetas,3.11,Últimos 55 partidos
 2026-12-01T22:30:31Z,COL,4896642,2026-12-02T01:30:00Z,America de Cali,Millonarios,away,175,2,Penales convertidos/penales ejecutados,7/9,Últimos 55 partidos
+2026-12-02T15:00:41Z,PD,4750685,2026-12-02T18:00:00Z,Real Sociedad,Real Madrid,home,141,1,Partidos ganados,8 (44%),Últimos 18 partidos
+2026-12-02T15:00:41Z,PD,4750685,2026-12-02T18:00:00Z,Real Sociedad,Real Madrid,home,142,1,Ambos equipos marcaron,13 (72%),Últimos 18 partidos
+2026-12-02T15:00:41Z,PD,4750685,2026-12-02T18:00:00Z,Real Sociedad,Real Madrid,home,143,1,Más de 2.5 goles,14 (78%),Últimos 18 partidos
+2026-12-02T15:00:41Z,PD,4750685,2026-12-02T18:00:00Z,Real Sociedad,Real Madrid,home,144,1,Marcó primero,10 (56%),Últimos 18 partidos
+2026-12-02T15:00:41Z,PD,4750685,2026-12-02T18:00:00Z,Real Sociedad,Real Madrid,home,146,1,Recibió gol primero,7 (39%),Últimos 18 partidos
+2026-12-02T15:00:41Z,PD,4750685,2026-12-02T18:00:00Z,Real Sociedad,Real Madrid,home,148,1,Empató o Ganó,10 (56%),Últimos 18 partidos
+2026-12-02T15:00:41Z,PD,4750685,2026-12-02T18:00:00Z,Real Sociedad,Real Madrid,home,149,1,Vencedor al entretiempo,7 (39%),Últimos 18 partidos
+2026-12-02T15:00:41Z,PD,4750685,2026-12-02T18:00:00Z,Real Sociedad,Real Madrid,home,150,1,Valla invicta,3 (17%),Últimos 18 partidos
+2026-12-02T15:00:41Z,PD,4750685,2026-12-02T18:00:00Z,Real Sociedad,Real Madrid,home,153,2,Goles convertidos,1.89,Últimos 18 partidos
+2026-12-02T15:00:41Z,PD,4750685,2026-12-02T18:00:00Z,Real Sociedad,Real Madrid,home,156,2,Goles recibidos,1.78,Últimos 18 partidos
+2026-12-02T15:00:41Z,PD,4750685,2026-12-02T18:00:00Z,Real Sociedad,Real Madrid,home,159,2,Goles esperados,1.58,Últimos 18 partidos
+2026-12-02T15:00:41Z,PD,4750685,2026-12-02T18:00:00Z,Real Sociedad,Real Madrid,home,162,2,Goles esperados recibidos,1.67,Últimos 18 partidos
+2026-12-02T15:00:41Z,PD,4750685,2026-12-02T18:00:00Z,Real Sociedad,Real Madrid,home,165,2,Remates,15.94,Últimos 18 partidos
+2026-12-02T15:00:41Z,PD,4750685,2026-12-02T18:00:00Z,Real Sociedad,Real Madrid,home,168,2,Remates al arco,5.5,Últimos 18 partidos
+2026-12-02T15:00:41Z,PD,4750685,2026-12-02T18:00:00Z,Real Sociedad,Real Madrid,home,171,2,Saques de Esquina,6.67,Últimos 18 partidos
+2026-12-02T15:00:41Z,PD,4750685,2026-12-02T18:00:00Z,Real Sociedad,Real Madrid,home,174,2,Tarjetas,2.39,Últimos 18 partidos
+2026-12-02T15:00:41Z,PD,4750685,2026-12-02T18:00:00Z,Real Sociedad,Real Madrid,home,175,2,Penales convertidos/penales ejecutados,1/1,Últimos 18 partidos
+2026-12-02T15:00:41Z,PD,4750685,2026-12-02T18:00:00Z,Real Sociedad,Real Madrid,away,141,1,Partidos ganados,14 (82%),Últimos 17 partidos
+2026-12-02T15:00:41Z,PD,4750685,2026-12-02T18:00:00Z,Real Sociedad,Real Madrid,away,142,1,Ambos equipos marcaron,12 (71%),Últimos 17 partidos
+2026-12-02T15:00:41Z,PD,4750685,2026-12-02T18:00:00Z,Real Sociedad,Real Madrid,away,143,1,Más de 2.5 goles,15 (88%),Últimos 17 partidos
+2026-12-02T15:00:41Z,PD,4750685,2026-12-02T18:00:00Z,Real Sociedad,Real Madrid,away,144,1,Marcó primero,11 (65%),Últimos 17 partidos
+2026-12-02T15:00:41Z,PD,4750685,2026-12-02T18:00:00Z,Real Sociedad,Real Madrid,away,146,1,Recibió gol primero,6 (35%),Últimos 17 partidos
+2026-12-02T15:00:41Z,PD,4750685,2026-12-02T18:00:00Z,Real Sociedad,Real Madrid,away,148,1,Empató o Ganó,14 (82%),Últimos 17 partidos
+2026-12-02T15:00:41Z,PD,4750685,2026-12-02T18:00:00Z,Real Sociedad,Real Madrid,away,149,1,Vencedor al entretiempo,8 (47%),Últimos 17 partidos
+2026-12-02T15:00:41Z,PD,4750685,2026-12-02T18:00:00Z,Real Sociedad,Real Madrid,away,150,1,Valla invicta,4 (24%),Últimos 17 partidos
+2026-12-02T15:00:41Z,PD,4750685,2026-12-02T18:00:00Z,Real Sociedad,Real Madrid,away,153,2,Goles convertidos,2.71,Últimos 17 partidos
+2026-12-02T15:00:41Z,PD,4750685,2026-12-02T18:00:00Z,Real Sociedad,Real Madrid,away,156,2,Goles recibidos,1,Últimos 17 partidos
+2026-12-02T15:00:41Z,PD,4750685,2026-12-02T18:00:00Z,Real Sociedad,Real Madrid,away,159,2,Goles esperados,2.65,Últimos 17 partidos
+2026-12-02T15:00:41Z,PD,4750685,2026-12-02T18:00:00Z,Real Sociedad,Real Madrid,away,162,2,Goles esperados recibidos,1.07,Últimos 17 partidos
+2026-12-02T15:00:41Z,PD,4750685,2026-12-02T18:00:00Z,Real Sociedad,Real Madrid,away,165,2,Remates,18.94,Últimos 17 partidos
+2026-12-02T15:00:41Z,PD,4750685,2026-12-02T18:00:00Z,Real Sociedad,Real Madrid,away,168,2,Remates al arco,7.65,Últimos 17 partidos
+2026-12-02T15:00:41Z,PD,4750685,2026-12-02T18:00:00Z,Real Sociedad,Real Madrid,away,171,2,Saques de Esquina,6.71,Últimos 17 partidos
+2026-12-02T15:00:41Z,PD,4750685,2026-12-02T18:00:00Z,Real Sociedad,Real Madrid,away,174,2,Tarjetas,2,Últimos 17 partidos
+2026-12-02T15:00:41Z,PD,4750685,2026-12-02T18:00:00Z,Real Sociedad,Real Madrid,away,175,2,Penales convertidos/penales ejecutados,3/5,Últimos 17 partidos
