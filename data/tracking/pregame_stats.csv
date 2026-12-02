@@ -3229,3 +3229,139 @@ fetched_at,competition,game_id,utc_date,home_team,away_team,side,stat_id,group,n
 2026-12-02T16:30:37Z,PL,4741978,2026-12-02T19:30:00Z,Chelsea,Crystal Palace,away,171,2,Saques de Esquina,3.22,Últimos 18 partidos
 2026-12-02T16:30:37Z,PL,4741978,2026-12-02T19:30:00Z,Chelsea,Crystal Palace,away,174,2,Tarjetas,1.83,Últimos 18 partidos
 2026-12-02T16:30:37Z,PL,4741978,2026-12-02T19:30:00Z,Chelsea,Crystal Palace,away,175,2,Penales convertidos/penales ejecutados,3/4,Últimos 18 partidos
+2026-12-02T17:15:21Z,PL,4741973,2026-12-02T20:15:00Z,Newcastle United,Manchester United,home,141,1,Partidos ganados,6 (40%),Últimos 15 partidos
+2026-12-02T17:15:21Z,PL,4741973,2026-12-02T20:15:00Z,Newcastle United,Manchester United,home,142,1,Ambos equipos marcaron,9 (60%),Últimos 15 partidos
+2026-12-02T17:15:21Z,PL,4741973,2026-12-02T20:15:00Z,Newcastle United,Manchester United,home,143,1,Más de 2.5 goles,8 (53%),Últimos 15 partidos
+2026-12-02T17:15:21Z,PL,4741973,2026-12-02T20:15:00Z,Newcastle United,Manchester United,home,144,1,Marcó primero,7 (47%),Últimos 15 partidos
+2026-12-02T17:15:21Z,PL,4741973,2026-12-02T20:15:00Z,Newcastle United,Manchester United,home,146,1,Recibió gol primero,8 (53%),Últimos 15 partidos
+2026-12-02T17:15:21Z,PL,4741973,2026-12-02T20:15:00Z,Newcastle United,Manchester United,home,148,1,Empató o Ganó,10 (67%),Últimos 15 partidos
+2026-12-02T17:15:21Z,PL,4741973,2026-12-02T20:15:00Z,Newcastle United,Manchester United,home,149,1,Vencedor al entretiempo,3 (20%),Últimos 15 partidos
+2026-12-02T17:15:21Z,PL,4741973,2026-12-02T20:15:00Z,Newcastle United,Manchester United,home,150,1,Valla invicta,4 (27%),Últimos 15 partidos
+2026-12-02T17:15:21Z,PL,4741973,2026-12-02T20:15:00Z,Newcastle United,Manchester United,home,153,2,Goles convertidos,1.4,Últimos 15 partidos
+2026-12-02T17:15:21Z,PL,4741973,2026-12-02T20:15:00Z,Newcastle United,Manchester United,home,156,2,Goles recibidos,1.53,Últimos 15 partidos
+2026-12-02T17:15:21Z,PL,4741973,2026-12-02T20:15:00Z,Newcastle United,Manchester United,home,159,2,Goles esperados,1.39,Últimos 15 partidos
+2026-12-02T17:15:21Z,PL,4741973,2026-12-02T20:15:00Z,Newcastle United,Manchester United,home,162,2,Goles esperados recibidos,1.43,Últimos 15 partidos
+2026-12-02T17:15:21Z,PL,4741973,2026-12-02T20:15:00Z,Newcastle United,Manchester United,home,165,2,Remates,13.87,Últimos 15 partidos
+2026-12-02T17:15:21Z,PL,4741973,2026-12-02T20:15:00Z,Newcastle United,Manchester United,home,168,2,Remates al arco,4.13,Últimos 15 partidos
+2026-12-02T17:15:21Z,PL,4741973,2026-12-02T20:15:00Z,Newcastle United,Manchester United,home,171,2,Saques de Esquina,5.67,Últimos 15 partidos
+2026-12-02T17:15:21Z,PL,4741973,2026-12-02T20:15:00Z,Newcastle United,Manchester United,home,174,2,Tarjetas,2.73,Últimos 15 partidos
+2026-12-02T17:15:21Z,PL,4741973,2026-12-02T20:15:00Z,Newcastle United,Manchester United,home,175,2,Penales convertidos/penales ejecutados,1/2,Últimos 15 partidos
+2026-12-02T17:15:21Z,PL,4741973,2026-12-02T20:15:00Z,Newcastle United,Manchester United,away,141,1,Partidos ganados,3 (17%),Últimos 18 partidos
+2026-12-02T17:15:21Z,PL,4741973,2026-12-02T20:15:00Z,Newcastle United,Manchester United,away,142,1,Ambos equipos marcaron,10 (56%),Últimos 18 partidos
+2026-12-02T17:15:21Z,PL,4741973,2026-12-02T20:15:00Z,Newcastle United,Manchester United,away,143,1,Más de 2.5 goles,11 (61%),Últimos 18 partidos
+2026-12-02T17:15:21Z,PL,4741973,2026-12-02T20:15:00Z,Newcastle United,Manchester United,away,144,1,Marcó primero,5 (28%),Últimos 18 partidos
+2026-12-02T17:15:21Z,PL,4741973,2026-12-02T20:15:00Z,Newcastle United,Manchester United,away,146,1,Recibió gol primero,13 (72%),Últimos 18 partidos
+2026-12-02T17:15:21Z,PL,4741973,2026-12-02T20:15:00Z,Newcastle United,Manchester United,away,148,1,Empató o Ganó,9 (50%),Últimos 18 partidos
+2026-12-02T17:15:21Z,PL,4741973,2026-12-02T20:15:00Z,Newcastle United,Manchester United,away,149,1,Vencedor al entretiempo,3 (17%),Últimos 18 partidos
+2026-12-02T17:15:21Z,PL,4741973,2026-12-02T20:15:00Z,Newcastle United,Manchester United,away,150,1,Valla invicta,1 (6%),Últimos 18 partidos
+2026-12-02T17:15:21Z,PL,4741973,2026-12-02T20:15:00Z,Newcastle United,Manchester United,away,153,2,Goles convertidos,1.44,Últimos 18 partidos
+2026-12-02T17:15:21Z,PL,4741973,2026-12-02T20:15:00Z,Newcastle United,Manchester United,away,156,2,Goles recibidos,2.22,Últimos 18 partidos
+2026-12-02T17:15:21Z,PL,4741973,2026-12-02T20:15:00Z,Newcastle United,Manchester United,away,159,2,Goles esperados,1.65,Últimos 18 partidos
+2026-12-02T17:15:21Z,PL,4741973,2026-12-02T20:15:00Z,Newcastle United,Manchester United,away,162,2,Goles esperados recibidos,1.93,Últimos 18 partidos
+2026-12-02T17:15:21Z,PL,4741973,2026-12-02T20:15:00Z,Newcastle United,Manchester United,away,165,2,Remates,16.67,Últimos 18 partidos
+2026-12-02T17:15:21Z,PL,4741973,2026-12-02T20:15:00Z,Newcastle United,Manchester United,away,168,2,Remates al arco,5.28,Últimos 18 partidos
+2026-12-02T17:15:21Z,PL,4741973,2026-12-02T20:15:00Z,Newcastle United,Manchester United,away,171,2,Saques de Esquina,5.33,Últimos 18 partidos
+2026-12-02T17:15:21Z,PL,4741973,2026-12-02T20:15:00Z,Newcastle United,Manchester United,away,174,2,Tarjetas,2.28,Últimos 18 partidos
+2026-12-02T17:15:21Z,PL,4741973,2026-12-02T20:15:00Z,Newcastle United,Manchester United,away,175,2,Penales convertidos/penales ejecutados,4/4,Últimos 18 partidos
+2026-12-02T17:15:21Z,PL,4741979,2026-12-02T20:15:00Z,Brentford,Arsenal,home,141,1,Partidos ganados,7 (47%),Últimos 15 partidos
+2026-12-02T17:15:21Z,PL,4741979,2026-12-02T20:15:00Z,Brentford,Arsenal,home,142,1,Ambos equipos marcaron,9 (60%),Últimos 15 partidos
+2026-12-02T17:15:21Z,PL,4741979,2026-12-02T20:15:00Z,Brentford,Arsenal,home,143,1,Más de 2.5 goles,10 (67%),Últimos 15 partidos
+2026-12-02T17:15:21Z,PL,4741979,2026-12-02T20:15:00Z,Brentford,Arsenal,home,144,1,Marcó primero,12 (80%),Últimos 15 partidos
+2026-12-02T17:15:21Z,PL,4741979,2026-12-02T20:15:00Z,Brentford,Arsenal,home,146,1,Recibió gol primero,3 (20%),Últimos 15 partidos
+2026-12-02T17:15:21Z,PL,4741979,2026-12-02T20:15:00Z,Brentford,Arsenal,home,148,1,Empató o Ganó,12 (80%),Últimos 15 partidos
+2026-12-02T17:15:21Z,PL,4741979,2026-12-02T20:15:00Z,Brentford,Arsenal,home,149,1,Vencedor al entretiempo,8 (53%),Últimos 15 partidos
+2026-12-02T17:15:21Z,PL,4741979,2026-12-02T20:15:00Z,Brentford,Arsenal,home,150,1,Valla invicta,5 (33%),Últimos 15 partidos
+2026-12-02T17:15:21Z,PL,4741979,2026-12-02T20:15:00Z,Brentford,Arsenal,home,153,2,Goles convertidos,2.27,Últimos 15 partidos
+2026-12-02T17:15:21Z,PL,4741979,2026-12-02T20:15:00Z,Brentford,Arsenal,home,156,2,Goles recibidos,1.07,Últimos 15 partidos
+2026-12-02T17:15:21Z,PL,4741979,2026-12-02T20:15:00Z,Brentford,Arsenal,home,159,2,Goles esperados,1.87,Últimos 15 partidos
+2026-12-02T17:15:21Z,PL,4741979,2026-12-02T20:15:00Z,Brentford,Arsenal,home,162,2,Goles esperados recibidos,1.46,Últimos 15 partidos
+2026-12-02T17:15:21Z,PL,4741979,2026-12-02T20:15:00Z,Brentford,Arsenal,home,165,2,Remates,14.73,Últimos 15 partidos
+2026-12-02T17:15:21Z,PL,4741979,2026-12-02T20:15:00Z,Brentford,Arsenal,home,168,2,Remates al arco,4.67,Últimos 15 partidos
+2026-12-02T17:15:21Z,PL,4741979,2026-12-02T20:15:00Z,Brentford,Arsenal,home,171,2,Saques de Esquina,4.53,Últimos 15 partidos
+2026-12-02T17:15:21Z,PL,4741979,2026-12-02T20:15:00Z,Brentford,Arsenal,home,174,2,Tarjetas,2.07,Últimos 15 partidos
+2026-12-02T17:15:21Z,PL,4741979,2026-12-02T20:15:00Z,Brentford,Arsenal,home,175,2,Penales convertidos/penales ejecutados,0/1,Últimos 15 partidos
+2026-12-02T17:15:21Z,PL,4741979,2026-12-02T20:15:00Z,Brentford,Arsenal,away,141,1,Partidos ganados,13 (68%),Últimos 19 partidos
+2026-12-02T17:15:21Z,PL,4741979,2026-12-02T20:15:00Z,Brentford,Arsenal,away,142,1,Ambos equipos marcaron,10 (53%),Últimos 19 partidos
+2026-12-02T17:15:21Z,PL,4741979,2026-12-02T20:15:00Z,Brentford,Arsenal,away,143,1,Más de 2.5 goles,11 (58%),Últimos 19 partidos
+2026-12-02T17:15:21Z,PL,4741979,2026-12-02T20:15:00Z,Brentford,Arsenal,away,144,1,Marcó primero,14 (74%),Últimos 19 partidos
+2026-12-02T17:15:21Z,PL,4741979,2026-12-02T20:15:00Z,Brentford,Arsenal,away,146,1,Recibió gol primero,5 (26%),Últimos 19 partidos
+2026-12-02T17:15:21Z,PL,4741979,2026-12-02T20:15:00Z,Brentford,Arsenal,away,148,1,Empató o Ganó,18 (95%),Últimos 19 partidos
+2026-12-02T17:15:21Z,PL,4741979,2026-12-02T20:15:00Z,Brentford,Arsenal,away,149,1,Vencedor al entretiempo,8 (42%),Últimos 19 partidos
+2026-12-02T17:15:21Z,PL,4741979,2026-12-02T20:15:00Z,Brentford,Arsenal,away,150,1,Valla invicta,9 (47%),Últimos 19 partidos
+2026-12-02T17:15:21Z,PL,4741979,2026-12-02T20:15:00Z,Brentford,Arsenal,away,153,2,Goles convertidos,1.95,Últimos 19 partidos
+2026-12-02T17:15:21Z,PL,4741979,2026-12-02T20:15:00Z,Brentford,Arsenal,away,156,2,Goles recibidos,0.84,Últimos 19 partidos
+2026-12-02T17:15:21Z,PL,4741979,2026-12-02T20:15:00Z,Brentford,Arsenal,away,159,2,Goles esperados,1.66,Últimos 19 partidos
+2026-12-02T17:15:21Z,PL,4741979,2026-12-02T20:15:00Z,Brentford,Arsenal,away,162,2,Goles esperados recibidos,0.93,Últimos 19 partidos
+2026-12-02T17:15:21Z,PL,4741979,2026-12-02T20:15:00Z,Brentford,Arsenal,away,165,2,Remates,14.95,Últimos 19 partidos
+2026-12-02T17:15:21Z,PL,4741979,2026-12-02T20:15:00Z,Brentford,Arsenal,away,168,2,Remates al arco,5.26,Últimos 19 partidos
+2026-12-02T17:15:21Z,PL,4741979,2026-12-02T20:15:00Z,Brentford,Arsenal,away,171,2,Saques de Esquina,5.16,Últimos 19 partidos
+2026-12-02T17:15:21Z,PL,4741979,2026-12-02T20:15:00Z,Brentford,Arsenal,away,174,2,Tarjetas,1.53,Últimos 19 partidos
+2026-12-02T17:15:21Z,PL,4741979,2026-12-02T20:15:00Z,Brentford,Arsenal,away,175,2,Penales convertidos/penales ejecutados,2/2,Últimos 19 partidos
+2026-12-02T17:15:21Z,PL,4741980,2026-12-02T20:15:00Z,Aston Villa,Everton,home,141,1,Partidos ganados,5 (28%),Últimos 18 partidos
+2026-12-02T17:15:21Z,PL,4741980,2026-12-02T20:15:00Z,Aston Villa,Everton,home,142,1,Ambos equipos marcaron,10 (56%),Últimos 18 partidos
+2026-12-02T17:15:21Z,PL,4741980,2026-12-02T20:15:00Z,Aston Villa,Everton,home,143,1,Más de 2.5 goles,13 (72%),Últimos 18 partidos
+2026-12-02T17:15:21Z,PL,4741980,2026-12-02T20:15:00Z,Aston Villa,Everton,home,144,1,Marcó primero,8 (44%),Últimos 18 partidos
+2026-12-02T17:15:21Z,PL,4741980,2026-12-02T20:15:00Z,Aston Villa,Everton,home,146,1,Recibió gol primero,8 (44%),Últimos 18 partidos
+2026-12-02T17:15:21Z,PL,4741980,2026-12-02T20:15:00Z,Aston Villa,Everton,home,148,1,Empató o Ganó,11 (61%),Últimos 18 partidos
+2026-12-02T17:15:21Z,PL,4741980,2026-12-02T20:15:00Z,Aston Villa,Everton,home,149,1,Vencedor al entretiempo,7 (39%),Últimos 18 partidos
+2026-12-02T17:15:21Z,PL,4741980,2026-12-02T20:15:00Z,Aston Villa,Everton,home,150,1,Valla invicta,3 (17%),Últimos 18 partidos
+2026-12-02T17:15:21Z,PL,4741980,2026-12-02T20:15:00Z,Aston Villa,Everton,home,153,2,Goles convertidos,1.56,Últimos 18 partidos
+2026-12-02T17:15:21Z,PL,4741980,2026-12-02T20:15:00Z,Aston Villa,Everton,home,156,2,Goles recibidos,1.67,Últimos 18 partidos
+2026-12-02T17:15:21Z,PL,4741980,2026-12-02T20:15:00Z,Aston Villa,Everton,home,159,2,Goles esperados,1.54,Últimos 18 partidos
+2026-12-02T17:15:21Z,PL,4741980,2026-12-02T20:15:00Z,Aston Villa,Everton,home,162,2,Goles esperados recibidos,1.49,Últimos 18 partidos
+2026-12-02T17:15:21Z,PL,4741980,2026-12-02T20:15:00Z,Aston Villa,Everton,home,165,2,Remates,13.67,Últimos 18 partidos
+2026-12-02T17:15:21Z,PL,4741980,2026-12-02T20:15:00Z,Aston Villa,Everton,home,168,2,Remates al arco,4.72,Últimos 18 partidos
+2026-12-02T17:15:21Z,PL,4741980,2026-12-02T20:15:00Z,Aston Villa,Everton,home,171,2,Saques de Esquina,4.5,Últimos 18 partidos
+2026-12-02T17:15:21Z,PL,4741980,2026-12-02T20:15:00Z,Aston Villa,Everton,home,174,2,Tarjetas,2.33,Últimos 18 partidos
+2026-12-02T17:15:21Z,PL,4741980,2026-12-02T20:15:00Z,Aston Villa,Everton,home,175,2,Penales convertidos/penales ejecutados,3/4,Últimos 18 partidos
+2026-12-02T17:15:21Z,PL,4741980,2026-12-02T20:15:00Z,Aston Villa,Everton,away,141,1,Partidos ganados,7 (47%),Últimos 15 partidos
+2026-12-02T17:15:21Z,PL,4741980,2026-12-02T20:15:00Z,Aston Villa,Everton,away,142,1,Ambos equipos marcaron,6 (40%),Últimos 15 partidos
+2026-12-02T17:15:21Z,PL,4741980,2026-12-02T20:15:00Z,Aston Villa,Everton,away,143,1,Más de 2.5 goles,6 (40%),Últimos 15 partidos
+2026-12-02T17:15:21Z,PL,4741980,2026-12-02T20:15:00Z,Aston Villa,Everton,away,144,1,Marcó primero,6 (40%),Últimos 15 partidos
+2026-12-02T17:15:21Z,PL,4741980,2026-12-02T20:15:00Z,Aston Villa,Everton,away,146,1,Recibió gol primero,8 (53%),Últimos 15 partidos
+2026-12-02T17:15:21Z,PL,4741980,2026-12-02T20:15:00Z,Aston Villa,Everton,away,148,1,Empató o Ganó,12 (80%),Últimos 15 partidos
+2026-12-02T17:15:21Z,PL,4741980,2026-12-02T20:15:00Z,Aston Villa,Everton,away,149,1,Vencedor al entretiempo,4 (27%),Últimos 15 partidos
+2026-12-02T17:15:21Z,PL,4741980,2026-12-02T20:15:00Z,Aston Villa,Everton,away,150,1,Valla invicta,6 (40%),Últimos 15 partidos
+2026-12-02T17:15:21Z,PL,4741980,2026-12-02T20:15:00Z,Aston Villa,Everton,away,153,2,Goles convertidos,1.4,Últimos 15 partidos
+2026-12-02T17:15:21Z,PL,4741980,2026-12-02T20:15:00Z,Aston Villa,Everton,away,156,2,Goles recibidos,1.07,Últimos 15 partidos
+2026-12-02T17:15:21Z,PL,4741980,2026-12-02T20:15:00Z,Aston Villa,Everton,away,159,2,Goles esperados,1.51,Últimos 15 partidos
+2026-12-02T17:15:21Z,PL,4741980,2026-12-02T20:15:00Z,Aston Villa,Everton,away,162,2,Goles esperados recibidos,1.42,Últimos 15 partidos
+2026-12-02T17:15:21Z,PL,4741980,2026-12-02T20:15:00Z,Aston Villa,Everton,away,165,2,Remates,14.4,Últimos 15 partidos
+2026-12-02T17:15:21Z,PL,4741980,2026-12-02T20:15:00Z,Aston Villa,Everton,away,168,2,Remates al arco,5.13,Últimos 15 partidos
+2026-12-02T17:15:21Z,PL,4741980,2026-12-02T20:15:00Z,Aston Villa,Everton,away,171,2,Saques de Esquina,4.6,Últimos 15 partidos
+2026-12-02T17:15:21Z,PL,4741980,2026-12-02T20:15:00Z,Aston Villa,Everton,away,174,2,Tarjetas,1.87,Últimos 15 partidos
+2026-12-02T17:15:21Z,PL,4741980,2026-12-02T20:15:00Z,Aston Villa,Everton,away,175,2,Penales convertidos/penales ejecutados,0/0,Últimos 15 partidos
+2026-12-02T17:15:21Z,PL,4741981,2026-12-02T20:15:00Z,Bournemouth,Brighton,home,141,1,Partidos ganados,12 (67%),Últimos 18 partidos
+2026-12-02T17:15:21Z,PL,4741981,2026-12-02T20:15:00Z,Bournemouth,Brighton,home,142,1,Ambos equipos marcaron,10 (56%),Últimos 18 partidos
+2026-12-02T17:15:21Z,PL,4741981,2026-12-02T20:15:00Z,Bournemouth,Brighton,home,143,1,Más de 2.5 goles,14 (78%),Últimos 18 partidos
+2026-12-02T17:15:21Z,PL,4741981,2026-12-02T20:15:00Z,Bournemouth,Brighton,home,144,1,Marcó primero,13 (72%),Últimos 18 partidos
+2026-12-02T17:15:21Z,PL,4741981,2026-12-02T20:15:00Z,Bournemouth,Brighton,home,146,1,Recibió gol primero,5 (28%),Últimos 18 partidos
+2026-12-02T17:15:21Z,PL,4741981,2026-12-02T20:15:00Z,Bournemouth,Brighton,home,148,1,Empató o Ganó,15 (83%),Últimos 18 partidos
+2026-12-02T17:15:21Z,PL,4741981,2026-12-02T20:15:00Z,Bournemouth,Brighton,home,149,1,Vencedor al entretiempo,12 (67%),Últimos 18 partidos
+2026-12-02T17:15:21Z,PL,4741981,2026-12-02T20:15:00Z,Bournemouth,Brighton,home,150,1,Valla invicta,7 (39%),Últimos 18 partidos
+2026-12-02T17:15:21Z,PL,4741981,2026-12-02T20:15:00Z,Bournemouth,Brighton,home,153,2,Goles convertidos,2.11,Últimos 18 partidos
+2026-12-02T17:15:21Z,PL,4741981,2026-12-02T20:15:00Z,Bournemouth,Brighton,home,156,2,Goles recibidos,1,Últimos 18 partidos
+2026-12-02T17:15:21Z,PL,4741981,2026-12-02T20:15:00Z,Bournemouth,Brighton,home,159,2,Goles esperados,1.79,Últimos 18 partidos
+2026-12-02T17:15:21Z,PL,4741981,2026-12-02T20:15:00Z,Bournemouth,Brighton,home,162,2,Goles esperados recibidos,1.2,Últimos 18 partidos
+2026-12-02T17:15:21Z,PL,4741981,2026-12-02T20:15:00Z,Bournemouth,Brighton,home,165,2,Remates,15.67,Últimos 18 partidos
+2026-12-02T17:15:21Z,PL,4741981,2026-12-02T20:15:00Z,Bournemouth,Brighton,home,168,2,Remates al arco,5.78,Últimos 18 partidos
+2026-12-02T17:15:21Z,PL,4741981,2026-12-02T20:15:00Z,Bournemouth,Brighton,home,171,2,Saques de Esquina,5.39,Últimos 18 partidos
+2026-12-02T17:15:21Z,PL,4741981,2026-12-02T20:15:00Z,Bournemouth,Brighton,home,174,2,Tarjetas,2.61,Últimos 18 partidos
+2026-12-02T17:15:21Z,PL,4741981,2026-12-02T20:15:00Z,Bournemouth,Brighton,home,175,2,Penales convertidos/penales ejecutados,3/4,Últimos 18 partidos
+2026-12-02T17:15:21Z,PL,4741981,2026-12-02T20:15:00Z,Bournemouth,Brighton,away,141,1,Partidos ganados,10 (56%),Últimos 18 partidos
+2026-12-02T17:15:21Z,PL,4741981,2026-12-02T20:15:00Z,Bournemouth,Brighton,away,142,1,Ambos equipos marcaron,4 (22%),Últimos 18 partidos
+2026-12-02T17:15:21Z,PL,4741981,2026-12-02T20:15:00Z,Bournemouth,Brighton,away,143,1,Más de 2.5 goles,8 (44%),Últimos 18 partidos
+2026-12-02T17:15:21Z,PL,4741981,2026-12-02T20:15:00Z,Bournemouth,Brighton,away,144,1,Marcó primero,10 (56%),Últimos 18 partidos
+2026-12-02T17:15:21Z,PL,4741981,2026-12-02T20:15:00Z,Bournemouth,Brighton,away,146,1,Recibió gol primero,6 (33%),Últimos 18 partidos
+2026-12-02T17:15:21Z,PL,4741981,2026-12-02T20:15:00Z,Bournemouth,Brighton,away,148,1,Empató o Ganó,14 (78%),Últimos 18 partidos
+2026-12-02T17:15:21Z,PL,4741981,2026-12-02T20:15:00Z,Bournemouth,Brighton,away,149,1,Vencedor al entretiempo,7 (39%),Últimos 18 partidos
+2026-12-02T17:15:21Z,PL,4741981,2026-12-02T20:15:00Z,Bournemouth,Brighton,away,150,1,Valla invicta,11 (61%),Últimos 18 partidos
+2026-12-02T17:15:21Z,PL,4741981,2026-12-02T20:15:00Z,Bournemouth,Brighton,away,153,2,Goles convertidos,2.06,Últimos 18 partidos
+2026-12-02T17:15:21Z,PL,4741981,2026-12-02T20:15:00Z,Bournemouth,Brighton,away,156,2,Goles recibidos,0.78,Últimos 18 partidos
+2026-12-02T17:15:21Z,PL,4741981,2026-12-02T20:15:00Z,Bournemouth,Brighton,away,159,2,Goles esperados,1.97,Últimos 18 partidos
+2026-12-02T17:15:21Z,PL,4741981,2026-12-02T20:15:00Z,Bournemouth,Brighton,away,162,2,Goles esperados recibidos,1.05,Últimos 18 partidos
+2026-12-02T17:15:21Z,PL,4741981,2026-12-02T20:15:00Z,Bournemouth,Brighton,away,165,2,Remates,18.78,Últimos 18 partidos
+2026-12-02T17:15:21Z,PL,4741981,2026-12-02T20:15:00Z,Bournemouth,Brighton,away,168,2,Remates al arco,5.78,Últimos 18 partidos
+2026-12-02T17:15:21Z,PL,4741981,2026-12-02T20:15:00Z,Bournemouth,Brighton,away,171,2,Saques de Esquina,5.61,Últimos 18 partidos
+2026-12-02T17:15:21Z,PL,4741981,2026-12-02T20:15:00Z,Bournemouth,Brighton,away,174,2,Tarjetas,2.5,Últimos 18 partidos
+2026-12-02T17:15:21Z,PL,4741981,2026-12-02T20:15:00Z,Bournemouth,Brighton,away,175,2,Penales convertidos/penales ejecutados,2/2,Últimos 18 partidos
