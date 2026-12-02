@@ -41245,3 +41245,8 @@ game_id,side,minute,added_time,half,type,subtype,player
 4741978,away,90.0,0,2,Yellow Card,,Jørgen Strand Larsen
 4741978,home,90.0,4,2,Goal,Field Goal,Levi Colwill
 4741978,home,90.0,6,2,Goal,Field Goal,Estêvão
+4741975,home,9.0,0,1,Goal,Field Goal,Florian Wirtz
+4741975,home,21.0,0,1,Yellow Card,,Trey Nyoni
+4741975,away,33.0,0,1,Goal,Field Goal,Wilson Isidor
+4741975,away,45.0,0,1,Yellow Card,,Noah Sadiki
+4741975,home,90.0,5,2,Goal,Field Goal,Bradley Barcola
