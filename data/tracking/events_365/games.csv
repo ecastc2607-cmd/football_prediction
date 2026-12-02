@@ -5027,3 +5027,5 @@ game_id,competition,start_utc,home_team,away_team,home_goals,away_goals,ht_home_
 4741975,PL,2026-12-02T19:30:00Z,Liverpool,Sunderland,2,1,1.0,1.0,True,2026-12-02T21:30:35Z
 4741976,PL,2026-12-02T19:30:00Z,Hull City,Nottingham Forest,1,1,1.0,1.0,True,2026-12-02T21:35:32Z
 4741981,PL,2026-12-02T20:15:00Z,Bournemouth,Brighton,0,0,0.0,0.0,True,2026-12-02T22:05:32Z
+4741973,PL,2026-12-02T20:15:00Z,Newcastle United,Manchester United,2,1,1.0,0.0,True,2026-12-02T22:10:26Z
+4741979,PL,2026-12-02T20:15:00Z,Brentford,Arsenal,1,1,0.0,1.0,True,2026-12-02T22:10:26Z
