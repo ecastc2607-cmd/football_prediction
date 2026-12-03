@@ -41316,3 +41316,9 @@ game_id,side,minute,added_time,half,type,subtype,player
 4896638,away,90.0,6,2,Red Card,,Andrés Mosquera
 4896638,home,90.0,14,2,Yellow Card,,Andrés Reyes
 4896638,away,90.0,14,2,Yellow Card,,Omar Fernández
+4741972,home,10.0,0,1,Yellow Card,,Jan Paul van Hecke
+4741972,away,21.0,0,1,Goal,Field Goal,Rodrigo Muniz
+4741972,away,32.0,0,1,Yellow Card,,David Affengruber
+4741972,away,44.0,0,1,Goal Disallowed,Var,Goal Disallowed
+4741972,home,60.0,0,2,Goal,Field Goal,Lucas Bergvall
+4741972,away,90.0,3,2,Yellow Card,,Bernd Leno
