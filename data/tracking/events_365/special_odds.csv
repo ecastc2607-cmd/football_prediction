@@ -67635,3 +67635,100 @@ game_id,line_type_id,market,line,option,odds,opening_odds,won
 4896639,145,Away Team - Clean Sheet,,No,1.28,1.25,True
 4896639,13,Both Teams To Score 2nd Half,,Yes,3.6,3.4,True
 4896639,13,Both Teams To Score 2nd Half,,No,1.25,1.27,False
+4896638,1,Full Time Result,,1,1.44,1.55,False
+4896638,1,Full Time Result,,X,4.16,3.8,True
+4896638,1,Full Time Result,,2,7.0,5.5,False
+4896638,14,Double Chance,,1X,1.11,1.13,True
+4896638,14,Double Chance,,12,1.21,1.24,False
+4896638,14,Double Chance,,X2,2.52,2.35,True
+4896638,12,Both Teams To Score,,Yes,1.87,1.87,True
+4896638,12,Both Teams To Score,,No,1.8,1.8,False
+4896638,3,Total Goals In Match,2.5,Under,1.98,1.88,True
+4896638,3,Total Goals In Match,2.5,Over,1.71,1.8,False
+4896638,3,Total Goals In Match,1.5,Under,3.9,3.6,False
+4896638,3,Total Goals In Match,1.5,Over,1.22,1.25,True
+4896638,3,Total Goals In Match,3.5,Under,1.39,1.34,True
+4896638,3,Total Goals In Match,3.5,Over,2.75,3.0,False
+4896638,7,First To Score,,Home,1.41,1.51,False
+4896638,7,First To Score,,No Goal,13.0,13.0,False
+4896638,7,First To Score,,Away,3.02,2.77,True
+4896638,11,Asian Handicap,-1.25,Home,2.02,2.19,False
+4896638,11,Asian Handicap,-1.25,Away,1.77,1.64,True
+4896638,11,Asian Handicap,-1.5,Home,2.31,2.44,False
+4896638,11,Asian Handicap,-1.5,Away,1.61,1.53,True
+4896638,11,Asian Handicap,-1,Home,1.77,1.94,False
+4896638,11,Asian Handicap,-1,Away,2.07,1.89,True
+4896638,15,Draw No Bet,,Home,1.18,1.19,False
+4896638,15,Draw No Bet,,Away,4.4,4.2,False
+4896638,5,1st Half Result,,1,1.93,2.0,False
+4896638,5,1st Half Result,,X,2.4,2.3,True
+4896638,5,1st Half Result,,2,5.25,5.25,False
+4896638,6,2nd Half Result,,1,1.77,1.87,False
+4896638,6,2nd Half Result,,X,2.75,2.6,True
+4896638,6,2nd Half Result,,2,5.25,5.0,False
+4896638,9,1st Half Goals,1.5,Under,1.5,1.5,False
+4896638,9,1st Half Goals,1.5,Over,2.5,2.5,True
+4896638,9,1st Half Goals,0.5,Under,3.23,3.23,False
+4896638,9,1st Half Goals,0.5,Over,1.33,1.33,True
+4896638,9,1st Half Goals,2.5,Under,1.12,1.12,True
+4896638,9,1st Half Goals,2.5,Over,6.5,6.5,False
+4896638,137,Total Corners,9.5,Under,1.83,1.72,False
+4896638,137,Total Corners,9.5,Over,1.83,2.0,True
+4896638,127,Half Time Correct Score,0-0,Yes,3.4,3.25,False
+4896638,127,Half Time Correct Score,0-1,Yes,7.5,7.5,False
+4896638,127,Half Time Correct Score,1-0,Yes,3.38,3.58,False
+4896638,127,Half Time Correct Score,1-1,Yes,8.0,8.5,True
+4896638,127,Half Time Correct Score,0-2,Yes,29.0,29.0,False
+4896638,127,Half Time Correct Score,2-0,Yes,6.5,7.5,False
+4896638,127,Half Time Correct Score,2-1,Yes,15.0,17.0,False
+4896638,127,Half Time Correct Score,1-2,Yes,34.0,34.0,False
+4896638,127,Half Time Correct Score,2-2,Yes,51.0,51.0,False
+4896638,127,Half Time Correct Score,3-0,Yes,19.0,21.0,False
+4896638,127,Half Time Correct Score,0-3,Yes,101.0,101.0,False
+4896638,127,Half Time Correct Score,1-3,Yes,126.0,101.0,False
+4896638,127,Half Time Correct Score,3-1,Yes,41.0,41.0,False
+4896638,127,Half Time Correct Score,2-3,Yes,201.0,201.0,False
+4896638,127,Half Time Correct Score,3-2,Yes,101.0,126.0,False
+4896638,127,Half Time Correct Score,4-0,Yes,51.0,51.0,False
+4896638,127,Half Time Correct Score,4-1,Yes,81.0,101.0,False
+4896638,127,Half Time Correct Score,5-0,Yes,151.0,201.0,False
+4896638,126,Correct Score,0-0,Yes,13.0,13.0,False
+4896638,126,Correct Score,1-0,Yes,7.0,7.5,False
+4896638,126,Correct Score,0-1,Yes,17.0,17.0,False
+4896638,126,Correct Score,1-1,Yes,8.0,7.5,True
+4896638,126,Correct Score,0-2,Yes,34.0,29.0,False
+4896638,126,Correct Score,2-0,Yes,7.0,7.5,False
+4896638,126,Correct Score,1-2,Yes,19.0,19.0,False
+4896638,126,Correct Score,2-1,Yes,8.0,8.5,False
+4896638,126,Correct Score,2-2,Yes,17.0,17.0,False
+4896638,126,Correct Score,3-0,Yes,9.5,11.0,False
+4896638,126,Correct Score,0-3,Yes,67.0,51.0,False
+4896638,126,Correct Score,3-1,Yes,11.0,12.0,False
+4896638,126,Correct Score,1-3,Yes,41.0,41.0,False
+4896638,126,Correct Score,3-2,Yes,23.0,23.0,False
+4896638,126,Correct Score,2-3,Yes,41.0,41.0,False
+4896638,126,Correct Score,3-3,Yes,51.0,51.0,False
+4896638,126,Correct Score,0-4,Yes,201.0,151.0,False
+4896638,126,Correct Score,4-0,Yes,17.0,21.0,False
+4896638,126,Correct Score,1-4,Yes,101.0,101.0,False
+4896638,126,Correct Score,4-1,Yes,21.0,23.0,False
+4896638,126,Correct Score,2-4,Yes,101.0,101.0,False
+4896638,126,Correct Score,4-2,Yes,41.0,41.0,False
+4896638,126,Correct Score,3-4,Yes,151.0,151.0,False
+4896638,126,Correct Score,4-3,Yes,81.0,81.0,False
+4896638,126,Correct Score,4-4,Yes,251.0,251.0,False
+4896638,126,Correct Score,5-0,Yes,34.0,41.0,False
+4896638,126,Correct Score,5-1,Yes,41.0,41.0,False
+4896638,126,Correct Score,5-2,Yes,51.0,67.0,False
+4896638,126,Correct Score,5-3,Yes,151.0,151.0,False
+4896638,126,Correct Score,6-0,Yes,67.0,81.0,False
+4896638,126,Correct Score,6-1,Yes,67.0,81.0,False
+4896638,126,Correct Score,6-2,Yes,126.0,151.0,False
+4896638,126,Correct Score,7-0,Yes,151.0,201.0,False
+4896638,126,Correct Score,7-1,Yes,201.0,81.0,False
+4896638,144,Home Team - Clean Sheet,,Yes,2.08,2.23,False
+4896638,144,Home Team - Clean Sheet,,No,1.65,1.56,True
+4896638,145,Away Team - Clean Sheet,,Yes,6.5,6.5,False
+4896638,145,Away Team - Clean Sheet,,No,1.1,1.1,True
+4896638,13,Both Teams To Score 2nd Half,,Yes,3.4,3.4,False
+4896638,13,Both Teams To Score 2nd Half,,No,1.27,1.27,True

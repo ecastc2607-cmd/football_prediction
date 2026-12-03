@@ -41304,3 +41304,15 @@ game_id,side,minute,added_time,half,type,subtype,player
 4896639,away,64.0,0,2,Goal,Field Goal,Jeison Medina
 4896639,home,68.0,0,2,Yellow Card,,Michael Barrios
 4896639,home,72.0,0,2,Goal,Field Goal,Pipe Gomez
+4896638,away,11.0,0,1,Goal,Field Goal,Nahuel Bustos
+4896638,home,16.0,0,1,Goal,Field Goal,Alfredo Morelos
+4896638,home,31.0,0,1,Yellow Card,,Marlos Moreno
+4896638,away,34.0,0,1,Yellow Card,,Helibelton Palacios
+4896638,home,70.0,0,2,Goal Disallowed,Var,Andres Felipe Román
+4896638,away,83.0,0,2,Yellow Card,,Nahuel Bustos
+4896638,home,86.0,0,2,Yellow Card,,Juan Manuel Rengifo
+4896638,home,90.0,3,2,Yellow Card,,Alfredo Morelos
+4896638,away,90.0,3,2,Yellow Card,,Hugo Rodallega
+4896638,away,90.0,6,2,Red Card,,Andrés Mosquera
+4896638,home,90.0,14,2,Yellow Card,,Andrés Reyes
+4896638,away,90.0,14,2,Yellow Card,,Omar Fernández
