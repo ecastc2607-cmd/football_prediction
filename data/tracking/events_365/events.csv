@@ -41322,3 +41322,8 @@ game_id,side,minute,added_time,half,type,subtype,player
 4741972,away,44.0,0,1,Goal Disallowed,Var,Goal Disallowed
 4741972,home,60.0,0,2,Goal,Field Goal,Lucas Bergvall
 4741972,away,90.0,3,2,Yellow Card,,Bernd Leno
+4755326,home,11.0,0,1,Goal,Field Goal,Michael Olise
+4755326,away,13.0,0,1,Woodwork,,Tom Baack
+4755326,away,76.0,0,2,Yellow Card,,Mattes Hansen
+4755326,home,85.0,0,2,Yellow Card,,Michael Olise
+4755326,home,90.0,3,2,Yellow Card,,Josip Stanišić
