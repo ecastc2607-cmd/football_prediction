@@ -1,306 +1,300 @@
 match_id,competition,season_start_year,matchday,utc_date,status,home_team,away_team,home_team_short,away_team_short,home_goals,away_goals,home_ht_goals,away_ht_goals,winner,fetched_at
-cmu2wi8fuyqyaob076bez70s8,NT,2025,6.0,2026-11-17T19:45:00Z,FINISHED,Republic of Ireland,Kosovo,Ireland,Kosovo,3,0,1.0,0.0,HOME_TEAM,2026-11-26T00:01:22Z
-cmu74hydkol0tqu07y7uhiqku,NT,2025,5.0,2026-11-14T19:45:00Z,FINISHED,Austria,Republic of Ireland,Austria,Ireland,1,0,0.0,0.0,HOME_TEAM,2026-11-26T00:01:22Z
-cmtybzfyrox5zlc07r8kshrq7,NT,2025,4.0,2026-10-04T18:45:00Z,FINISHED,Republic of Ireland,Israel,Ireland,Israel,1,1,1.0,0.0,DRAW,2026-11-26T00:01:22Z
-cmtybyimkon6alc0795ib37u0,NT,2025,3.0,2026-10-01T18:45:00Z,FINISHED,Republic of Ireland,Austria,Ireland,Austria,2,2,2.0,0.0,DRAW,2026-11-26T00:01:22Z
-cmtybyi3lon12lc07nfny1vuj,NT,2025,2.0,2026-09-27T18:45:00Z,FINISHED,Israel,Republic of Ireland,Israel,Ireland,0,3,0.0,3.0,AWAY_TEAM,2026-11-26T00:01:22Z
-cmtwihi915efiqs07ozv1v9mi,NT,2025,1.0,2026-09-24T18:45:00Z,FINISHED,Kosovo,Republic of Ireland,Kosovo,Ireland,1,0,0.0,0.0,HOME_TEAM,2026-11-26T00:01:22Z
-cmrjfzswbentdt507wo686aqz,NT,2025,,2026-06-05T23:30:00Z,FINISHED,Canada,Republic of Ireland,Canada,Ireland,1,1,1.0,0.0,DRAW,2026-11-26T00:01:22Z
-cmrjg0mgcfy1bt507i0ylgvms,NT,2025,,2026-05-28T18:45:00Z,FINISHED,Republic of Ireland,Qatar,Ireland,Qatar,1,0,1.0,0.0,HOME_TEAM,2026-11-26T00:01:22Z
-cmrjg1etth4bot507k7xv7pua,NT,2025,,2026-05-16T16:00:00Z,FINISHED,Republic of Ireland,Grenada,Ireland,Grenada,5,0,0.0,0.0,HOME_TEAM,2026-11-26T00:01:22Z
-cmrjgywv5wvtso807oqucwh0m,NT,2025,,2026-03-31T18:45:00Z,FINISHED,Republic of Ireland,North Macedonia,Ireland,North Macedonia,0,0,0.0,0.0,DRAW,2026-11-26T00:01:22Z
-cmrjhykvz6030o8074wimei72,NT,2025,,2025-06-10T18:45:00Z,FINISHED,Luxembourg,Republic of Ireland,Luxembourg,Rep. Ireland,0,0,0.0,0.0,DRAW,2026-11-26T00:01:22Z
-cmrjhya925eido807xjkm6zu5,NT,2025,,2025-06-06T18:45:00Z,FINISHED,Republic of Ireland,Senegal,Rep. Ireland,Senegal,1,1,1.0,0.0,DRAW,2026-11-26T00:01:22Z
-cmrjib3p623ioo80741zo6m3f,NT,2025,,2025-03-23T19:45:00Z,FINISHED,Republic of Ireland,Bulgaria,Republic of Ireland,Bulgaria,2,1,0.0,1.0,HOME_TEAM,2026-11-26T00:01:22Z
-cmrjiahq20nhko80744x9d42h,NT,2025,,2025-03-20T19:45:00Z,FINISHED,Bulgaria,Republic of Ireland,Bulgaria,Republic of Ireland,1,2,1.0,2.0,AWAY_TEAM,2026-11-26T00:01:22Z
-cmu74hvevok6fqu07nkbcteth,NT,2025,5.0,2026-11-14T14:00:00Z,FINISHED,Kosovo,Israel,Kosovo,Israel,0,0,0.0,0.0,DRAW,2026-11-26T00:01:22Z
-cmtybze1sowhclc07ofabwazd,NT,2025,4.0,2026-10-04T16:00:00Z,FINISHED,Kosovo,Austria,Kosovo,Austria,1,1,0.0,0.0,DRAW,2026-11-26T00:01:22Z
-cmtybyimnon6clc076077spte,NT,2025,3.0,2026-10-01T18:45:00Z,FINISHED,Israel,Kosovo,Israel,Kosovo,0,0,0.0,0.0,DRAW,2026-11-26T00:01:22Z
-cmtybyf6hom73lc07tjod6hml,NT,2025,2.0,2026-09-27T16:00:00Z,FINISHED,Austria,Kosovo,Austria,Kosovo,3,1,2.0,0.0,HOME_TEAM,2026-11-26T00:01:22Z
-cmrjfzy3tevqzt507w8unzrvk,NT,2025,,2026-06-07T18:00:00Z,FINISHED,Kosovo,Andorra CF,Kosovo,Andorra,3,0,1.0,0.0,HOME_TEAM,2026-11-26T00:01:22Z
-cmrjg0vxagcw0t50710readq2,NT,2025,,2026-05-31T14:00:00Z,FINISHED,Czechia,Kosovo,Czech Republic,Kosovo,2,1,2.0,0.0,HOME_TEAM,2026-11-26T00:01:22Z
-cmrjib2zc21tho807awgsekfd,NT,2025,,2025-03-23T17:00:00Z,FINISHED,Iceland,Kosovo,Iceland,Kosovo,1,3,1.0,2.0,AWAY_TEAM,2026-11-26T00:01:22Z
-cmrjiahpu0nheo807fc2epeap,NT,2025,,2025-03-20T19:45:00Z,FINISHED,Kosovo,Iceland,Kosovo,Iceland,2,1,1.0,1.0,HOME_TEAM,2026-11-26T00:01:22Z
-cmrjiqp2j6xkko807bpio2969,NT,2025,5.0,2024-11-15T19:45:00Z,FINISHED,Romania,Kosovo,Romania,Kosovo,3,0,,,HOME_TEAM,2026-11-26T00:01:22Z
-cmrjivfikjftxo807ke5erisf,NT,2025,4.0,2024-10-15T18:45:00Z,FINISHED,Kosovo,Cyprus,Kosovo,Cyprus,3,0,1.0,0.0,HOME_TEAM,2026-11-26T00:01:22Z
-cmrjiz9ist4x5o8079fjj9ced,NT,2025,2.0,2024-09-09T16:00:00Z,FINISHED,Cyprus,Kosovo,Cyprus,Kosovo,0,4,0.0,2.0,AWAY_TEAM,2026-11-26T00:01:22Z
-cmu2wifzyyv3hob07q9n8q607,NT,2025,6.0,2026-11-17T19:45:00Z,FINISHED,Israel,Austria,Israel,Austria,1,1,1.0,0.0,DRAW,2026-11-26T00:01:22Z
-cmtwihi8z5efgqs074k59kcha,NT,2025,1.0,2026-09-24T18:45:00Z,FINISHED,Austria,Israel,Austria,Israel,3,1,1.0,0.0,HOME_TEAM,2026-11-26T00:01:22Z
-cmrjgy5txvdm5o807mqsdwrhb,NT,2025,,2026-03-26T17:00:00Z,FINISHED,Georgia,Israel,Georgia,Israel,2,2,1.0,0.0,DRAW,2026-11-26T00:01:22Z
-cmrjhykvr602to807rtwv8v7y,NT,2025,,2025-06-10T18:45:00Z,FINISHED,Israel,Slovakia,Israel,Slovakia,1,0,0.0,0.0,HOME_TEAM,2026-11-26T00:01:22Z
-cmrjiusk8hs67o807d9zrz2rw,NT,2025,3.0,2024-10-10T18:45:00Z,FINISHED,Israel,France,Israel,France,1,4,1.0,2.0,AWAY_TEAM,2026-11-26T00:01:22Z
-cmrjiz9x1t686o807ogr8bg8d,NT,2025,2.0,2024-09-09T18:45:00Z,FINISHED,Israel,Italy,Israel,Italy,1,2,0.0,1.0,AWAY_TEAM,2026-11-26T00:01:22Z
-cmrjjabgyji5zo807xrjpwwxw,NT,2025,,2024-06-11T16:00:00Z,FINISHED,Belarus,Israel,Belarus,Israel,0,4,0.0,3.0,AWAY_TEAM,2026-11-26T00:01:22Z
-cmrjfzosiehtwt507yea76s5j,NT,2025,,2026-06-01T18:45:00Z,FINISHED,Austria,Tunisia,Austria,Tunisia,1,0,0.0,0.0,HOME_TEAM,2026-11-26T00:01:22Z
-cmrjgywwiwvuro807zoc4830z,NT,2025,,2026-03-31T18:45:00Z,FINISHED,Austria,Korea Republic,Austria,South Korea,1,0,0.0,0.0,HOME_TEAM,2026-11-26T00:01:22Z
-cmrjgy8h5vjlpo807ul3viwvw,NT,2025,,2026-03-27T17:00:00Z,FINISHED,Austria,Ghana,Austria,Ghana,5,1,1.0,0.0,HOME_TEAM,2026-11-26T00:01:22Z
-cmu74i6zqonl4qu07dlji36vk,NT,2025,6.0,2026-11-17T19:45:00Z,FINISHED,Bosnia-Herzegovina,Romania,Bosnia & Herzegovina,Romania,2,1,1.0,1.0,HOME_TEAM,2026-11-26T00:01:22Z
-cmu74hydxol0zqu07kjksqk3c,NT,2025,5.0,2026-11-14T19:45:00Z,FINISHED,Sweden,Bosnia-Herzegovina,Sweden,Bosnia & Herzegovina,3,2,3.0,0.0,HOME_TEAM,2026-11-26T00:01:22Z
-cmtybzh0ooxh5lc073ojrtve2,NT,2025,4.0,2026-10-05T18:45:00Z,FINISHED,Bosnia-Herzegovina,Poland,Bosnia & Herzegovina,Poland,1,0,0.0,0.0,HOME_TEAM,2026-11-26T00:01:22Z
-cmtybylh9onz2lc070mvahuor,NT,2025,3.0,2026-10-02T18:45:00Z,FINISHED,Bosnia-Herzegovina,Sweden,Bosnia & Herzegovina,Sweden,1,1,0.0,0.0,DRAW,2026-11-26T00:01:22Z
-cmtybyjsyonizlc07f4rj6ipb,NT,2025,2.0,2026-09-28T18:45:00Z,FINISHED,Romania,Bosnia-Herzegovina,Romania,Bosnia & Herzegovina,2,4,1.0,3.0,AWAY_TEAM,2026-11-26T00:01:22Z
-cmtybxybyogn1lc07fafc74yj,NT,2025,1.0,2026-09-25T18:45:00Z,FINISHED,Poland,Bosnia-Herzegovina,Poland,Bosnia & Herzegovina,0,0,0.0,0.0,DRAW,2026-11-26T00:01:22Z
-cmrjg0ntog0jnt5072nwof0gz,NT,2025,,2026-05-29T18:30:00Z,FINISHED,Bosnia-Herzegovina,North Macedonia,Bosnia & Herzegovina,North Macedonia,0,0,0.0,0.0,DRAW,2026-11-26T00:01:22Z
-cmrjhykbi5yk3o807gujqg4xx,NT,2025,,2025-06-10T16:00:00Z,FINISHED,Slovenia,Bosnia-Herzegovina,Slovenia,Bosnia,2,1,0.0,0.0,HOME_TEAM,2026-11-26T00:01:22Z
-cmrjizbhotbito807q3k6cum3,NT,2025,2.0,2024-09-10T18:45:00Z,FINISHED,Hungary,Bosnia-Herzegovina,Hungary,Bosnia-Herzegovina,0,0,0.0,0.0,DRAW,2026-11-26T00:01:22Z
-cmrjj1tzn00ibo807bdbmpirv,NT,2025,1.0,2024-09-07T18:45:00Z,FINISHED,Netherlands,Bosnia-Herzegovina,Netherlands,Bosnia-Herzegovina,5,2,2.0,1.0,HOME_TEAM,2026-11-26T00:01:22Z
-cmrjjbqffmur9o807nzxqp76z,NT,2025,,2024-06-09T18:45:00Z,FINISHED,Italy,Bosnia-Herzegovina,Italy,Bosnia-Herzegovina,1,0,1.0,0.0,HOME_TEAM,2026-11-26T00:01:22Z
-cmu74hydsol0xqu07g2btsjke,NT,2025,5.0,2026-11-14T19:45:00Z,FINISHED,Romania,Poland,Romania,Poland,2,1,0.0,0.0,HOME_TEAM,2026-11-26T00:01:22Z
-cmtybzho2oxnilc07rckwtbf9,NT,2025,4.0,2026-10-05T18:45:00Z,FINISHED,Romania,Sweden,Romania,Sweden,0,1,0.0,1.0,AWAY_TEAM,2026-11-26T00:01:22Z
-cmtybylhdonz6lc07p5r9lkgf,NT,2025,3.0,2026-10-02T18:45:00Z,FINISHED,Poland,Romania,Poland,Romania,6,0,1.0,0.0,HOME_TEAM,2026-11-26T00:01:22Z
-cmtybxyc0ogn3lc07jcklab2o,NT,2025,1.0,2026-09-25T18:45:00Z,FINISHED,Sweden,Romania,Sweden,Romania,2,1,2.0,1.0,HOME_TEAM,2026-11-26T00:01:22Z
-cmrjgywv5wvtto807knzaxdow,NT,2025,,2026-03-31T18:45:00Z,FINISHED,Slovakia,Romania,Slovakia,Romania,2,0,1.0,0.0,HOME_TEAM,2026-11-26T00:01:22Z
-cmrjiv4r5ilexo807i6itelqi,NT,2025,3.0,2024-10-12T18:45:00Z,FINISHED,Cyprus,Romania,Cyprus,Romania,0,3,0.0,3.0,AWAY_TEAM,2026-11-26T00:01:22Z
-cmu74i6zsonl6qu07jmw5xqcs,NT,2025,6.0,2026-11-17T19:45:00Z,FINISHED,Hungary,Northern Ireland,Hungary,Northern Ireland,1,1,1.0,0.0,DRAW,2026-11-26T00:01:22Z
-cmu74hxsookuqqu07lde168ri,NT,2025,5.0,2026-11-14T17:00:00Z,FINISHED,Georgia,Hungary,Georgia,Hungary,0,2,0.0,0.0,AWAY_TEAM,2026-11-26T00:01:22Z
-cmtybzho6oxnklc07hu48affq,NT,2025,4.0,2026-10-05T18:45:00Z,FINISHED,Ukraine,Hungary,Ukraine,Hungary,1,2,0.0,0.0,AWAY_TEAM,2026-11-26T00:01:22Z
-cmtybylhbonz4lc07dsgm71wt,NT,2025,3.0,2026-10-02T18:45:00Z,FINISHED,Hungary,Georgia,Hungary,Georgia,1,0,1.0,0.0,HOME_TEAM,2026-11-26T00:01:22Z
-cmtybyjsvonixlc076g7y4vdm,NT,2025,2.0,2026-09-28T18:45:00Z,FINISHED,Northern Ireland,Hungary,Northern Ireland,Hungary,0,0,0.0,0.0,DRAW,2026-11-26T00:01:22Z
-cmtybxybwogmzlc07nfhpcfmg,NT,2025,1.0,2026-09-25T18:45:00Z,FINISHED,Hungary,Ukraine,Hungary,Ukraine,0,1,0.0,1.0,AWAY_TEAM,2026-11-26T00:01:22Z
-cmrjfzzt6ez0nt507uayavpq9,NT,2025,,2026-06-09T17:00:00Z,FINISHED,Hungary,Kazakhstan,Hungary,Kazakhstan,3,1,0.0,1.0,HOME_TEAM,2026-11-26T00:01:22Z
-cmrjhykej5ymio807flnwpdwr,NT,2025,,2025-06-10T16:00:00Z,FINISHED,Azerbaijan,Hungary,Azerbaijan,Hungary,1,2,1.0,2.0,AWAY_TEAM,2026-11-26T00:01:22Z
-cmrjhy9yd5dwyo8072jxndqt1,NT,2025,,2025-06-06T17:30:00Z,FINISHED,Hungary,Sweden,Hungary,Sweden,0,2,0.0,0.0,AWAY_TEAM,2026-11-26T00:01:22Z
-cmrjib2ys21t3o807vxdg1wzt,NT,2025,,2025-03-23T17:00:00Z,FINISHED,Hungary,Türkiye,Hungary,Türkiye,0,3,0.0,2.0,AWAY_TEAM,2026-11-26T00:01:22Z
-cmrjiah940lzno807nmg9n7yj,NT,2025,,2025-03-20T17:00:00Z,FINISHED,Türkiye,Hungary,Türkiye,Hungary,3,1,1.0,1.0,HOME_TEAM,2026-11-26T00:01:22Z
-cmrjj1tzk00i7o80788t8r44i,NT,2025,1.0,2024-09-07T18:45:00Z,FINISHED,Germany,Hungary,Germany,Hungary,5,0,1.0,0.0,HOME_TEAM,2026-11-26T00:01:22Z
-cmu74hydnol0vqu077zutn0u9,NT,2025,5.0,2026-11-14T19:45:00Z,FINISHED,Northern Ireland,Ukraine,Northern Ireland,Ukraine,1,0,0.0,0.0,HOME_TEAM,2026-11-26T00:01:22Z
-cmtybzhnyoxnglc073x0jtun9,NT,2025,4.0,2026-10-05T18:45:00Z,FINISHED,Northern Ireland,Georgia,Northern Ireland,Georgia,0,0,0.0,0.0,DRAW,2026-11-26T00:01:22Z
-cmtybylhfonz8lc076dbnmgdc,NT,2025,3.0,2026-10-02T18:45:00Z,FINISHED,Ukraine,Northern Ireland,Ukraine,Northern Ireland,0,3,0.0,2.0,AWAY_TEAM,2026-11-26T00:01:22Z
-cmtybxxp5ogcflc07mvilawvl,NT,2025,1.0,2026-09-25T16:00:00Z,FINISHED,Georgia,Northern Ireland,Georgia,Northern Ireland,0,1,0.0,0.0,AWAY_TEAM,2026-11-26T00:01:22Z
-cmrjfzr9rekwpt507xjbhzb0h,NT,2025,,2026-06-04T16:00:00Z,FINISHED,Northern Ireland,Guinea,Northern Ireland,Guinea,1,0,1.0,0.0,HOME_TEAM,2026-11-26T00:01:22Z
-cmrjgywvkwvu3o807dc7dqjpf,NT,2025,,2026-03-31T18:45:00Z,FINISHED,Wales,Northern Ireland,Wales,Northern Ireland,1,1,0.0,1.0,DRAW,2026-11-26T00:01:22Z
-cmrjhykvm602ro807z0grpm5r,NT,2025,,2025-06-10T18:45:00Z,FINISHED,Northern Ireland,Iceland,N. Ireland,Iceland,1,0,1.0,0.0,HOME_TEAM,2026-11-26T00:01:22Z
-cmrjib7mr2eyno807nm7tno60,NT,2025,,2025-03-25T18:00:00Z,FINISHED,Sweden,Northern Ireland,Sweden,Northern Ireland,5,1,2.0,0.0,HOME_TEAM,2026-11-26T00:01:22Z
-cmrjiak4b0tevo80795jamwf7,NT,2025,,2025-03-21T19:45:00Z,FINISHED,Northern Ireland,Switzerland,Northern Ireland,Switzerland,1,1,1.0,1.0,DRAW,2026-11-26T00:01:22Z
-cmrjiqp316xl0o807cqcwtl4t,NT,2025,5.0,2024-11-15T19:45:00Z,FINISHED,Northern Ireland,Belarus,Northern Ireland,Belarus,2,0,0.0,0.0,HOME_TEAM,2026-11-26T00:01:22Z
-cmrjivfitjfu5o80702k8o1ch,NT,2025,4.0,2024-10-15T18:45:00Z,FINISHED,Northern Ireland,Bulgaria,Northern Ireland,Bulgaria,5,0,3.0,0.0,HOME_TEAM,2026-11-26T00:01:22Z
-cmrjiv4rcilf1o807pfja48kq,NT,2025,3.0,2024-10-12T18:45:00Z,FINISHED,Belarus,Northern Ireland,Belarus,Northern Ireland,0,0,0.0,0.0,DRAW,2026-11-26T00:01:22Z
-cmu74i6zzonlcqu07eac24t8b,NT,2025,6.0,2026-11-17T19:45:00Z,FINISHED,Poland,Sweden,Poland,Sweden,1,1,1.0,1.0,DRAW,2026-11-26T00:01:22Z
-cmtybyjubonj1lc07bxo4op9h,NT,2025,2.0,2026-09-28T18:45:00Z,FINISHED,Sweden,Poland,Sweden,Poland,3,1,1.0,1.0,HOME_TEAM,2026-11-26T00:01:22Z
-cmrjfzqghejx2t507tobsu4dr,NT,2025,,2026-06-03T18:45:00Z,FINISHED,Poland,Nigeria,Poland,Nigeria,2,2,1.0,1.0,DRAW,2026-11-26T00:01:22Z
-cmrjg0wjdgdjlt50735qnmeg6,NT,2025,,2026-05-31T15:30:00Z,FINISHED,Poland,Ukraine,Poland,Ukraine,0,2,0.0,2.0,AWAY_TEAM,2026-11-26T00:01:22Z
-cmrjhya8w5eibo807ev32vvm6,NT,2025,,2025-06-06T18:45:00Z,FINISHED,Poland,Moldova,Poland,Moldova,2,0,1.0,0.0,HOME_TEAM,2026-11-26T00:01:22Z
-cmrjj20yk0jnlo807ozodv3dh,NT,2025,2.0,2024-09-08T18:45:00Z,FINISHED,Croatia,Poland,Croatia,Poland,1,0,0.0,0.0,HOME_TEAM,2026-11-26T00:01:22Z
-cmrjfzrbaekxzt507qx162iw9,NT,2025,,2026-06-04T17:00:00Z,FINISHED,Sweden,Greece,Sweden,Greece,2,2,0.0,1.0,DRAW,2026-11-26T00:01:22Z
-cmrjiaupy1hjqo80700uz1vl5,NT,2025,,2025-03-22T17:00:00Z,FINISHED,Luxembourg,Sweden,Luxembourg,Sweden,1,0,1.0,0.0,HOME_TEAM,2026-11-26T00:01:22Z
-cmrjivdcrj8pdo807lguor7hl,NT,2025,4.0,2024-10-14T18:45:00Z,FINISHED,Estonia,Sweden,Estonia,Sweden,0,3,0.0,2.0,AWAY_TEAM,2026-11-26T00:01:22Z
-cmrjiuvh4hzyjo807q12rybjd,NT,2025,3.0,2024-10-11T18:45:00Z,FINISHED,Slovakia,Sweden,Slovakia,Sweden,2,2,1.0,2.0,DRAW,2026-11-26T00:01:22Z
-cmrjj20y70jnao807k1i6zz29,NT,2025,2.0,2024-09-08T18:45:00Z,FINISHED,Sweden,Estonia,Sweden,Estonia,3,0,3.0,0.0,HOME_TEAM,2026-11-26T00:01:22Z
-cmu74i702onlequ07pcjosqjs,NT,2025,6.0,2026-11-17T19:45:00Z,FINISHED,Ukraine,Georgia,Ukraine,Georgia,1,0,1.0,0.0,HOME_TEAM,2026-11-26T00:01:22Z
-cmtybyjryoni5lc070ienqvdo,NT,2025,2.0,2026-09-28T16:00:00Z,FINISHED,Georgia,Ukraine,Georgia,Ukraine,0,0,0.0,0.0,DRAW,2026-11-26T00:01:22Z
-cmrjfzxwqevijt507himhp2gh,NT,2025,,2026-06-07T16:30:00Z,FINISHED,Denmark,Ukraine,Denmark,Ukraine,2,1,2.0,1.0,HOME_TEAM,2026-11-26T00:01:22Z
-cmrjhyktj6017o8076nw9vuoj,NT,2025,,2025-06-10T21:00:00Z,FINISHED,New Zealand,Ukraine,New Zealand,Ukraine,1,2,0.0,0.0,AWAY_TEAM,2026-11-26T00:01:22Z
-cmrjhyeeu5m6no807p9cddyc8,NT,2025,,2025-06-07T19:35:00Z,FINISHED,Canada,Ukraine,Canada,Ukraine,4,2,3.0,0.0,HOME_TEAM,2026-11-26T00:01:22Z
-cmrjiahp80ngyo807i73oju0q,NT,2025,,2025-03-20T19:45:00Z,FINISHED,Ukraine,Belgium,Ukraine,Belgium,3,1,0.0,1.0,HOME_TEAM,2026-11-26T00:01:22Z
-cmrjjabgmji5no807fh9tp9xz,NT,2025,,2024-06-11T16:00:00Z,FINISHED,Moldova,Ukraine,Moldova,Ukraine,0,4,0.0,2.0,AWAY_TEAM,2026-11-26T00:01:22Z
-cmrjgyqrcwg2ho807tsouwye6,NT,2025,,2026-03-29T13:00:00Z,FINISHED,Lithuania,Georgia,Lithuania,Georgia,0,2,0.0,0.0,AWAY_TEAM,2026-11-26T00:01:22Z
-cmrjhyhvc5t2ao807a6pvojp7,NT,2025,,2025-06-08T16:00:00Z,FINISHED,Georgia,Cabo Verde,Georgia,Cabo Verde,1,1,1.0,0.0,DRAW,2026-11-26T00:01:22Z
-cmrjib1gg1y1xo807g4s6rw5s,NT,2025,,2025-03-23T14:00:00Z,FINISHED,Georgia,Armenia,Georgia,Armenia,6,1,5.0,0.0,HOME_TEAM,2026-11-26T00:01:22Z
-cmrjiah950lzpo80795qefqbm,NT,2025,,2025-03-20T17:00:00Z,FINISHED,Armenia,Georgia,Armenia,Georgia,0,3,0.0,2.0,AWAY_TEAM,2026-11-26T00:01:22Z
-cmrjj1rkxztoto807cw7spa0w,NT,2025,1.0,2024-09-07T16:00:00Z,FINISHED,Georgia,Czechia,Georgia,Czechia,4,1,1.0,0.0,HOME_TEAM,2026-11-26T00:01:22Z
-cmu74i704onlgqu07omohxmnh,NT,2025,6.0,2026-11-17T19:45:00Z,FINISHED,Denmark,Norway,Denmark,Norway,2,3,2.0,1.0,AWAY_TEAM,2026-11-26T00:01:22Z
-cmu74hye2ol11qu073lnoac7t,NT,2025,5.0,2026-11-14T19:45:00Z,FINISHED,Portugal,Denmark,Portugal,Denmark,1,4,0.0,1.0,AWAY_TEAM,2026-11-26T00:01:22Z
-cmtybzfyyox67lc07mwj1bsud,NT,2025,4.0,2026-10-04T18:45:00Z,FINISHED,Wales,Denmark,Wales,Denmark,0,1,0.0,0.0,AWAY_TEAM,2026-11-26T00:01:22Z
-cmtybyimqon6elc07l6ir3b2n,NT,2025,3.0,2026-10-01T18:45:00Z,FINISHED,Denmark,Portugal,Denmark,Portugal,2,4,1.0,2.0,AWAY_TEAM,2026-11-26T00:01:22Z
-cmtybyf7lom75lc07ep98uxx9,NT,2025,2.0,2026-09-27T16:00:00Z,FINISHED,Denmark,Wales,Denmark,Wales,2,0,0.0,0.0,HOME_TEAM,2026-11-26T00:01:22Z
-cmtwihi955efmqs07krxb1g5t,NT,2025,1.0,2026-09-24T18:45:00Z,FINISHED,Norway,Denmark,Norway,Denmark,3,2,2.0,1.0,HOME_TEAM,2026-11-26T00:01:22Z
-cmrjfzqd3ejuyt507soepradz,NT,2025,,2026-06-03T18:00:00Z,FINISHED,Congo DR,Denmark,D.R. Congo,Denmark,0,0,0.0,0.0,DRAW,2026-11-26T00:01:22Z
-cmrjiahod0nglo807iujshbel,NT,2025,,2025-03-20T19:45:00Z,FINISHED,Denmark,Portugal,Denmark,Portugal,1,0,0.0,0.0,HOME_TEAM,2026-11-26T00:01:22Z
-cmrjj1zrq0ftwo807grpgf4ux,NT,2025,2.0,2024-09-08T16:00:00Z,FINISHED,Denmark,Serbia,Denmark,Serbia,2,0,1.0,0.0,HOME_TEAM,2026-11-26T00:01:22Z
-cmu74hxstokusqu07d79pba3x,NT,2025,5.0,2026-11-14T17:00:00Z,FINISHED,Norway,Wales,Norway,Wales,3,1,0.0,0.0,HOME_TEAM,2026-11-26T00:01:22Z
-cmtybzfyxox65lc07xfksjpqx,NT,2025,4.0,2026-10-04T18:45:00Z,FINISHED,Portugal,Norway,Portugal,Norway,2,1,1.0,1.0,HOME_TEAM,2026-11-26T00:01:22Z
-cmtybyioqon6klc07vvs2jrbv,NT,2025,3.0,2026-10-01T18:45:00Z,FINISHED,Wales,Norway,Wales,Norway,2,1,1.0,1.0,HOME_TEAM,2026-11-26T00:01:22Z
-cmtybyi3son1alc07ndunqpnu,NT,2025,2.0,2026-09-27T18:45:00Z,FINISHED,Norway,Portugal,Norway,Portugal,1,2,0.0,1.0,AWAY_TEAM,2026-11-26T00:01:22Z
-cmrjfzyj2ewiot507ww92x6uo,NT,2025,,2026-06-07T19:00:00Z,FINISHED,Morocco,Norway,Morocco,Norway,1,1,1.0,0.0,DRAW,2026-11-26T00:01:22Z
-cmrjgyw9jwttpo807l4ibarhh,NT,2025,,2026-03-31T16:00:00Z,FINISHED,Norway,Switzerland,Norway,Switzerland,0,0,0.0,0.0,DRAW,2026-11-26T00:01:22Z
-cmrjgy9nqvljro8071u14poda,NT,2025,,2026-03-27T19:45:00Z,FINISHED,Netherlands,Norway,Netherlands,Norway,2,1,1.0,1.0,HOME_TEAM,2026-11-26T00:01:22Z
-cmu74i705onliqu07o6dcn4gw,NT,2025,6.0,2026-11-17T19:45:00Z,FINISHED,Wales,Portugal,Wales,Portugal,2,3,2.0,2.0,AWAY_TEAM,2026-11-26T00:01:22Z
-cmtwihi965efoqs07u7pf5h0z,NT,2025,1.0,2026-09-24T18:45:00Z,FINISHED,Portugal,Wales,Portugal,Wales,1,0,1.0,0.0,HOME_TEAM,2026-11-26T00:01:22Z
-cmrjfzp94eijot507ks640iny,NT,2025,,2026-06-02T18:45:00Z,FINISHED,Wales,Ghana,Wales,Ghana,1,1,0.0,0.0,DRAW,2026-11-26T00:01:22Z
-cmrjg0129f1d2t5071w0l0esn,NT,2025,,2026-06-10T19:45:00Z,FINISHED,Portugal,Nigeria,Portugal,Nigeria,2,1,1.0,1.0,HOME_TEAM,2026-11-26T00:01:22Z
-cmrjfzvbvergut507esea33mg,NT,2025,,2026-06-06T17:45:00Z,FINISHED,Portugal,Chile,Portugal,Chile,2,1,0.0,0.0,HOME_TEAM,2026-11-26T00:01:22Z
-cmrjgyxhkwxyko807mjlx9jhk,NT,2025,,2026-03-31T23:00:00Z,FINISHED,United States,Portugal,USA,Portugal,0,2,0.0,1.0,AWAY_TEAM,2026-11-26T00:01:22Z
-cmrjj20xw0jn2o807ljo91gcl,NT,2025,2.0,2024-09-08T18:45:00Z,FINISHED,Portugal,Scotland,Portugal,Scotland,2,1,0.0,1.0,HOME_TEAM,2026-11-26T00:01:22Z
-cmu74i64woncrqu072oasmw7r,NT,2025,6.0,2026-11-16T19:45:00Z,FINISHED,Gibraltar,Malta,Gibraltar,Malta,1,1,0.0,1.0,DRAW,2026-11-26T00:01:22Z
-cmu74hrxsoj6yqu07e19u5jea,NT,2025,5.0,2026-11-13T19:45:00Z,FINISHED,Andorra CF,Gibraltar,Andorra,Gibraltar,2,0,2.0,0.0,HOME_TEAM,2026-11-26T00:01:22Z
-cmtybzhs0oxnulc07tuhuknbl,NT,2025,,2026-10-05T18:45:00Z,FINISHED,Liechtenstein,Gibraltar,Liechtenstein,Gibraltar,0,2,0.0,1.0,AWAY_TEAM,2026-11-26T00:01:22Z
-cmtybyimion68lc072plmqscf,NT,2025,3.0,2026-10-01T18:45:00Z,FINISHED,Malta,Gibraltar,Malta,Gibraltar,1,1,0.0,0.0,DRAW,2026-11-26T00:01:22Z
-cmtybyf6eom71lc07iuy63bmo,NT,2025,2.0,2026-09-27T16:00:00Z,FINISHED,Gibraltar,Andorra CF,Gibraltar,Andorra,0,0,0.0,0.0,DRAW,2026-11-26T00:01:22Z
-cmtx4epgrnccgqs07ex36sxgh,NT,2025,,2026-09-23T16:00:00Z,FINISHED,Gibraltar,São Tomé e Príncipe,Gibraltar,Sao Tome and Principe,0,0,0.0,0.0,DRAW,2026-11-26T00:01:22Z
-cmrjhkatj9xzzo807y0zd1888,NT,2025,,2025-10-08T17:00:00Z,FINISHED,Gibraltar,New Caledonia,Gibraltar,New Caledonia,0,2,0.0,0.0,AWAY_TEAM,2026-11-26T00:01:22Z
-cmrjhol0ok0lzo807iykfw24l,NT,2025,,2025-09-04T16:00:00Z,FINISHED,Gibraltar,Albania,Gibraltar,Albania,0,1,0.0,0.0,AWAY_TEAM,2026-11-26T00:01:22Z
-cmrjiopt31i83o807ofqee966,NT,2025,,2024-11-19T17:00:00Z,FINISHED,Gibraltar,Moldova,Gibraltar,Moldova,1,1,0.0,1.0,DRAW,2026-11-26T00:01:22Z
-cmrjj1fs1z0q0o807bdudy68s,NT,2025,,2024-09-04T16:00:00Z,FINISHED,Gibraltar,Andorra CF,Gibraltar,Andorra,1,0,1.0,0.0,HOME_TEAM,2026-11-26T00:01:22Z
-cmvm0uvckc0n9nv088f9hcy2j,NT,2025,,2026-11-12T17:30:00Z,FINISHED,Malta,Eswatini,Malta,Eswatini,1,1,0.0,1.0,DRAW,2026-11-26T00:01:22Z
-cmtybze1powhalc07ee6bsx6e,NT,2025,4.0,2026-10-04T16:00:00Z,FINISHED,Malta,Andorra CF,Malta,Andorra,1,0,0.0,0.0,HOME_TEAM,2026-11-26T00:01:22Z
-cmtybyh52omq0lc07q7vdcacu,NT,2025,,2026-09-27T16:30:00Z,FINISHED,Malta,Liechtenstein,Malta,Liechtenstein,2,0,1.0,0.0,HOME_TEAM,2026-11-26T00:01:22Z
-cmtwihhyl5eceqs07b162z0vo,NT,2025,1.0,2026-09-24T16:00:00Z,FINISHED,Andorra CF,Malta,Andorra,Malta,1,2,1.0,1.0,AWAY_TEAM,2026-11-26T00:01:22Z
-cmrjfzsm9en7jt5072gpqhapm,NT,2025,,2026-06-05T18:00:00Z,FINISHED,Azerbaijan,Malta,Azerbaijan,Malta,0,2,0.0,0.0,AWAY_TEAM,2026-11-26T00:01:22Z
-cmrjjabhpji6jo807il4wn3x3,NT,2025,,2024-06-11T16:00:00Z,FINISHED,Greece,Malta,Greece,Malta,2,0,2.0,0.0,HOME_TEAM,2026-11-26T00:01:22Z
-cmu74i64yonctqu07wxtdo8hs,NT,2025,6.0,2026-11-16T19:45:00Z,FINISHED,North Macedonia,Slovenia,North Macedonia,Slovenia,0,3,0.0,1.0,AWAY_TEAM,2026-11-26T00:01:22Z
-cmu74hrxwoj72qu07xk6jxz30,NT,2025,5.0,2026-11-13T19:45:00Z,FINISHED,Scotland,North Macedonia,Scotland,North Macedonia,2,1,0.0,0.0,HOME_TEAM,2026-11-26T00:01:22Z
-cmtybzkb4oycwlc07qcdqopwl,NT,2025,4.0,2026-10-06T18:45:00Z,FINISHED,Switzerland,North Macedonia,Switzerland,North Macedonia,3,0,1.0,0.0,HOME_TEAM,2026-11-26T00:01:22Z
-cmtksvwytrdfao607l5gjr045,NT,2025,3.0,2026-10-03T18:45:00Z,FINISHED,North Macedonia,Scotland,North Macedonia,Scotland,0,2,0.0,1.0,AWAY_TEAM,2026-11-26T00:01:22Z
-cmt66yba9zsfkt1077luabeia,NT,2025,2.0,2026-09-29T18:45:00Z,FINISHED,Slovenia,North Macedonia,Slovenia,North Macedonia,2,0,0.0,0.0,HOME_TEAM,2026-11-26T00:01:22Z
-cmtyby86sokajlc07axzhp8ez,NT,2025,1.0,2026-09-26T18:45:00Z,FINISHED,North Macedonia,Switzerland,North Macedonia,Switzerland,0,3,0.0,2.0,AWAY_TEAM,2026-11-26T00:01:22Z
-cmrjfzofreh5ft507wldekw35,NT,2025,,2026-06-01T17:30:00Z,FINISHED,Türkiye,North Macedonia,Turkey,North Macedonia,4,0,2.0,0.0,HOME_TEAM,2026-11-26T00:01:22Z
-cmrjhdk2tv3woo807b7ym79w4,NT,2025,,2025-11-13T17:00:00Z,FINISHED,North Macedonia,Latvia,North Macedonia,Latvia,0,0,0.0,0.0,DRAW,2026-11-26T00:01:22Z
-cmrjhol1kk0mno807fpyt63h1,NT,2025,,2025-09-04T15:00:00Z,FINISHED,Saudi Arabia,North Macedonia,Saudi Arabia,N. Macedonia,2,1,1.0,1.0,HOME_TEAM,2026-11-26T00:01:22Z
-cmrjiqn9f6skro807uo3pg2ps,NT,2025,5.0,2024-11-14T19:45:00Z,FINISHED,North Macedonia,Latvia,North Macedonia,Latvia,1,0,0.0,0.0,HOME_TEAM,2026-11-26T00:01:22Z
-cmrjivbdjj25fo807pt8e59dr,NT,2025,4.0,2024-10-13T16:00:00Z,FINISHED,Armenia,North Macedonia,Armenia,North Macedonia,0,2,0.0,0.0,AWAY_TEAM,2026-11-26T00:01:22Z
-cmrjius64hqwjo807q7oh9h5l,NT,2025,3.0,2024-10-10T16:00:00Z,FINISHED,Latvia,North Macedonia,Latvia,North Macedonia,0,3,0.0,1.0,AWAY_TEAM,2026-11-26T00:01:22Z
-cmrjizbhytbiyo807lc1sny2x,NT,2025,2.0,2024-09-10T18:45:00Z,FINISHED,North Macedonia,Armenia,North Macedonia,Armenia,2,0,0.0,0.0,HOME_TEAM,2026-11-26T00:01:22Z
-cmu74hrxyoj74qu077giycdby,NT,2025,5.0,2026-11-13T19:45:00Z,FINISHED,Slovenia,Switzerland,Slovenia,Switzerland,0,0,0.0,0.0,DRAW,2026-11-26T00:01:22Z
-cmtybzkazoyculc07rohzt0q5,NT,2025,4.0,2026-10-06T18:45:00Z,FINISHED,Scotland,Slovenia,Scotland,Slovenia,1,2,1.0,0.0,AWAY_TEAM,2026-11-26T00:01:22Z
-cmtksvwywrdfco607jhxec724,NT,2025,3.0,2026-10-03T18:45:00Z,FINISHED,Switzerland,Slovenia,Switzerland,Slovenia,2,1,2.0,1.0,HOME_TEAM,2026-11-26T00:01:22Z
-cmtyby2i2oim2lc075is3t6pc,NT,2025,1.0,2026-09-26T13:00:00Z,FINISHED,Slovenia,Scotland,Slovenia,Scotland,0,0,0.0,0.0,DRAW,2026-11-26T00:01:22Z
-cmrjfzr1kekjyt507g4g63sgv,NT,2025,,2026-06-04T16:00:00Z,FINISHED,Slovenia,Cyprus,Slovenia,Cyprus,1,1,0.0,1.0,DRAW,2026-11-26T00:01:22Z
-cmrjiahq50nhmo807aulpecdo,NT,2025,,2025-03-20T19:45:00Z,FINISHED,Slovakia,Slovenia,Slovakia,Slovenia,0,0,0.0,0.0,DRAW,2026-11-26T00:01:22Z
-cmu74i652oncvqu07401wyxf3,NT,2025,6.0,2026-11-16T19:45:00Z,FINISHED,Switzerland,Scotland,Switzerland,Scotland,4,0,1.0,0.0,HOME_TEAM,2026-11-26T00:01:22Z
-cmt66yc3pzskdt1070c23k5uo,NT,2025,2.0,2026-09-29T18:45:00Z,FINISHED,Scotland,Switzerland,Scotland,Switzerland,0,3,0.0,1.0,AWAY_TEAM,2026-11-26T00:01:22Z
-cmrjfzw0eesm8t507lf0o329w,NT,2025,,2026-06-06T19:00:00Z,FINISHED,Switzerland,Australia,Switzerland,Australia,1,1,1.0,0.0,DRAW,2026-11-26T00:01:22Z
-cmrjg0vb9gbxwt507xg5cirb6,NT,2025,,2026-05-31T13:00:00Z,FINISHED,Switzerland,Jordan,Switzerland,Jordan,4,1,3.0,0.0,HOME_TEAM,2026-11-26T00:01:22Z
-cmrjgy9qvvlm5o8076w9eezbw,NT,2025,,2026-03-27T19:45:00Z,FINISHED,Switzerland,Germany,Switzerland,Germany,3,4,2.0,2.0,AWAY_TEAM,2026-11-26T00:01:22Z
-cmrjib83b2ga2o807ujfdjna5,NT,2025,,2025-03-25T19:45:00Z,FINISHED,Switzerland,Luxembourg,Switzerland,Luxembourg,3,1,3.0,0.0,HOME_TEAM,2026-11-26T00:01:22Z
-cmrjj20y10jn6o8073osgm6r3,NT,2025,2.0,2024-09-08T18:45:00Z,FINISHED,Switzerland,Spain,Switzerland,Spain,1,4,1.0,2.0,AWAY_TEAM,2026-11-26T00:01:22Z
-cmrjfzw1sesnet5075epcg5m6,NT,2025,,2026-06-06T20:00:00Z,FINISHED,Bolivia,Scotland,Bolivia,Scotland,0,4,0.0,4.0,AWAY_TEAM,2026-11-26T00:01:22Z
-cmrjhyjko5wnvo807ehhvohbr,NT,2025,,2025-06-09T16:00:00Z,FINISHED,Liechtenstein,Scotland,Liechtenstein,Scotland,0,4,0.0,2.0,AWAY_TEAM,2026-11-26T00:01:22Z
-cmrjhyack5ekro807s1ys2w9h,NT,2025,,2025-06-06T18:45:00Z,FINISHED,Scotland,Iceland,Scotland,Iceland,1,3,1.0,2.0,AWAY_TEAM,2026-11-26T00:01:22Z
-cmrjib2z521tdo807oyzrcwjh,NT,2025,,2025-03-23T17:00:00Z,FINISHED,Scotland,Greece,Scotland,Greece,0,3,0.0,2.0,AWAY_TEAM,2026-11-26T00:01:22Z
-cmu74i655oncxqu07dj40koyl,NT,2025,6.0,2026-11-16T19:45:00Z,FINISHED,Germany,Netherlands,Germany,Netherlands,5,0,1.0,0.0,HOME_TEAM,2026-11-26T00:01:22Z
-cmu74hry2oj78qu07ty8kaoiq,NT,2025,5.0,2026-11-13T19:45:00Z,FINISHED,Serbia,Germany,Serbia,Germany,1,3,0.0,2.0,AWAY_TEAM,2026-11-26T00:01:22Z
-cmtybzfytox61lc07lg6njcyf,NT,2025,4.0,2026-10-04T18:45:00Z,FINISHED,Greece,Germany,Greece,Germany,0,0,0.0,0.0,DRAW,2026-11-26T00:01:22Z
-cmtybyimton6glc071up57bq5,NT,2025,3.0,2026-10-01T18:45:00Z,FINISHED,Germany,Serbia,Germany,Serbia,2,0,1.0,0.0,HOME_TEAM,2026-11-26T00:01:22Z
-cmtybyi3pon16lc075gyh517z,NT,2025,2.0,2026-09-27T18:45:00Z,FINISHED,Germany,Greece,Germany,Greece,0,1,0.0,0.0,AWAY_TEAM,2026-11-26T00:01:22Z
-cmtwihi925efkqs07pfggcxil,NT,2025,1.0,2026-09-24T18:45:00Z,FINISHED,Netherlands,Germany,Netherlands,Germany,1,1,0.0,1.0,DRAW,2026-11-26T00:01:22Z
-cmrjfzvpves4jt50749qaf06y,NT,2025,,2026-06-06T18:30:00Z,FINISHED,United States,Germany,USA,Germany,1,2,1.0,1.0,AWAY_TEAM,2026-11-26T00:01:22Z
-cmrjhyh9x5ry2o807dczxwm4o,NT,2025,,2025-06-08T13:00:00Z,FINISHED,Germany,France,Germany,France,0,2,0.0,1.0,AWAY_TEAM,2026-11-26T00:01:22Z
-cmrjib3s823kqo8077pb20g02,NT,2025,,2025-03-23T19:45:00Z,FINISHED,Germany,Italy,Germany,Italy,3,3,3.0,0.0,DRAW,2026-11-26T00:01:22Z
-cmrjiahoj0ngoo807f3xkqwbf,NT,2025,,2025-03-20T19:45:00Z,FINISHED,Italy,Germany,Italy,Germany,1,2,1.0,0.0,AWAY_TEAM,2026-11-26T00:01:22Z
-cmrjizbhstbivo8077e4ugzt1,NT,2025,2.0,2024-09-10T18:45:00Z,FINISHED,Netherlands,Germany,Netherlands,Germany,2,2,1.0,2.0,DRAW,2026-11-26T00:01:22Z
-cmu74hry0oj76qu07frwm7b1i,NT,2025,5.0,2026-11-13T19:45:00Z,FINISHED,Netherlands,Greece,Netherlands,Greece,7,0,5.0,0.0,HOME_TEAM,2026-11-26T00:01:22Z
-cmtybzfyuox63lc07g1zipc75,NT,2025,4.0,2026-10-04T18:45:00Z,FINISHED,Netherlands,Serbia,Netherlands,Serbia,2,1,1.0,1.0,HOME_TEAM,2026-11-26T00:01:22Z
-cmtybyimyon6ilc07yyrkur2u,NT,2025,3.0,2026-10-01T18:45:00Z,FINISHED,Greece,Netherlands,Greece,Netherlands,2,2,2.0,0.0,DRAW,2026-11-26T00:01:22Z
-cmtybyf7oom77lc07bc5jg0ch,NT,2025,2.0,2026-09-27T16:00:00Z,FINISHED,Serbia,Netherlands,Serbia,Netherlands,1,2,0.0,1.0,AWAY_TEAM,2026-11-26T00:01:22Z
-cmrjfzz4hexqgt507vpaua92n,NT,2025,,2026-06-08T18:45:00Z,FINISHED,Netherlands,Uzbekistan,Netherlands,Uzbekistan,2,1,1.0,0.0,HOME_TEAM,2026-11-26T00:01:22Z
-cmrjfzqgeejx0t5078c10n6z6,NT,2025,,2026-06-03T18:45:00Z,FINISHED,Netherlands,Algeria,Netherlands,Algeria,0,1,0.0,0.0,AWAY_TEAM,2026-11-26T00:01:22Z
-cmrjgywwcwvumo8072c0w8xp6,NT,2025,,2026-03-31T18:45:00Z,FINISHED,Netherlands,Ecuador,Netherlands,Ecuador,1,1,1.0,1.0,DRAW,2026-11-26T00:01:22Z
-cmrjjbrv2myq9o807x0l2txws,NT,2025,,2024-06-10T18:45:00Z,FINISHED,Netherlands,Iceland,Netherlands,Iceland,4,0,1.0,0.0,HOME_TEAM,2026-11-26T00:01:22Z
-cmu74i657onczqu07rx7i7zm6,NT,2025,6.0,2026-11-16T19:45:00Z,FINISHED,Greece,Serbia,Greece,Serbia,1,0,0.0,0.0,HOME_TEAM,2026-11-26T00:01:22Z
-cmtwihi985efqqs07rgedzxmt,NT,2025,1.0,2026-09-24T18:45:00Z,FINISHED,Serbia,Greece,Serbia,Greece,1,2,1.0,0.0,AWAY_TEAM,2026-11-26T00:01:22Z
-cmrjfzyiyewilt507cpgecdij,NT,2025,,2026-06-07T19:00:00Z,FINISHED,Greece,Italy,Greece,Italy,0,1,0.0,1.0,AWAY_TEAM,2026-11-26T00:01:22Z
-cmrjhykv9602no807iezm6o4u,NT,2025,,2025-06-10T18:45:00Z,FINISHED,Greece,Bulgaria,Greece,Bulgaria,4,0,0.0,0.0,HOME_TEAM,2026-11-26T00:01:22Z
-cmrjhyed15m5po807atuxg3jz,NT,2025,,2025-06-07T18:45:00Z,FINISHED,Greece,Slovakia,Greece,Slovakia,4,1,1.0,1.0,HOME_TEAM,2026-11-26T00:01:22Z
-cmrjfzrlfelgwt507ghdldmm7,NT,2025,,2026-06-05T02:00:00Z,FINISHED,Mexico,Serbia,Mexico,Serbia,5,1,2.0,1.0,HOME_TEAM,2026-11-26T00:01:22Z
-cmrjg0w6lgd2wt507551aiv3b,NT,2025,,2026-05-31T15:00:00Z,FINISHED,Cabo Verde,Serbia,Cape Verde,Serbia,3,0,1.0,0.0,HOME_TEAM,2026-11-26T00:01:22Z
-cmrjgy9okvlkdo80731twxkko,NT,2025,,2026-03-27T20:00:00Z,FINISHED,Spain,Serbia,Spain,Serbia,3,0,2.0,0.0,HOME_TEAM,2026-11-26T00:01:22Z
-cmu74i64nonchqu07ir5olvmj,NT,2025,6.0,2026-11-16T17:00:00Z,FINISHED,Lithuania,Liechtenstein,Lithuania,Liechtenstein,2,1,1.0,0.0,HOME_TEAM,2026-11-26T00:01:22Z
-cmtybz75kotyclc0772yo62sl,NT,2025,4.0,2026-10-04T13:00:00Z,FINISHED,Azerbaijan,Lithuania,Azerbaijan,Lithuania,1,0,1.0,0.0,HOME_TEAM,2026-11-26T00:01:22Z
-cmtybyf2oom55lc070sjr5o90,NT,2025,,2026-09-30T16:00:00Z,FINISHED,Lithuania,Andorra CF,Lithuania,Andorra,3,0,2.0,0.0,HOME_TEAM,2026-11-26T00:01:22Z
-cmtybyb5tol4xlc078trhld8m,NT,2025,2.0,2026-09-27T13:00:00Z,FINISHED,Lithuania,Azerbaijan,Lithuania,Azerbaijan,1,1,1.0,1.0,DRAW,2026-11-26T00:01:22Z
-cmtwihi7l5efeqs07j8rq6kji,NT,2025,1.0,2026-09-24T18:45:00Z,FINISHED,Liechtenstein,Lithuania,Liechtenstein,Lithuania,0,2,0.0,0.0,AWAY_TEAM,2026-11-26T00:01:22Z
-cmrjgy5wivdo9o807j81cr3ie,NT,2025,,2026-03-26T15:00:00Z,FINISHED,Moldova,Lithuania,Moldova,Lithuania,0,2,0.0,1.0,AWAY_TEAM,2026-11-26T00:01:22Z
-cmu74hrxuoj70qu070x2al3rt,NT,2025,5.0,2026-11-13T19:45:00Z,FINISHED,Liechtenstein,Azerbaijan,Liechtenstein,Azerbaijan,0,1,0.0,1.0,AWAY_TEAM,2026-11-26T00:01:22Z
-cmtybyhseomxelc072g0bd5cd,NT,2025,3.0,2026-10-01T16:00:00Z,FINISHED,Azerbaijan,Liechtenstein,Azerbaijan,Liechtenstein,0,0,0.0,0.0,DRAW,2026-11-26T00:01:22Z
-cmrjfzrbleky7t5079xtcacse,NT,2025,,2026-06-04T17:00:00Z,FINISHED,Andorra CF,Liechtenstein,Andorra,Liechtenstein,2,0,0.0,0.0,HOME_TEAM,2026-11-26T00:01:22Z
-cmu74i64ooncjqu074069zxo8,NT,2025,6.0,2026-11-16T17:00:00Z,FINISHED,Estonia,Bulgaria,Estonia,Bulgaria,2,1,1.0,1.0,HOME_TEAM,2026-11-26T00:01:22Z
-cmtksvvwsrd15o607hwb6013n,NT,2025,3.0,2026-10-03T16:00:00Z,FINISHED,Estonia,Luxembourg,Estonia,Luxembourg,1,0,1.0,0.0,HOME_TEAM,2026-11-26T00:01:22Z
-cmt66yc4kzskjt107nwnhb3pl,NT,2025,2.0,2026-09-29T18:45:00Z,FINISHED,Bulgaria,Estonia,Bulgaria,Estonia,0,0,0.0,0.0,DRAW,2026-11-26T00:01:22Z
-cmtyby6ttojy8lc07cchsw5z1,NT,2025,1.0,2026-09-26T16:00:00Z,FINISHED,Iceland,Estonia,Iceland,Estonia,1,1,1.0,0.0,DRAW,2026-11-26T00:01:22Z
-cmrjhe3wmw9vuo807rn0alt6x,NT,2025,,2025-11-18T17:00:00Z,FINISHED,Cyprus,Estonia,Cyprus,Estonia,2,4,1.0,1.0,AWAY_TEAM,2026-11-26T00:01:22Z
-cmrjiqt93779no807vpsis5mt,NT,2025,5.0,2024-11-16T14:00:00Z,FINISHED,Azerbaijan,Estonia,Azerbaijan,Estonia,0,0,0.0,0.0,DRAW,2026-11-26T00:01:22Z
-cmrjiuu5vhwfco8079m9a9lql,NT,2025,3.0,2024-10-11T16:00:00Z,FINISHED,Estonia,Azerbaijan,Estonia,Azerbaijan,3,1,2.0,1.0,HOME_TEAM,2026-11-26T00:01:22Z
-cmtksvvwnrd13o607wp4s87a8,NT,2025,3.0,2026-10-03T16:00:00Z,FINISHED,Iceland,Bulgaria,Iceland,Bulgaria,3,0,1.0,0.0,HOME_TEAM,2026-11-26T00:01:22Z
-cmtyby6tpojy4lc07fkvsccja,NT,2025,1.0,2026-09-26T16:00:00Z,FINISHED,Bulgaria,Luxembourg,Bulgaria,Luxembourg,1,2,1.0,1.0,AWAY_TEAM,2026-11-26T00:01:22Z
-cmrjfzskjen69t507f2k3z95i,NT,2025,,2026-06-05T17:00:00Z,FINISHED,Moldova,Bulgaria,Moldova,Bulgaria,2,2,0.0,1.0,DRAW,2026-11-26T00:01:22Z
-cmrjiqp2s6xkso807g954n5p5,NT,2025,5.0,2024-11-15T19:45:00Z,FINISHED,Luxembourg,Bulgaria,Luxembourg,Bulgaria,0,1,0.0,1.0,AWAY_TEAM,2026-11-26T00:01:22Z
-cmrjiv39hihvjo807vozczeaf,NT,2025,3.0,2024-10-12T16:00:00Z,FINISHED,Bulgaria,Luxembourg,Bulgaria,Luxembourg,0,0,0.0,0.0,DRAW,2026-11-26T00:01:22Z
-cmu74i64qonclqu07osh1j5ph,NT,2025,6.0,2026-11-16T17:00:00Z,FINISHED,Iceland,Luxembourg,Iceland,Luxembourg,3,0,2.0,0.0,HOME_TEAM,2026-11-26T00:01:22Z
-cmt66yc4tzsknt107vjzd0kba,NT,2025,2.0,2026-09-29T18:45:00Z,FINISHED,Luxembourg,Iceland,Luxembourg,Iceland,0,3,0.0,2.0,AWAY_TEAM,2026-11-26T00:01:22Z
-cmrjg00j8f0gat507ovkbfxti,NT,2025,,2026-06-10T01:00:00Z,FINISHED,Argentina,Iceland,Argentina,Iceland,3,0,1.0,0.0,HOME_TEAM,2026-11-26T00:01:22Z
-cmrjg0unrgapot507iao144i6,NT,2025,,2026-05-31T10:25:00Z,FINISHED,Japan,Iceland,Japan,Iceland,1,0,0.0,0.0,HOME_TEAM,2026-11-26T00:01:22Z
-cmrjh3f6t73aao807su1wdxkn,NT,2025,,2026-02-26T02:00:00Z,FINISHED,Mexico,Iceland,Mexico,Iceland,4,0,2.0,0.0,HOME_TEAM,2026-11-26T00:01:22Z
-cmrjfzqgoejx6t507p91rb8by,NT,2025,,2026-06-03T18:45:00Z,FINISHED,Luxembourg,Italy,Luxembourg,Italy,0,1,0.0,0.0,AWAY_TEAM,2026-11-26T00:01:22Z
-cmrjivfipjfu1o807ss5xj9y6,NT,2025,4.0,2024-10-15T18:45:00Z,FINISHED,Belarus,Luxembourg,Belarus,Luxembourg,1,1,0.0,0.0,DRAW,2026-11-26T00:01:22Z
-cmu74i64joncdqu07ddkijvu2,NT,2025,6.0,2026-11-16T15:00:00Z,FINISHED,Faroe Islands,Moldova,Faroe Islands,Moldova,1,0,1.0,0.0,HOME_TEAM,2026-11-26T00:01:22Z
-cmtybylhkonzelc07mk7jknq2,NT,2025,3.0,2026-10-02T18:45:00Z,FINISHED,Faroe Islands,Slovakia,Faroe Islands,Slovakia,1,1,0.0,1.0,DRAW,2026-11-26T00:01:22Z
-cmt66yb5pzsf2t1075hknejie,NT,2025,2.0,2026-09-29T16:00:00Z,FINISHED,Moldova,Faroe Islands,Moldova,Faroe Islands,1,1,0.0,1.0,DRAW,2026-11-26T00:01:22Z
-cmtyby6tqojy6lc071s2gb1yu,NT,2025,1.0,2026-09-26T16:00:00Z,FINISHED,Faroe Islands,Kazakhstan,Faroe Islands,Kazakhstan,1,1,1.0,1.0,DRAW,2026-11-26T00:01:22Z
-cmrjhe3u3w9tmo807utrtovd1,NT,2025,,2025-11-18T17:00:00Z,FINISHED,Faroe Islands,Kazakhstan,Faroe Islands,Kazakhstan,1,0,1.0,0.0,HOME_TEAM,2026-11-26T00:01:22Z
-cmrjiqmrs6r3wo807hy22xv4g,NT,2025,5.0,2024-11-14T17:00:00Z,FINISHED,Armenia,Faroe Islands,Armenia,Faroe Islands,0,1,0.0,1.0,AWAY_TEAM,2026-11-26T00:01:22Z
-cmrjivcbgj58wo80736hozqsf,NT,2025,4.0,2024-10-13T18:45:00Z,FINISHED,Faroe Islands,Latvia,Faroe Islands,Latvia,1,1,1.0,0.0,DRAW,2026-11-26T00:01:22Z
-cmrjiuskihs6fo8079sk1cdn3,NT,2025,3.0,2024-10-10T18:45:00Z,FINISHED,Faroe Islands,Armenia,Faroe Islands,Armenia,2,2,1.0,1.0,DRAW,2026-11-26T00:01:22Z
-cmrjizaxnt9spo807lxbfiy0z,NT,2025,2.0,2024-09-10T16:00:00Z,FINISHED,Latvia,Faroe Islands,Latvia,Faroe Islands,1,0,0.0,0.0,HOME_TEAM,2026-11-26T00:01:22Z
-cmtybyjp4ongtlc07tile659l,NT,2025,3.0,2026-10-02T14:00:00Z,FINISHED,Kazakhstan,Moldova,Kazakhstan,Moldova,1,2,0.0,1.0,AWAY_TEAM,2026-11-26T00:01:22Z
-cmtyby87eokarlc074e1fmbrh,NT,2025,1.0,2026-09-26T18:45:00Z,FINISHED,Slovakia,Moldova,Slovakia,Moldova,2,0,2.0,0.0,HOME_TEAM,2026-11-26T00:01:22Z
-cmrjfzztqez12t507bxbv5vn9,NT,2025,,2026-06-09T15:00:00Z,FINISHED,Armenia,Moldova,Armenia,Moldova,1,1,0.0,0.0,DRAW,2026-11-26T00:01:22Z
-cmrjizahht86jo8078uin07nu,NT,2025,,2024-09-10T11:00:00Z,FINISHED,Moldova,San Marino,Moldova,San Marino,1,0,1.0,0.0,HOME_TEAM,2026-11-26T00:01:22Z
-cmu74i64loncfqu07ufr1ngit,NT,2025,6.0,2026-11-16T15:00:00Z,FINISHED,Kazakhstan,Slovakia,Kazakhstan,Slovakia,2,2,1.0,0.0,DRAW,2026-11-26T00:01:22Z
-cmt66yc5lzsktt107d97i64k9,NT,2025,2.0,2026-09-29T18:45:00Z,FINISHED,Slovakia,Kazakhstan,Slovakia,Kazakhstan,2,1,1.0,1.0,HOME_TEAM,2026-11-26T00:01:22Z
-cmrjfzum4eqqtt507efxy7dvk,NT,2025,,2026-06-06T14:00:00Z,FINISHED,Armenia,Kazakhstan,Armenia,Kazakhstan,1,1,0.0,0.0,DRAW,2026-11-26T00:01:22Z
-cmrjhzqto8m7so80706td4xgb,NT,2025,,2025-06-05T17:30:00Z,FINISHED,Belarus,Kazakhstan,Belarus,Kazakhstan,4,1,2.0,0.0,HOME_TEAM,2026-11-26T00:01:22Z
-cmrjivdcmj8p9o807m68vvm7n,NT,2025,4.0,2024-10-14T16:00:00Z,FINISHED,Azerbaijan,Slovakia,Azerbaijan,Slovakia,1,3,1.0,1.0,AWAY_TEAM,2026-11-26T00:01:22Z
-cmu74i605onatqu07mogcx7m7,NT,2025,6.0,2026-11-15T19:45:00Z,FINISHED,France,Türkiye,France,Turkey,2,1,0.0,0.0,HOME_TEAM,2026-11-26T00:01:22Z
-cmu74hrh5oj1nqu074ts9l3a2,NT,2025,5.0,2026-11-12T19:45:00Z,FINISHED,Italy,France,Italy,France,3,1,1.0,1.0,HOME_TEAM,2026-11-26T00:01:22Z
-cmtybzhr9oxnmlc07bv2mi757,NT,2025,4.0,2026-10-05T18:45:00Z,FINISHED,France,Belgium,France,Belgium,4,1,0.0,1.0,HOME_TEAM,2026-11-26T00:01:22Z
-cmtybylhjonzclc070bzm9mmc,NT,2025,3.0,2026-10-02T18:45:00Z,FINISHED,France,Italy,France,Italy,1,1,0.0,0.0,DRAW,2026-11-26T00:01:22Z
-cmtybyjufonj3lc07xgrcfnm1,NT,2025,2.0,2026-09-28T18:45:00Z,FINISHED,Belgium,France,Belgium,France,0,1,0.0,0.0,AWAY_TEAM,2026-11-26T00:01:22Z
-cmtybxyc4ogn7lc0714ddg14g,NT,2025,1.0,2026-09-25T18:45:00Z,FINISHED,Türkiye,France,Turkey,France,0,1,0.0,0.0,AWAY_TEAM,2026-11-26T00:01:22Z
-cmrjiz9wrt67yo807leirnsyq,NT,2025,2.0,2024-09-09T18:45:00Z,FINISHED,France,Belgium,France,Belgium,2,0,1.0,0.0,HOME_TEAM,2026-11-26T00:01:22Z
-cmrjj1k46zc5jo807neq0coce,NT,2025,1.0,2024-09-06T18:45:00Z,FINISHED,France,Italy,France,Italy,1,3,1.0,1.0,AWAY_TEAM,2026-11-26T00:01:22Z
-cmrjjbqgtmus7o807zjwv88hy,NT,2025,,2024-06-09T19:15:00Z,FINISHED,France,Canada,France,Canada,0,0,0.0,0.0,DRAW,2026-11-26T00:01:22Z
-cmu74hrfboj1fqu07b4wplx48,NT,2025,5.0,2026-11-12T17:00:00Z,FINISHED,Türkiye,Belgium,Turkey,Belgium,1,2,1.0,2.0,AWAY_TEAM,2026-11-26T00:01:22Z
-cmtybzhrgoxnolc07zk53le1i,NT,2025,4.0,2026-10-05T18:45:00Z,FINISHED,Italy,Türkiye,Italy,Turkey,3,1,1.0,0.0,HOME_TEAM,2026-11-26T00:01:22Z
-cmtybylhhonzalc07vr8s5234,NT,2025,3.0,2026-10-02T18:45:00Z,FINISHED,Belgium,Türkiye,Belgium,Turkey,3,0,1.0,0.0,HOME_TEAM,2026-11-26T00:01:22Z
-cmtybyjuionj5lc07mppd1lx3,NT,2025,2.0,2026-09-28T18:45:00Z,FINISHED,Türkiye,Italy,Turkey,Italy,1,4,0.0,3.0,AWAY_TEAM,2026-11-26T00:01:22Z
-cmrjfzw16esmwt507yl0v50fp,NT,2025,,2026-06-06T22:00:00Z,FINISHED,Venezuela,Türkiye,Venezuela,Turkey,1,2,1.0,1.0,AWAY_TEAM,2026-11-26T00:01:22Z
-cmu74i61sonaxqu07msfpu5ms,NT,2025,6.0,2026-11-15T19:45:00Z,FINISHED,Belgium,Italy,Belgium,Italy,4,1,3.0,1.0,HOME_TEAM,2026-11-26T00:01:22Z
-cmtybxyc2ogn5lc076zmskfc3,NT,2025,1.0,2026-09-25T18:45:00Z,FINISHED,Italy,Belgium,Italy,Belgium,0,2,0.0,1.0,AWAY_TEAM,2026-11-26T00:01:22Z
-cmrjgym4pw70po8070gmgd0fl,NT,2025,,2026-03-28T19:30:00Z,FINISHED,United States,Belgium,USA,Belgium,2,5,1.0,1.0,AWAY_TEAM,2026-11-26T00:01:22Z
-cmrjiuskchs6bo807h465sai3,NT,2025,3.0,2024-10-10T18:45:00Z,FINISHED,Italy,Belgium,Italy,Belgium,2,2,2.0,1.0,DRAW,2026-11-26T00:01:22Z
-cmu74i61uonazqu07d6buhse4,NT,2025,6.0,2026-11-15T19:45:00Z,FINISHED,Spain,England,Spain,England,2,3,0.0,1.0,AWAY_TEAM,2026-11-26T00:01:22Z
-cmu74hrguoj1jqu07fd87yx7r,NT,2025,5.0,2026-11-12T19:45:00Z,FINISHED,Czechia,Spain,Czech Republic,Spain,0,2,0.0,1.0,AWAY_TEAM,2026-11-26T00:01:22Z
-cmtybzkb8oycylc07m09so2rv,NT,2025,4.0,2026-10-06T18:45:00Z,FINISHED,Croatia,Spain,Croatia,Spain,1,2,1.0,0.0,AWAY_TEAM,2026-11-26T00:01:22Z
-cmtksvwz3rdfgo607c0p0anos,NT,2025,3.0,2026-10-03T18:45:00Z,FINISHED,Spain,Czechia,Spain,Czech Republic,3,1,2.0,0.0,HOME_TEAM,2026-11-26T00:01:22Z
-cmt66yc48zskht10767ql51r9,NT,2025,2.0,2026-09-29T18:45:00Z,FINISHED,Spain,Croatia,Spain,Croatia,4,1,2.0,1.0,HOME_TEAM,2026-11-26T00:01:22Z
-cmtyby878okanlc07qcg3s9d8,NT,2025,1.0,2026-09-26T18:45:00Z,FINISHED,England,Spain,England,Spain,2,3,2.0,1.0,AWAY_TEAM,2026-11-26T00:01:22Z
-cmrjfzziheyiht507hcfiqtr1,NT,2025,,2026-06-09T02:00:00Z,FINISHED,Peru,Spain,Peru,Spain,1,3,0.0,2.0,AWAY_TEAM,2026-11-26T00:01:22Z
-cmu74hrh4oj1lqu07exh2xfn1,NT,2025,5.0,2026-11-12T19:45:00Z,FINISHED,England,Croatia,England,Croatia,2,1,1.0,0.0,HOME_TEAM,2026-11-26T00:01:22Z
-cmtybzkcnoyd0lc07m9f4f7t5,NT,2025,4.0,2026-10-06T18:45:00Z,FINISHED,England,Czechia,England,Czech Republic,3,0,2.0,0.0,HOME_TEAM,2026-11-26T00:01:22Z
-cmtksvvw0rd0qo607p0ldtawf,NT,2025,3.0,2026-10-03T16:00:00Z,FINISHED,Croatia,England,Croatia,England,0,7,0.0,4.0,AWAY_TEAM,2026-11-26T00:01:22Z
-cmt66yc3tzskft1079ogh5sco,NT,2025,2.0,2026-09-29T18:45:00Z,FINISHED,Czechia,England,Czech Republic,England,0,2,0.0,0.0,AWAY_TEAM,2026-11-26T00:01:22Z
-cmrjg0124f1cyt507n76mcqcp,NT,2025,,2026-06-10T20:00:00Z,FINISHED,England,Costa Rica,England,Costa Rica,3,0,1.0,0.0,HOME_TEAM,2026-11-26T00:01:22Z
-cmrjfzw15esmut507lf40wa7b,NT,2025,,2026-06-06T20:00:00Z,FINISHED,England,New Zealand,England,New Zealand,1,0,1.0,0.0,HOME_TEAM,2026-11-26T00:01:22Z
-cmrjgyww6wvujo8077x13cbqb,NT,2025,,2026-03-31T18:45:00Z,FINISHED,England,Japan,England,Japan,0,1,0.0,1.0,AWAY_TEAM,2026-11-26T00:01:22Z
-cmrjgy9qvvlm3o807a0hcts0t,NT,2025,,2026-03-27T19:45:00Z,FINISHED,England,Uruguay,England,Uruguay,1,1,0.0,0.0,DRAW,2026-11-26T00:01:22Z
-cmrjhykvt602vo807jc4tysry,NT,2025,,2025-06-10T18:45:00Z,FINISHED,England,Senegal,England,Senegal,1,3,1.0,1.0,AWAY_TEAM,2026-11-26T00:01:22Z
-cmu74i61xonb1qu073nhsq17e,NT,2025,6.0,2026-11-15T19:45:00Z,FINISHED,Croatia,Czechia,Croatia,Czech Republic,2,1,1.0,0.0,HOME_TEAM,2026-11-26T00:01:22Z
-cmtyby873okallc076bkjczth,NT,2025,1.0,2026-09-26T18:45:00Z,FINISHED,Czechia,Croatia,Czech Republic,Croatia,1,2,0.0,0.0,AWAY_TEAM,2026-11-26T00:01:22Z
-cmrjhdk38v3wwo807nyzaatb8,NT,2025,,2025-11-13T17:00:00Z,FINISHED,Czechia,San Marino,Czech Republic,San Marino,1,0,1.0,0.0,HOME_TEAM,2026-11-26T00:01:22Z
-cmu74i4rtomxiqu07vn3cj5c5,NT,2025,6.0,2026-11-15T17:00:00Z,FINISHED,Belarus,Albania,Belarus,Albania,0,2,0.0,1.0,AWAY_TEAM,2026-11-26T00:01:22Z
-cmtksvvwfrd0xo607pepd1ewo,NT,2025,3.0,2026-10-03T16:00:00Z,FINISHED,Belarus,San Marino,Belarus,San Marino,4,0,0.0,0.0,HOME_TEAM,2026-11-26T00:01:22Z
-cmt66ybklzshjt107g2fghhyy,NT,2025,2.0,2026-09-29T16:00:00Z,FINISHED,Finland,Belarus,Finland,Belarus,0,0,0.0,0.0,DRAW,2026-11-26T00:01:22Z
-cmtyby87bokaplc07ld908d2w,NT,2025,1.0,2026-09-26T18:45:00Z,FINISHED,Albania,Belarus,Albania,Belarus,2,0,2.0,0.0,HOME_TEAM,2026-11-26T00:01:22Z
-cmrjfzs8femn8t507xllmd805,NT,2025,,2026-06-05T16:00:00Z,FINISHED,Belarus,Syria,Belarus,Syria,4,1,2.0,0.0,HOME_TEAM,2026-11-26T00:01:22Z
-cmrjgyrn8whfno807vsnfy535,NT,2025,,2026-03-29T14:00:00Z,FINISHED,Armenia,Belarus,Armenia,Belarus,1,2,0.0,1.0,AWAY_TEAM,2026-11-26T00:01:22Z
-cmrjib74a2d9yo807qq42h3dd,NT,2025,,2025-03-25T17:45:00Z,FINISHED,Azerbaijan,Belarus,Azerbaijan,Belarus,0,2,0.0,0.0,AWAY_TEAM,2026-11-26T00:01:22Z
-cmrjiagth0kwfo8077x5nf9sy,NT,2025,,2025-03-20T11:00:00Z,FINISHED,Tajikistan,Belarus,Tajikistan,Belarus,0,5,0.0,0.0,AWAY_TEAM,2026-11-26T00:01:22Z
-cmtksvtbqrbzko60766837kf5,NT,2025,3.0,2026-10-03T13:00:00Z,FINISHED,Finland,Albania,Finland,Albania,2,1,1.0,1.0,HOME_TEAM,2026-11-26T00:01:22Z
-cmt66yc4zzskpt1076tvjlq7c,NT,2025,2.0,2026-09-29T18:45:00Z,FINISHED,San Marino,Albania,San Marino,Albania,0,3,0.0,2.0,AWAY_TEAM,2026-11-26T00:01:22Z
-cmu74i4rvomxkqu07vvvd69li,NT,2025,6.0,2026-11-15T17:00:00Z,FINISHED,Finland,San Marino,Finland,San Marino,7,2,5.0,1.0,HOME_TEAM,2026-11-26T00:01:22Z
-cmtyby6tuojyalc075ewc6ifb,NT,2025,1.0,2026-09-26T16:00:00Z,FINISHED,San Marino,Finland,San Marino,Finland,0,7,0.0,3.0,AWAY_TEAM,2026-11-26T00:01:22Z
-cmrjg0047ezpet507jw6iqoth,NT,2025,,2026-06-09T18:00:00Z,FINISHED,Azerbaijan,San Marino,Azerbaijan,San Marino,2,1,1.0,1.0,HOME_TEAM,2026-11-26T00:01:22Z
-cmrjfzskcen61t507aq3ecfdf,NT,2025,,2026-06-05T17:00:00Z,FINISHED,San Marino,Bangladesh,San Marino,Bangladesh,1,2,1.0,1.0,AWAY_TEAM,2026-11-26T00:01:22Z
-cmrjhv6rez17bo807h5qj6rh1,NT,2025,,2025-08-02T15:30:00Z,FINISHED,Modena,San Marino,Modena,San Marino,4,1,4.0,1.0,HOME_TEAM,2026-11-26T00:01:22Z
-cmu74i2orom5dqu07j8p3emmq,NT,2025,6.0,2026-11-15T14:00:00Z,FINISHED,Cyprus,Montenegro,Cyprus,Montenegro,1,4,0.0,1.0,AWAY_TEAM,2026-11-26T00:01:22Z
-cmtybzgz9oxgflc07t2zhvfgx,NT,2025,4.0,2026-10-05T16:00:00Z,FINISHED,Cyprus,Latvia,Cyprus,Latvia,2,1,0.0,0.0,HOME_TEAM,2026-11-26T00:01:22Z
-cmtybyjq9onhllc07w4zjg46k,NT,2025,3.0,2026-10-02T16:00:00Z,FINISHED,Cyprus,Armenia,Cyprus,Armenia,2,0,2.0,0.0,HOME_TEAM,2026-11-26T00:01:22Z
-cmtybyjs2oni9lc073z4nsr1n,NT,2025,2.0,2026-09-28T16:00:00Z,FINISHED,Latvia,Cyprus,Latvia,Cyprus,0,0,0.0,0.0,DRAW,2026-11-26T00:01:22Z
-cmtybxyc6ogn9lc071bsz3gxe,NT,2025,1.0,2026-09-25T18:45:00Z,FINISHED,Montenegro,Cyprus,Montenegro,Cyprus,2,1,0.0,0.0,HOME_TEAM,2026-11-26T00:01:22Z
-cmtybyjrgonhnlc075vm4ytyj,NT,2025,3.0,2026-10-02T16:00:00Z,FINISHED,Latvia,Montenegro,Latvia,Montenegro,1,2,0.0,1.0,AWAY_TEAM,2026-11-26T00:01:22Z
-cmtybyjs1oni7lc078nnz4ibo,NT,2025,2.0,2026-09-28T16:00:00Z,FINISHED,Armenia,Montenegro,Armenia,Montenegro,2,3,1.0,2.0,AWAY_TEAM,2026-11-26T00:01:22Z
-cmrjhyjin5wmjo807ch1lf08e,NT,2025,,2025-06-09T18:00:00Z,FINISHED,Montenegro,Armenia,Montenegro,Armenia,2,2,1.0,1.0,DRAW,2026-11-26T00:01:22Z
-cmu74i2otom5fqu07m1igg233,NT,2025,6.0,2026-11-15T14:00:00Z,FINISHED,Latvia,Armenia,Latvia,Armenia,0,0,0.0,0.0,DRAW,2026-11-26T00:01:22Z
-cmtybxxp7ogchlc07gaqdrgel,NT,2025,1.0,2026-09-25T16:00:00Z,FINISHED,Armenia,Latvia,Armenia,Latvia,2,0,1.0,0.0,HOME_TEAM,2026-11-26T00:01:22Z
-cmu74i63aoncbqu07nufz9j4p,NT,2025,,2026-11-16T18:00:00Z,FINISHED,Andorra CF,Azerbaijan,Andorra,Azerbaijan,1,3,0.0,1.0,AWAY_TEAM,2026-11-26T00:01:22Z
-cmt71rpwvsym6t10753oza0um,NT,2025,,2026-09-23T16:00:00Z,FINISHED,Azerbaijan,Tajikistan,Azerbaijan,Tajikistan,1,0,0.0,0.0,HOME_TEAM,2026-11-26T00:01:22Z
+cmu2wi8fuyqyaob076bez70s8,NT,2025,6.0,2026-11-17T19:45:00Z,FINISHED,Republic of Ireland,Kosovo,Ireland,Kosovo,3,0,1.0,0.0,HOME_TEAM,2026-12-04T00:01:31Z
+cmu74hydkol0tqu07y7uhiqku,NT,2025,5.0,2026-11-14T19:45:00Z,FINISHED,Austria,Republic of Ireland,Austria,Ireland,1,0,0.0,0.0,HOME_TEAM,2026-12-04T00:01:31Z
+cmtybzfyrox5zlc07r8kshrq7,NT,2025,4.0,2026-10-04T18:45:00Z,FINISHED,Republic of Ireland,Israel,Ireland,Israel,1,1,1.0,0.0,DRAW,2026-12-04T00:01:31Z
+cmtybyimkon6alc0795ib37u0,NT,2025,3.0,2026-10-01T18:45:00Z,FINISHED,Republic of Ireland,Austria,Ireland,Austria,2,2,2.0,0.0,DRAW,2026-12-04T00:01:31Z
+cmtybyi3lon12lc07nfny1vuj,NT,2025,2.0,2026-09-27T18:45:00Z,FINISHED,Israel,Republic of Ireland,Israel,Ireland,0,3,0.0,3.0,AWAY_TEAM,2026-12-04T00:01:31Z
+cmtwihi915efiqs07ozv1v9mi,NT,2025,1.0,2026-09-24T18:45:00Z,FINISHED,Kosovo,Republic of Ireland,Kosovo,Ireland,1,0,0.0,0.0,HOME_TEAM,2026-12-04T00:01:31Z
+cmrjfzswbentdt507wo686aqz,NT,2025,,2026-06-05T23:30:00Z,FINISHED,Canada,Republic of Ireland,Canada,Ireland,1,1,1.0,0.0,DRAW,2026-12-04T00:01:31Z
+cmrjg0mgcfy1bt507i0ylgvms,NT,2025,,2026-05-28T18:45:00Z,FINISHED,Republic of Ireland,Qatar,Ireland,Qatar,1,0,1.0,0.0,HOME_TEAM,2026-12-04T00:01:31Z
+cmrjg1etth4bot507k7xv7pua,NT,2025,,2026-05-16T16:00:00Z,FINISHED,Republic of Ireland,Grenada,Ireland,Grenada,5,0,0.0,0.0,HOME_TEAM,2026-12-04T00:01:31Z
+cmrjgywv5wvtso807oqucwh0m,NT,2025,,2026-03-31T18:45:00Z,FINISHED,Republic of Ireland,North Macedonia,Ireland,North Macedonia,0,0,0.0,0.0,DRAW,2026-12-04T00:01:31Z
+cmrjhykvz6030o8074wimei72,NT,2025,,2025-06-10T18:45:00Z,FINISHED,Luxembourg,Republic of Ireland,Luxembourg,Rep. Ireland,0,0,0.0,0.0,DRAW,2026-12-04T00:01:31Z
+cmrjhya925eido807xjkm6zu5,NT,2025,,2025-06-06T18:45:00Z,FINISHED,Republic of Ireland,Senegal,Rep. Ireland,Senegal,1,1,1.0,0.0,DRAW,2026-12-04T00:01:31Z
+cmrjib3p623ioo80741zo6m3f,NT,2025,,2025-03-23T19:45:00Z,FINISHED,Republic of Ireland,Bulgaria,Republic of Ireland,Bulgaria,2,1,0.0,1.0,HOME_TEAM,2026-12-04T00:01:31Z
+cmrjiahq20nhko80744x9d42h,NT,2025,,2025-03-20T19:45:00Z,FINISHED,Bulgaria,Republic of Ireland,Bulgaria,Republic of Ireland,1,2,1.0,2.0,AWAY_TEAM,2026-12-04T00:01:31Z
+cmu74hvevok6fqu07nkbcteth,NT,2025,5.0,2026-11-14T14:00:00Z,FINISHED,Kosovo,Israel,Kosovo,Israel,0,0,0.0,0.0,DRAW,2026-12-04T00:01:31Z
+cmtybze1sowhclc07ofabwazd,NT,2025,4.0,2026-10-04T16:00:00Z,FINISHED,Kosovo,Austria,Kosovo,Austria,1,1,0.0,0.0,DRAW,2026-12-04T00:01:31Z
+cmtybyimnon6clc076077spte,NT,2025,3.0,2026-10-01T18:45:00Z,FINISHED,Israel,Kosovo,Israel,Kosovo,0,0,0.0,0.0,DRAW,2026-12-04T00:01:31Z
+cmtybyf6hom73lc07tjod6hml,NT,2025,2.0,2026-09-27T16:00:00Z,FINISHED,Austria,Kosovo,Austria,Kosovo,3,1,2.0,0.0,HOME_TEAM,2026-12-04T00:01:31Z
+cmrjfzy3tevqzt507w8unzrvk,NT,2025,,2026-06-07T18:00:00Z,FINISHED,Kosovo,Andorra CF,Kosovo,Andorra,3,0,1.0,0.0,HOME_TEAM,2026-12-04T00:01:31Z
+cmrjg0vxagcw0t50710readq2,NT,2025,,2026-05-31T14:00:00Z,FINISHED,Czechia,Kosovo,Czech Republic,Kosovo,2,1,2.0,0.0,HOME_TEAM,2026-12-04T00:01:31Z
+cmrjib2zc21tho807awgsekfd,NT,2025,,2025-03-23T17:00:00Z,FINISHED,Iceland,Kosovo,Iceland,Kosovo,1,3,1.0,2.0,AWAY_TEAM,2026-12-04T00:01:31Z
+cmrjiahpu0nheo807fc2epeap,NT,2025,,2025-03-20T19:45:00Z,FINISHED,Kosovo,Iceland,Kosovo,Iceland,2,1,1.0,1.0,HOME_TEAM,2026-12-04T00:01:31Z
+cmrjiqp2j6xkko807bpio2969,NT,2025,5.0,2024-11-15T19:45:00Z,FINISHED,Romania,Kosovo,Romania,Kosovo,3,0,,,HOME_TEAM,2026-12-04T00:01:31Z
+cmrjivfikjftxo807ke5erisf,NT,2025,4.0,2024-10-15T18:45:00Z,FINISHED,Kosovo,Cyprus,Kosovo,Cyprus,3,0,1.0,0.0,HOME_TEAM,2026-12-04T00:01:31Z
+cmrjiz9ist4x5o8079fjj9ced,NT,2025,2.0,2024-09-09T16:00:00Z,FINISHED,Cyprus,Kosovo,Cyprus,Kosovo,0,4,0.0,2.0,AWAY_TEAM,2026-12-04T00:01:31Z
+cmu2wifzyyv3hob07q9n8q607,NT,2025,6.0,2026-11-17T19:45:00Z,FINISHED,Israel,Austria,Israel,Austria,1,1,1.0,0.0,DRAW,2026-12-04T00:01:31Z
+cmtwihi8z5efgqs074k59kcha,NT,2025,1.0,2026-09-24T18:45:00Z,FINISHED,Austria,Israel,Austria,Israel,3,1,1.0,0.0,HOME_TEAM,2026-12-04T00:01:31Z
+cmrjgy5txvdm5o807mqsdwrhb,NT,2025,,2026-03-26T17:00:00Z,FINISHED,Georgia,Israel,Georgia,Israel,2,2,1.0,0.0,DRAW,2026-12-04T00:01:31Z
+cmrjhykvr602to807rtwv8v7y,NT,2025,,2025-06-10T18:45:00Z,FINISHED,Israel,Slovakia,Israel,Slovakia,1,0,0.0,0.0,HOME_TEAM,2026-12-04T00:01:31Z
+cmrjiusk8hs67o807d9zrz2rw,NT,2025,3.0,2024-10-10T18:45:00Z,FINISHED,Israel,France,Israel,France,1,4,1.0,2.0,AWAY_TEAM,2026-12-04T00:01:31Z
+cmrjiz9x1t686o807ogr8bg8d,NT,2025,2.0,2024-09-09T18:45:00Z,FINISHED,Israel,Italy,Israel,Italy,1,2,0.0,1.0,AWAY_TEAM,2026-12-04T00:01:31Z
+cmrjfzosiehtwt507yea76s5j,NT,2025,,2026-06-01T18:45:00Z,FINISHED,Austria,Tunisia,Austria,Tunisia,1,0,0.0,0.0,HOME_TEAM,2026-12-04T00:01:31Z
+cmrjgywwiwvuro807zoc4830z,NT,2025,,2026-03-31T18:45:00Z,FINISHED,Austria,Korea Republic,Austria,South Korea,1,0,0.0,0.0,HOME_TEAM,2026-12-04T00:01:31Z
+cmrjgy8h5vjlpo807ul3viwvw,NT,2025,,2026-03-27T17:00:00Z,FINISHED,Austria,Ghana,Austria,Ghana,5,1,1.0,0.0,HOME_TEAM,2026-12-04T00:01:31Z
+cmu74i6zqonl4qu07dlji36vk,NT,2025,6.0,2026-11-17T19:45:00Z,FINISHED,Bosnia-Herzegovina,Romania,Bosnia & Herzegovina,Romania,2,1,1.0,1.0,HOME_TEAM,2026-12-04T00:01:31Z
+cmu74hydxol0zqu07kjksqk3c,NT,2025,5.0,2026-11-14T19:45:00Z,FINISHED,Sweden,Bosnia-Herzegovina,Sweden,Bosnia & Herzegovina,3,2,3.0,0.0,HOME_TEAM,2026-12-04T00:01:31Z
+cmtybzh0ooxh5lc073ojrtve2,NT,2025,4.0,2026-10-05T18:45:00Z,FINISHED,Bosnia-Herzegovina,Poland,Bosnia & Herzegovina,Poland,1,0,0.0,0.0,HOME_TEAM,2026-12-04T00:01:31Z
+cmtybylh9onz2lc070mvahuor,NT,2025,3.0,2026-10-02T18:45:00Z,FINISHED,Bosnia-Herzegovina,Sweden,Bosnia & Herzegovina,Sweden,1,1,0.0,0.0,DRAW,2026-12-04T00:01:31Z
+cmtybyjsyonizlc07f4rj6ipb,NT,2025,2.0,2026-09-28T18:45:00Z,FINISHED,Romania,Bosnia-Herzegovina,Romania,Bosnia & Herzegovina,2,4,1.0,3.0,AWAY_TEAM,2026-12-04T00:01:31Z
+cmtybxybyogn1lc07fafc74yj,NT,2025,1.0,2026-09-25T18:45:00Z,FINISHED,Poland,Bosnia-Herzegovina,Poland,Bosnia & Herzegovina,0,0,0.0,0.0,DRAW,2026-12-04T00:01:31Z
+cmrjg0ntog0jnt5072nwof0gz,NT,2025,,2026-05-29T18:30:00Z,FINISHED,Bosnia-Herzegovina,North Macedonia,Bosnia & Herzegovina,North Macedonia,0,0,0.0,0.0,DRAW,2026-12-04T00:01:31Z
+cmrjhykbi5yk3o807gujqg4xx,NT,2025,,2025-06-10T16:00:00Z,FINISHED,Slovenia,Bosnia-Herzegovina,Slovenia,Bosnia,2,1,0.0,0.0,HOME_TEAM,2026-12-04T00:01:31Z
+cmrjizbhotbito807q3k6cum3,NT,2025,2.0,2024-09-10T18:45:00Z,FINISHED,Hungary,Bosnia-Herzegovina,Hungary,Bosnia-Herzegovina,0,0,0.0,0.0,DRAW,2026-12-04T00:01:31Z
+cmrjj1tzn00ibo807bdbmpirv,NT,2025,1.0,2024-09-07T18:45:00Z,FINISHED,Netherlands,Bosnia-Herzegovina,Netherlands,Bosnia-Herzegovina,5,2,2.0,1.0,HOME_TEAM,2026-12-04T00:01:31Z
+cmu74hydsol0xqu07g2btsjke,NT,2025,5.0,2026-11-14T19:45:00Z,FINISHED,Romania,Poland,Romania,Poland,2,1,0.0,0.0,HOME_TEAM,2026-12-04T00:01:31Z
+cmtybzho2oxnilc07rckwtbf9,NT,2025,4.0,2026-10-05T18:45:00Z,FINISHED,Romania,Sweden,Romania,Sweden,0,1,0.0,1.0,AWAY_TEAM,2026-12-04T00:01:31Z
+cmtybylhdonz6lc07p5r9lkgf,NT,2025,3.0,2026-10-02T18:45:00Z,FINISHED,Poland,Romania,Poland,Romania,6,0,1.0,0.0,HOME_TEAM,2026-12-04T00:01:31Z
+cmtybxyc0ogn3lc07jcklab2o,NT,2025,1.0,2026-09-25T18:45:00Z,FINISHED,Sweden,Romania,Sweden,Romania,2,1,2.0,1.0,HOME_TEAM,2026-12-04T00:01:31Z
+cmrjgywv5wvtto807knzaxdow,NT,2025,,2026-03-31T18:45:00Z,FINISHED,Slovakia,Romania,Slovakia,Romania,2,0,1.0,0.0,HOME_TEAM,2026-12-04T00:01:31Z
+cmrjiv4r5ilexo807i6itelqi,NT,2025,3.0,2024-10-12T18:45:00Z,FINISHED,Cyprus,Romania,Cyprus,Romania,0,3,0.0,3.0,AWAY_TEAM,2026-12-04T00:01:31Z
+cmu74i6zsonl6qu07jmw5xqcs,NT,2025,6.0,2026-11-17T19:45:00Z,FINISHED,Hungary,Northern Ireland,Hungary,Northern Ireland,1,1,1.0,0.0,DRAW,2026-12-04T00:01:31Z
+cmu74hxsookuqqu07lde168ri,NT,2025,5.0,2026-11-14T17:00:00Z,FINISHED,Georgia,Hungary,Georgia,Hungary,0,2,0.0,0.0,AWAY_TEAM,2026-12-04T00:01:31Z
+cmtybzho6oxnklc07hu48affq,NT,2025,4.0,2026-10-05T18:45:00Z,FINISHED,Ukraine,Hungary,Ukraine,Hungary,1,2,0.0,0.0,AWAY_TEAM,2026-12-04T00:01:31Z
+cmtybylhbonz4lc07dsgm71wt,NT,2025,3.0,2026-10-02T18:45:00Z,FINISHED,Hungary,Georgia,Hungary,Georgia,1,0,1.0,0.0,HOME_TEAM,2026-12-04T00:01:31Z
+cmtybyjsvonixlc076g7y4vdm,NT,2025,2.0,2026-09-28T18:45:00Z,FINISHED,Northern Ireland,Hungary,Northern Ireland,Hungary,0,0,0.0,0.0,DRAW,2026-12-04T00:01:31Z
+cmtybxybwogmzlc07nfhpcfmg,NT,2025,1.0,2026-09-25T18:45:00Z,FINISHED,Hungary,Ukraine,Hungary,Ukraine,0,1,0.0,1.0,AWAY_TEAM,2026-12-04T00:01:31Z
+cmrjfzzt6ez0nt507uayavpq9,NT,2025,,2026-06-09T17:00:00Z,FINISHED,Hungary,Kazakhstan,Hungary,Kazakhstan,3,1,0.0,1.0,HOME_TEAM,2026-12-04T00:01:31Z
+cmrjhykej5ymio807flnwpdwr,NT,2025,,2025-06-10T16:00:00Z,FINISHED,Azerbaijan,Hungary,Azerbaijan,Hungary,1,2,1.0,2.0,AWAY_TEAM,2026-12-04T00:01:31Z
+cmrjhy9yd5dwyo8072jxndqt1,NT,2025,,2025-06-06T17:30:00Z,FINISHED,Hungary,Sweden,Hungary,Sweden,0,2,0.0,0.0,AWAY_TEAM,2026-12-04T00:01:31Z
+cmrjib2ys21t3o807vxdg1wzt,NT,2025,,2025-03-23T17:00:00Z,FINISHED,Hungary,Türkiye,Hungary,Türkiye,0,3,0.0,2.0,AWAY_TEAM,2026-12-04T00:01:31Z
+cmrjiah940lzno807nmg9n7yj,NT,2025,,2025-03-20T17:00:00Z,FINISHED,Türkiye,Hungary,Türkiye,Hungary,3,1,1.0,1.0,HOME_TEAM,2026-12-04T00:01:31Z
+cmrjj1tzk00i7o80788t8r44i,NT,2025,1.0,2024-09-07T18:45:00Z,FINISHED,Germany,Hungary,Germany,Hungary,5,0,1.0,0.0,HOME_TEAM,2026-12-04T00:01:31Z
+cmu74hydnol0vqu077zutn0u9,NT,2025,5.0,2026-11-14T19:45:00Z,FINISHED,Northern Ireland,Ukraine,Northern Ireland,Ukraine,1,0,0.0,0.0,HOME_TEAM,2026-12-04T00:01:31Z
+cmtybzhnyoxnglc073x0jtun9,NT,2025,4.0,2026-10-05T18:45:00Z,FINISHED,Northern Ireland,Georgia,Northern Ireland,Georgia,0,0,0.0,0.0,DRAW,2026-12-04T00:01:31Z
+cmtybylhfonz8lc076dbnmgdc,NT,2025,3.0,2026-10-02T18:45:00Z,FINISHED,Ukraine,Northern Ireland,Ukraine,Northern Ireland,0,3,0.0,2.0,AWAY_TEAM,2026-12-04T00:01:31Z
+cmtybxxp5ogcflc07mvilawvl,NT,2025,1.0,2026-09-25T16:00:00Z,FINISHED,Georgia,Northern Ireland,Georgia,Northern Ireland,0,1,0.0,0.0,AWAY_TEAM,2026-12-04T00:01:31Z
+cmrjfzr9rekwpt507xjbhzb0h,NT,2025,,2026-06-04T16:00:00Z,FINISHED,Northern Ireland,Guinea,Northern Ireland,Guinea,1,0,1.0,0.0,HOME_TEAM,2026-12-04T00:01:31Z
+cmrjgywvkwvu3o807dc7dqjpf,NT,2025,,2026-03-31T18:45:00Z,FINISHED,Wales,Northern Ireland,Wales,Northern Ireland,1,1,0.0,1.0,DRAW,2026-12-04T00:01:31Z
+cmrjhykvm602ro807z0grpm5r,NT,2025,,2025-06-10T18:45:00Z,FINISHED,Northern Ireland,Iceland,N. Ireland,Iceland,1,0,1.0,0.0,HOME_TEAM,2026-12-04T00:01:31Z
+cmrjib7mr2eyno807nm7tno60,NT,2025,,2025-03-25T18:00:00Z,FINISHED,Sweden,Northern Ireland,Sweden,Northern Ireland,5,1,2.0,0.0,HOME_TEAM,2026-12-04T00:01:31Z
+cmrjiak4b0tevo80795jamwf7,NT,2025,,2025-03-21T19:45:00Z,FINISHED,Northern Ireland,Switzerland,Northern Ireland,Switzerland,1,1,1.0,1.0,DRAW,2026-12-04T00:01:31Z
+cmrjiqp316xl0o807cqcwtl4t,NT,2025,5.0,2024-11-15T19:45:00Z,FINISHED,Northern Ireland,Belarus,Northern Ireland,Belarus,2,0,0.0,0.0,HOME_TEAM,2026-12-04T00:01:31Z
+cmrjivfitjfu5o80702k8o1ch,NT,2025,4.0,2024-10-15T18:45:00Z,FINISHED,Northern Ireland,Bulgaria,Northern Ireland,Bulgaria,5,0,3.0,0.0,HOME_TEAM,2026-12-04T00:01:31Z
+cmrjiv4rcilf1o807pfja48kq,NT,2025,3.0,2024-10-12T18:45:00Z,FINISHED,Belarus,Northern Ireland,Belarus,Northern Ireland,0,0,0.0,0.0,DRAW,2026-12-04T00:01:31Z
+cmu74i6zzonlcqu07eac24t8b,NT,2025,6.0,2026-11-17T19:45:00Z,FINISHED,Poland,Sweden,Poland,Sweden,1,1,1.0,1.0,DRAW,2026-12-04T00:01:31Z
+cmtybyjubonj1lc07bxo4op9h,NT,2025,2.0,2026-09-28T18:45:00Z,FINISHED,Sweden,Poland,Sweden,Poland,3,1,1.0,1.0,HOME_TEAM,2026-12-04T00:01:31Z
+cmrjfzqghejx2t507tobsu4dr,NT,2025,,2026-06-03T18:45:00Z,FINISHED,Poland,Nigeria,Poland,Nigeria,2,2,1.0,1.0,DRAW,2026-12-04T00:01:31Z
+cmrjg0wjdgdjlt50735qnmeg6,NT,2025,,2026-05-31T15:30:00Z,FINISHED,Poland,Ukraine,Poland,Ukraine,0,2,0.0,2.0,AWAY_TEAM,2026-12-04T00:01:31Z
+cmrjhya8w5eibo807ev32vvm6,NT,2025,,2025-06-06T18:45:00Z,FINISHED,Poland,Moldova,Poland,Moldova,2,0,1.0,0.0,HOME_TEAM,2026-12-04T00:01:31Z
+cmrjj20yk0jnlo807ozodv3dh,NT,2025,2.0,2024-09-08T18:45:00Z,FINISHED,Croatia,Poland,Croatia,Poland,1,0,0.0,0.0,HOME_TEAM,2026-12-04T00:01:31Z
+cmrjfzrbaekxzt507qx162iw9,NT,2025,,2026-06-04T17:00:00Z,FINISHED,Sweden,Greece,Sweden,Greece,2,2,0.0,1.0,DRAW,2026-12-04T00:01:31Z
+cmrjiaupy1hjqo80700uz1vl5,NT,2025,,2025-03-22T17:00:00Z,FINISHED,Luxembourg,Sweden,Luxembourg,Sweden,1,0,1.0,0.0,HOME_TEAM,2026-12-04T00:01:31Z
+cmrjivdcrj8pdo807lguor7hl,NT,2025,4.0,2024-10-14T18:45:00Z,FINISHED,Estonia,Sweden,Estonia,Sweden,0,3,0.0,2.0,AWAY_TEAM,2026-12-04T00:01:31Z
+cmrjiuvh4hzyjo807q12rybjd,NT,2025,3.0,2024-10-11T18:45:00Z,FINISHED,Slovakia,Sweden,Slovakia,Sweden,2,2,1.0,2.0,DRAW,2026-12-04T00:01:31Z
+cmrjj20y70jnao807k1i6zz29,NT,2025,2.0,2024-09-08T18:45:00Z,FINISHED,Sweden,Estonia,Sweden,Estonia,3,0,3.0,0.0,HOME_TEAM,2026-12-04T00:01:31Z
+cmu74i702onlequ07pcjosqjs,NT,2025,6.0,2026-11-17T19:45:00Z,FINISHED,Ukraine,Georgia,Ukraine,Georgia,1,0,1.0,0.0,HOME_TEAM,2026-12-04T00:01:31Z
+cmtybyjryoni5lc070ienqvdo,NT,2025,2.0,2026-09-28T16:00:00Z,FINISHED,Georgia,Ukraine,Georgia,Ukraine,0,0,0.0,0.0,DRAW,2026-12-04T00:01:31Z
+cmrjfzxwqevijt507himhp2gh,NT,2025,,2026-06-07T16:30:00Z,FINISHED,Denmark,Ukraine,Denmark,Ukraine,2,1,2.0,1.0,HOME_TEAM,2026-12-04T00:01:31Z
+cmrjhyktj6017o8076nw9vuoj,NT,2025,,2025-06-10T21:00:00Z,FINISHED,New Zealand,Ukraine,New Zealand,Ukraine,1,2,0.0,0.0,AWAY_TEAM,2026-12-04T00:01:31Z
+cmrjhyeeu5m6no807p9cddyc8,NT,2025,,2025-06-07T19:35:00Z,FINISHED,Canada,Ukraine,Canada,Ukraine,4,2,3.0,0.0,HOME_TEAM,2026-12-04T00:01:31Z
+cmrjiahp80ngyo807i73oju0q,NT,2025,,2025-03-20T19:45:00Z,FINISHED,Ukraine,Belgium,Ukraine,Belgium,3,1,0.0,1.0,HOME_TEAM,2026-12-04T00:01:31Z
+cmrjgyqrcwg2ho807tsouwye6,NT,2025,,2026-03-29T13:00:00Z,FINISHED,Lithuania,Georgia,Lithuania,Georgia,0,2,0.0,0.0,AWAY_TEAM,2026-12-04T00:01:31Z
+cmrjhyhvc5t2ao807a6pvojp7,NT,2025,,2025-06-08T16:00:00Z,FINISHED,Georgia,Cabo Verde,Georgia,Cabo Verde,1,1,1.0,0.0,DRAW,2026-12-04T00:01:31Z
+cmrjib1gg1y1xo807g4s6rw5s,NT,2025,,2025-03-23T14:00:00Z,FINISHED,Georgia,Armenia,Georgia,Armenia,6,1,5.0,0.0,HOME_TEAM,2026-12-04T00:01:31Z
+cmrjiah950lzpo80795qefqbm,NT,2025,,2025-03-20T17:00:00Z,FINISHED,Armenia,Georgia,Armenia,Georgia,0,3,0.0,2.0,AWAY_TEAM,2026-12-04T00:01:31Z
+cmrjj1rkxztoto807cw7spa0w,NT,2025,1.0,2024-09-07T16:00:00Z,FINISHED,Georgia,Czechia,Georgia,Czechia,4,1,1.0,0.0,HOME_TEAM,2026-12-04T00:01:31Z
+cmu74i704onlgqu07omohxmnh,NT,2025,6.0,2026-11-17T19:45:00Z,FINISHED,Denmark,Norway,Denmark,Norway,2,3,2.0,1.0,AWAY_TEAM,2026-12-04T00:01:31Z
+cmu74hye2ol11qu073lnoac7t,NT,2025,5.0,2026-11-14T19:45:00Z,FINISHED,Portugal,Denmark,Portugal,Denmark,1,4,0.0,1.0,AWAY_TEAM,2026-12-04T00:01:31Z
+cmtybzfyyox67lc07mwj1bsud,NT,2025,4.0,2026-10-04T18:45:00Z,FINISHED,Wales,Denmark,Wales,Denmark,0,1,0.0,0.0,AWAY_TEAM,2026-12-04T00:01:31Z
+cmtybyimqon6elc07l6ir3b2n,NT,2025,3.0,2026-10-01T18:45:00Z,FINISHED,Denmark,Portugal,Denmark,Portugal,2,4,1.0,2.0,AWAY_TEAM,2026-12-04T00:01:31Z
+cmtybyf7lom75lc07ep98uxx9,NT,2025,2.0,2026-09-27T16:00:00Z,FINISHED,Denmark,Wales,Denmark,Wales,2,0,0.0,0.0,HOME_TEAM,2026-12-04T00:01:31Z
+cmtwihi955efmqs07krxb1g5t,NT,2025,1.0,2026-09-24T18:45:00Z,FINISHED,Norway,Denmark,Norway,Denmark,3,2,2.0,1.0,HOME_TEAM,2026-12-04T00:01:31Z
+cmrjfzqd3ejuyt507soepradz,NT,2025,,2026-06-03T18:00:00Z,FINISHED,Congo DR,Denmark,D.R. Congo,Denmark,0,0,0.0,0.0,DRAW,2026-12-04T00:01:31Z
+cmrjiahod0nglo807iujshbel,NT,2025,,2025-03-20T19:45:00Z,FINISHED,Denmark,Portugal,Denmark,Portugal,1,0,0.0,0.0,HOME_TEAM,2026-12-04T00:01:31Z
+cmrjj1zrq0ftwo807grpgf4ux,NT,2025,2.0,2024-09-08T16:00:00Z,FINISHED,Denmark,Serbia,Denmark,Serbia,2,0,1.0,0.0,HOME_TEAM,2026-12-04T00:01:31Z
+cmu74hxstokusqu07d79pba3x,NT,2025,5.0,2026-11-14T17:00:00Z,FINISHED,Norway,Wales,Norway,Wales,3,1,0.0,0.0,HOME_TEAM,2026-12-04T00:01:31Z
+cmtybzfyxox65lc07xfksjpqx,NT,2025,4.0,2026-10-04T18:45:00Z,FINISHED,Portugal,Norway,Portugal,Norway,2,1,1.0,1.0,HOME_TEAM,2026-12-04T00:01:31Z
+cmtybyioqon6klc07vvs2jrbv,NT,2025,3.0,2026-10-01T18:45:00Z,FINISHED,Wales,Norway,Wales,Norway,2,1,1.0,1.0,HOME_TEAM,2026-12-04T00:01:31Z
+cmtybyi3son1alc07ndunqpnu,NT,2025,2.0,2026-09-27T18:45:00Z,FINISHED,Norway,Portugal,Norway,Portugal,1,2,0.0,1.0,AWAY_TEAM,2026-12-04T00:01:31Z
+cmrjfzyj2ewiot507ww92x6uo,NT,2025,,2026-06-07T19:00:00Z,FINISHED,Morocco,Norway,Morocco,Norway,1,1,1.0,0.0,DRAW,2026-12-04T00:01:31Z
+cmrjgyw9jwttpo807l4ibarhh,NT,2025,,2026-03-31T16:00:00Z,FINISHED,Norway,Switzerland,Norway,Switzerland,0,0,0.0,0.0,DRAW,2026-12-04T00:01:31Z
+cmrjgy9nqvljro8071u14poda,NT,2025,,2026-03-27T19:45:00Z,FINISHED,Netherlands,Norway,Netherlands,Norway,2,1,1.0,1.0,HOME_TEAM,2026-12-04T00:01:31Z
+cmu74i705onliqu07o6dcn4gw,NT,2025,6.0,2026-11-17T19:45:00Z,FINISHED,Wales,Portugal,Wales,Portugal,2,3,2.0,2.0,AWAY_TEAM,2026-12-04T00:01:31Z
+cmtwihi965efoqs07u7pf5h0z,NT,2025,1.0,2026-09-24T18:45:00Z,FINISHED,Portugal,Wales,Portugal,Wales,1,0,1.0,0.0,HOME_TEAM,2026-12-04T00:01:31Z
+cmrjfzp94eijot507ks640iny,NT,2025,,2026-06-02T18:45:00Z,FINISHED,Wales,Ghana,Wales,Ghana,1,1,0.0,0.0,DRAW,2026-12-04T00:01:31Z
+cmrjg0129f1d2t5071w0l0esn,NT,2025,,2026-06-10T19:45:00Z,FINISHED,Portugal,Nigeria,Portugal,Nigeria,2,1,1.0,1.0,HOME_TEAM,2026-12-04T00:01:31Z
+cmrjfzvbvergut507esea33mg,NT,2025,,2026-06-06T17:45:00Z,FINISHED,Portugal,Chile,Portugal,Chile,2,1,0.0,0.0,HOME_TEAM,2026-12-04T00:01:31Z
+cmrjgyxhkwxyko807mjlx9jhk,NT,2025,,2026-03-31T23:00:00Z,FINISHED,United States,Portugal,USA,Portugal,0,2,0.0,1.0,AWAY_TEAM,2026-12-04T00:01:31Z
+cmrjj20xw0jn2o807ljo91gcl,NT,2025,2.0,2024-09-08T18:45:00Z,FINISHED,Portugal,Scotland,Portugal,Scotland,2,1,0.0,1.0,HOME_TEAM,2026-12-04T00:01:31Z
+cmu74i64woncrqu072oasmw7r,NT,2025,6.0,2026-11-16T19:45:00Z,FINISHED,Gibraltar,Malta,Gibraltar,Malta,1,1,0.0,1.0,DRAW,2026-12-04T00:01:31Z
+cmu74hrxsoj6yqu07e19u5jea,NT,2025,5.0,2026-11-13T19:45:00Z,FINISHED,Andorra CF,Gibraltar,Andorra,Gibraltar,2,0,2.0,0.0,HOME_TEAM,2026-12-04T00:01:31Z
+cmtybzhs0oxnulc07tuhuknbl,NT,2025,,2026-10-05T18:45:00Z,FINISHED,Liechtenstein,Gibraltar,Liechtenstein,Gibraltar,0,2,0.0,1.0,AWAY_TEAM,2026-12-04T00:01:31Z
+cmtybyimion68lc072plmqscf,NT,2025,3.0,2026-10-01T18:45:00Z,FINISHED,Malta,Gibraltar,Malta,Gibraltar,1,1,0.0,0.0,DRAW,2026-12-04T00:01:31Z
+cmtybyf6eom71lc07iuy63bmo,NT,2025,2.0,2026-09-27T16:00:00Z,FINISHED,Gibraltar,Andorra CF,Gibraltar,Andorra,0,0,0.0,0.0,DRAW,2026-12-04T00:01:31Z
+cmtx4epgrnccgqs07ex36sxgh,NT,2025,,2026-09-23T16:00:00Z,FINISHED,Gibraltar,São Tomé e Príncipe,Gibraltar,Sao Tome and Principe,0,0,0.0,0.0,DRAW,2026-12-04T00:01:31Z
+cmrjhkatj9xzzo807y0zd1888,NT,2025,,2025-10-08T17:00:00Z,FINISHED,Gibraltar,New Caledonia,Gibraltar,New Caledonia,0,2,0.0,0.0,AWAY_TEAM,2026-12-04T00:01:31Z
+cmrjhol0ok0lzo807iykfw24l,NT,2025,,2025-09-04T16:00:00Z,FINISHED,Gibraltar,Albania,Gibraltar,Albania,0,1,0.0,0.0,AWAY_TEAM,2026-12-04T00:01:31Z
+cmrjiopt31i83o807ofqee966,NT,2025,,2024-11-19T17:00:00Z,FINISHED,Gibraltar,Moldova,Gibraltar,Moldova,1,1,0.0,1.0,DRAW,2026-12-04T00:01:31Z
+cmrjj1fs1z0q0o807bdudy68s,NT,2025,,2024-09-04T16:00:00Z,FINISHED,Gibraltar,Andorra CF,Gibraltar,Andorra,1,0,1.0,0.0,HOME_TEAM,2026-12-04T00:01:31Z
+cmvm0uvckc0n9nv088f9hcy2j,NT,2025,,2026-11-12T17:30:00Z,FINISHED,Malta,Eswatini,Malta,Eswatini,1,1,0.0,1.0,DRAW,2026-12-04T00:01:31Z
+cmtybze1powhalc07ee6bsx6e,NT,2025,4.0,2026-10-04T16:00:00Z,FINISHED,Malta,Andorra CF,Malta,Andorra,1,0,0.0,0.0,HOME_TEAM,2026-12-04T00:01:31Z
+cmtybyh52omq0lc07q7vdcacu,NT,2025,,2026-09-27T16:30:00Z,FINISHED,Malta,Liechtenstein,Malta,Liechtenstein,2,0,1.0,0.0,HOME_TEAM,2026-12-04T00:01:31Z
+cmtwihhyl5eceqs07b162z0vo,NT,2025,1.0,2026-09-24T16:00:00Z,FINISHED,Andorra CF,Malta,Andorra,Malta,1,2,1.0,1.0,AWAY_TEAM,2026-12-04T00:01:31Z
+cmrjfzsm9en7jt5072gpqhapm,NT,2025,,2026-06-05T18:00:00Z,FINISHED,Azerbaijan,Malta,Azerbaijan,Malta,0,2,0.0,0.0,AWAY_TEAM,2026-12-04T00:01:31Z
+cmu74i64yonctqu07wxtdo8hs,NT,2025,6.0,2026-11-16T19:45:00Z,FINISHED,North Macedonia,Slovenia,North Macedonia,Slovenia,0,3,0.0,1.0,AWAY_TEAM,2026-12-04T00:01:31Z
+cmu74hrxwoj72qu07xk6jxz30,NT,2025,5.0,2026-11-13T19:45:00Z,FINISHED,Scotland,North Macedonia,Scotland,North Macedonia,2,1,0.0,0.0,HOME_TEAM,2026-12-04T00:01:31Z
+cmtybzkb4oycwlc07qcdqopwl,NT,2025,4.0,2026-10-06T18:45:00Z,FINISHED,Switzerland,North Macedonia,Switzerland,North Macedonia,3,0,1.0,0.0,HOME_TEAM,2026-12-04T00:01:31Z
+cmtksvwytrdfao607l5gjr045,NT,2025,3.0,2026-10-03T18:45:00Z,FINISHED,North Macedonia,Scotland,North Macedonia,Scotland,0,2,0.0,1.0,AWAY_TEAM,2026-12-04T00:01:31Z
+cmt66yba9zsfkt1077luabeia,NT,2025,2.0,2026-09-29T18:45:00Z,FINISHED,Slovenia,North Macedonia,Slovenia,North Macedonia,2,0,0.0,0.0,HOME_TEAM,2026-12-04T00:01:31Z
+cmtyby86sokajlc07axzhp8ez,NT,2025,1.0,2026-09-26T18:45:00Z,FINISHED,North Macedonia,Switzerland,North Macedonia,Switzerland,0,3,0.0,2.0,AWAY_TEAM,2026-12-04T00:01:31Z
+cmrjfzofreh5ft507wldekw35,NT,2025,,2026-06-01T17:30:00Z,FINISHED,Türkiye,North Macedonia,Turkey,North Macedonia,4,0,2.0,0.0,HOME_TEAM,2026-12-04T00:01:31Z
+cmrjhdk2tv3woo807b7ym79w4,NT,2025,,2025-11-13T17:00:00Z,FINISHED,North Macedonia,Latvia,North Macedonia,Latvia,0,0,0.0,0.0,DRAW,2026-12-04T00:01:31Z
+cmrjhol1kk0mno807fpyt63h1,NT,2025,,2025-09-04T15:00:00Z,FINISHED,Saudi Arabia,North Macedonia,Saudi Arabia,N. Macedonia,2,1,1.0,1.0,HOME_TEAM,2026-12-04T00:01:31Z
+cmrjiqn9f6skro807uo3pg2ps,NT,2025,5.0,2024-11-14T19:45:00Z,FINISHED,North Macedonia,Latvia,North Macedonia,Latvia,1,0,0.0,0.0,HOME_TEAM,2026-12-04T00:01:31Z
+cmrjivbdjj25fo807pt8e59dr,NT,2025,4.0,2024-10-13T16:00:00Z,FINISHED,Armenia,North Macedonia,Armenia,North Macedonia,0,2,0.0,0.0,AWAY_TEAM,2026-12-04T00:01:31Z
+cmrjius64hqwjo807q7oh9h5l,NT,2025,3.0,2024-10-10T16:00:00Z,FINISHED,Latvia,North Macedonia,Latvia,North Macedonia,0,3,0.0,1.0,AWAY_TEAM,2026-12-04T00:01:31Z
+cmrjizbhytbiyo807lc1sny2x,NT,2025,2.0,2024-09-10T18:45:00Z,FINISHED,North Macedonia,Armenia,North Macedonia,Armenia,2,0,0.0,0.0,HOME_TEAM,2026-12-04T00:01:31Z
+cmu74hrxyoj74qu077giycdby,NT,2025,5.0,2026-11-13T19:45:00Z,FINISHED,Slovenia,Switzerland,Slovenia,Switzerland,0,0,0.0,0.0,DRAW,2026-12-04T00:01:31Z
+cmtybzkazoyculc07rohzt0q5,NT,2025,4.0,2026-10-06T18:45:00Z,FINISHED,Scotland,Slovenia,Scotland,Slovenia,1,2,1.0,0.0,AWAY_TEAM,2026-12-04T00:01:31Z
+cmtksvwywrdfco607jhxec724,NT,2025,3.0,2026-10-03T18:45:00Z,FINISHED,Switzerland,Slovenia,Switzerland,Slovenia,2,1,2.0,1.0,HOME_TEAM,2026-12-04T00:01:31Z
+cmtyby2i2oim2lc075is3t6pc,NT,2025,1.0,2026-09-26T13:00:00Z,FINISHED,Slovenia,Scotland,Slovenia,Scotland,0,0,0.0,0.0,DRAW,2026-12-04T00:01:31Z
+cmrjfzr1kekjyt507g4g63sgv,NT,2025,,2026-06-04T16:00:00Z,FINISHED,Slovenia,Cyprus,Slovenia,Cyprus,1,1,0.0,1.0,DRAW,2026-12-04T00:01:31Z
+cmrjiahq50nhmo807aulpecdo,NT,2025,,2025-03-20T19:45:00Z,FINISHED,Slovakia,Slovenia,Slovakia,Slovenia,0,0,0.0,0.0,DRAW,2026-12-04T00:01:31Z
+cmu74i652oncvqu07401wyxf3,NT,2025,6.0,2026-11-16T19:45:00Z,FINISHED,Switzerland,Scotland,Switzerland,Scotland,4,0,1.0,0.0,HOME_TEAM,2026-12-04T00:01:31Z
+cmt66yc3pzskdt1070c23k5uo,NT,2025,2.0,2026-09-29T18:45:00Z,FINISHED,Scotland,Switzerland,Scotland,Switzerland,0,3,0.0,1.0,AWAY_TEAM,2026-12-04T00:01:31Z
+cmrjfzw0eesm8t507lf0o329w,NT,2025,,2026-06-06T19:00:00Z,FINISHED,Switzerland,Australia,Switzerland,Australia,1,1,1.0,0.0,DRAW,2026-12-04T00:01:31Z
+cmrjg0vb9gbxwt507xg5cirb6,NT,2025,,2026-05-31T13:00:00Z,FINISHED,Switzerland,Jordan,Switzerland,Jordan,4,1,3.0,0.0,HOME_TEAM,2026-12-04T00:01:31Z
+cmrjgy9qvvlm5o8076w9eezbw,NT,2025,,2026-03-27T19:45:00Z,FINISHED,Switzerland,Germany,Switzerland,Germany,3,4,2.0,2.0,AWAY_TEAM,2026-12-04T00:01:31Z
+cmrjib83b2ga2o807ujfdjna5,NT,2025,,2025-03-25T19:45:00Z,FINISHED,Switzerland,Luxembourg,Switzerland,Luxembourg,3,1,3.0,0.0,HOME_TEAM,2026-12-04T00:01:31Z
+cmrjj20y10jn6o8073osgm6r3,NT,2025,2.0,2024-09-08T18:45:00Z,FINISHED,Switzerland,Spain,Switzerland,Spain,1,4,1.0,2.0,AWAY_TEAM,2026-12-04T00:01:31Z
+cmrjfzw1sesnet5075epcg5m6,NT,2025,,2026-06-06T20:00:00Z,FINISHED,Bolivia,Scotland,Bolivia,Scotland,0,4,0.0,4.0,AWAY_TEAM,2026-12-04T00:01:31Z
+cmrjhyjko5wnvo807ehhvohbr,NT,2025,,2025-06-09T16:00:00Z,FINISHED,Liechtenstein,Scotland,Liechtenstein,Scotland,0,4,0.0,2.0,AWAY_TEAM,2026-12-04T00:01:31Z
+cmrjhyack5ekro807s1ys2w9h,NT,2025,,2025-06-06T18:45:00Z,FINISHED,Scotland,Iceland,Scotland,Iceland,1,3,1.0,2.0,AWAY_TEAM,2026-12-04T00:01:31Z
+cmrjib2z521tdo807oyzrcwjh,NT,2025,,2025-03-23T17:00:00Z,FINISHED,Scotland,Greece,Scotland,Greece,0,3,0.0,2.0,AWAY_TEAM,2026-12-04T00:01:31Z
+cmu74i655oncxqu07dj40koyl,NT,2025,6.0,2026-11-16T19:45:00Z,FINISHED,Germany,Netherlands,Germany,Netherlands,5,0,1.0,0.0,HOME_TEAM,2026-12-04T00:01:31Z
+cmu74hry2oj78qu07ty8kaoiq,NT,2025,5.0,2026-11-13T19:45:00Z,FINISHED,Serbia,Germany,Serbia,Germany,1,3,0.0,2.0,AWAY_TEAM,2026-12-04T00:01:31Z
+cmtybzfytox61lc07lg6njcyf,NT,2025,4.0,2026-10-04T18:45:00Z,FINISHED,Greece,Germany,Greece,Germany,0,0,0.0,0.0,DRAW,2026-12-04T00:01:31Z
+cmtybyimton6glc071up57bq5,NT,2025,3.0,2026-10-01T18:45:00Z,FINISHED,Germany,Serbia,Germany,Serbia,2,0,1.0,0.0,HOME_TEAM,2026-12-04T00:01:31Z
+cmtybyi3pon16lc075gyh517z,NT,2025,2.0,2026-09-27T18:45:00Z,FINISHED,Germany,Greece,Germany,Greece,0,1,0.0,0.0,AWAY_TEAM,2026-12-04T00:01:31Z
+cmtwihi925efkqs07pfggcxil,NT,2025,1.0,2026-09-24T18:45:00Z,FINISHED,Netherlands,Germany,Netherlands,Germany,1,1,0.0,1.0,DRAW,2026-12-04T00:01:31Z
+cmrjfzvpves4jt50749qaf06y,NT,2025,,2026-06-06T18:30:00Z,FINISHED,United States,Germany,USA,Germany,1,2,1.0,1.0,AWAY_TEAM,2026-12-04T00:01:31Z
+cmrjhyh9x5ry2o807dczxwm4o,NT,2025,,2025-06-08T13:00:00Z,FINISHED,Germany,France,Germany,France,0,2,0.0,1.0,AWAY_TEAM,2026-12-04T00:01:31Z
+cmrjib3s823kqo8077pb20g02,NT,2025,,2025-03-23T19:45:00Z,FINISHED,Germany,Italy,Germany,Italy,3,3,3.0,0.0,DRAW,2026-12-04T00:01:31Z
+cmrjiahoj0ngoo807f3xkqwbf,NT,2025,,2025-03-20T19:45:00Z,FINISHED,Italy,Germany,Italy,Germany,1,2,1.0,0.0,AWAY_TEAM,2026-12-04T00:01:31Z
+cmrjizbhstbivo8077e4ugzt1,NT,2025,2.0,2024-09-10T18:45:00Z,FINISHED,Netherlands,Germany,Netherlands,Germany,2,2,1.0,2.0,DRAW,2026-12-04T00:01:31Z
+cmu74hry0oj76qu07frwm7b1i,NT,2025,5.0,2026-11-13T19:45:00Z,FINISHED,Netherlands,Greece,Netherlands,Greece,7,0,5.0,0.0,HOME_TEAM,2026-12-04T00:01:31Z
+cmtybzfyuox63lc07g1zipc75,NT,2025,4.0,2026-10-04T18:45:00Z,FINISHED,Netherlands,Serbia,Netherlands,Serbia,2,1,1.0,1.0,HOME_TEAM,2026-12-04T00:01:31Z
+cmtybyimyon6ilc07yyrkur2u,NT,2025,3.0,2026-10-01T18:45:00Z,FINISHED,Greece,Netherlands,Greece,Netherlands,2,2,2.0,0.0,DRAW,2026-12-04T00:01:31Z
+cmtybyf7oom77lc07bc5jg0ch,NT,2025,2.0,2026-09-27T16:00:00Z,FINISHED,Serbia,Netherlands,Serbia,Netherlands,1,2,0.0,1.0,AWAY_TEAM,2026-12-04T00:01:31Z
+cmrjfzz4hexqgt507vpaua92n,NT,2025,,2026-06-08T18:45:00Z,FINISHED,Netherlands,Uzbekistan,Netherlands,Uzbekistan,2,1,1.0,0.0,HOME_TEAM,2026-12-04T00:01:31Z
+cmrjfzqgeejx0t5078c10n6z6,NT,2025,,2026-06-03T18:45:00Z,FINISHED,Netherlands,Algeria,Netherlands,Algeria,0,1,0.0,0.0,AWAY_TEAM,2026-12-04T00:01:31Z
+cmrjgywwcwvumo8072c0w8xp6,NT,2025,,2026-03-31T18:45:00Z,FINISHED,Netherlands,Ecuador,Netherlands,Ecuador,1,1,1.0,1.0,DRAW,2026-12-04T00:01:31Z
+cmu74i657onczqu07rx7i7zm6,NT,2025,6.0,2026-11-16T19:45:00Z,FINISHED,Greece,Serbia,Greece,Serbia,1,0,0.0,0.0,HOME_TEAM,2026-12-04T00:01:31Z
+cmtwihi985efqqs07rgedzxmt,NT,2025,1.0,2026-09-24T18:45:00Z,FINISHED,Serbia,Greece,Serbia,Greece,1,2,1.0,0.0,AWAY_TEAM,2026-12-04T00:01:31Z
+cmrjfzyiyewilt507cpgecdij,NT,2025,,2026-06-07T19:00:00Z,FINISHED,Greece,Italy,Greece,Italy,0,1,0.0,1.0,AWAY_TEAM,2026-12-04T00:01:31Z
+cmrjhykv9602no807iezm6o4u,NT,2025,,2025-06-10T18:45:00Z,FINISHED,Greece,Bulgaria,Greece,Bulgaria,4,0,0.0,0.0,HOME_TEAM,2026-12-04T00:01:31Z
+cmrjhyed15m5po807atuxg3jz,NT,2025,,2025-06-07T18:45:00Z,FINISHED,Greece,Slovakia,Greece,Slovakia,4,1,1.0,1.0,HOME_TEAM,2026-12-04T00:01:31Z
+cmrjfzrlfelgwt507ghdldmm7,NT,2025,,2026-06-05T02:00:00Z,FINISHED,Mexico,Serbia,Mexico,Serbia,5,1,2.0,1.0,HOME_TEAM,2026-12-04T00:01:31Z
+cmrjg0w6lgd2wt507551aiv3b,NT,2025,,2026-05-31T15:00:00Z,FINISHED,Cabo Verde,Serbia,Cape Verde,Serbia,3,0,1.0,0.0,HOME_TEAM,2026-12-04T00:01:31Z
+cmrjgy9okvlkdo80731twxkko,NT,2025,,2026-03-27T20:00:00Z,FINISHED,Spain,Serbia,Spain,Serbia,3,0,2.0,0.0,HOME_TEAM,2026-12-04T00:01:31Z
+cmu74i64nonchqu07ir5olvmj,NT,2025,6.0,2026-11-16T17:00:00Z,FINISHED,Lithuania,Liechtenstein,Lithuania,Liechtenstein,2,1,1.0,0.0,HOME_TEAM,2026-12-04T00:01:31Z
+cmtybz75kotyclc0772yo62sl,NT,2025,4.0,2026-10-04T13:00:00Z,FINISHED,Azerbaijan,Lithuania,Azerbaijan,Lithuania,1,0,1.0,0.0,HOME_TEAM,2026-12-04T00:01:31Z
+cmtybyf2oom55lc070sjr5o90,NT,2025,,2026-09-30T16:00:00Z,FINISHED,Lithuania,Andorra CF,Lithuania,Andorra,3,0,2.0,0.0,HOME_TEAM,2026-12-04T00:01:31Z
+cmtybyb5tol4xlc078trhld8m,NT,2025,2.0,2026-09-27T13:00:00Z,FINISHED,Lithuania,Azerbaijan,Lithuania,Azerbaijan,1,1,1.0,1.0,DRAW,2026-12-04T00:01:31Z
+cmtwihi7l5efeqs07j8rq6kji,NT,2025,1.0,2026-09-24T18:45:00Z,FINISHED,Liechtenstein,Lithuania,Liechtenstein,Lithuania,0,2,0.0,0.0,AWAY_TEAM,2026-12-04T00:01:31Z
+cmrjgy5wivdo9o807j81cr3ie,NT,2025,,2026-03-26T15:00:00Z,FINISHED,Moldova,Lithuania,Moldova,Lithuania,0,2,0.0,1.0,AWAY_TEAM,2026-12-04T00:01:31Z
+cmu74hrxuoj70qu070x2al3rt,NT,2025,5.0,2026-11-13T19:45:00Z,FINISHED,Liechtenstein,Azerbaijan,Liechtenstein,Azerbaijan,0,1,0.0,1.0,AWAY_TEAM,2026-12-04T00:01:31Z
+cmtybyhseomxelc072g0bd5cd,NT,2025,3.0,2026-10-01T16:00:00Z,FINISHED,Azerbaijan,Liechtenstein,Azerbaijan,Liechtenstein,0,0,0.0,0.0,DRAW,2026-12-04T00:01:31Z
+cmrjfzrbleky7t5079xtcacse,NT,2025,,2026-06-04T17:00:00Z,FINISHED,Andorra CF,Liechtenstein,Andorra,Liechtenstein,2,0,0.0,0.0,HOME_TEAM,2026-12-04T00:01:31Z
+cmu74i64ooncjqu074069zxo8,NT,2025,6.0,2026-11-16T17:00:00Z,FINISHED,Estonia,Bulgaria,Estonia,Bulgaria,2,1,1.0,1.0,HOME_TEAM,2026-12-04T00:01:31Z
+cmtksvvwsrd15o607hwb6013n,NT,2025,3.0,2026-10-03T16:00:00Z,FINISHED,Estonia,Luxembourg,Estonia,Luxembourg,1,0,1.0,0.0,HOME_TEAM,2026-12-04T00:01:31Z
+cmt66yc4kzskjt107nwnhb3pl,NT,2025,2.0,2026-09-29T18:45:00Z,FINISHED,Bulgaria,Estonia,Bulgaria,Estonia,0,0,0.0,0.0,DRAW,2026-12-04T00:01:31Z
+cmtyby6ttojy8lc07cchsw5z1,NT,2025,1.0,2026-09-26T16:00:00Z,FINISHED,Iceland,Estonia,Iceland,Estonia,1,1,1.0,0.0,DRAW,2026-12-04T00:01:31Z
+cmrjhe3wmw9vuo807rn0alt6x,NT,2025,,2025-11-18T17:00:00Z,FINISHED,Cyprus,Estonia,Cyprus,Estonia,2,4,1.0,1.0,AWAY_TEAM,2026-12-04T00:01:31Z
+cmrjiqt93779no807vpsis5mt,NT,2025,5.0,2024-11-16T14:00:00Z,FINISHED,Azerbaijan,Estonia,Azerbaijan,Estonia,0,0,0.0,0.0,DRAW,2026-12-04T00:01:31Z
+cmrjiuu5vhwfco8079m9a9lql,NT,2025,3.0,2024-10-11T16:00:00Z,FINISHED,Estonia,Azerbaijan,Estonia,Azerbaijan,3,1,2.0,1.0,HOME_TEAM,2026-12-04T00:01:31Z
+cmtksvvwnrd13o607wp4s87a8,NT,2025,3.0,2026-10-03T16:00:00Z,FINISHED,Iceland,Bulgaria,Iceland,Bulgaria,3,0,1.0,0.0,HOME_TEAM,2026-12-04T00:01:31Z
+cmtyby6tpojy4lc07fkvsccja,NT,2025,1.0,2026-09-26T16:00:00Z,FINISHED,Bulgaria,Luxembourg,Bulgaria,Luxembourg,1,2,1.0,1.0,AWAY_TEAM,2026-12-04T00:01:31Z
+cmrjfzskjen69t507f2k3z95i,NT,2025,,2026-06-05T17:00:00Z,FINISHED,Moldova,Bulgaria,Moldova,Bulgaria,2,2,0.0,1.0,DRAW,2026-12-04T00:01:31Z
+cmrjiqp2s6xkso807g954n5p5,NT,2025,5.0,2024-11-15T19:45:00Z,FINISHED,Luxembourg,Bulgaria,Luxembourg,Bulgaria,0,1,0.0,1.0,AWAY_TEAM,2026-12-04T00:01:31Z
+cmrjiv39hihvjo807vozczeaf,NT,2025,3.0,2024-10-12T16:00:00Z,FINISHED,Bulgaria,Luxembourg,Bulgaria,Luxembourg,0,0,0.0,0.0,DRAW,2026-12-04T00:01:31Z
+cmu74i64qonclqu07osh1j5ph,NT,2025,6.0,2026-11-16T17:00:00Z,FINISHED,Iceland,Luxembourg,Iceland,Luxembourg,3,0,2.0,0.0,HOME_TEAM,2026-12-04T00:01:31Z
+cmt66yc4tzsknt107vjzd0kba,NT,2025,2.0,2026-09-29T18:45:00Z,FINISHED,Luxembourg,Iceland,Luxembourg,Iceland,0,3,0.0,2.0,AWAY_TEAM,2026-12-04T00:01:31Z
+cmrjg00j8f0gat507ovkbfxti,NT,2025,,2026-06-10T01:00:00Z,FINISHED,Argentina,Iceland,Argentina,Iceland,3,0,1.0,0.0,HOME_TEAM,2026-12-04T00:01:31Z
+cmrjg0unrgapot507iao144i6,NT,2025,,2026-05-31T10:25:00Z,FINISHED,Japan,Iceland,Japan,Iceland,1,0,0.0,0.0,HOME_TEAM,2026-12-04T00:01:31Z
+cmrjh3f6t73aao807su1wdxkn,NT,2025,,2026-02-26T02:00:00Z,FINISHED,Mexico,Iceland,Mexico,Iceland,4,0,2.0,0.0,HOME_TEAM,2026-12-04T00:01:31Z
+cmrjfzqgoejx6t507p91rb8by,NT,2025,,2026-06-03T18:45:00Z,FINISHED,Luxembourg,Italy,Luxembourg,Italy,0,1,0.0,0.0,AWAY_TEAM,2026-12-04T00:01:31Z
+cmrjivfipjfu1o807ss5xj9y6,NT,2025,4.0,2024-10-15T18:45:00Z,FINISHED,Belarus,Luxembourg,Belarus,Luxembourg,1,1,0.0,0.0,DRAW,2026-12-04T00:01:31Z
+cmu74i64joncdqu07ddkijvu2,NT,2025,6.0,2026-11-16T15:00:00Z,FINISHED,Faroe Islands,Moldova,Faroe Islands,Moldova,1,0,1.0,0.0,HOME_TEAM,2026-12-04T00:01:31Z
+cmtybylhkonzelc07mk7jknq2,NT,2025,3.0,2026-10-02T18:45:00Z,FINISHED,Faroe Islands,Slovakia,Faroe Islands,Slovakia,1,1,0.0,1.0,DRAW,2026-12-04T00:01:31Z
+cmt66yb5pzsf2t1075hknejie,NT,2025,2.0,2026-09-29T16:00:00Z,FINISHED,Moldova,Faroe Islands,Moldova,Faroe Islands,1,1,0.0,1.0,DRAW,2026-12-04T00:01:31Z
+cmtyby6tqojy6lc071s2gb1yu,NT,2025,1.0,2026-09-26T16:00:00Z,FINISHED,Faroe Islands,Kazakhstan,Faroe Islands,Kazakhstan,1,1,1.0,1.0,DRAW,2026-12-04T00:01:31Z
+cmrjhe3u3w9tmo807utrtovd1,NT,2025,,2025-11-18T17:00:00Z,FINISHED,Faroe Islands,Kazakhstan,Faroe Islands,Kazakhstan,1,0,1.0,0.0,HOME_TEAM,2026-12-04T00:01:31Z
+cmrjiqmrs6r3wo807hy22xv4g,NT,2025,5.0,2024-11-14T17:00:00Z,FINISHED,Armenia,Faroe Islands,Armenia,Faroe Islands,0,1,0.0,1.0,AWAY_TEAM,2026-12-04T00:01:31Z
+cmrjivcbgj58wo80736hozqsf,NT,2025,4.0,2024-10-13T18:45:00Z,FINISHED,Faroe Islands,Latvia,Faroe Islands,Latvia,1,1,1.0,0.0,DRAW,2026-12-04T00:01:31Z
+cmrjiuskihs6fo8079sk1cdn3,NT,2025,3.0,2024-10-10T18:45:00Z,FINISHED,Faroe Islands,Armenia,Faroe Islands,Armenia,2,2,1.0,1.0,DRAW,2026-12-04T00:01:31Z
+cmrjizaxnt9spo807lxbfiy0z,NT,2025,2.0,2024-09-10T16:00:00Z,FINISHED,Latvia,Faroe Islands,Latvia,Faroe Islands,1,0,0.0,0.0,HOME_TEAM,2026-12-04T00:01:31Z
+cmtybyjp4ongtlc07tile659l,NT,2025,3.0,2026-10-02T14:00:00Z,FINISHED,Kazakhstan,Moldova,Kazakhstan,Moldova,1,2,0.0,1.0,AWAY_TEAM,2026-12-04T00:01:31Z
+cmtyby87eokarlc074e1fmbrh,NT,2025,1.0,2026-09-26T18:45:00Z,FINISHED,Slovakia,Moldova,Slovakia,Moldova,2,0,2.0,0.0,HOME_TEAM,2026-12-04T00:01:31Z
+cmrjfzztqez12t507bxbv5vn9,NT,2025,,2026-06-09T15:00:00Z,FINISHED,Armenia,Moldova,Armenia,Moldova,1,1,0.0,0.0,DRAW,2026-12-04T00:01:31Z
+cmrjizahht86jo8078uin07nu,NT,2025,,2024-09-10T11:00:00Z,FINISHED,Moldova,San Marino,Moldova,San Marino,1,0,1.0,0.0,HOME_TEAM,2026-12-04T00:01:31Z
+cmu74i64loncfqu07ufr1ngit,NT,2025,6.0,2026-11-16T15:00:00Z,FINISHED,Kazakhstan,Slovakia,Kazakhstan,Slovakia,2,2,1.0,0.0,DRAW,2026-12-04T00:01:31Z
+cmt66yc5lzsktt107d97i64k9,NT,2025,2.0,2026-09-29T18:45:00Z,FINISHED,Slovakia,Kazakhstan,Slovakia,Kazakhstan,2,1,1.0,1.0,HOME_TEAM,2026-12-04T00:01:31Z
+cmrjfzum4eqqtt507efxy7dvk,NT,2025,,2026-06-06T14:00:00Z,FINISHED,Armenia,Kazakhstan,Armenia,Kazakhstan,1,1,0.0,0.0,DRAW,2026-12-04T00:01:31Z
+cmrjhzqto8m7so80706td4xgb,NT,2025,,2025-06-05T17:30:00Z,FINISHED,Belarus,Kazakhstan,Belarus,Kazakhstan,4,1,2.0,0.0,HOME_TEAM,2026-12-04T00:01:31Z
+cmrjivdcmj8p9o807m68vvm7n,NT,2025,4.0,2024-10-14T16:00:00Z,FINISHED,Azerbaijan,Slovakia,Azerbaijan,Slovakia,1,3,1.0,1.0,AWAY_TEAM,2026-12-04T00:01:31Z
+cmu74i605onatqu07mogcx7m7,NT,2025,6.0,2026-11-15T19:45:00Z,FINISHED,France,Türkiye,France,Turkey,2,1,0.0,0.0,HOME_TEAM,2026-12-04T00:01:31Z
+cmu74hrh5oj1nqu074ts9l3a2,NT,2025,5.0,2026-11-12T19:45:00Z,FINISHED,Italy,France,Italy,France,3,1,1.0,1.0,HOME_TEAM,2026-12-04T00:01:31Z
+cmtybzhr9oxnmlc07bv2mi757,NT,2025,4.0,2026-10-05T18:45:00Z,FINISHED,France,Belgium,France,Belgium,4,1,0.0,1.0,HOME_TEAM,2026-12-04T00:01:31Z
+cmtybylhjonzclc070bzm9mmc,NT,2025,3.0,2026-10-02T18:45:00Z,FINISHED,France,Italy,France,Italy,1,1,0.0,0.0,DRAW,2026-12-04T00:01:31Z
+cmtybyjufonj3lc07xgrcfnm1,NT,2025,2.0,2026-09-28T18:45:00Z,FINISHED,Belgium,France,Belgium,France,0,1,0.0,0.0,AWAY_TEAM,2026-12-04T00:01:31Z
+cmtybxyc4ogn7lc0714ddg14g,NT,2025,1.0,2026-09-25T18:45:00Z,FINISHED,Türkiye,France,Turkey,France,0,1,0.0,0.0,AWAY_TEAM,2026-12-04T00:01:31Z
+cmrjiz9wrt67yo807leirnsyq,NT,2025,2.0,2024-09-09T18:45:00Z,FINISHED,France,Belgium,France,Belgium,2,0,1.0,0.0,HOME_TEAM,2026-12-04T00:01:31Z
+cmrjj1k46zc5jo807neq0coce,NT,2025,1.0,2024-09-06T18:45:00Z,FINISHED,France,Italy,France,Italy,1,3,1.0,1.0,AWAY_TEAM,2026-12-04T00:01:31Z
+cmu74hrfboj1fqu07b4wplx48,NT,2025,5.0,2026-11-12T17:00:00Z,FINISHED,Türkiye,Belgium,Turkey,Belgium,1,2,1.0,2.0,AWAY_TEAM,2026-12-04T00:01:31Z
+cmtybzhrgoxnolc07zk53le1i,NT,2025,4.0,2026-10-05T18:45:00Z,FINISHED,Italy,Türkiye,Italy,Turkey,3,1,1.0,0.0,HOME_TEAM,2026-12-04T00:01:31Z
+cmtybylhhonzalc07vr8s5234,NT,2025,3.0,2026-10-02T18:45:00Z,FINISHED,Belgium,Türkiye,Belgium,Turkey,3,0,1.0,0.0,HOME_TEAM,2026-12-04T00:01:31Z
+cmtybyjuionj5lc07mppd1lx3,NT,2025,2.0,2026-09-28T18:45:00Z,FINISHED,Türkiye,Italy,Turkey,Italy,1,4,0.0,3.0,AWAY_TEAM,2026-12-04T00:01:31Z
+cmrjfzw16esmwt507yl0v50fp,NT,2025,,2026-06-06T22:00:00Z,FINISHED,Venezuela,Türkiye,Venezuela,Turkey,1,2,1.0,1.0,AWAY_TEAM,2026-12-04T00:01:31Z
+cmu74i61sonaxqu07msfpu5ms,NT,2025,6.0,2026-11-15T19:45:00Z,FINISHED,Belgium,Italy,Belgium,Italy,4,1,3.0,1.0,HOME_TEAM,2026-12-04T00:01:31Z
+cmtybxyc2ogn5lc076zmskfc3,NT,2025,1.0,2026-09-25T18:45:00Z,FINISHED,Italy,Belgium,Italy,Belgium,0,2,0.0,1.0,AWAY_TEAM,2026-12-04T00:01:31Z
+cmrjgym4pw70po8070gmgd0fl,NT,2025,,2026-03-28T19:30:00Z,FINISHED,United States,Belgium,USA,Belgium,2,5,1.0,1.0,AWAY_TEAM,2026-12-04T00:01:31Z
+cmrjiuskchs6bo807h465sai3,NT,2025,3.0,2024-10-10T18:45:00Z,FINISHED,Italy,Belgium,Italy,Belgium,2,2,2.0,1.0,DRAW,2026-12-04T00:01:31Z
+cmu74i61uonazqu07d6buhse4,NT,2025,6.0,2026-11-15T19:45:00Z,FINISHED,Spain,England,Spain,England,2,3,0.0,1.0,AWAY_TEAM,2026-12-04T00:01:31Z
+cmu74hrguoj1jqu07fd87yx7r,NT,2025,5.0,2026-11-12T19:45:00Z,FINISHED,Czechia,Spain,Czech Republic,Spain,0,2,0.0,1.0,AWAY_TEAM,2026-12-04T00:01:31Z
+cmtybzkb8oycylc07m09so2rv,NT,2025,4.0,2026-10-06T18:45:00Z,FINISHED,Croatia,Spain,Croatia,Spain,1,2,1.0,0.0,AWAY_TEAM,2026-12-04T00:01:31Z
+cmtksvwz3rdfgo607c0p0anos,NT,2025,3.0,2026-10-03T18:45:00Z,FINISHED,Spain,Czechia,Spain,Czech Republic,3,1,2.0,0.0,HOME_TEAM,2026-12-04T00:01:31Z
+cmt66yc48zskht10767ql51r9,NT,2025,2.0,2026-09-29T18:45:00Z,FINISHED,Spain,Croatia,Spain,Croatia,4,1,2.0,1.0,HOME_TEAM,2026-12-04T00:01:31Z
+cmtyby878okanlc07qcg3s9d8,NT,2025,1.0,2026-09-26T18:45:00Z,FINISHED,England,Spain,England,Spain,2,3,2.0,1.0,AWAY_TEAM,2026-12-04T00:01:31Z
+cmrjfzziheyiht507hcfiqtr1,NT,2025,,2026-06-09T02:00:00Z,FINISHED,Peru,Spain,Peru,Spain,1,3,0.0,2.0,AWAY_TEAM,2026-12-04T00:01:31Z
+cmu74hrh4oj1lqu07exh2xfn1,NT,2025,5.0,2026-11-12T19:45:00Z,FINISHED,England,Croatia,England,Croatia,2,1,1.0,0.0,HOME_TEAM,2026-12-04T00:01:31Z
+cmtybzkcnoyd0lc07m9f4f7t5,NT,2025,4.0,2026-10-06T18:45:00Z,FINISHED,England,Czechia,England,Czech Republic,3,0,2.0,0.0,HOME_TEAM,2026-12-04T00:01:31Z
+cmtksvvw0rd0qo607p0ldtawf,NT,2025,3.0,2026-10-03T16:00:00Z,FINISHED,Croatia,England,Croatia,England,0,7,0.0,4.0,AWAY_TEAM,2026-12-04T00:01:31Z
+cmt66yc3tzskft1079ogh5sco,NT,2025,2.0,2026-09-29T18:45:00Z,FINISHED,Czechia,England,Czech Republic,England,0,2,0.0,0.0,AWAY_TEAM,2026-12-04T00:01:31Z
+cmrjg0124f1cyt507n76mcqcp,NT,2025,,2026-06-10T20:00:00Z,FINISHED,England,Costa Rica,England,Costa Rica,3,0,1.0,0.0,HOME_TEAM,2026-12-04T00:01:31Z
+cmrjfzw15esmut507lf40wa7b,NT,2025,,2026-06-06T20:00:00Z,FINISHED,England,New Zealand,England,New Zealand,1,0,1.0,0.0,HOME_TEAM,2026-12-04T00:01:31Z
+cmrjgyww6wvujo8077x13cbqb,NT,2025,,2026-03-31T18:45:00Z,FINISHED,England,Japan,England,Japan,0,1,0.0,1.0,AWAY_TEAM,2026-12-04T00:01:31Z
+cmrjgy9qvvlm3o807a0hcts0t,NT,2025,,2026-03-27T19:45:00Z,FINISHED,England,Uruguay,England,Uruguay,1,1,0.0,0.0,DRAW,2026-12-04T00:01:31Z
+cmrjhykvt602vo807jc4tysry,NT,2025,,2025-06-10T18:45:00Z,FINISHED,England,Senegal,England,Senegal,1,3,1.0,1.0,AWAY_TEAM,2026-12-04T00:01:31Z
+cmu74i61xonb1qu073nhsq17e,NT,2025,6.0,2026-11-15T19:45:00Z,FINISHED,Croatia,Czechia,Croatia,Czech Republic,2,1,1.0,0.0,HOME_TEAM,2026-12-04T00:01:31Z
+cmtyby873okallc076bkjczth,NT,2025,1.0,2026-09-26T18:45:00Z,FINISHED,Czechia,Croatia,Czech Republic,Croatia,1,2,0.0,0.0,AWAY_TEAM,2026-12-04T00:01:31Z
+cmrjhdk38v3wwo807nyzaatb8,NT,2025,,2025-11-13T17:00:00Z,FINISHED,Czechia,San Marino,Czech Republic,San Marino,1,0,1.0,0.0,HOME_TEAM,2026-12-04T00:01:31Z
+cmu74i4rtomxiqu07vn3cj5c5,NT,2025,6.0,2026-11-15T17:00:00Z,FINISHED,Belarus,Albania,Belarus,Albania,0,2,0.0,1.0,AWAY_TEAM,2026-12-04T00:01:31Z
+cmtksvvwfrd0xo607pepd1ewo,NT,2025,3.0,2026-10-03T16:00:00Z,FINISHED,Belarus,San Marino,Belarus,San Marino,4,0,0.0,0.0,HOME_TEAM,2026-12-04T00:01:31Z
+cmt66ybklzshjt107g2fghhyy,NT,2025,2.0,2026-09-29T16:00:00Z,FINISHED,Finland,Belarus,Finland,Belarus,0,0,0.0,0.0,DRAW,2026-12-04T00:01:31Z
+cmtyby87bokaplc07ld908d2w,NT,2025,1.0,2026-09-26T18:45:00Z,FINISHED,Albania,Belarus,Albania,Belarus,2,0,2.0,0.0,HOME_TEAM,2026-12-04T00:01:31Z
+cmrjfzs8femn8t507xllmd805,NT,2025,,2026-06-05T16:00:00Z,FINISHED,Belarus,Syria,Belarus,Syria,4,1,2.0,0.0,HOME_TEAM,2026-12-04T00:01:31Z
+cmrjgyrn8whfno807vsnfy535,NT,2025,,2026-03-29T14:00:00Z,FINISHED,Armenia,Belarus,Armenia,Belarus,1,2,0.0,1.0,AWAY_TEAM,2026-12-04T00:01:31Z
+cmrjib74a2d9yo807qq42h3dd,NT,2025,,2025-03-25T17:45:00Z,FINISHED,Azerbaijan,Belarus,Azerbaijan,Belarus,0,2,0.0,0.0,AWAY_TEAM,2026-12-04T00:01:31Z
+cmrjiagth0kwfo8077x5nf9sy,NT,2025,,2025-03-20T11:00:00Z,FINISHED,Tajikistan,Belarus,Tajikistan,Belarus,0,5,0.0,0.0,AWAY_TEAM,2026-12-04T00:01:31Z
+cmtksvtbqrbzko60766837kf5,NT,2025,3.0,2026-10-03T13:00:00Z,FINISHED,Finland,Albania,Finland,Albania,2,1,1.0,1.0,HOME_TEAM,2026-12-04T00:01:31Z
+cmt66yc4zzskpt1076tvjlq7c,NT,2025,2.0,2026-09-29T18:45:00Z,FINISHED,San Marino,Albania,San Marino,Albania,0,3,0.0,2.0,AWAY_TEAM,2026-12-04T00:01:31Z
+cmu74i4rvomxkqu07vvvd69li,NT,2025,6.0,2026-11-15T17:00:00Z,FINISHED,Finland,San Marino,Finland,San Marino,7,2,5.0,1.0,HOME_TEAM,2026-12-04T00:01:31Z
+cmtyby6tuojyalc075ewc6ifb,NT,2025,1.0,2026-09-26T16:00:00Z,FINISHED,San Marino,Finland,San Marino,Finland,0,7,0.0,3.0,AWAY_TEAM,2026-12-04T00:01:31Z
+cmrjg0047ezpet507jw6iqoth,NT,2025,,2026-06-09T18:00:00Z,FINISHED,Azerbaijan,San Marino,Azerbaijan,San Marino,2,1,1.0,1.0,HOME_TEAM,2026-12-04T00:01:31Z
+cmrjfzskcen61t507aq3ecfdf,NT,2025,,2026-06-05T17:00:00Z,FINISHED,San Marino,Bangladesh,San Marino,Bangladesh,1,2,1.0,1.0,AWAY_TEAM,2026-12-04T00:01:31Z
+cmrjhv6rez17bo807h5qj6rh1,NT,2025,,2025-08-02T15:30:00Z,FINISHED,Modena,San Marino,Modena,San Marino,4,1,4.0,1.0,HOME_TEAM,2026-12-04T00:01:31Z
+cmu74i2orom5dqu07j8p3emmq,NT,2025,6.0,2026-11-15T14:00:00Z,FINISHED,Cyprus,Montenegro,Cyprus,Montenegro,1,4,0.0,1.0,AWAY_TEAM,2026-12-04T00:01:31Z
+cmtybzgz9oxgflc07t2zhvfgx,NT,2025,4.0,2026-10-05T16:00:00Z,FINISHED,Cyprus,Latvia,Cyprus,Latvia,2,1,0.0,0.0,HOME_TEAM,2026-12-04T00:01:31Z
+cmtybyjq9onhllc07w4zjg46k,NT,2025,3.0,2026-10-02T16:00:00Z,FINISHED,Cyprus,Armenia,Cyprus,Armenia,2,0,2.0,0.0,HOME_TEAM,2026-12-04T00:01:31Z
+cmtybyjs2oni9lc073z4nsr1n,NT,2025,2.0,2026-09-28T16:00:00Z,FINISHED,Latvia,Cyprus,Latvia,Cyprus,0,0,0.0,0.0,DRAW,2026-12-04T00:01:31Z
+cmtybxyc6ogn9lc071bsz3gxe,NT,2025,1.0,2026-09-25T18:45:00Z,FINISHED,Montenegro,Cyprus,Montenegro,Cyprus,2,1,0.0,0.0,HOME_TEAM,2026-12-04T00:01:31Z
+cmtybyjrgonhnlc075vm4ytyj,NT,2025,3.0,2026-10-02T16:00:00Z,FINISHED,Latvia,Montenegro,Latvia,Montenegro,1,2,0.0,1.0,AWAY_TEAM,2026-12-04T00:01:31Z
+cmtybyjs1oni7lc078nnz4ibo,NT,2025,2.0,2026-09-28T16:00:00Z,FINISHED,Armenia,Montenegro,Armenia,Montenegro,2,3,1.0,2.0,AWAY_TEAM,2026-12-04T00:01:31Z
+cmrjhyjin5wmjo807ch1lf08e,NT,2025,,2025-06-09T18:00:00Z,FINISHED,Montenegro,Armenia,Montenegro,Armenia,2,2,1.0,1.0,DRAW,2026-12-04T00:01:31Z
+cmu74i2otom5fqu07m1igg233,NT,2025,6.0,2026-11-15T14:00:00Z,FINISHED,Latvia,Armenia,Latvia,Armenia,0,0,0.0,0.0,DRAW,2026-12-04T00:01:31Z
+cmtybxxp7ogchlc07gaqdrgel,NT,2025,1.0,2026-09-25T16:00:00Z,FINISHED,Armenia,Latvia,Armenia,Latvia,2,0,1.0,0.0,HOME_TEAM,2026-12-04T00:01:31Z
+cmu74i63aoncbqu07nufz9j4p,NT,2025,,2026-11-16T18:00:00Z,FINISHED,Andorra CF,Azerbaijan,Andorra,Azerbaijan,1,3,0.0,1.0,AWAY_TEAM,2026-12-04T00:01:31Z
+cmt71rpwvsym6t10753oza0um,NT,2025,,2026-09-23T16:00:00Z,FINISHED,Azerbaijan,Tajikistan,Azerbaijan,Tajikistan,1,0,0.0,0.0,HOME_TEAM,2026-12-04T00:01:31Z
