@@ -7299,3 +7299,7 @@ PL,2026,13.0,2026-12-03T20:00:00Z,Tottenham Hotspur FC,Fulham FC,Tottenham Hotsp
 PL,2026,13.0,2026-12-03T20:00:00Z,Tottenham Hotspur FC,Fulham FC,Fulham FC,False,1.0,8.0,2.0,0.0,43.0,4.0,9.0,5.0
 BL1,2026,12.0,2026-12-04T19:30:00Z,FC Bayern München,SC Paderborn 07,FC Bayern München,True,8.0,6.0,2.0,0.0,59.0,8.0,23.0,1.0
 BL1,2026,12.0,2026-12-04T19:30:00Z,FC Bayern München,SC Paderborn 07,SC Paderborn 07,False,4.0,7.0,1.0,0.0,41.0,6.0,18.0,0.0
+SA,2026,14.0,2026-12-04T19:45:00Z,Bologna FC 1909,AS Roma,Bologna FC 1909,True,3.0,14.0,1.0,0.0,35.0,7.0,13.0,2.0
+SA,2026,14.0,2026-12-04T19:45:00Z,Bologna FC 1909,AS Roma,AS Roma,False,10.0,19.0,5.0,0.0,65.0,4.0,21.0,1.0
+FL1,2026,13.0,2026-12-04T19:45:00Z,Toulouse FC,Paris Saint-Germain FC,Toulouse FC,True,5.0,12.0,2.0,0.0,42.0,2.0,8.0,4.0
+FL1,2026,13.0,2026-12-04T19:45:00Z,Toulouse FC,Paris Saint-Germain FC,Paris Saint-Germain FC,False,8.0,8.0,2.0,1.0,58.0,5.0,18.0,1.0
