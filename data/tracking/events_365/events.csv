@@ -41343,3 +41343,15 @@ game_id,side,minute,added_time,half,type,subtype,player
 4735183,away,64.0,0,2,Red Card,Second Yellow Card,Senny Mayulu
 4735183,home,70.0,0,2,Yellow Card,,Ismaïl Diallo
 4735183,away,90.0,0,2,Yellow Card,,Beraldo
+4750771,home,11.0,0,1,Goal,Penalty,Lucas Boyé
+4750771,away,43.0,0,1,Goal,Field Goal,Clemens Riedel
+4750771,home,69.0,0,2,Yellow Card,,Ángel Pérez
+4750771,away,76.0,0,2,Goal,Field Goal,Roberto Fernández
+4750771,home,81.0,0,2,Yellow Card,,Ander Guevara
+4750771,away,90.0,1,2,Yellow Card,,Quilindschy Hartman
+4750771,away,90.0,3,2,Yellow Card,,Edu Expósito
+4750771,away,90.0,3,2,Red Card,,Omar El Hilali
+4750771,home,90.0,4,2,Goal,Penalty,Toni Martinez
+4750771,home,90.0,6,2,Yellow Card,,Miguel Rodríguez
+4750771,home,90.0,8,2,Goal Disallowed,Var,Roberto Fernández
+4750771,home,90.0,9,2,Yellow Card,,Mariano Díaz
