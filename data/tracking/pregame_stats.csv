@@ -3535,3 +3535,71 @@ fetched_at,competition,game_id,utc_date,home_team,away_team,side,stat_id,group,n
 2026-12-04T16:30:27Z,BL1,4755326,2026-12-04T19:30:00Z,Bayern Munich,SC Paderborn 07,away,171,2,Saques de Esquina,4.46,Últimos 13 partidos
 2026-12-04T16:30:27Z,BL1,4755326,2026-12-04T19:30:00Z,Bayern Munich,SC Paderborn 07,away,174,2,Tarjetas,1.31,Últimos 13 partidos
 2026-12-04T16:30:27Z,BL1,4755326,2026-12-04T19:30:00Z,Bayern Munich,SC Paderborn 07,away,175,2,Penales convertidos/penales ejecutados,2/2,Últimos 13 partidos
+2026-12-04T16:45:27Z,SA,4732610,2026-12-04T19:45:00Z,Bologna,AS Roma,home,141,1,Partidos ganados,5 (38%),Últimos 13 partidos
+2026-12-04T16:45:27Z,SA,4732610,2026-12-04T19:45:00Z,Bologna,AS Roma,home,142,1,Ambos equipos marcaron,8 (62%),Últimos 13 partidos
+2026-12-04T16:45:27Z,SA,4732610,2026-12-04T19:45:00Z,Bologna,AS Roma,home,143,1,Más de 2.5 goles,6 (46%),Últimos 13 partidos
+2026-12-04T16:45:27Z,SA,4732610,2026-12-04T19:45:00Z,Bologna,AS Roma,home,144,1,Marcó primero,7 (54%),Últimos 13 partidos
+2026-12-04T16:45:27Z,SA,4732610,2026-12-04T19:45:00Z,Bologna,AS Roma,home,146,1,Recibió gol primero,5 (38%),Últimos 13 partidos
+2026-12-04T16:45:27Z,SA,4732610,2026-12-04T19:45:00Z,Bologna,AS Roma,home,148,1,Empató o Ganó,9 (69%),Últimos 13 partidos
+2026-12-04T16:45:27Z,SA,4732610,2026-12-04T19:45:00Z,Bologna,AS Roma,home,149,1,Vencedor al entretiempo,3 (23%),Últimos 13 partidos
+2026-12-04T16:45:27Z,SA,4732610,2026-12-04T19:45:00Z,Bologna,AS Roma,home,150,1,Valla invicta,2 (15%),Últimos 13 partidos
+2026-12-04T16:45:27Z,SA,4732610,2026-12-04T19:45:00Z,Bologna,AS Roma,home,153,2,Goles convertidos,1.31,Últimos 13 partidos
+2026-12-04T16:45:27Z,SA,4732610,2026-12-04T19:45:00Z,Bologna,AS Roma,home,156,2,Goles recibidos,1.15,Últimos 13 partidos
+2026-12-04T16:45:27Z,SA,4732610,2026-12-04T19:45:00Z,Bologna,AS Roma,home,159,2,Goles esperados,1.48,Últimos 13 partidos
+2026-12-04T16:45:27Z,SA,4732610,2026-12-04T19:45:00Z,Bologna,AS Roma,home,162,2,Goles esperados recibidos,1.33,Últimos 13 partidos
+2026-12-04T16:45:27Z,SA,4732610,2026-12-04T19:45:00Z,Bologna,AS Roma,home,165,2,Remates,13.85,Últimos 13 partidos
+2026-12-04T16:45:27Z,SA,4732610,2026-12-04T19:45:00Z,Bologna,AS Roma,home,168,2,Remates al arco,4.62,Últimos 13 partidos
+2026-12-04T16:45:27Z,SA,4732610,2026-12-04T19:45:00Z,Bologna,AS Roma,home,171,2,Saques de Esquina,5.31,Últimos 13 partidos
+2026-12-04T16:45:27Z,SA,4732610,2026-12-04T19:45:00Z,Bologna,AS Roma,home,174,2,Tarjetas,2,Últimos 13 partidos
+2026-12-04T16:45:27Z,SA,4732610,2026-12-04T19:45:00Z,Bologna,AS Roma,home,175,2,Penales convertidos/penales ejecutados,3/3,Últimos 13 partidos
+2026-12-04T16:45:27Z,SA,4732610,2026-12-04T19:45:00Z,Bologna,AS Roma,away,141,1,Partidos ganados,10 (59%),Últimos 17 partidos
+2026-12-04T16:45:27Z,SA,4732610,2026-12-04T19:45:00Z,Bologna,AS Roma,away,142,1,Ambos equipos marcaron,10 (59%),Últimos 17 partidos
+2026-12-04T16:45:27Z,SA,4732610,2026-12-04T19:45:00Z,Bologna,AS Roma,away,143,1,Más de 2.5 goles,14 (82%),Últimos 17 partidos
+2026-12-04T16:45:27Z,SA,4732610,2026-12-04T19:45:00Z,Bologna,AS Roma,away,144,1,Marcó primero,13 (76%),Últimos 17 partidos
+2026-12-04T16:45:27Z,SA,4732610,2026-12-04T19:45:00Z,Bologna,AS Roma,away,146,1,Recibió gol primero,3 (18%),Últimos 17 partidos
+2026-12-04T16:45:27Z,SA,4732610,2026-12-04T19:45:00Z,Bologna,AS Roma,away,148,1,Empató o Ganó,15 (88%),Últimos 17 partidos
+2026-12-04T16:45:27Z,SA,4732610,2026-12-04T19:45:00Z,Bologna,AS Roma,away,149,1,Vencedor al entretiempo,12 (71%),Últimos 17 partidos
+2026-12-04T16:45:27Z,SA,4732610,2026-12-04T19:45:00Z,Bologna,AS Roma,away,150,1,Valla invicta,7 (41%),Últimos 17 partidos
+2026-12-04T16:45:27Z,SA,4732610,2026-12-04T19:45:00Z,Bologna,AS Roma,away,153,2,Goles convertidos,2.94,Últimos 17 partidos
+2026-12-04T16:45:27Z,SA,4732610,2026-12-04T19:45:00Z,Bologna,AS Roma,away,156,2,Goles recibidos,1.24,Últimos 17 partidos
+2026-12-04T16:45:27Z,SA,4732610,2026-12-04T19:45:00Z,Bologna,AS Roma,away,159,2,Goles esperados,2.41,Últimos 17 partidos
+2026-12-04T16:45:27Z,SA,4732610,2026-12-04T19:45:00Z,Bologna,AS Roma,away,162,2,Goles esperados recibidos,1.42,Últimos 17 partidos
+2026-12-04T16:45:27Z,SA,4732610,2026-12-04T19:45:00Z,Bologna,AS Roma,away,165,2,Remates,17.88,Últimos 17 partidos
+2026-12-04T16:45:27Z,SA,4732610,2026-12-04T19:45:00Z,Bologna,AS Roma,away,168,2,Remates al arco,6.59,Últimos 17 partidos
+2026-12-04T16:45:27Z,SA,4732610,2026-12-04T19:45:00Z,Bologna,AS Roma,away,171,2,Saques de Esquina,5.65,Últimos 17 partidos
+2026-12-04T16:45:27Z,SA,4732610,2026-12-04T19:45:00Z,Bologna,AS Roma,away,174,2,Tarjetas,1.71,Últimos 17 partidos
+2026-12-04T16:45:27Z,SA,4732610,2026-12-04T19:45:00Z,Bologna,AS Roma,away,175,2,Penales convertidos/penales ejecutados,3/3,Últimos 17 partidos
+2026-12-04T16:45:27Z,FL1,4735183,2026-12-04T19:45:00Z,Toulouse,PSG,home,141,1,Partidos ganados,4 (33%),Últimos 12 partidos
+2026-12-04T16:45:27Z,FL1,4735183,2026-12-04T19:45:00Z,Toulouse,PSG,home,142,1,Ambos equipos marcaron,7 (58%),Últimos 12 partidos
+2026-12-04T16:45:27Z,FL1,4735183,2026-12-04T19:45:00Z,Toulouse,PSG,home,143,1,Más de 2.5 goles,7 (58%),Últimos 12 partidos
+2026-12-04T16:45:27Z,FL1,4735183,2026-12-04T19:45:00Z,Toulouse,PSG,home,144,1,Marcó primero,6 (50%),Últimos 12 partidos
+2026-12-04T16:45:27Z,FL1,4735183,2026-12-04T19:45:00Z,Toulouse,PSG,home,146,1,Recibió gol primero,5 (42%),Últimos 12 partidos
+2026-12-04T16:45:27Z,FL1,4735183,2026-12-04T19:45:00Z,Toulouse,PSG,home,148,1,Empató o Ganó,9 (75%),Últimos 12 partidos
+2026-12-04T16:45:27Z,FL1,4735183,2026-12-04T19:45:00Z,Toulouse,PSG,home,149,1,Vencedor al entretiempo,3 (25%),Últimos 12 partidos
+2026-12-04T16:45:27Z,FL1,4735183,2026-12-04T19:45:00Z,Toulouse,PSG,home,150,1,Valla invicta,2 (17%),Últimos 12 partidos
+2026-12-04T16:45:27Z,FL1,4735183,2026-12-04T19:45:00Z,Toulouse,PSG,home,153,2,Goles convertidos,1.58,Últimos 12 partidos
+2026-12-04T16:45:27Z,FL1,4735183,2026-12-04T19:45:00Z,Toulouse,PSG,home,156,2,Goles recibidos,1.42,Últimos 12 partidos
+2026-12-04T16:45:27Z,FL1,4735183,2026-12-04T19:45:00Z,Toulouse,PSG,home,159,2,Goles esperados,1.68,Últimos 12 partidos
+2026-12-04T16:45:27Z,FL1,4735183,2026-12-04T19:45:00Z,Toulouse,PSG,home,162,2,Goles esperados recibidos,1.19,Últimos 12 partidos
+2026-12-04T16:45:27Z,FL1,4735183,2026-12-04T19:45:00Z,Toulouse,PSG,home,165,2,Remates,12.17,Últimos 12 partidos
+2026-12-04T16:45:27Z,FL1,4735183,2026-12-04T19:45:00Z,Toulouse,PSG,home,168,2,Remates al arco,4.67,Últimos 12 partidos
+2026-12-04T16:45:27Z,FL1,4735183,2026-12-04T19:45:00Z,Toulouse,PSG,home,171,2,Saques de Esquina,4.17,Últimos 12 partidos
+2026-12-04T16:45:27Z,FL1,4735183,2026-12-04T19:45:00Z,Toulouse,PSG,home,174,2,Tarjetas,1.92,Últimos 12 partidos
+2026-12-04T16:45:27Z,FL1,4735183,2026-12-04T19:45:00Z,Toulouse,PSG,home,175,2,Penales convertidos/penales ejecutados,3/3,Últimos 12 partidos
+2026-12-04T16:45:27Z,FL1,4735183,2026-12-04T19:45:00Z,Toulouse,PSG,away,141,1,Partidos ganados,12 (71%),Últimos 17 partidos
+2026-12-04T16:45:27Z,FL1,4735183,2026-12-04T19:45:00Z,Toulouse,PSG,away,142,1,Ambos equipos marcaron,11 (65%),Últimos 17 partidos
+2026-12-04T16:45:27Z,FL1,4735183,2026-12-04T19:45:00Z,Toulouse,PSG,away,143,1,Más de 2.5 goles,12 (71%),Últimos 17 partidos
+2026-12-04T16:45:27Z,FL1,4735183,2026-12-04T19:45:00Z,Toulouse,PSG,away,144,1,Marcó primero,11 (65%),Últimos 17 partidos
+2026-12-04T16:45:27Z,FL1,4735183,2026-12-04T19:45:00Z,Toulouse,PSG,away,146,1,Recibió gol primero,6 (35%),Últimos 17 partidos
+2026-12-04T16:45:27Z,FL1,4735183,2026-12-04T19:45:00Z,Toulouse,PSG,away,148,1,Empató o Ganó,15 (88%),Últimos 17 partidos
+2026-12-04T16:45:27Z,FL1,4735183,2026-12-04T19:45:00Z,Toulouse,PSG,away,149,1,Vencedor al entretiempo,10 (59%),Últimos 17 partidos
+2026-12-04T16:45:27Z,FL1,4735183,2026-12-04T19:45:00Z,Toulouse,PSG,away,150,1,Valla invicta,5 (29%),Últimos 17 partidos
+2026-12-04T16:45:27Z,FL1,4735183,2026-12-04T19:45:00Z,Toulouse,PSG,away,153,2,Goles convertidos,2.47,Últimos 17 partidos
+2026-12-04T16:45:27Z,FL1,4735183,2026-12-04T19:45:00Z,Toulouse,PSG,away,156,2,Goles recibidos,1.12,Últimos 17 partidos
+2026-12-04T16:45:27Z,FL1,4735183,2026-12-04T19:45:00Z,Toulouse,PSG,away,159,2,Goles esperados,2.17,Últimos 17 partidos
+2026-12-04T16:45:27Z,FL1,4735183,2026-12-04T19:45:00Z,Toulouse,PSG,away,162,2,Goles esperados recibidos,1.35,Últimos 17 partidos
+2026-12-04T16:45:27Z,FL1,4735183,2026-12-04T19:45:00Z,Toulouse,PSG,away,165,2,Remates,18.76,Últimos 17 partidos
+2026-12-04T16:45:27Z,FL1,4735183,2026-12-04T19:45:00Z,Toulouse,PSG,away,168,2,Remates al arco,8.24,Últimos 17 partidos
+2026-12-04T16:45:27Z,FL1,4735183,2026-12-04T19:45:00Z,Toulouse,PSG,away,171,2,Saques de Esquina,4.88,Últimos 17 partidos
+2026-12-04T16:45:27Z,FL1,4735183,2026-12-04T19:45:00Z,Toulouse,PSG,away,174,2,Tarjetas,1,Últimos 17 partidos
+2026-12-04T16:45:27Z,FL1,4735183,2026-12-04T19:45:00Z,Toulouse,PSG,away,175,2,Penales convertidos/penales ejecutados,3/4,Últimos 17 partidos
