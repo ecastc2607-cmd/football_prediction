@@ -41374,3 +41374,6 @@ game_id,side,minute,added_time,half,type,subtype,player
 4750765,away,47.0,0,2,Goal,Field Goal,Pierre Aubameyang
 4750765,away,87.0,0,2,Yellow Card,,Jose Maria Gimenez
 4750765,away,90.0,5,2,Yellow Card,,Yeremay Hernández
+4732604,home,29.0,0,1,Goal,Field Goal,Gustavo Varela
+4732604,home,56.0,0,2,Goal,Field Goal,Ricardo Mangas
+4732604,home,65.0,0,2,Yellow Card,,Eddy Kouadio
