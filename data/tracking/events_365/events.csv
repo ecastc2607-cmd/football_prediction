@@ -41532,3 +41532,7 @@ game_id,side,minute,added_time,half,type,subtype,player
 4735190,away,20.0,0,1,Yellow Card,,Vincent Sasso
 4735190,home,53.0,0,2,Yellow Card,,Saud Abdulhamid
 4735190,home,56.0,0,2,Yellow Card,,Florian Thauvin
+4741969,away,45.0,0,1,Goal,Penalty,Erling Haaland
+4741969,away,78.0,0,2,Yellow Card,,Elliot Anderson
+4741969,home,88.0,0,2,Goal,Field Goal,Igor Thiago
+4741969,home,90.0,6,2,Yellow Card,,Yegor Yarmolyuk
