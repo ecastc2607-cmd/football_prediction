@@ -7341,3 +7341,13 @@ PD,2026,15.0,2026-12-05T17:30:00Z,Villarreal CF,Real Sociedad de Fútbol,Villarr
 PD,2026,15.0,2026-12-05T17:30:00Z,Villarreal CF,Real Sociedad de Fútbol,Real Sociedad de Fútbol,False,6.0,9.0,1.0,0.0,49.0,2.0,12.0,0.0
 BL1,2026,12.0,2026-12-05T17:30:00Z,Eintracht Frankfurt,SV Werder Bremen,Eintracht Frankfurt,True,13.0,11.0,1.0,0.0,65.0,4.0,27.0,1.0
 BL1,2026,12.0,2026-12-05T17:30:00Z,Eintracht Frankfurt,SV Werder Bremen,SV Werder Bremen,False,1.0,10.0,3.0,0.0,35.0,4.0,12.0,1.0
+SA,2026,14.0,2026-12-05T19:45:00Z,SSC Napoli,US Lecce,SSC Napoli,True,12.0,10.0,0.0,0.0,69.0,4.0,24.0,8.0
+SA,2026,14.0,2026-12-05T19:45:00Z,SSC Napoli,US Lecce,US Lecce,False,3.0,8.0,1.0,0.0,31.0,3.0,5.0,0.0
+FL1,2026,13.0,2026-12-05T19:45:00Z,RC Strasbourg Alsace,FC Lorient,RC Strasbourg Alsace,True,10.0,9.0,0.0,0.0,66.0,5.0,20.0,0.0
+FL1,2026,13.0,2026-12-05T19:45:00Z,RC Strasbourg Alsace,FC Lorient,FC Lorient,False,3.0,11.0,1.0,0.0,34.0,5.0,10.0,1.0
+FL1,2026,13.0,2026-12-05T19:45:00Z,Paris FC,Le Mans FC,Paris FC,True,5.0,12.0,5.0,0.0,72.0,8.0,17.0,2.0
+FL1,2026,13.0,2026-12-05T19:45:00Z,Paris FC,Le Mans FC,Le Mans FC,False,1.0,11.0,2.0,0.0,28.0,0.0,2.0,1.0
+FL1,2026,13.0,2026-12-05T19:45:00Z,AS Monaco FC,Angers SCO,AS Monaco FC,True,9.0,15.0,1.0,0.0,65.0,4.0,11.0,2.0
+FL1,2026,13.0,2026-12-05T19:45:00Z,AS Monaco FC,Angers SCO,Angers SCO,False,1.0,9.0,2.0,0.0,35.0,3.0,9.0,3.0
+FL1,2026,13.0,2026-12-05T19:45:00Z,Racing Club de Lens,Le Havre AC,Racing Club de Lens,True,9.0,10.0,3.0,0.0,63.0,5.0,24.0,3.0
+FL1,2026,13.0,2026-12-05T19:45:00Z,Racing Club de Lens,Le Havre AC,Le Havre AC,False,4.0,20.0,1.0,0.0,37.0,3.0,9.0,3.0
