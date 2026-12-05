@@ -3637,3 +3637,37 @@ fetched_at,competition,game_id,utc_date,home_team,away_team,side,stat_id,group,n
 2026-12-04T17:00:28Z,PD,4750771,2026-12-04T20:00:00Z,Alaves,Espanyol,away,171,2,Saques de Esquina,3.4,Últimos 15 partidos
 2026-12-04T17:00:28Z,PD,4750771,2026-12-04T20:00:00Z,Alaves,Espanyol,away,174,2,Tarjetas,3,Últimos 15 partidos
 2026-12-04T17:00:28Z,PD,4750771,2026-12-04T20:00:00Z,Alaves,Espanyol,away,175,2,Penales convertidos/penales ejecutados,2/2,Últimos 15 partidos
+2026-12-05T09:30:36Z,PL,4741968,2026-12-05T12:30:00Z,Chelsea,Liverpool,home,141,1,Partidos ganados,8 (50%),Últimos 16 partidos
+2026-12-05T09:30:36Z,PL,4741968,2026-12-05T12:30:00Z,Chelsea,Liverpool,home,142,1,Ambos equipos marcaron,10 (62%),Últimos 16 partidos
+2026-12-05T09:30:36Z,PL,4741968,2026-12-05T12:30:00Z,Chelsea,Liverpool,home,143,1,Más de 2.5 goles,10 (62%),Últimos 16 partidos
+2026-12-05T09:30:36Z,PL,4741968,2026-12-05T12:30:00Z,Chelsea,Liverpool,home,144,1,Marcó primero,10/16 (62%),Últimos 16 partidos
+2026-12-05T09:30:36Z,PL,4741968,2026-12-05T12:30:00Z,Chelsea,Liverpool,home,146,1,Recibió gol primero,6/16 (38%),Últimos 16 partidos
+2026-12-05T09:30:36Z,PL,4741968,2026-12-05T12:30:00Z,Chelsea,Liverpool,home,148,1,Empató o Ganó,10 (62%),Últimos 16 partidos
+2026-12-05T09:30:36Z,PL,4741968,2026-12-05T12:30:00Z,Chelsea,Liverpool,home,149,1,Vencedor al entretiempo,3 (19%),Últimos 16 partidos
+2026-12-05T09:30:36Z,PL,4741968,2026-12-05T12:30:00Z,Chelsea,Liverpool,home,150,1,Valla invicta,3 (19%),Últimos 16 partidos
+2026-12-05T09:30:36Z,PL,4741968,2026-12-05T12:30:00Z,Chelsea,Liverpool,home,153,2,Goles convertidos,2.06,Últimos 16 partidos
+2026-12-05T09:30:36Z,PL,4741968,2026-12-05T12:30:00Z,Chelsea,Liverpool,home,156,2,Goles recibidos,1.75,Últimos 16 partidos
+2026-12-05T09:30:36Z,PL,4741968,2026-12-05T12:30:00Z,Chelsea,Liverpool,home,159,2,Goles esperados,1.43,Últimos 16 partidos
+2026-12-05T09:30:36Z,PL,4741968,2026-12-05T12:30:00Z,Chelsea,Liverpool,home,162,2,Goles esperados recibidos,1.56,Últimos 16 partidos
+2026-12-05T09:30:36Z,PL,4741968,2026-12-05T12:30:00Z,Chelsea,Liverpool,home,165,2,Remates,14.62,Últimos 16 partidos
+2026-12-05T09:30:36Z,PL,4741968,2026-12-05T12:30:00Z,Chelsea,Liverpool,home,168,2,Remates al arco,5.69,Últimos 16 partidos
+2026-12-05T09:30:36Z,PL,4741968,2026-12-05T12:30:00Z,Chelsea,Liverpool,home,171,2,Saques de Esquina,5.56,Últimos 16 partidos
+2026-12-05T09:30:36Z,PL,4741968,2026-12-05T12:30:00Z,Chelsea,Liverpool,home,174,2,Tarjetas,1.88,Últimos 16 partidos
+2026-12-05T09:30:36Z,PL,4741968,2026-12-05T12:30:00Z,Chelsea,Liverpool,home,175,2,Penales convertidos/penales ejecutados,3/3,Últimos 16 partidos
+2026-12-05T09:30:36Z,PL,4741968,2026-12-05T12:30:00Z,Chelsea,Liverpool,away,141,1,Partidos ganados,11 (58%),Últimos 19 partidos
+2026-12-05T09:30:36Z,PL,4741968,2026-12-05T12:30:00Z,Chelsea,Liverpool,away,142,1,Ambos equipos marcaron,11 (58%),Últimos 19 partidos
+2026-12-05T09:30:36Z,PL,4741968,2026-12-05T12:30:00Z,Chelsea,Liverpool,away,143,1,Más de 2.5 goles,12 (63%),Últimos 19 partidos
+2026-12-05T09:30:36Z,PL,4741968,2026-12-05T12:30:00Z,Chelsea,Liverpool,away,144,1,Marcó primero,11/18 (61%),Últimos 19 partidos
+2026-12-05T09:30:36Z,PL,4741968,2026-12-05T12:30:00Z,Chelsea,Liverpool,away,146,1,Recibió gol primero,6/18 (33%),Últimos 19 partidos
+2026-12-05T09:30:36Z,PL,4741968,2026-12-05T12:30:00Z,Chelsea,Liverpool,away,148,1,Empató o Ganó,16 (84%),Últimos 19 partidos
+2026-12-05T09:30:36Z,PL,4741968,2026-12-05T12:30:00Z,Chelsea,Liverpool,away,149,1,Vencedor al entretiempo,7 (37%),Últimos 19 partidos
+2026-12-05T09:30:36Z,PL,4741968,2026-12-05T12:30:00Z,Chelsea,Liverpool,away,150,1,Valla invicta,6 (32%),Últimos 19 partidos
+2026-12-05T09:30:36Z,PL,4741968,2026-12-05T12:30:00Z,Chelsea,Liverpool,away,153,2,Goles convertidos,2.21,Últimos 19 partidos
+2026-12-05T09:30:36Z,PL,4741968,2026-12-05T12:30:00Z,Chelsea,Liverpool,away,156,2,Goles recibidos,1.26,Últimos 19 partidos
+2026-12-05T09:30:36Z,PL,4741968,2026-12-05T12:30:00Z,Chelsea,Liverpool,away,159,2,Goles esperados,1.87,Últimos 19 partidos
+2026-12-05T09:30:36Z,PL,4741968,2026-12-05T12:30:00Z,Chelsea,Liverpool,away,162,2,Goles esperados recibidos,1.29,Últimos 19 partidos
+2026-12-05T09:30:36Z,PL,4741968,2026-12-05T12:30:00Z,Chelsea,Liverpool,away,165,2,Remates,17.63,Últimos 19 partidos
+2026-12-05T09:30:36Z,PL,4741968,2026-12-05T12:30:00Z,Chelsea,Liverpool,away,168,2,Remates al arco,5.53,Últimos 19 partidos
+2026-12-05T09:30:36Z,PL,4741968,2026-12-05T12:30:00Z,Chelsea,Liverpool,away,171,2,Saques de Esquina,6.63,Últimos 19 partidos
+2026-12-05T09:30:36Z,PL,4741968,2026-12-05T12:30:00Z,Chelsea,Liverpool,away,174,2,Tarjetas,1.63,Últimos 19 partidos
+2026-12-05T09:30:36Z,PL,4741968,2026-12-05T12:30:00Z,Chelsea,Liverpool,away,175,2,Penales convertidos/penales ejecutados,2/2,Últimos 19 partidos
