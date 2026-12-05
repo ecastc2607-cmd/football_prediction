@@ -3909,3 +3909,139 @@ fetched_at,competition,game_id,utc_date,home_team,away_team,side,stat_id,group,n
 2026-12-05T11:30:27Z,BL1,4755325,2026-12-05T14:30:00Z,RB Leipzig,Mainz 05,away,171,2,Saques de Esquina,5.69,Últimos 13 partidos
 2026-12-05T11:30:27Z,BL1,4755325,2026-12-05T14:30:00Z,RB Leipzig,Mainz 05,away,174,2,Tarjetas,2.15,Últimos 13 partidos
 2026-12-05T11:30:27Z,BL1,4755325,2026-12-05T14:30:00Z,RB Leipzig,Mainz 05,away,175,2,Penales convertidos/penales ejecutados,0/1,Últimos 13 partidos
+2026-12-05T12:00:29Z,PL,4741965,2026-12-05T15:00:00Z,Manchester United,Coventry,home,141,1,Partidos ganados,3 (16%),Últimos 19 partidos
+2026-12-05T12:00:29Z,PL,4741965,2026-12-05T15:00:00Z,Manchester United,Coventry,home,142,1,Ambos equipos marcaron,11 (58%),Últimos 19 partidos
+2026-12-05T12:00:29Z,PL,4741965,2026-12-05T15:00:00Z,Manchester United,Coventry,home,143,1,Más de 2.5 goles,12 (63%),Últimos 19 partidos
+2026-12-05T12:00:29Z,PL,4741965,2026-12-05T15:00:00Z,Manchester United,Coventry,home,144,1,Marcó primero,5 (26%),Últimos 19 partidos
+2026-12-05T12:00:29Z,PL,4741965,2026-12-05T15:00:00Z,Manchester United,Coventry,home,146,1,Recibió gol primero,14 (74%),Últimos 19 partidos
+2026-12-05T12:00:29Z,PL,4741965,2026-12-05T15:00:00Z,Manchester United,Coventry,home,148,1,Empató o Ganó,9 (47%),Últimos 19 partidos
+2026-12-05T12:00:29Z,PL,4741965,2026-12-05T15:00:00Z,Manchester United,Coventry,home,149,1,Vencedor al entretiempo,3/19 (16%),Últimos 19 partidos
+2026-12-05T12:00:29Z,PL,4741965,2026-12-05T15:00:00Z,Manchester United,Coventry,home,150,1,Valla invicta,1 (5%),Últimos 19 partidos
+2026-12-05T12:00:29Z,PL,4741965,2026-12-05T15:00:00Z,Manchester United,Coventry,home,153,2,Goles convertidos,1.42,Últimos 19 partidos
+2026-12-05T12:00:29Z,PL,4741965,2026-12-05T15:00:00Z,Manchester United,Coventry,home,156,2,Goles recibidos,2.21,Últimos 19 partidos
+2026-12-05T12:00:29Z,PL,4741965,2026-12-05T15:00:00Z,Manchester United,Coventry,home,159,2,Goles esperados,1.64,Últimos 19 partidos
+2026-12-05T12:00:29Z,PL,4741965,2026-12-05T15:00:00Z,Manchester United,Coventry,home,162,2,Goles esperados recibidos,1.92,Últimos 19 partidos
+2026-12-05T12:00:29Z,PL,4741965,2026-12-05T15:00:00Z,Manchester United,Coventry,home,165,2,Remates,16.47,Últimos 19 partidos
+2026-12-05T12:00:29Z,PL,4741965,2026-12-05T15:00:00Z,Manchester United,Coventry,home,168,2,Remates al arco,5.16,Últimos 19 partidos
+2026-12-05T12:00:29Z,PL,4741965,2026-12-05T15:00:00Z,Manchester United,Coventry,home,171,2,Saques de Esquina,5.21,Últimos 19 partidos
+2026-12-05T12:00:29Z,PL,4741965,2026-12-05T15:00:00Z,Manchester United,Coventry,home,174,2,Tarjetas,2.32,Últimos 19 partidos
+2026-12-05T12:00:29Z,PL,4741965,2026-12-05T15:00:00Z,Manchester United,Coventry,home,175,2,Penales convertidos/penales ejecutados,4/4,Últimos 19 partidos
+2026-12-05T12:00:29Z,PL,4741965,2026-12-05T15:00:00Z,Manchester United,Coventry,away,141,1,Partidos ganados,7 (44%),Últimos 16 partidos
+2026-12-05T12:00:29Z,PL,4741965,2026-12-05T15:00:00Z,Manchester United,Coventry,away,142,1,Ambos equipos marcaron,7 (44%),Últimos 16 partidos
+2026-12-05T12:00:29Z,PL,4741965,2026-12-05T15:00:00Z,Manchester United,Coventry,away,143,1,Más de 2.5 goles,10 (62%),Últimos 16 partidos
+2026-12-05T12:00:29Z,PL,4741965,2026-12-05T15:00:00Z,Manchester United,Coventry,away,144,1,Marcó primero,8 (50%),Últimos 16 partidos
+2026-12-05T12:00:29Z,PL,4741965,2026-12-05T15:00:00Z,Manchester United,Coventry,away,146,1,Recibió gol primero,8 (50%),Últimos 16 partidos
+2026-12-05T12:00:29Z,PL,4741965,2026-12-05T15:00:00Z,Manchester United,Coventry,away,148,1,Empató o Ganó,7 (44%),Últimos 16 partidos
+2026-12-05T12:00:29Z,PL,4741965,2026-12-05T15:00:00Z,Manchester United,Coventry,away,149,1,Vencedor al entretiempo,4/15 (27%),Últimos 16 partidos
+2026-12-05T12:00:29Z,PL,4741965,2026-12-05T15:00:00Z,Manchester United,Coventry,away,150,1,Valla invicta,3 (19%),Últimos 16 partidos
+2026-12-05T12:00:29Z,PL,4741965,2026-12-05T15:00:00Z,Manchester United,Coventry,away,153,2,Goles convertidos,1.31,Últimos 16 partidos
+2026-12-05T12:00:29Z,PL,4741965,2026-12-05T15:00:00Z,Manchester United,Coventry,away,156,2,Goles recibidos,1.81,Últimos 16 partidos
+2026-12-05T12:00:29Z,PL,4741965,2026-12-05T15:00:00Z,Manchester United,Coventry,away,159,2,Goles esperados,1.17,Últimos 16 partidos
+2026-12-05T12:00:29Z,PL,4741965,2026-12-05T15:00:00Z,Manchester United,Coventry,away,162,2,Goles esperados recibidos,1.69,Últimos 16 partidos
+2026-12-05T12:00:29Z,PL,4741965,2026-12-05T15:00:00Z,Manchester United,Coventry,away,165,2,Remates,11.93,Últimos 16 partidos
+2026-12-05T12:00:29Z,PL,4741965,2026-12-05T15:00:00Z,Manchester United,Coventry,away,168,2,Remates al arco,4.07,Últimos 16 partidos
+2026-12-05T12:00:29Z,PL,4741965,2026-12-05T15:00:00Z,Manchester United,Coventry,away,171,2,Saques de Esquina,3.47,Últimos 16 partidos
+2026-12-05T12:00:29Z,PL,4741965,2026-12-05T15:00:00Z,Manchester United,Coventry,away,174,2,Tarjetas,1.27,Últimos 16 partidos
+2026-12-05T12:00:29Z,PL,4741965,2026-12-05T15:00:00Z,Manchester United,Coventry,away,175,2,Penales convertidos/penales ejecutados,2/2,Últimos 16 partidos
+2026-12-05T12:00:29Z,PL,4741966,2026-12-05T15:00:00Z,Leeds United,Ipswich,home,141,1,Partidos ganados,6 (40%),Últimos 15 partidos
+2026-12-05T12:00:29Z,PL,4741966,2026-12-05T15:00:00Z,Leeds United,Ipswich,home,142,1,Ambos equipos marcaron,7 (47%),Últimos 15 partidos
+2026-12-05T12:00:29Z,PL,4741966,2026-12-05T15:00:00Z,Leeds United,Ipswich,home,143,1,Más de 2.5 goles,5 (33%),Últimos 15 partidos
+2026-12-05T12:00:29Z,PL,4741966,2026-12-05T15:00:00Z,Leeds United,Ipswich,home,144,1,Marcó primero,8 (53%),Últimos 15 partidos
+2026-12-05T12:00:29Z,PL,4741966,2026-12-05T15:00:00Z,Leeds United,Ipswich,home,146,1,Recibió gol primero,5 (33%),Últimos 15 partidos
+2026-12-05T12:00:29Z,PL,4741966,2026-12-05T15:00:00Z,Leeds United,Ipswich,home,148,1,Empató o Ganó,11 (73%),Últimos 15 partidos
+2026-12-05T12:00:29Z,PL,4741966,2026-12-05T15:00:00Z,Leeds United,Ipswich,home,149,1,Vencedor al entretiempo,4 (27%),Últimos 15 partidos
+2026-12-05T12:00:29Z,PL,4741966,2026-12-05T15:00:00Z,Leeds United,Ipswich,home,150,1,Valla invicta,6 (40%),Últimos 15 partidos
+2026-12-05T12:00:29Z,PL,4741966,2026-12-05T15:00:00Z,Leeds United,Ipswich,home,153,2,Goles convertidos,1.47,Últimos 15 partidos
+2026-12-05T12:00:29Z,PL,4741966,2026-12-05T15:00:00Z,Leeds United,Ipswich,home,156,2,Goles recibidos,1.13,Últimos 15 partidos
+2026-12-05T12:00:29Z,PL,4741966,2026-12-05T15:00:00Z,Leeds United,Ipswich,home,159,2,Goles esperados,1.57,Últimos 15 partidos
+2026-12-05T12:00:29Z,PL,4741966,2026-12-05T15:00:00Z,Leeds United,Ipswich,home,162,2,Goles esperados recibidos,1.1,Últimos 15 partidos
+2026-12-05T12:00:29Z,PL,4741966,2026-12-05T15:00:00Z,Leeds United,Ipswich,home,165,2,Remates,13.6,Últimos 15 partidos
+2026-12-05T12:00:29Z,PL,4741966,2026-12-05T15:00:00Z,Leeds United,Ipswich,home,168,2,Remates al arco,4.2,Últimos 15 partidos
+2026-12-05T12:00:29Z,PL,4741966,2026-12-05T15:00:00Z,Leeds United,Ipswich,home,171,2,Saques de Esquina,4.4,Últimos 15 partidos
+2026-12-05T12:00:29Z,PL,4741966,2026-12-05T15:00:00Z,Leeds United,Ipswich,home,174,2,Tarjetas,1.67,Últimos 15 partidos
+2026-12-05T12:00:29Z,PL,4741966,2026-12-05T15:00:00Z,Leeds United,Ipswich,home,175,2,Penales convertidos/penales ejecutados,1/1,Últimos 15 partidos
+2026-12-05T12:00:29Z,PL,4741966,2026-12-05T15:00:00Z,Leeds United,Ipswich,away,141,1,Partidos ganados,4 (27%),Últimos 15 partidos
+2026-12-05T12:00:29Z,PL,4741966,2026-12-05T15:00:00Z,Leeds United,Ipswich,away,142,1,Ambos equipos marcaron,11 (73%),Últimos 15 partidos
+2026-12-05T12:00:29Z,PL,4741966,2026-12-05T15:00:00Z,Leeds United,Ipswich,away,143,1,Más de 2.5 goles,10 (67%),Últimos 15 partidos
+2026-12-05T12:00:29Z,PL,4741966,2026-12-05T15:00:00Z,Leeds United,Ipswich,away,144,1,Marcó primero,4 (27%),Últimos 15 partidos
+2026-12-05T12:00:29Z,PL,4741966,2026-12-05T15:00:00Z,Leeds United,Ipswich,away,146,1,Recibió gol primero,11 (73%),Últimos 15 partidos
+2026-12-05T12:00:29Z,PL,4741966,2026-12-05T15:00:00Z,Leeds United,Ipswich,away,148,1,Empató o Ganó,7 (47%),Últimos 15 partidos
+2026-12-05T12:00:29Z,PL,4741966,2026-12-05T15:00:00Z,Leeds United,Ipswich,away,149,1,Vencedor al entretiempo,2 (13%),Últimos 15 partidos
+2026-12-05T12:00:29Z,PL,4741966,2026-12-05T15:00:00Z,Leeds United,Ipswich,away,150,1,Valla invicta,0 (0%),Últimos 15 partidos
+2026-12-05T12:00:29Z,PL,4741966,2026-12-05T15:00:00Z,Leeds United,Ipswich,away,153,2,Goles convertidos,1.47,Últimos 15 partidos
+2026-12-05T12:00:29Z,PL,4741966,2026-12-05T15:00:00Z,Leeds United,Ipswich,away,156,2,Goles recibidos,2.07,Últimos 15 partidos
+2026-12-05T12:00:29Z,PL,4741966,2026-12-05T15:00:00Z,Leeds United,Ipswich,away,159,2,Goles esperados,1.15,Últimos 15 partidos
+2026-12-05T12:00:29Z,PL,4741966,2026-12-05T15:00:00Z,Leeds United,Ipswich,away,162,2,Goles esperados recibidos,1.92,Últimos 15 partidos
+2026-12-05T12:00:29Z,PL,4741966,2026-12-05T15:00:00Z,Leeds United,Ipswich,away,165,2,Remates,11.2,Últimos 15 partidos
+2026-12-05T12:00:29Z,PL,4741966,2026-12-05T15:00:00Z,Leeds United,Ipswich,away,168,2,Remates al arco,4.07,Últimos 15 partidos
+2026-12-05T12:00:29Z,PL,4741966,2026-12-05T15:00:00Z,Leeds United,Ipswich,away,171,2,Saques de Esquina,3.53,Últimos 15 partidos
+2026-12-05T12:00:29Z,PL,4741966,2026-12-05T15:00:00Z,Leeds United,Ipswich,away,174,2,Tarjetas,1.93,Últimos 15 partidos
+2026-12-05T12:00:29Z,PL,4741966,2026-12-05T15:00:00Z,Leeds United,Ipswich,away,175,2,Penales convertidos/penales ejecutados,2/2,Últimos 15 partidos
+2026-12-05T12:00:29Z,PL,4741970,2026-12-05T15:00:00Z,Aston Villa,Crystal Palace,home,141,1,Partidos ganados,6 (32%),Últimos 19 partidos
+2026-12-05T12:00:29Z,PL,4741970,2026-12-05T15:00:00Z,Aston Villa,Crystal Palace,home,142,1,Ambos equipos marcaron,11 (58%),Últimos 19 partidos
+2026-12-05T12:00:29Z,PL,4741970,2026-12-05T15:00:00Z,Aston Villa,Crystal Palace,home,143,1,Más de 2.5 goles,14 (74%),Últimos 19 partidos
+2026-12-05T12:00:29Z,PL,4741970,2026-12-05T15:00:00Z,Aston Villa,Crystal Palace,home,144,1,Marcó primero,8 (42%),Últimos 19 partidos
+2026-12-05T12:00:29Z,PL,4741970,2026-12-05T15:00:00Z,Aston Villa,Crystal Palace,home,146,1,Recibió gol primero,9 (47%),Últimos 19 partidos
+2026-12-05T12:00:29Z,PL,4741970,2026-12-05T15:00:00Z,Aston Villa,Crystal Palace,home,148,1,Empató o Ganó,12 (63%),Últimos 19 partidos
+2026-12-05T12:00:29Z,PL,4741970,2026-12-05T15:00:00Z,Aston Villa,Crystal Palace,home,149,1,Vencedor al entretiempo,7 (37%),Últimos 19 partidos
+2026-12-05T12:00:29Z,PL,4741970,2026-12-05T15:00:00Z,Aston Villa,Crystal Palace,home,150,1,Valla invicta,3 (16%),Últimos 19 partidos
+2026-12-05T12:00:29Z,PL,4741970,2026-12-05T15:00:00Z,Aston Villa,Crystal Palace,home,153,2,Goles convertidos,1.58,Últimos 19 partidos
+2026-12-05T12:00:29Z,PL,4741970,2026-12-05T15:00:00Z,Aston Villa,Crystal Palace,home,156,2,Goles recibidos,1.63,Últimos 19 partidos
+2026-12-05T12:00:29Z,PL,4741970,2026-12-05T15:00:00Z,Aston Villa,Crystal Palace,home,159,2,Goles esperados,1.55,Últimos 19 partidos
+2026-12-05T12:00:29Z,PL,4741970,2026-12-05T15:00:00Z,Aston Villa,Crystal Palace,home,162,2,Goles esperados recibidos,1.53,Últimos 19 partidos
+2026-12-05T12:00:29Z,PL,4741970,2026-12-05T15:00:00Z,Aston Villa,Crystal Palace,home,165,2,Remates,13.68,Últimos 19 partidos
+2026-12-05T12:00:29Z,PL,4741970,2026-12-05T15:00:00Z,Aston Villa,Crystal Palace,home,168,2,Remates al arco,4.68,Últimos 19 partidos
+2026-12-05T12:00:29Z,PL,4741970,2026-12-05T15:00:00Z,Aston Villa,Crystal Palace,home,171,2,Saques de Esquina,4.74,Últimos 19 partidos
+2026-12-05T12:00:29Z,PL,4741970,2026-12-05T15:00:00Z,Aston Villa,Crystal Palace,home,174,2,Tarjetas,2.37,Últimos 19 partidos
+2026-12-05T12:00:29Z,PL,4741970,2026-12-05T15:00:00Z,Aston Villa,Crystal Palace,home,175,2,Penales convertidos/penales ejecutados,3/4,Últimos 19 partidos
+2026-12-05T12:00:29Z,PL,4741970,2026-12-05T15:00:00Z,Aston Villa,Crystal Palace,away,141,1,Partidos ganados,6 (32%),Últimos 19 partidos
+2026-12-05T12:00:29Z,PL,4741970,2026-12-05T15:00:00Z,Aston Villa,Crystal Palace,away,142,1,Ambos equipos marcaron,12 (63%),Últimos 19 partidos
+2026-12-05T12:00:29Z,PL,4741970,2026-12-05T15:00:00Z,Aston Villa,Crystal Palace,away,143,1,Más de 2.5 goles,13 (68%),Últimos 19 partidos
+2026-12-05T12:00:29Z,PL,4741970,2026-12-05T15:00:00Z,Aston Villa,Crystal Palace,away,144,1,Marcó primero,5 (26%),Últimos 19 partidos
+2026-12-05T12:00:29Z,PL,4741970,2026-12-05T15:00:00Z,Aston Villa,Crystal Palace,away,146,1,Recibió gol primero,13 (68%),Últimos 19 partidos
+2026-12-05T12:00:29Z,PL,4741970,2026-12-05T15:00:00Z,Aston Villa,Crystal Palace,away,148,1,Empató o Ganó,9 (47%),Últimos 19 partidos
+2026-12-05T12:00:29Z,PL,4741970,2026-12-05T15:00:00Z,Aston Villa,Crystal Palace,away,149,1,Vencedor al entretiempo,4 (21%),Últimos 19 partidos
+2026-12-05T12:00:29Z,PL,4741970,2026-12-05T15:00:00Z,Aston Villa,Crystal Palace,away,150,1,Valla invicta,4 (21%),Últimos 19 partidos
+2026-12-05T12:00:29Z,PL,4741970,2026-12-05T15:00:00Z,Aston Villa,Crystal Palace,away,153,2,Goles convertidos,1.58,Últimos 19 partidos
+2026-12-05T12:00:29Z,PL,4741970,2026-12-05T15:00:00Z,Aston Villa,Crystal Palace,away,156,2,Goles recibidos,1.79,Últimos 19 partidos
+2026-12-05T12:00:29Z,PL,4741970,2026-12-05T15:00:00Z,Aston Villa,Crystal Palace,away,159,2,Goles esperados,1.37,Últimos 19 partidos
+2026-12-05T12:00:29Z,PL,4741970,2026-12-05T15:00:00Z,Aston Villa,Crystal Palace,away,162,2,Goles esperados recibidos,1.74,Últimos 19 partidos
+2026-12-05T12:00:29Z,PL,4741970,2026-12-05T15:00:00Z,Aston Villa,Crystal Palace,away,165,2,Remates,11.21,Últimos 19 partidos
+2026-12-05T12:00:29Z,PL,4741970,2026-12-05T15:00:00Z,Aston Villa,Crystal Palace,away,168,2,Remates al arco,4.11,Últimos 19 partidos
+2026-12-05T12:00:29Z,PL,4741970,2026-12-05T15:00:00Z,Aston Villa,Crystal Palace,away,171,2,Saques de Esquina,3.11,Últimos 19 partidos
+2026-12-05T12:00:29Z,PL,4741970,2026-12-05T15:00:00Z,Aston Villa,Crystal Palace,away,174,2,Tarjetas,1.95,Últimos 19 partidos
+2026-12-05T12:00:29Z,PL,4741970,2026-12-05T15:00:00Z,Aston Villa,Crystal Palace,away,175,2,Penales convertidos/penales ejecutados,3/4,Últimos 19 partidos
+2026-12-05T12:00:29Z,PL,4741971,2026-12-05T15:00:00Z,Bournemouth,Hull City,home,141,1,Partidos ganados,12 (63%),Últimos 19 partidos
+2026-12-05T12:00:29Z,PL,4741971,2026-12-05T15:00:00Z,Bournemouth,Hull City,home,142,1,Ambos equipos marcaron,10 (53%),Últimos 19 partidos
+2026-12-05T12:00:29Z,PL,4741971,2026-12-05T15:00:00Z,Bournemouth,Hull City,home,143,1,Más de 2.5 goles,14 (74%),Últimos 19 partidos
+2026-12-05T12:00:29Z,PL,4741971,2026-12-05T15:00:00Z,Bournemouth,Hull City,home,144,1,Marcó primero,13 (68%),Últimos 19 partidos
+2026-12-05T12:00:29Z,PL,4741971,2026-12-05T15:00:00Z,Bournemouth,Hull City,home,146,1,Recibió gol primero,5 (26%),Últimos 19 partidos
+2026-12-05T12:00:29Z,PL,4741971,2026-12-05T15:00:00Z,Bournemouth,Hull City,home,148,1,Empató o Ganó,16 (84%),Últimos 19 partidos
+2026-12-05T12:00:29Z,PL,4741971,2026-12-05T15:00:00Z,Bournemouth,Hull City,home,149,1,Vencedor al entretiempo,12 (63%),Últimos 19 partidos
+2026-12-05T12:00:29Z,PL,4741971,2026-12-05T15:00:00Z,Bournemouth,Hull City,home,150,1,Valla invicta,8 (42%),Últimos 19 partidos
+2026-12-05T12:00:29Z,PL,4741971,2026-12-05T15:00:00Z,Bournemouth,Hull City,home,153,2,Goles convertidos,2,Últimos 19 partidos
+2026-12-05T12:00:29Z,PL,4741971,2026-12-05T15:00:00Z,Bournemouth,Hull City,home,156,2,Goles recibidos,0.95,Últimos 19 partidos
+2026-12-05T12:00:29Z,PL,4741971,2026-12-05T15:00:00Z,Bournemouth,Hull City,home,159,2,Goles esperados,1.77,Últimos 19 partidos
+2026-12-05T12:00:29Z,PL,4741971,2026-12-05T15:00:00Z,Bournemouth,Hull City,home,162,2,Goles esperados recibidos,1.2,Últimos 19 partidos
+2026-12-05T12:00:29Z,PL,4741971,2026-12-05T15:00:00Z,Bournemouth,Hull City,home,165,2,Remates,15.53,Últimos 19 partidos
+2026-12-05T12:00:29Z,PL,4741971,2026-12-05T15:00:00Z,Bournemouth,Hull City,home,168,2,Remates al arco,5.68,Últimos 19 partidos
+2026-12-05T12:00:29Z,PL,4741971,2026-12-05T15:00:00Z,Bournemouth,Hull City,home,171,2,Saques de Esquina,5.16,Últimos 19 partidos
+2026-12-05T12:00:29Z,PL,4741971,2026-12-05T15:00:00Z,Bournemouth,Hull City,home,174,2,Tarjetas,2.53,Últimos 19 partidos
+2026-12-05T12:00:29Z,PL,4741971,2026-12-05T15:00:00Z,Bournemouth,Hull City,home,175,2,Penales convertidos/penales ejecutados,3/4,Últimos 19 partidos
+2026-12-05T12:00:29Z,PL,4741971,2026-12-05T15:00:00Z,Bournemouth,Hull City,away,141,1,Partidos ganados,4 (25%),Últimos 16 partidos
+2026-12-05T12:00:29Z,PL,4741971,2026-12-05T15:00:00Z,Bournemouth,Hull City,away,142,1,Ambos equipos marcaron,8 (50%),Últimos 16 partidos
+2026-12-05T12:00:29Z,PL,4741971,2026-12-05T15:00:00Z,Bournemouth,Hull City,away,143,1,Más de 2.5 goles,5 (31%),Últimos 16 partidos
+2026-12-05T12:00:29Z,PL,4741971,2026-12-05T15:00:00Z,Bournemouth,Hull City,away,144,1,Marcó primero,6 (38%),Últimos 16 partidos
+2026-12-05T12:00:29Z,PL,4741971,2026-12-05T15:00:00Z,Bournemouth,Hull City,away,146,1,Recibió gol primero,8 (50%),Últimos 16 partidos
+2026-12-05T12:00:29Z,PL,4741971,2026-12-05T15:00:00Z,Bournemouth,Hull City,away,148,1,Empató o Ganó,12 (75%),Últimos 16 partidos
+2026-12-05T12:00:29Z,PL,4741971,2026-12-05T15:00:00Z,Bournemouth,Hull City,away,149,1,Vencedor al entretiempo,4 (25%),Últimos 16 partidos
+2026-12-05T12:00:29Z,PL,4741971,2026-12-05T15:00:00Z,Bournemouth,Hull City,away,150,1,Valla invicta,5 (31%),Últimos 16 partidos
+2026-12-05T12:00:29Z,PL,4741971,2026-12-05T15:00:00Z,Bournemouth,Hull City,away,153,2,Goles convertidos,1.12,Últimos 16 partidos
+2026-12-05T12:00:29Z,PL,4741971,2026-12-05T15:00:00Z,Bournemouth,Hull City,away,156,2,Goles recibidos,1,Últimos 16 partidos
+2026-12-05T12:00:29Z,PL,4741971,2026-12-05T15:00:00Z,Bournemouth,Hull City,away,159,2,Goles esperados,1.09,Últimos 16 partidos
+2026-12-05T12:00:29Z,PL,4741971,2026-12-05T15:00:00Z,Bournemouth,Hull City,away,162,2,Goles esperados recibidos,1.35,Últimos 16 partidos
+2026-12-05T12:00:29Z,PL,4741971,2026-12-05T15:00:00Z,Bournemouth,Hull City,away,165,2,Remates,10.81,Últimos 16 partidos
+2026-12-05T12:00:29Z,PL,4741971,2026-12-05T15:00:00Z,Bournemouth,Hull City,away,168,2,Remates al arco,3.5,Últimos 16 partidos
+2026-12-05T12:00:29Z,PL,4741971,2026-12-05T15:00:00Z,Bournemouth,Hull City,away,171,2,Saques de Esquina,5.12,Últimos 16 partidos
+2026-12-05T12:00:29Z,PL,4741971,2026-12-05T15:00:00Z,Bournemouth,Hull City,away,174,2,Tarjetas,2.69,Últimos 16 partidos
+2026-12-05T12:00:29Z,PL,4741971,2026-12-05T15:00:00Z,Bournemouth,Hull City,away,175,2,Penales convertidos/penales ejecutados,2/2,Últimos 16 partidos
