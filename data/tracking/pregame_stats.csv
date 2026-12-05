@@ -3705,3 +3705,37 @@ fetched_at,competition,game_id,utc_date,home_team,away_team,side,stat_id,group,n
 2026-12-05T10:00:38Z,PD,4750765,2026-12-05T13:00:00Z,Racing Santander,Deportivo A Coruña,away,171,2,Saques de Esquina,5.25,Últimos 16 partidos
 2026-12-05T10:00:38Z,PD,4750765,2026-12-05T13:00:00Z,Racing Santander,Deportivo A Coruña,away,174,2,Tarjetas,1.94,Últimos 16 partidos
 2026-12-05T10:00:38Z,PD,4750765,2026-12-05T13:00:00Z,Racing Santander,Deportivo A Coruña,away,175,2,Penales convertidos/penales ejecutados,2/2,Últimos 16 partidos
+2026-12-05T11:00:39Z,SA,4732604,2026-12-05T14:00:00Z,Monza,Como,home,141,1,Partidos ganados,5 (33%),Últimos 15 partidos
+2026-12-05T11:00:39Z,SA,4732604,2026-12-05T14:00:00Z,Monza,Como,home,142,1,Ambos equipos marcaron,9 (60%),Últimos 15 partidos
+2026-12-05T11:00:39Z,SA,4732604,2026-12-05T14:00:00Z,Monza,Como,home,143,1,Más de 2.5 goles,12 (80%),Últimos 15 partidos
+2026-12-05T11:00:39Z,SA,4732604,2026-12-05T14:00:00Z,Monza,Como,home,144,1,Marcó primero,7/15 (47%),Últimos 15 partidos
+2026-12-05T11:00:39Z,SA,4732604,2026-12-05T14:00:00Z,Monza,Como,home,146,1,Recibió gol primero,8/15 (53%),Últimos 15 partidos
+2026-12-05T11:00:39Z,SA,4732604,2026-12-05T14:00:00Z,Monza,Como,home,148,1,Empató o Ganó,6 (40%),Últimos 15 partidos
+2026-12-05T11:00:39Z,SA,4732604,2026-12-05T14:00:00Z,Monza,Como,home,149,1,Vencedor al entretiempo,5/15 (33%),Últimos 15 partidos
+2026-12-05T11:00:39Z,SA,4732604,2026-12-05T14:00:00Z,Monza,Como,home,150,1,Valla invicta,4 (27%),Últimos 15 partidos
+2026-12-05T11:00:39Z,SA,4732604,2026-12-05T14:00:00Z,Monza,Como,home,153,2,Goles convertidos,1.6,Últimos 15 partidos
+2026-12-05T11:00:39Z,SA,4732604,2026-12-05T14:00:00Z,Monza,Como,home,156,2,Goles recibidos,1.93,Últimos 15 partidos
+2026-12-05T11:00:39Z,SA,4732604,2026-12-05T14:00:00Z,Monza,Como,home,159,2,Goles esperados,1.57,Últimos 15 partidos
+2026-12-05T11:00:39Z,SA,4732604,2026-12-05T14:00:00Z,Monza,Como,home,162,2,Goles esperados recibidos,1.37,Últimos 15 partidos
+2026-12-05T11:00:39Z,SA,4732604,2026-12-05T14:00:00Z,Monza,Como,home,165,2,Remates,14.27,Últimos 15 partidos
+2026-12-05T11:00:39Z,SA,4732604,2026-12-05T14:00:00Z,Monza,Como,home,168,2,Remates al arco,5.47,Últimos 15 partidos
+2026-12-05T11:00:39Z,SA,4732604,2026-12-05T14:00:00Z,Monza,Como,home,171,2,Saques de Esquina,4.33,Últimos 15 partidos
+2026-12-05T11:00:39Z,SA,4732604,2026-12-05T14:00:00Z,Monza,Como,home,174,2,Tarjetas,1.6,Últimos 15 partidos
+2026-12-05T11:00:39Z,SA,4732604,2026-12-05T14:00:00Z,Monza,Como,home,175,2,Penales convertidos/penales ejecutados,3/4,Últimos 15 partidos
+2026-12-05T11:00:39Z,SA,4732604,2026-12-05T14:00:00Z,Monza,Como,away,141,1,Partidos ganados,12 (67%),Últimos 18 partidos
+2026-12-05T11:00:39Z,SA,4732604,2026-12-05T14:00:00Z,Monza,Como,away,142,1,Ambos equipos marcaron,8 (44%),Últimos 18 partidos
+2026-12-05T11:00:39Z,SA,4732604,2026-12-05T14:00:00Z,Monza,Como,away,143,1,Más de 2.5 goles,8 (44%),Últimos 18 partidos
+2026-12-05T11:00:39Z,SA,4732604,2026-12-05T14:00:00Z,Monza,Como,away,144,1,Marcó primero,10/17 (59%),Últimos 18 partidos
+2026-12-05T11:00:39Z,SA,4732604,2026-12-05T14:00:00Z,Monza,Como,away,146,1,Recibió gol primero,6/17 (35%),Últimos 18 partidos
+2026-12-05T11:00:39Z,SA,4732604,2026-12-05T14:00:00Z,Monza,Como,away,148,1,Empató o Ganó,14 (78%),Últimos 18 partidos
+2026-12-05T11:00:39Z,SA,4732604,2026-12-05T14:00:00Z,Monza,Como,away,149,1,Vencedor al entretiempo,9/17 (53%),Últimos 18 partidos
+2026-12-05T11:00:39Z,SA,4732604,2026-12-05T14:00:00Z,Monza,Como,away,150,1,Valla invicta,6 (33%),Últimos 18 partidos
+2026-12-05T11:00:39Z,SA,4732604,2026-12-05T14:00:00Z,Monza,Como,away,153,2,Goles convertidos,2.29,Últimos 18 partidos
+2026-12-05T11:00:39Z,SA,4732604,2026-12-05T14:00:00Z,Monza,Como,away,156,2,Goles recibidos,0.82,Últimos 18 partidos
+2026-12-05T11:00:39Z,SA,4732604,2026-12-05T14:00:00Z,Monza,Como,away,159,2,Goles esperados,1.79,Últimos 18 partidos
+2026-12-05T11:00:39Z,SA,4732604,2026-12-05T14:00:00Z,Monza,Como,away,162,2,Goles esperados recibidos,1.06,Últimos 18 partidos
+2026-12-05T11:00:39Z,SA,4732604,2026-12-05T14:00:00Z,Monza,Como,away,165,2,Remates,17.47,Últimos 18 partidos
+2026-12-05T11:00:39Z,SA,4732604,2026-12-05T14:00:00Z,Monza,Como,away,168,2,Remates al arco,6.18,Últimos 18 partidos
+2026-12-05T11:00:39Z,SA,4732604,2026-12-05T14:00:00Z,Monza,Como,away,171,2,Saques de Esquina,5.88,Últimos 18 partidos
+2026-12-05T11:00:39Z,SA,4732604,2026-12-05T14:00:00Z,Monza,Como,away,174,2,Tarjetas,1.18,Últimos 18 partidos
+2026-12-05T11:00:39Z,SA,4732604,2026-12-05T14:00:00Z,Monza,Como,away,175,2,Penales convertidos/penales ejecutados,1/2,Últimos 18 partidos
