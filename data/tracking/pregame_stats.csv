@@ -4113,3 +4113,37 @@ fetched_at,competition,game_id,utc_date,home_team,away_team,side,stat_id,group,n
 2026-12-05T13:15:34Z,FL1,4735189,2026-12-05T16:15:00Z,Lille,Auxerre,away,171,2,Saques de Esquina,4.5,Últimos 13 partidos
 2026-12-05T13:15:34Z,FL1,4735189,2026-12-05T16:15:00Z,Lille,Auxerre,away,174,2,Tarjetas,1.92,Últimos 13 partidos
 2026-12-05T13:15:34Z,FL1,4735189,2026-12-05T16:15:00Z,Lille,Auxerre,away,175,2,Penales convertidos/penales ejecutados,1/1,Últimos 13 partidos
+2026-12-05T14:00:38Z,SA,4732608,2026-12-05T17:00:00Z,Frosinone,Inter Milan,home,141,1,Partidos ganados,8 (53%),Últimos 15 partidos
+2026-12-05T14:00:38Z,SA,4732608,2026-12-05T17:00:00Z,Frosinone,Inter Milan,home,142,1,Ambos equipos marcaron,8 (53%),Últimos 15 partidos
+2026-12-05T14:00:38Z,SA,4732608,2026-12-05T17:00:00Z,Frosinone,Inter Milan,home,143,1,Más de 2.5 goles,9 (60%),Últimos 15 partidos
+2026-12-05T14:00:38Z,SA,4732608,2026-12-05T17:00:00Z,Frosinone,Inter Milan,home,144,1,Marcó primero,10 (67%),Últimos 15 partidos
+2026-12-05T14:00:38Z,SA,4732608,2026-12-05T17:00:00Z,Frosinone,Inter Milan,home,146,1,Recibió gol primero,5 (33%),Últimos 15 partidos
+2026-12-05T14:00:38Z,SA,4732608,2026-12-05T17:00:00Z,Frosinone,Inter Milan,home,148,1,Empató o Ganó,11 (73%),Últimos 15 partidos
+2026-12-05T14:00:38Z,SA,4732608,2026-12-05T17:00:00Z,Frosinone,Inter Milan,home,149,1,Vencedor al entretiempo,7 (47%),Últimos 15 partidos
+2026-12-05T14:00:38Z,SA,4732608,2026-12-05T17:00:00Z,Frosinone,Inter Milan,home,150,1,Valla invicta,4 (27%),Últimos 15 partidos
+2026-12-05T14:00:38Z,SA,4732608,2026-12-05T17:00:00Z,Frosinone,Inter Milan,home,153,2,Goles convertidos,2.2,Últimos 15 partidos
+2026-12-05T14:00:38Z,SA,4732608,2026-12-05T17:00:00Z,Frosinone,Inter Milan,home,156,2,Goles recibidos,1.47,Últimos 15 partidos
+2026-12-05T14:00:38Z,SA,4732608,2026-12-05T17:00:00Z,Frosinone,Inter Milan,home,159,2,Goles esperados,1.77,Últimos 15 partidos
+2026-12-05T14:00:38Z,SA,4732608,2026-12-05T17:00:00Z,Frosinone,Inter Milan,home,162,2,Goles esperados recibidos,1.81,Últimos 15 partidos
+2026-12-05T14:00:38Z,SA,4732608,2026-12-05T17:00:00Z,Frosinone,Inter Milan,home,165,2,Remates,19.53,Últimos 15 partidos
+2026-12-05T14:00:38Z,SA,4732608,2026-12-05T17:00:00Z,Frosinone,Inter Milan,home,168,2,Remates al arco,6.6,Últimos 15 partidos
+2026-12-05T14:00:38Z,SA,4732608,2026-12-05T17:00:00Z,Frosinone,Inter Milan,home,171,2,Saques de Esquina,7.07,Últimos 15 partidos
+2026-12-05T14:00:38Z,SA,4732608,2026-12-05T17:00:00Z,Frosinone,Inter Milan,home,174,2,Tarjetas,1.87,Últimos 15 partidos
+2026-12-05T14:00:38Z,SA,4732608,2026-12-05T17:00:00Z,Frosinone,Inter Milan,home,175,2,Penales convertidos/penales ejecutados,1/1,Últimos 15 partidos
+2026-12-05T14:00:38Z,SA,4732608,2026-12-05T17:00:00Z,Frosinone,Inter Milan,away,141,1,Partidos ganados,14 (78%),Últimos 18 partidos
+2026-12-05T14:00:38Z,SA,4732608,2026-12-05T17:00:00Z,Frosinone,Inter Milan,away,142,1,Ambos equipos marcaron,9 (50%),Últimos 18 partidos
+2026-12-05T14:00:38Z,SA,4732608,2026-12-05T17:00:00Z,Frosinone,Inter Milan,away,143,1,Más de 2.5 goles,12 (67%),Últimos 18 partidos
+2026-12-05T14:00:38Z,SA,4732608,2026-12-05T17:00:00Z,Frosinone,Inter Milan,away,144,1,Marcó primero,11 (61%),Últimos 18 partidos
+2026-12-05T14:00:38Z,SA,4732608,2026-12-05T17:00:00Z,Frosinone,Inter Milan,away,146,1,Recibió gol primero,7 (39%),Últimos 18 partidos
+2026-12-05T14:00:38Z,SA,4732608,2026-12-05T17:00:00Z,Frosinone,Inter Milan,away,148,1,Empató o Ganó,16 (89%),Últimos 18 partidos
+2026-12-05T14:00:38Z,SA,4732608,2026-12-05T17:00:00Z,Frosinone,Inter Milan,away,149,1,Vencedor al entretiempo,7 (39%),Últimos 18 partidos
+2026-12-05T14:00:38Z,SA,4732608,2026-12-05T17:00:00Z,Frosinone,Inter Milan,away,150,1,Valla invicta,9 (50%),Últimos 18 partidos
+2026-12-05T14:00:38Z,SA,4732608,2026-12-05T17:00:00Z,Frosinone,Inter Milan,away,153,2,Goles convertidos,2.56,Últimos 18 partidos
+2026-12-05T14:00:38Z,SA,4732608,2026-12-05T17:00:00Z,Frosinone,Inter Milan,away,156,2,Goles recibidos,1.17,Últimos 18 partidos
+2026-12-05T14:00:38Z,SA,4732608,2026-12-05T17:00:00Z,Frosinone,Inter Milan,away,159,2,Goles esperados,2.43,Últimos 18 partidos
+2026-12-05T14:00:38Z,SA,4732608,2026-12-05T17:00:00Z,Frosinone,Inter Milan,away,162,2,Goles esperados recibidos,1.23,Últimos 18 partidos
+2026-12-05T14:00:38Z,SA,4732608,2026-12-05T17:00:00Z,Frosinone,Inter Milan,away,165,2,Remates,19.44,Últimos 18 partidos
+2026-12-05T14:00:38Z,SA,4732608,2026-12-05T17:00:00Z,Frosinone,Inter Milan,away,168,2,Remates al arco,6.44,Últimos 18 partidos
+2026-12-05T14:00:38Z,SA,4732608,2026-12-05T17:00:00Z,Frosinone,Inter Milan,away,171,2,Saques de Esquina,5.83,Últimos 18 partidos
+2026-12-05T14:00:38Z,SA,4732608,2026-12-05T17:00:00Z,Frosinone,Inter Milan,away,174,2,Tarjetas,1.61,Últimos 18 partidos
+2026-12-05T14:00:38Z,SA,4732608,2026-12-05T17:00:00Z,Frosinone,Inter Milan,away,175,2,Penales convertidos/penales ejecutados,5/5,Últimos 18 partidos
