@@ -41400,3 +41400,17 @@ game_id,side,minute,added_time,half,type,subtype,player
 4755325,away,85.0,0,2,Goal,Own Goal,Max Finkgräfe
 4755325,away,87.0,0,2,Yellow Card,,Eric Martel
 4755325,home,90.0,0,2,Woodwork,,Willi Orban
+4755320,away,17.0,0,1,Goal,Penalty,Fábio Vieira
+4755320,home,20.0,0,1,Goal,Field Goal,Andrej Ilić
+4755320,away,40.0,0,1,Penalty Miss,,Fábio Vieira
+4755320,home,73.0,0,2,Yellow Card,,Janik Haberer
+4755320,away,73.0,0,2,Yellow Card,,Alexander Røssing-Lelesiit
+4755320,home,89.0,0,2,Yellow Card,,Michel Aebischer
+4755320,away,90.0,2,2,Goal,Field Goal,Nicolás Capaldo
+4755323,home,26.0,0,1,Goal,Field Goal,Vincenzo Grifo
+4755323,away,37.0,0,1,Goal,Field Goal,Adam Daghim
+4755323,home,40.0,0,1,Woodwork,,Matthias Ginter
+4755323,away,52.0,0,2,Yellow Card,,Vladimir Coufal
+4755323,home,63.0,0,2,Yellow Card,,Philipp Lienhart
+4755323,home,73.0,0,2,Yellow Card,,Rihito Yamamoto
+4755323,home,77.0,0,2,Yellow Card,,Igor Matanovic
