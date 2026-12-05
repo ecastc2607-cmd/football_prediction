@@ -41377,3 +41377,26 @@ game_id,side,minute,added_time,half,type,subtype,player
 4732604,home,29.0,0,1,Goal,Field Goal,Gustavo Varela
 4732604,home,56.0,0,2,Goal,Field Goal,Ricardo Mangas
 4732604,home,65.0,0,2,Yellow Card,,Eddy Kouadio
+4755321,away,39.0,0,1,Yellow Card,,René Wagner
+4755321,home,75.0,0,2,Goal,Own Goal,Borna Sosa
+4755321,home,78.0,0,2,Yellow Card,,Calvin Brackelmann
+4755321,away,87.0,0,2,Yellow Card,,Malek El Mala
+4755321,home,90.0,1,2,Goal,Own Goal,Jahmai Simpson-Pusey
+4755321,away,90.0,4,2,Yellow Card,,Said El Mala
+4755321,home,90.0,4,2,Yellow Card,,Fabian Rieder
+4755324,away,4.0,0,1,Goal,Field Goal,Wael Mohya
+4755324,home,42.0,0,1,Woodwork,,Afonso Moreira
+4755324,home,55.0,0,2,Yellow Card,,Malik Tillman
+4755324,home,80.0,0,2,Goal,Penalty,Patrik Schick
+4755324,home,89.0,0,2,Goal,Field Goal,Patrik Schick
+4755324,away,90.0,5,2,Yellow Card,,Philipp Sander
+4755324,home,90.0,6,2,Goal,Penalty,Patrik Schick
+4755325,away,2.0,0,1,Goal,Field Goal,Phillip Tietz
+4755325,home,10.0,0,1,Goal,Field Goal,Rocco Reitz
+4755325,away,23.0,0,1,Yellow Card,,Danny da Costa
+4755325,home,26.0,0,1,Woodwork,,Christopher Nkunku
+4755325,home,73.0,0,2,Woodwork,,Brajan Gruda
+4755325,away,83.0,0,2,Goal,Field Goal,Lee Jae-Sung
+4755325,away,85.0,0,2,Goal,Own Goal,Max Finkgräfe
+4755325,away,87.0,0,2,Yellow Card,,Eric Martel
+4755325,home,90.0,0,2,Woodwork,,Willi Orban

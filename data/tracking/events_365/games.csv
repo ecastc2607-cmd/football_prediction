@@ -5041,3 +5041,6 @@ game_id,competition,start_utc,home_team,away_team,home_goals,away_goals,ht_home_
 4741968,PL,2026-12-05T12:30:00Z,Chelsea,Liverpool,3,0,1.0,0.0,True,2026-12-05T14:30:27Z
 4750765,PD,2026-12-05T13:00:00Z,Racing Santander,Deportivo A Coruña,1,2,1.0,1.0,True,2026-12-05T14:55:46Z
 4732604,SA,2026-12-05T14:00:00Z,Monza,Como,2,0,1.0,0.0,True,2026-12-05T16:00:31Z
+4755321,BL1,2026-12-05T14:30:00Z,FC Augsburg,1. FC Köln,2,0,0.0,0.0,True,2026-12-05T16:25:31Z
+4755324,BL1,2026-12-05T14:30:00Z,Bayer Leverkusen,Borussia Mönchengladbach,3,1,0.0,1.0,True,2026-12-05T16:25:31Z
+4755325,BL1,2026-12-05T14:30:00Z,RB Leipzig,Mainz 05,1,3,1.0,1.0,True,2026-12-05T16:25:31Z
