@@ -3739,3 +3739,173 @@ fetched_at,competition,game_id,utc_date,home_team,away_team,side,stat_id,group,n
 2026-12-05T11:00:39Z,SA,4732604,2026-12-05T14:00:00Z,Monza,Como,away,171,2,Saques de Esquina,5.88,Últimos 18 partidos
 2026-12-05T11:00:39Z,SA,4732604,2026-12-05T14:00:00Z,Monza,Como,away,174,2,Tarjetas,1.18,Últimos 18 partidos
 2026-12-05T11:00:39Z,SA,4732604,2026-12-05T14:00:00Z,Monza,Como,away,175,2,Penales convertidos/penales ejecutados,1/2,Últimos 18 partidos
+2026-12-05T11:30:27Z,BL1,4755320,2026-12-05T14:30:00Z,Union Berlin,Hamburger SV,home,141,1,Partidos ganados,2 (15%),Últimos 13 partidos
+2026-12-05T11:30:27Z,BL1,4755320,2026-12-05T14:30:00Z,Union Berlin,Hamburger SV,home,142,1,Ambos equipos marcaron,7 (54%),Últimos 13 partidos
+2026-12-05T11:30:27Z,BL1,4755320,2026-12-05T14:30:00Z,Union Berlin,Hamburger SV,home,143,1,Más de 2.5 goles,8 (62%),Últimos 13 partidos
+2026-12-05T11:30:27Z,BL1,4755320,2026-12-05T14:30:00Z,Union Berlin,Hamburger SV,home,144,1,Marcó primero,4 (31%),Últimos 13 partidos
+2026-12-05T11:30:27Z,BL1,4755320,2026-12-05T14:30:00Z,Union Berlin,Hamburger SV,home,146,1,Recibió gol primero,8 (62%),Últimos 13 partidos
+2026-12-05T11:30:27Z,BL1,4755320,2026-12-05T14:30:00Z,Union Berlin,Hamburger SV,home,148,1,Empató o Ganó,6 (46%),Últimos 13 partidos
+2026-12-05T11:30:27Z,BL1,4755320,2026-12-05T14:30:00Z,Union Berlin,Hamburger SV,home,149,1,Vencedor al entretiempo,2 (15%),Últimos 13 partidos
+2026-12-05T11:30:27Z,BL1,4755320,2026-12-05T14:30:00Z,Union Berlin,Hamburger SV,home,150,1,Valla invicta,2 (15%),Últimos 13 partidos
+2026-12-05T11:30:27Z,BL1,4755320,2026-12-05T14:30:00Z,Union Berlin,Hamburger SV,home,153,2,Goles convertidos,1,Últimos 13 partidos
+2026-12-05T11:30:27Z,BL1,4755320,2026-12-05T14:30:00Z,Union Berlin,Hamburger SV,home,156,2,Goles recibidos,2.69,Últimos 13 partidos
+2026-12-05T11:30:27Z,BL1,4755320,2026-12-05T14:30:00Z,Union Berlin,Hamburger SV,home,159,2,Goles esperados,1.08,Últimos 13 partidos
+2026-12-05T11:30:27Z,BL1,4755320,2026-12-05T14:30:00Z,Union Berlin,Hamburger SV,home,162,2,Goles esperados recibidos,2.15,Últimos 13 partidos
+2026-12-05T11:30:27Z,BL1,4755320,2026-12-05T14:30:00Z,Union Berlin,Hamburger SV,home,165,2,Remates,11.31,Últimos 13 partidos
+2026-12-05T11:30:27Z,BL1,4755320,2026-12-05T14:30:00Z,Union Berlin,Hamburger SV,home,168,2,Remates al arco,4.15,Últimos 13 partidos
+2026-12-05T11:30:27Z,BL1,4755320,2026-12-05T14:30:00Z,Union Berlin,Hamburger SV,home,171,2,Saques de Esquina,3.69,Últimos 13 partidos
+2026-12-05T11:30:27Z,BL1,4755320,2026-12-05T14:30:00Z,Union Berlin,Hamburger SV,home,174,2,Tarjetas,2.62,Últimos 13 partidos
+2026-12-05T11:30:27Z,BL1,4755320,2026-12-05T14:30:00Z,Union Berlin,Hamburger SV,home,175,2,Penales convertidos/penales ejecutados,0/0,Últimos 13 partidos
+2026-12-05T11:30:27Z,BL1,4755320,2026-12-05T14:30:00Z,Union Berlin,Hamburger SV,away,141,1,Partidos ganados,5 (38%),Últimos 13 partidos
+2026-12-05T11:30:27Z,BL1,4755320,2026-12-05T14:30:00Z,Union Berlin,Hamburger SV,away,142,1,Ambos equipos marcaron,5 (38%),Últimos 13 partidos
+2026-12-05T11:30:27Z,BL1,4755320,2026-12-05T14:30:00Z,Union Berlin,Hamburger SV,away,143,1,Más de 2.5 goles,9 (69%),Últimos 13 partidos
+2026-12-05T11:30:27Z,BL1,4755320,2026-12-05T14:30:00Z,Union Berlin,Hamburger SV,away,144,1,Marcó primero,5 (38%),Últimos 13 partidos
+2026-12-05T11:30:27Z,BL1,4755320,2026-12-05T14:30:00Z,Union Berlin,Hamburger SV,away,146,1,Recibió gol primero,7 (54%),Últimos 13 partidos
+2026-12-05T11:30:27Z,BL1,4755320,2026-12-05T14:30:00Z,Union Berlin,Hamburger SV,away,148,1,Empató o Ganó,6 (46%),Últimos 13 partidos
+2026-12-05T11:30:27Z,BL1,4755320,2026-12-05T14:30:00Z,Union Berlin,Hamburger SV,away,149,1,Vencedor al entretiempo,2 (15%),Últimos 13 partidos
+2026-12-05T11:30:27Z,BL1,4755320,2026-12-05T14:30:00Z,Union Berlin,Hamburger SV,away,150,1,Valla invicta,3 (23%),Últimos 13 partidos
+2026-12-05T11:30:27Z,BL1,4755320,2026-12-05T14:30:00Z,Union Berlin,Hamburger SV,away,153,2,Goles convertidos,1.08,Últimos 13 partidos
+2026-12-05T11:30:27Z,BL1,4755320,2026-12-05T14:30:00Z,Union Berlin,Hamburger SV,away,156,2,Goles recibidos,2.08,Últimos 13 partidos
+2026-12-05T11:30:27Z,BL1,4755320,2026-12-05T14:30:00Z,Union Berlin,Hamburger SV,away,159,2,Goles esperados,1.19,Últimos 13 partidos
+2026-12-05T11:30:27Z,BL1,4755320,2026-12-05T14:30:00Z,Union Berlin,Hamburger SV,away,162,2,Goles esperados recibidos,1.61,Últimos 13 partidos
+2026-12-05T11:30:27Z,BL1,4755320,2026-12-05T14:30:00Z,Union Berlin,Hamburger SV,away,165,2,Remates,12,Últimos 13 partidos
+2026-12-05T11:30:27Z,BL1,4755320,2026-12-05T14:30:00Z,Union Berlin,Hamburger SV,away,168,2,Remates al arco,4,Últimos 13 partidos
+2026-12-05T11:30:27Z,BL1,4755320,2026-12-05T14:30:00Z,Union Berlin,Hamburger SV,away,171,2,Saques de Esquina,4.23,Últimos 13 partidos
+2026-12-05T11:30:27Z,BL1,4755320,2026-12-05T14:30:00Z,Union Berlin,Hamburger SV,away,174,2,Tarjetas,1.69,Últimos 13 partidos
+2026-12-05T11:30:27Z,BL1,4755320,2026-12-05T14:30:00Z,Union Berlin,Hamburger SV,away,175,2,Penales convertidos/penales ejecutados,0/0,Últimos 13 partidos
+2026-12-05T11:30:27Z,BL1,4755321,2026-12-05T14:30:00Z,FC Augsburg,1. FC Köln,home,141,1,Partidos ganados,7 (50%),Últimos 14 partidos
+2026-12-05T11:30:27Z,BL1,4755321,2026-12-05T14:30:00Z,FC Augsburg,1. FC Köln,home,142,1,Ambos equipos marcaron,11 (79%),Últimos 14 partidos
+2026-12-05T11:30:27Z,BL1,4755321,2026-12-05T14:30:00Z,FC Augsburg,1. FC Köln,home,143,1,Más de 2.5 goles,12 (86%),Últimos 14 partidos
+2026-12-05T11:30:27Z,BL1,4755321,2026-12-05T14:30:00Z,FC Augsburg,1. FC Köln,home,144,1,Marcó primero,10 (71%),Últimos 14 partidos
+2026-12-05T11:30:27Z,BL1,4755321,2026-12-05T14:30:00Z,FC Augsburg,1. FC Köln,home,146,1,Recibió gol primero,4 (29%),Últimos 14 partidos
+2026-12-05T11:30:27Z,BL1,4755321,2026-12-05T14:30:00Z,FC Augsburg,1. FC Köln,home,148,1,Empató o Ganó,10 (71%),Últimos 14 partidos
+2026-12-05T11:30:27Z,BL1,4755321,2026-12-05T14:30:00Z,FC Augsburg,1. FC Köln,home,149,1,Vencedor al entretiempo,7 (50%),Últimos 14 partidos
+2026-12-05T11:30:27Z,BL1,4755321,2026-12-05T14:30:00Z,FC Augsburg,1. FC Köln,home,150,1,Valla invicta,3 (21%),Últimos 14 partidos
+2026-12-05T11:30:27Z,BL1,4755321,2026-12-05T14:30:00Z,FC Augsburg,1. FC Köln,home,153,2,Goles convertidos,2.5,Últimos 14 partidos
+2026-12-05T11:30:27Z,BL1,4755321,2026-12-05T14:30:00Z,FC Augsburg,1. FC Köln,home,156,2,Goles recibidos,1.71,Últimos 14 partidos
+2026-12-05T11:30:27Z,BL1,4755321,2026-12-05T14:30:00Z,FC Augsburg,1. FC Köln,home,159,2,Goles esperados,1.87,Últimos 14 partidos
+2026-12-05T11:30:27Z,BL1,4755321,2026-12-05T14:30:00Z,FC Augsburg,1. FC Köln,home,162,2,Goles esperados recibidos,1.76,Últimos 14 partidos
+2026-12-05T11:30:27Z,BL1,4755321,2026-12-05T14:30:00Z,FC Augsburg,1. FC Köln,home,165,2,Remates,16.79,Últimos 14 partidos
+2026-12-05T11:30:27Z,BL1,4755321,2026-12-05T14:30:00Z,FC Augsburg,1. FC Köln,home,168,2,Remates al arco,6.79,Últimos 14 partidos
+2026-12-05T11:30:27Z,BL1,4755321,2026-12-05T14:30:00Z,FC Augsburg,1. FC Köln,home,171,2,Saques de Esquina,5.21,Últimos 14 partidos
+2026-12-05T11:30:27Z,BL1,4755321,2026-12-05T14:30:00Z,FC Augsburg,1. FC Köln,home,174,2,Tarjetas,1.71,Últimos 14 partidos
+2026-12-05T11:30:27Z,BL1,4755321,2026-12-05T14:30:00Z,FC Augsburg,1. FC Köln,home,175,2,Penales convertidos/penales ejecutados,3/3,Últimos 14 partidos
+2026-12-05T11:30:27Z,BL1,4755321,2026-12-05T14:30:00Z,FC Augsburg,1. FC Köln,away,141,1,Partidos ganados,5 (36%),Últimos 14 partidos
+2026-12-05T11:30:27Z,BL1,4755321,2026-12-05T14:30:00Z,FC Augsburg,1. FC Köln,away,142,1,Ambos equipos marcaron,10 (71%),Últimos 14 partidos
+2026-12-05T11:30:27Z,BL1,4755321,2026-12-05T14:30:00Z,FC Augsburg,1. FC Köln,away,143,1,Más de 2.5 goles,9 (64%),Últimos 14 partidos
+2026-12-05T11:30:27Z,BL1,4755321,2026-12-05T14:30:00Z,FC Augsburg,1. FC Köln,away,144,1,Marcó primero,5 (36%),Últimos 14 partidos
+2026-12-05T11:30:27Z,BL1,4755321,2026-12-05T14:30:00Z,FC Augsburg,1. FC Köln,away,146,1,Recibió gol primero,8 (57%),Últimos 14 partidos
+2026-12-05T11:30:27Z,BL1,4755321,2026-12-05T14:30:00Z,FC Augsburg,1. FC Köln,away,148,1,Empató o Ganó,9 (64%),Últimos 14 partidos
+2026-12-05T11:30:27Z,BL1,4755321,2026-12-05T14:30:00Z,FC Augsburg,1. FC Köln,away,149,1,Vencedor al entretiempo,3 (21%),Últimos 14 partidos
+2026-12-05T11:30:27Z,BL1,4755321,2026-12-05T14:30:00Z,FC Augsburg,1. FC Köln,away,150,1,Valla invicta,3 (21%),Últimos 14 partidos
+2026-12-05T11:30:27Z,BL1,4755321,2026-12-05T14:30:00Z,FC Augsburg,1. FC Köln,away,153,2,Goles convertidos,1.79,Últimos 14 partidos
+2026-12-05T11:30:27Z,BL1,4755321,2026-12-05T14:30:00Z,FC Augsburg,1. FC Köln,away,156,2,Goles recibidos,1.5,Últimos 14 partidos
+2026-12-05T11:30:27Z,BL1,4755321,2026-12-05T14:30:00Z,FC Augsburg,1. FC Köln,away,159,2,Goles esperados,1.64,Últimos 14 partidos
+2026-12-05T11:30:27Z,BL1,4755321,2026-12-05T14:30:00Z,FC Augsburg,1. FC Köln,away,162,2,Goles esperados recibidos,1.41,Últimos 14 partidos
+2026-12-05T11:30:27Z,BL1,4755321,2026-12-05T14:30:00Z,FC Augsburg,1. FC Köln,away,165,2,Remates,14.43,Últimos 14 partidos
+2026-12-05T11:30:27Z,BL1,4755321,2026-12-05T14:30:00Z,FC Augsburg,1. FC Köln,away,168,2,Remates al arco,5,Últimos 14 partidos
+2026-12-05T11:30:27Z,BL1,4755321,2026-12-05T14:30:00Z,FC Augsburg,1. FC Köln,away,171,2,Saques de Esquina,5.07,Últimos 14 partidos
+2026-12-05T11:30:27Z,BL1,4755321,2026-12-05T14:30:00Z,FC Augsburg,1. FC Köln,away,174,2,Tarjetas,2,Últimos 14 partidos
+2026-12-05T11:30:27Z,BL1,4755321,2026-12-05T14:30:00Z,FC Augsburg,1. FC Köln,away,175,2,Penales convertidos/penales ejecutados,1/2,Últimos 14 partidos
+2026-12-05T11:30:27Z,BL1,4755323,2026-12-05T14:30:00Z,Freiburg,Hoffenheim,home,141,1,Partidos ganados,15 (79%),Últimos 19 partidos
+2026-12-05T11:30:27Z,BL1,4755323,2026-12-05T14:30:00Z,Freiburg,Hoffenheim,home,142,1,Ambos equipos marcaron,13 (68%),Últimos 19 partidos
+2026-12-05T11:30:27Z,BL1,4755323,2026-12-05T14:30:00Z,Freiburg,Hoffenheim,home,143,1,Más de 2.5 goles,15 (79%),Últimos 19 partidos
+2026-12-05T11:30:27Z,BL1,4755323,2026-12-05T14:30:00Z,Freiburg,Hoffenheim,home,144,1,Marcó primero,14 (74%),Últimos 19 partidos
+2026-12-05T11:30:27Z,BL1,4755323,2026-12-05T14:30:00Z,Freiburg,Hoffenheim,home,146,1,Recibió gol primero,5 (26%),Últimos 19 partidos
+2026-12-05T11:30:27Z,BL1,4755323,2026-12-05T14:30:00Z,Freiburg,Hoffenheim,home,148,1,Empató o Ganó,17 (89%),Últimos 19 partidos
+2026-12-05T11:30:27Z,BL1,4755323,2026-12-05T14:30:00Z,Freiburg,Hoffenheim,home,149,1,Vencedor al entretiempo,8 (42%),Últimos 19 partidos
+2026-12-05T11:30:27Z,BL1,4755323,2026-12-05T14:30:00Z,Freiburg,Hoffenheim,home,150,1,Valla invicta,5 (26%),Últimos 19 partidos
+2026-12-05T11:30:27Z,BL1,4755323,2026-12-05T14:30:00Z,Freiburg,Hoffenheim,home,153,2,Goles convertidos,2.37,Últimos 19 partidos
+2026-12-05T11:30:27Z,BL1,4755323,2026-12-05T14:30:00Z,Freiburg,Hoffenheim,home,156,2,Goles recibidos,1.16,Últimos 19 partidos
+2026-12-05T11:30:27Z,BL1,4755323,2026-12-05T14:30:00Z,Freiburg,Hoffenheim,home,159,2,Goles esperados,1.89,Últimos 19 partidos
+2026-12-05T11:30:27Z,BL1,4755323,2026-12-05T14:30:00Z,Freiburg,Hoffenheim,home,162,2,Goles esperados recibidos,0.95,Últimos 19 partidos
+2026-12-05T11:30:27Z,BL1,4755323,2026-12-05T14:30:00Z,Freiburg,Hoffenheim,home,165,2,Remates,16.84,Últimos 19 partidos
+2026-12-05T11:30:27Z,BL1,4755323,2026-12-05T14:30:00Z,Freiburg,Hoffenheim,home,168,2,Remates al arco,5.63,Últimos 19 partidos
+2026-12-05T11:30:27Z,BL1,4755323,2026-12-05T14:30:00Z,Freiburg,Hoffenheim,home,171,2,Saques de Esquina,5.42,Últimos 19 partidos
+2026-12-05T11:30:27Z,BL1,4755323,2026-12-05T14:30:00Z,Freiburg,Hoffenheim,home,174,2,Tarjetas,1.89,Últimos 19 partidos
+2026-12-05T11:30:27Z,BL1,4755323,2026-12-05T14:30:00Z,Freiburg,Hoffenheim,home,175,2,Penales convertidos/penales ejecutados,2/4,Últimos 19 partidos
+2026-12-05T11:30:27Z,BL1,4755323,2026-12-05T14:30:00Z,Freiburg,Hoffenheim,away,141,1,Partidos ganados,7 (41%),Últimos 17 partidos
+2026-12-05T11:30:27Z,BL1,4755323,2026-12-05T14:30:00Z,Freiburg,Hoffenheim,away,142,1,Ambos equipos marcaron,10 (59%),Últimos 17 partidos
+2026-12-05T11:30:27Z,BL1,4755323,2026-12-05T14:30:00Z,Freiburg,Hoffenheim,away,143,1,Más de 2.5 goles,12 (71%),Últimos 17 partidos
+2026-12-05T11:30:27Z,BL1,4755323,2026-12-05T14:30:00Z,Freiburg,Hoffenheim,away,144,1,Marcó primero,10 (59%),Últimos 17 partidos
+2026-12-05T11:30:27Z,BL1,4755323,2026-12-05T14:30:00Z,Freiburg,Hoffenheim,away,146,1,Recibió gol primero,7 (41%),Últimos 17 partidos
+2026-12-05T11:30:27Z,BL1,4755323,2026-12-05T14:30:00Z,Freiburg,Hoffenheim,away,148,1,Empató o Ganó,9 (53%),Últimos 17 partidos
+2026-12-05T11:30:27Z,BL1,4755323,2026-12-05T14:30:00Z,Freiburg,Hoffenheim,away,149,1,Vencedor al entretiempo,8 (47%),Últimos 17 partidos
+2026-12-05T11:30:27Z,BL1,4755323,2026-12-05T14:30:00Z,Freiburg,Hoffenheim,away,150,1,Valla invicta,3 (18%),Últimos 17 partidos
+2026-12-05T11:30:27Z,BL1,4755323,2026-12-05T14:30:00Z,Freiburg,Hoffenheim,away,153,2,Goles convertidos,1.65,Últimos 17 partidos
+2026-12-05T11:30:27Z,BL1,4755323,2026-12-05T14:30:00Z,Freiburg,Hoffenheim,away,156,2,Goles recibidos,1.59,Últimos 17 partidos
+2026-12-05T11:30:27Z,BL1,4755323,2026-12-05T14:30:00Z,Freiburg,Hoffenheim,away,159,2,Goles esperados,1.78,Últimos 17 partidos
+2026-12-05T11:30:27Z,BL1,4755323,2026-12-05T14:30:00Z,Freiburg,Hoffenheim,away,162,2,Goles esperados recibidos,1.27,Últimos 17 partidos
+2026-12-05T11:30:27Z,BL1,4755323,2026-12-05T14:30:00Z,Freiburg,Hoffenheim,away,165,2,Remates,17.71,Últimos 17 partidos
+2026-12-05T11:30:27Z,BL1,4755323,2026-12-05T14:30:00Z,Freiburg,Hoffenheim,away,168,2,Remates al arco,5.47,Últimos 17 partidos
+2026-12-05T11:30:27Z,BL1,4755323,2026-12-05T14:30:00Z,Freiburg,Hoffenheim,away,171,2,Saques de Esquina,7.24,Últimos 17 partidos
+2026-12-05T11:30:27Z,BL1,4755323,2026-12-05T14:30:00Z,Freiburg,Hoffenheim,away,174,2,Tarjetas,2.12,Últimos 17 partidos
+2026-12-05T11:30:27Z,BL1,4755323,2026-12-05T14:30:00Z,Freiburg,Hoffenheim,away,175,2,Penales convertidos/penales ejecutados,1/3,Últimos 17 partidos
+2026-12-05T11:30:27Z,BL1,4755324,2026-12-05T14:30:00Z,Bayer Leverkusen,Borussia Mönchengladbach,home,141,1,Partidos ganados,12 (67%),Últimos 18 partidos
+2026-12-05T11:30:27Z,BL1,4755324,2026-12-05T14:30:00Z,Bayer Leverkusen,Borussia Mönchengladbach,home,142,1,Ambos equipos marcaron,8 (44%),Últimos 18 partidos
+2026-12-05T11:30:27Z,BL1,4755324,2026-12-05T14:30:00Z,Bayer Leverkusen,Borussia Mönchengladbach,home,143,1,Más de 2.5 goles,13 (72%),Últimos 18 partidos
+2026-12-05T11:30:27Z,BL1,4755324,2026-12-05T14:30:00Z,Bayer Leverkusen,Borussia Mönchengladbach,home,144,1,Marcó primero,12 (67%),Últimos 18 partidos
+2026-12-05T11:30:27Z,BL1,4755324,2026-12-05T14:30:00Z,Bayer Leverkusen,Borussia Mönchengladbach,home,146,1,Recibió gol primero,6 (33%),Últimos 18 partidos
+2026-12-05T11:30:27Z,BL1,4755324,2026-12-05T14:30:00Z,Bayer Leverkusen,Borussia Mönchengladbach,home,148,1,Empató o Ganó,14 (78%),Últimos 18 partidos
+2026-12-05T11:30:27Z,BL1,4755324,2026-12-05T14:30:00Z,Bayer Leverkusen,Borussia Mönchengladbach,home,149,1,Vencedor al entretiempo,10 (56%),Últimos 18 partidos
+2026-12-05T11:30:27Z,BL1,4755324,2026-12-05T14:30:00Z,Bayer Leverkusen,Borussia Mönchengladbach,home,150,1,Valla invicta,8 (44%),Últimos 18 partidos
+2026-12-05T11:30:27Z,BL1,4755324,2026-12-05T14:30:00Z,Bayer Leverkusen,Borussia Mönchengladbach,home,153,2,Goles convertidos,2.56,Últimos 18 partidos
+2026-12-05T11:30:27Z,BL1,4755324,2026-12-05T14:30:00Z,Bayer Leverkusen,Borussia Mönchengladbach,home,156,2,Goles recibidos,1.28,Últimos 18 partidos
+2026-12-05T11:30:27Z,BL1,4755324,2026-12-05T14:30:00Z,Bayer Leverkusen,Borussia Mönchengladbach,home,159,2,Goles esperados,2.27,Últimos 18 partidos
+2026-12-05T11:30:27Z,BL1,4755324,2026-12-05T14:30:00Z,Bayer Leverkusen,Borussia Mönchengladbach,home,162,2,Goles esperados recibidos,1.17,Últimos 18 partidos
+2026-12-05T11:30:27Z,BL1,4755324,2026-12-05T14:30:00Z,Bayer Leverkusen,Borussia Mönchengladbach,home,165,2,Remates,19.33,Últimos 18 partidos
+2026-12-05T11:30:27Z,BL1,4755324,2026-12-05T14:30:00Z,Bayer Leverkusen,Borussia Mönchengladbach,home,168,2,Remates al arco,6.89,Últimos 18 partidos
+2026-12-05T11:30:27Z,BL1,4755324,2026-12-05T14:30:00Z,Bayer Leverkusen,Borussia Mönchengladbach,home,171,2,Saques de Esquina,7.22,Últimos 18 partidos
+2026-12-05T11:30:27Z,BL1,4755324,2026-12-05T14:30:00Z,Bayer Leverkusen,Borussia Mönchengladbach,home,174,2,Tarjetas,1.94,Últimos 18 partidos
+2026-12-05T11:30:27Z,BL1,4755324,2026-12-05T14:30:00Z,Bayer Leverkusen,Borussia Mönchengladbach,home,175,2,Penales convertidos/penales ejecutados,3/3,Últimos 18 partidos
+2026-12-05T11:30:27Z,BL1,4755324,2026-12-05T14:30:00Z,Bayer Leverkusen,Borussia Mönchengladbach,away,141,1,Partidos ganados,3 (21%),Últimos 14 partidos
+2026-12-05T11:30:27Z,BL1,4755324,2026-12-05T14:30:00Z,Bayer Leverkusen,Borussia Mönchengladbach,away,142,1,Ambos equipos marcaron,8 (57%),Últimos 14 partidos
+2026-12-05T11:30:27Z,BL1,4755324,2026-12-05T14:30:00Z,Bayer Leverkusen,Borussia Mönchengladbach,away,143,1,Más de 2.5 goles,11 (79%),Últimos 14 partidos
+2026-12-05T11:30:27Z,BL1,4755324,2026-12-05T14:30:00Z,Bayer Leverkusen,Borussia Mönchengladbach,away,144,1,Marcó primero,5 (36%),Últimos 14 partidos
+2026-12-05T11:30:27Z,BL1,4755324,2026-12-05T14:30:00Z,Bayer Leverkusen,Borussia Mönchengladbach,away,146,1,Recibió gol primero,8 (57%),Últimos 14 partidos
+2026-12-05T11:30:27Z,BL1,4755324,2026-12-05T14:30:00Z,Bayer Leverkusen,Borussia Mönchengladbach,away,148,1,Empató o Ganó,5 (36%),Últimos 14 partidos
+2026-12-05T11:30:27Z,BL1,4755324,2026-12-05T14:30:00Z,Bayer Leverkusen,Borussia Mönchengladbach,away,149,1,Vencedor al entretiempo,3 (21%),Últimos 14 partidos
+2026-12-05T11:30:27Z,BL1,4755324,2026-12-05T14:30:00Z,Bayer Leverkusen,Borussia Mönchengladbach,away,150,1,Valla invicta,3 (21%),Últimos 14 partidos
+2026-12-05T11:30:27Z,BL1,4755324,2026-12-05T14:30:00Z,Bayer Leverkusen,Borussia Mönchengladbach,away,153,2,Goles convertidos,1.64,Últimos 14 partidos
+2026-12-05T11:30:27Z,BL1,4755324,2026-12-05T14:30:00Z,Bayer Leverkusen,Borussia Mönchengladbach,away,156,2,Goles recibidos,2.21,Últimos 14 partidos
+2026-12-05T11:30:27Z,BL1,4755324,2026-12-05T14:30:00Z,Bayer Leverkusen,Borussia Mönchengladbach,away,159,2,Goles esperados,1.63,Últimos 14 partidos
+2026-12-05T11:30:27Z,BL1,4755324,2026-12-05T14:30:00Z,Bayer Leverkusen,Borussia Mönchengladbach,away,162,2,Goles esperados recibidos,1.68,Últimos 14 partidos
+2026-12-05T11:30:27Z,BL1,4755324,2026-12-05T14:30:00Z,Bayer Leverkusen,Borussia Mönchengladbach,away,165,2,Remates,15.21,Últimos 14 partidos
+2026-12-05T11:30:27Z,BL1,4755324,2026-12-05T14:30:00Z,Bayer Leverkusen,Borussia Mönchengladbach,away,168,2,Remates al arco,4.86,Últimos 14 partidos
+2026-12-05T11:30:27Z,BL1,4755324,2026-12-05T14:30:00Z,Bayer Leverkusen,Borussia Mönchengladbach,away,171,2,Saques de Esquina,5.21,Últimos 14 partidos
+2026-12-05T11:30:27Z,BL1,4755324,2026-12-05T14:30:00Z,Bayer Leverkusen,Borussia Mönchengladbach,away,174,2,Tarjetas,2.5,Últimos 14 partidos
+2026-12-05T11:30:27Z,BL1,4755324,2026-12-05T14:30:00Z,Bayer Leverkusen,Borussia Mönchengladbach,away,175,2,Penales convertidos/penales ejecutados,2/2,Últimos 14 partidos
+2026-12-05T11:30:27Z,BL1,4755325,2026-12-05T14:30:00Z,RB Leipzig,Mainz 05,home,141,1,Partidos ganados,11 (58%),Últimos 19 partidos
+2026-12-05T11:30:27Z,BL1,4755325,2026-12-05T14:30:00Z,RB Leipzig,Mainz 05,home,142,1,Ambos equipos marcaron,11 (58%),Últimos 19 partidos
+2026-12-05T11:30:27Z,BL1,4755325,2026-12-05T14:30:00Z,RB Leipzig,Mainz 05,home,143,1,Más de 2.5 goles,16 (84%),Últimos 19 partidos
+2026-12-05T11:30:27Z,BL1,4755325,2026-12-05T14:30:00Z,RB Leipzig,Mainz 05,home,144,1,Marcó primero,9 (47%),Últimos 19 partidos
+2026-12-05T11:30:27Z,BL1,4755325,2026-12-05T14:30:00Z,RB Leipzig,Mainz 05,home,146,1,Recibió gol primero,10 (53%),Últimos 19 partidos
+2026-12-05T11:30:27Z,BL1,4755325,2026-12-05T14:30:00Z,RB Leipzig,Mainz 05,home,148,1,Empató o Ganó,13 (68%),Últimos 19 partidos
+2026-12-05T11:30:27Z,BL1,4755325,2026-12-05T14:30:00Z,RB Leipzig,Mainz 05,home,149,1,Vencedor al entretiempo,8 (42%),Últimos 19 partidos
+2026-12-05T11:30:27Z,BL1,4755325,2026-12-05T14:30:00Z,RB Leipzig,Mainz 05,home,150,1,Valla invicta,7 (37%),Últimos 19 partidos
+2026-12-05T11:30:27Z,BL1,4755325,2026-12-05T14:30:00Z,RB Leipzig,Mainz 05,home,153,2,Goles convertidos,2.79,Últimos 19 partidos
+2026-12-05T11:30:27Z,BL1,4755325,2026-12-05T14:30:00Z,RB Leipzig,Mainz 05,home,156,2,Goles recibidos,1.68,Últimos 19 partidos
+2026-12-05T11:30:27Z,BL1,4755325,2026-12-05T14:30:00Z,RB Leipzig,Mainz 05,home,159,2,Goles esperados,2.2,Últimos 19 partidos
+2026-12-05T11:30:27Z,BL1,4755325,2026-12-05T14:30:00Z,RB Leipzig,Mainz 05,home,162,2,Goles esperados recibidos,1.49,Últimos 19 partidos
+2026-12-05T11:30:27Z,BL1,4755325,2026-12-05T14:30:00Z,RB Leipzig,Mainz 05,home,165,2,Remates,17.11,Últimos 19 partidos
+2026-12-05T11:30:27Z,BL1,4755325,2026-12-05T14:30:00Z,RB Leipzig,Mainz 05,home,168,2,Remates al arco,6.47,Últimos 19 partidos
+2026-12-05T11:30:27Z,BL1,4755325,2026-12-05T14:30:00Z,RB Leipzig,Mainz 05,home,171,2,Saques de Esquina,5.74,Últimos 19 partidos
+2026-12-05T11:30:27Z,BL1,4755325,2026-12-05T14:30:00Z,RB Leipzig,Mainz 05,home,174,2,Tarjetas,1.63,Últimos 19 partidos
+2026-12-05T11:30:27Z,BL1,4755325,2026-12-05T14:30:00Z,RB Leipzig,Mainz 05,home,175,2,Penales convertidos/penales ejecutados,3/3,Últimos 19 partidos
+2026-12-05T11:30:27Z,BL1,4755325,2026-12-05T14:30:00Z,RB Leipzig,Mainz 05,away,141,1,Partidos ganados,5 (38%),Últimos 13 partidos
+2026-12-05T11:30:27Z,BL1,4755325,2026-12-05T14:30:00Z,RB Leipzig,Mainz 05,away,142,1,Ambos equipos marcaron,8 (62%),Últimos 13 partidos
+2026-12-05T11:30:27Z,BL1,4755325,2026-12-05T14:30:00Z,RB Leipzig,Mainz 05,away,143,1,Más de 2.5 goles,10 (77%),Últimos 13 partidos
+2026-12-05T11:30:27Z,BL1,4755325,2026-12-05T14:30:00Z,RB Leipzig,Mainz 05,away,144,1,Marcó primero,3 (23%),Últimos 13 partidos
+2026-12-05T11:30:27Z,BL1,4755325,2026-12-05T14:30:00Z,RB Leipzig,Mainz 05,away,146,1,Recibió gol primero,9 (69%),Últimos 13 partidos
+2026-12-05T11:30:27Z,BL1,4755325,2026-12-05T14:30:00Z,RB Leipzig,Mainz 05,away,148,1,Empató o Ganó,6 (46%),Últimos 13 partidos
+2026-12-05T11:30:27Z,BL1,4755325,2026-12-05T14:30:00Z,RB Leipzig,Mainz 05,away,149,1,Vencedor al entretiempo,4 (31%),Últimos 13 partidos
+2026-12-05T11:30:27Z,BL1,4755325,2026-12-05T14:30:00Z,RB Leipzig,Mainz 05,away,150,1,Valla invicta,4 (31%),Últimos 13 partidos
+2026-12-05T11:30:27Z,BL1,4755325,2026-12-05T14:30:00Z,RB Leipzig,Mainz 05,away,153,2,Goles convertidos,2.31,Últimos 13 partidos
+2026-12-05T11:30:27Z,BL1,4755325,2026-12-05T14:30:00Z,RB Leipzig,Mainz 05,away,156,2,Goles recibidos,1.92,Últimos 13 partidos
+2026-12-05T11:30:27Z,BL1,4755325,2026-12-05T14:30:00Z,RB Leipzig,Mainz 05,away,159,2,Goles esperados,1.81,Últimos 13 partidos
+2026-12-05T11:30:27Z,BL1,4755325,2026-12-05T14:30:00Z,RB Leipzig,Mainz 05,away,162,2,Goles esperados recibidos,1.51,Últimos 13 partidos
+2026-12-05T11:30:27Z,BL1,4755325,2026-12-05T14:30:00Z,RB Leipzig,Mainz 05,away,165,2,Remates,16.15,Últimos 13 partidos
+2026-12-05T11:30:27Z,BL1,4755325,2026-12-05T14:30:00Z,RB Leipzig,Mainz 05,away,168,2,Remates al arco,5.62,Últimos 13 partidos
+2026-12-05T11:30:27Z,BL1,4755325,2026-12-05T14:30:00Z,RB Leipzig,Mainz 05,away,171,2,Saques de Esquina,5.69,Últimos 13 partidos
+2026-12-05T11:30:27Z,BL1,4755325,2026-12-05T14:30:00Z,RB Leipzig,Mainz 05,away,174,2,Tarjetas,2.15,Últimos 13 partidos
+2026-12-05T11:30:27Z,BL1,4755325,2026-12-05T14:30:00Z,RB Leipzig,Mainz 05,away,175,2,Penales convertidos/penales ejecutados,0/1,Últimos 13 partidos
