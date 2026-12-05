@@ -41459,3 +41459,13 @@ game_id,side,minute,added_time,half,type,subtype,player
 4735189,away,87.0,0,2,Yellow Card,,Lamfia Dioubaté
 4735189,home,90.0,0,2,Woodwork,,Olivier Giroud
 4735189,home,90.0,0,2,Woodwork,,Maurits Kjærgaard
+4741965,home,2.0,0,1,Woodwork,,Bryan Mbeumo
+4741965,home,8.0,0,1,Goal,Field Goal,Matheus Cunha
+4741965,home,10.0,0,1,Goal,Field Goal,Matheus Cunha
+4741965,home,30.0,0,1,Goal,Field Goal,Bruno Fernandes
+4741965,home,43.0,0,1,Goal Disallowed,Var,Goal Disallowed
+4741965,away,53.0,0,2,Goal,Penalty,Jack Rudoni
+4741965,away,67.0,0,2,Yellow Card,,Ethan Pinnock
+4741965,home,78.0,0,2,Yellow Card,,Mauricio Pochettino
+4741965,away,90.0,2,2,Yellow Card,,Gustavo Hamer
+4741965,home,90.0,5,2,Yellow Card,,Patrick Dorgu
