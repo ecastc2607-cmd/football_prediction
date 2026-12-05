@@ -4045,3 +4045,37 @@ fetched_at,competition,game_id,utc_date,home_team,away_team,side,stat_id,group,n
 2026-12-05T12:00:29Z,PL,4741971,2026-12-05T15:00:00Z,Bournemouth,Hull City,away,171,2,Saques de Esquina,5.12,Últimos 16 partidos
 2026-12-05T12:00:29Z,PL,4741971,2026-12-05T15:00:00Z,Bournemouth,Hull City,away,174,2,Tarjetas,2.69,Últimos 16 partidos
 2026-12-05T12:00:29Z,PL,4741971,2026-12-05T15:00:00Z,Bournemouth,Hull City,away,175,2,Penales convertidos/penales ejecutados,2/2,Últimos 16 partidos
+2026-12-05T12:15:26Z,PD,4750764,2026-12-05T15:15:00Z,Rayo Vallecano,Levante,home,141,1,Partidos ganados,5 (31%),Últimos 16 partidos
+2026-12-05T12:15:26Z,PD,4750764,2026-12-05T15:15:00Z,Rayo Vallecano,Levante,home,142,1,Ambos equipos marcaron,10 (62%),Últimos 16 partidos
+2026-12-05T12:15:26Z,PD,4750764,2026-12-05T15:15:00Z,Rayo Vallecano,Levante,home,143,1,Más de 2.5 goles,9 (56%),Últimos 16 partidos
+2026-12-05T12:15:26Z,PD,4750764,2026-12-05T15:15:00Z,Rayo Vallecano,Levante,home,144,1,Marcó primero,8 (50%),Últimos 16 partidos
+2026-12-05T12:15:26Z,PD,4750764,2026-12-05T15:15:00Z,Rayo Vallecano,Levante,home,146,1,Recibió gol primero,7 (44%),Últimos 16 partidos
+2026-12-05T12:15:26Z,PD,4750764,2026-12-05T15:15:00Z,Rayo Vallecano,Levante,home,148,1,Empató o Ganó,10 (62%),Últimos 16 partidos
+2026-12-05T12:15:26Z,PD,4750764,2026-12-05T15:15:00Z,Rayo Vallecano,Levante,home,149,1,Vencedor al entretiempo,5/15 (33%),Últimos 16 partidos
+2026-12-05T12:15:26Z,PD,4750764,2026-12-05T15:15:00Z,Rayo Vallecano,Levante,home,150,1,Valla invicta,3 (19%),Últimos 16 partidos
+2026-12-05T12:15:26Z,PD,4750764,2026-12-05T15:15:00Z,Rayo Vallecano,Levante,home,153,2,Goles convertidos,1.44,Últimos 16 partidos
+2026-12-05T12:15:26Z,PD,4750764,2026-12-05T15:15:00Z,Rayo Vallecano,Levante,home,156,2,Goles recibidos,1.75,Últimos 16 partidos
+2026-12-05T12:15:26Z,PD,4750764,2026-12-05T15:15:00Z,Rayo Vallecano,Levante,home,159,2,Goles esperados,1.32,Últimos 16 partidos
+2026-12-05T12:15:26Z,PD,4750764,2026-12-05T15:15:00Z,Rayo Vallecano,Levante,home,162,2,Goles esperados recibidos,1.27,Últimos 16 partidos
+2026-12-05T12:15:26Z,PD,4750764,2026-12-05T15:15:00Z,Rayo Vallecano,Levante,home,165,2,Remates,14.12,Últimos 16 partidos
+2026-12-05T12:15:26Z,PD,4750764,2026-12-05T15:15:00Z,Rayo Vallecano,Levante,home,168,2,Remates al arco,4.5,Últimos 16 partidos
+2026-12-05T12:15:26Z,PD,4750764,2026-12-05T15:15:00Z,Rayo Vallecano,Levante,home,171,2,Saques de Esquina,5.12,Últimos 16 partidos
+2026-12-05T12:15:26Z,PD,4750764,2026-12-05T15:15:00Z,Rayo Vallecano,Levante,home,174,2,Tarjetas,2.31,Últimos 16 partidos
+2026-12-05T12:15:26Z,PD,4750764,2026-12-05T15:15:00Z,Rayo Vallecano,Levante,home,175,2,Penales convertidos/penales ejecutados,1/2,Últimos 16 partidos
+2026-12-05T12:15:26Z,PD,4750764,2026-12-05T15:15:00Z,Rayo Vallecano,Levante,away,141,1,Partidos ganados,2 (12%),Últimos 16 partidos
+2026-12-05T12:15:26Z,PD,4750764,2026-12-05T15:15:00Z,Rayo Vallecano,Levante,away,142,1,Ambos equipos marcaron,10 (62%),Últimos 16 partidos
+2026-12-05T12:15:26Z,PD,4750764,2026-12-05T15:15:00Z,Rayo Vallecano,Levante,away,143,1,Más de 2.5 goles,8 (50%),Últimos 16 partidos
+2026-12-05T12:15:26Z,PD,4750764,2026-12-05T15:15:00Z,Rayo Vallecano,Levante,away,144,1,Marcó primero,3 (19%),Últimos 16 partidos
+2026-12-05T12:15:26Z,PD,4750764,2026-12-05T15:15:00Z,Rayo Vallecano,Levante,away,146,1,Recibió gol primero,10 (62%),Últimos 16 partidos
+2026-12-05T12:15:26Z,PD,4750764,2026-12-05T15:15:00Z,Rayo Vallecano,Levante,away,148,1,Empató o Ganó,9 (56%),Últimos 16 partidos
+2026-12-05T12:15:26Z,PD,4750764,2026-12-05T15:15:00Z,Rayo Vallecano,Levante,away,149,1,Vencedor al entretiempo,2/16 (12%),Últimos 16 partidos
+2026-12-05T12:15:26Z,PD,4750764,2026-12-05T15:15:00Z,Rayo Vallecano,Levante,away,150,1,Valla invicta,3 (19%),Últimos 16 partidos
+2026-12-05T12:15:26Z,PD,4750764,2026-12-05T15:15:00Z,Rayo Vallecano,Levante,away,153,2,Goles convertidos,1.19,Últimos 16 partidos
+2026-12-05T12:15:26Z,PD,4750764,2026-12-05T15:15:00Z,Rayo Vallecano,Levante,away,156,2,Goles recibidos,1.75,Últimos 16 partidos
+2026-12-05T12:15:26Z,PD,4750764,2026-12-05T15:15:00Z,Rayo Vallecano,Levante,away,159,2,Goles esperados,1.21,Últimos 16 partidos
+2026-12-05T12:15:26Z,PD,4750764,2026-12-05T15:15:00Z,Rayo Vallecano,Levante,away,162,2,Goles esperados recibidos,1.66,Últimos 16 partidos
+2026-12-05T12:15:26Z,PD,4750764,2026-12-05T15:15:00Z,Rayo Vallecano,Levante,away,165,2,Remates,12.62,Últimos 16 partidos
+2026-12-05T12:15:26Z,PD,4750764,2026-12-05T15:15:00Z,Rayo Vallecano,Levante,away,168,2,Remates al arco,3.56,Últimos 16 partidos
+2026-12-05T12:15:26Z,PD,4750764,2026-12-05T15:15:00Z,Rayo Vallecano,Levante,away,171,2,Saques de Esquina,4.06,Últimos 16 partidos
+2026-12-05T12:15:26Z,PD,4750764,2026-12-05T15:15:00Z,Rayo Vallecano,Levante,away,174,2,Tarjetas,1.56,Últimos 16 partidos
+2026-12-05T12:15:26Z,PD,4750764,2026-12-05T15:15:00Z,Rayo Vallecano,Levante,away,175,2,Penales convertidos/penales ejecutados,0/0,Últimos 16 partidos
