@@ -41355,3 +41355,17 @@ game_id,side,minute,added_time,half,type,subtype,player
 4750771,home,90.0,6,2,Yellow Card,,Miguel Rodríguez
 4750771,home,90.0,8,2,Goal Disallowed,Var,Roberto Fernández
 4750771,home,90.0,9,2,Yellow Card,,Mariano Díaz
+4741968,away,13.0,0,1,Yellow Card,,Ronald Araujo
+4741968,home,17.0,0,1,Goal,Field Goal,Moises Caicedo
+4741968,home,27.0,0,1,Yellow Card,,Levi Colwill
+4741968,home,32.0,0,1,Woodwork,,Cole Palmer
+4741968,home,32.0,0,1,Yellow Card,,Cole Palmer
+4741968,away,33.0,0,1,Yellow Card,,Alexis Mac Allister
+4741968,away,52.0,0,2,Yellow Card,,Bradley Barcola
+4741968,away,60.0,0,2,Red Card,Second Yellow Card,Bradley Barcola
+4741968,home,81.0,0,2,Woodwork,,Cole Palmer
+4741968,home,82.0,0,2,Goal,Field Goal,Emmanuel Emegha
+4741968,home,85.0,0,2,Yellow Card,,Emiliano Martinez
+4741968,home,85.0,0,2,Yellow Card,,Emmanuel Emegha
+4741968,away,86.0,0,2,Yellow Card,,Víctor Muñoz
+4741968,home,87.0,0,2,Goal,Field Goal,Estêvão

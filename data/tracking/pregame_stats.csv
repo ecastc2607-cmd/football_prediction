@@ -4147,3 +4147,105 @@ fetched_at,competition,game_id,utc_date,home_team,away_team,side,stat_id,group,n
 2026-12-05T14:00:38Z,SA,4732608,2026-12-05T17:00:00Z,Frosinone,Inter Milan,away,171,2,Saques de Esquina,5.83,Últimos 18 partidos
 2026-12-05T14:00:38Z,SA,4732608,2026-12-05T17:00:00Z,Frosinone,Inter Milan,away,174,2,Tarjetas,1.61,Últimos 18 partidos
 2026-12-05T14:00:38Z,SA,4732608,2026-12-05T17:00:00Z,Frosinone,Inter Milan,away,175,2,Penales convertidos/penales ejecutados,5/5,Últimos 18 partidos
+2026-12-05T14:30:29Z,PL,4741963,2026-12-05T17:30:00Z,Nottingham Forest,Brighton,home,141,1,Partidos ganados,3 (21%),Últimos 14 partidos
+2026-12-05T14:30:29Z,PL,4741963,2026-12-05T17:30:00Z,Nottingham Forest,Brighton,home,142,1,Ambos equipos marcaron,7 (50%),Últimos 14 partidos
+2026-12-05T14:30:29Z,PL,4741963,2026-12-05T17:30:00Z,Nottingham Forest,Brighton,home,143,1,Más de 2.5 goles,5 (36%),Últimos 14 partidos
+2026-12-05T14:30:29Z,PL,4741963,2026-12-05T17:30:00Z,Nottingham Forest,Brighton,home,144,1,Marcó primero,7 (50%),Últimos 14 partidos
+2026-12-05T14:30:29Z,PL,4741963,2026-12-05T17:30:00Z,Nottingham Forest,Brighton,home,146,1,Recibió gol primero,6 (43%),Últimos 14 partidos
+2026-12-05T14:30:29Z,PL,4741963,2026-12-05T17:30:00Z,Nottingham Forest,Brighton,home,148,1,Empató o Ganó,7 (50%),Últimos 14 partidos
+2026-12-05T14:30:29Z,PL,4741963,2026-12-05T17:30:00Z,Nottingham Forest,Brighton,home,149,1,Vencedor al entretiempo,3 (21%),Últimos 14 partidos
+2026-12-05T14:30:29Z,PL,4741963,2026-12-05T17:30:00Z,Nottingham Forest,Brighton,home,150,1,Valla invicta,1 (7%),Últimos 14 partidos
+2026-12-05T14:30:29Z,PL,4741963,2026-12-05T17:30:00Z,Nottingham Forest,Brighton,home,153,2,Goles convertidos,0.93,Últimos 14 partidos
+2026-12-05T14:30:29Z,PL,4741963,2026-12-05T17:30:00Z,Nottingham Forest,Brighton,home,156,2,Goles recibidos,1.43,Últimos 14 partidos
+2026-12-05T14:30:29Z,PL,4741963,2026-12-05T17:30:00Z,Nottingham Forest,Brighton,home,159,2,Goles esperados,1.4,Últimos 14 partidos
+2026-12-05T14:30:29Z,PL,4741963,2026-12-05T17:30:00Z,Nottingham Forest,Brighton,home,162,2,Goles esperados recibidos,1.38,Últimos 14 partidos
+2026-12-05T14:30:29Z,PL,4741963,2026-12-05T17:30:00Z,Nottingham Forest,Brighton,home,165,2,Remates,15.14,Últimos 14 partidos
+2026-12-05T14:30:29Z,PL,4741963,2026-12-05T17:30:00Z,Nottingham Forest,Brighton,home,168,2,Remates al arco,3.64,Últimos 14 partidos
+2026-12-05T14:30:29Z,PL,4741963,2026-12-05T17:30:00Z,Nottingham Forest,Brighton,home,171,2,Saques de Esquina,3.86,Últimos 14 partidos
+2026-12-05T14:30:29Z,PL,4741963,2026-12-05T17:30:00Z,Nottingham Forest,Brighton,home,174,2,Tarjetas,2.43,Últimos 14 partidos
+2026-12-05T14:30:29Z,PL,4741963,2026-12-05T17:30:00Z,Nottingham Forest,Brighton,home,175,2,Penales convertidos/penales ejecutados,2/2,Últimos 14 partidos
+2026-12-05T14:30:29Z,PL,4741963,2026-12-05T17:30:00Z,Nottingham Forest,Brighton,away,141,1,Partidos ganados,10 (53%),Últimos 19 partidos
+2026-12-05T14:30:29Z,PL,4741963,2026-12-05T17:30:00Z,Nottingham Forest,Brighton,away,142,1,Ambos equipos marcaron,4 (21%),Últimos 19 partidos
+2026-12-05T14:30:29Z,PL,4741963,2026-12-05T17:30:00Z,Nottingham Forest,Brighton,away,143,1,Más de 2.5 goles,8 (42%),Últimos 19 partidos
+2026-12-05T14:30:29Z,PL,4741963,2026-12-05T17:30:00Z,Nottingham Forest,Brighton,away,144,1,Marcó primero,10 (53%),Últimos 19 partidos
+2026-12-05T14:30:29Z,PL,4741963,2026-12-05T17:30:00Z,Nottingham Forest,Brighton,away,146,1,Recibió gol primero,6 (32%),Últimos 19 partidos
+2026-12-05T14:30:29Z,PL,4741963,2026-12-05T17:30:00Z,Nottingham Forest,Brighton,away,148,1,Empató o Ganó,15 (79%),Últimos 19 partidos
+2026-12-05T14:30:29Z,PL,4741963,2026-12-05T17:30:00Z,Nottingham Forest,Brighton,away,149,1,Vencedor al entretiempo,7 (37%),Últimos 19 partidos
+2026-12-05T14:30:29Z,PL,4741963,2026-12-05T17:30:00Z,Nottingham Forest,Brighton,away,150,1,Valla invicta,12 (63%),Últimos 19 partidos
+2026-12-05T14:30:29Z,PL,4741963,2026-12-05T17:30:00Z,Nottingham Forest,Brighton,away,153,2,Goles convertidos,1.95,Últimos 19 partidos
+2026-12-05T14:30:29Z,PL,4741963,2026-12-05T17:30:00Z,Nottingham Forest,Brighton,away,156,2,Goles recibidos,0.74,Últimos 19 partidos
+2026-12-05T14:30:29Z,PL,4741963,2026-12-05T17:30:00Z,Nottingham Forest,Brighton,away,159,2,Goles esperados,1.93,Últimos 19 partidos
+2026-12-05T14:30:29Z,PL,4741963,2026-12-05T17:30:00Z,Nottingham Forest,Brighton,away,162,2,Goles esperados recibidos,1.07,Últimos 19 partidos
+2026-12-05T14:30:29Z,PL,4741963,2026-12-05T17:30:00Z,Nottingham Forest,Brighton,away,165,2,Remates,18.58,Últimos 19 partidos
+2026-12-05T14:30:29Z,PL,4741963,2026-12-05T17:30:00Z,Nottingham Forest,Brighton,away,168,2,Remates al arco,5.63,Últimos 19 partidos
+2026-12-05T14:30:29Z,PL,4741963,2026-12-05T17:30:00Z,Nottingham Forest,Brighton,away,171,2,Saques de Esquina,5.68,Últimos 19 partidos
+2026-12-05T14:30:29Z,PL,4741963,2026-12-05T17:30:00Z,Nottingham Forest,Brighton,away,174,2,Tarjetas,2.47,Últimos 19 partidos
+2026-12-05T14:30:29Z,PL,4741963,2026-12-05T17:30:00Z,Nottingham Forest,Brighton,away,175,2,Penales convertidos/penales ejecutados,2/2,Últimos 19 partidos
+2026-12-05T14:30:29Z,PD,4750762,2026-12-05T17:30:00Z,Villarreal,Real Sociedad,home,141,1,Partidos ganados,10 (48%),Últimos 21 partidos
+2026-12-05T14:30:29Z,PD,4750762,2026-12-05T17:30:00Z,Villarreal,Real Sociedad,home,142,1,Ambos equipos marcaron,12 (57%),Últimos 21 partidos
+2026-12-05T14:30:29Z,PD,4750762,2026-12-05T17:30:00Z,Villarreal,Real Sociedad,home,143,1,Más de 2.5 goles,15 (71%),Últimos 21 partidos
+2026-12-05T14:30:29Z,PD,4750762,2026-12-05T17:30:00Z,Villarreal,Real Sociedad,home,144,1,Marcó primero,11 (52%),Últimos 21 partidos
+2026-12-05T14:30:29Z,PD,4750762,2026-12-05T17:30:00Z,Villarreal,Real Sociedad,home,146,1,Recibió gol primero,9 (43%),Últimos 21 partidos
+2026-12-05T14:30:29Z,PD,4750762,2026-12-05T17:30:00Z,Villarreal,Real Sociedad,home,148,1,Empató o Ganó,13 (62%),Últimos 21 partidos
+2026-12-05T14:30:29Z,PD,4750762,2026-12-05T17:30:00Z,Villarreal,Real Sociedad,home,149,1,Vencedor al entretiempo,5/20 (25%),Últimos 21 partidos
+2026-12-05T14:30:29Z,PD,4750762,2026-12-05T17:30:00Z,Villarreal,Real Sociedad,home,150,1,Valla invicta,5 (24%),Últimos 21 partidos
+2026-12-05T14:30:29Z,PD,4750762,2026-12-05T17:30:00Z,Villarreal,Real Sociedad,home,153,2,Goles convertidos,1.81,Últimos 21 partidos
+2026-12-05T14:30:29Z,PD,4750762,2026-12-05T17:30:00Z,Villarreal,Real Sociedad,home,156,2,Goles recibidos,1.48,Últimos 21 partidos
+2026-12-05T14:30:29Z,PD,4750762,2026-12-05T17:30:00Z,Villarreal,Real Sociedad,home,159,2,Goles esperados,1.57,Últimos 21 partidos
+2026-12-05T14:30:29Z,PD,4750762,2026-12-05T17:30:00Z,Villarreal,Real Sociedad,home,162,2,Goles esperados recibidos,1.29,Últimos 21 partidos
+2026-12-05T14:30:29Z,PD,4750762,2026-12-05T17:30:00Z,Villarreal,Real Sociedad,home,165,2,Remates,14.55,Últimos 21 partidos
+2026-12-05T14:30:29Z,PD,4750762,2026-12-05T17:30:00Z,Villarreal,Real Sociedad,home,168,2,Remates al arco,5.4,Últimos 21 partidos
+2026-12-05T14:30:29Z,PD,4750762,2026-12-05T17:30:00Z,Villarreal,Real Sociedad,home,171,2,Saques de Esquina,5.6,Últimos 21 partidos
+2026-12-05T14:30:29Z,PD,4750762,2026-12-05T17:30:00Z,Villarreal,Real Sociedad,home,174,2,Tarjetas,2.8,Últimos 21 partidos
+2026-12-05T14:30:29Z,PD,4750762,2026-12-05T17:30:00Z,Villarreal,Real Sociedad,home,175,2,Penales convertidos/penales ejecutados,4/4,Últimos 21 partidos
+2026-12-05T14:30:29Z,PD,4750762,2026-12-05T17:30:00Z,Villarreal,Real Sociedad,away,141,1,Partidos ganados,8 (42%),Últimos 19 partidos
+2026-12-05T14:30:29Z,PD,4750762,2026-12-05T17:30:00Z,Villarreal,Real Sociedad,away,142,1,Ambos equipos marcaron,13 (68%),Últimos 19 partidos
+2026-12-05T14:30:29Z,PD,4750762,2026-12-05T17:30:00Z,Villarreal,Real Sociedad,away,143,1,Más de 2.5 goles,15 (79%),Últimos 19 partidos
+2026-12-05T14:30:29Z,PD,4750762,2026-12-05T17:30:00Z,Villarreal,Real Sociedad,away,144,1,Marcó primero,10 (53%),Últimos 19 partidos
+2026-12-05T14:30:29Z,PD,4750762,2026-12-05T17:30:00Z,Villarreal,Real Sociedad,away,146,1,Recibió gol primero,8 (42%),Últimos 19 partidos
+2026-12-05T14:30:29Z,PD,4750762,2026-12-05T17:30:00Z,Villarreal,Real Sociedad,away,148,1,Empató o Ganó,10 (53%),Últimos 19 partidos
+2026-12-05T14:30:29Z,PD,4750762,2026-12-05T17:30:00Z,Villarreal,Real Sociedad,away,149,1,Vencedor al entretiempo,7/19 (37%),Últimos 19 partidos
+2026-12-05T14:30:29Z,PD,4750762,2026-12-05T17:30:00Z,Villarreal,Real Sociedad,away,150,1,Valla invicta,3 (16%),Últimos 19 partidos
+2026-12-05T14:30:29Z,PD,4750762,2026-12-05T17:30:00Z,Villarreal,Real Sociedad,away,153,2,Goles convertidos,1.79,Últimos 19 partidos
+2026-12-05T14:30:29Z,PD,4750762,2026-12-05T17:30:00Z,Villarreal,Real Sociedad,away,156,2,Goles recibidos,1.89,Últimos 19 partidos
+2026-12-05T14:30:29Z,PD,4750762,2026-12-05T17:30:00Z,Villarreal,Real Sociedad,away,159,2,Goles esperados,1.51,Últimos 19 partidos
+2026-12-05T14:30:29Z,PD,4750762,2026-12-05T17:30:00Z,Villarreal,Real Sociedad,away,162,2,Goles esperados recibidos,1.67,Últimos 19 partidos
+2026-12-05T14:30:29Z,PD,4750762,2026-12-05T17:30:00Z,Villarreal,Real Sociedad,away,165,2,Remates,15.53,Últimos 19 partidos
+2026-12-05T14:30:29Z,PD,4750762,2026-12-05T17:30:00Z,Villarreal,Real Sociedad,away,168,2,Remates al arco,5.37,Últimos 19 partidos
+2026-12-05T14:30:29Z,PD,4750762,2026-12-05T17:30:00Z,Villarreal,Real Sociedad,away,171,2,Saques de Esquina,6.53,Últimos 19 partidos
+2026-12-05T14:30:29Z,PD,4750762,2026-12-05T17:30:00Z,Villarreal,Real Sociedad,away,174,2,Tarjetas,2.42,Últimos 19 partidos
+2026-12-05T14:30:29Z,PD,4750762,2026-12-05T17:30:00Z,Villarreal,Real Sociedad,away,175,2,Penales convertidos/penales ejecutados,1/1,Últimos 19 partidos
+2026-12-05T14:30:29Z,BL1,4755322,2026-12-05T17:30:00Z,Eintracht Frankfurt,Werder Bremen,home,141,1,Partidos ganados,7 (50%),Últimos 14 partidos
+2026-12-05T14:30:29Z,BL1,4755322,2026-12-05T17:30:00Z,Eintracht Frankfurt,Werder Bremen,home,142,1,Ambos equipos marcaron,9 (64%),Últimos 14 partidos
+2026-12-05T14:30:29Z,BL1,4755322,2026-12-05T17:30:00Z,Eintracht Frankfurt,Werder Bremen,home,143,1,Más de 2.5 goles,11 (79%),Últimos 14 partidos
+2026-12-05T14:30:29Z,BL1,4755322,2026-12-05T17:30:00Z,Eintracht Frankfurt,Werder Bremen,home,144,1,Marcó primero,10 (71%),Últimos 14 partidos
+2026-12-05T14:30:29Z,BL1,4755322,2026-12-05T17:30:00Z,Eintracht Frankfurt,Werder Bremen,home,146,1,Recibió gol primero,4 (29%),Últimos 14 partidos
+2026-12-05T14:30:29Z,BL1,4755322,2026-12-05T17:30:00Z,Eintracht Frankfurt,Werder Bremen,home,148,1,Empató o Ganó,11 (79%),Últimos 14 partidos
+2026-12-05T14:30:29Z,BL1,4755322,2026-12-05T17:30:00Z,Eintracht Frankfurt,Werder Bremen,home,149,1,Vencedor al entretiempo,7 (50%),Últimos 14 partidos
+2026-12-05T14:30:29Z,BL1,4755322,2026-12-05T17:30:00Z,Eintracht Frankfurt,Werder Bremen,home,150,1,Valla invicta,3 (21%),Últimos 14 partidos
+2026-12-05T14:30:29Z,BL1,4755322,2026-12-05T17:30:00Z,Eintracht Frankfurt,Werder Bremen,home,153,2,Goles convertidos,2.64,Últimos 14 partidos
+2026-12-05T14:30:29Z,BL1,4755322,2026-12-05T17:30:00Z,Eintracht Frankfurt,Werder Bremen,home,156,2,Goles recibidos,1.79,Últimos 14 partidos
+2026-12-05T14:30:29Z,BL1,4755322,2026-12-05T17:30:00Z,Eintracht Frankfurt,Werder Bremen,home,159,2,Goles esperados,1.9,Últimos 14 partidos
+2026-12-05T14:30:29Z,BL1,4755322,2026-12-05T17:30:00Z,Eintracht Frankfurt,Werder Bremen,home,162,2,Goles esperados recibidos,1.85,Últimos 14 partidos
+2026-12-05T14:30:29Z,BL1,4755322,2026-12-05T17:30:00Z,Eintracht Frankfurt,Werder Bremen,home,165,2,Remates,15.64,Últimos 14 partidos
+2026-12-05T14:30:29Z,BL1,4755322,2026-12-05T17:30:00Z,Eintracht Frankfurt,Werder Bremen,home,168,2,Remates al arco,6.79,Últimos 14 partidos
+2026-12-05T14:30:29Z,BL1,4755322,2026-12-05T17:30:00Z,Eintracht Frankfurt,Werder Bremen,home,171,2,Saques de Esquina,5.5,Últimos 14 partidos
+2026-12-05T14:30:29Z,BL1,4755322,2026-12-05T17:30:00Z,Eintracht Frankfurt,Werder Bremen,home,174,2,Tarjetas,2.21,Últimos 14 partidos
+2026-12-05T14:30:29Z,BL1,4755322,2026-12-05T17:30:00Z,Eintracht Frankfurt,Werder Bremen,home,175,2,Penales convertidos/penales ejecutados,1/2,Últimos 14 partidos
+2026-12-05T14:30:29Z,BL1,4755322,2026-12-05T17:30:00Z,Eintracht Frankfurt,Werder Bremen,away,141,1,Partidos ganados,6 (46%),Últimos 13 partidos
+2026-12-05T14:30:29Z,BL1,4755322,2026-12-05T17:30:00Z,Eintracht Frankfurt,Werder Bremen,away,142,1,Ambos equipos marcaron,9 (69%),Últimos 13 partidos
+2026-12-05T14:30:29Z,BL1,4755322,2026-12-05T17:30:00Z,Eintracht Frankfurt,Werder Bremen,away,143,1,Más de 2.5 goles,10 (77%),Últimos 13 partidos
+2026-12-05T14:30:29Z,BL1,4755322,2026-12-05T17:30:00Z,Eintracht Frankfurt,Werder Bremen,away,144,1,Marcó primero,5 (38%),Últimos 13 partidos
+2026-12-05T14:30:29Z,BL1,4755322,2026-12-05T17:30:00Z,Eintracht Frankfurt,Werder Bremen,away,146,1,Recibió gol primero,8 (62%),Últimos 13 partidos
+2026-12-05T14:30:29Z,BL1,4755322,2026-12-05T17:30:00Z,Eintracht Frankfurt,Werder Bremen,away,148,1,Empató o Ganó,10 (77%),Últimos 13 partidos
+2026-12-05T14:30:29Z,BL1,4755322,2026-12-05T17:30:00Z,Eintracht Frankfurt,Werder Bremen,away,149,1,Vencedor al entretiempo,3 (23%),Últimos 13 partidos
+2026-12-05T14:30:29Z,BL1,4755322,2026-12-05T17:30:00Z,Eintracht Frankfurt,Werder Bremen,away,150,1,Valla invicta,3 (23%),Últimos 13 partidos
+2026-12-05T14:30:29Z,BL1,4755322,2026-12-05T17:30:00Z,Eintracht Frankfurt,Werder Bremen,away,153,2,Goles convertidos,2.23,Últimos 13 partidos
+2026-12-05T14:30:29Z,BL1,4755322,2026-12-05T17:30:00Z,Eintracht Frankfurt,Werder Bremen,away,156,2,Goles recibidos,1.62,Últimos 13 partidos
+2026-12-05T14:30:29Z,BL1,4755322,2026-12-05T17:30:00Z,Eintracht Frankfurt,Werder Bremen,away,159,2,Goles esperados,1.58,Últimos 13 partidos
+2026-12-05T14:30:29Z,BL1,4755322,2026-12-05T17:30:00Z,Eintracht Frankfurt,Werder Bremen,away,162,2,Goles esperados recibidos,1.43,Últimos 13 partidos
+2026-12-05T14:30:29Z,BL1,4755322,2026-12-05T17:30:00Z,Eintracht Frankfurt,Werder Bremen,away,165,2,Remates,16.54,Últimos 13 partidos
+2026-12-05T14:30:29Z,BL1,4755322,2026-12-05T17:30:00Z,Eintracht Frankfurt,Werder Bremen,away,168,2,Remates al arco,6.77,Últimos 13 partidos
+2026-12-05T14:30:29Z,BL1,4755322,2026-12-05T17:30:00Z,Eintracht Frankfurt,Werder Bremen,away,171,2,Saques de Esquina,4.54,Últimos 13 partidos
+2026-12-05T14:30:29Z,BL1,4755322,2026-12-05T17:30:00Z,Eintracht Frankfurt,Werder Bremen,away,174,2,Tarjetas,1.77,Últimos 13 partidos
+2026-12-05T14:30:29Z,BL1,4755322,2026-12-05T17:30:00Z,Eintracht Frankfurt,Werder Bremen,away,175,2,Penales convertidos/penales ejecutados,5/5,Últimos 13 partidos
