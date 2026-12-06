@@ -160,6 +160,14 @@ def _our_fixture(code: str, home: str, away: str, kickoff: str) -> dict | None:
     df = pd.read_csv(archivos[0])
     if "matchday" in df.columns:
         df = df[df["matchday"].notna()]
+    # Solo partidos a ±36 h del inicio: sin esto, si la hora no coincidía exacto,
+    # find_event caía al parecido de nombres y devolvía un partido VIEJO de los
+    # mismos equipos (Liga BetPlay, dic-2026: las estadísticas de cuadrangulares
+    # no se guardaban porque "ya estaban" las del Apertura).
+    t = pd.to_datetime(df["utc_date"], utc=True, errors="coerce")
+    inicio = pd.to_datetime(kickoff, utc=True, errors="coerce")
+    if pd.notna(inicio):
+        df = df[(t - inicio).abs() <= pd.Timedelta(hours=36)]
     eventos = [dict(r, commence_time=r["utc_date"]) for r in df.to_dict("records")]
     # find_event compara cada "evento" (acá: nuestros partidos) contra los
     # nombres de 365scores; el criterio (hora + parecido de nombres) es simétrico.

@@ -54,6 +54,27 @@ def resolve_current_season_and_matchday(client: FootballDataClient, code: str) -
     # ¿La jornada actual ya está completamente jugada? -> pasar a la siguiente.
     matches = client.get_matches(code, season_year)
     df = pd.DataFrame(matches.get("matches", []))
+    # currentMatchday se engaña con partidos adelantados (dic-2026: LaLiga jugó
+    # 2 partidos de la jornada 23 el 2-dic y la API marcaba la 23 en vez de la
+    # 15). La jornada real es la que tiene partidos pendientes y cuya fecha
+    # MEDIANA (la de casi todos sus partidos, no la de uno suelto) está más
+    # cerca de hoy: así tampoco la arrastra un aplazado viejo (jornada 8).
+    if not df.empty and {"matchday", "status", "utcDate"} <= set(df.columns):
+        pend = df[~df["status"].isin(["FINISHED", "AWARDED", "CANCELLED"]) & df["matchday"].notna()]
+        if not pend.empty:
+            fechas = pd.to_datetime(df["utcDate"], utc=True, errors="coerce")
+            mediana = fechas.groupby(df["matchday"]).median()
+            candidatas = mediana[mediana.index.isin(pend["matchday"].unique())]
+            if not candidatas.empty:
+                ahora = pd.Timestamp.now(tz="UTC")
+                real = int((candidatas - ahora).abs().idxmin())
+                if real != matchday:
+                    return CompetitionStatus(
+                        season=season_year, matchday=real,
+                        season_start=start_date, season_end=end_date,
+                        reason=f"Jornada {real} en curso (football-data.org marcaba la {matchday} por partidos "
+                               "adelantados o aplazados).",
+                    )
     if not df.empty:
         this_md = df[df["matchday"] == matchday]
         if not this_md.empty and (this_md["status"] == "FINISHED").all():

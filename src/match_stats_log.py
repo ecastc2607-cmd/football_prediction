@@ -110,9 +110,13 @@ def log_match_stats(competition: str, season: int, matchday: int, utc_date: str,
     if not stats:
         return
     log = load_log()
+    # La fecha entra en la clave: en la Liga BetPlay los mismos equipos se
+    # cruzan varias veces por temporada (Apertura, Clausura, cuadrangulares) y
+    # sin ella los partidos nuevos se descartaban como "ya guardados".
     key_mask = (
         (log["competition"] == competition) & (log["season"] == season)
         & (log["home_team"] == home_team) & (log["away_team"] == away_team)
+        & (log["utc_date"].astype(str).str[:10] == str(utc_date)[:10])
     ) if not log.empty else pd.Series(dtype=bool)
     if key_mask.any():
         return  # ya lo teníamos

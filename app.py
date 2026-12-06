@@ -2019,6 +2019,8 @@ with tab_tips:
                 estado_tips[contador] += 1  # tabla sin selección; mantener_scroll restaura la posición
 
             tabla = candidatos.loc[[i for i in candidatos.index if i not in padre]]
+            # Orden por defecto (pedido del usuario): hora de menor a mayor y partido.
+            tabla = tabla.assign(_t=pd.to_datetime(tabla["utc_date"], utc=True, errors="coerce"))                 .sort_values(["_t", "partido"], kind="stable").drop(columns="_t")
             estado_tips["orden_tabla"] = [pick_id[i] for i in tabla.index]
             abierto = next((i for i in tabla.index if i in hijos and pick_id[i] == estado_tips["detalle"]), None)
             if abierto is None:
@@ -2034,6 +2036,7 @@ with tab_tips:
                     "Mercado": [f"{'▾' if i == abierto else '▸'} {m}" if con_flechas and i in hijos else m
                                 for i, m in zip(d.index, d["mercado"])],
                     "Pick": d["pick"],
+                    "Prob. modelo": (d["prob_modelo"] * 100).round(0),
                     "Fuerza en la liga": strength_marks(d),
                     # Número al lado de la etiqueta: el texto con emoji no ordena bien.
                     "Fuerza (pts)": strength_values(d).round(0),
@@ -2041,7 +2044,6 @@ with tab_tips:
                     "Fortaleza visitante": forma_visita.reindex(d.index),
                     # Solo el símbolo (pedido del usuario); el detalle sale al hacer clic.
                     "Alerta 365": ["⚠" if t else "" for t in alerta_365.reindex(d.index).fillna("")],
-                    "Prob. modelo": (d["prob_modelo"] * 100).round(0),
                     "Cuota justa": d["cuota_justa"],
                     "Mejor cuota": pd.to_numeric(d["cuota_auto"], errors="coerce").astype(float),
                     "Casa": d["casa"],
