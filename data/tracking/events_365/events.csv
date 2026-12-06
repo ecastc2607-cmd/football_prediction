@@ -41676,3 +41676,10 @@ game_id,side,minute,added_time,half,type,subtype,player
 4732603,away,70.0,0,2,Yellow Card,,Giovanni Fabbian
 4732603,home,83.0,0,2,Goal,Field Goal,Ardon Jashari
 4732603,away,90.0,5,2,Red Card,,Giovanni Fabbian
+4735188,away,58.0,0,2,Goal Disallowed,Var,Elye Wahi
+4735188,away,90.0,1,2,Yellow Card,,Djibril Coulibaly
+4735188,home,90.0,2,2,Yellow Card,,Ulisses Garcia
+4735188,home,90.0,4,2,Goal,Field Goal,Pierre-Emile Hojbjerg
+4735188,home,90.0,5,2,Yellow Card,,Pierre-Emile Hojbjerg
+4735188,away,90.0,7,2,Yellow Card,,Youssouf Ndayishimiye
+4735188,away,90.0,8,2,Yellow Card,,Alidu Seidu
