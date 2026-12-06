@@ -5099,3 +5099,71 @@ fetched_at,competition,game_id,utc_date,home_team,away_team,side,stat_id,group,n
 2026-12-06T17:00:35Z,PD,4750769,2026-12-06T20:00:00Z,Atletico Madrid,Real Betis,away,171,2,Saques de Esquina,5.26,Últimos 19 partidos
 2026-12-06T17:00:35Z,PD,4750769,2026-12-06T20:00:00Z,Atletico Madrid,Real Betis,away,174,2,Tarjetas,1.74,Últimos 19 partidos
 2026-12-06T17:00:35Z,PD,4750769,2026-12-06T20:00:00Z,Atletico Madrid,Real Betis,away,175,2,Penales convertidos/penales ejecutados,3/3,Últimos 19 partidos
+2026-12-06T20:30:30Z,COL,4903670,2026-12-06T23:30:00Z,Independiente Medellin,Atletico Nacional,home,141,1,Partidos ganados,27 (44%),Últimos 62 partidos
+2026-12-06T20:30:30Z,COL,4903670,2026-12-06T23:30:00Z,Independiente Medellin,Atletico Nacional,home,142,1,Ambos equipos marcaron,38 (61%),Últimos 62 partidos
+2026-12-06T20:30:30Z,COL,4903670,2026-12-06T23:30:00Z,Independiente Medellin,Atletico Nacional,home,143,1,Más de 2.5 goles,37 (60%),Últimos 62 partidos
+2026-12-06T20:30:30Z,COL,4903670,2026-12-06T23:30:00Z,Independiente Medellin,Atletico Nacional,home,144,1,Marcó primero,29 (47%),Últimos 62 partidos
+2026-12-06T20:30:30Z,COL,4903670,2026-12-06T23:30:00Z,Independiente Medellin,Atletico Nacional,home,146,1,Recibió gol primero,30 (48%),Últimos 62 partidos
+2026-12-06T20:30:30Z,COL,4903670,2026-12-06T23:30:00Z,Independiente Medellin,Atletico Nacional,home,148,1,Empató o Ganó,41 (66%),Últimos 62 partidos
+2026-12-06T20:30:30Z,COL,4903670,2026-12-06T23:30:00Z,Independiente Medellin,Atletico Nacional,home,149,1,Vencedor al entretiempo,13/60 (22%),Últimos 62 partidos
+2026-12-06T20:30:30Z,COL,4903670,2026-12-06T23:30:00Z,Independiente Medellin,Atletico Nacional,home,150,1,Valla invicta,16 (26%),Últimos 62 partidos
+2026-12-06T20:30:30Z,COL,4903670,2026-12-06T23:30:00Z,Independiente Medellin,Atletico Nacional,home,153,2,Goles convertidos,1.42,Últimos 62 partidos
+2026-12-06T20:30:30Z,COL,4903670,2026-12-06T23:30:00Z,Independiente Medellin,Atletico Nacional,home,156,2,Goles recibidos,1.27,Últimos 62 partidos
+2026-12-06T20:30:30Z,COL,4903670,2026-12-06T23:30:00Z,Independiente Medellin,Atletico Nacional,home,159,2,Goles esperados,1.04,Últimos 62 partidos
+2026-12-06T20:30:30Z,COL,4903670,2026-12-06T23:30:00Z,Independiente Medellin,Atletico Nacional,home,162,2,Goles esperados recibidos,1,Últimos 62 partidos
+2026-12-06T20:30:30Z,COL,4903670,2026-12-06T23:30:00Z,Independiente Medellin,Atletico Nacional,home,165,2,Remates,12.15,Últimos 62 partidos
+2026-12-06T20:30:30Z,COL,4903670,2026-12-06T23:30:00Z,Independiente Medellin,Atletico Nacional,home,168,2,Remates al arco,4.31,Últimos 62 partidos
+2026-12-06T20:30:30Z,COL,4903670,2026-12-06T23:30:00Z,Independiente Medellin,Atletico Nacional,home,171,2,Saques de Esquina,4.93,Últimos 62 partidos
+2026-12-06T20:30:30Z,COL,4903670,2026-12-06T23:30:00Z,Independiente Medellin,Atletico Nacional,home,174,2,Tarjetas,2.7,Últimos 62 partidos
+2026-12-06T20:30:30Z,COL,4903670,2026-12-06T23:30:00Z,Independiente Medellin,Atletico Nacional,home,175,2,Penales convertidos/penales ejecutados,5/5,Últimos 62 partidos
+2026-12-06T20:30:30Z,COL,4903670,2026-12-06T23:30:00Z,Independiente Medellin,Atletico Nacional,away,141,1,Partidos ganados,34 (62%),Últimos 55 partidos
+2026-12-06T20:30:30Z,COL,4903670,2026-12-06T23:30:00Z,Independiente Medellin,Atletico Nacional,away,142,1,Ambos equipos marcaron,27 (49%),Últimos 55 partidos
+2026-12-06T20:30:30Z,COL,4903670,2026-12-06T23:30:00Z,Independiente Medellin,Atletico Nacional,away,143,1,Más de 2.5 goles,31 (56%),Últimos 55 partidos
+2026-12-06T20:30:30Z,COL,4903670,2026-12-06T23:30:00Z,Independiente Medellin,Atletico Nacional,away,144,1,Marcó primero,28 (51%),Últimos 55 partidos
+2026-12-06T20:30:30Z,COL,4903670,2026-12-06T23:30:00Z,Independiente Medellin,Atletico Nacional,away,146,1,Recibió gol primero,24 (44%),Últimos 55 partidos
+2026-12-06T20:30:30Z,COL,4903670,2026-12-06T23:30:00Z,Independiente Medellin,Atletico Nacional,away,148,1,Empató o Ganó,44 (80%),Últimos 55 partidos
+2026-12-06T20:30:30Z,COL,4903670,2026-12-06T23:30:00Z,Independiente Medellin,Atletico Nacional,away,149,1,Vencedor al entretiempo,21/55 (38%),Últimos 55 partidos
+2026-12-06T20:30:30Z,COL,4903670,2026-12-06T23:30:00Z,Independiente Medellin,Atletico Nacional,away,150,1,Valla invicta,18 (33%),Últimos 55 partidos
+2026-12-06T20:30:30Z,COL,4903670,2026-12-06T23:30:00Z,Independiente Medellin,Atletico Nacional,away,153,2,Goles convertidos,1.87,Últimos 55 partidos
+2026-12-06T20:30:30Z,COL,4903670,2026-12-06T23:30:00Z,Independiente Medellin,Atletico Nacional,away,156,2,Goles recibidos,0.96,Últimos 55 partidos
+2026-12-06T20:30:30Z,COL,4903670,2026-12-06T23:30:00Z,Independiente Medellin,Atletico Nacional,away,159,2,Goles esperados,1.37,Últimos 55 partidos
+2026-12-06T20:30:30Z,COL,4903670,2026-12-06T23:30:00Z,Independiente Medellin,Atletico Nacional,away,162,2,Goles esperados recibidos,0.77,Últimos 55 partidos
+2026-12-06T20:30:30Z,COL,4903670,2026-12-06T23:30:00Z,Independiente Medellin,Atletico Nacional,away,165,2,Remates,15.61,Últimos 55 partidos
+2026-12-06T20:30:30Z,COL,4903670,2026-12-06T23:30:00Z,Independiente Medellin,Atletico Nacional,away,168,2,Remates al arco,6.04,Últimos 55 partidos
+2026-12-06T20:30:30Z,COL,4903670,2026-12-06T23:30:00Z,Independiente Medellin,Atletico Nacional,away,171,2,Saques de Esquina,5.5,Últimos 55 partidos
+2026-12-06T20:30:30Z,COL,4903670,2026-12-06T23:30:00Z,Independiente Medellin,Atletico Nacional,away,174,2,Tarjetas,2.76,Últimos 55 partidos
+2026-12-06T20:30:30Z,COL,4903670,2026-12-06T23:30:00Z,Independiente Medellin,Atletico Nacional,away,175,2,Penales convertidos/penales ejecutados,7/10,Últimos 55 partidos
+2026-12-06T20:30:31Z,COL,4903672,2026-12-06T23:30:00Z,Once Caldas,Independiente Santa Fe,home,141,1,Partidos ganados,20 (39%),Últimos 51 partidos
+2026-12-06T20:30:31Z,COL,4903672,2026-12-06T23:30:00Z,Once Caldas,Independiente Santa Fe,home,142,1,Ambos equipos marcaron,30 (59%),Últimos 51 partidos
+2026-12-06T20:30:31Z,COL,4903672,2026-12-06T23:30:00Z,Once Caldas,Independiente Santa Fe,home,143,1,Más de 2.5 goles,21 (41%),Últimos 51 partidos
+2026-12-06T20:30:31Z,COL,4903672,2026-12-06T23:30:00Z,Once Caldas,Independiente Santa Fe,home,144,1,Marcó primero,29 (57%),Últimos 51 partidos
+2026-12-06T20:30:31Z,COL,4903672,2026-12-06T23:30:00Z,Once Caldas,Independiente Santa Fe,home,146,1,Recibió gol primero,20 (39%),Últimos 51 partidos
+2026-12-06T20:30:31Z,COL,4903672,2026-12-06T23:30:00Z,Once Caldas,Independiente Santa Fe,home,148,1,Empató o Ganó,40 (78%),Últimos 51 partidos
+2026-12-06T20:30:31Z,COL,4903672,2026-12-06T23:30:00Z,Once Caldas,Independiente Santa Fe,home,149,1,Vencedor al entretiempo,15 (29%),Últimos 51 partidos
+2026-12-06T20:30:31Z,COL,4903672,2026-12-06T23:30:00Z,Once Caldas,Independiente Santa Fe,home,150,1,Valla invicta,14 (27%),Últimos 51 partidos
+2026-12-06T20:30:31Z,COL,4903672,2026-12-06T23:30:00Z,Once Caldas,Independiente Santa Fe,home,153,2,Goles convertidos,1.37,Últimos 51 partidos
+2026-12-06T20:30:31Z,COL,4903672,2026-12-06T23:30:00Z,Once Caldas,Independiente Santa Fe,home,156,2,Goles recibidos,1.08,Últimos 51 partidos
+2026-12-06T20:30:31Z,COL,4903672,2026-12-06T23:30:00Z,Once Caldas,Independiente Santa Fe,home,159,2,Goles esperados,1.16,Últimos 51 partidos
+2026-12-06T20:30:31Z,COL,4903672,2026-12-06T23:30:00Z,Once Caldas,Independiente Santa Fe,home,162,2,Goles esperados recibidos,0.95,Últimos 51 partidos
+2026-12-06T20:30:31Z,COL,4903672,2026-12-06T23:30:00Z,Once Caldas,Independiente Santa Fe,home,165,2,Remates,15,Últimos 51 partidos
+2026-12-06T20:30:31Z,COL,4903672,2026-12-06T23:30:00Z,Once Caldas,Independiente Santa Fe,home,168,2,Remates al arco,5.74,Últimos 51 partidos
+2026-12-06T20:30:31Z,COL,4903672,2026-12-06T23:30:00Z,Once Caldas,Independiente Santa Fe,home,171,2,Saques de Esquina,5.62,Últimos 51 partidos
+2026-12-06T20:30:31Z,COL,4903672,2026-12-06T23:30:00Z,Once Caldas,Independiente Santa Fe,home,174,2,Tarjetas,2.59,Últimos 51 partidos
+2026-12-06T20:30:31Z,COL,4903672,2026-12-06T23:30:00Z,Once Caldas,Independiente Santa Fe,home,175,2,Penales convertidos/penales ejecutados,8/10,Últimos 51 partidos
+2026-12-06T20:30:31Z,COL,4903672,2026-12-06T23:30:00Z,Once Caldas,Independiente Santa Fe,away,141,1,Partidos ganados,25 (40%),Últimos 63 partidos
+2026-12-06T20:30:31Z,COL,4903672,2026-12-06T23:30:00Z,Once Caldas,Independiente Santa Fe,away,142,1,Ambos equipos marcaron,35 (56%),Últimos 63 partidos
+2026-12-06T20:30:31Z,COL,4903672,2026-12-06T23:30:00Z,Once Caldas,Independiente Santa Fe,away,143,1,Más de 2.5 goles,26 (41%),Últimos 63 partidos
+2026-12-06T20:30:31Z,COL,4903672,2026-12-06T23:30:00Z,Once Caldas,Independiente Santa Fe,away,144,1,Marcó primero,34 (54%),Últimos 63 partidos
+2026-12-06T20:30:31Z,COL,4903672,2026-12-06T23:30:00Z,Once Caldas,Independiente Santa Fe,away,146,1,Recibió gol primero,25 (40%),Últimos 63 partidos
+2026-12-06T20:30:31Z,COL,4903672,2026-12-06T23:30:00Z,Once Caldas,Independiente Santa Fe,away,148,1,Empató o Ganó,49 (78%),Últimos 63 partidos
+2026-12-06T20:30:31Z,COL,4903672,2026-12-06T23:30:00Z,Once Caldas,Independiente Santa Fe,away,149,1,Vencedor al entretiempo,20 (32%),Últimos 63 partidos
+2026-12-06T20:30:31Z,COL,4903672,2026-12-06T23:30:00Z,Once Caldas,Independiente Santa Fe,away,150,1,Valla invicta,18 (29%),Últimos 63 partidos
+2026-12-06T20:30:31Z,COL,4903672,2026-12-06T23:30:00Z,Once Caldas,Independiente Santa Fe,away,153,2,Goles convertidos,1.43,Últimos 63 partidos
+2026-12-06T20:30:31Z,COL,4903672,2026-12-06T23:30:00Z,Once Caldas,Independiente Santa Fe,away,156,2,Goles recibidos,0.95,Últimos 63 partidos
+2026-12-06T20:30:31Z,COL,4903672,2026-12-06T23:30:00Z,Once Caldas,Independiente Santa Fe,away,159,2,Goles esperados,1.03,Últimos 63 partidos
+2026-12-06T20:30:31Z,COL,4903672,2026-12-06T23:30:00Z,Once Caldas,Independiente Santa Fe,away,162,2,Goles esperados recibidos,0.91,Últimos 63 partidos
+2026-12-06T20:30:31Z,COL,4903672,2026-12-06T23:30:00Z,Once Caldas,Independiente Santa Fe,away,165,2,Remates,11.9,Últimos 63 partidos
+2026-12-06T20:30:31Z,COL,4903672,2026-12-06T23:30:00Z,Once Caldas,Independiente Santa Fe,away,168,2,Remates al arco,4.44,Últimos 63 partidos
+2026-12-06T20:30:31Z,COL,4903672,2026-12-06T23:30:00Z,Once Caldas,Independiente Santa Fe,away,171,2,Saques de Esquina,4.53,Últimos 63 partidos
+2026-12-06T20:30:31Z,COL,4903672,2026-12-06T23:30:00Z,Once Caldas,Independiente Santa Fe,away,174,2,Tarjetas,2.43,Últimos 63 partidos
+2026-12-06T20:30:31Z,COL,4903672,2026-12-06T23:30:00Z,Once Caldas,Independiente Santa Fe,away,175,2,Penales convertidos/penales ejecutados,8/8,Últimos 63 partidos
