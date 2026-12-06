@@ -4963,3 +4963,37 @@ fetched_at,competition,game_id,utc_date,home_team,away_team,side,stat_id,group,n
 2026-12-06T14:00:31Z,SA,4732606,2026-12-06T17:00:00Z,Juventus,Udinese,away,171,2,Saques de Esquina,4.53,Últimos 15 partidos
 2026-12-06T14:00:31Z,SA,4732606,2026-12-06T17:00:00Z,Juventus,Udinese,away,174,2,Tarjetas,1.67,Últimos 15 partidos
 2026-12-06T14:00:31Z,SA,4732606,2026-12-06T17:00:00Z,Juventus,Udinese,away,175,2,Penales convertidos/penales ejecutados,0/0,Últimos 15 partidos
+2026-12-06T14:31:02Z,PD,4750767,2026-12-06T17:30:00Z,Getafe,Valencia,home,141,1,Partidos ganados,5 (23%),Últimos 22 partidos
+2026-12-06T14:31:02Z,PD,4750767,2026-12-06T17:30:00Z,Getafe,Valencia,home,142,1,Ambos equipos marcaron,9 (41%),Últimos 22 partidos
+2026-12-06T14:31:02Z,PD,4750767,2026-12-06T17:30:00Z,Getafe,Valencia,home,143,1,Más de 2.5 goles,9 (41%),Últimos 22 partidos
+2026-12-06T14:31:02Z,PD,4750767,2026-12-06T17:30:00Z,Getafe,Valencia,home,144,1,Marcó primero,6 (27%),Últimos 22 partidos
+2026-12-06T14:31:02Z,PD,4750767,2026-12-06T17:30:00Z,Getafe,Valencia,home,146,1,Recibió gol primero,15 (68%),Últimos 22 partidos
+2026-12-06T14:31:02Z,PD,4750767,2026-12-06T17:30:00Z,Getafe,Valencia,home,148,1,Empató o Ganó,10 (45%),Últimos 22 partidos
+2026-12-06T14:31:02Z,PD,4750767,2026-12-06T17:30:00Z,Getafe,Valencia,home,149,1,Vencedor al entretiempo,1 (5%),Últimos 22 partidos
+2026-12-06T14:31:02Z,PD,4750767,2026-12-06T17:30:00Z,Getafe,Valencia,home,150,1,Valla invicta,3 (14%),Últimos 22 partidos
+2026-12-06T14:31:02Z,PD,4750767,2026-12-06T17:30:00Z,Getafe,Valencia,home,153,2,Goles convertidos,0.82,Últimos 22 partidos
+2026-12-06T14:31:02Z,PD,4750767,2026-12-06T17:30:00Z,Getafe,Valencia,home,156,2,Goles recibidos,1.59,Últimos 22 partidos
+2026-12-06T14:31:02Z,PD,4750767,2026-12-06T17:30:00Z,Getafe,Valencia,home,159,2,Goles esperados,0.9,Últimos 22 partidos
+2026-12-06T14:31:02Z,PD,4750767,2026-12-06T17:30:00Z,Getafe,Valencia,home,162,2,Goles esperados recibidos,1.36,Últimos 22 partidos
+2026-12-06T14:31:02Z,PD,4750767,2026-12-06T17:30:00Z,Getafe,Valencia,home,165,2,Remates,11.77,Últimos 22 partidos
+2026-12-06T14:31:02Z,PD,4750767,2026-12-06T17:30:00Z,Getafe,Valencia,home,168,2,Remates al arco,3.5,Últimos 22 partidos
+2026-12-06T14:31:02Z,PD,4750767,2026-12-06T17:30:00Z,Getafe,Valencia,home,171,2,Saques de Esquina,4.86,Últimos 22 partidos
+2026-12-06T14:31:02Z,PD,4750767,2026-12-06T17:30:00Z,Getafe,Valencia,home,174,2,Tarjetas,3.27,Últimos 22 partidos
+2026-12-06T14:31:02Z,PD,4750767,2026-12-06T17:30:00Z,Getafe,Valencia,home,175,2,Penales convertidos/penales ejecutados,0/0,Últimos 22 partidos
+2026-12-06T14:31:02Z,PD,4750767,2026-12-06T17:30:00Z,Getafe,Valencia,away,141,1,Partidos ganados,5 (31%),Últimos 16 partidos
+2026-12-06T14:31:02Z,PD,4750767,2026-12-06T17:30:00Z,Getafe,Valencia,away,142,1,Ambos equipos marcaron,5 (31%),Últimos 16 partidos
+2026-12-06T14:31:02Z,PD,4750767,2026-12-06T17:30:00Z,Getafe,Valencia,away,143,1,Más de 2.5 goles,7 (44%),Últimos 16 partidos
+2026-12-06T14:31:02Z,PD,4750767,2026-12-06T17:30:00Z,Getafe,Valencia,away,144,1,Marcó primero,7 (44%),Últimos 16 partidos
+2026-12-06T14:31:02Z,PD,4750767,2026-12-06T17:30:00Z,Getafe,Valencia,away,146,1,Recibió gol primero,7 (44%),Últimos 16 partidos
+2026-12-06T14:31:02Z,PD,4750767,2026-12-06T17:30:00Z,Getafe,Valencia,away,148,1,Empató o Ganó,9 (56%),Últimos 16 partidos
+2026-12-06T14:31:02Z,PD,4750767,2026-12-06T17:30:00Z,Getafe,Valencia,away,149,1,Vencedor al entretiempo,3 (19%),Últimos 16 partidos
+2026-12-06T14:31:02Z,PD,4750767,2026-12-06T17:30:00Z,Getafe,Valencia,away,150,1,Valla invicta,7 (44%),Últimos 16 partidos
+2026-12-06T14:31:02Z,PD,4750767,2026-12-06T17:30:00Z,Getafe,Valencia,away,153,2,Goles convertidos,1.12,Últimos 16 partidos
+2026-12-06T14:31:02Z,PD,4750767,2026-12-06T17:30:00Z,Getafe,Valencia,away,156,2,Goles recibidos,1.31,Últimos 16 partidos
+2026-12-06T14:31:02Z,PD,4750767,2026-12-06T17:30:00Z,Getafe,Valencia,away,159,2,Goles esperados,1.05,Últimos 16 partidos
+2026-12-06T14:31:02Z,PD,4750767,2026-12-06T17:30:00Z,Getafe,Valencia,away,162,2,Goles esperados recibidos,1.28,Últimos 16 partidos
+2026-12-06T14:31:02Z,PD,4750767,2026-12-06T17:30:00Z,Getafe,Valencia,away,165,2,Remates,10.38,Últimos 16 partidos
+2026-12-06T14:31:02Z,PD,4750767,2026-12-06T17:30:00Z,Getafe,Valencia,away,168,2,Remates al arco,3.19,Últimos 16 partidos
+2026-12-06T14:31:02Z,PD,4750767,2026-12-06T17:30:00Z,Getafe,Valencia,away,171,2,Saques de Esquina,4.19,Últimos 16 partidos
+2026-12-06T14:31:02Z,PD,4750767,2026-12-06T17:30:00Z,Getafe,Valencia,away,174,2,Tarjetas,2.62,Últimos 16 partidos
+2026-12-06T14:31:02Z,PD,4750767,2026-12-06T17:30:00Z,Getafe,Valencia,away,175,2,Penales convertidos/penales ejecutados,1/1,Últimos 16 partidos
