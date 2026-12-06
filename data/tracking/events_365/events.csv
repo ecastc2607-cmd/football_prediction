@@ -41663,3 +41663,12 @@ game_id,side,minute,added_time,half,type,subtype,player
 4732606,away,58.0,0,2,Yellow Card,,Vakoun Bayo
 4732606,home,77.0,0,2,Goal,Field Goal,Kerim Alajbegovic
 4732606,home,80.0,0,2,Goal,Field Goal,Jeremie Boga
+4750767,home,54.0,0,2,Yellow Card,,Enes Ünal
+4750767,away,55.0,0,2,Yellow Card,,Pepelu
+4750767,home,56.0,0,2,Yellow Card,,Ramón Terrats
+4750767,home,58.0,0,2,Yellow Card,,Sebastián Boselli
+4750767,away,65.0,0,2,Goal,Penalty,Pepelu
+4750767,away,68.0,0,2,Goal,Field Goal,Arnaut Danjuma
+4750767,away,78.0,0,2,Goal,Field Goal,Arnaut Danjuma
+4750767,home,88.0,0,2,Goal Disallowed,Var,Goal Disallowed
+4750767,home,90.0,2,2,Red Card,Second Yellow Card,Sebastián Boselli
