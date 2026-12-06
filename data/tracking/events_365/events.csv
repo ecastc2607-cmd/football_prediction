@@ -41672,3 +41672,7 @@ game_id,side,minute,added_time,half,type,subtype,player
 4750767,away,78.0,0,2,Goal,Field Goal,Arnaut Danjuma
 4750767,home,88.0,0,2,Goal Disallowed,Var,Goal Disallowed
 4750767,home,90.0,2,2,Red Card,Second Yellow Card,Sebastián Boselli
+4732603,away,49.0,0,2,Yellow Card,,Abdoulaye Ndiaye
+4732603,away,70.0,0,2,Yellow Card,,Giovanni Fabbian
+4732603,home,83.0,0,2,Goal,Field Goal,Ardon Jashari
+4732603,away,90.0,5,2,Red Card,,Giovanni Fabbian
