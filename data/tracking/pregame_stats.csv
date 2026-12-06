@@ -5065,3 +5065,37 @@ fetched_at,competition,game_id,utc_date,home_team,away_team,side,stat_id,group,n
 2026-12-06T16:45:35Z,FL1,4735188,2026-12-06T19:45:00Z,Olympique de Marseille,OGC Nice,away,171,2,Saques de Esquina,5.25,Últimos 12 partidos
 2026-12-06T16:45:35Z,FL1,4735188,2026-12-06T19:45:00Z,Olympique de Marseille,OGC Nice,away,174,2,Tarjetas,2.08,Últimos 12 partidos
 2026-12-06T16:45:35Z,FL1,4735188,2026-12-06T19:45:00Z,Olympique de Marseille,OGC Nice,away,175,2,Penales convertidos/penales ejecutados,2/2,Últimos 12 partidos
+2026-12-06T17:00:35Z,PD,4750769,2026-12-06T20:00:00Z,Atletico Madrid,Real Betis,home,141,1,Partidos ganados,13 (68%),Últimos 19 partidos
+2026-12-06T17:00:35Z,PD,4750769,2026-12-06T20:00:00Z,Atletico Madrid,Real Betis,home,142,1,Ambos equipos marcaron,8 (42%),Últimos 19 partidos
+2026-12-06T17:00:35Z,PD,4750769,2026-12-06T20:00:00Z,Atletico Madrid,Real Betis,home,143,1,Más de 2.5 goles,11 (58%),Últimos 19 partidos
+2026-12-06T17:00:35Z,PD,4750769,2026-12-06T20:00:00Z,Atletico Madrid,Real Betis,home,144,1,Marcó primero,15 (79%),Últimos 19 partidos
+2026-12-06T17:00:35Z,PD,4750769,2026-12-06T20:00:00Z,Atletico Madrid,Real Betis,home,146,1,Recibió gol primero,4 (21%),Últimos 19 partidos
+2026-12-06T17:00:35Z,PD,4750769,2026-12-06T20:00:00Z,Atletico Madrid,Real Betis,home,148,1,Empató o Ganó,15 (79%),Últimos 19 partidos
+2026-12-06T17:00:35Z,PD,4750769,2026-12-06T20:00:00Z,Atletico Madrid,Real Betis,home,149,1,Vencedor al entretiempo,7 (37%),Últimos 19 partidos
+2026-12-06T17:00:35Z,PD,4750769,2026-12-06T20:00:00Z,Atletico Madrid,Real Betis,home,150,1,Valla invicta,9 (47%),Últimos 19 partidos
+2026-12-06T17:00:35Z,PD,4750769,2026-12-06T20:00:00Z,Atletico Madrid,Real Betis,home,153,2,Goles convertidos,1.84,Últimos 19 partidos
+2026-12-06T17:00:35Z,PD,4750769,2026-12-06T20:00:00Z,Atletico Madrid,Real Betis,home,156,2,Goles recibidos,0.89,Últimos 19 partidos
+2026-12-06T17:00:35Z,PD,4750769,2026-12-06T20:00:00Z,Atletico Madrid,Real Betis,home,159,2,Goles esperados,1.54,Últimos 19 partidos
+2026-12-06T17:00:35Z,PD,4750769,2026-12-06T20:00:00Z,Atletico Madrid,Real Betis,home,162,2,Goles esperados recibidos,1.11,Últimos 19 partidos
+2026-12-06T17:00:35Z,PD,4750769,2026-12-06T20:00:00Z,Atletico Madrid,Real Betis,home,165,2,Remates,15.37,Últimos 19 partidos
+2026-12-06T17:00:35Z,PD,4750769,2026-12-06T20:00:00Z,Atletico Madrid,Real Betis,home,168,2,Remates al arco,5.79,Últimos 19 partidos
+2026-12-06T17:00:35Z,PD,4750769,2026-12-06T20:00:00Z,Atletico Madrid,Real Betis,home,171,2,Saques de Esquina,5.11,Últimos 19 partidos
+2026-12-06T17:00:35Z,PD,4750769,2026-12-06T20:00:00Z,Atletico Madrid,Real Betis,home,174,2,Tarjetas,1.95,Últimos 19 partidos
+2026-12-06T17:00:35Z,PD,4750769,2026-12-06T20:00:00Z,Atletico Madrid,Real Betis,home,175,2,Penales convertidos/penales ejecutados,4/4,Últimos 19 partidos
+2026-12-06T17:00:35Z,PD,4750769,2026-12-06T20:00:00Z,Atletico Madrid,Real Betis,away,141,1,Partidos ganados,12 (63%),Últimos 19 partidos
+2026-12-06T17:00:35Z,PD,4750769,2026-12-06T20:00:00Z,Atletico Madrid,Real Betis,away,142,1,Ambos equipos marcaron,10 (53%),Últimos 19 partidos
+2026-12-06T17:00:35Z,PD,4750769,2026-12-06T20:00:00Z,Atletico Madrid,Real Betis,away,143,1,Más de 2.5 goles,8 (42%),Últimos 19 partidos
+2026-12-06T17:00:35Z,PD,4750769,2026-12-06T20:00:00Z,Atletico Madrid,Real Betis,away,144,1,Marcó primero,14 (74%),Últimos 19 partidos
+2026-12-06T17:00:35Z,PD,4750769,2026-12-06T20:00:00Z,Atletico Madrid,Real Betis,away,146,1,Recibió gol primero,4 (21%),Últimos 19 partidos
+2026-12-06T17:00:35Z,PD,4750769,2026-12-06T20:00:00Z,Atletico Madrid,Real Betis,away,148,1,Empató o Ganó,16 (84%),Últimos 19 partidos
+2026-12-06T17:00:35Z,PD,4750769,2026-12-06T20:00:00Z,Atletico Madrid,Real Betis,away,149,1,Vencedor al entretiempo,7 (37%),Últimos 19 partidos
+2026-12-06T17:00:35Z,PD,4750769,2026-12-06T20:00:00Z,Atletico Madrid,Real Betis,away,150,1,Valla invicta,8 (42%),Últimos 19 partidos
+2026-12-06T17:00:35Z,PD,4750769,2026-12-06T20:00:00Z,Atletico Madrid,Real Betis,away,153,2,Goles convertidos,1.63,Últimos 19 partidos
+2026-12-06T17:00:35Z,PD,4750769,2026-12-06T20:00:00Z,Atletico Madrid,Real Betis,away,156,2,Goles recibidos,1,Últimos 19 partidos
+2026-12-06T17:00:35Z,PD,4750769,2026-12-06T20:00:00Z,Atletico Madrid,Real Betis,away,159,2,Goles esperados,1.6,Últimos 19 partidos
+2026-12-06T17:00:35Z,PD,4750769,2026-12-06T20:00:00Z,Atletico Madrid,Real Betis,away,162,2,Goles esperados recibidos,1.49,Últimos 19 partidos
+2026-12-06T17:00:35Z,PD,4750769,2026-12-06T20:00:00Z,Atletico Madrid,Real Betis,away,165,2,Remates,17.32,Últimos 19 partidos
+2026-12-06T17:00:35Z,PD,4750769,2026-12-06T20:00:00Z,Atletico Madrid,Real Betis,away,168,2,Remates al arco,6.21,Últimos 19 partidos
+2026-12-06T17:00:35Z,PD,4750769,2026-12-06T20:00:00Z,Atletico Madrid,Real Betis,away,171,2,Saques de Esquina,5.26,Últimos 19 partidos
+2026-12-06T17:00:35Z,PD,4750769,2026-12-06T20:00:00Z,Atletico Madrid,Real Betis,away,174,2,Tarjetas,1.74,Últimos 19 partidos
+2026-12-06T17:00:35Z,PD,4750769,2026-12-06T20:00:00Z,Atletico Madrid,Real Betis,away,175,2,Penales convertidos/penales ejecutados,3/3,Últimos 19 partidos
