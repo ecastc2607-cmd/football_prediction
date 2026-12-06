@@ -41555,3 +41555,12 @@ game_id,side,minute,added_time,half,type,subtype,player
 4903673,away,43.0,0,1,Red Card,Second Yellow Card,Rafael Carrascal
 4903673,away,45.0,4,1,Yellow Card,,Jan Lucumi
 4903673,home,45.0,6,1,Penalty Miss,,Steven Rodríguez
+4903671,away,23.0,0,1,Yellow Card,,Mateo García
+4903671,away,25.0,0,1,Yellow Card,,Leonardo Castro
+4903671,home,32.0,0,1,Yellow Card,,Aldair Gutierrez
+4903671,home,34.0,0,1,Yellow Card,,Fredy Hinestroza
+4903671,away,45.0,0,1,Woodwork,,Leonardo Castro
+4903671,home,50.0,0,2,Goal,Field Goal,Luciano Pons
+4903671,home,86.0,0,2,Yellow Card,,Luciano Pons
+4903671,home,90.0,1,2,Yellow Card,,Nilzo Ramirez
+4903671,home,90.0,5,2,Yellow Card,,Cristopher Fiermarin
