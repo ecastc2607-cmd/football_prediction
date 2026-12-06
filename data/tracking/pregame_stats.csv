@@ -4827,3 +4827,37 @@ fetched_at,competition,game_id,utc_date,home_team,away_team,side,stat_id,group,n
 2026-12-06T12:15:32Z,PD,4750770,2026-12-06T15:15:00Z,Athletic Bilbao,Real Madrid,away,171,2,Saques de Esquina,7,Últimos 18 partidos
 2026-12-06T12:15:32Z,PD,4750770,2026-12-06T15:15:00Z,Athletic Bilbao,Real Madrid,away,174,2,Tarjetas,1.94,Últimos 18 partidos
 2026-12-06T12:15:32Z,PD,4750770,2026-12-06T15:15:00Z,Athletic Bilbao,Real Madrid,away,175,2,Penales convertidos/penales ejecutados,3/5,Últimos 18 partidos
+2026-12-06T13:15:34Z,FL1,4735185,2026-12-06T16:15:00Z,Rennes,Brest,home,141,1,Partidos ganados,5 (31%),Últimos 16 partidos
+2026-12-06T13:15:34Z,FL1,4735185,2026-12-06T16:15:00Z,Rennes,Brest,home,142,1,Ambos equipos marcaron,11 (69%),Últimos 16 partidos
+2026-12-06T13:15:34Z,FL1,4735185,2026-12-06T16:15:00Z,Rennes,Brest,home,143,1,Más de 2.5 goles,12 (75%),Últimos 16 partidos
+2026-12-06T13:15:34Z,FL1,4735185,2026-12-06T16:15:00Z,Rennes,Brest,home,144,1,Marcó primero,7 (44%),Últimos 16 partidos
+2026-12-06T13:15:34Z,FL1,4735185,2026-12-06T16:15:00Z,Rennes,Brest,home,146,1,Recibió gol primero,7 (44%),Últimos 16 partidos
+2026-12-06T13:15:34Z,FL1,4735185,2026-12-06T16:15:00Z,Rennes,Brest,home,148,1,Empató o Ganó,10 (62%),Últimos 16 partidos
+2026-12-06T13:15:34Z,FL1,4735185,2026-12-06T16:15:00Z,Rennes,Brest,home,149,1,Vencedor al entretiempo,5 (31%),Últimos 16 partidos
+2026-12-06T13:15:34Z,FL1,4735185,2026-12-06T16:15:00Z,Rennes,Brest,home,150,1,Valla invicta,4 (25%),Últimos 16 partidos
+2026-12-06T13:15:34Z,FL1,4735185,2026-12-06T16:15:00Z,Rennes,Brest,home,153,2,Goles convertidos,1.69,Últimos 16 partidos
+2026-12-06T13:15:34Z,FL1,4735185,2026-12-06T16:15:00Z,Rennes,Brest,home,156,2,Goles recibidos,1.88,Últimos 16 partidos
+2026-12-06T13:15:34Z,FL1,4735185,2026-12-06T16:15:00Z,Rennes,Brest,home,159,2,Goles esperados,1.72,Últimos 16 partidos
+2026-12-06T13:15:34Z,FL1,4735185,2026-12-06T16:15:00Z,Rennes,Brest,home,162,2,Goles esperados recibidos,1.95,Últimos 16 partidos
+2026-12-06T13:15:34Z,FL1,4735185,2026-12-06T16:15:00Z,Rennes,Brest,home,165,2,Remates,16.44,Últimos 16 partidos
+2026-12-06T13:15:34Z,FL1,4735185,2026-12-06T16:15:00Z,Rennes,Brest,home,168,2,Remates al arco,5.75,Últimos 16 partidos
+2026-12-06T13:15:34Z,FL1,4735185,2026-12-06T16:15:00Z,Rennes,Brest,home,171,2,Saques de Esquina,5.56,Últimos 16 partidos
+2026-12-06T13:15:34Z,FL1,4735185,2026-12-06T16:15:00Z,Rennes,Brest,home,174,2,Tarjetas,2,Últimos 16 partidos
+2026-12-06T13:15:34Z,FL1,4735185,2026-12-06T16:15:00Z,Rennes,Brest,home,175,2,Penales convertidos/penales ejecutados,7/7,Últimos 16 partidos
+2026-12-06T13:15:34Z,FL1,4735185,2026-12-06T16:15:00Z,Rennes,Brest,away,141,1,Partidos ganados,6 (50%),Últimos 12 partidos
+2026-12-06T13:15:34Z,FL1,4735185,2026-12-06T16:15:00Z,Rennes,Brest,away,142,1,Ambos equipos marcaron,7 (58%),Últimos 12 partidos
+2026-12-06T13:15:34Z,FL1,4735185,2026-12-06T16:15:00Z,Rennes,Brest,away,143,1,Más de 2.5 goles,6 (50%),Últimos 12 partidos
+2026-12-06T13:15:34Z,FL1,4735185,2026-12-06T16:15:00Z,Rennes,Brest,away,144,1,Marcó primero,10 (83%),Últimos 12 partidos
+2026-12-06T13:15:34Z,FL1,4735185,2026-12-06T16:15:00Z,Rennes,Brest,away,146,1,Recibió gol primero,2 (17%),Últimos 12 partidos
+2026-12-06T13:15:34Z,FL1,4735185,2026-12-06T16:15:00Z,Rennes,Brest,away,148,1,Empató o Ganó,9 (75%),Últimos 12 partidos
+2026-12-06T13:15:34Z,FL1,4735185,2026-12-06T16:15:00Z,Rennes,Brest,away,149,1,Vencedor al entretiempo,8 (67%),Últimos 12 partidos
+2026-12-06T13:15:34Z,FL1,4735185,2026-12-06T16:15:00Z,Rennes,Brest,away,150,1,Valla invicta,4 (33%),Últimos 12 partidos
+2026-12-06T13:15:34Z,FL1,4735185,2026-12-06T16:15:00Z,Rennes,Brest,away,153,2,Goles convertidos,1.67,Últimos 12 partidos
+2026-12-06T13:15:34Z,FL1,4735185,2026-12-06T16:15:00Z,Rennes,Brest,away,156,2,Goles recibidos,1,Últimos 12 partidos
+2026-12-06T13:15:34Z,FL1,4735185,2026-12-06T16:15:00Z,Rennes,Brest,away,159,2,Goles esperados,1.69,Últimos 12 partidos
+2026-12-06T13:15:34Z,FL1,4735185,2026-12-06T16:15:00Z,Rennes,Brest,away,162,2,Goles esperados recibidos,1.16,Últimos 12 partidos
+2026-12-06T13:15:34Z,FL1,4735185,2026-12-06T16:15:00Z,Rennes,Brest,away,165,2,Remates,16,Últimos 12 partidos
+2026-12-06T13:15:34Z,FL1,4735185,2026-12-06T16:15:00Z,Rennes,Brest,away,168,2,Remates al arco,5.25,Últimos 12 partidos
+2026-12-06T13:15:34Z,FL1,4735185,2026-12-06T16:15:00Z,Rennes,Brest,away,171,2,Saques de Esquina,3.75,Últimos 12 partidos
+2026-12-06T13:15:34Z,FL1,4735185,2026-12-06T16:15:00Z,Rennes,Brest,away,174,2,Tarjetas,1.42,Últimos 12 partidos
+2026-12-06T13:15:34Z,FL1,4735185,2026-12-06T16:15:00Z,Rennes,Brest,away,175,2,Penales convertidos/penales ejecutados,3/2,Últimos 12 partidos
