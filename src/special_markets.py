@@ -259,10 +259,15 @@ def walk_forward_xg(codes: list[str] | None = None) -> pd.DataFrame:
                 except Exception:
                     continue
                 for _, m in del_dia.iterrows():
-                    f = fuerza
-                    if code in config.CUP_STYLE_COMPETITIONS and not {m["home_team"], m["away_team"]} <= set(f.index):
+                    f, prestados = fuerza, {}
+                    # Copas: igual que la app (matchday_predictions), los equipos con
+                    # poca muestra propia (o un rol sin partidos) usan su forma en su
+                    # liga. Antes solo se hacía si el equipo no aparecía en absoluto, y
+                    # la fase de liga de Europa League (1-4 partidos por equipo) quedaba
+                    # casi entera fuera del análisis (8 de 78 partidos, dic-2026).
+                    if code in config.CUP_STYLE_COMPETITIONS:
                         try:
-                            f, _ = fill_missing_with_domestic_strength(
+                            f, prestados = fill_missing_with_domestic_strength(
                                 f, {m["home_team"], m["away_team"]}, [season, season - 1], before=dia)
                         except Exception:
                             pass
@@ -270,7 +275,9 @@ def walk_forward_xg(codes: list[str] | None = None) -> pd.DataFrame:
                         hx, ax = expected_goals(f, m["home_team"], m["away_team"])
                     except KeyError:
                         continue
-                    previos_de = lambda t: int(f.loc[t, "home_played"] + f.loc[t, "away_played"])  # noqa: E731
+                    # Con la forma de su liga, el equipo cuenta como con muestra suficiente.
+                    previos_de = lambda t: max(int(f.loc[t, "home_played"] + f.loc[t, "away_played"]),  # noqa: E731
+                                               MIN_PREV_MATCHES if t in prestados else 0)
                     filas.append({
                         "competition": code, "season": season, "utc_date": m["utc_date"],
                         "home_team": m["home_team"], "away_team": m["away_team"],
