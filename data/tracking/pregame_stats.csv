@@ -4623,3 +4623,139 @@ fetched_at,competition,game_id,utc_date,home_team,away_team,side,stat_id,group,n
 2026-12-06T10:00:26Z,PD,4750766,2026-12-06T13:00:00Z,Osasuna,Elche,away,171,2,Saques de Esquina,5.19,Últimos 17 partidos
 2026-12-06T10:00:26Z,PD,4750766,2026-12-06T13:00:00Z,Osasuna,Elche,away,174,2,Tarjetas,2.76,Últimos 17 partidos
 2026-12-06T10:00:26Z,PD,4750766,2026-12-06T13:00:00Z,Osasuna,Elche,away,175,2,Penales convertidos/penales ejecutados,4/4,Últimos 17 partidos
+2026-12-06T11:00:35Z,PL,4741964,2026-12-06T14:00:00Z,Newcastle United,Sunderland,home,141,1,Partidos ganados,7 (44%),Últimos 16 partidos
+2026-12-06T11:00:35Z,PL,4741964,2026-12-06T14:00:00Z,Newcastle United,Sunderland,home,142,1,Ambos equipos marcaron,10 (62%),Últimos 16 partidos
+2026-12-06T11:00:35Z,PL,4741964,2026-12-06T14:00:00Z,Newcastle United,Sunderland,home,143,1,Más de 2.5 goles,9 (56%),Últimos 16 partidos
+2026-12-06T11:00:35Z,PL,4741964,2026-12-06T14:00:00Z,Newcastle United,Sunderland,home,144,1,Marcó primero,8/16 (50%),Últimos 16 partidos
+2026-12-06T11:00:35Z,PL,4741964,2026-12-06T14:00:00Z,Newcastle United,Sunderland,home,146,1,Recibió gol primero,8/16 (50%),Últimos 16 partidos
+2026-12-06T11:00:35Z,PL,4741964,2026-12-06T14:00:00Z,Newcastle United,Sunderland,home,148,1,Empató o Ganó,11 (69%),Últimos 16 partidos
+2026-12-06T11:00:35Z,PL,4741964,2026-12-06T14:00:00Z,Newcastle United,Sunderland,home,149,1,Vencedor al entretiempo,4 (25%),Últimos 16 partidos
+2026-12-06T11:00:35Z,PL,4741964,2026-12-06T14:00:00Z,Newcastle United,Sunderland,home,150,1,Valla invicta,4 (25%),Últimos 16 partidos
+2026-12-06T11:00:35Z,PL,4741964,2026-12-06T14:00:00Z,Newcastle United,Sunderland,home,153,2,Goles convertidos,1.44,Últimos 16 partidos
+2026-12-06T11:00:35Z,PL,4741964,2026-12-06T14:00:00Z,Newcastle United,Sunderland,home,156,2,Goles recibidos,1.5,Últimos 16 partidos
+2026-12-06T11:00:35Z,PL,4741964,2026-12-06T14:00:00Z,Newcastle United,Sunderland,home,159,2,Goles esperados,1.42,Últimos 16 partidos
+2026-12-06T11:00:35Z,PL,4741964,2026-12-06T14:00:00Z,Newcastle United,Sunderland,home,162,2,Goles esperados recibidos,1.42,Últimos 16 partidos
+2026-12-06T11:00:35Z,PL,4741964,2026-12-06T14:00:00Z,Newcastle United,Sunderland,home,165,2,Remates,13.75,Últimos 16 partidos
+2026-12-06T11:00:35Z,PL,4741964,2026-12-06T14:00:00Z,Newcastle United,Sunderland,home,168,2,Remates al arco,4.19,Últimos 16 partidos
+2026-12-06T11:00:35Z,PL,4741964,2026-12-06T14:00:00Z,Newcastle United,Sunderland,home,171,2,Saques de Esquina,5.56,Últimos 16 partidos
+2026-12-06T11:00:35Z,PL,4741964,2026-12-06T14:00:00Z,Newcastle United,Sunderland,home,174,2,Tarjetas,2.75,Últimos 16 partidos
+2026-12-06T11:00:35Z,PL,4741964,2026-12-06T14:00:00Z,Newcastle United,Sunderland,home,175,2,Penales convertidos/penales ejecutados,1/2,Últimos 16 partidos
+2026-12-06T11:00:35Z,PL,4741964,2026-12-06T14:00:00Z,Newcastle United,Sunderland,away,141,1,Partidos ganados,7 (33%),Últimos 21 partidos
+2026-12-06T11:00:35Z,PL,4741964,2026-12-06T14:00:00Z,Newcastle United,Sunderland,away,142,1,Ambos equipos marcaron,10 (48%),Últimos 21 partidos
+2026-12-06T11:00:35Z,PL,4741964,2026-12-06T14:00:00Z,Newcastle United,Sunderland,away,143,1,Más de 2.5 goles,7 (33%),Últimos 21 partidos
+2026-12-06T11:00:35Z,PL,4741964,2026-12-06T14:00:00Z,Newcastle United,Sunderland,away,144,1,Marcó primero,8/20 (40%),Últimos 21 partidos
+2026-12-06T11:00:35Z,PL,4741964,2026-12-06T14:00:00Z,Newcastle United,Sunderland,away,146,1,Recibió gol primero,10/20 (50%),Últimos 21 partidos
+2026-12-06T11:00:35Z,PL,4741964,2026-12-06T14:00:00Z,Newcastle United,Sunderland,away,148,1,Empató o Ganó,12 (57%),Últimos 21 partidos
+2026-12-06T11:00:35Z,PL,4741964,2026-12-06T14:00:00Z,Newcastle United,Sunderland,away,149,1,Vencedor al entretiempo,4 (19%),Últimos 21 partidos
+2026-12-06T11:00:35Z,PL,4741964,2026-12-06T14:00:00Z,Newcastle United,Sunderland,away,150,1,Valla invicta,7 (33%),Últimos 21 partidos
+2026-12-06T11:00:35Z,PL,4741964,2026-12-06T14:00:00Z,Newcastle United,Sunderland,away,153,2,Goles convertidos,1.05,Últimos 21 partidos
+2026-12-06T11:00:35Z,PL,4741964,2026-12-06T14:00:00Z,Newcastle United,Sunderland,away,156,2,Goles recibidos,1.43,Últimos 21 partidos
+2026-12-06T11:00:35Z,PL,4741964,2026-12-06T14:00:00Z,Newcastle United,Sunderland,away,159,2,Goles esperados,1.7,Últimos 21 partidos
+2026-12-06T11:00:35Z,PL,4741964,2026-12-06T14:00:00Z,Newcastle United,Sunderland,away,162,2,Goles esperados recibidos,1.47,Últimos 21 partidos
+2026-12-06T11:00:35Z,PL,4741964,2026-12-06T14:00:00Z,Newcastle United,Sunderland,away,165,2,Remates,13.86,Últimos 21 partidos
+2026-12-06T11:00:35Z,PL,4741964,2026-12-06T14:00:00Z,Newcastle United,Sunderland,away,168,2,Remates al arco,4.48,Últimos 21 partidos
+2026-12-06T11:00:35Z,PL,4741964,2026-12-06T14:00:00Z,Newcastle United,Sunderland,away,171,2,Saques de Esquina,4.52,Últimos 21 partidos
+2026-12-06T11:00:35Z,PL,4741964,2026-12-06T14:00:00Z,Newcastle United,Sunderland,away,174,2,Tarjetas,1.9,Últimos 21 partidos
+2026-12-06T11:00:35Z,PL,4741964,2026-12-06T14:00:00Z,Newcastle United,Sunderland,away,175,2,Penales convertidos/penales ejecutados,4/5,Últimos 21 partidos
+2026-12-06T11:00:35Z,PL,4741967,2026-12-06T14:00:00Z,Everton,Fulham,home,141,1,Partidos ganados,7 (44%),Últimos 16 partidos
+2026-12-06T11:00:35Z,PL,4741967,2026-12-06T14:00:00Z,Everton,Fulham,home,142,1,Ambos equipos marcaron,7 (44%),Últimos 16 partidos
+2026-12-06T11:00:35Z,PL,4741967,2026-12-06T14:00:00Z,Everton,Fulham,home,143,1,Más de 2.5 goles,7 (44%),Últimos 16 partidos
+2026-12-06T11:00:35Z,PL,4741967,2026-12-06T14:00:00Z,Everton,Fulham,home,144,1,Marcó primero,7 (44%),Últimos 16 partidos
+2026-12-06T11:00:35Z,PL,4741967,2026-12-06T14:00:00Z,Everton,Fulham,home,146,1,Recibió gol primero,8 (50%),Últimos 16 partidos
+2026-12-06T11:00:35Z,PL,4741967,2026-12-06T14:00:00Z,Everton,Fulham,home,148,1,Empató o Ganó,12 (75%),Últimos 16 partidos
+2026-12-06T11:00:35Z,PL,4741967,2026-12-06T14:00:00Z,Everton,Fulham,home,149,1,Vencedor al entretiempo,5 (31%),Últimos 16 partidos
+2026-12-06T11:00:35Z,PL,4741967,2026-12-06T14:00:00Z,Everton,Fulham,home,150,1,Valla invicta,6 (38%),Últimos 16 partidos
+2026-12-06T11:00:35Z,PL,4741967,2026-12-06T14:00:00Z,Everton,Fulham,home,153,2,Goles convertidos,1.38,Últimos 16 partidos
+2026-12-06T11:00:35Z,PL,4741967,2026-12-06T14:00:00Z,Everton,Fulham,home,156,2,Goles recibidos,1.12,Últimos 16 partidos
+2026-12-06T11:00:35Z,PL,4741967,2026-12-06T14:00:00Z,Everton,Fulham,home,159,2,Goles esperados,1.56,Últimos 16 partidos
+2026-12-06T11:00:35Z,PL,4741967,2026-12-06T14:00:00Z,Everton,Fulham,home,162,2,Goles esperados recibidos,1.44,Últimos 16 partidos
+2026-12-06T11:00:35Z,PL,4741967,2026-12-06T14:00:00Z,Everton,Fulham,home,165,2,Remates,14.38,Últimos 16 partidos
+2026-12-06T11:00:35Z,PL,4741967,2026-12-06T14:00:00Z,Everton,Fulham,home,168,2,Remates al arco,5,Últimos 16 partidos
+2026-12-06T11:00:35Z,PL,4741967,2026-12-06T14:00:00Z,Everton,Fulham,home,171,2,Saques de Esquina,4.69,Últimos 16 partidos
+2026-12-06T11:00:35Z,PL,4741967,2026-12-06T14:00:00Z,Everton,Fulham,home,174,2,Tarjetas,2,Últimos 16 partidos
+2026-12-06T11:00:35Z,PL,4741967,2026-12-06T14:00:00Z,Everton,Fulham,home,175,2,Penales convertidos/penales ejecutados,0/0,Últimos 16 partidos
+2026-12-06T11:00:35Z,PL,4741967,2026-12-06T14:00:00Z,Everton,Fulham,away,141,1,Partidos ganados,4 (25%),Últimos 16 partidos
+2026-12-06T11:00:35Z,PL,4741967,2026-12-06T14:00:00Z,Everton,Fulham,away,142,1,Ambos equipos marcaron,10 (62%),Últimos 16 partidos
+2026-12-06T11:00:35Z,PL,4741967,2026-12-06T14:00:00Z,Everton,Fulham,away,143,1,Más de 2.5 goles,6 (38%),Últimos 16 partidos
+2026-12-06T11:00:35Z,PL,4741967,2026-12-06T14:00:00Z,Everton,Fulham,away,144,1,Marcó primero,9 (56%),Últimos 16 partidos
+2026-12-06T11:00:35Z,PL,4741967,2026-12-06T14:00:00Z,Everton,Fulham,away,146,1,Recibió gol primero,6 (38%),Últimos 16 partidos
+2026-12-06T11:00:35Z,PL,4741967,2026-12-06T14:00:00Z,Everton,Fulham,away,148,1,Empató o Ganó,10 (62%),Últimos 16 partidos
+2026-12-06T11:00:35Z,PL,4741967,2026-12-06T14:00:00Z,Everton,Fulham,away,149,1,Vencedor al entretiempo,5 (31%),Últimos 16 partidos
+2026-12-06T11:00:35Z,PL,4741967,2026-12-06T14:00:00Z,Everton,Fulham,away,150,1,Valla invicta,4 (25%),Últimos 16 partidos
+2026-12-06T11:00:35Z,PL,4741967,2026-12-06T14:00:00Z,Everton,Fulham,away,153,2,Goles convertidos,1.19,Últimos 16 partidos
+2026-12-06T11:00:35Z,PL,4741967,2026-12-06T14:00:00Z,Everton,Fulham,away,156,2,Goles recibidos,1.19,Últimos 16 partidos
+2026-12-06T11:00:35Z,PL,4741967,2026-12-06T14:00:00Z,Everton,Fulham,away,159,2,Goles esperados,1.49,Últimos 16 partidos
+2026-12-06T11:00:35Z,PL,4741967,2026-12-06T14:00:00Z,Everton,Fulham,away,162,2,Goles esperados recibidos,1.18,Últimos 16 partidos
+2026-12-06T11:00:35Z,PL,4741967,2026-12-06T14:00:00Z,Everton,Fulham,away,165,2,Remates,13.25,Últimos 16 partidos
+2026-12-06T11:00:35Z,PL,4741967,2026-12-06T14:00:00Z,Everton,Fulham,away,168,2,Remates al arco,4.62,Últimos 16 partidos
+2026-12-06T11:00:35Z,PL,4741967,2026-12-06T14:00:00Z,Everton,Fulham,away,171,2,Saques de Esquina,5.88,Últimos 16 partidos
+2026-12-06T11:00:35Z,PL,4741967,2026-12-06T14:00:00Z,Everton,Fulham,away,174,2,Tarjetas,1.88,Últimos 16 partidos
+2026-12-06T11:00:35Z,PL,4741967,2026-12-06T14:00:00Z,Everton,Fulham,away,175,2,Penales convertidos/penales ejecutados,1/1,Últimos 16 partidos
+2026-12-06T11:00:35Z,SA,4732605,2026-12-06T14:00:00Z,Lazio,Atalanta,home,141,1,Partidos ganados,11 (79%),Últimos 14 partidos
+2026-12-06T11:00:35Z,SA,4732605,2026-12-06T14:00:00Z,Lazio,Atalanta,home,142,1,Ambos equipos marcaron,8 (57%),Últimos 14 partidos
+2026-12-06T11:00:35Z,SA,4732605,2026-12-06T14:00:00Z,Lazio,Atalanta,home,143,1,Más de 2.5 goles,9 (64%),Últimos 14 partidos
+2026-12-06T11:00:35Z,SA,4732605,2026-12-06T14:00:00Z,Lazio,Atalanta,home,144,1,Marcó primero,11 (79%),Últimos 14 partidos
+2026-12-06T11:00:35Z,SA,4732605,2026-12-06T14:00:00Z,Lazio,Atalanta,home,146,1,Recibió gol primero,3 (21%),Últimos 14 partidos
+2026-12-06T11:00:35Z,SA,4732605,2026-12-06T14:00:00Z,Lazio,Atalanta,home,148,1,Empató o Ganó,13 (93%),Últimos 14 partidos
+2026-12-06T11:00:35Z,SA,4732605,2026-12-06T14:00:00Z,Lazio,Atalanta,home,149,1,Vencedor al entretiempo,8 (57%),Últimos 14 partidos
+2026-12-06T11:00:35Z,SA,4732605,2026-12-06T14:00:00Z,Lazio,Atalanta,home,150,1,Valla invicta,5 (36%),Últimos 14 partidos
+2026-12-06T11:00:35Z,SA,4732605,2026-12-06T14:00:00Z,Lazio,Atalanta,home,153,2,Goles convertidos,2.14,Últimos 14 partidos
+2026-12-06T11:00:35Z,SA,4732605,2026-12-06T14:00:00Z,Lazio,Atalanta,home,156,2,Goles recibidos,0.86,Últimos 14 partidos
+2026-12-06T11:00:35Z,SA,4732605,2026-12-06T14:00:00Z,Lazio,Atalanta,home,159,2,Goles esperados,1.55,Últimos 14 partidos
+2026-12-06T11:00:35Z,SA,4732605,2026-12-06T14:00:00Z,Lazio,Atalanta,home,162,2,Goles esperados recibidos,1.17,Últimos 14 partidos
+2026-12-06T11:00:35Z,SA,4732605,2026-12-06T14:00:00Z,Lazio,Atalanta,home,165,2,Remates,14.5,Últimos 14 partidos
+2026-12-06T11:00:35Z,SA,4732605,2026-12-06T14:00:00Z,Lazio,Atalanta,home,168,2,Remates al arco,4.64,Últimos 14 partidos
+2026-12-06T11:00:35Z,SA,4732605,2026-12-06T14:00:00Z,Lazio,Atalanta,home,171,2,Saques de Esquina,5.5,Últimos 14 partidos
+2026-12-06T11:00:35Z,SA,4732605,2026-12-06T14:00:00Z,Lazio,Atalanta,home,174,2,Tarjetas,1.5,Últimos 14 partidos
+2026-12-06T11:00:35Z,SA,4732605,2026-12-06T14:00:00Z,Lazio,Atalanta,home,175,2,Penales convertidos/penales ejecutados,1/3,Últimos 14 partidos
+2026-12-06T11:00:35Z,SA,4732605,2026-12-06T14:00:00Z,Lazio,Atalanta,away,141,1,Partidos ganados,8 (44%),Últimos 18 partidos
+2026-12-06T11:00:35Z,SA,4732605,2026-12-06T14:00:00Z,Lazio,Atalanta,away,142,1,Ambos equipos marcaron,11 (61%),Últimos 18 partidos
+2026-12-06T11:00:35Z,SA,4732605,2026-12-06T14:00:00Z,Lazio,Atalanta,away,143,1,Más de 2.5 goles,11 (61%),Últimos 18 partidos
+2026-12-06T11:00:35Z,SA,4732605,2026-12-06T14:00:00Z,Lazio,Atalanta,away,144,1,Marcó primero,9 (50%),Últimos 18 partidos
+2026-12-06T11:00:35Z,SA,4732605,2026-12-06T14:00:00Z,Lazio,Atalanta,away,146,1,Recibió gol primero,8 (44%),Últimos 18 partidos
+2026-12-06T11:00:35Z,SA,4732605,2026-12-06T14:00:00Z,Lazio,Atalanta,away,148,1,Empató o Ganó,13 (72%),Últimos 18 partidos
+2026-12-06T11:00:35Z,SA,4732605,2026-12-06T14:00:00Z,Lazio,Atalanta,away,149,1,Vencedor al entretiempo,6 (33%),Últimos 18 partidos
+2026-12-06T11:00:35Z,SA,4732605,2026-12-06T14:00:00Z,Lazio,Atalanta,away,150,1,Valla invicta,4 (22%),Últimos 18 partidos
+2026-12-06T11:00:35Z,SA,4732605,2026-12-06T14:00:00Z,Lazio,Atalanta,away,153,2,Goles convertidos,1.61,Últimos 18 partidos
+2026-12-06T11:00:35Z,SA,4732605,2026-12-06T14:00:00Z,Lazio,Atalanta,away,156,2,Goles recibidos,1.56,Últimos 18 partidos
+2026-12-06T11:00:35Z,SA,4732605,2026-12-06T14:00:00Z,Lazio,Atalanta,away,159,2,Goles esperados,1.61,Últimos 18 partidos
+2026-12-06T11:00:35Z,SA,4732605,2026-12-06T14:00:00Z,Lazio,Atalanta,away,162,2,Goles esperados recibidos,1.6,Últimos 18 partidos
+2026-12-06T11:00:35Z,SA,4732605,2026-12-06T14:00:00Z,Lazio,Atalanta,away,165,2,Remates,14.39,Últimos 18 partidos
+2026-12-06T11:00:35Z,SA,4732605,2026-12-06T14:00:00Z,Lazio,Atalanta,away,168,2,Remates al arco,5.44,Últimos 18 partidos
+2026-12-06T11:00:35Z,SA,4732605,2026-12-06T14:00:00Z,Lazio,Atalanta,away,171,2,Saques de Esquina,4.78,Últimos 18 partidos
+2026-12-06T11:00:35Z,SA,4732605,2026-12-06T14:00:00Z,Lazio,Atalanta,away,174,2,Tarjetas,1.17,Últimos 18 partidos
+2026-12-06T11:00:35Z,SA,4732605,2026-12-06T14:00:00Z,Lazio,Atalanta,away,175,2,Penales convertidos/penales ejecutados,3/4,Últimos 18 partidos
+2026-12-06T11:00:35Z,FL1,4735182,2026-12-06T14:00:00Z,Troyes,Lyon,home,141,1,Partidos ganados,3 (25%),Últimos 12 partidos
+2026-12-06T11:00:35Z,FL1,4735182,2026-12-06T14:00:00Z,Troyes,Lyon,home,142,1,Ambos equipos marcaron,5 (42%),Últimos 12 partidos
+2026-12-06T11:00:35Z,FL1,4735182,2026-12-06T14:00:00Z,Troyes,Lyon,home,143,1,Más de 2.5 goles,5 (42%),Últimos 12 partidos
+2026-12-06T11:00:35Z,FL1,4735182,2026-12-06T14:00:00Z,Troyes,Lyon,home,144,1,Marcó primero,3 (25%),Últimos 12 partidos
+2026-12-06T11:00:35Z,FL1,4735182,2026-12-06T14:00:00Z,Troyes,Lyon,home,146,1,Recibió gol primero,7 (58%),Últimos 12 partidos
+2026-12-06T11:00:35Z,FL1,4735182,2026-12-06T14:00:00Z,Troyes,Lyon,home,148,1,Empató o Ganó,5 (42%),Últimos 12 partidos
+2026-12-06T11:00:35Z,FL1,4735182,2026-12-06T14:00:00Z,Troyes,Lyon,home,149,1,Vencedor al entretiempo,2 (17%),Últimos 12 partidos
+2026-12-06T11:00:35Z,FL1,4735182,2026-12-06T14:00:00Z,Troyes,Lyon,home,150,1,Valla invicta,3 (25%),Últimos 12 partidos
+2026-12-06T11:00:35Z,FL1,4735182,2026-12-06T14:00:00Z,Troyes,Lyon,home,153,2,Goles convertidos,0.92,Últimos 12 partidos
+2026-12-06T11:00:35Z,FL1,4735182,2026-12-06T14:00:00Z,Troyes,Lyon,home,156,2,Goles recibidos,1.83,Últimos 12 partidos
+2026-12-06T11:00:35Z,FL1,4735182,2026-12-06T14:00:00Z,Troyes,Lyon,home,159,2,Goles esperados,1.07,Últimos 12 partidos
+2026-12-06T11:00:35Z,FL1,4735182,2026-12-06T14:00:00Z,Troyes,Lyon,home,162,2,Goles esperados recibidos,1.42,Últimos 12 partidos
+2026-12-06T11:00:35Z,FL1,4735182,2026-12-06T14:00:00Z,Troyes,Lyon,home,165,2,Remates,13.5,Últimos 12 partidos
+2026-12-06T11:00:35Z,FL1,4735182,2026-12-06T14:00:00Z,Troyes,Lyon,home,168,2,Remates al arco,3.5,Últimos 12 partidos
+2026-12-06T11:00:35Z,FL1,4735182,2026-12-06T14:00:00Z,Troyes,Lyon,home,171,2,Saques de Esquina,5.92,Últimos 12 partidos
+2026-12-06T11:00:35Z,FL1,4735182,2026-12-06T14:00:00Z,Troyes,Lyon,home,174,2,Tarjetas,1.75,Últimos 12 partidos
+2026-12-06T11:00:35Z,FL1,4735182,2026-12-06T14:00:00Z,Troyes,Lyon,home,175,2,Penales convertidos/penales ejecutados,2/1,Últimos 12 partidos
+2026-12-06T11:00:35Z,FL1,4735182,2026-12-06T14:00:00Z,Troyes,Lyon,away,141,1,Partidos ganados,5 (38%),Últimos 13 partidos
+2026-12-06T11:00:35Z,FL1,4735182,2026-12-06T14:00:00Z,Troyes,Lyon,away,142,1,Ambos equipos marcaron,5 (38%),Últimos 13 partidos
+2026-12-06T11:00:35Z,FL1,4735182,2026-12-06T14:00:00Z,Troyes,Lyon,away,143,1,Más de 2.5 goles,6 (46%),Últimos 13 partidos
+2026-12-06T11:00:35Z,FL1,4735182,2026-12-06T14:00:00Z,Troyes,Lyon,away,144,1,Marcó primero,6 (46%),Últimos 13 partidos
+2026-12-06T11:00:35Z,FL1,4735182,2026-12-06T14:00:00Z,Troyes,Lyon,away,146,1,Recibió gol primero,7 (54%),Últimos 13 partidos
+2026-12-06T11:00:35Z,FL1,4735182,2026-12-06T14:00:00Z,Troyes,Lyon,away,148,1,Empató o Ganó,8 (62%),Últimos 13 partidos
+2026-12-06T11:00:35Z,FL1,4735182,2026-12-06T14:00:00Z,Troyes,Lyon,away,149,1,Vencedor al entretiempo,5 (38%),Últimos 13 partidos
+2026-12-06T11:00:35Z,FL1,4735182,2026-12-06T14:00:00Z,Troyes,Lyon,away,150,1,Valla invicta,7 (54%),Últimos 13 partidos
+2026-12-06T11:00:35Z,FL1,4735182,2026-12-06T14:00:00Z,Troyes,Lyon,away,153,2,Goles convertidos,1.15,Últimos 13 partidos
+2026-12-06T11:00:35Z,FL1,4735182,2026-12-06T14:00:00Z,Troyes,Lyon,away,156,2,Goles recibidos,1.23,Últimos 13 partidos
+2026-12-06T11:00:35Z,FL1,4735182,2026-12-06T14:00:00Z,Troyes,Lyon,away,159,2,Goles esperados,1.17,Últimos 13 partidos
+2026-12-06T11:00:35Z,FL1,4735182,2026-12-06T14:00:00Z,Troyes,Lyon,away,162,2,Goles esperados recibidos,1.18,Últimos 13 partidos
+2026-12-06T11:00:35Z,FL1,4735182,2026-12-06T14:00:00Z,Troyes,Lyon,away,165,2,Remates,12.15,Últimos 13 partidos
+2026-12-06T11:00:35Z,FL1,4735182,2026-12-06T14:00:00Z,Troyes,Lyon,away,168,2,Remates al arco,4.69,Últimos 13 partidos
+2026-12-06T11:00:35Z,FL1,4735182,2026-12-06T14:00:00Z,Troyes,Lyon,away,171,2,Saques de Esquina,5,Últimos 13 partidos
+2026-12-06T11:00:35Z,FL1,4735182,2026-12-06T14:00:00Z,Troyes,Lyon,away,174,2,Tarjetas,1.62,Últimos 13 partidos
+2026-12-06T11:00:35Z,FL1,4735182,2026-12-06T14:00:00Z,Troyes,Lyon,away,175,2,Penales convertidos/penales ejecutados,0/1,Últimos 13 partidos
