@@ -41639,3 +41639,9 @@ game_id,side,minute,added_time,half,type,subtype,player
 4735185,home,90.0,3,2,Yellow Card,,Adrien Thomasson
 4735185,away,90.0,6,2,Woodwork,,Ludovic Ajorque
 4735185,away,90.0,7,2,Goal,Field Goal,Gautier Lloris
+4741962,home,28.0,0,1,Yellow Card,,James Maddison
+4741962,home,37.0,0,1,Goal,Field Goal,Mohammed Kudus
+4741962,home,38.0,0,1,Yellow Card,,Sandro Tonali
+4741962,away,43.0,0,1,Yellow Card,,Ezri Konsa
+4741962,away,74.0,0,2,Goal,Field Goal,Gabriel Magalhaes
+4741962,home,78.0,0,2,Woodwork,,Pedro Porro
