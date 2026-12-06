@@ -72146,3 +72146,119 @@ game_id,line_type_id,market,line,option,odds,opening_odds,won
 4735182,139,Total Shots On Target,7.5,Over,1.68,1.68,True
 4735182,13,Both Teams To Score 2nd Half,,Yes,3.2,3.1,True
 4735182,13,Both Teams To Score 2nd Half,,No,1.31,1.31,False
+4741964,1,Full Time Result,,1,1.73,1.98,False
+4741964,1,Full Time Result,,X,3.6,3.46,False
+4741964,1,Full Time Result,,2,5.0,3.46,True
+4741964,14,Double Chance,,1X,1.17,1.28,False
+4741964,14,Double Chance,,12,1.28,1.28,True
+4741964,14,Double Chance,,X2,2.05,1.79,True
+4741964,3,Total Goals In Match,2.5,Under,1.73,1.99,True
+4741964,3,Total Goals In Match,2.5,Over,1.98,1.79,False
+4741964,3,Total Goals In Match,1.5,Under,3.2,3.96,True
+4741964,3,Total Goals In Match,1.5,Over,1.31,1.24,False
+4741964,3,Total Goals In Match,3.5,Under,1.27,1.41,True
+4741964,3,Total Goals In Match,3.5,Over,3.5,3.01,False
+4741964,12,Both Teams To Score,,Yes,1.9,1.66,False
+4741964,12,Both Teams To Score,,No,1.77,2.09,True
+4741964,7,First To Score,,Home,1.56,1.72,False
+4741964,7,First To Score,,No Goal,9.0,12.0,False
+4741964,7,First To Score,,Away,2.73,2.24,True
+4741964,11,Asian Handicap,-0.75,Home,1.95,2.3,False
+4741964,11,Asian Handicap,-0.75,Away,1.9,1.6,True
+4741964,11,Asian Handicap,-0.5,Home,1.66,2.01,False
+4741964,11,Asian Handicap,-0.5,Away,2.14,1.81,True
+4741964,11,Asian Handicap,-1,Home,2.24,2.83,False
+4741964,11,Asian Handicap,-1,Away,1.62,1.39,True
+4741964,15,Draw No Bet,,Home,1.27,1.44,False
+4741964,15,Draw No Bet,,Away,3.4,2.61,True
+4741964,5,1st Half Result,,1,2.25,2.6,False
+4741964,5,1st Half Result,,X,2.15,2.25,False
+4741964,5,1st Half Result,,2,4.75,4.0,True
+4741964,6,2nd Half Result,,1,2.0,2.3,False
+4741964,6,2nd Half Result,,X,2.45,2.5,True
+4741964,6,2nd Half Result,,2,4.5,3.4,False
+4741964,9,1st Half Goals,0.5,Under,2.77,3.27,False
+4741964,9,1st Half Goals,0.5,Over,1.41,1.34,True
+4741964,9,1st Half Goals,1.5,Under,1.36,1.44,True
+4741964,9,1st Half Goals,1.5,Over,2.98,2.61,False
+4741964,137,Total Corners,9.5,Under,1.74,1.82,False
+4741964,137,Total Corners,9.5,Over,2.02,1.92,True
+4741964,127,Half Time Correct Score,0-0,Yes,2.77,3.28,False
+4741964,127,Half Time Correct Score,1-0,Yes,3.43,4.04,False
+4741964,127,Half Time Correct Score,0-1,Yes,6.0,5.46,True
+4741964,127,Half Time Correct Score,1-1,Yes,8.0,7.5,False
+4741964,127,Half Time Correct Score,2-0,Yes,8.5,10.0,False
+4741964,127,Half Time Correct Score,0-2,Yes,26.0,19.0,False
+4741964,127,Half Time Correct Score,2-1,Yes,19.0,19.0,False
+4741964,127,Half Time Correct Score,1-2,Yes,34.0,23.0,False
+4741964,127,Half Time Correct Score,2-2,Yes,51.0,51.0,False
+4741964,127,Half Time Correct Score,3-0,Yes,26.0,34.0,False
+4741964,127,Half Time Correct Score,0-3,Yes,81.0,51.0,False
+4741964,127,Half Time Correct Score,3-1,Yes,51.0,51.0,False
+4741964,127,Half Time Correct Score,1-3,Yes,101.0,67.0,False
+4741964,127,Half Time Correct Score,3-2,Yes,126.0,126.0,False
+4741964,127,Half Time Correct Score,2-3,Yes,201.0,151.0,False
+4741964,127,Half Time Correct Score,3-3,Yes,501.0,501.0,False
+4741964,127,Half Time Correct Score,0-4,Yes,501.0,251.0,False
+4741964,127,Half Time Correct Score,4-0,Yes,67.0,101.0,False
+4741964,127,Half Time Correct Score,4-1,Yes,151.0,151.0,False
+4741964,127,Half Time Correct Score,1-4,Yes,501.0,351.0,False
+4741964,127,Half Time Correct Score,4-2,Yes,501.0,451.0,False
+4741964,127,Half Time Correct Score,5-0,Yes,301.0,451.0,False
+4741964,127,Half Time Correct Score,5-1,Yes,501.0,501.0,False
+4741964,126,Correct Score,0-0,Yes,9.0,12.0,False
+4741964,126,Correct Score,1-0,Yes,6.0,9.5,False
+4741964,126,Correct Score,0-1,Yes,11.0,13.0,True
+4741964,126,Correct Score,1-1,Yes,7.0,7.5,False
+4741964,126,Correct Score,2-0,Yes,7.0,11.0,False
+4741964,126,Correct Score,0-2,Yes,23.0,21.0,False
+4741964,126,Correct Score,2-1,Yes,8.5,9.5,False
+4741964,126,Correct Score,1-2,Yes,15.0,13.0,False
+4741964,126,Correct Score,2-2,Yes,17.0,15.0,False
+4741964,126,Correct Score,3-0,Yes,12.0,21.0,False
+4741964,126,Correct Score,0-3,Yes,51.0,41.0,False
+4741964,126,Correct Score,3-1,Yes,15.0,17.0,False
+4741964,126,Correct Score,1-3,Yes,41.0,29.0,False
+4741964,126,Correct Score,3-2,Yes,29.0,26.0,False
+4741964,126,Correct Score,2-3,Yes,41.0,34.0,False
+4741964,126,Correct Score,3-3,Yes,51.0,41.0,False
+4741964,126,Correct Score,0-4,Yes,151.0,81.0,False
+4741964,126,Correct Score,4-0,Yes,26.0,41.0,False
+4741964,126,Correct Score,4-1,Yes,29.0,34.0,False
+4741964,126,Correct Score,1-4,Yes,101.0,67.0,False
+4741964,126,Correct Score,2-4,Yes,101.0,67.0,False
+4741964,126,Correct Score,4-2,Yes,51.0,51.0,False
+4741964,126,Correct Score,3-4,Yes,151.0,126.0,False
+4741964,126,Correct Score,4-3,Yes,101.0,81.0,False
+4741964,126,Correct Score,4-4,Yes,301.0,201.0,False
+4741964,126,Correct Score,5-0,Yes,51.0,81.0,False
+4741964,126,Correct Score,0-5,Yes,501.0,301.0,False
+4741964,126,Correct Score,1-5,Yes,401.0,201.0,False
+4741964,126,Correct Score,5-1,Yes,51.0,67.0,False
+4741964,126,Correct Score,5-2,Yes,101.0,101.0,False
+4741964,126,Correct Score,2-5,Yes,501.0,201.0,False
+4741964,126,Correct Score,5-3,Yes,251.0,201.0,False
+4741964,126,Correct Score,3-5,Yes,501.0,401.0,False
+4741964,126,Correct Score,6-0,Yes,126.0,201.0,False
+4741964,126,Correct Score,6-1,Yes,126.0,201.0,False
+4741964,126,Correct Score,6-2,Yes,251.0,301.0,False
+4741964,126,Correct Score,7-0,Yes,351.0,501.0,False
+4741964,126,Correct Score,7-1,Yes,501.0,501.0,False
+4741964,144,Home Team - Clean Sheet,,Yes,2.18,2.98,False
+4741964,144,Home Team - Clean Sheet,,No,1.6,1.35,True
+4741964,145,Away Team - Clean Sheet,,Yes,4.51,4.51,True
+4741964,145,Away Team - Clean Sheet,,No,1.18,1.18,False
+4741964,143,A Penalty In The Match,,Yes,3.96,3.96,True
+4741964,143,A Penalty In The Match,,No,1.21,1.21,False
+4741964,141,Total Cards,5.5,Under,1.83,1.72,False
+4741964,141,Total Cards,5.5,Over,1.83,2.0,True
+4741964,142,A Red Card in Match,,Yes,4.97,4.97,True
+4741964,142,A Red Card in Match,,No,1.16,1.16,False
+4741964,139,Total Shots On Target,8.5,Under,1.83,2.0,True
+4741964,139,Total Shots On Target,8.5,Over,1.83,1.72,False
+4741964,140,Total Offsides,2.5,Under,2.11,2.11,True
+4741964,140,Total Offsides,2.5,Over,1.68,1.68,False
+4741964,140,Total Offsides,3.5,Under,1.58,1.74,True
+4741964,140,Total Offsides,3.5,Over,2.27,2.02,False
+4741964,13,Both Teams To Score 2nd Half,,Yes,3.6,2.95,False
+4741964,13,Both Teams To Score 2nd Half,,No,1.25,1.34,True
