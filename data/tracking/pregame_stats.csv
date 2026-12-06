@@ -4759,3 +4759,37 @@ fetched_at,competition,game_id,utc_date,home_team,away_team,side,stat_id,group,n
 2026-12-06T11:00:35Z,FL1,4735182,2026-12-06T14:00:00Z,Troyes,Lyon,away,171,2,Saques de Esquina,5,Últimos 13 partidos
 2026-12-06T11:00:35Z,FL1,4735182,2026-12-06T14:00:00Z,Troyes,Lyon,away,174,2,Tarjetas,1.62,Últimos 13 partidos
 2026-12-06T11:00:35Z,FL1,4735182,2026-12-06T14:00:00Z,Troyes,Lyon,away,175,2,Penales convertidos/penales ejecutados,0/1,Últimos 13 partidos
+2026-12-06T11:30:24Z,BL1,4755318,2026-12-06T14:30:00Z,Schalke 04,Borussia Dortmund,home,141,1,Partidos ganados,1 (8%),Últimos 13 partidos
+2026-12-06T11:30:24Z,BL1,4755318,2026-12-06T14:30:00Z,Schalke 04,Borussia Dortmund,home,142,1,Ambos equipos marcaron,5 (38%),Últimos 13 partidos
+2026-12-06T11:30:24Z,BL1,4755318,2026-12-06T14:30:00Z,Schalke 04,Borussia Dortmund,home,143,1,Más de 2.5 goles,6 (46%),Últimos 13 partidos
+2026-12-06T11:30:24Z,BL1,4755318,2026-12-06T14:30:00Z,Schalke 04,Borussia Dortmund,home,144,1,Marcó primero,1/12 (8%),Últimos 13 partidos
+2026-12-06T11:30:24Z,BL1,4755318,2026-12-06T14:30:00Z,Schalke 04,Borussia Dortmund,home,146,1,Recibió gol primero,8/12 (67%),Últimos 13 partidos
+2026-12-06T11:30:24Z,BL1,4755318,2026-12-06T14:30:00Z,Schalke 04,Borussia Dortmund,home,148,1,Empató o Ganó,5 (38%),Últimos 13 partidos
+2026-12-06T11:30:24Z,BL1,4755318,2026-12-06T14:30:00Z,Schalke 04,Borussia Dortmund,home,149,1,Vencedor al entretiempo,1/12 (8%),Últimos 13 partidos
+2026-12-06T11:30:24Z,BL1,4755318,2026-12-06T14:30:00Z,Schalke 04,Borussia Dortmund,home,150,1,Valla invicta,3 (23%),Últimos 13 partidos
+2026-12-06T11:30:24Z,BL1,4755318,2026-12-06T14:30:00Z,Schalke 04,Borussia Dortmund,home,153,2,Goles convertidos,0.62,Últimos 13 partidos
+2026-12-06T11:30:24Z,BL1,4755318,2026-12-06T14:30:00Z,Schalke 04,Borussia Dortmund,home,156,2,Goles recibidos,1.77,Últimos 13 partidos
+2026-12-06T11:30:24Z,BL1,4755318,2026-12-06T14:30:00Z,Schalke 04,Borussia Dortmund,home,159,2,Goles esperados,1.23,Últimos 13 partidos
+2026-12-06T11:30:24Z,BL1,4755318,2026-12-06T14:30:00Z,Schalke 04,Borussia Dortmund,home,162,2,Goles esperados recibidos,1.97,Últimos 13 partidos
+2026-12-06T11:30:24Z,BL1,4755318,2026-12-06T14:30:00Z,Schalke 04,Borussia Dortmund,home,165,2,Remates,11.92,Últimos 13 partidos
+2026-12-06T11:30:24Z,BL1,4755318,2026-12-06T14:30:00Z,Schalke 04,Borussia Dortmund,home,168,2,Remates al arco,3.77,Últimos 13 partidos
+2026-12-06T11:30:24Z,BL1,4755318,2026-12-06T14:30:00Z,Schalke 04,Borussia Dortmund,home,171,2,Saques de Esquina,4,Últimos 13 partidos
+2026-12-06T11:30:24Z,BL1,4755318,2026-12-06T14:30:00Z,Schalke 04,Borussia Dortmund,home,174,2,Tarjetas,1.58,Últimos 13 partidos
+2026-12-06T11:30:24Z,BL1,4755318,2026-12-06T14:30:00Z,Schalke 04,Borussia Dortmund,home,175,2,Penales convertidos/penales ejecutados,1/1,Últimos 13 partidos
+2026-12-06T11:30:24Z,BL1,4755318,2026-12-06T14:30:00Z,Schalke 04,Borussia Dortmund,away,141,1,Partidos ganados,12 (63%),Últimos 19 partidos
+2026-12-06T11:30:24Z,BL1,4755318,2026-12-06T14:30:00Z,Schalke 04,Borussia Dortmund,away,142,1,Ambos equipos marcaron,12 (63%),Últimos 19 partidos
+2026-12-06T11:30:24Z,BL1,4755318,2026-12-06T14:30:00Z,Schalke 04,Borussia Dortmund,away,143,1,Más de 2.5 goles,13 (68%),Últimos 19 partidos
+2026-12-06T11:30:24Z,BL1,4755318,2026-12-06T14:30:00Z,Schalke 04,Borussia Dortmund,away,144,1,Marcó primero,13/19 (68%),Últimos 19 partidos
+2026-12-06T11:30:24Z,BL1,4755318,2026-12-06T14:30:00Z,Schalke 04,Borussia Dortmund,away,146,1,Recibió gol primero,5/19 (26%),Últimos 19 partidos
+2026-12-06T11:30:24Z,BL1,4755318,2026-12-06T14:30:00Z,Schalke 04,Borussia Dortmund,away,148,1,Empató o Ganó,16 (84%),Últimos 19 partidos
+2026-12-06T11:30:24Z,BL1,4755318,2026-12-06T14:30:00Z,Schalke 04,Borussia Dortmund,away,149,1,Vencedor al entretiempo,6/19 (32%),Últimos 19 partidos
+2026-12-06T11:30:24Z,BL1,4755318,2026-12-06T14:30:00Z,Schalke 04,Borussia Dortmund,away,150,1,Valla invicta,7 (37%),Últimos 19 partidos
+2026-12-06T11:30:24Z,BL1,4755318,2026-12-06T14:30:00Z,Schalke 04,Borussia Dortmund,away,153,2,Goles convertidos,1.95,Últimos 19 partidos
+2026-12-06T11:30:24Z,BL1,4755318,2026-12-06T14:30:00Z,Schalke 04,Borussia Dortmund,away,156,2,Goles recibidos,1.21,Últimos 19 partidos
+2026-12-06T11:30:24Z,BL1,4755318,2026-12-06T14:30:00Z,Schalke 04,Borussia Dortmund,away,159,2,Goles esperados,1.67,Últimos 19 partidos
+2026-12-06T11:30:24Z,BL1,4755318,2026-12-06T14:30:00Z,Schalke 04,Borussia Dortmund,away,162,2,Goles esperados recibidos,1.4,Últimos 19 partidos
+2026-12-06T11:30:24Z,BL1,4755318,2026-12-06T14:30:00Z,Schalke 04,Borussia Dortmund,away,165,2,Remates,15.74,Últimos 19 partidos
+2026-12-06T11:30:24Z,BL1,4755318,2026-12-06T14:30:00Z,Schalke 04,Borussia Dortmund,away,168,2,Remates al arco,5.53,Últimos 19 partidos
+2026-12-06T11:30:24Z,BL1,4755318,2026-12-06T14:30:00Z,Schalke 04,Borussia Dortmund,away,171,2,Saques de Esquina,5.95,Últimos 19 partidos
+2026-12-06T11:30:24Z,BL1,4755318,2026-12-06T14:30:00Z,Schalke 04,Borussia Dortmund,away,174,2,Tarjetas,1.63,Últimos 19 partidos
+2026-12-06T11:30:24Z,BL1,4755318,2026-12-06T14:30:00Z,Schalke 04,Borussia Dortmund,away,175,2,Penales convertidos/penales ejecutados,0/0,Últimos 19 partidos
