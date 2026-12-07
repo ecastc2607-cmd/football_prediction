@@ -5167,3 +5167,37 @@ fetched_at,competition,game_id,utc_date,home_team,away_team,side,stat_id,group,n
 2026-12-06T20:30:31Z,COL,4903672,2026-12-06T23:30:00Z,Once Caldas,Independiente Santa Fe,away,171,2,Saques de Esquina,4.53,Últimos 63 partidos
 2026-12-06T20:30:31Z,COL,4903672,2026-12-06T23:30:00Z,Once Caldas,Independiente Santa Fe,away,174,2,Tarjetas,2.43,Últimos 63 partidos
 2026-12-06T20:30:31Z,COL,4903672,2026-12-06T23:30:00Z,Once Caldas,Independiente Santa Fe,away,175,2,Penales convertidos/penales ejecutados,8/8,Últimos 63 partidos
+2026-12-07T14:30:29Z,SA,4732601,2026-12-07T17:30:00Z,Venezia,Sassuolo,home,141,1,Partidos ganados,3 (20%),Últimos 15 partidos
+2026-12-07T14:30:29Z,SA,4732601,2026-12-07T17:30:00Z,Venezia,Sassuolo,home,142,1,Ambos equipos marcaron,6 (40%),Últimos 15 partidos
+2026-12-07T14:30:29Z,SA,4732601,2026-12-07T17:30:00Z,Venezia,Sassuolo,home,143,1,Más de 2.5 goles,7 (47%),Últimos 15 partidos
+2026-12-07T14:30:29Z,SA,4732601,2026-12-07T17:30:00Z,Venezia,Sassuolo,home,144,1,Marcó primero,4 (27%),Últimos 15 partidos
+2026-12-07T14:30:29Z,SA,4732601,2026-12-07T17:30:00Z,Venezia,Sassuolo,home,146,1,Recibió gol primero,10 (67%),Últimos 15 partidos
+2026-12-07T14:30:29Z,SA,4732601,2026-12-07T17:30:00Z,Venezia,Sassuolo,home,148,1,Empató o Ganó,4 (27%),Últimos 15 partidos
+2026-12-07T14:30:29Z,SA,4732601,2026-12-07T17:30:00Z,Venezia,Sassuolo,home,149,1,Vencedor al entretiempo,0 (0%),Últimos 15 partidos
+2026-12-07T14:30:29Z,SA,4732601,2026-12-07T17:30:00Z,Venezia,Sassuolo,home,150,1,Valla invicta,2 (13%),Últimos 15 partidos
+2026-12-07T14:30:29Z,SA,4732601,2026-12-07T17:30:00Z,Venezia,Sassuolo,home,153,2,Goles convertidos,0.8,Últimos 15 partidos
+2026-12-07T14:30:29Z,SA,4732601,2026-12-07T17:30:00Z,Venezia,Sassuolo,home,156,2,Goles recibidos,1.93,Últimos 15 partidos
+2026-12-07T14:30:29Z,SA,4732601,2026-12-07T17:30:00Z,Venezia,Sassuolo,home,159,2,Goles esperados,1.41,Últimos 15 partidos
+2026-12-07T14:30:29Z,SA,4732601,2026-12-07T17:30:00Z,Venezia,Sassuolo,home,162,2,Goles esperados recibidos,1.71,Últimos 15 partidos
+2026-12-07T14:30:29Z,SA,4732601,2026-12-07T17:30:00Z,Venezia,Sassuolo,home,165,2,Remates,14.2,Últimos 15 partidos
+2026-12-07T14:30:29Z,SA,4732601,2026-12-07T17:30:00Z,Venezia,Sassuolo,home,168,2,Remates al arco,4.2,Últimos 15 partidos
+2026-12-07T14:30:29Z,SA,4732601,2026-12-07T17:30:00Z,Venezia,Sassuolo,home,171,2,Saques de Esquina,3.93,Últimos 15 partidos
+2026-12-07T14:30:29Z,SA,4732601,2026-12-07T17:30:00Z,Venezia,Sassuolo,home,174,2,Tarjetas,1.8,Últimos 15 partidos
+2026-12-07T14:30:29Z,SA,4732601,2026-12-07T17:30:00Z,Venezia,Sassuolo,home,175,2,Penales convertidos/penales ejecutados,0/1,Últimos 15 partidos
+2026-12-07T14:30:29Z,SA,4732601,2026-12-07T17:30:00Z,Venezia,Sassuolo,away,141,1,Partidos ganados,3 (19%),Últimos 16 partidos
+2026-12-07T14:30:29Z,SA,4732601,2026-12-07T17:30:00Z,Venezia,Sassuolo,away,142,1,Ambos equipos marcaron,11 (69%),Últimos 16 partidos
+2026-12-07T14:30:29Z,SA,4732601,2026-12-07T17:30:00Z,Venezia,Sassuolo,away,143,1,Más de 2.5 goles,11 (69%),Últimos 16 partidos
+2026-12-07T14:30:29Z,SA,4732601,2026-12-07T17:30:00Z,Venezia,Sassuolo,away,144,1,Marcó primero,6 (38%),Últimos 16 partidos
+2026-12-07T14:30:29Z,SA,4732601,2026-12-07T17:30:00Z,Venezia,Sassuolo,away,146,1,Recibió gol primero,9 (56%),Últimos 16 partidos
+2026-12-07T14:30:29Z,SA,4732601,2026-12-07T17:30:00Z,Venezia,Sassuolo,away,148,1,Empató o Ganó,7 (44%),Últimos 16 partidos
+2026-12-07T14:30:29Z,SA,4732601,2026-12-07T17:30:00Z,Venezia,Sassuolo,away,149,1,Vencedor al entretiempo,2 (12%),Últimos 16 partidos
+2026-12-07T14:30:29Z,SA,4732601,2026-12-07T17:30:00Z,Venezia,Sassuolo,away,150,1,Valla invicta,2 (12%),Últimos 16 partidos
+2026-12-07T14:30:29Z,SA,4732601,2026-12-07T17:30:00Z,Venezia,Sassuolo,away,153,2,Goles convertidos,1.31,Últimos 16 partidos
+2026-12-07T14:30:29Z,SA,4732601,2026-12-07T17:30:00Z,Venezia,Sassuolo,away,156,2,Goles recibidos,2.12,Últimos 16 partidos
+2026-12-07T14:30:29Z,SA,4732601,2026-12-07T17:30:00Z,Venezia,Sassuolo,away,159,2,Goles esperados,1.21,Últimos 16 partidos
+2026-12-07T14:30:29Z,SA,4732601,2026-12-07T17:30:00Z,Venezia,Sassuolo,away,162,2,Goles esperados recibidos,1.76,Últimos 16 partidos
+2026-12-07T14:30:29Z,SA,4732601,2026-12-07T17:30:00Z,Venezia,Sassuolo,away,165,2,Remates,13.38,Últimos 16 partidos
+2026-12-07T14:30:29Z,SA,4732601,2026-12-07T17:30:00Z,Venezia,Sassuolo,away,168,2,Remates al arco,4.38,Últimos 16 partidos
+2026-12-07T14:30:29Z,SA,4732601,2026-12-07T17:30:00Z,Venezia,Sassuolo,away,171,2,Saques de Esquina,4,Últimos 16 partidos
+2026-12-07T14:30:29Z,SA,4732601,2026-12-07T17:30:00Z,Venezia,Sassuolo,away,174,2,Tarjetas,1.38,Últimos 16 partidos
+2026-12-07T14:30:29Z,SA,4732601,2026-12-07T17:30:00Z,Venezia,Sassuolo,away,175,2,Penales convertidos/penales ejecutados,0/0,Últimos 16 partidos
