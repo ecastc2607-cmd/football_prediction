@@ -41716,3 +41716,14 @@ game_id,side,minute,added_time,half,type,subtype,player
 4903672,away,39.0,0,1,Goal,Field Goal,Omar Fernández
 4903672,home,64.0,0,2,Woodwork,,Helieyker Guzman
 4903672,away,90.0,1,2,Yellow Card,,Pablo Repetto
+4732601,away,11.0,0,1,Goal,Field Goal,Kieron Bowie
+4732601,away,18.0,0,1,Red Card,,Kieron Bowie
+4732601,home,22.0,0,1,Yellow Card,,Simon Sohm
+4732601,home,45.0,0,1,Yellow Card,,Matias Moreno
+4732601,home,48.0,0,2,Goal,Field Goal,Andrea Adorante
+4732601,home,49.0,0,2,Yellow Card,,Kike Pérez
+4732601,away,64.0,0,2,Yellow Card,,Armand Lauriente
+4732601,home,66.0,0,2,Yellow Card,,Gianluca Busio
+4732601,home,73.0,0,2,Goal,Field Goal,Andrea Adorante
+4732601,away,79.0,0,2,Yellow Card,,Duje Ćaleta-Car
+4732601,home,90.0,6,2,Yellow Card,,Antoine Hainaut
