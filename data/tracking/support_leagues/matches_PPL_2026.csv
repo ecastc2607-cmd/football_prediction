@@ -70,97 +70,97 @@ match_id,competition,season_start_year,matchday,utc_date,status,home_team,away_t
 567320,PPL,2026,8,2026-10-11T17:00:00Z,FINISHED,Sport Lisboa e Benfica,Vitória SC,SL Benfica,Vitória SC,2.0,0.0,1.0,0.0,HOME_TEAM
 567324,PPL,2026,8,2026-10-11T19:30:00Z,FINISHED,FC Arouca,CF Estrela da Amadora,Arouca,Amadora,1.0,0.0,1.0,0.0,HOME_TEAM
 567325,PPL,2026,8,2026-10-12T19:15:00Z,FINISHED,FC Famalicão,FC Alverca,Famalicão,Alverca,1.0,4.0,1.0,1.0,AWAY_TEAM
-567271,PPL,2026,2,2026-10-19T19:15:00Z,TIMED,Sporting Clube de Braga,Gil Vicente FC,Braga,Gil Vicente,,,,,
-567329,PPL,2026,9,2026-10-23T19:45:00Z,TIMED,Vitória SC,CS Marítimo,Vitória SC,Marítimo,,,,,
-567337,PPL,2026,9,2026-10-24T14:30:00Z,TIMED,CF Estrela da Amadora,Casa Pia AC,Amadora,Casa Pia,,,,,
-567333,PPL,2026,9,2026-10-24T17:00:00Z,TIMED,FC Alverca,FC Arouca,Alverca,Arouca,,,,,
-567335,PPL,2026,9,2026-10-24T19:30:00Z,TIMED,Gil Vicente FC,FC Porto,Gil Vicente,Porto,,,,,
-567336,PPL,2026,9,2026-10-25T15:30:00Z,TIMED,GD Estoril Praia,Moreirense FC,Estoril Praia,Moreirense,,,,,
-567330,PPL,2026,9,2026-10-25T18:00:00Z,TIMED,Rio Ave FC,FC Famalicão,Rio Ave,Famalicão,,,,,
-567334,PPL,2026,9,2026-10-25T18:00:00Z,TIMED,CD Nacional,Sporting Clube de Braga,CD Nacional,Braga,,,,,
-567332,PPL,2026,9,2026-10-25T20:30:00Z,TIMED,Sporting Clube de Portugal,Académico de Viseu FC,Sporting CP,Acad. Viseu,,,,,
-567331,PPL,2026,9,2026-10-26T18:45:00Z,TIMED,CD Santa Clara,Sport Lisboa e Benfica,Santa Clara,SL Benfica,,,,,
-567344,PPL,2026,10,2026-10-30T20:15:00Z,TIMED,Casa Pia AC,Sporting Clube de Portugal,Casa Pia,Sporting CP,,,,,
-567343,PPL,2026,10,2026-10-31T15:30:00Z,TIMED,Moreirense FC,CF Estrela da Amadora,Moreirense,Amadora,,,,,
-567338,PPL,2026,10,2026-10-31T20:30:00Z,TIMED,FC Porto,GD Estoril Praia,Porto,Estoril Praia,,,,,
-567341,PPL,2026,10,2026-11-01T15:30:00Z,TIMED,FC Arouca,CD Nacional,Arouca,CD Nacional,,,,,
-567340,PPL,2026,10,2026-11-01T18:00:00Z,TIMED,CS Marítimo,CD Santa Clara,Marítimo,Santa Clara,,,,,
-567345,PPL,2026,10,2026-11-01T18:00:00Z,TIMED,Académico de Viseu FC,Rio Ave FC,Acad. Viseu,Rio Ave,,,,,
-567339,PPL,2026,10,2026-11-01T20:30:00Z,TIMED,Sporting Clube de Braga,FC Famalicão,Braga,Famalicão,,,,,
-567342,PPL,2026,10,2026-11-02T20:15:00Z,TIMED,Sport Lisboa e Benfica,FC Alverca,SL Benfica,Alverca,,,,,
-567346,PPL,2026,10,2026-11-02T20:15:00Z,TIMED,Gil Vicente FC,Vitória SC,Gil Vicente,Vitória SC,,,,,
-567353,PPL,2026,11,2026-11-06T20:45:00Z,TIMED,FC Famalicão,FC Arouca,Famalicão,Arouca,,,,,
-567352,PPL,2026,11,2026-11-07T15:30:00Z,TIMED,CD Nacional,Académico de Viseu FC,CD Nacional,Acad. Viseu,,,,,
-567347,PPL,2026,11,2026-11-07T18:00:00Z,TIMED,FC Alverca,Casa Pia AC,Alverca,Casa Pia,,,,,
-567350,PPL,2026,11,2026-11-07T20:30:00Z,TIMED,Sporting Clube de Portugal,Moreirense FC,Sporting CP,Moreirense,,,,,
-567348,PPL,2026,11,2026-11-08T15:30:00Z,TIMED,GD Estoril Praia,CS Marítimo,Estoril Praia,Marítimo,,,,,
-567351,PPL,2026,11,2026-11-08T15:30:00Z,TIMED,CD Santa Clara,Gil Vicente FC,Santa Clara,Gil Vicente,,,,,
-567349,PPL,2026,11,2026-11-08T18:00:00Z,TIMED,Vitória SC,FC Porto,Vitória SC,Porto,,,,,
-567354,PPL,2026,11,2026-11-08T20:30:00Z,TIMED,Rio Ave FC,Sporting Clube de Braga,Rio Ave,Braga,,,,,
-567355,PPL,2026,11,2026-11-08T20:30:00Z,TIMED,CF Estrela da Amadora,Sport Lisboa e Benfica,Amadora,SL Benfica,,,,,
-567361,PPL,2026,12,2026-11-27T20:15:00Z,TIMED,CS Marítimo,CD Nacional,Marítimo,CD Nacional,,,,,
-567357,PPL,2026,12,2026-11-28T15:30:00Z,TIMED,Moreirense FC,CD Santa Clara,Moreirense,Santa Clara,,,,,
-567362,PPL,2026,12,2026-11-28T15:30:00Z,TIMED,FC Arouca,Rio Ave FC,Arouca,Rio Ave,,,,,
-567364,PPL,2026,12,2026-11-28T18:00:00Z,TIMED,Académico de Viseu FC,FC Alverca,Acad. Viseu,Alverca,,,,,
-567356,PPL,2026,12,2026-11-28T20:30:00Z,TIMED,Vitória SC,CF Estrela da Amadora,Vitória SC,Amadora,,,,,
-567363,PPL,2026,12,2026-11-29T18:00:00Z,TIMED,Gil Vicente FC,GD Estoril Praia,Gil Vicente,Estoril Praia,,,,,
-567358,PPL,2026,12,2026-11-29T20:30:00Z,TIMED,FC Porto,Sporting Clube de Portugal,Porto,Sporting CP,,,,,
-567359,PPL,2026,12,2026-11-30T20:15:00Z,TIMED,Casa Pia AC,Sporting Clube de Braga,Casa Pia,Braga,,,,,
-567360,PPL,2026,12,2026-11-30T20:15:00Z,TIMED,Sport Lisboa e Benfica,FC Famalicão,SL Benfica,Famalicão,,,,,
-567365,PPL,2026,13,2026-12-06T00:00:00Z,SCHEDULED,Sporting Clube de Portugal,CS Marítimo,Sporting CP,Marítimo,,,,,
-567366,PPL,2026,13,2026-12-06T00:00:00Z,SCHEDULED,CF Estrela da Amadora,Gil Vicente FC,Amadora,Gil Vicente,,,,,
-567367,PPL,2026,13,2026-12-06T00:00:00Z,SCHEDULED,FC Alverca,Moreirense FC,Alverca,Moreirense,,,,,
-567368,PPL,2026,13,2026-12-06T00:00:00Z,SCHEDULED,CD Santa Clara,FC Porto,Santa Clara,Porto,,,,,
-567369,PPL,2026,13,2026-12-06T00:00:00Z,SCHEDULED,CD Nacional,Sport Lisboa e Benfica,CD Nacional,SL Benfica,,,,,
-567370,PPL,2026,13,2026-12-06T00:00:00Z,SCHEDULED,GD Estoril Praia,Vitória SC,Estoril Praia,Vitória SC,,,,,
-567371,PPL,2026,13,2026-12-06T00:00:00Z,SCHEDULED,Rio Ave FC,Casa Pia AC,Rio Ave,Casa Pia,,,,,
-567372,PPL,2026,13,2026-12-06T00:00:00Z,SCHEDULED,Sporting Clube de Braga,FC Arouca,Braga,Arouca,,,,,
-567373,PPL,2026,13,2026-12-06T00:00:00Z,SCHEDULED,FC Famalicão,Académico de Viseu FC,Famalicão,Acad. Viseu,,,,,
-567374,PPL,2026,14,2026-12-13T00:00:00Z,SCHEDULED,CS Marítimo,Rio Ave FC,Marítimo,Rio Ave,,,,,
-567375,PPL,2026,14,2026-12-13T00:00:00Z,SCHEDULED,Académico de Viseu FC,FC Arouca,Acad. Viseu,Arouca,,,,,
-567376,PPL,2026,14,2026-12-13T00:00:00Z,SCHEDULED,Gil Vicente FC,Sporting Clube de Portugal,Gil Vicente,Sporting CP,,,,,
-567377,PPL,2026,14,2026-12-13T00:00:00Z,SCHEDULED,Casa Pia AC,CD Nacional,Casa Pia,CD Nacional,,,,,
-567378,PPL,2026,14,2026-12-13T00:00:00Z,SCHEDULED,Vitória SC,FC Alverca,Vitória SC,Alverca,,,,,
-567379,PPL,2026,14,2026-12-13T00:00:00Z,SCHEDULED,Moreirense FC,FC Famalicão,Moreirense,Famalicão,,,,,
-567380,PPL,2026,14,2026-12-13T00:00:00Z,SCHEDULED,GD Estoril Praia,CD Santa Clara,Estoril Praia,Santa Clara,,,,,
-567381,PPL,2026,14,2026-12-13T00:00:00Z,SCHEDULED,Sport Lisboa e Benfica,Sporting Clube de Braga,SL Benfica,Braga,,,,,
-567382,PPL,2026,14,2026-12-13T00:00:00Z,SCHEDULED,FC Porto,CF Estrela da Amadora,Porto,Amadora,,,,,
-567383,PPL,2026,15,2026-12-20T00:00:00Z,SCHEDULED,Rio Ave FC,Sport Lisboa e Benfica,Rio Ave,SL Benfica,,,,,
-567384,PPL,2026,15,2026-12-20T00:00:00Z,SCHEDULED,Sporting Clube de Braga,Académico de Viseu FC,Braga,Acad. Viseu,,,,,
-567385,PPL,2026,15,2026-12-20T00:00:00Z,SCHEDULED,Sporting Clube de Portugal,GD Estoril Praia,Sporting CP,Estoril Praia,,,,,
-567386,PPL,2026,15,2026-12-20T00:00:00Z,SCHEDULED,CF Estrela da Amadora,CS Marítimo,Amadora,Marítimo,,,,,
-567387,PPL,2026,15,2026-12-20T00:00:00Z,SCHEDULED,FC Famalicão,FC Porto,Famalicão,Porto,,,,,
-567388,PPL,2026,15,2026-12-20T00:00:00Z,SCHEDULED,FC Alverca,Gil Vicente FC,Alverca,Gil Vicente,,,,,
-567389,PPL,2026,15,2026-12-20T00:00:00Z,SCHEDULED,CD Santa Clara,Vitória SC,Santa Clara,Vitória SC,,,,,
-567390,PPL,2026,15,2026-12-20T00:00:00Z,SCHEDULED,CD Nacional,Moreirense FC,CD Nacional,Moreirense,,,,,
-567391,PPL,2026,15,2026-12-20T00:00:00Z,SCHEDULED,FC Arouca,Casa Pia AC,Arouca,Casa Pia,,,,,
-567392,PPL,2026,16,2026-12-27T00:00:00Z,SCHEDULED,Vitória SC,Rio Ave FC,Vitória SC,Rio Ave,,,,,
-567393,PPL,2026,16,2026-12-27T00:00:00Z,SCHEDULED,Casa Pia AC,FC Famalicão,Casa Pia,Famalicão,,,,,
-567394,PPL,2026,16,2026-12-27T00:00:00Z,SCHEDULED,FC Porto,CD Nacional,Porto,CD Nacional,,,,,
-567395,PPL,2026,16,2026-12-27T00:00:00Z,SCHEDULED,CD Santa Clara,CF Estrela da Amadora,Santa Clara,Amadora,,,,,
-567396,PPL,2026,16,2026-12-27T00:00:00Z,SCHEDULED,Moreirense FC,Académico de Viseu FC,Moreirense,Acad. Viseu,,,,,
-567397,PPL,2026,16,2026-12-27T00:00:00Z,SCHEDULED,Sport Lisboa e Benfica,Sporting Clube de Portugal,SL Benfica,Sporting CP,,,,,
-567398,PPL,2026,16,2026-12-27T00:00:00Z,SCHEDULED,Gil Vicente FC,FC Arouca,Gil Vicente,Arouca,,,,,
-567399,PPL,2026,16,2026-12-27T00:00:00Z,SCHEDULED,CS Marítimo,Sporting Clube de Braga,Marítimo,Braga,,,,,
-567400,PPL,2026,16,2026-12-27T00:00:00Z,SCHEDULED,GD Estoril Praia,FC Alverca,Estoril Praia,Alverca,,,,,
+567271,PPL,2026,2,2026-10-19T19:15:00Z,FINISHED,Sporting Clube de Braga,Gil Vicente FC,Braga,Gil Vicente,1.0,2.0,1.0,0.0,AWAY_TEAM
+567329,PPL,2026,9,2026-10-23T19:45:00Z,FINISHED,Vitória SC,CS Marítimo,Vitória SC,Marítimo,5.0,0.0,1.0,0.0,HOME_TEAM
+567337,PPL,2026,9,2026-10-24T14:30:00Z,FINISHED,CF Estrela da Amadora,Casa Pia AC,Amadora,Casa Pia,0.0,2.0,0.0,1.0,AWAY_TEAM
+567333,PPL,2026,9,2026-10-24T17:00:00Z,FINISHED,FC Alverca,FC Arouca,Alverca,Arouca,0.0,1.0,0.0,1.0,AWAY_TEAM
+567335,PPL,2026,9,2026-10-24T19:30:00Z,FINISHED,Gil Vicente FC,FC Porto,Gil Vicente,Porto,0.0,1.0,0.0,0.0,AWAY_TEAM
+567336,PPL,2026,9,2026-10-25T15:30:00Z,FINISHED,GD Estoril Praia,Moreirense FC,Estoril Praia,Moreirense,1.0,3.0,0.0,3.0,AWAY_TEAM
+567330,PPL,2026,9,2026-10-25T18:00:00Z,FINISHED,Rio Ave FC,FC Famalicão,Rio Ave,Famalicão,0.0,4.0,0.0,0.0,AWAY_TEAM
+567334,PPL,2026,9,2026-10-25T18:00:00Z,FINISHED,CD Nacional,Sporting Clube de Braga,CD Nacional,Braga,1.0,0.0,1.0,0.0,HOME_TEAM
+567332,PPL,2026,9,2026-10-25T20:30:00Z,FINISHED,Sporting Clube de Portugal,Académico de Viseu FC,Sporting CP,Acad. Viseu,1.0,2.0,0.0,1.0,AWAY_TEAM
+567331,PPL,2026,9,2026-10-26T18:45:00Z,FINISHED,CD Santa Clara,Sport Lisboa e Benfica,Santa Clara,SL Benfica,1.0,2.0,1.0,0.0,AWAY_TEAM
+567344,PPL,2026,10,2026-10-30T20:15:00Z,FINISHED,Casa Pia AC,Sporting Clube de Portugal,Casa Pia,Sporting CP,0.0,2.0,0.0,1.0,AWAY_TEAM
+567343,PPL,2026,10,2026-10-31T15:30:00Z,FINISHED,Moreirense FC,CF Estrela da Amadora,Moreirense,Amadora,2.0,1.0,0.0,0.0,HOME_TEAM
+567338,PPL,2026,10,2026-10-31T20:30:00Z,FINISHED,FC Porto,GD Estoril Praia,Porto,Estoril Praia,4.0,0.0,1.0,0.0,HOME_TEAM
+567341,PPL,2026,10,2026-11-01T15:30:00Z,FINISHED,FC Arouca,CD Nacional,Arouca,CD Nacional,1.0,0.0,0.0,0.0,HOME_TEAM
+567340,PPL,2026,10,2026-11-01T18:00:00Z,FINISHED,CS Marítimo,CD Santa Clara,Marítimo,Santa Clara,0.0,2.0,0.0,1.0,AWAY_TEAM
+567345,PPL,2026,10,2026-11-01T18:00:00Z,FINISHED,Académico de Viseu FC,Rio Ave FC,Acad. Viseu,Rio Ave,2.0,1.0,0.0,1.0,HOME_TEAM
+567339,PPL,2026,10,2026-11-01T20:30:00Z,FINISHED,Sporting Clube de Braga,FC Famalicão,Braga,Famalicão,3.0,0.0,0.0,0.0,HOME_TEAM
+567342,PPL,2026,10,2026-11-02T20:15:00Z,FINISHED,Sport Lisboa e Benfica,FC Alverca,SL Benfica,Alverca,1.0,0.0,0.0,0.0,HOME_TEAM
+567346,PPL,2026,10,2026-11-02T20:15:00Z,FINISHED,Gil Vicente FC,Vitória SC,Gil Vicente,Vitória SC,0.0,0.0,0.0,0.0,DRAW
+567353,PPL,2026,11,2026-11-06T20:45:00Z,FINISHED,FC Famalicão,FC Arouca,Famalicão,Arouca,1.0,0.0,0.0,0.0,HOME_TEAM
+567347,PPL,2026,11,2026-11-07T18:00:00Z,FINISHED,FC Alverca,Casa Pia AC,Alverca,Casa Pia,1.0,1.0,0.0,1.0,DRAW
+567350,PPL,2026,11,2026-11-07T20:30:00Z,FINISHED,Sporting Clube de Portugal,Moreirense FC,Sporting CP,Moreirense,1.0,0.0,0.0,0.0,HOME_TEAM
+567351,PPL,2026,11,2026-11-08T15:30:00Z,FINISHED,CD Santa Clara,Gil Vicente FC,Santa Clara,Gil Vicente,1.0,2.0,1.0,0.0,AWAY_TEAM
+567352,PPL,2026,11,2026-11-08T15:30:00Z,FINISHED,CD Nacional,Académico de Viseu FC,CD Nacional,Acad. Viseu,1.0,0.0,0.0,0.0,HOME_TEAM
+567349,PPL,2026,11,2026-11-08T18:00:00Z,FINISHED,Vitória SC,FC Porto,Vitória SC,Porto,1.0,2.0,0.0,1.0,AWAY_TEAM
+567354,PPL,2026,11,2026-11-08T20:30:00Z,FINISHED,Rio Ave FC,Sporting Clube de Braga,Rio Ave,Braga,0.0,1.0,0.0,0.0,AWAY_TEAM
+567355,PPL,2026,11,2026-11-08T20:30:00Z,FINISHED,CF Estrela da Amadora,Sport Lisboa e Benfica,Amadora,SL Benfica,2.0,3.0,0.0,1.0,AWAY_TEAM
+567361,PPL,2026,12,2026-11-27T20:15:00Z,FINISHED,CS Marítimo,CD Nacional,Marítimo,CD Nacional,1.0,2.0,0.0,1.0,AWAY_TEAM
+567357,PPL,2026,12,2026-11-28T15:30:00Z,FINISHED,Moreirense FC,CD Santa Clara,Moreirense,Santa Clara,0.0,2.0,0.0,1.0,AWAY_TEAM
+567362,PPL,2026,12,2026-11-28T15:30:00Z,FINISHED,FC Arouca,Rio Ave FC,Arouca,Rio Ave,0.0,0.0,0.0,0.0,DRAW
+567364,PPL,2026,12,2026-11-28T18:00:00Z,FINISHED,Académico de Viseu FC,FC Alverca,Acad. Viseu,Alverca,1.0,2.0,0.0,1.0,AWAY_TEAM
+567356,PPL,2026,12,2026-11-28T20:30:00Z,FINISHED,Vitória SC,CF Estrela da Amadora,Vitória SC,Amadora,1.0,1.0,1.0,1.0,DRAW
+567363,PPL,2026,12,2026-11-29T18:00:00Z,FINISHED,Gil Vicente FC,GD Estoril Praia,Gil Vicente,Estoril Praia,4.0,1.0,1.0,0.0,HOME_TEAM
+567358,PPL,2026,12,2026-11-29T20:30:00Z,FINISHED,FC Porto,Sporting Clube de Portugal,Porto,Sporting CP,2.0,0.0,2.0,0.0,HOME_TEAM
+567359,PPL,2026,12,2026-11-30T20:15:00Z,FINISHED,Casa Pia AC,Sporting Clube de Braga,Casa Pia,Braga,1.0,1.0,1.0,0.0,DRAW
+567360,PPL,2026,12,2026-11-30T20:15:00Z,FINISHED,Sport Lisboa e Benfica,FC Famalicão,SL Benfica,Famalicão,4.0,0.0,1.0,0.0,HOME_TEAM
+567365,PPL,2026,13,2026-12-04T20:15:00Z,FINISHED,Sporting Clube de Portugal,CS Marítimo,Sporting CP,Marítimo,3.0,2.0,1.0,2.0,HOME_TEAM
+567369,PPL,2026,13,2026-12-05T15:30:00Z,FINISHED,CD Nacional,Sport Lisboa e Benfica,CD Nacional,SL Benfica,0.0,4.0,0.0,2.0,AWAY_TEAM
+567368,PPL,2026,13,2026-12-05T18:00:00Z,FINISHED,CD Santa Clara,FC Porto,Santa Clara,Porto,2.0,2.0,0.0,0.0,DRAW
+567372,PPL,2026,13,2026-12-05T20:30:00Z,FINISHED,Sporting Clube de Braga,FC Arouca,Braga,Arouca,3.0,2.0,2.0,1.0,HOME_TEAM
+567366,PPL,2026,13,2026-12-06T15:30:00Z,FINISHED,CF Estrela da Amadora,Gil Vicente FC,Amadora,Gil Vicente,1.0,0.0,1.0,0.0,HOME_TEAM
+567371,PPL,2026,13,2026-12-06T15:30:00Z,FINISHED,Rio Ave FC,Casa Pia AC,Rio Ave,Casa Pia,2.0,2.0,2.0,1.0,DRAW
+567370,PPL,2026,13,2026-12-06T18:00:00Z,FINISHED,GD Estoril Praia,Vitória SC,Estoril Praia,Vitória SC,0.0,0.0,0.0,0.0,DRAW
+567373,PPL,2026,13,2026-12-06T20:30:00Z,FINISHED,FC Famalicão,Académico de Viseu FC,Famalicão,Acad. Viseu,3.0,1.0,1.0,0.0,HOME_TEAM
+567367,PPL,2026,13,2026-12-07T20:15:00Z,TIMED,FC Alverca,Moreirense FC,Alverca,Moreirense,,,,,
+567375,PPL,2026,14,2026-12-11T20:15:00Z,TIMED,Académico de Viseu FC,FC Arouca,Acad. Viseu,Arouca,,,,,
+567380,PPL,2026,14,2026-12-12T15:30:00Z,TIMED,GD Estoril Praia,CD Santa Clara,Estoril Praia,Santa Clara,,,,,
+567374,PPL,2026,14,2026-12-12T18:00:00Z,TIMED,CS Marítimo,Rio Ave FC,Marítimo,Rio Ave,,,,,
+567376,PPL,2026,14,2026-12-12T20:30:00Z,TIMED,Gil Vicente FC,Sporting Clube de Portugal,Gil Vicente,Sporting CP,,,,,
+567377,PPL,2026,14,2026-12-13T15:30:00Z,TIMED,Casa Pia AC,CD Nacional,Casa Pia,CD Nacional,,,,,
+567379,PPL,2026,14,2026-12-13T15:30:00Z,TIMED,Moreirense FC,FC Famalicão,Moreirense,Famalicão,,,,,
+567378,PPL,2026,14,2026-12-13T18:00:00Z,TIMED,Vitória SC,FC Alverca,Vitória SC,Alverca,,,,,
+567382,PPL,2026,14,2026-12-13T20:30:00Z,TIMED,FC Porto,CF Estrela da Amadora,Porto,Amadora,,,,,
+567381,PPL,2026,14,2026-12-14T20:15:00Z,TIMED,Sport Lisboa e Benfica,Sporting Clube de Braga,SL Benfica,Braga,,,,,
+567388,PPL,2026,15,2026-12-19T18:00:00Z,TIMED,FC Alverca,Gil Vicente FC,Alverca,Gil Vicente,,,,,
+567391,PPL,2026,15,2026-12-19T20:30:00Z,TIMED,FC Arouca,Casa Pia AC,Arouca,Casa Pia,,,,,
+567390,PPL,2026,15,2026-12-20T15:30:00Z,TIMED,CD Nacional,Moreirense FC,CD Nacional,Moreirense,,,,,
+567386,PPL,2026,15,2026-12-20T18:00:00Z,TIMED,CF Estrela da Amadora,CS Marítimo,Amadora,Marítimo,,,,,
+567389,PPL,2026,15,2026-12-20T20:30:00Z,TIMED,CD Santa Clara,Vitória SC,Santa Clara,Vitória SC,,,,,
+567383,PPL,2026,15,2026-12-21T18:45:00Z,TIMED,Rio Ave FC,Sport Lisboa e Benfica,Rio Ave,SL Benfica,,,,,
+567387,PPL,2026,15,2026-12-21T20:45:00Z,TIMED,FC Famalicão,FC Porto,Famalicão,Porto,,,,,
+567384,PPL,2026,15,2026-12-22T18:45:00Z,TIMED,Sporting Clube de Braga,Académico de Viseu FC,Braga,Acad. Viseu,,,,,
+567385,PPL,2026,15,2026-12-22T20:45:00Z,TIMED,Sporting Clube de Portugal,GD Estoril Praia,Sporting CP,Estoril Praia,,,,,
+567395,PPL,2026,16,2026-12-27T15:30:00Z,TIMED,CD Santa Clara,CF Estrela da Amadora,Santa Clara,Amadora,,,,,
+567399,PPL,2026,16,2026-12-28T18:00:00Z,TIMED,CS Marítimo,Sporting Clube de Braga,Marítimo,Braga,,,,,
+567398,PPL,2026,16,2026-12-28T18:45:00Z,TIMED,Gil Vicente FC,FC Arouca,Gil Vicente,Arouca,,,,,
+567394,PPL,2026,16,2026-12-28T20:45:00Z,TIMED,FC Porto,CD Nacional,Porto,CD Nacional,,,,,
+567393,PPL,2026,16,2026-12-29T18:45:00Z,TIMED,Casa Pia AC,FC Famalicão,Casa Pia,Famalicão,,,,,
+567397,PPL,2026,16,2026-12-29T20:45:00Z,TIMED,Sport Lisboa e Benfica,Sporting Clube de Portugal,SL Benfica,Sporting CP,,,,,
+567400,PPL,2026,16,2026-12-30T20:15:00Z,TIMED,GD Estoril Praia,FC Alverca,Estoril Praia,Alverca,,,,,
+567409,PPL,2026,17,2027-01-02T20:30:00Z,TIMED,Sporting Clube de Portugal,CD Santa Clara,Sporting CP,Santa Clara,,,,,
+567396,PPL,2026,16,2027-01-03T15:30:00Z,TIMED,Moreirense FC,Académico de Viseu FC,Moreirense,Acad. Viseu,,,,,
+567392,PPL,2026,16,2027-01-03T20:30:00Z,TIMED,Vitória SC,Rio Ave FC,Vitória SC,Rio Ave,,,,,
+567348,PPL,2026,11,2027-01-04T20:15:00Z,TIMED,GD Estoril Praia,CS Marítimo,Estoril Praia,Marítimo,,,,,
 567401,PPL,2026,17,2027-01-10T00:00:00Z,SCHEDULED,Sporting Clube de Braga,FC Porto,Braga,Porto,,,,,
-567402,PPL,2026,17,2027-01-10T00:00:00Z,SCHEDULED,CF Estrela da Amadora,GD Estoril Praia,Amadora,Estoril Praia,,,,,
-567403,PPL,2026,17,2027-01-10T00:00:00Z,SCHEDULED,FC Famalicão,Vitória SC,Famalicão,Vitória SC,,,,,
-567404,PPL,2026,17,2027-01-10T00:00:00Z,SCHEDULED,CD Nacional,Gil Vicente FC,CD Nacional,Gil Vicente,,,,,
 567405,PPL,2026,17,2027-01-10T00:00:00Z,SCHEDULED,Rio Ave FC,Moreirense FC,Rio Ave,Moreirense,,,,,
 567406,PPL,2026,17,2027-01-10T00:00:00Z,SCHEDULED,FC Arouca,Sport Lisboa e Benfica,Arouca,SL Benfica,,,,,
-567407,PPL,2026,17,2027-01-10T00:00:00Z,SCHEDULED,FC Alverca,CS Marítimo,Alverca,Marítimo,,,,,
 567408,PPL,2026,17,2027-01-10T00:00:00Z,SCHEDULED,Académico de Viseu FC,Casa Pia AC,Acad. Viseu,Casa Pia,,,,,
-567409,PPL,2026,17,2027-01-10T00:00:00Z,SCHEDULED,Sporting Clube de Portugal,CD Santa Clara,Sporting CP,Santa Clara,,,,,
-567410,PPL,2026,18,2027-01-17T00:00:00Z,SCHEDULED,FC Famalicão,GD Estoril Praia,Famalicão,Estoril Praia,,,,,
-567411,PPL,2026,18,2027-01-17T00:00:00Z,SCHEDULED,Sporting Clube de Portugal,CF Estrela da Amadora,Sporting CP,Amadora,,,,,
-567412,PPL,2026,18,2027-01-17T00:00:00Z,SCHEDULED,Sporting Clube de Braga,Moreirense FC,Braga,Moreirense,,,,,
-567413,PPL,2026,18,2027-01-17T00:00:00Z,SCHEDULED,Rio Ave FC,Gil Vicente FC,Rio Ave,Gil Vicente,,,,,
-567414,PPL,2026,18,2027-01-17T00:00:00Z,SCHEDULED,Casa Pia AC,CS Marítimo,Casa Pia,Marítimo,,,,,
-567415,PPL,2026,18,2027-01-17T00:00:00Z,SCHEDULED,CD Nacional,CD Santa Clara,CD Nacional,Santa Clara,,,,,
-567416,PPL,2026,18,2027-01-17T00:00:00Z,SCHEDULED,FC Alverca,FC Porto,Alverca,Porto,,,,,
-567417,PPL,2026,18,2027-01-17T00:00:00Z,SCHEDULED,Académico de Viseu FC,Sport Lisboa e Benfica,Acad. Viseu,SL Benfica,,,,,
-567418,PPL,2026,18,2027-01-17T00:00:00Z,SCHEDULED,FC Arouca,Vitória SC,Arouca,Vitória SC,,,,,
+567404,PPL,2026,17,2027-01-10T15:30:00Z,TIMED,CD Nacional,Gil Vicente FC,CD Nacional,Gil Vicente,,,,,
+567407,PPL,2026,17,2027-01-10T15:30:00Z,TIMED,FC Alverca,CS Marítimo,Alverca,Marítimo,,,,,
+567402,PPL,2026,17,2027-01-11T00:00:00Z,SCHEDULED,CF Estrela da Amadora,GD Estoril Praia,Amadora,Estoril Praia,,,,,
+567403,PPL,2026,17,2027-01-11T00:00:00Z,SCHEDULED,FC Famalicão,Vitória SC,Famalicão,Vitória SC,,,,,
+567416,PPL,2026,18,2027-01-15T20:15:00Z,TIMED,FC Alverca,FC Porto,Alverca,Porto,,,,,
+567412,PPL,2026,18,2027-01-16T00:00:00Z,SCHEDULED,Sporting Clube de Braga,Moreirense FC,Braga,Moreirense,,,,,
+567415,PPL,2026,18,2027-01-16T15:30:00Z,TIMED,CD Nacional,CD Santa Clara,CD Nacional,Santa Clara,,,,,
+567411,PPL,2026,18,2027-01-16T20:30:00Z,TIMED,Sporting Clube de Portugal,CF Estrela da Amadora,Sporting CP,Amadora,,,,,
+567414,PPL,2026,18,2027-01-17T15:30:00Z,TIMED,Casa Pia AC,CS Marítimo,Casa Pia,Marítimo,,,,,
+567417,PPL,2026,18,2027-01-17T18:00:00Z,TIMED,Académico de Viseu FC,Sport Lisboa e Benfica,Acad. Viseu,SL Benfica,,,,,
+567413,PPL,2026,18,2027-01-17T20:30:00Z,TIMED,Rio Ave FC,Gil Vicente FC,Rio Ave,Gil Vicente,,,,,
+567410,PPL,2026,18,2027-01-18T18:45:00Z,TIMED,FC Famalicão,GD Estoril Praia,Famalicão,Estoril Praia,,,,,
+567418,PPL,2026,18,2027-01-18T20:45:00Z,TIMED,FC Arouca,Vitória SC,Arouca,Vitória SC,,,,,
 567419,PPL,2026,19,2027-01-24T00:00:00Z,SCHEDULED,CF Estrela da Amadora,FC Alverca,Amadora,Alverca,,,,,
 567420,PPL,2026,19,2027-01-24T00:00:00Z,SCHEDULED,Moreirense FC,FC Arouca,Moreirense,Arouca,,,,,
 567421,PPL,2026,19,2027-01-24T00:00:00Z,SCHEDULED,GD Estoril Praia,CD Nacional,Estoril Praia,CD Nacional,,,,,

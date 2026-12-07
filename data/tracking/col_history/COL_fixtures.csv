@@ -1,4 +1,4 @@
-id,start_utc,status_group,status_text,home_team,away_team,home_id,away_id,home_goals,away_goals,stage,round_num,round_name
+﻿id,start_utc,status_group,status_text,home_team,away_team,home_id,away_id,home_goals,away_goals,stage,round_num,round_name
 4354025,2025-01-24T23:00:00Z,4,Ended,Boyaca Chico,Atlético Bucaramanga,8641,10224,1.0,0.0,Apertura,1.0,Round
 4354026,2025-01-25T22:00:00Z,4,Ended,America de Cali,Llaneros FC,8645,10378,4.0,3.0,Apertura,1.0,Round
 4354028,2025-01-26T00:30:00Z,4,Ended,Atletico Nacional,Once Caldas,8640,7289,4.0,0.0,Apertura,1.0,Round
@@ -864,3 +864,5 @@ id,start_utc,status_group,status_text,home_team,away_team,home_id,away_id,home_g
 4896638,2026-12-03T01:30:00Z,4,Ended,Atletico Nacional,Independiente Santa Fe,8640,7644,1.0,1.0,Quadrangulars,4.0,Round
 4903671,2026-12-06T00:00:00Z,4,Ended,Atlético Bucaramanga,Millonarios,10224,8637,1.0,0.0,Quadrangulars,5.0,Round
 4903673,2026-12-06T00:00:00Z,4,Ended,Deportivo Cali,America de Cali,8639,8645,2.0,2.0,Quadrangulars,5.0,Round
+4903670,2026-12-06T23:30:00Z,4,Ended,Independiente Medellin,Atletico Nacional,8643,8640,2.0,0.0,Quadrangulars,5.0,Round
+4903672,2026-12-06T23:30:00Z,4,Ended,Once Caldas,Independiente Santa Fe,7289,7644,0.0,1.0,Quadrangulars,5.0,Round
