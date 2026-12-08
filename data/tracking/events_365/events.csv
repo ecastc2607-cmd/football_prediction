@@ -41772,3 +41772,51 @@ game_id,side,minute,added_time,half,type,subtype,player
 4828412,home,87.0,0,2,Red Card,Second Yellow Card,Carlos Romero
 4828412,away,90.0,4,2,Red Card,,Junior Almeida
 4828412,home,90.0,5,2,Goal,Field Goal,Georges Mikautadze
+4828404,home,5.0,0,1,Goal,Field Goal,Hiroki Ito
+4828404,away,19.0,0,1,Goal,Field Goal,David Jurasek
+4828404,away,40.0,0,1,Goal,Field Goal,Oskar Kubiak
+4828404,away,45.0,1,1,Goal,Field Goal,David Jurasek
+4828404,home,49.0,0,2,Goal,Field Goal,Lennart Karl
+4828404,away,64.0,0,2,Goal,Field Goal,Oskar Kubiak
+4828404,home,76.0,0,2,Goal,Field Goal,Michael Olise
+4828404,away,78.0,0,2,Goal,Field Goal,Mubarak Suleiman
+4828405,away,16.0,0,1,Yellow Card,,Elliot Anderson
+4828405,away,23.0,0,1,Woodwork,,Enzo Fernandez
+4828405,away,30.0,0,1,Yellow Card,,Enzo Fernandez
+4828405,home,34.0,0,1,Goal,Field Goal,Fermín López
+4828405,away,73.0,0,2,Goal,Field Goal,Erling Haaland
+4828405,home,78.0,0,2,Goal,Field Goal,Raphinha
+4828405,away,90.0,1,2,Woodwork,,Abdukodir Khusanov
+4828406,home,35.0,0,1,Goal,Field Goal,Leon Goretzka
+4828406,away,60.0,0,2,Yellow Card,,Willian Pacho
+4828406,home,65.0,0,2,Yellow Card,,John McGinn
+4828406,away,88.0,0,2,Goal,Field Goal,Willian Pacho
+4828406,home,90.0,0,2,Yellow Card,,Boubacar Kamara
+4828406,away,90.0,4,2,Yellow Card,,Vitinha
+4828407,away,7.0,0,1,Yellow Card,,Félix Lemaréchal
+4828407,home,10.0,0,1,Goal,Field Goal,Rasmus Höjlund
+4828407,away,36.0,0,1,Goal,Field Goal,Nicolò Tresoldi
+4828407,home,65.0,0,2,Yellow Card,,Scott McTominay
+4828407,home,69.0,0,2,Yellow Card,,Rasmus Höjlund
+4828407,away,80.0,0,2,Yellow Card,,Brandon Mechele
+4828407,home,81.0,0,2,Goal,Penalty,Kevin De Bruyne
+4828407,home,90.0,4,2,Yellow Card,,Costantino Favasuli
+4828407,away,90.0,5,2,Yellow Card,,Joaquin Seys
+4828408,away,27.0,0,1,Woodwork,,Antonio Nusa
+4828408,home,33.0,0,1,Goal,Field Goal,Mason Mount
+4828408,away,40.0,0,1,Woodwork,,Brajan Gruda
+4828408,home,52.0,0,2,Yellow Card,,Luke Shaw
+4828408,home,56.0,0,2,Yellow Card,,Noussair Mazraoui
+4828408,away,63.0,0,2,Goal,Field Goal,Ridle Baku
+4828408,away,64.0,0,2,Yellow Card,,Ezechiel Banzuzi
+4828408,away,79.0,0,2,Yellow Card,,Christoph Baumgartner
+4828408,away,86.0,0,2,Yellow Card,,David Raum
+4828409,away,16.0,0,1,Yellow Card,,Eduardo Felicíssimo
+4828409,home,19.0,0,1,Yellow Card,,Mario Hermoso
+4828409,away,41.0,0,1,Yellow Card,,Maximiliano Araujo
+4828409,home,46.0,0,2,Yellow Card,,Leonardo Balerdi
+4828409,away,57.0,0,2,Yellow Card,,Ibrahima Ba
+4828409,home,73.0,0,2,Yellow Card,,Donyell Malen
+4828409,home,85.0,0,2,Yellow Card,,Emanuele Lulli
+4828409,away,90.0,0,2,Yellow Card,,João Simões
+4828409,away,90.0,2,2,Yellow Card,,Sergi Altimira
