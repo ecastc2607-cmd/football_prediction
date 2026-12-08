@@ -41748,3 +41748,13 @@ game_id,side,minute,added_time,half,type,subtype,player
 4750763,home,81.0,0,2,Goal,Field Goal,Peque Fernández
 4750763,home,85.0,0,2,Goal,Field Goal,Isaac Romero
 4750763,home,90.0,0,2,Yellow Card,,Giorgi Kochorashvili
+4828411,home,13.0,0,1,Goal,Field Goal,Kristoffer Askildsen
+4828411,home,19.0,0,1,Goal,Field Goal,Peter Christiansen
+4828411,away,25.0,0,1,Goal,Field Goal,Givairo Read
+4828411,away,61.0,0,2,Yellow Card,,Charles Vanhoutte
+4828411,home,75.0,0,2,Yellow Card,,Gianni Stensness
+4828411,home,77.0,0,2,Goal,Field Goal,Gianni Stensness
+4828411,away,80.0,0,2,Yellow Card,,Oussama Targhalline
+4828411,away,87.0,0,2,Goal,Field Goal,Luciano Valente
+4828411,away,89.0,0,2,Yellow Card,,Luciano Valente
+4828411,away,90.0,6,2,Goal Disallowed,Var,Gaoussou Diarra
