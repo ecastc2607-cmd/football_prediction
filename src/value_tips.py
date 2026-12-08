@@ -397,8 +397,16 @@ def _strength_sources() -> tuple[pd.DataFrame, pd.DataFrame]:
     clave = tuple(p.stat().st_mtime if p.exists() else 0 for p in (LOG_PATH, sm.BACKTEST_PATH))
     if clave not in _STRENGTH_CACHE:
         log = load_log()
-        liga = (reports.strength_tables(reports.predictions_long(log, include_backtest=True))[0]
-                if not log.empty else pd.DataFrame())
+        largo = reports.predictions_long(log, include_backtest=True) if not log.empty else pd.DataFrame()
+        # Segmentado por LADO (pedido del usuario, dic-2026): la fuerza de "Menos
+        # de 2.5" se medía junto con los aciertos de "Más de 2.5" y se sesgaba.
+        # Mercado "Goles +/-2.5 · Más" / "· Menos" (y Corners, Faltas, Tarjetas).
+        if not largo.empty:
+            lado = largo["pick"].astype(str).map(
+                lambda p: "Más" if p.startswith(("Más", "+")) else "Menos" if p.startswith(("Menos", "-")) else None)
+            con_lado = largo[lado.notna()].assign(mercado=largo["mercado"] + " · " + lado[lado.notna()])
+            largo = pd.concat([largo[lado.isna()], con_lado], ignore_index=True)
+        liga = reports.strength_tables(largo)[0] if not largo.empty else pd.DataFrame()
         bt = sm.load_backtest()
         filas = []
         if not bt.empty:
@@ -410,9 +418,12 @@ def _strength_sources() -> tuple[pd.DataFrame, pd.DataFrame]:
                     filas.append({"competition": comp, "mercado": merc, "n": len(picks),
                                   "diferencia": 100 * (picks["gano"] - picks["base"]).mean()})
             # Por estadística completa (todas sus líneas): para corners/tarjetas de Tips.
+            # Segmentado por lado: "stat:Corners:más" y "stat:Corners:menos".
             est = bt[(bt["familia"] == "Estadísticas") & (bt["prob"] >= 0.65)]
-            for (comp, stat), g in est.groupby([est["competition"], est["mercado"].str.split(":").str[0]]):
-                filas.append({"competition": comp, "mercado": f"stat:{stat}", "n": len(g),
+            lado_est = est["mercado"].str.extract(r": (más|menos) de")[0]
+            for (comp, stat, lado), g in est.groupby([est["competition"], est["mercado"].str.split(":").str[0],
+                                                      lado_est]):
+                filas.append({"competition": comp, "mercado": f"stat:{stat}:{lado}", "n": len(g),
                               "diferencia": 100 * (g["gano"] - g["base"]).mean()})
         _STRENGTH_CACHE.clear()
         _STRENGTH_CACHE[clave] = (liga, pd.DataFrame(filas).set_index(["competition", "mercado"]) if filas
@@ -431,7 +442,8 @@ def market_strength(competition: str, mercado: str, odds_key: str, pick: str = "
         stat = "Corners" if str(odds_key).startswith("corners_") else "Tarjetas"
         m = re.match(r"(Más|Menos) de ([0-9.]+)", str(pick))
         exacta = f"{stat}: {m.group(1).lower()} de {float(m.group(2)):g}" if m else None
-        clave = next((c for c in ((comp, exacta), (comp, f"stat:{stat}"))
+        lado = m.group(1).lower() if m else ""
+        clave = next((c for c in ((comp, exacta), (comp, f"stat:{stat}:{lado}"))
                       if c[1] and not especial.empty and c in especial.index), None)
         if clave is None:
             return None
@@ -443,6 +455,10 @@ def market_strength(competition: str, mercado: str, odds_key: str, pick: str = "
         n, dif = float(tabla.loc[clave, "n"]), float(tabla.loc[clave, "diferencia"])
     else:
         nombre = _REPORT_MARKET.get(mercado)
+        p = str(pick)
+        lado = "Más" if p.startswith(("Más", "+")) else "Menos" if p.startswith(("Menos", "-")) else None
+        if nombre and lado:
+            nombre = f"{nombre} · {lado}"  # solo los aciertos de ESE lado
         if not nombre or liga.empty or (comp, nombre) not in liga.index:
             return None
         n, dif = float(liga.loc[(comp, nombre), "predicciones"]), float(liga.loc[(comp, nombre), "diferencia"])
