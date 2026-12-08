@@ -5269,3 +5269,71 @@ fetched_at,competition,game_id,utc_date,home_team,away_team,side,stat_id,group,n
 2026-12-07T17:00:34Z,PD,4750763,2026-12-07T20:00:00Z,Sevilla,Malaga,away,171,2,Saques de Esquina,5,Últimos 16 partidos
 2026-12-07T17:00:34Z,PD,4750763,2026-12-07T20:00:00Z,Sevilla,Malaga,away,174,2,Tarjetas,2.06,Últimos 16 partidos
 2026-12-07T17:00:34Z,PD,4750763,2026-12-07T20:00:00Z,Sevilla,Malaga,away,175,2,Penales convertidos/penales ejecutados,2/3,Últimos 16 partidos
+2026-12-08T14:45:33Z,CL,4828411,2026-12-08T17:45:00Z,Viking,Feyenoord,home,141,1,Partidos ganados,25 (66%),Últimos 38 partidos
+2026-12-08T14:45:33Z,CL,4828411,2026-12-08T17:45:00Z,Viking,Feyenoord,home,142,1,Ambos equipos marcaron,27 (71%),Últimos 38 partidos
+2026-12-08T14:45:33Z,CL,4828411,2026-12-08T17:45:00Z,Viking,Feyenoord,home,143,1,Más de 2.5 goles,30 (79%),Últimos 38 partidos
+2026-12-08T14:45:33Z,CL,4828411,2026-12-08T17:45:00Z,Viking,Feyenoord,home,144,1,Marcó primero,23/36 (64%),Últimos 38 partidos
+2026-12-08T14:45:33Z,CL,4828411,2026-12-08T17:45:00Z,Viking,Feyenoord,home,146,1,Recibió gol primero,13/36 (36%),Últimos 38 partidos
+2026-12-08T14:45:33Z,CL,4828411,2026-12-08T17:45:00Z,Viking,Feyenoord,home,148,1,Empató o Ganó,29 (76%),Últimos 38 partidos
+2026-12-08T14:45:33Z,CL,4828411,2026-12-08T17:45:00Z,Viking,Feyenoord,home,149,1,Vencedor al entretiempo,20/37 (54%),Últimos 38 partidos
+2026-12-08T14:45:33Z,CL,4828411,2026-12-08T17:45:00Z,Viking,Feyenoord,home,150,1,Valla invicta,8 (21%),Últimos 38 partidos
+2026-12-08T14:45:33Z,CL,4828411,2026-12-08T17:45:00Z,Viking,Feyenoord,home,153,2,Goles convertidos,2.7,Últimos 38 partidos
+2026-12-08T14:45:33Z,CL,4828411,2026-12-08T17:45:00Z,Viking,Feyenoord,home,156,2,Goles recibidos,1.35,Últimos 38 partidos
+2026-12-08T14:45:33Z,CL,4828411,2026-12-08T17:45:00Z,Viking,Feyenoord,home,159,2,Goles esperados,0.93,Últimos 38 partidos
+2026-12-08T14:45:33Z,CL,4828411,2026-12-08T17:45:00Z,Viking,Feyenoord,home,162,2,Goles esperados recibidos,2.25,Últimos 38 partidos
+2026-12-08T14:45:33Z,CL,4828411,2026-12-08T17:45:00Z,Viking,Feyenoord,home,165,2,Remates,14.22,Últimos 38 partidos
+2026-12-08T14:45:33Z,CL,4828411,2026-12-08T17:45:00Z,Viking,Feyenoord,home,168,2,Remates al arco,5.65,Últimos 38 partidos
+2026-12-08T14:45:33Z,CL,4828411,2026-12-08T17:45:00Z,Viking,Feyenoord,home,171,2,Saques de Esquina,6.65,Últimos 38 partidos
+2026-12-08T14:45:33Z,CL,4828411,2026-12-08T17:45:00Z,Viking,Feyenoord,home,174,2,Tarjetas,2.03,Últimos 38 partidos
+2026-12-08T14:45:33Z,CL,4828411,2026-12-08T17:45:00Z,Viking,Feyenoord,home,175,2,Penales convertidos/penales ejecutados,5/9,Últimos 38 partidos
+2026-12-08T14:45:33Z,CL,4828411,2026-12-08T17:45:00Z,Viking,Feyenoord,away,141,1,Partidos ganados,7 (39%),Últimos 18 partidos
+2026-12-08T14:45:33Z,CL,4828411,2026-12-08T17:45:00Z,Viking,Feyenoord,away,142,1,Ambos equipos marcaron,10 (56%),Últimos 18 partidos
+2026-12-08T14:45:33Z,CL,4828411,2026-12-08T17:45:00Z,Viking,Feyenoord,away,143,1,Más de 2.5 goles,10 (56%),Últimos 18 partidos
+2026-12-08T14:45:33Z,CL,4828411,2026-12-08T17:45:00Z,Viking,Feyenoord,away,144,1,Marcó primero,11/18 (61%),Últimos 18 partidos
+2026-12-08T14:45:33Z,CL,4828411,2026-12-08T17:45:00Z,Viking,Feyenoord,away,146,1,Recibió gol primero,7/18 (39%),Últimos 18 partidos
+2026-12-08T14:45:33Z,CL,4828411,2026-12-08T17:45:00Z,Viking,Feyenoord,away,148,1,Empató o Ganó,12 (67%),Últimos 18 partidos
+2026-12-08T14:45:33Z,CL,4828411,2026-12-08T17:45:00Z,Viking,Feyenoord,away,149,1,Vencedor al entretiempo,8/18 (44%),Últimos 18 partidos
+2026-12-08T14:45:33Z,CL,4828411,2026-12-08T17:45:00Z,Viking,Feyenoord,away,150,1,Valla invicta,4 (22%),Últimos 18 partidos
+2026-12-08T14:45:33Z,CL,4828411,2026-12-08T17:45:00Z,Viking,Feyenoord,away,153,2,Goles convertidos,2.17,Últimos 18 partidos
+2026-12-08T14:45:33Z,CL,4828411,2026-12-08T17:45:00Z,Viking,Feyenoord,away,156,2,Goles recibidos,1.5,Últimos 18 partidos
+2026-12-08T14:45:33Z,CL,4828411,2026-12-08T17:45:00Z,Viking,Feyenoord,away,159,2,Goles esperados,2.08,Últimos 18 partidos
+2026-12-08T14:45:33Z,CL,4828411,2026-12-08T17:45:00Z,Viking,Feyenoord,away,162,2,Goles esperados recibidos,1.06,Últimos 18 partidos
+2026-12-08T14:45:33Z,CL,4828411,2026-12-08T17:45:00Z,Viking,Feyenoord,away,165,2,Remates,18,Últimos 18 partidos
+2026-12-08T14:45:33Z,CL,4828411,2026-12-08T17:45:00Z,Viking,Feyenoord,away,168,2,Remates al arco,6.39,Últimos 18 partidos
+2026-12-08T14:45:33Z,CL,4828411,2026-12-08T17:45:00Z,Viking,Feyenoord,away,171,2,Saques de Esquina,6.06,Últimos 18 partidos
+2026-12-08T14:45:33Z,CL,4828411,2026-12-08T17:45:00Z,Viking,Feyenoord,away,174,2,Tarjetas,1.11,Últimos 18 partidos
+2026-12-08T14:45:33Z,CL,4828411,2026-12-08T17:45:00Z,Viking,Feyenoord,away,175,2,Penales convertidos/penales ejecutados,4/5,Últimos 18 partidos
+2026-12-08T14:45:33Z,CL,4828412,2026-12-08T17:45:00Z,Villarreal,Sabah,home,141,1,Partidos ganados,11 (50%),Últimos 22 partidos
+2026-12-08T14:45:33Z,CL,4828412,2026-12-08T17:45:00Z,Villarreal,Sabah,home,142,1,Ambos equipos marcaron,13 (59%),Últimos 22 partidos
+2026-12-08T14:45:33Z,CL,4828412,2026-12-08T17:45:00Z,Villarreal,Sabah,home,143,1,Más de 2.5 goles,16 (73%),Últimos 22 partidos
+2026-12-08T14:45:33Z,CL,4828412,2026-12-08T17:45:00Z,Villarreal,Sabah,home,144,1,Marcó primero,12/22 (55%),Últimos 22 partidos
+2026-12-08T14:45:33Z,CL,4828412,2026-12-08T17:45:00Z,Villarreal,Sabah,home,146,1,Recibió gol primero,9/22 (41%),Últimos 22 partidos
+2026-12-08T14:45:33Z,CL,4828412,2026-12-08T17:45:00Z,Villarreal,Sabah,home,148,1,Empató o Ganó,14 (64%),Últimos 22 partidos
+2026-12-08T14:45:33Z,CL,4828412,2026-12-08T17:45:00Z,Villarreal,Sabah,home,149,1,Vencedor al entretiempo,5/21 (24%),Últimos 22 partidos
+2026-12-08T14:45:33Z,CL,4828412,2026-12-08T17:45:00Z,Villarreal,Sabah,home,150,1,Valla invicta,5 (23%),Últimos 22 partidos
+2026-12-08T14:45:33Z,CL,4828412,2026-12-08T17:45:00Z,Villarreal,Sabah,home,153,2,Goles convertidos,1.86,Últimos 22 partidos
+2026-12-08T14:45:33Z,CL,4828412,2026-12-08T17:45:00Z,Villarreal,Sabah,home,156,2,Goles recibidos,1.45,Últimos 22 partidos
+2026-12-08T14:45:33Z,CL,4828412,2026-12-08T17:45:00Z,Villarreal,Sabah,home,159,2,Goles esperados,1.6,Últimos 22 partidos
+2026-12-08T14:45:33Z,CL,4828412,2026-12-08T17:45:00Z,Villarreal,Sabah,home,162,2,Goles esperados recibidos,1.26,Últimos 22 partidos
+2026-12-08T14:45:33Z,CL,4828412,2026-12-08T17:45:00Z,Villarreal,Sabah,home,165,2,Remates,14.76,Últimos 22 partidos
+2026-12-08T14:45:33Z,CL,4828412,2026-12-08T17:45:00Z,Villarreal,Sabah,home,168,2,Remates al arco,5.48,Últimos 22 partidos
+2026-12-08T14:45:33Z,CL,4828412,2026-12-08T17:45:00Z,Villarreal,Sabah,home,171,2,Saques de Esquina,5.71,Últimos 22 partidos
+2026-12-08T14:45:33Z,CL,4828412,2026-12-08T17:45:00Z,Villarreal,Sabah,home,174,2,Tarjetas,2.71,Últimos 22 partidos
+2026-12-08T14:45:33Z,CL,4828412,2026-12-08T17:45:00Z,Villarreal,Sabah,home,175,2,Penales convertidos/penales ejecutados,4/4,Últimos 22 partidos
+2026-12-08T14:45:33Z,CL,4828412,2026-12-08T17:45:00Z,Villarreal,Sabah,away,141,1,Partidos ganados,16 (46%),Últimos 35 partidos
+2026-12-08T14:45:33Z,CL,4828412,2026-12-08T17:45:00Z,Villarreal,Sabah,away,142,1,Ambos equipos marcaron,12 (34%),Últimos 35 partidos
+2026-12-08T14:45:33Z,CL,4828412,2026-12-08T17:45:00Z,Villarreal,Sabah,away,143,1,Más de 2.5 goles,16 (46%),Últimos 35 partidos
+2026-12-08T14:45:33Z,CL,4828412,2026-12-08T17:45:00Z,Villarreal,Sabah,away,144,1,Marcó primero,18/26 (69%),Últimos 35 partidos
+2026-12-08T14:45:33Z,CL,4828412,2026-12-08T17:45:00Z,Villarreal,Sabah,away,146,1,Recibió gol primero,6/26 (23%),Últimos 35 partidos
+2026-12-08T14:45:33Z,CL,4828412,2026-12-08T17:45:00Z,Villarreal,Sabah,away,148,1,Empató o Ganó,20 (57%),Últimos 35 partidos
+2026-12-08T14:45:33Z,CL,4828412,2026-12-08T17:45:00Z,Villarreal,Sabah,away,149,1,Vencedor al entretiempo,8/27 (30%),Últimos 35 partidos
+2026-12-08T14:45:33Z,CL,4828412,2026-12-08T17:45:00Z,Villarreal,Sabah,away,150,1,Valla invicta,14 (40%),Últimos 35 partidos
+2026-12-08T14:45:33Z,CL,4828412,2026-12-08T17:45:00Z,Villarreal,Sabah,away,153,2,Goles convertidos,1.93,Últimos 35 partidos
+2026-12-08T14:45:33Z,CL,4828412,2026-12-08T17:45:00Z,Villarreal,Sabah,away,156,2,Goles recibidos,1.07,Últimos 35 partidos
+2026-12-08T14:45:33Z,CL,4828412,2026-12-08T17:45:00Z,Villarreal,Sabah,away,159,2,Goles esperados,1.51,Últimos 35 partidos
+2026-12-08T14:45:33Z,CL,4828412,2026-12-08T17:45:00Z,Villarreal,Sabah,away,162,2,Goles esperados recibidos,2.29,Últimos 35 partidos
+2026-12-08T14:45:33Z,CL,4828412,2026-12-08T17:45:00Z,Villarreal,Sabah,away,165,2,Remates,14.42,Últimos 35 partidos
+2026-12-08T14:45:33Z,CL,4828412,2026-12-08T17:45:00Z,Villarreal,Sabah,away,168,2,Remates al arco,5.21,Últimos 35 partidos
+2026-12-08T14:45:33Z,CL,4828412,2026-12-08T17:45:00Z,Villarreal,Sabah,away,171,2,Saques de Esquina,5.46,Últimos 35 partidos
+2026-12-08T14:45:33Z,CL,4828412,2026-12-08T17:45:00Z,Villarreal,Sabah,away,174,2,Tarjetas,1.75,Últimos 35 partidos
+2026-12-08T14:45:33Z,CL,4828412,2026-12-08T17:45:00Z,Villarreal,Sabah,away,175,2,Penales convertidos/penales ejecutados,0/0,Últimos 35 partidos
