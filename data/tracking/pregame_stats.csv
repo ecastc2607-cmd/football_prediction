@@ -5575,3 +5575,71 @@ fetched_at,competition,game_id,utc_date,home_team,away_team,side,stat_id,group,n
 2026-12-08T17:00:32Z,CL,4828410,2026-12-08T20:00:00Z,AEK Athens,Galatasaray,away,171,2,Saques de Esquina,6.06,Últimos 18 partidos
 2026-12-08T17:00:32Z,CL,4828410,2026-12-08T20:00:00Z,AEK Athens,Galatasaray,away,174,2,Tarjetas,1.89,Últimos 18 partidos
 2026-12-08T17:00:32Z,CL,4828410,2026-12-08T20:00:00Z,AEK Athens,Galatasaray,away,175,2,Penales convertidos/penales ejecutados,3/3,Últimos 18 partidos
+2026-12-08T22:15:43Z,COL,4905246,2026-12-09T01:15:00Z,America de Cali,Atlético Bucaramanga,home,141,1,Partidos ganados,29 (49%),Últimos 59 partidos
+2026-12-08T22:15:43Z,COL,4905246,2026-12-09T01:15:00Z,America de Cali,Atlético Bucaramanga,home,142,1,Ambos equipos marcaron,28 (47%),Últimos 59 partidos
+2026-12-08T22:15:43Z,COL,4905246,2026-12-09T01:15:00Z,America de Cali,Atlético Bucaramanga,home,143,1,Más de 2.5 goles,27 (46%),Últimos 59 partidos
+2026-12-08T22:15:43Z,COL,4905246,2026-12-09T01:15:00Z,America de Cali,Atlético Bucaramanga,home,144,1,Marcó primero,26 (44%),Últimos 59 partidos
+2026-12-08T22:15:43Z,COL,4905246,2026-12-09T01:15:00Z,America de Cali,Atlético Bucaramanga,home,146,1,Recibió gol primero,27 (46%),Últimos 59 partidos
+2026-12-08T22:15:43Z,COL,4905246,2026-12-09T01:15:00Z,America de Cali,Atlético Bucaramanga,home,148,1,Empató o Ganó,47 (80%),Últimos 59 partidos
+2026-12-08T22:15:43Z,COL,4905246,2026-12-09T01:15:00Z,America de Cali,Atlético Bucaramanga,home,149,1,Vencedor al entretiempo,19 (32%),Últimos 59 partidos
+2026-12-08T22:15:43Z,COL,4905246,2026-12-09T01:15:00Z,America de Cali,Atlético Bucaramanga,home,150,1,Valla invicta,23 (39%),Últimos 59 partidos
+2026-12-08T22:15:43Z,COL,4905246,2026-12-09T01:15:00Z,America de Cali,Atlético Bucaramanga,home,153,2,Goles convertidos,1.47,Últimos 59 partidos
+2026-12-08T22:15:43Z,COL,4905246,2026-12-09T01:15:00Z,America de Cali,Atlético Bucaramanga,home,156,2,Goles recibidos,0.88,Últimos 59 partidos
+2026-12-08T22:15:43Z,COL,4905246,2026-12-09T01:15:00Z,America de Cali,Atlético Bucaramanga,home,159,2,Goles esperados,1.13,Últimos 59 partidos
+2026-12-08T22:15:43Z,COL,4905246,2026-12-09T01:15:00Z,America de Cali,Atlético Bucaramanga,home,162,2,Goles esperados recibidos,0.88,Últimos 59 partidos
+2026-12-08T22:15:43Z,COL,4905246,2026-12-09T01:15:00Z,America de Cali,Atlético Bucaramanga,home,165,2,Remates,12.47,Últimos 59 partidos
+2026-12-08T22:15:43Z,COL,4905246,2026-12-09T01:15:00Z,America de Cali,Atlético Bucaramanga,home,168,2,Remates al arco,4.59,Últimos 59 partidos
+2026-12-08T22:15:43Z,COL,4905246,2026-12-09T01:15:00Z,America de Cali,Atlético Bucaramanga,home,171,2,Saques de Esquina,3.98,Últimos 59 partidos
+2026-12-08T22:15:43Z,COL,4905246,2026-12-09T01:15:00Z,America de Cali,Atlético Bucaramanga,home,174,2,Tarjetas,2.95,Últimos 59 partidos
+2026-12-08T22:15:43Z,COL,4905246,2026-12-09T01:15:00Z,America de Cali,Atlético Bucaramanga,home,175,2,Penales convertidos/penales ejecutados,15/16,Últimos 59 partidos
+2026-12-08T22:15:43Z,COL,4905246,2026-12-09T01:15:00Z,America de Cali,Atlético Bucaramanga,away,141,1,Partidos ganados,17 (35%),Últimos 48 partidos
+2026-12-08T22:15:43Z,COL,4905246,2026-12-09T01:15:00Z,America de Cali,Atlético Bucaramanga,away,142,1,Ambos equipos marcaron,29 (60%),Últimos 48 partidos
+2026-12-08T22:15:43Z,COL,4905246,2026-12-09T01:15:00Z,America de Cali,Atlético Bucaramanga,away,143,1,Más de 2.5 goles,25 (52%),Últimos 48 partidos
+2026-12-08T22:15:43Z,COL,4905246,2026-12-09T01:15:00Z,America de Cali,Atlético Bucaramanga,away,144,1,Marcó primero,23 (48%),Últimos 48 partidos
+2026-12-08T22:15:43Z,COL,4905246,2026-12-09T01:15:00Z,America de Cali,Atlético Bucaramanga,away,146,1,Recibió gol primero,20 (42%),Últimos 48 partidos
+2026-12-08T22:15:43Z,COL,4905246,2026-12-09T01:15:00Z,America de Cali,Atlético Bucaramanga,away,148,1,Empató o Ganó,35 (73%),Últimos 48 partidos
+2026-12-08T22:15:43Z,COL,4905246,2026-12-09T01:15:00Z,America de Cali,Atlético Bucaramanga,away,149,1,Vencedor al entretiempo,14 (29%),Últimos 48 partidos
+2026-12-08T22:15:43Z,COL,4905246,2026-12-09T01:15:00Z,America de Cali,Atlético Bucaramanga,away,150,1,Valla invicta,14 (29%),Últimos 48 partidos
+2026-12-08T22:15:43Z,COL,4905246,2026-12-09T01:15:00Z,America de Cali,Atlético Bucaramanga,away,153,2,Goles convertidos,1.56,Últimos 48 partidos
+2026-12-08T22:15:43Z,COL,4905246,2026-12-09T01:15:00Z,America de Cali,Atlético Bucaramanga,away,156,2,Goles recibidos,1.12,Últimos 48 partidos
+2026-12-08T22:15:43Z,COL,4905246,2026-12-09T01:15:00Z,America de Cali,Atlético Bucaramanga,away,159,2,Goles esperados,1.01,Últimos 48 partidos
+2026-12-08T22:15:43Z,COL,4905246,2026-12-09T01:15:00Z,America de Cali,Atlético Bucaramanga,away,162,2,Goles esperados recibidos,0.95,Últimos 48 partidos
+2026-12-08T22:15:43Z,COL,4905246,2026-12-09T01:15:00Z,America de Cali,Atlético Bucaramanga,away,165,2,Remates,12.25,Últimos 48 partidos
+2026-12-08T22:15:43Z,COL,4905246,2026-12-09T01:15:00Z,America de Cali,Atlético Bucaramanga,away,168,2,Remates al arco,4.31,Últimos 48 partidos
+2026-12-08T22:15:43Z,COL,4905246,2026-12-09T01:15:00Z,America de Cali,Atlético Bucaramanga,away,171,2,Saques de Esquina,3.77,Últimos 48 partidos
+2026-12-08T22:15:43Z,COL,4905246,2026-12-09T01:15:00Z,America de Cali,Atlético Bucaramanga,away,174,2,Tarjetas,2.71,Últimos 48 partidos
+2026-12-08T22:15:43Z,COL,4905246,2026-12-09T01:15:00Z,America de Cali,Atlético Bucaramanga,away,175,2,Penales convertidos/penales ejecutados,2/5,Últimos 48 partidos
+2026-12-08T22:15:43Z,COL,4905247,2026-12-09T01:15:00Z,Millonarios,Deportivo Cali,home,141,1,Partidos ganados,23 (40%),Últimos 57 partidos
+2026-12-08T22:15:43Z,COL,4905247,2026-12-09T01:15:00Z,Millonarios,Deportivo Cali,home,142,1,Ambos equipos marcaron,32 (56%),Últimos 57 partidos
+2026-12-08T22:15:43Z,COL,4905247,2026-12-09T01:15:00Z,Millonarios,Deportivo Cali,home,143,1,Más de 2.5 goles,25 (44%),Últimos 57 partidos
+2026-12-08T22:15:43Z,COL,4905247,2026-12-09T01:15:00Z,Millonarios,Deportivo Cali,home,144,1,Marcó primero,31 (54%),Últimos 57 partidos
+2026-12-08T22:15:43Z,COL,4905247,2026-12-09T01:15:00Z,Millonarios,Deportivo Cali,home,146,1,Recibió gol primero,19 (33%),Últimos 57 partidos
+2026-12-08T22:15:43Z,COL,4905247,2026-12-09T01:15:00Z,Millonarios,Deportivo Cali,home,148,1,Empató o Ganó,43 (75%),Últimos 57 partidos
+2026-12-08T22:15:43Z,COL,4905247,2026-12-09T01:15:00Z,Millonarios,Deportivo Cali,home,149,1,Vencedor al entretiempo,16 (28%),Últimos 57 partidos
+2026-12-08T22:15:43Z,COL,4905247,2026-12-09T01:15:00Z,Millonarios,Deportivo Cali,home,150,1,Valla invicta,20 (35%),Últimos 57 partidos
+2026-12-08T22:15:43Z,COL,4905247,2026-12-09T01:15:00Z,Millonarios,Deportivo Cali,home,153,2,Goles convertidos,1.56,Últimos 57 partidos
+2026-12-08T22:15:43Z,COL,4905247,2026-12-09T01:15:00Z,Millonarios,Deportivo Cali,home,156,2,Goles recibidos,0.98,Últimos 57 partidos
+2026-12-08T22:15:43Z,COL,4905247,2026-12-09T01:15:00Z,Millonarios,Deportivo Cali,home,159,2,Goles esperados,1.25,Últimos 57 partidos
+2026-12-08T22:15:43Z,COL,4905247,2026-12-09T01:15:00Z,Millonarios,Deportivo Cali,home,162,2,Goles esperados recibidos,0.81,Últimos 57 partidos
+2026-12-08T22:15:43Z,COL,4905247,2026-12-09T01:15:00Z,Millonarios,Deportivo Cali,home,165,2,Remates,15.32,Últimos 57 partidos
+2026-12-08T22:15:43Z,COL,4905247,2026-12-09T01:15:00Z,Millonarios,Deportivo Cali,home,168,2,Remates al arco,5.52,Últimos 57 partidos
+2026-12-08T22:15:43Z,COL,4905247,2026-12-09T01:15:00Z,Millonarios,Deportivo Cali,home,171,2,Saques de Esquina,5.8,Últimos 57 partidos
+2026-12-08T22:15:43Z,COL,4905247,2026-12-09T01:15:00Z,Millonarios,Deportivo Cali,home,174,2,Tarjetas,3.05,Últimos 57 partidos
+2026-12-08T22:15:43Z,COL,4905247,2026-12-09T01:15:00Z,Millonarios,Deportivo Cali,home,175,2,Penales convertidos/penales ejecutados,7/9,Últimos 57 partidos
+2026-12-08T22:15:43Z,COL,4905247,2026-12-09T01:15:00Z,Millonarios,Deportivo Cali,away,141,1,Partidos ganados,20 (42%),Últimos 48 partidos
+2026-12-08T22:15:43Z,COL,4905247,2026-12-09T01:15:00Z,Millonarios,Deportivo Cali,away,142,1,Ambos equipos marcaron,22 (46%),Últimos 48 partidos
+2026-12-08T22:15:43Z,COL,4905247,2026-12-09T01:15:00Z,Millonarios,Deportivo Cali,away,143,1,Más de 2.5 goles,18 (38%),Últimos 48 partidos
+2026-12-08T22:15:43Z,COL,4905247,2026-12-09T01:15:00Z,Millonarios,Deportivo Cali,away,144,1,Marcó primero,27 (56%),Últimos 48 partidos
+2026-12-08T22:15:43Z,COL,4905247,2026-12-09T01:15:00Z,Millonarios,Deportivo Cali,away,146,1,Recibió gol primero,15 (31%),Últimos 48 partidos
+2026-12-08T22:15:43Z,COL,4905247,2026-12-09T01:15:00Z,Millonarios,Deportivo Cali,away,148,1,Empató o Ganó,37 (77%),Últimos 48 partidos
+2026-12-08T22:15:43Z,COL,4905247,2026-12-09T01:15:00Z,Millonarios,Deportivo Cali,away,149,1,Vencedor al entretiempo,21 (44%),Últimos 48 partidos
+2026-12-08T22:15:43Z,COL,4905247,2026-12-09T01:15:00Z,Millonarios,Deportivo Cali,away,150,1,Valla invicta,20 (42%),Últimos 48 partidos
+2026-12-08T22:15:43Z,COL,4905247,2026-12-09T01:15:00Z,Millonarios,Deportivo Cali,away,153,2,Goles convertidos,1.31,Últimos 48 partidos
+2026-12-08T22:15:43Z,COL,4905247,2026-12-09T01:15:00Z,Millonarios,Deportivo Cali,away,156,2,Goles recibidos,0.88,Últimos 48 partidos
+2026-12-08T22:15:43Z,COL,4905247,2026-12-09T01:15:00Z,Millonarios,Deportivo Cali,away,159,2,Goles esperados,0.97,Últimos 48 partidos
+2026-12-08T22:15:43Z,COL,4905247,2026-12-09T01:15:00Z,Millonarios,Deportivo Cali,away,162,2,Goles esperados recibidos,0.87,Últimos 48 partidos
+2026-12-08T22:15:43Z,COL,4905247,2026-12-09T01:15:00Z,Millonarios,Deportivo Cali,away,165,2,Remates,12.17,Últimos 48 partidos
+2026-12-08T22:15:43Z,COL,4905247,2026-12-09T01:15:00Z,Millonarios,Deportivo Cali,away,168,2,Remates al arco,4.35,Últimos 48 partidos
+2026-12-08T22:15:43Z,COL,4905247,2026-12-09T01:15:00Z,Millonarios,Deportivo Cali,away,171,2,Saques de Esquina,4.38,Últimos 48 partidos
+2026-12-08T22:15:43Z,COL,4905247,2026-12-09T01:15:00Z,Millonarios,Deportivo Cali,away,174,2,Tarjetas,2.83,Últimos 48 partidos
+2026-12-08T22:15:43Z,COL,4905247,2026-12-09T01:15:00Z,Millonarios,Deportivo Cali,away,175,2,Penales convertidos/penales ejecutados,6/9,Últimos 48 partidos
