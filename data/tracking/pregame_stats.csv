@@ -5337,3 +5337,241 @@ fetched_at,competition,game_id,utc_date,home_team,away_team,side,stat_id,group,n
 2026-12-08T14:45:33Z,CL,4828412,2026-12-08T17:45:00Z,Villarreal,Sabah,away,171,2,Saques de Esquina,5.46,Últimos 35 partidos
 2026-12-08T14:45:33Z,CL,4828412,2026-12-08T17:45:00Z,Villarreal,Sabah,away,174,2,Tarjetas,1.75,Últimos 35 partidos
 2026-12-08T14:45:33Z,CL,4828412,2026-12-08T17:45:00Z,Villarreal,Sabah,away,175,2,Penales convertidos/penales ejecutados,0/0,Últimos 35 partidos
+2026-12-08T17:00:32Z,CL,4828404,2026-12-08T20:00:00Z,Bayern Munich,Slavia Praha,home,141,1,Partidos ganados,13 (62%),Últimos 21 partidos
+2026-12-08T17:00:32Z,CL,4828404,2026-12-08T20:00:00Z,Bayern Munich,Slavia Praha,home,142,1,Ambos equipos marcaron,15 (71%),Últimos 21 partidos
+2026-12-08T17:00:32Z,CL,4828404,2026-12-08T20:00:00Z,Bayern Munich,Slavia Praha,home,143,1,Más de 2.5 goles,16 (76%),Últimos 21 partidos
+2026-12-08T17:00:32Z,CL,4828404,2026-12-08T20:00:00Z,Bayern Munich,Slavia Praha,home,144,1,Marcó primero,14/20 (70%),Últimos 21 partidos
+2026-12-08T17:00:32Z,CL,4828404,2026-12-08T20:00:00Z,Bayern Munich,Slavia Praha,home,146,1,Recibió gol primero,5/20 (25%),Últimos 21 partidos
+2026-12-08T17:00:32Z,CL,4828404,2026-12-08T20:00:00Z,Bayern Munich,Slavia Praha,home,148,1,Empató o Ganó,19 (90%),Últimos 21 partidos
+2026-12-08T17:00:32Z,CL,4828404,2026-12-08T20:00:00Z,Bayern Munich,Slavia Praha,home,149,1,Vencedor al entretiempo,13/20 (65%),Últimos 21 partidos
+2026-12-08T17:00:32Z,CL,4828404,2026-12-08T20:00:00Z,Bayern Munich,Slavia Praha,home,150,1,Valla invicta,5 (24%),Últimos 21 partidos
+2026-12-08T17:00:32Z,CL,4828404,2026-12-08T20:00:00Z,Bayern Munich,Slavia Praha,home,153,2,Goles convertidos,2.95,Últimos 21 partidos
+2026-12-08T17:00:32Z,CL,4828404,2026-12-08T20:00:00Z,Bayern Munich,Slavia Praha,home,156,2,Goles recibidos,1,Últimos 21 partidos
+2026-12-08T17:00:32Z,CL,4828404,2026-12-08T20:00:00Z,Bayern Munich,Slavia Praha,home,159,2,Goles esperados,2.76,Últimos 21 partidos
+2026-12-08T17:00:32Z,CL,4828404,2026-12-08T20:00:00Z,Bayern Munich,Slavia Praha,home,162,2,Goles esperados recibidos,0.95,Últimos 21 partidos
+2026-12-08T17:00:32Z,CL,4828404,2026-12-08T20:00:00Z,Bayern Munich,Slavia Praha,home,165,2,Remates,21.33,Últimos 21 partidos
+2026-12-08T17:00:32Z,CL,4828404,2026-12-08T20:00:00Z,Bayern Munich,Slavia Praha,home,168,2,Remates al arco,8.38,Últimos 21 partidos
+2026-12-08T17:00:32Z,CL,4828404,2026-12-08T20:00:00Z,Bayern Munich,Slavia Praha,home,171,2,Saques de Esquina,7,Últimos 21 partidos
+2026-12-08T17:00:32Z,CL,4828404,2026-12-08T20:00:00Z,Bayern Munich,Slavia Praha,home,174,2,Tarjetas,1.1,Últimos 21 partidos
+2026-12-08T17:00:32Z,CL,4828404,2026-12-08T20:00:00Z,Bayern Munich,Slavia Praha,home,175,2,Penales convertidos/penales ejecutados,5/6,Últimos 21 partidos
+2026-12-08T17:00:32Z,CL,4828404,2026-12-08T20:00:00Z,Bayern Munich,Slavia Praha,away,141,1,Partidos ganados,15 (62%),Últimos 24 partidos
+2026-12-08T17:00:32Z,CL,4828404,2026-12-08T20:00:00Z,Bayern Munich,Slavia Praha,away,142,1,Ambos equipos marcaron,12 (50%),Últimos 24 partidos
+2026-12-08T17:00:32Z,CL,4828404,2026-12-08T20:00:00Z,Bayern Munich,Slavia Praha,away,143,1,Más de 2.5 goles,15 (62%),Últimos 24 partidos
+2026-12-08T17:00:32Z,CL,4828404,2026-12-08T20:00:00Z,Bayern Munich,Slavia Praha,away,144,1,Marcó primero,16/24 (67%),Últimos 24 partidos
+2026-12-08T17:00:32Z,CL,4828404,2026-12-08T20:00:00Z,Bayern Munich,Slavia Praha,away,146,1,Recibió gol primero,7/24 (29%),Últimos 24 partidos
+2026-12-08T17:00:32Z,CL,4828404,2026-12-08T20:00:00Z,Bayern Munich,Slavia Praha,away,148,1,Empató o Ganó,20 (83%),Últimos 24 partidos
+2026-12-08T17:00:32Z,CL,4828404,2026-12-08T20:00:00Z,Bayern Munich,Slavia Praha,away,149,1,Vencedor al entretiempo,13/24 (54%),Últimos 24 partidos
+2026-12-08T17:00:32Z,CL,4828404,2026-12-08T20:00:00Z,Bayern Munich,Slavia Praha,away,150,1,Valla invicta,10 (42%),Últimos 24 partidos
+2026-12-08T17:00:32Z,CL,4828404,2026-12-08T20:00:00Z,Bayern Munich,Slavia Praha,away,153,2,Goles convertidos,2.33,Últimos 24 partidos
+2026-12-08T17:00:32Z,CL,4828404,2026-12-08T20:00:00Z,Bayern Munich,Slavia Praha,away,156,2,Goles recibidos,0.88,Últimos 24 partidos
+2026-12-08T17:00:32Z,CL,4828404,2026-12-08T20:00:00Z,Bayern Munich,Slavia Praha,away,159,2,Goles esperados,1.71,Últimos 24 partidos
+2026-12-08T17:00:32Z,CL,4828404,2026-12-08T20:00:00Z,Bayern Munich,Slavia Praha,away,162,2,Goles esperados recibidos,1.27,Últimos 24 partidos
+2026-12-08T17:00:32Z,CL,4828404,2026-12-08T20:00:00Z,Bayern Munich,Slavia Praha,away,165,2,Remates,18.08,Últimos 24 partidos
+2026-12-08T17:00:32Z,CL,4828404,2026-12-08T20:00:00Z,Bayern Munich,Slavia Praha,away,168,2,Remates al arco,5.79,Últimos 24 partidos
+2026-12-08T17:00:32Z,CL,4828404,2026-12-08T20:00:00Z,Bayern Munich,Slavia Praha,away,171,2,Saques de Esquina,6.79,Últimos 24 partidos
+2026-12-08T17:00:32Z,CL,4828404,2026-12-08T20:00:00Z,Bayern Munich,Slavia Praha,away,174,2,Tarjetas,1.38,Últimos 24 partidos
+2026-12-08T17:00:32Z,CL,4828404,2026-12-08T20:00:00Z,Bayern Munich,Slavia Praha,away,175,2,Penales convertidos/penales ejecutados,4/4,Últimos 24 partidos
+2026-12-08T17:00:32Z,CL,4828405,2026-12-08T20:00:00Z,FC Barcelona,Manchester City,home,141,1,Partidos ganados,19 (90%),Últimos 21 partidos
+2026-12-08T17:00:32Z,CL,4828405,2026-12-08T20:00:00Z,FC Barcelona,Manchester City,home,142,1,Ambos equipos marcaron,16 (76%),Últimos 21 partidos
+2026-12-08T17:00:32Z,CL,4828405,2026-12-08T20:00:00Z,FC Barcelona,Manchester City,home,143,1,Más de 2.5 goles,20 (95%),Últimos 21 partidos
+2026-12-08T17:00:32Z,CL,4828405,2026-12-08T20:00:00Z,FC Barcelona,Manchester City,home,144,1,Marcó primero,14 (67%),Últimos 21 partidos
+2026-12-08T17:00:32Z,CL,4828405,2026-12-08T20:00:00Z,FC Barcelona,Manchester City,home,146,1,Recibió gol primero,7 (33%),Últimos 21 partidos
+2026-12-08T17:00:32Z,CL,4828405,2026-12-08T20:00:00Z,FC Barcelona,Manchester City,home,148,1,Empató o Ganó,19 (90%),Últimos 21 partidos
+2026-12-08T17:00:32Z,CL,4828405,2026-12-08T20:00:00Z,FC Barcelona,Manchester City,home,149,1,Vencedor al entretiempo,15 (71%),Últimos 21 partidos
+2026-12-08T17:00:32Z,CL,4828405,2026-12-08T20:00:00Z,FC Barcelona,Manchester City,home,150,1,Valla invicta,5 (24%),Últimos 21 partidos
+2026-12-08T17:00:32Z,CL,4828405,2026-12-08T20:00:00Z,FC Barcelona,Manchester City,home,153,2,Goles convertidos,3.67,Últimos 21 partidos
+2026-12-08T17:00:32Z,CL,4828405,2026-12-08T20:00:00Z,FC Barcelona,Manchester City,home,156,2,Goles recibidos,1.19,Últimos 21 partidos
+2026-12-08T17:00:32Z,CL,4828405,2026-12-08T20:00:00Z,FC Barcelona,Manchester City,home,159,2,Goles esperados,2.99,Últimos 21 partidos
+2026-12-08T17:00:32Z,CL,4828405,2026-12-08T20:00:00Z,FC Barcelona,Manchester City,home,162,2,Goles esperados recibidos,1.09,Últimos 21 partidos
+2026-12-08T17:00:32Z,CL,4828405,2026-12-08T20:00:00Z,FC Barcelona,Manchester City,home,165,2,Remates,20.24,Últimos 21 partidos
+2026-12-08T17:00:32Z,CL,4828405,2026-12-08T20:00:00Z,FC Barcelona,Manchester City,home,168,2,Remates al arco,8.14,Últimos 21 partidos
+2026-12-08T17:00:32Z,CL,4828405,2026-12-08T20:00:00Z,FC Barcelona,Manchester City,home,171,2,Saques de Esquina,6,Últimos 21 partidos
+2026-12-08T17:00:32Z,CL,4828405,2026-12-08T20:00:00Z,FC Barcelona,Manchester City,home,174,2,Tarjetas,1.33,Últimos 21 partidos
+2026-12-08T17:00:32Z,CL,4828405,2026-12-08T20:00:00Z,FC Barcelona,Manchester City,home,175,2,Penales convertidos/penales ejecutados,6/9,Últimos 21 partidos
+2026-12-08T17:00:32Z,CL,4828405,2026-12-08T20:00:00Z,FC Barcelona,Manchester City,away,141,1,Partidos ganados,11 (55%),Últimos 20 partidos
+2026-12-08T17:00:32Z,CL,4828405,2026-12-08T20:00:00Z,FC Barcelona,Manchester City,away,142,1,Ambos equipos marcaron,13 (65%),Últimos 20 partidos
+2026-12-08T17:00:32Z,CL,4828405,2026-12-08T20:00:00Z,FC Barcelona,Manchester City,away,143,1,Más de 2.5 goles,14 (70%),Últimos 20 partidos
+2026-12-08T17:00:32Z,CL,4828405,2026-12-08T20:00:00Z,FC Barcelona,Manchester City,away,144,1,Marcó primero,12 (60%),Últimos 20 partidos
+2026-12-08T17:00:32Z,CL,4828405,2026-12-08T20:00:00Z,FC Barcelona,Manchester City,away,146,1,Recibió gol primero,8 (40%),Últimos 20 partidos
+2026-12-08T17:00:32Z,CL,4828405,2026-12-08T20:00:00Z,FC Barcelona,Manchester City,away,148,1,Empató o Ganó,16 (80%),Últimos 20 partidos
+2026-12-08T17:00:32Z,CL,4828405,2026-12-08T20:00:00Z,FC Barcelona,Manchester City,away,149,1,Vencedor al entretiempo,9 (45%),Últimos 20 partidos
+2026-12-08T17:00:32Z,CL,4828405,2026-12-08T20:00:00Z,FC Barcelona,Manchester City,away,150,1,Valla invicta,5 (25%),Últimos 20 partidos
+2026-12-08T17:00:32Z,CL,4828405,2026-12-08T20:00:00Z,FC Barcelona,Manchester City,away,153,2,Goles convertidos,2.2,Últimos 20 partidos
+2026-12-08T17:00:32Z,CL,4828405,2026-12-08T20:00:00Z,FC Barcelona,Manchester City,away,156,2,Goles recibidos,1.35,Últimos 20 partidos
+2026-12-08T17:00:32Z,CL,4828405,2026-12-08T20:00:00Z,FC Barcelona,Manchester City,away,159,2,Goles esperados,1.75,Últimos 20 partidos
+2026-12-08T17:00:32Z,CL,4828405,2026-12-08T20:00:00Z,FC Barcelona,Manchester City,away,162,2,Goles esperados recibidos,1.21,Últimos 20 partidos
+2026-12-08T17:00:32Z,CL,4828405,2026-12-08T20:00:00Z,FC Barcelona,Manchester City,away,165,2,Remates,14.6,Últimos 20 partidos
+2026-12-08T17:00:32Z,CL,4828405,2026-12-08T20:00:00Z,FC Barcelona,Manchester City,away,168,2,Remates al arco,5.25,Últimos 20 partidos
+2026-12-08T17:00:32Z,CL,4828405,2026-12-08T20:00:00Z,FC Barcelona,Manchester City,away,171,2,Saques de Esquina,5.5,Últimos 20 partidos
+2026-12-08T17:00:32Z,CL,4828405,2026-12-08T20:00:00Z,FC Barcelona,Manchester City,away,174,2,Tarjetas,1.35,Últimos 20 partidos
+2026-12-08T17:00:32Z,CL,4828405,2026-12-08T20:00:00Z,FC Barcelona,Manchester City,away,175,2,Penales convertidos/penales ejecutados,1/1,Últimos 20 partidos
+2026-12-08T17:00:32Z,CL,4828406,2026-12-08T20:00:00Z,Aston Villa,PSG,home,141,1,Partidos ganados,6 (30%),Últimos 20 partidos
+2026-12-08T17:00:32Z,CL,4828406,2026-12-08T20:00:00Z,Aston Villa,PSG,home,142,1,Ambos equipos marcaron,12 (60%),Últimos 20 partidos
+2026-12-08T17:00:32Z,CL,4828406,2026-12-08T20:00:00Z,Aston Villa,PSG,home,143,1,Más de 2.5 goles,15 (75%),Últimos 20 partidos
+2026-12-08T17:00:32Z,CL,4828406,2026-12-08T20:00:00Z,Aston Villa,PSG,home,144,1,Marcó primero,8 (40%),Últimos 20 partidos
+2026-12-08T17:00:32Z,CL,4828406,2026-12-08T20:00:00Z,Aston Villa,PSG,home,146,1,Recibió gol primero,10 (50%),Últimos 20 partidos
+2026-12-08T17:00:32Z,CL,4828406,2026-12-08T20:00:00Z,Aston Villa,PSG,home,148,1,Empató o Ganó,13 (65%),Últimos 20 partidos
+2026-12-08T17:00:32Z,CL,4828406,2026-12-08T20:00:00Z,Aston Villa,PSG,home,149,1,Vencedor al entretiempo,7 (35%),Últimos 20 partidos
+2026-12-08T17:00:32Z,CL,4828406,2026-12-08T20:00:00Z,Aston Villa,PSG,home,150,1,Valla invicta,3 (15%),Últimos 20 partidos
+2026-12-08T17:00:32Z,CL,4828406,2026-12-08T20:00:00Z,Aston Villa,PSG,home,153,2,Goles convertidos,1.65,Últimos 20 partidos
+2026-12-08T17:00:32Z,CL,4828406,2026-12-08T20:00:00Z,Aston Villa,PSG,home,156,2,Goles recibidos,1.7,Últimos 20 partidos
+2026-12-08T17:00:32Z,CL,4828406,2026-12-08T20:00:00Z,Aston Villa,PSG,home,159,2,Goles esperados,1.56,Últimos 20 partidos
+2026-12-08T17:00:32Z,CL,4828406,2026-12-08T20:00:00Z,Aston Villa,PSG,home,162,2,Goles esperados recibidos,1.48,Últimos 20 partidos
+2026-12-08T17:00:32Z,CL,4828406,2026-12-08T20:00:00Z,Aston Villa,PSG,home,165,2,Remates,14.1,Últimos 20 partidos
+2026-12-08T17:00:32Z,CL,4828406,2026-12-08T20:00:00Z,Aston Villa,PSG,home,168,2,Remates al arco,4.8,Últimos 20 partidos
+2026-12-08T17:00:32Z,CL,4828406,2026-12-08T20:00:00Z,Aston Villa,PSG,home,171,2,Saques de Esquina,5.1,Últimos 20 partidos
+2026-12-08T17:00:32Z,CL,4828406,2026-12-08T20:00:00Z,Aston Villa,PSG,home,174,2,Tarjetas,2.3,Últimos 20 partidos
+2026-12-08T17:00:32Z,CL,4828406,2026-12-08T20:00:00Z,Aston Villa,PSG,home,175,2,Penales convertidos/penales ejecutados,3/4,Últimos 20 partidos
+2026-12-08T17:00:32Z,CL,4828406,2026-12-08T20:00:00Z,Aston Villa,PSG,away,141,1,Partidos ganados,13 (72%),Últimos 18 partidos
+2026-12-08T17:00:32Z,CL,4828406,2026-12-08T20:00:00Z,Aston Villa,PSG,away,142,1,Ambos equipos marcaron,11 (61%),Últimos 18 partidos
+2026-12-08T17:00:32Z,CL,4828406,2026-12-08T20:00:00Z,Aston Villa,PSG,away,143,1,Más de 2.5 goles,12 (67%),Últimos 18 partidos
+2026-12-08T17:00:32Z,CL,4828406,2026-12-08T20:00:00Z,Aston Villa,PSG,away,144,1,Marcó primero,12 (67%),Últimos 18 partidos
+2026-12-08T17:00:32Z,CL,4828406,2026-12-08T20:00:00Z,Aston Villa,PSG,away,146,1,Recibió gol primero,6 (33%),Últimos 18 partidos
+2026-12-08T17:00:32Z,CL,4828406,2026-12-08T20:00:00Z,Aston Villa,PSG,away,148,1,Empató o Ganó,16 (89%),Últimos 18 partidos
+2026-12-08T17:00:32Z,CL,4828406,2026-12-08T20:00:00Z,Aston Villa,PSG,away,149,1,Vencedor al entretiempo,11 (61%),Últimos 18 partidos
+2026-12-08T17:00:32Z,CL,4828406,2026-12-08T20:00:00Z,Aston Villa,PSG,away,150,1,Valla invicta,6 (33%),Últimos 18 partidos
+2026-12-08T17:00:32Z,CL,4828406,2026-12-08T20:00:00Z,Aston Villa,PSG,away,153,2,Goles convertidos,2.44,Últimos 18 partidos
+2026-12-08T17:00:32Z,CL,4828406,2026-12-08T20:00:00Z,Aston Villa,PSG,away,156,2,Goles recibidos,1.06,Últimos 18 partidos
+2026-12-08T17:00:32Z,CL,4828406,2026-12-08T20:00:00Z,Aston Villa,PSG,away,159,2,Goles esperados,2.13,Últimos 18 partidos
+2026-12-08T17:00:32Z,CL,4828406,2026-12-08T20:00:00Z,Aston Villa,PSG,away,162,2,Goles esperados recibidos,1.31,Últimos 18 partidos
+2026-12-08T17:00:32Z,CL,4828406,2026-12-08T20:00:00Z,Aston Villa,PSG,away,165,2,Remates,18.72,Últimos 18 partidos
+2026-12-08T17:00:32Z,CL,4828406,2026-12-08T20:00:00Z,Aston Villa,PSG,away,168,2,Remates al arco,8.06,Últimos 18 partidos
+2026-12-08T17:00:32Z,CL,4828406,2026-12-08T20:00:00Z,Aston Villa,PSG,away,171,2,Saques de Esquina,5.06,Últimos 18 partidos
+2026-12-08T17:00:32Z,CL,4828406,2026-12-08T20:00:00Z,Aston Villa,PSG,away,174,2,Tarjetas,1.11,Últimos 18 partidos
+2026-12-08T17:00:32Z,CL,4828406,2026-12-08T20:00:00Z,Aston Villa,PSG,away,175,2,Penales convertidos/penales ejecutados,3/4,Últimos 18 partidos
+2026-12-08T17:00:32Z,CL,4828407,2026-12-08T20:00:00Z,Napoli,Club Brugge,home,141,1,Partidos ganados,6 (33%),Últimos 18 partidos
+2026-12-08T17:00:32Z,CL,4828407,2026-12-08T20:00:00Z,Napoli,Club Brugge,home,142,1,Ambos equipos marcaron,9 (50%),Últimos 18 partidos
+2026-12-08T17:00:32Z,CL,4828407,2026-12-08T20:00:00Z,Napoli,Club Brugge,home,143,1,Más de 2.5 goles,8 (44%),Últimos 18 partidos
+2026-12-08T17:00:32Z,CL,4828407,2026-12-08T20:00:00Z,Napoli,Club Brugge,home,144,1,Marcó primero,11/17 (65%),Últimos 18 partidos
+2026-12-08T17:00:32Z,CL,4828407,2026-12-08T20:00:00Z,Napoli,Club Brugge,home,146,1,Recibió gol primero,5/17 (29%),Últimos 18 partidos
+2026-12-08T17:00:32Z,CL,4828407,2026-12-08T20:00:00Z,Napoli,Club Brugge,home,148,1,Empató o Ganó,11 (61%),Últimos 18 partidos
+2026-12-08T17:00:32Z,CL,4828407,2026-12-08T20:00:00Z,Napoli,Club Brugge,home,149,1,Vencedor al entretiempo,4/17 (24%),Últimos 18 partidos
+2026-12-08T17:00:32Z,CL,4828407,2026-12-08T20:00:00Z,Napoli,Club Brugge,home,150,1,Valla invicta,5 (28%),Últimos 18 partidos
+2026-12-08T17:00:32Z,CL,4828407,2026-12-08T20:00:00Z,Napoli,Club Brugge,home,153,2,Goles convertidos,1.53,Últimos 18 partidos
+2026-12-08T17:00:32Z,CL,4828407,2026-12-08T20:00:00Z,Napoli,Club Brugge,home,156,2,Goles recibidos,1.47,Últimos 18 partidos
+2026-12-08T17:00:32Z,CL,4828407,2026-12-08T20:00:00Z,Napoli,Club Brugge,home,159,2,Goles esperados,1.7,Últimos 18 partidos
+2026-12-08T17:00:32Z,CL,4828407,2026-12-08T20:00:00Z,Napoli,Club Brugge,home,162,2,Goles esperados recibidos,1.16,Últimos 18 partidos
+2026-12-08T17:00:32Z,CL,4828407,2026-12-08T20:00:00Z,Napoli,Club Brugge,home,165,2,Remates,16,Últimos 18 partidos
+2026-12-08T17:00:32Z,CL,4828407,2026-12-08T20:00:00Z,Napoli,Club Brugge,home,168,2,Remates al arco,5.94,Últimos 18 partidos
+2026-12-08T17:00:32Z,CL,4828407,2026-12-08T20:00:00Z,Napoli,Club Brugge,home,171,2,Saques de Esquina,5.94,Últimos 18 partidos
+2026-12-08T17:00:32Z,CL,4828407,2026-12-08T20:00:00Z,Napoli,Club Brugge,home,174,2,Tarjetas,1.53,Últimos 18 partidos
+2026-12-08T17:00:32Z,CL,4828407,2026-12-08T20:00:00Z,Napoli,Club Brugge,home,175,2,Penales convertidos/penales ejecutados,1/3,Últimos 18 partidos
+2026-12-08T17:00:32Z,CL,4828407,2026-12-08T20:00:00Z,Napoli,Club Brugge,away,141,1,Partidos ganados,14 (70%),Últimos 20 partidos
+2026-12-08T17:00:32Z,CL,4828407,2026-12-08T20:00:00Z,Napoli,Club Brugge,away,142,1,Ambos equipos marcaron,12 (60%),Últimos 20 partidos
+2026-12-08T17:00:32Z,CL,4828407,2026-12-08T20:00:00Z,Napoli,Club Brugge,away,143,1,Más de 2.5 goles,16 (80%),Últimos 20 partidos
+2026-12-08T17:00:32Z,CL,4828407,2026-12-08T20:00:00Z,Napoli,Club Brugge,away,144,1,Marcó primero,16/20 (80%),Últimos 20 partidos
+2026-12-08T17:00:32Z,CL,4828407,2026-12-08T20:00:00Z,Napoli,Club Brugge,away,146,1,Recibió gol primero,4/20 (20%),Últimos 20 partidos
+2026-12-08T17:00:32Z,CL,4828407,2026-12-08T20:00:00Z,Napoli,Club Brugge,away,148,1,Empató o Ganó,15 (75%),Últimos 20 partidos
+2026-12-08T17:00:32Z,CL,4828407,2026-12-08T20:00:00Z,Napoli,Club Brugge,away,149,1,Vencedor al entretiempo,13/20 (65%),Últimos 20 partidos
+2026-12-08T17:00:32Z,CL,4828407,2026-12-08T20:00:00Z,Napoli,Club Brugge,away,150,1,Valla invicta,7 (35%),Últimos 20 partidos
+2026-12-08T17:00:32Z,CL,4828407,2026-12-08T20:00:00Z,Napoli,Club Brugge,away,153,2,Goles convertidos,2.45,Últimos 20 partidos
+2026-12-08T17:00:32Z,CL,4828407,2026-12-08T20:00:00Z,Napoli,Club Brugge,away,156,2,Goles recibidos,1.4,Últimos 20 partidos
+2026-12-08T17:00:32Z,CL,4828407,2026-12-08T20:00:00Z,Napoli,Club Brugge,away,159,2,Goles esperados,2.45,Últimos 20 partidos
+2026-12-08T17:00:32Z,CL,4828407,2026-12-08T20:00:00Z,Napoli,Club Brugge,away,162,2,Goles esperados recibidos,2.66,Últimos 20 partidos
+2026-12-08T17:00:32Z,CL,4828407,2026-12-08T20:00:00Z,Napoli,Club Brugge,away,165,2,Remates,17.63,Últimos 20 partidos
+2026-12-08T17:00:32Z,CL,4828407,2026-12-08T20:00:00Z,Napoli,Club Brugge,away,168,2,Remates al arco,6.89,Últimos 20 partidos
+2026-12-08T17:00:32Z,CL,4828407,2026-12-08T20:00:00Z,Napoli,Club Brugge,away,171,2,Saques de Esquina,7.79,Últimos 20 partidos
+2026-12-08T17:00:32Z,CL,4828407,2026-12-08T20:00:00Z,Napoli,Club Brugge,away,174,2,Tarjetas,1.75,Últimos 20 partidos
+2026-12-08T17:00:32Z,CL,4828407,2026-12-08T20:00:00Z,Napoli,Club Brugge,away,175,2,Penales convertidos/penales ejecutados,5/5,Últimos 20 partidos
+2026-12-08T17:00:32Z,CL,4828408,2026-12-08T20:00:00Z,Manchester United,RB Leipzig,home,141,1,Partidos ganados,4 (20%),Últimos 20 partidos
+2026-12-08T17:00:32Z,CL,4828408,2026-12-08T20:00:00Z,Manchester United,RB Leipzig,home,142,1,Ambos equipos marcaron,12 (60%),Últimos 20 partidos
+2026-12-08T17:00:32Z,CL,4828408,2026-12-08T20:00:00Z,Manchester United,RB Leipzig,home,143,1,Más de 2.5 goles,13 (65%),Últimos 20 partidos
+2026-12-08T17:00:32Z,CL,4828408,2026-12-08T20:00:00Z,Manchester United,RB Leipzig,home,144,1,Marcó primero,6 (30%),Últimos 20 partidos
+2026-12-08T17:00:32Z,CL,4828408,2026-12-08T20:00:00Z,Manchester United,RB Leipzig,home,146,1,Recibió gol primero,14 (70%),Últimos 20 partidos
+2026-12-08T17:00:32Z,CL,4828408,2026-12-08T20:00:00Z,Manchester United,RB Leipzig,home,148,1,Empató o Ganó,10 (50%),Últimos 20 partidos
+2026-12-08T17:00:32Z,CL,4828408,2026-12-08T20:00:00Z,Manchester United,RB Leipzig,home,149,1,Vencedor al entretiempo,4 (20%),Últimos 20 partidos
+2026-12-08T17:00:32Z,CL,4828408,2026-12-08T20:00:00Z,Manchester United,RB Leipzig,home,150,1,Valla invicta,1 (5%),Últimos 20 partidos
+2026-12-08T17:00:32Z,CL,4828408,2026-12-08T20:00:00Z,Manchester United,RB Leipzig,home,153,2,Goles convertidos,1.5,Últimos 20 partidos
+2026-12-08T17:00:32Z,CL,4828408,2026-12-08T20:00:00Z,Manchester United,RB Leipzig,home,156,2,Goles recibidos,2.15,Últimos 20 partidos
+2026-12-08T17:00:32Z,CL,4828408,2026-12-08T20:00:00Z,Manchester United,RB Leipzig,home,159,2,Goles esperados,1.66,Últimos 20 partidos
+2026-12-08T17:00:32Z,CL,4828408,2026-12-08T20:00:00Z,Manchester United,RB Leipzig,home,162,2,Goles esperados recibidos,1.89,Últimos 20 partidos
+2026-12-08T17:00:32Z,CL,4828408,2026-12-08T20:00:00Z,Manchester United,RB Leipzig,home,165,2,Remates,16.85,Últimos 20 partidos
+2026-12-08T17:00:32Z,CL,4828408,2026-12-08T20:00:00Z,Manchester United,RB Leipzig,home,168,2,Remates al arco,5.4,Últimos 20 partidos
+2026-12-08T17:00:32Z,CL,4828408,2026-12-08T20:00:00Z,Manchester United,RB Leipzig,home,171,2,Saques de Esquina,5.15,Últimos 20 partidos
+2026-12-08T17:00:32Z,CL,4828408,2026-12-08T20:00:00Z,Manchester United,RB Leipzig,home,174,2,Tarjetas,2.25,Últimos 20 partidos
+2026-12-08T17:00:32Z,CL,4828408,2026-12-08T20:00:00Z,Manchester United,RB Leipzig,home,175,2,Penales convertidos/penales ejecutados,4/4,Últimos 20 partidos
+2026-12-08T17:00:32Z,CL,4828408,2026-12-08T20:00:00Z,Manchester United,RB Leipzig,away,141,1,Partidos ganados,11 (55%),Últimos 20 partidos
+2026-12-08T17:00:32Z,CL,4828408,2026-12-08T20:00:00Z,Manchester United,RB Leipzig,away,142,1,Ambos equipos marcaron,12 (60%),Últimos 20 partidos
+2026-12-08T17:00:32Z,CL,4828408,2026-12-08T20:00:00Z,Manchester United,RB Leipzig,away,143,1,Más de 2.5 goles,17 (85%),Últimos 20 partidos
+2026-12-08T17:00:32Z,CL,4828408,2026-12-08T20:00:00Z,Manchester United,RB Leipzig,away,144,1,Marcó primero,9 (45%),Últimos 20 partidos
+2026-12-08T17:00:32Z,CL,4828408,2026-12-08T20:00:00Z,Manchester United,RB Leipzig,away,146,1,Recibió gol primero,11 (55%),Últimos 20 partidos
+2026-12-08T17:00:32Z,CL,4828408,2026-12-08T20:00:00Z,Manchester United,RB Leipzig,away,148,1,Empató o Ganó,13 (65%),Últimos 20 partidos
+2026-12-08T17:00:32Z,CL,4828408,2026-12-08T20:00:00Z,Manchester United,RB Leipzig,away,149,1,Vencedor al entretiempo,8 (40%),Últimos 20 partidos
+2026-12-08T17:00:32Z,CL,4828408,2026-12-08T20:00:00Z,Manchester United,RB Leipzig,away,150,1,Valla invicta,7 (35%),Últimos 20 partidos
+2026-12-08T17:00:32Z,CL,4828408,2026-12-08T20:00:00Z,Manchester United,RB Leipzig,away,153,2,Goles convertidos,2.7,Últimos 20 partidos
+2026-12-08T17:00:32Z,CL,4828408,2026-12-08T20:00:00Z,Manchester United,RB Leipzig,away,156,2,Goles recibidos,1.75,Últimos 20 partidos
+2026-12-08T17:00:32Z,CL,4828408,2026-12-08T20:00:00Z,Manchester United,RB Leipzig,away,159,2,Goles esperados,2.14,Últimos 20 partidos
+2026-12-08T17:00:32Z,CL,4828408,2026-12-08T20:00:00Z,Manchester United,RB Leipzig,away,162,2,Goles esperados recibidos,1.52,Últimos 20 partidos
+2026-12-08T17:00:32Z,CL,4828408,2026-12-08T20:00:00Z,Manchester United,RB Leipzig,away,165,2,Remates,17.15,Últimos 20 partidos
+2026-12-08T17:00:32Z,CL,4828408,2026-12-08T20:00:00Z,Manchester United,RB Leipzig,away,168,2,Remates al arco,6.45,Últimos 20 partidos
+2026-12-08T17:00:32Z,CL,4828408,2026-12-08T20:00:00Z,Manchester United,RB Leipzig,away,171,2,Saques de Esquina,5.75,Últimos 20 partidos
+2026-12-08T17:00:32Z,CL,4828408,2026-12-08T20:00:00Z,Manchester United,RB Leipzig,away,174,2,Tarjetas,1.55,Últimos 20 partidos
+2026-12-08T17:00:32Z,CL,4828408,2026-12-08T20:00:00Z,Manchester United,RB Leipzig,away,175,2,Penales convertidos/penales ejecutados,3/3,Últimos 20 partidos
+2026-12-08T17:00:32Z,CL,4828409,2026-12-08T20:00:00Z,AS Roma,Sporting CP,home,141,1,Partidos ganados,10 (56%),Últimos 18 partidos
+2026-12-08T17:00:32Z,CL,4828409,2026-12-08T20:00:00Z,AS Roma,Sporting CP,home,142,1,Ambos equipos marcaron,10 (56%),Últimos 18 partidos
+2026-12-08T17:00:32Z,CL,4828409,2026-12-08T20:00:00Z,AS Roma,Sporting CP,home,143,1,Más de 2.5 goles,14 (78%),Últimos 18 partidos
+2026-12-08T17:00:32Z,CL,4828409,2026-12-08T20:00:00Z,AS Roma,Sporting CP,home,144,1,Marcó primero,13 (72%),Últimos 18 partidos
+2026-12-08T17:00:32Z,CL,4828409,2026-12-08T20:00:00Z,AS Roma,Sporting CP,home,146,1,Recibió gol primero,4 (22%),Últimos 18 partidos
+2026-12-08T17:00:32Z,CL,4828409,2026-12-08T20:00:00Z,AS Roma,Sporting CP,home,148,1,Empató o Ganó,15 (83%),Últimos 18 partidos
+2026-12-08T17:00:32Z,CL,4828409,2026-12-08T20:00:00Z,AS Roma,Sporting CP,home,149,1,Vencedor al entretiempo,12 (67%),Últimos 18 partidos
+2026-12-08T17:00:32Z,CL,4828409,2026-12-08T20:00:00Z,AS Roma,Sporting CP,home,150,1,Valla invicta,7 (39%),Últimos 18 partidos
+2026-12-08T17:00:32Z,CL,4828409,2026-12-08T20:00:00Z,AS Roma,Sporting CP,home,153,2,Goles convertidos,2.78,Últimos 18 partidos
+2026-12-08T17:00:32Z,CL,4828409,2026-12-08T20:00:00Z,AS Roma,Sporting CP,home,156,2,Goles recibidos,1.22,Últimos 18 partidos
+2026-12-08T17:00:32Z,CL,4828409,2026-12-08T20:00:00Z,AS Roma,Sporting CP,home,159,2,Goles esperados,2.44,Últimos 18 partidos
+2026-12-08T17:00:32Z,CL,4828409,2026-12-08T20:00:00Z,AS Roma,Sporting CP,home,162,2,Goles esperados recibidos,1.39,Últimos 18 partidos
+2026-12-08T17:00:32Z,CL,4828409,2026-12-08T20:00:00Z,AS Roma,Sporting CP,home,165,2,Remates,18.06,Últimos 18 partidos
+2026-12-08T17:00:32Z,CL,4828409,2026-12-08T20:00:00Z,AS Roma,Sporting CP,home,168,2,Remates al arco,6.44,Últimos 18 partidos
+2026-12-08T17:00:32Z,CL,4828409,2026-12-08T20:00:00Z,AS Roma,Sporting CP,home,171,2,Saques de Esquina,5.89,Últimos 18 partidos
+2026-12-08T17:00:32Z,CL,4828409,2026-12-08T20:00:00Z,AS Roma,Sporting CP,home,174,2,Tarjetas,1.89,Últimos 18 partidos
+2026-12-08T17:00:32Z,CL,4828409,2026-12-08T20:00:00Z,AS Roma,Sporting CP,home,175,2,Penales convertidos/penales ejecutados,3/4,Últimos 18 partidos
+2026-12-08T17:00:32Z,CL,4828409,2026-12-08T20:00:00Z,AS Roma,Sporting CP,away,141,1,Partidos ganados,13 (65%),Últimos 20 partidos
+2026-12-08T17:00:32Z,CL,4828409,2026-12-08T20:00:00Z,AS Roma,Sporting CP,away,142,1,Ambos equipos marcaron,12 (60%),Últimos 20 partidos
+2026-12-08T17:00:32Z,CL,4828409,2026-12-08T20:00:00Z,AS Roma,Sporting CP,away,143,1,Más de 2.5 goles,14 (70%),Últimos 20 partidos
+2026-12-08T17:00:32Z,CL,4828409,2026-12-08T20:00:00Z,AS Roma,Sporting CP,away,144,1,Marcó primero,16 (80%),Últimos 20 partidos
+2026-12-08T17:00:32Z,CL,4828409,2026-12-08T20:00:00Z,AS Roma,Sporting CP,away,146,1,Recibió gol primero,4 (20%),Últimos 20 partidos
+2026-12-08T17:00:32Z,CL,4828409,2026-12-08T20:00:00Z,AS Roma,Sporting CP,away,148,1,Empató o Ganó,17 (85%),Últimos 20 partidos
+2026-12-08T17:00:32Z,CL,4828409,2026-12-08T20:00:00Z,AS Roma,Sporting CP,away,149,1,Vencedor al entretiempo,9 (45%),Últimos 20 partidos
+2026-12-08T17:00:32Z,CL,4828409,2026-12-08T20:00:00Z,AS Roma,Sporting CP,away,150,1,Valla invicta,7 (35%),Últimos 20 partidos
+2026-12-08T17:00:32Z,CL,4828409,2026-12-08T20:00:00Z,AS Roma,Sporting CP,away,153,2,Goles convertidos,2.15,Últimos 20 partidos
+2026-12-08T17:00:32Z,CL,4828409,2026-12-08T20:00:00Z,AS Roma,Sporting CP,away,156,2,Goles recibidos,1.1,Últimos 20 partidos
+2026-12-08T17:00:32Z,CL,4828409,2026-12-08T20:00:00Z,AS Roma,Sporting CP,away,159,2,Goles esperados,1.76,Últimos 20 partidos
+2026-12-08T17:00:32Z,CL,4828409,2026-12-08T20:00:00Z,AS Roma,Sporting CP,away,162,2,Goles esperados recibidos,1.09,Últimos 20 partidos
+2026-12-08T17:00:32Z,CL,4828409,2026-12-08T20:00:00Z,AS Roma,Sporting CP,away,165,2,Remates,14.45,Últimos 20 partidos
+2026-12-08T17:00:32Z,CL,4828409,2026-12-08T20:00:00Z,AS Roma,Sporting CP,away,168,2,Remates al arco,5.5,Últimos 20 partidos
+2026-12-08T17:00:32Z,CL,4828409,2026-12-08T20:00:00Z,AS Roma,Sporting CP,away,171,2,Saques de Esquina,4.95,Últimos 20 partidos
+2026-12-08T17:00:32Z,CL,4828409,2026-12-08T20:00:00Z,AS Roma,Sporting CP,away,174,2,Tarjetas,1.8,Últimos 20 partidos
+2026-12-08T17:00:32Z,CL,4828409,2026-12-08T20:00:00Z,AS Roma,Sporting CP,away,175,2,Penales convertidos/penales ejecutados,6/7,Últimos 20 partidos
+2026-12-08T17:00:32Z,CL,4828410,2026-12-08T20:00:00Z,AEK Athens,Galatasaray,home,141,1,Partidos ganados,13 (59%),Últimos 22 partidos
+2026-12-08T17:00:32Z,CL,4828410,2026-12-08T20:00:00Z,AEK Athens,Galatasaray,home,142,1,Ambos equipos marcaron,11 (50%),Últimos 22 partidos
+2026-12-08T17:00:32Z,CL,4828410,2026-12-08T20:00:00Z,AEK Athens,Galatasaray,home,143,1,Más de 2.5 goles,14 (64%),Últimos 22 partidos
+2026-12-08T17:00:32Z,CL,4828410,2026-12-08T20:00:00Z,AEK Athens,Galatasaray,home,144,1,Marcó primero,16 (73%),Últimos 22 partidos
+2026-12-08T17:00:32Z,CL,4828410,2026-12-08T20:00:00Z,AEK Athens,Galatasaray,home,146,1,Recibió gol primero,5 (23%),Últimos 22 partidos
+2026-12-08T17:00:32Z,CL,4828410,2026-12-08T20:00:00Z,AEK Athens,Galatasaray,home,148,1,Empató o Ganó,17 (77%),Últimos 22 partidos
+2026-12-08T17:00:32Z,CL,4828410,2026-12-08T20:00:00Z,AEK Athens,Galatasaray,home,149,1,Vencedor al entretiempo,10/23 (43%),Últimos 22 partidos
+2026-12-08T17:00:32Z,CL,4828410,2026-12-08T20:00:00Z,AEK Athens,Galatasaray,home,150,1,Valla invicta,10 (45%),Últimos 22 partidos
+2026-12-08T17:00:32Z,CL,4828410,2026-12-08T20:00:00Z,AEK Athens,Galatasaray,home,153,2,Goles convertidos,2.17,Últimos 22 partidos
+2026-12-08T17:00:32Z,CL,4828410,2026-12-08T20:00:00Z,AEK Athens,Galatasaray,home,156,2,Goles recibidos,1.13,Últimos 22 partidos
+2026-12-08T17:00:32Z,CL,4828410,2026-12-08T20:00:00Z,AEK Athens,Galatasaray,home,159,2,Goles esperados,1.18,Últimos 22 partidos
+2026-12-08T17:00:32Z,CL,4828410,2026-12-08T20:00:00Z,AEK Athens,Galatasaray,home,162,2,Goles esperados recibidos,1.66,Últimos 22 partidos
+2026-12-08T17:00:32Z,CL,4828410,2026-12-08T20:00:00Z,AEK Athens,Galatasaray,home,165,2,Remates,16.36,Últimos 22 partidos
+2026-12-08T17:00:32Z,CL,4828410,2026-12-08T20:00:00Z,AEK Athens,Galatasaray,home,168,2,Remates al arco,5.55,Últimos 22 partidos
+2026-12-08T17:00:32Z,CL,4828410,2026-12-08T20:00:00Z,AEK Athens,Galatasaray,home,171,2,Saques de Esquina,4.91,Últimos 22 partidos
+2026-12-08T17:00:32Z,CL,4828410,2026-12-08T20:00:00Z,AEK Athens,Galatasaray,home,174,2,Tarjetas,2,Últimos 22 partidos
+2026-12-08T17:00:32Z,CL,4828410,2026-12-08T20:00:00Z,AEK Athens,Galatasaray,home,175,2,Penales convertidos/penales ejecutados,3/3,Últimos 22 partidos
+2026-12-08T17:00:32Z,CL,4828410,2026-12-08T20:00:00Z,AEK Athens,Galatasaray,away,141,1,Partidos ganados,14 (78%),Últimos 18 partidos
+2026-12-08T17:00:32Z,CL,4828410,2026-12-08T20:00:00Z,AEK Athens,Galatasaray,away,142,1,Ambos equipos marcaron,11 (61%),Últimos 18 partidos
+2026-12-08T17:00:32Z,CL,4828410,2026-12-08T20:00:00Z,AEK Athens,Galatasaray,away,143,1,Más de 2.5 goles,13 (72%),Últimos 18 partidos
+2026-12-08T17:00:32Z,CL,4828410,2026-12-08T20:00:00Z,AEK Athens,Galatasaray,away,144,1,Marcó primero,16 (89%),Últimos 18 partidos
+2026-12-08T17:00:32Z,CL,4828410,2026-12-08T20:00:00Z,AEK Athens,Galatasaray,away,146,1,Recibió gol primero,2 (11%),Últimos 18 partidos
+2026-12-08T17:00:32Z,CL,4828410,2026-12-08T20:00:00Z,AEK Athens,Galatasaray,away,148,1,Empató o Ganó,16 (89%),Últimos 18 partidos
+2026-12-08T17:00:32Z,CL,4828410,2026-12-08T20:00:00Z,AEK Athens,Galatasaray,away,149,1,Vencedor al entretiempo,9/18 (50%),Últimos 18 partidos
+2026-12-08T17:00:32Z,CL,4828410,2026-12-08T20:00:00Z,AEK Athens,Galatasaray,away,150,1,Valla invicta,6 (33%),Últimos 18 partidos
+2026-12-08T17:00:32Z,CL,4828410,2026-12-08T20:00:00Z,AEK Athens,Galatasaray,away,153,2,Goles convertidos,2.28,Últimos 18 partidos
+2026-12-08T17:00:32Z,CL,4828410,2026-12-08T20:00:00Z,AEK Athens,Galatasaray,away,156,2,Goles recibidos,1.39,Últimos 18 partidos
+2026-12-08T17:00:32Z,CL,4828410,2026-12-08T20:00:00Z,AEK Athens,Galatasaray,away,159,2,Goles esperados,1.79,Últimos 18 partidos
+2026-12-08T17:00:32Z,CL,4828410,2026-12-08T20:00:00Z,AEK Athens,Galatasaray,away,162,2,Goles esperados recibidos,1.26,Últimos 18 partidos
+2026-12-08T17:00:32Z,CL,4828410,2026-12-08T20:00:00Z,AEK Athens,Galatasaray,away,165,2,Remates,17,Últimos 18 partidos
+2026-12-08T17:00:32Z,CL,4828410,2026-12-08T20:00:00Z,AEK Athens,Galatasaray,away,168,2,Remates al arco,6.06,Últimos 18 partidos
+2026-12-08T17:00:32Z,CL,4828410,2026-12-08T20:00:00Z,AEK Athens,Galatasaray,away,171,2,Saques de Esquina,6.06,Últimos 18 partidos
+2026-12-08T17:00:32Z,CL,4828410,2026-12-08T20:00:00Z,AEK Athens,Galatasaray,away,174,2,Tarjetas,1.89,Últimos 18 partidos
+2026-12-08T17:00:32Z,CL,4828410,2026-12-08T20:00:00Z,AEK Athens,Galatasaray,away,175,2,Penales convertidos/penales ejecutados,3/3,Últimos 18 partidos
