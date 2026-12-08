@@ -41758,3 +41758,17 @@ game_id,side,minute,added_time,half,type,subtype,player
 4828411,away,87.0,0,2,Goal,Field Goal,Luciano Valente
 4828411,away,89.0,0,2,Yellow Card,,Luciano Valente
 4828411,away,90.0,6,2,Goal Disallowed,Var,Gaoussou Diarra
+4828412,home,10.0,0,1,Goal,Field Goal,Ayoze Pérez
+4828412,home,11.0,0,1,Yellow Card,,Sergi Cardona
+4828412,home,12.0,0,1,Goal,Field Goal,Ayoze Pérez
+4828412,home,17.0,0,1,Woodwork,,Nicolas Pépé
+4828412,away,27.0,0,1,Goal,Field Goal,Veljko Simic
+4828412,home,45.0,0,1,Woodwork,,Ayoze Pérez
+4828412,home,60.0,0,2,Yellow Card,,Carlos Romero
+4828412,away,65.0,0,2,Goal,Field Goal,Steve Solvet
+4828412,home,69.0,0,2,Yellow Card,,Tani Oluwaseyi
+4828412,home,71.0,0,2,Woodwork,,Carlos Romero
+4828412,home,71.0,0,2,Goal,Field Goal,Pape Gueye
+4828412,home,87.0,0,2,Red Card,Second Yellow Card,Carlos Romero
+4828412,away,90.0,4,2,Red Card,,Junior Almeida
+4828412,home,90.0,5,2,Goal,Field Goal,Georges Mikautadze
