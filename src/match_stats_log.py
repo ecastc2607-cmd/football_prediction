@@ -25,7 +25,8 @@ COLUMNS = [
 # Campos "bonus" que trae Goal API además de corners/faltas/tarjetas — se
 # guardan también para que una consulta cacheada (get_cached_stats) se vea
 # igual de completa que una fresca, y porque sirven igual para calibración.
-EXTRA_FIELDS = ["posesion", "remates_a_puerta", "remates_totales", "fueras_de_juego"]
+# atajadas: paradas del portero (desde dic-2026, para el mercado de Rushbet).
+EXTRA_FIELDS = ["posesion", "remates_a_puerta", "remates_totales", "fueras_de_juego", "atajadas"]
 CORE_FIELDS = ["corners", "faltas", "tarjetas_amarillas", "tarjetas_rojas"]
 
 MIN_SAMPLE_FOR_CONFIDENCE = 5  # partidos mínimos por equipo antes de confiar en el promedio

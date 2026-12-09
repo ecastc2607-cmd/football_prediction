@@ -24,6 +24,7 @@ Nada de esto convierte la apuesta en segura: un pick de 75% falla 1 de cada 4.
 """
 from __future__ import annotations
 
+import numpy as np
 import pandas as pd
 
 from . import config
@@ -305,6 +306,8 @@ SPECIAL_EXCLUDED_FAMILIES = {"Eventos"}
 STAT_TIPS = {"off": "Fueras de juego", "sot": "Tiros al arco", "cor": "Corners", "tar": "Tarjetas",
              "fal": "Faltas", "sho": "Remates totales"}
 TEAM_STAT_TIPS_MARKET = "Tiros al arco por equipo"  # pick: "<equipo>: Más de 3.5 (esp. 4.6)"
+TEAM_FOULS_TIPS_MARKET = "Faltas por equipo"        # pick: "<equipo>: Más de 11.5 (esp. 12.3)"
+TEAM_TIPS_MARKET = {"sot": TEAM_STAT_TIPS_MARKET, "fal": TEAM_FOULS_TIPS_MARKET}
 # Pedido del usuario (nov-2026): las casas de Colombia no siempre abren fueras de
 # juego ni tiros al arco. Esos picks entran a Tips solo si BWIN publica ese
 # mercado (tipo de línea de 365) en el partido. Tiros al arco por equipo no
@@ -525,7 +528,7 @@ def drop_redundant(picks: pd.DataFrame, model_weight: float = MODEL_WEIGHT) -> p
 TEAM_FORM_GAMES = 10
 TEAM_FORM_MIN = 3
 _STAT_PICK_COL = {"Corners": "cor", "Tarjetas": "tar", "Fueras de juego": "off", "Tiros al arco": "sot",
-                  "Faltas": "fal", "Remates totales": "sho", TEAM_STAT_TIPS_MARKET: "sot", "Más tarjetas": "tar",
+                  "Faltas": "fal", "Remates totales": "sho", TEAM_STAT_TIPS_MARKET: "sot", TEAM_FOULS_TIPS_MARKET: "fal", "Más tarjetas": "tar",
                   "Más corners": "cor", "Más tiros al arco": "sot", "Más fueras de juego": "off",
                   "Más faltas": "fal"}
 _FORM_CACHE: dict = {}
@@ -579,7 +582,7 @@ def _form_event(mercado: str, pick: str, home: str, away: str):
     m = re.match(r"^\s*(?:(.+?): )?(Más|Menos) de ([0-9]+(?:\.[0-9]+)?)", str(pick))
     if mercado in _STAT_PICK_COL and m:
         col, mas, linea = _STAT_PICK_COL[mercado], m.group(2) == "Más", float(m.group(3))
-        if mercado == TEAM_STAT_TIPS_MARKET:
+        if mercado in (TEAM_STAT_TIPS_MARKET, TEAM_FOULS_TIPS_MARKET):
             def ev(f, propio):
                 v = f[f"{col}_own"] if propio else f[f"{col}_opp"]
                 return v > linea if mas else v < linea
@@ -787,7 +790,7 @@ def special_candidates(day_predictions: pd.DataFrame, lines_for) -> pd.DataFrame
                     for lado, prob in (("más", pr["p_mas"]), ("menos", 1 - pr["p_mas"])):
                         merc = f"{nombre} {sm.SIDE_NAMES[side]}: {lado} de {linea:g}"
                         if (comp, merc) in permitidos and prob >= sm.min_prob_for(merc):
-                            stat_picks.append((merc, TEAM_STAT_TIPS_MARKET, lado, linea, prob, pr["esperado"], equipo))
+                            stat_picks.append((merc, TEAM_TIPS_MARKET[col], lado, linea, prob, pr["esperado"], equipo))
         # Más tarjetas / corners / tiros al arco: el equipo con más probabilidad de superar al rival.
         mas_filas = []
         for mercado_mt, funcion, umbral, que, verbo, backtest in MORE_MARKETS:
@@ -880,5 +883,69 @@ def special_candidates(day_predictions: pd.DataFrame, lines_for) -> pd.DataFrame
                    "monto fijo chico." if merc in CONSENSUS_MARKETS else "")
                 + (f" Respaldo de goles: el 2.5 no llegó al {MIN_MODEL_PROB:.0%} (más {respaldo[merc]:.0%} / menos "
                    f"{1 - respaldo[merc]:.0%})." if merc in respaldo else ""),
+            })
+    return pd.DataFrame(filas)
+
+
+# --- Tips del 1er tiempo (pedido del usuario, dic-2026) -------------------------
+# Mismo criterio que los de 90': probabilidad del modelo (goles esperados del
+# 1T por equipo, half_strengths) contra la cuota de BWIN del 1T cuando existe.
+# Riesgo = probabilidad de perder. Sin recalibración propia todavía: el 1T tiene
+# menos goles y el modelo por tiempo se validó solo en más/menos 0.5 y 1.5.
+FIRST_HALF_MIN_PROB = 0.65
+
+
+def first_half_candidates(day_predictions: pd.DataFrame, lines_for, min_prob: float = FIRST_HALF_MIN_PROB) -> pd.DataFrame:
+    from . import special_markets as sm
+
+    filas = []
+    if day_predictions.empty or "h1_home_xg" not in day_predictions:
+        return pd.DataFrame()
+    for _, r in day_predictions.iterrows():
+        try:
+            hx, ax = float(r["h1_home_xg"]), float(r["h1_away_xg"])
+        except (TypeError, ValueError):
+            continue
+        if not (hx == hx and ax == ax):
+            continue
+        m = sm.score_matrix(hx, ax)
+        p_l, p_e, p_v = float(np.tril(m, -1).sum()), float(np.trace(m)), float(np.triu(m, 1).sum())
+        p_ambos = float(m[1:, 1:].sum())
+        tot = {k: float(sum(m[i, j] for i in range(m.shape[0]) for j in range(m.shape[1]) if i + j > k))
+               for k in (0, 1, 2)}
+        hs, as_ = r.get("home_team_short") or r["home_team"], r.get("away_team_short") or r["away_team"]
+        opciones = [
+            ("1T Resultado", "Local", p_l, (5, "1", None)), ("1T Resultado", "Empate", p_e, (5, "X", None)),
+            ("1T Resultado", "Visitante", p_v, (5, "2", None)),
+            ("1T Doble oportunidad", "1X (local o empate)", p_l + p_e, None),
+            ("1T Doble oportunidad", "X2 (empate o visitante)", p_v + p_e, None),
+            ("1T Empate no válido", hs, p_l / (p_l + p_v) if p_l + p_v else 0, None),
+            ("1T Empate no válido", as_, p_v / (p_l + p_v) if p_l + p_v else 0, None),
+            ("1T Ambos marcan", "Sí", p_ambos, None), ("1T Ambos marcan", "No", 1 - p_ambos, None),
+        ]
+        for k in (0, 1, 2):
+            opciones += [("1T Goles", f"Más de {k}.5", tot[k], (9, "Over", k + 0.5)),
+                         ("1T Goles", f"Menos de {k}.5", 1 - tot[k], (9, "Under", k + 0.5))]
+        opciones = [o for o in opciones if o[2] >= min_prob]
+        if not opciones:
+            continue
+        lineas = lines_for(r)
+        for mercado, pick, prob, bwin in opciones:
+            cuota = None
+            if bwin is not None and lineas is not None and not lineas.empty:
+                tipo, op, linea = bwin
+                d = lineas[(pd.to_numeric(lineas["line_type_id"], errors="coerce") == tipo) & (lineas["option"] == op)]
+                if linea is not None:
+                    d = d[pd.to_numeric(d["line"], errors="coerce").round(2) == round(linea, 2)]
+                if not d.empty and pd.notna(d["odds"].iloc[0]):
+                    cuota = float(d["odds"].iloc[0])
+            filas.append({
+                "competition": r.get("competition"), "competition_name": r.get("competition_name", ""),
+                "utc_date": r["utc_date"], "home_team": r["home_team"], "away_team": r["away_team"],
+                "home_team_short": hs, "away_team_short": as_, "partido": f"{hs} vs {as_}",
+                "mercado": mercado, "pick": pick, "odds_key": f"1t:{mercado}:{pick}",
+                "prob_modelo": prob, "cuota_justa": round(1 / prob, 2), "cuota_auto": cuota, "cuota": cuota,
+                "casa": "BWIN" if cuota else "", "peso_modelo": SPECIAL_MODEL_WEIGHT,
+                "goles_1t": f"{hx:.2f} - {ax:.2f}",
             })
     return pd.DataFrame(filas)

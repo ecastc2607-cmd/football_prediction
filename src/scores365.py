@@ -227,7 +227,7 @@ _LIVE_STATS = {
     "Expected Goals": "xg", "Total Shots": "remates_totales", "Shots On Target": "remates_a_puerta",
     "Big Chances Created": "ocasiones_claras", "Corners": "corners", "Red Cards": "tarjetas_rojas",
     "Possession": "posesion", "Fouls": "faltas", "Yellow Cards": "tarjetas_amarillas",
-    "Offsides": "fueras_de_juego",
+    "Offsides": "fueras_de_juego", "Goalkeeper Saves": "atajadas",
 }
 # Igual que en Goal API: si la fila no viene es porque todavía vale 0.
 _ZERO_WHEN_MISSING = {"tarjetas_rojas", "tarjetas_amarillas", "fueras_de_juego"}

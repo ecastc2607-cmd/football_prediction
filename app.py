@@ -2269,6 +2269,49 @@ with tab_tips:
                                     tips_log.tickets_from_parlays([c for c in combinadas_dia if c.risk == nivel],
                                                                   dia, float(banca)), "app")
 
+        # ------------------------- Tips del 1er TIEMPO -------------------------
+        # Pedido del usuario (dic-2026): los mismos tips de 90' pero para el 1T,
+        # con su cuota (BWIN del 1T si la hay), probabilidad y riesgo.
+        if not dia.empty:
+            st.divider()
+            st.subheader("⏱️ Tips del 1er tiempo")
+            from src.value_tips import first_half_candidates
+            try:
+                medio = first_half_candidates(dia, lambda r: load_bwin_special_lines(
+                    r["competition"], r["home_team"], r["away_team"], r["utc_date"]))
+            except Exception as e:
+                st.caption(f"⚠ 1er tiempo: {e}")
+                medio = pd.DataFrame()
+            if medio.empty:
+                st.caption("Ningún pick del 1er tiempo llega al 65% en los partidos del día.")
+            else:
+                ev_1t = evaluate(medio, float(banca))
+                ev_1t = ev_1t.assign(_t=pd.to_datetime(ev_1t["utc_date"], utc=True, errors="coerce"))                     .sort_values(["_t", "partido"], kind="stable")
+                st.dataframe(pd.DataFrame({
+                    "Partido": ev_1t["partido"], "Hora": ev_1t["utc_date"].map(format_bogota),
+                    "Goles esp. 1T": ev_1t["goles_1t"], "Mercado": ev_1t["mercado"], "Pick": ev_1t["pick"],
+                    "Prob. modelo": (ev_1t["prob_modelo"] * 100).round(0),
+                    "Riesgo": ((1 - ev_1t["prob_modelo"]) * 100).round(0),
+                    "Cuota justa": ev_1t["cuota_justa"],
+                    "Cuota BWIN": pd.to_numeric(ev_1t["cuota"], errors="coerce"),
+                    "Valor": (pd.to_numeric(ev_1t["valor"], errors="coerce") * 100).round(1),
+                    "Estado": ev_1t["estado"],
+                }), hide_index=True, width="stretch",
+                    column_config={
+                        "Partido": st.column_config.Column(pinned=True),
+                        "Prob. modelo": st.column_config.NumberColumn(format="%.0f%%"),
+                        "Riesgo": st.column_config.NumberColumn(
+                            format="%.0f%%", help="Probabilidad de perder el pick según el modelo (100% − prob.)."),
+                        "Cuota BWIN": st.column_config.NumberColumn(format="%.2f"),
+                        "Valor": st.column_config.NumberColumn(format="%+.1f%%"),
+                    })
+                ayuda(titulo="ℹ️ Cómo leer esto · 1er tiempo", texto=(
+                    "Goles esperados de cada equipo solo en el 1er tiempo (modelo por tiempo) y, de ahí, la "
+                    "probabilidad de cada mercado del 1T. **Riesgo** = probabilidad de perder. BWIN publica cuota del "
+                    "1T solo para resultado y goles (0.5 / 1.5 / 2.5); el resto (doble oportunidad, empate no válido, "
+                    "ambos marcan) sale 'Falta cuota': compáralo con la cuota de tu casa contra la 'Cuota justa'. "
+                    "El modelo del 1T no tiene todavía una recalibración propia: tómalo con más cautela que los de 90'."))
+
     # ------------------------- Tips EN VIVO (BWIN) -------------------------
     # Misma regla de valor, con la probabilidad ajustada en vivo (la misma de
     # la pestaña "En vivo") y la cuota en vivo de BWIN vía 365scores. No
