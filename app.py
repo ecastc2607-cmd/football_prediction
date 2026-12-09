@@ -1848,573 +1848,582 @@ with tab_tips:
     # interacción — por eso solo arranca a pedido.
     # Sin st.rerun(): el análisis se dibuja en la misma ejecución del clic —
     # un rerun forzado devolvía la vista a la pestaña "Jornada".
-    if not st.session_state.get("tips_on"):
-        if st.button("🔎 Analizar partidos del día", type="primary"):
-            st.session_state["tips_on"] = True
-        else:
-            st.caption("La primera vez puede tardar 1-3 minutos (junta todas las ligas); luego queda en caché.")
-    if st.session_state.get("tips_on"):
-        try:
-            dia = load_day_predictions(fecha_tips.isoformat())
-        except Exception as e:
-            st.error(f"No se pudieron reunir los partidos del día: {e}")
-            dia = pd.DataFrame()
-
-        candidatos = candidate_picks(dia) if not dia.empty else pd.DataFrame()
-
-        # --- Cuotas del día (365scores; The Odds API de respaldo si hay clave) ---
-        # Para TODAS las competiciones del día (no solo las de los candidatos):
-        # corners/tarjetas necesitan la línea de la casa para armar su pick.
-        inicio_local = datetime.combine(fecha_tips, datetime.min.time(), tzinfo=BOGOTA_TZ)
-        desde = inicio_local.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
-        hasta = (inicio_local + pd.Timedelta(days=1)).astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
-        eventos_por_comp, restante = {}, None
-        for code in (dia["competition"].unique() if not dia.empty else []):
-            if code not in odds_api.SPORT_KEYS:
-                continue  # amistosos: sin competición mapeada -> cuota manual
-            eventos, rest, error = load_odds_table(code, desde, hasta, bool(ODDS_KEY))
-            restante = rest if rest is not None else restante
-            if error:
-                st.caption(f"⚠ {config.COMPETITIONS.get(code, code)}: {error}")
-                continue
-            eventos_por_comp[code] = eventos
-
-        def _evento(r):
-            return odds_api.find_event(eventos_por_comp.get(r["competition"]) or [], r["home_team"], r["away_team"],
-                                       r["utc_date"], r.get("home_team_short") or "", r.get("away_team_short") or "")
-
-        if not candidatos.empty:
-            candidatos["cuota_auto"] = None
-            candidatos["casa"] = ""
-            for idx, r in candidatos.iterrows():
-                evento = _evento(r)
-                precio = odds_api.row_price(evento, r.odds_key, only_colombia=solo_colombia) if evento else None
-                if precio:
-                    candidatos.at[idx, "cuota_auto"] = precio[0]
-                    candidatos.at[idx, "casa"] = precio[1]
-        # Corners y tarjetas (experimental, ver value_tips.TOTALS_MODEL_WEIGHT):
-        # solo en la línea principal de la casa y con su cuota real.
-        totales = totals_candidates(dia[~dia.get("low_confidence", False).astype(bool)] if not dia.empty else dia,
-                                    _evento)
-        if not totales.empty:
-            candidatos = pd.concat([candidatos, totales], ignore_index=True)
-        # Mercados especiales (vista Avanzada, experimental): solo los que el
-        # backtest aprueba en esa liga y que BWIN ofrece, con su cuota real.
-        # Todos los partidos: en los de baja confianza (modelo de goles con poca
-        # muestra, típico de Europa/Conference League) solo entran estadísticas.
-        try:
-            especiales = special_candidates(
-                dia, lambda r: load_bwin_special_lines(r["competition"], r["home_team"], r["away_team"],
-                                                            r["utc_date"]))
-        except Exception as e:
-            st.caption(f"⚠ Mercados especiales: {e}")
-            especiales = pd.DataFrame()
-        if not especiales.empty:
-            candidatos = pd.concat([candidatos, especiales], ignore_index=True)
-        n_antes = len(candidatos)
-        candidatos = drop_redundant(candidatos).reset_index(drop=True)
-        if len(candidatos) < n_antes:
-            st.caption(f"Se quitaron {n_antes - len(candidatos)} picks redundantes (mismo partido, mercado y lado a "
-                       "otra línea): queda el de mejor valor contra su cuota, o el de más fuerza si no hay cuota.")
-
-        st.caption(f"{len(dia)} partidos por jugar ese día · {len(candidatos)} picks con ≥{MIN_MODEL_PROB:.0%} "
-                   "(goles y resultado solo en partidos sin baja confianza; estadísticas en todos)"
-                   + (f" (incluye {len(totales)} de corners/tarjetas)" if not totales.empty else "")
-                   + (f" (incluye {len(especiales)} de mercados especiales, ver 🧪 Avanzada)"
-                      if not especiales.empty else "") + ".")
-
-        if dia.empty:
-            st.info("No hay partidos por jugar ese día en las competiciones que sigue el proyecto.")
-        elif candidatos.empty:
-            st.warning(
-                "🚫 **Hoy no hay opciones de muy bajo riesgo.** Ningún pick llega al "
-                f"{MIN_MODEL_PROB:.0%} en partidos con datos suficientes. Recomendación: no apostar — "
-                "este día no cuenta para la meta."
-            )
-        else:
-            if restante is not None:
-                st.caption(f"Créditos de The Odds API restantes este mes: {restante}")
-
-            # --- Tabla editable: la cuota manual manda sobre la automática ---
-            forma_local, forma_visita = team_form_columns(candidatos)
-            # Alarma 365 (pedido del usuario): el pick contra las cifras de 365scores.
-            from src import pregame_stats
-            alerta_365 = pd.Series("", index=candidatos.index)
-            for code, grupo in candidatos.groupby("competition"):
-                if code not in scores365.COMPETITION_IDS:
-                    continue
-                partidos = tuple(dict.fromkeys(
-                    (r.home_team, r.away_team, r.utc_date, r.home_team_short, r.away_team_short)
-                    for r in grupo.itertuples()))
-                try:
-                    ids_365, stats_365 = load_pregame_stats(code, partidos)
-                except Exception:
-                    continue
-                for i, r in grupo.iterrows():
-                    d = pregame_stats.for_match(stats_365, ids_365.get((r["home_team"], r["away_team"], r["utc_date"])))
-                    alerta_365.at[i] = pregame_stats.alarm(d, r["mercado"], r["pick"], r["home_team"], r["away_team"],
-                                                           r.get("home_team_short") or "", r.get("away_team_short") or "")
-            n_alertas = int((alerta_365 != "").sum())
-            if n_alertas:
-                st.warning(f"⚠ {n_alertas} pick(s) van en contra de las estadísticas de 365scores: mira la columna "
-                           "'Alerta 365' antes de apostar.")
-            # "Más …" bajo su mercado principal del mismo partido (pedido del usuario,
-            # nov-2026): tres tablas. (1) Picks, solo lectura: clic en "▸ Tarjetas"
-            # (o Corners, Faltas, Tiros al arco, Fueras de juego) abre (2) una tabla
-            # de detalle debajo con el "Más …" de ese partido. (3) Cuotas de tu casa,
-            # editable (Streamlit solo detecta clics en tablas de solo lectura). Un
-            # "Más …" sin fila principal en el partido va en la tabla de picks. Las
-            # cuotas manuales se guardan por pick, no por posición de fila.
-            mas_de = {"Más tarjetas": ("Tarjetas",), "Más corners": ("Corners",), "Más faltas": ("Faltas",),
-                      "Más tiros al arco": ("Tiros al arco", "Tiros al arco por equipo"),
-                      "Más fueras de juego": ("Fueras de juego",)}
-            clave_partido = (candidatos["home_team"].astype(str) + "|" + candidatos["away_team"].astype(str) + "|"
-                             + candidatos["utc_date"].astype(str))
-            pick_id = clave_partido + "|" + candidatos["mercado"].astype(str) + "|" + candidatos["pick"].astype(str)
-            padre = {}  # índice del "Más …" -> índice de su fila principal
-            for i, r in candidatos[candidatos["mercado"].isin(list(mas_de))].iterrows():
-                mismos = candidatos[(clave_partido == clave_partido[i]) & candidatos["mercado"].isin(mas_de[r["mercado"]])]
-                if not mismos.empty:
-                    padre[i] = mismos.index[0]
-            hijos: dict = {}
-            for h, p in padre.items():
-                hijos.setdefault(p, []).append(h)
-            fecha_k = fecha_tips.isoformat()
-            estado_tips = st.session_state.setdefault(f"tips_ui_{fecha_k}", {})
-            for k_, v_ in {"detalle": None, "manual": {}, "ver": 0, "orden": [], "orden_tabla": [],
-                           "n_tabla": 0}.items():
-                estado_tips.setdefault(k_, v_)
-            # 1) Clic en una celda de la tabla de picks (corrida anterior): en la
-            #    columna "Mercado" de una fila con ▸ abre (o cierra) su detalle abajo.
-            #    Se lee al inicio y se cambia la key: así no hace falta st.rerun()
-            #    (que devolvía la vista a la pestaña Jornada).
-            # La key no cambia: la tabla conserva su posición y orden. Cada cambio
-            # de selección se compara con el anterior (deseleccionar = cerrar).
-            clave_tabla_prev = f"tips_tabla_{fecha_k}_{estado_tips['n_tabla']}"
-            seleccion = (st.session_state.get(clave_tabla_prev) or {}).get("selection") or {}
-            celdas = [tuple(c) for c in (seleccion.get("cells") or [])]
-            # Clic en "Mercado" (▸) abre/cierra el detalle; clic en "Cuota manual"
-            # abre debajo la casilla para escribir la cuota de ese pick (pedido del
-            # usuario: sin una segunda tabla que repetía los mismos picks).
-            estado_tips.setdefault("editar", None)
-            estado_tips.setdefault("n_det", 0)
-            for clave_prev, orden_prev, contador in (
-                    (clave_tabla_prev, estado_tips["orden_tabla"], "n_tabla"),
-                    (f"tips_det_{fecha_k}_{estado_tips['n_det']}", estado_tips.get("orden_det", []), "n_det")):
-                sel_prev = (st.session_state.get(clave_prev) or {}).get("selection") or {}
-                celdas_prev = [tuple(c) for c in (sel_prev.get("cells") or [])]
-                if not celdas_prev or not (0 <= int(celdas_prev[0][0]) < len(orden_prev)):
-                    continue
-                fila_sel, col_sel = celdas_prev[0]
-                pid = orden_prev[int(fila_sel)]
-                if col_sel == "Mercado" and contador == "n_tabla":
-                    estado_tips["detalle"] = None if estado_tips["detalle"] == pid else pid
-                elif col_sel == "Cuota manual":
-                    estado_tips["editar"] = None if estado_tips["editar"] == pid else pid
-                elif col_sel == "Alerta 365":
-                    estado_tips["alerta"] = None if estado_tips.get("alerta") == pid else pid
-                else:
-                    continue
-                st.session_state.pop(clave_prev, None)
-                estado_tips[contador] += 1  # tabla sin selección; mantener_scroll restaura la posición
-
-            tabla = candidatos.loc[[i for i in candidatos.index if i not in padre]]
-            # Orden por defecto (pedido del usuario): hora de menor a mayor y partido.
-            tabla = tabla.assign(_t=pd.to_datetime(tabla["utc_date"], utc=True, errors="coerce"))                 .sort_values(["_t", "partido"], kind="stable").drop(columns="_t")
-            estado_tips["orden_tabla"] = [pick_id[i] for i in tabla.index]
-            abierto = next((i for i in tabla.index if i in hijos and pick_id[i] == estado_tips["detalle"]), None)
-            if abierto is None:
-                estado_tips["detalle"] = None
-            detalle = candidatos.loc[hijos[abierto]] if abierto is not None else candidatos.iloc[0:0]
-
-            def _tabla_picks(d: pd.DataFrame, con_flechas: bool) -> pd.DataFrame:
-                return pd.DataFrame({
-                    "Partido": d["partido"],
-                    "Liga": d["competition_name"],
-                    "Hora": d["utc_date"].map(format_bogota),
-                    # Flecha al inicio, como en la Jornada: ▸ cerrado, ▾ abierto.
-                    "Mercado": [f"{'▾' if i == abierto else '▸'} {m}" if con_flechas and i in hijos else m
-                                for i, m in zip(d.index, d["mercado"])],
-                    "Pick": d["pick"],
-                    "Prob. modelo": (d["prob_modelo"] * 100).round(0),
-                    "Fuerza en la liga": strength_marks(d),
-                    # Número al lado de la etiqueta: el texto con emoji no ordena bien.
-                    "Fuerza (pts)": strength_values(d).round(0),
-                    "Fortaleza local": forma_local.reindex(d.index),
-                    "Fortaleza visitante": forma_visita.reindex(d.index),
-                    # Solo el símbolo (pedido del usuario); el detalle sale al hacer clic.
-                    "Alerta 365": ["⚠" if t else "" for t in alerta_365.reindex(d.index).fillna("")],
-                    "Cuota justa": d["cuota_justa"],
-                    "Mejor cuota": pd.to_numeric(d["cuota_auto"], errors="coerce").astype(float),
-                    "Casa": d["casa"],
-                    "Cuota manual": [f"{estado_tips['manual'][pick_id[i]]:.2f}" if pick_id[i] in estado_tips["manual"]
-                                     else "✎" for i in d.index],
-                    "Qué significa": (d["explicacion"].fillna("") if "explicacion" in d
-                                      else pd.Series([""] * len(d), index=d.index)),
-                }, index=d.index)
-
-            config_picks = {
-                "Partido": st.column_config.Column(pinned=True),
-                "Mercado": st.column_config.Column(
-                    help="▸ = tiene un pick 'Más …' (qué equipo supera al rival): clic en esta celda para verlo en "
-                         "una tabla debajo; otro clic (▾) la cierra."),
-                "Fuerza en la liga": st.column_config.Column(help=FUERZA_TIPS_AYUDA),
-                "Fuerza (pts)": st.column_config.NumberColumn(
-                    format="%+.0f", width="small",
-                    help="La fuerza en la liga como número: clic en este encabezado para ordenar de mayor a menor "
-                         "(o de menor a mayor)."),
-                "Fortaleza local": st.column_config.Column(help=FORMA_TIPS_AYUDA),
-                "Fortaleza visitante": st.column_config.Column(help=FORMA_TIPS_AYUDA),
-                "Alerta 365": st.column_config.Column(
-                    width="small", help="⚠ = el pick va en contra de las cifras de 365scores: clic en el ⚠ para ver "
-                                        "el detalle arriba de la tabla. " + ALERTA_365_AYUDA),
-                "Qué significa": st.column_config.Column(
-                    width="large", help="Solo en los mercados especiales (vista 🧪 Avanzada)."),
-                "Prob. modelo": st.column_config.NumberColumn(format="%.0f%%"),
-                "Mejor cuota": st.column_config.NumberColumn(format="%.2f"),
-                "Cuota manual": st.column_config.Column(
-                    help="Clic en esta celda para escribir la cuota de tu casa (aparece una casilla debajo)."),
-            }
-            st.markdown("**Picks candidatos**")
-            if hijos:
-                st.caption("👆 Clic en una celda **▸** de 'Mercado' para ver debajo su detalle (▾ = abierto).",
-                           help="Las filas de Tarjetas, Corners, Faltas, Tiros al arco y Fueras de juego con ▸ "
-                                "tienen un pick 'Más …' (qué equipo supera al rival); otro clic en la misma celda "
-                                "cierra el detalle.")
-            # Detalle de la alerta 365 del pick elegido (clic en su ⚠).
-            alerta_i = next((i for i in candidatos.index if pick_id[i] == estado_tips.get("alerta")), None)
-            if alerta_i is not None and alerta_365.get(alerta_i):
-                r_a = candidatos.loc[alerta_i]
-                st.warning(f"**{r_a['partido']} · {r_a['mercado']} · {r_a['pick']}** — "
-                           f"{alerta_365[alerta_i].replace('⚠ ', '')} · _otro clic en el ⚠ lo cierra_")
-            # Casilla para la cuota del pick elegido (clic en su celda "Cuota manual"):
-            # va ANTES de la tabla para que al Guardar la tabla ya muestre la cuota.
-            edit_i = next((i for i in candidatos.index if pick_id[i] == estado_tips["editar"]), None)
-            if edit_i is not None:
-                r_e = candidatos.loc[edit_i]
-                with st.container(border=True):
-                    st.markdown(f"✍️ **Cuota de tu casa** · {r_e['partido']} · {r_e['mercado']} · {r_e['pick']}")
-                    c_in, c_ok, c_del = st.columns([2, 1, 1])
-                    # Sin max_value a propósito: recortaría un error de tipeo (136)
-                    # a un valor que parece real (20); value_tips lo marca.
-                    valor_e = c_in.number_input(
-                        "Cuota decimal (ej. 1,45)", min_value=1.01, step=0.01, format="%.2f",
-                        value=float(estado_tips["manual"].get(pick_id[edit_i], 0) or
-                                    (pd.to_numeric(r_e.get("cuota_auto"), errors="coerce") if
-                                     pd.notna(pd.to_numeric(r_e.get("cuota_auto"), errors="coerce")) else 1.5)),
-                        key=f"tips_cuota_in_{pick_id[edit_i]}", label_visibility="collapsed")
-                    # on_click: el estado cambia ANTES de redibujar (la casilla se
-                    # cierra y la tabla ya muestra la cuota en el mismo clic).
-                    def _guardar_cuota(pid=pick_id[edit_i], clave_in=f"tips_cuota_in_{pick_id[edit_i]}"):
-                        estado_tips["manual"][pid] = float(st.session_state[clave_in])
-                        estado_tips["editar"] = None
-
-                    def _borrar_cuota(pid=pick_id[edit_i]):
-                        estado_tips["manual"].pop(pid, None)
-                        estado_tips["editar"] = None
-
-                    c_ok.button("Guardar", key=f"tips_cuota_ok_{pick_id[edit_i]}", type="primary",
-                                on_click=_guardar_cuota)
-                    c_del.button("Borrar", key=f"tips_cuota_del_{pick_id[edit_i]}", on_click=_borrar_cuota)
-            st.dataframe(_tabla_picks(tabla, True), hide_index=True, width="stretch",
-                         key=f"tips_tabla_{fecha_k}_{estado_tips['n_tabla']}",
-                         on_select="rerun", selection_mode="single-cell", column_config=config_picks)
-            mantener_scroll(f"tips_tabla_{fecha_k}_", estado_tips["n_tabla"])
-            if abierto is not None:
-                st.markdown(f"**↳ Detalle: {candidatos.at[abierto, 'partido']} · {candidatos.at[abierto, 'mercado']}** "
-                            "— qué equipo supera al rival en ese mercado")
-                estado_tips["orden_det"] = [pick_id[i] for i in detalle.index]
-                st.dataframe(_tabla_picks(detalle, False), hide_index=True, width="stretch",
-                             key=f"tips_det_{fecha_k}_{estado_tips['n_det']}", on_select="rerun",
-                             selection_mode="single-cell", column_config=config_picks)
-
-            n_escritas = sum(1 for i in candidatos.index if pick_id[i] in estado_tips["manual"])
-            if n_escritas:
-                st.caption(f"✍️ {n_escritas} cuota(s) de tu casa escrita(s): se usan en vez de la mejor cuota.")
-
-            manual = pd.Series([estado_tips["manual"].get(pick_id[i]) for i in candidatos.index],
-                               index=candidatos.index, dtype="float")
-            auto = pd.to_numeric(candidatos["cuota_auto"], errors="coerce")
-            # Una cuota manual fuera de rango NO cae a la automática en silencio:
-            # queda marcada como inválida para que se corrija a la vista.
-            candidatos["cuota"] = manual.where(manual.notna(), auto)
-            evaluado = evaluate(candidatos, float(banca))
-            evaluado["alerta_365"] = alerta_365.reindex(evaluado.index).fillna("")
-            resumen = day_summary(evaluado, float(banca))
-            expuesto_prepartido = float(evaluado["fraccion"].sum())
-
-            st.divider()
-            if resumen["n"] == 0:
-                evaluados = evaluado["estado"].isin(["Sin valor", "Otro pick del mismo partido", GAP_STATE]).sum()
-                pendientes = len(evaluado) - evaluados
-                if evaluados == 0:
-                    st.info(
-                        f"✍️ Falta la cuota de {pendientes} pick(s) para poder evaluarlos: escríbela en "
-                        "'Cuota manual' (o configura ODDS_API_KEY para traerla sola)."
-                    )
-                else:
-                    st.warning(
-                        "🚫 **Hoy no hay tips con valor.** Con las cuotas disponibles, ninguna apuesta "
-                        "paga lo suficiente para su riesgo"
-                        + (f" ({pendientes} pick(s) siguen sin cuota válida)" if pendientes else "")
-                        + ". Recomendación: no apostar — este día no cuenta para la meta."
-                    )
+    # Pedido del usuario (dic-2026): 90', 1er tiempo y en vivo como subpestañas.
+    # En vivo no depende del botón de análisis.
+    sub_90, sub_1t, sub_vivo = st.tabs(["⚽ 90 minutos", "⏱️ 1er tiempo", "🔴 En vivo"])
+    with sub_90:
+        if not st.session_state.get("tips_on"):
+            if st.button("🔎 Analizar partidos del día", type="primary"):
+                st.session_state["tips_on"] = True
             else:
-                # Solo se guarda en el historial lo de hoy o días futuros (un día
-                # pasado ya no tiene partidos por jugar que recomendar).
-                render_daily_plan(evaluado, float(presupuesto), float(banca),
-                                  fecha=fecha_tips.isoformat() if fecha_tips >= hoy_col else None)
-                with st.expander("Reparto por ¼ de Kelly sobre la banca (método anterior, montos chicos)"):
-                    st.subheader(f"✅ {resumen['n']} apuesta(s) SIMPLE(S) sugerida(s)")
-                    st.caption("Cada apuesta va por separado, con su propio monto — no es una combinada: "
-                               "si una falla, las otras se cobran igual.")
-                    # Todo en GANANCIA/PÉRDIDA NETA (antes "Si todo acierta" mostraba
-                    # la banca final, $62.066, y se confundía con lo que se gana).
-                    neta_todo = resumen["si_todo_acierta"] - banca
-                    m1, m2, m3, m4 = st.columns(4)
-                    m1.metric("Total a apostar", f"${resumen['apostado']:,.0f}",
-                              f"{resumen['apostado'] / banca:.0%} de la banca", delta_color="off")
-                    m2.metric("Ganancia neta si todas aciertan", f"+${neta_todo:,.0f}",
-                              f"prob. {resumen['prob_todo_acierta']:.0%}", delta_color="off")
-                    m3.metric("Pérdida si todas fallan", f"-${resumen['apostado']:,.0f}")
-                    m4.metric("Ganancia esperada", f"+${resumen['esperado']:,.0f}",
-                              help="Promedio a la larga si se repitieran muchas veces apuestas como estas: "
-                                   "unos días se gana más, otros se pierde. Es la medida de si conviene apostar.")
-                    st.caption(f"Tu banca: ${banca:,.0f} → ${resumen['si_todo_acierta']:,.0f} si todas aciertan · "
-                               f"${resumen['si_todo_falla']:,.0f} si todas fallan.")
+                st.caption("La primera vez puede tardar 1-3 minutos (junta todas las ligas); luego queda en caché.")
+    if st.session_state.get("tips_on"):
+        with sub_90:
+            try:
+                dia = load_day_predictions(fecha_tips.isoformat())
+            except Exception as e:
+                st.error(f"No se pudieron reunir los partidos del día: {e}")
+                dia = pd.DataFrame()
 
-                    apuestas = evaluado[evaluado["monto"] > 0]
-                    st.dataframe(
-                        pd.DataFrame({
-                            "Partido": apuestas["partido"],
-                            "Hora": apuestas["utc_date"].map(format_bogota),
-                            "Mercado": apuestas["mercado"],
-                            "Pick": apuestas["pick"],
-                            "Fuerza en la liga": strength_marks(apuestas),
-                            "Fortaleza local": forma_local.reindex(apuestas.index),
-                            "Fortaleza visitante": forma_visita.reindex(apuestas.index),
-                            "Alerta 365": alerta_365.reindex(apuestas.index),
-                            "Cuota": apuestas["cuota"].astype(float).round(2),
-                            "Casa": apuestas["casa"].where(manual.reindex(apuestas.index).isna(), "Tu casa (manual)"),
-                            "Valor": (apuestas["valor"] * 100).round(1),
-                            "Apostar": apuestas["monto"],
-                            "Recibes si acierta": (apuestas["monto"] * apuestas["cuota"].astype(float)).round(0),
-                            "Ganancia neta": apuestas["ganancia"],
-                        }),
-                        hide_index=True, width="stretch",
+            candidatos = candidate_picks(dia) if not dia.empty else pd.DataFrame()
+
+            # --- Cuotas del día (365scores; The Odds API de respaldo si hay clave) ---
+            # Para TODAS las competiciones del día (no solo las de los candidatos):
+            # corners/tarjetas necesitan la línea de la casa para armar su pick.
+            inicio_local = datetime.combine(fecha_tips, datetime.min.time(), tzinfo=BOGOTA_TZ)
+            desde = inicio_local.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+            hasta = (inicio_local + pd.Timedelta(days=1)).astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+            eventos_por_comp, restante = {}, None
+            for code in (dia["competition"].unique() if not dia.empty else []):
+                if code not in odds_api.SPORT_KEYS:
+                    continue  # amistosos: sin competición mapeada -> cuota manual
+                eventos, rest, error = load_odds_table(code, desde, hasta, bool(ODDS_KEY))
+                restante = rest if rest is not None else restante
+                if error:
+                    st.caption(f"⚠ {config.COMPETITIONS.get(code, code)}: {error}")
+                    continue
+                eventos_por_comp[code] = eventos
+
+            def _evento(r):
+                return odds_api.find_event(eventos_por_comp.get(r["competition"]) or [], r["home_team"], r["away_team"],
+                                           r["utc_date"], r.get("home_team_short") or "", r.get("away_team_short") or "")
+
+            if not candidatos.empty:
+                candidatos["cuota_auto"] = None
+                candidatos["casa"] = ""
+                for idx, r in candidatos.iterrows():
+                    evento = _evento(r)
+                    precio = odds_api.row_price(evento, r.odds_key, only_colombia=solo_colombia) if evento else None
+                    if precio:
+                        candidatos.at[idx, "cuota_auto"] = precio[0]
+                        candidatos.at[idx, "casa"] = precio[1]
+            # Corners y tarjetas (experimental, ver value_tips.TOTALS_MODEL_WEIGHT):
+            # solo en la línea principal de la casa y con su cuota real.
+            totales = totals_candidates(dia[~dia.get("low_confidence", False).astype(bool)] if not dia.empty else dia,
+                                        _evento)
+            if not totales.empty:
+                candidatos = pd.concat([candidatos, totales], ignore_index=True)
+            # Mercados especiales (vista Avanzada, experimental): solo los que el
+            # backtest aprueba en esa liga y que BWIN ofrece, con su cuota real.
+            # Todos los partidos: en los de baja confianza (modelo de goles con poca
+            # muestra, típico de Europa/Conference League) solo entran estadísticas.
+            try:
+                especiales = special_candidates(
+                    dia, lambda r: load_bwin_special_lines(r["competition"], r["home_team"], r["away_team"],
+                                                                r["utc_date"]))
+            except Exception as e:
+                st.caption(f"⚠ Mercados especiales: {e}")
+                especiales = pd.DataFrame()
+            if not especiales.empty:
+                candidatos = pd.concat([candidatos, especiales], ignore_index=True)
+            n_antes = len(candidatos)
+            candidatos = drop_redundant(candidatos).reset_index(drop=True)
+            if len(candidatos) < n_antes:
+                st.caption(f"Se quitaron {n_antes - len(candidatos)} picks redundantes (mismo partido, mercado y lado a "
+                           "otra línea): queda el de mejor valor contra su cuota, o el de más fuerza si no hay cuota.")
+
+            st.caption(f"{len(dia)} partidos por jugar ese día · {len(candidatos)} picks con ≥{MIN_MODEL_PROB:.0%} "
+                       "(goles y resultado solo en partidos sin baja confianza; estadísticas en todos)"
+                       + (f" (incluye {len(totales)} de corners/tarjetas)" if not totales.empty else "")
+                       + (f" (incluye {len(especiales)} de mercados especiales, ver 🧪 Avanzada)"
+                          if not especiales.empty else "") + ".")
+
+            if dia.empty:
+                st.info("No hay partidos por jugar ese día en las competiciones que sigue el proyecto.")
+            elif candidatos.empty:
+                st.warning(
+                    "🚫 **Hoy no hay opciones de muy bajo riesgo.** Ningún pick llega al "
+                    f"{MIN_MODEL_PROB:.0%} en partidos con datos suficientes. Recomendación: no apostar — "
+                    "este día no cuenta para la meta."
+                )
+            else:
+                if restante is not None:
+                    st.caption(f"Créditos de The Odds API restantes este mes: {restante}")
+
+                # --- Tabla editable: la cuota manual manda sobre la automática ---
+                forma_local, forma_visita = team_form_columns(candidatos)
+                # Alarma 365 (pedido del usuario): el pick contra las cifras de 365scores.
+                from src import pregame_stats
+                alerta_365 = pd.Series("", index=candidatos.index)
+                for code, grupo in candidatos.groupby("competition"):
+                    if code not in scores365.COMPETITION_IDS:
+                        continue
+                    partidos = tuple(dict.fromkeys(
+                        (r.home_team, r.away_team, r.utc_date, r.home_team_short, r.away_team_short)
+                        for r in grupo.itertuples()))
+                    try:
+                        ids_365, stats_365 = load_pregame_stats(code, partidos)
+                    except Exception:
+                        continue
+                    for i, r in grupo.iterrows():
+                        d = pregame_stats.for_match(stats_365, ids_365.get((r["home_team"], r["away_team"], r["utc_date"])))
+                        alerta_365.at[i] = pregame_stats.alarm(d, r["mercado"], r["pick"], r["home_team"], r["away_team"],
+                                                               r.get("home_team_short") or "", r.get("away_team_short") or "")
+                n_alertas = int((alerta_365 != "").sum())
+                if n_alertas:
+                    st.warning(f"⚠ {n_alertas} pick(s) van en contra de las estadísticas de 365scores: mira la columna "
+                               "'Alerta 365' antes de apostar.")
+                # "Más …" bajo su mercado principal del mismo partido (pedido del usuario,
+                # nov-2026): tres tablas. (1) Picks, solo lectura: clic en "▸ Tarjetas"
+                # (o Corners, Faltas, Tiros al arco, Fueras de juego) abre (2) una tabla
+                # de detalle debajo con el "Más …" de ese partido. (3) Cuotas de tu casa,
+                # editable (Streamlit solo detecta clics en tablas de solo lectura). Un
+                # "Más …" sin fila principal en el partido va en la tabla de picks. Las
+                # cuotas manuales se guardan por pick, no por posición de fila.
+                mas_de = {"Más tarjetas": ("Tarjetas",), "Más corners": ("Corners",), "Más faltas": ("Faltas",),
+                          "Más tiros al arco": ("Tiros al arco", "Tiros al arco por equipo"),
+                          "Más fueras de juego": ("Fueras de juego",)}
+                clave_partido = (candidatos["home_team"].astype(str) + "|" + candidatos["away_team"].astype(str) + "|"
+                                 + candidatos["utc_date"].astype(str))
+                pick_id = clave_partido + "|" + candidatos["mercado"].astype(str) + "|" + candidatos["pick"].astype(str)
+                padre = {}  # índice del "Más …" -> índice de su fila principal
+                for i, r in candidatos[candidatos["mercado"].isin(list(mas_de))].iterrows():
+                    mismos = candidatos[(clave_partido == clave_partido[i]) & candidatos["mercado"].isin(mas_de[r["mercado"]])]
+                    if not mismos.empty:
+                        padre[i] = mismos.index[0]
+                hijos: dict = {}
+                for h, p in padre.items():
+                    hijos.setdefault(p, []).append(h)
+                fecha_k = fecha_tips.isoformat()
+                estado_tips = st.session_state.setdefault(f"tips_ui_{fecha_k}", {})
+                for k_, v_ in {"detalle": None, "manual": {}, "ver": 0, "orden": [], "orden_tabla": [],
+                               "n_tabla": 0}.items():
+                    estado_tips.setdefault(k_, v_)
+                # 1) Clic en una celda de la tabla de picks (corrida anterior): en la
+                #    columna "Mercado" de una fila con ▸ abre (o cierra) su detalle abajo.
+                #    Se lee al inicio y se cambia la key: así no hace falta st.rerun()
+                #    (que devolvía la vista a la pestaña Jornada).
+                # La key no cambia: la tabla conserva su posición y orden. Cada cambio
+                # de selección se compara con el anterior (deseleccionar = cerrar).
+                clave_tabla_prev = f"tips_tabla_{fecha_k}_{estado_tips['n_tabla']}"
+                seleccion = (st.session_state.get(clave_tabla_prev) or {}).get("selection") or {}
+                celdas = [tuple(c) for c in (seleccion.get("cells") or [])]
+                # Clic en "Mercado" (▸) abre/cierra el detalle; clic en "Cuota manual"
+                # abre debajo la casilla para escribir la cuota de ese pick (pedido del
+                # usuario: sin una segunda tabla que repetía los mismos picks).
+                estado_tips.setdefault("editar", None)
+                estado_tips.setdefault("n_det", 0)
+                for clave_prev, orden_prev, contador in (
+                        (clave_tabla_prev, estado_tips["orden_tabla"], "n_tabla"),
+                        (f"tips_det_{fecha_k}_{estado_tips['n_det']}", estado_tips.get("orden_det", []), "n_det")):
+                    sel_prev = (st.session_state.get(clave_prev) or {}).get("selection") or {}
+                    celdas_prev = [tuple(c) for c in (sel_prev.get("cells") or [])]
+                    if not celdas_prev or not (0 <= int(celdas_prev[0][0]) < len(orden_prev)):
+                        continue
+                    fila_sel, col_sel = celdas_prev[0]
+                    pid = orden_prev[int(fila_sel)]
+                    if col_sel == "Mercado" and contador == "n_tabla":
+                        estado_tips["detalle"] = None if estado_tips["detalle"] == pid else pid
+                    elif col_sel == "Cuota manual":
+                        estado_tips["editar"] = None if estado_tips["editar"] == pid else pid
+                    elif col_sel == "Alerta 365":
+                        estado_tips["alerta"] = None if estado_tips.get("alerta") == pid else pid
+                    else:
+                        continue
+                    st.session_state.pop(clave_prev, None)
+                    estado_tips[contador] += 1  # tabla sin selección; mantener_scroll restaura la posición
+
+                tabla = candidatos.loc[[i for i in candidatos.index if i not in padre]]
+                # Orden por defecto (pedido del usuario): hora de menor a mayor y partido.
+                tabla = tabla.assign(_t=pd.to_datetime(tabla["utc_date"], utc=True, errors="coerce"))                 .sort_values(["_t", "partido"], kind="stable").drop(columns="_t")
+                estado_tips["orden_tabla"] = [pick_id[i] for i in tabla.index]
+                abierto = next((i for i in tabla.index if i in hijos and pick_id[i] == estado_tips["detalle"]), None)
+                if abierto is None:
+                    estado_tips["detalle"] = None
+                detalle = candidatos.loc[hijos[abierto]] if abierto is not None else candidatos.iloc[0:0]
+
+                def _tabla_picks(d: pd.DataFrame, con_flechas: bool) -> pd.DataFrame:
+                    return pd.DataFrame({
+                        "Partido": d["partido"],
+                        "Liga": d["competition_name"],
+                        "Hora": d["utc_date"].map(format_bogota),
+                        # Flecha al inicio, como en la Jornada: ▸ cerrado, ▾ abierto.
+                        "Mercado": [f"{'▾' if i == abierto else '▸'} {m}" if con_flechas and i in hijos else m
+                                    for i, m in zip(d.index, d["mercado"])],
+                        "Pick": d["pick"],
+                        "Prob. modelo": (d["prob_modelo"] * 100).round(0),
+                        "Fuerza en la liga": strength_marks(d),
+                        # Número al lado de la etiqueta: el texto con emoji no ordena bien.
+                        "Fuerza (pts)": strength_values(d).round(0),
+                        "Fortaleza local": forma_local.reindex(d.index),
+                        "Fortaleza visitante": forma_visita.reindex(d.index),
+                        # Solo el símbolo (pedido del usuario); el detalle sale al hacer clic.
+                        "Alerta 365": ["⚠" if t else "" for t in alerta_365.reindex(d.index).fillna("")],
+                        "Cuota justa": d["cuota_justa"],
+                        "Mejor cuota": pd.to_numeric(d["cuota_auto"], errors="coerce").astype(float),
+                        "Casa": d["casa"],
+                        "Cuota manual": [f"{estado_tips['manual'][pick_id[i]]:.2f}" if pick_id[i] in estado_tips["manual"]
+                                         else "✎" for i in d.index],
+                        "Qué significa": (d["explicacion"].fillna("") if "explicacion" in d
+                                          else pd.Series([""] * len(d), index=d.index)),
+                    }, index=d.index)
+
+                config_picks = {
+                    "Partido": st.column_config.Column(pinned=True),
+                    "Mercado": st.column_config.Column(
+                        help="▸ = tiene un pick 'Más …' (qué equipo supera al rival): clic en esta celda para verlo en "
+                             "una tabla debajo; otro clic (▾) la cierra."),
+                    "Fuerza en la liga": st.column_config.Column(help=FUERZA_TIPS_AYUDA),
+                    "Fuerza (pts)": st.column_config.NumberColumn(
+                        format="%+.0f", width="small",
+                        help="La fuerza en la liga como número: clic en este encabezado para ordenar de mayor a menor "
+                             "(o de menor a mayor)."),
+                    "Fortaleza local": st.column_config.Column(help=FORMA_TIPS_AYUDA),
+                    "Fortaleza visitante": st.column_config.Column(help=FORMA_TIPS_AYUDA),
+                    "Alerta 365": st.column_config.Column(
+                        width="small", help="⚠ = el pick va en contra de las cifras de 365scores: clic en el ⚠ para ver "
+                                            "el detalle arriba de la tabla. " + ALERTA_365_AYUDA),
+                    "Qué significa": st.column_config.Column(
+                        width="large", help="Solo en los mercados especiales (vista 🧪 Avanzada)."),
+                    "Prob. modelo": st.column_config.NumberColumn(format="%.0f%%"),
+                    "Mejor cuota": st.column_config.NumberColumn(format="%.2f"),
+                    "Cuota manual": st.column_config.Column(
+                        help="Clic en esta celda para escribir la cuota de tu casa (aparece una casilla debajo)."),
+                }
+                st.markdown("**Picks candidatos**")
+                if hijos:
+                    st.caption("👆 Clic en una celda **▸** de 'Mercado' para ver debajo su detalle (▾ = abierto).",
+                               help="Las filas de Tarjetas, Corners, Faltas, Tiros al arco y Fueras de juego con ▸ "
+                                    "tienen un pick 'Más …' (qué equipo supera al rival); otro clic en la misma celda "
+                                    "cierra el detalle.")
+                # Detalle de la alerta 365 del pick elegido (clic en su ⚠).
+                alerta_i = next((i for i in candidatos.index if pick_id[i] == estado_tips.get("alerta")), None)
+                if alerta_i is not None and alerta_365.get(alerta_i):
+                    r_a = candidatos.loc[alerta_i]
+                    st.warning(f"**{r_a['partido']} · {r_a['mercado']} · {r_a['pick']}** — "
+                               f"{alerta_365[alerta_i].replace('⚠ ', '')} · _otro clic en el ⚠ lo cierra_")
+                # Casilla para la cuota del pick elegido (clic en su celda "Cuota manual"):
+                # va ANTES de la tabla para que al Guardar la tabla ya muestre la cuota.
+                edit_i = next((i for i in candidatos.index if pick_id[i] == estado_tips["editar"]), None)
+                if edit_i is not None:
+                    r_e = candidatos.loc[edit_i]
+                    with st.container(border=True):
+                        st.markdown(f"✍️ **Cuota de tu casa** · {r_e['partido']} · {r_e['mercado']} · {r_e['pick']}")
+                        c_in, c_ok, c_del = st.columns([2, 1, 1])
+                        # Sin max_value a propósito: recortaría un error de tipeo (136)
+                        # a un valor que parece real (20); value_tips lo marca.
+                        valor_e = c_in.number_input(
+                            "Cuota decimal (ej. 1,45)", min_value=1.01, step=0.01, format="%.2f",
+                            value=float(estado_tips["manual"].get(pick_id[edit_i], 0) or
+                                        (pd.to_numeric(r_e.get("cuota_auto"), errors="coerce") if
+                                         pd.notna(pd.to_numeric(r_e.get("cuota_auto"), errors="coerce")) else 1.5)),
+                            key=f"tips_cuota_in_{pick_id[edit_i]}", label_visibility="collapsed")
+                        # on_click: el estado cambia ANTES de redibujar (la casilla se
+                        # cierra y la tabla ya muestra la cuota en el mismo clic).
+                        def _guardar_cuota(pid=pick_id[edit_i], clave_in=f"tips_cuota_in_{pick_id[edit_i]}"):
+                            estado_tips["manual"][pid] = float(st.session_state[clave_in])
+                            estado_tips["editar"] = None
+
+                        def _borrar_cuota(pid=pick_id[edit_i]):
+                            estado_tips["manual"].pop(pid, None)
+                            estado_tips["editar"] = None
+
+                        c_ok.button("Guardar", key=f"tips_cuota_ok_{pick_id[edit_i]}", type="primary",
+                                    on_click=_guardar_cuota)
+                        c_del.button("Borrar", key=f"tips_cuota_del_{pick_id[edit_i]}", on_click=_borrar_cuota)
+                st.dataframe(_tabla_picks(tabla, True), hide_index=True, width="stretch",
+                             key=f"tips_tabla_{fecha_k}_{estado_tips['n_tabla']}",
+                             on_select="rerun", selection_mode="single-cell", column_config=config_picks)
+                mantener_scroll(f"tips_tabla_{fecha_k}_", estado_tips["n_tabla"])
+                if abierto is not None:
+                    st.markdown(f"**↳ Detalle: {candidatos.at[abierto, 'partido']} · {candidatos.at[abierto, 'mercado']}** "
+                                "— qué equipo supera al rival en ese mercado")
+                    estado_tips["orden_det"] = [pick_id[i] for i in detalle.index]
+                    st.dataframe(_tabla_picks(detalle, False), hide_index=True, width="stretch",
+                                 key=f"tips_det_{fecha_k}_{estado_tips['n_det']}", on_select="rerun",
+                                 selection_mode="single-cell", column_config=config_picks)
+
+                n_escritas = sum(1 for i in candidatos.index if pick_id[i] in estado_tips["manual"])
+                if n_escritas:
+                    st.caption(f"✍️ {n_escritas} cuota(s) de tu casa escrita(s): se usan en vez de la mejor cuota.")
+
+                manual = pd.Series([estado_tips["manual"].get(pick_id[i]) for i in candidatos.index],
+                                   index=candidatos.index, dtype="float")
+                auto = pd.to_numeric(candidatos["cuota_auto"], errors="coerce")
+                # Una cuota manual fuera de rango NO cae a la automática en silencio:
+                # queda marcada como inválida para que se corrija a la vista.
+                candidatos["cuota"] = manual.where(manual.notna(), auto)
+                evaluado = evaluate(candidatos, float(banca))
+                evaluado["alerta_365"] = alerta_365.reindex(evaluado.index).fillna("")
+                resumen = day_summary(evaluado, float(banca))
+                expuesto_prepartido = float(evaluado["fraccion"].sum())
+
+                st.divider()
+                if resumen["n"] == 0:
+                    evaluados = evaluado["estado"].isin(["Sin valor", "Otro pick del mismo partido", GAP_STATE]).sum()
+                    pendientes = len(evaluado) - evaluados
+                    if evaluados == 0:
+                        st.info(
+                            f"✍️ Falta la cuota de {pendientes} pick(s) para poder evaluarlos: escríbela en "
+                            "'Cuota manual' (o configura ODDS_API_KEY para traerla sola)."
+                        )
+                    else:
+                        st.warning(
+                            "🚫 **Hoy no hay tips con valor.** Con las cuotas disponibles, ninguna apuesta "
+                            "paga lo suficiente para su riesgo"
+                            + (f" ({pendientes} pick(s) siguen sin cuota válida)" if pendientes else "")
+                            + ". Recomendación: no apostar — este día no cuenta para la meta."
+                        )
+                else:
+                    # Solo se guarda en el historial lo de hoy o días futuros (un día
+                    # pasado ya no tiene partidos por jugar que recomendar).
+                    render_daily_plan(evaluado, float(presupuesto), float(banca),
+                                      fecha=fecha_tips.isoformat() if fecha_tips >= hoy_col else None)
+                    with st.expander("Reparto por ¼ de Kelly sobre la banca (método anterior, montos chicos)"):
+                        st.subheader(f"✅ {resumen['n']} apuesta(s) SIMPLE(S) sugerida(s)")
+                        st.caption("Cada apuesta va por separado, con su propio monto — no es una combinada: "
+                                   "si una falla, las otras se cobran igual.")
+                        # Todo en GANANCIA/PÉRDIDA NETA (antes "Si todo acierta" mostraba
+                        # la banca final, $62.066, y se confundía con lo que se gana).
+                        neta_todo = resumen["si_todo_acierta"] - banca
+                        m1, m2, m3, m4 = st.columns(4)
+                        m1.metric("Total a apostar", f"${resumen['apostado']:,.0f}",
+                                  f"{resumen['apostado'] / banca:.0%} de la banca", delta_color="off")
+                        m2.metric("Ganancia neta si todas aciertan", f"+${neta_todo:,.0f}",
+                                  f"prob. {resumen['prob_todo_acierta']:.0%}", delta_color="off")
+                        m3.metric("Pérdida si todas fallan", f"-${resumen['apostado']:,.0f}")
+                        m4.metric("Ganancia esperada", f"+${resumen['esperado']:,.0f}",
+                                  help="Promedio a la larga si se repitieran muchas veces apuestas como estas: "
+                                       "unos días se gana más, otros se pierde. Es la medida de si conviene apostar.")
+                        st.caption(f"Tu banca: ${banca:,.0f} → ${resumen['si_todo_acierta']:,.0f} si todas aciertan · "
+                                   f"${resumen['si_todo_falla']:,.0f} si todas fallan.")
+
+                        apuestas = evaluado[evaluado["monto"] > 0]
+                        st.dataframe(
+                            pd.DataFrame({
+                                "Partido": apuestas["partido"],
+                                "Hora": apuestas["utc_date"].map(format_bogota),
+                                "Mercado": apuestas["mercado"],
+                                "Pick": apuestas["pick"],
+                                "Fuerza en la liga": strength_marks(apuestas),
+                                "Fortaleza local": forma_local.reindex(apuestas.index),
+                                "Fortaleza visitante": forma_visita.reindex(apuestas.index),
+                                "Alerta 365": alerta_365.reindex(apuestas.index),
+                                "Cuota": apuestas["cuota"].astype(float).round(2),
+                                "Casa": apuestas["casa"].where(manual.reindex(apuestas.index).isna(), "Tu casa (manual)"),
+                                "Valor": (apuestas["valor"] * 100).round(1),
+                                "Apostar": apuestas["monto"],
+                                "Recibes si acierta": (apuestas["monto"] * apuestas["cuota"].astype(float)).round(0),
+                                "Ganancia neta": apuestas["ganancia"],
+                            }),
+                            hide_index=True, width="stretch",
+                            column_config={
+                                "Partido": st.column_config.Column(pinned=True),
+                        "Qué significa": st.column_config.Column(
+                            width="large", help="Solo en los mercados especiales (vista 🧪 Avanzada)."),
+                                "Valor": st.column_config.NumberColumn(format="+%.1f%%"),
+                                "Apostar": st.column_config.NumberColumn(format="$%d"),
+                                "Recibes si acierta": st.column_config.NumberColumn(
+                                    format="$%d", help="Monto × cuota: lo que paga la casa, incluida tu apuesta."),
+                                "Ganancia neta": st.column_config.NumberColumn(
+                                    format="$%d", help="Lo que recibes menos lo apostado."),
+                            },
+                        )
+                        if len(apuestas) >= 2:
+                            # Comparación con armarlas como UNA combinada — la cuenta que
+                            # suele hacerse a mano (cuota = producto de las cuotas).
+                            cuota_comb = float(apuestas["cuota"].astype(float).prod())
+                            prob_comb = float(apuestas["prob_ajustada"].prod())
+                            with st.expander("¿Y si las combino en una sola apuesta?"):
+                                st.markdown(
+                                    f"- Cuota combinada: **{cuota_comb:.2f}** (= "
+                                    + " × ".join(f"{c:.2f}" for c in apuestas["cuota"].astype(float)) + ")\n"
+                                    f"- Apostando los mismos **${resumen['apostado']:,.0f}**: recibes "
+                                    f"**${resumen['apostado'] * cuota_comb:,.0f}** (ganancia neta "
+                                    f"${resumen['apostado'] * (cuota_comb - 1):,.0f}) — pero **solo si aciertan las "
+                                    f"{len(apuestas)}**: probabilidad **{prob_comb:.0%}**. Si falla una sola, pierdes todo.\n"
+                                    f"- Por cada $10.000 en la combinada recibes ${10_000 * cuota_comb:,.0f} si acierta.\n"
+                                    f"- Ganancia esperada de la combinada: **{prob_comb * cuota_comb - 1:+.1%}** por peso "
+                                    f"apostado, contra **{resumen['esperado'] / resumen['apostado']:+.1%}** de las simples."
+                                )
+                                st.caption(
+                                    f"Si cada pick de verdad tiene valor, la combinada lo multiplica — pero gana solo "
+                                    f"{prob_comb:.0%} de las veces, y si el modelo se equivoca en UN pick, el error "
+                                    "también se multiplica. Por eso la base son las simples (¼ de Kelly); si juegas la "
+                                    "combinada, que sea con un monto chico (~1% de la banca, como en '🎯 Combinadas')."
+                                )
+                        st.caption(
+                            "Apuestas simples, no combinadas. 'Valor' = ganancia esperada por cada peso apostado, "
+                            "ya descontando la mitad de la ventaja que ve el modelo (un modelo simple se equivoca "
+                            "más que el mercado). Montos: ¼ de Kelly, máx. 5% por apuesta y 20% por día."
+                        )
+
+                descartes = evaluado[evaluado["estado"] != "Apostar"]
+                if not descartes.empty:
+                    with st.expander(f"Picks descartados ({len(descartes)})"):
+                        st.dataframe(
+                            pd.DataFrame({
+                                "Partido": descartes["partido"],
+                                "Pick": descartes["mercado"] + ": " + descartes["pick"],
+                                "Cuota": pd.to_numeric(descartes["cuota"], errors="coerce").round(2),
+                                "Motivo": descartes["estado"],
+                            }),
+                            hide_index=True, width="stretch",
+                        )
+
+            # Combinadas entre TODAS las ligas del día (la de "Jornada" solo combina
+            # partidos de una misma liga y jornada).
+            if not dia.empty:
+                st.divider()
+                st.subheader("🎯 Combinadas del día — todas las ligas")
+                combinadas_dia, avisos_dia = parlays_with_real_odds(dia, only_colombia=solo_colombia)
+                render_parlays(combinadas_dia, bankroll=float(banca), avisos=avisos_dia)
+                if fecha_tips >= hoy_col:
+                    for nivel in sorted({c.risk for c in combinadas_dia}):
+                        tips_log.record(fecha_tips.isoformat(), f"Combinada del día · {nivel}",
+                                        tips_log.tickets_from_parlays([c for c in combinadas_dia if c.risk == nivel],
+                                                                      dia, float(banca)), "app")
+
+        with sub_1t:
+            # ------------------------- Tips del 1er TIEMPO -------------------------
+            # Pedido del usuario (dic-2026): los mismos tips de 90' pero para el 1T,
+            # con su cuota (BWIN del 1T si la hay), probabilidad y riesgo.
+            if not dia.empty:
+                st.subheader("⏱️ Tips del 1er tiempo")
+                from src.value_tips import first_half_candidates
+                try:
+                    medio = first_half_candidates(dia, lambda r: load_bwin_special_lines(
+                        r["competition"], r["home_team"], r["away_team"], r["utc_date"]))
+                except Exception as e:
+                    st.caption(f"⚠ 1er tiempo: {e}")
+                    medio = pd.DataFrame()
+                if medio.empty:
+                    st.caption("Ningún pick del 1er tiempo llega al 65% en los partidos del día.")
+                else:
+                    ev_1t = evaluate(medio, float(banca))
+                    ev_1t = ev_1t.assign(_t=pd.to_datetime(ev_1t["utc_date"], utc=True, errors="coerce"))                     .sort_values(["_t", "partido"], kind="stable")
+                    st.dataframe(pd.DataFrame({
+                        "Partido": ev_1t["partido"], "Hora": ev_1t["utc_date"].map(format_bogota),
+                        "Goles esp. 1T": ev_1t["goles_1t"], "Mercado": ev_1t["mercado"], "Pick": ev_1t["pick"],
+                        "Prob. modelo": (ev_1t["prob_modelo"] * 100).round(0),
+                        "Riesgo": ((1 - ev_1t["prob_modelo"]) * 100).round(0),
+                        "Cuota justa": ev_1t["cuota_justa"],
+                        "Cuota BWIN": pd.to_numeric(ev_1t["cuota"], errors="coerce"),
+                        "Valor": (pd.to_numeric(ev_1t["valor"], errors="coerce") * 100).round(1),
+                        "Estado": ev_1t["estado"],
+                    }), hide_index=True, width="stretch",
                         column_config={
                             "Partido": st.column_config.Column(pinned=True),
-                    "Qué significa": st.column_config.Column(
-                        width="large", help="Solo en los mercados especiales (vista 🧪 Avanzada)."),
-                            "Valor": st.column_config.NumberColumn(format="+%.1f%%"),
-                            "Apostar": st.column_config.NumberColumn(format="$%d"),
-                            "Recibes si acierta": st.column_config.NumberColumn(
-                                format="$%d", help="Monto × cuota: lo que paga la casa, incluida tu apuesta."),
-                            "Ganancia neta": st.column_config.NumberColumn(
-                                format="$%d", help="Lo que recibes menos lo apostado."),
-                        },
-                    )
-                    if len(apuestas) >= 2:
-                        # Comparación con armarlas como UNA combinada — la cuenta que
-                        # suele hacerse a mano (cuota = producto de las cuotas).
-                        cuota_comb = float(apuestas["cuota"].astype(float).prod())
-                        prob_comb = float(apuestas["prob_ajustada"].prod())
-                        with st.expander("¿Y si las combino en una sola apuesta?"):
-                            st.markdown(
-                                f"- Cuota combinada: **{cuota_comb:.2f}** (= "
-                                + " × ".join(f"{c:.2f}" for c in apuestas["cuota"].astype(float)) + ")\n"
-                                f"- Apostando los mismos **${resumen['apostado']:,.0f}**: recibes "
-                                f"**${resumen['apostado'] * cuota_comb:,.0f}** (ganancia neta "
-                                f"${resumen['apostado'] * (cuota_comb - 1):,.0f}) — pero **solo si aciertan las "
-                                f"{len(apuestas)}**: probabilidad **{prob_comb:.0%}**. Si falla una sola, pierdes todo.\n"
-                                f"- Por cada $10.000 en la combinada recibes ${10_000 * cuota_comb:,.0f} si acierta.\n"
-                                f"- Ganancia esperada de la combinada: **{prob_comb * cuota_comb - 1:+.1%}** por peso "
-                                f"apostado, contra **{resumen['esperado'] / resumen['apostado']:+.1%}** de las simples."
-                            )
-                            st.caption(
-                                f"Si cada pick de verdad tiene valor, la combinada lo multiplica — pero gana solo "
-                                f"{prob_comb:.0%} de las veces, y si el modelo se equivoca en UN pick, el error "
-                                "también se multiplica. Por eso la base son las simples (¼ de Kelly); si juegas la "
-                                "combinada, que sea con un monto chico (~1% de la banca, como en '🎯 Combinadas')."
-                            )
-                    st.caption(
-                        "Apuestas simples, no combinadas. 'Valor' = ganancia esperada por cada peso apostado, "
-                        "ya descontando la mitad de la ventaja que ve el modelo (un modelo simple se equivoca "
-                        "más que el mercado). Montos: ¼ de Kelly, máx. 5% por apuesta y 20% por día."
-                    )
+                            "Prob. modelo": st.column_config.NumberColumn(format="%.0f%%"),
+                            "Riesgo": st.column_config.NumberColumn(
+                                format="%.0f%%", help="Probabilidad de perder el pick según el modelo (100% − prob.)."),
+                            "Cuota BWIN": st.column_config.NumberColumn(format="%.2f"),
+                            "Valor": st.column_config.NumberColumn(format="%+.1f%%"),
+                        })
+                    ayuda(titulo="ℹ️ Cómo leer esto · 1er tiempo", texto=(
+                        "Goles esperados de cada equipo solo en el 1er tiempo (modelo por tiempo) y, de ahí, la "
+                        "probabilidad de cada mercado del 1T. **Riesgo** = probabilidad de perder. BWIN publica cuota del "
+                        "1T solo para resultado y goles (0.5 / 1.5 / 2.5); el resto (doble oportunidad, empate no válido, "
+                        "ambos marcan) sale 'Falta cuota': compáralo con la cuota de tu casa contra la 'Cuota justa'. "
+                        "El modelo del 1T no tiene todavía una recalibración propia: tómalo con más cautela que los de 90'."))
 
-            descartes = evaluado[evaluado["estado"] != "Apostar"]
-            if not descartes.empty:
-                with st.expander(f"Picks descartados ({len(descartes)})"):
-                    st.dataframe(
-                        pd.DataFrame({
-                            "Partido": descartes["partido"],
-                            "Pick": descartes["mercado"] + ": " + descartes["pick"],
-                            "Cuota": pd.to_numeric(descartes["cuota"], errors="coerce").round(2),
-                            "Motivo": descartes["estado"],
-                        }),
-                        hide_index=True, width="stretch",
-                    )
+    if not st.session_state.get("tips_on"):
+        with sub_1t:
+            st.caption("Pulsa «🔎 Analizar partidos del día» en la subpestaña ⚽ 90 minutos.")
 
-        # Combinadas entre TODAS las ligas del día (la de "Jornada" solo combina
-        # partidos de una misma liga y jornada).
-        if not dia.empty:
-            st.divider()
-            st.subheader("🎯 Combinadas del día — todas las ligas")
-            combinadas_dia, avisos_dia = parlays_with_real_odds(dia, only_colombia=solo_colombia)
-            render_parlays(combinadas_dia, bankroll=float(banca), avisos=avisos_dia)
-            if fecha_tips >= hoy_col:
-                for nivel in sorted({c.risk for c in combinadas_dia}):
-                    tips_log.record(fecha_tips.isoformat(), f"Combinada del día · {nivel}",
-                                    tips_log.tickets_from_parlays([c for c in combinadas_dia if c.risk == nivel],
-                                                                  dia, float(banca)), "app")
-
-        # ------------------------- Tips del 1er TIEMPO -------------------------
-        # Pedido del usuario (dic-2026): los mismos tips de 90' pero para el 1T,
-        # con su cuota (BWIN del 1T si la hay), probabilidad y riesgo.
-        if not dia.empty:
-            st.divider()
-            st.subheader("⏱️ Tips del 1er tiempo")
-            from src.value_tips import first_half_candidates
+    with sub_vivo:
+        # ------------------------- Tips EN VIVO (BWIN) -------------------------
+        # Misma regla de valor, con la probabilidad ajustada en vivo (la misma de
+        # la pestaña "En vivo") y la cuota en vivo de BWIN vía 365scores. No
+        # depende del botón de arriba: es liviano (reutiliza las cachés de "En vivo").
+        st.subheader("🔴 Tips en vivo (BWIN)")
+        live_refresh_button("refresh_tips_vivo")
+        try:
+            vivos = load_live_matches(tuple(config.COMPETITIONS.keys()))
+        except Exception:
+            vivos = pd.DataFrame()
+        if vivos.empty:
+            st.caption("No hay partidos en juego ahora mismo.")
+        else:
             try:
-                medio = first_half_candidates(dia, lambda r: load_bwin_special_lines(
-                    r["competition"], r["home_team"], r["away_team"], r["utc_date"]))
-            except Exception as e:
-                st.caption(f"⚠ 1er tiempo: {e}")
-                medio = pd.DataFrame()
-            if medio.empty:
-                st.caption("Ningún pick del 1er tiempo llega al 65% en los partidos del día.")
+                cuotas_en_vivo = load_live_odds(tuple(sorted(set(vivos["competition"]))))
+            except Exception:
+                cuotas_en_vivo = []
+            if live_data_time(cuotas_en_vivo):
+                st.caption(f"Cuotas BWIN de las {live_data_time(cuotas_en_vivo)}.")
+            entradas, sin_ancla, sin_cuota = [], 0, 0
+            for _, row in vivos.iterrows():
+                row, evento, stats_365 = live_event_state(row, cuotas_en_vivo)
+                ajuste, ancla, _ = live_adjustment(row, stats_365)
+                if not ajuste:
+                    continue
+                if not ancla:
+                    sin_ancla += 1
+                    continue
+                if not evento:
+                    sin_cuota += 1
+                    continue
+                entradas.append({
+                    "competition": row.competition, "competition_name": row.competition_name,
+                    "utc_date": row.utc_date, "home_team": row.home_team, "away_team": row.away_team,
+                    "en_vivo": f"{row.minuto_estimado}' · {row.home_goals}-{row.away_goals}",
+                    "probs": {
+                        "home_win": ajuste["home_win"], "draw": ajuste["draw"], "away_win": ajuste["away_win"],
+                        "over_2_5": ajuste["over_2_5"], "under_2_5": ajuste["under_2_5"],
+                        "dc_1x": ajuste["home_win"] + ajuste["draw"], "dc_x2": ajuste["away_win"] + ajuste["draw"],
+                    },
+                    "odds": {k: precio[0] for k in odds_api.PRICE_KEYS if (precio := odds_api.row_price(evento, k))},
+                })
+            candidatos_vivo = live_candidate_picks(entradas)
+            avisos_vivo = []
+            if sin_ancla:
+                avisos_vivo.append(f"{sin_ancla} partido(s) sin cuota previa guardada (el ajuste no está anclado "
+                                   "al mercado): no se recomiendan")
+            if sin_cuota:
+                avisos_vivo.append(f"{sin_cuota} partido(s) sin cuota en vivo de BWIN ahora")
+            if candidatos_vivo.empty:
+                st.info(f"Ningún pick en vivo llega al {MIN_MODEL_PROB:.0%} de probabilidad en este momento "
+                        f"({len(vivos)} partido(s) en juego).")
             else:
-                ev_1t = evaluate(medio, float(banca))
-                ev_1t = ev_1t.assign(_t=pd.to_datetime(ev_1t["utc_date"], utc=True, errors="coerce"))                     .sort_values(["_t", "partido"], kind="stable")
-                st.dataframe(pd.DataFrame({
-                    "Partido": ev_1t["partido"], "Hora": ev_1t["utc_date"].map(format_bogota),
-                    "Goles esp. 1T": ev_1t["goles_1t"], "Mercado": ev_1t["mercado"], "Pick": ev_1t["pick"],
-                    "Prob. modelo": (ev_1t["prob_modelo"] * 100).round(0),
-                    "Riesgo": ((1 - ev_1t["prob_modelo"]) * 100).round(0),
-                    "Cuota justa": ev_1t["cuota_justa"],
-                    "Cuota BWIN": pd.to_numeric(ev_1t["cuota"], errors="coerce"),
-                    "Valor": (pd.to_numeric(ev_1t["valor"], errors="coerce") * 100).round(1),
-                    "Estado": ev_1t["estado"],
-                }), hide_index=True, width="stretch",
+                candidatos_vivo["cuota"] = pd.to_numeric(candidatos_vivo["cuota_auto"], errors="coerce")
+                evaluado_vivo = evaluate(candidatos_vivo, float(banca),
+                                         max_exposure=MAX_DAILY_EXPOSURE - expuesto_prepartido,
+                                         model_weight=LIVE_MODEL_WEIGHT)
+                tips_log.record(datetime.now(BOGOTA_TZ).date().isoformat(), "En vivo",
+                                tips_log.tickets_from_singles(evaluado_vivo), "app")
+                orden = {"Apostar": 0, "Sin valor": 1, "Otro pick del mismo partido": 2}
+                evaluado_vivo = evaluado_vivo.assign(_o=evaluado_vivo["estado"].map(orden).fillna(3))                 .sort_values(["_o", "valor"], ascending=[True, False])
+                n_apostar = int((evaluado_vivo["monto"] > 0).sum())
+                if n_apostar:
+                    st.success(f"✅ {n_apostar} apuesta(s) en vivo con valor ahora mismo")
+                else:
+                    st.warning("🚫 Ningún pick en vivo paga lo suficiente para su riesgo ahora: no apostar.")
+                st.dataframe(
+                    pd.DataFrame({
+                        "Partido": evaluado_vivo["partido"],
+                        "En vivo": evaluado_vivo["en_vivo"],
+                        "Mercado": evaluado_vivo["mercado"],
+                        "Pick": evaluado_vivo["pick"],
+                        "Prob. en vivo": (evaluado_vivo["prob_modelo"] * 100).round(0),
+                        "Cuota justa": evaluado_vivo["cuota_justa"],
+                        "Cuota BWIN": evaluado_vivo["cuota"].round(2),
+                        "Valor": (evaluado_vivo["valor"] * 100).round(1),
+                        "Acción": evaluado_vivo["estado"],
+                        "Apostar": evaluado_vivo["monto"],
+                        "Recibes si acierta": (evaluado_vivo["monto"] * evaluado_vivo["cuota"].fillna(0)).round(0),
+                        "Ganancia neta": evaluado_vivo["ganancia"],
+                    }),
+                    hide_index=True, width="stretch",
                     column_config={
                         "Partido": st.column_config.Column(pinned=True),
-                        "Prob. modelo": st.column_config.NumberColumn(format="%.0f%%"),
-                        "Riesgo": st.column_config.NumberColumn(
-                            format="%.0f%%", help="Probabilidad de perder el pick según el modelo (100% − prob.)."),
-                        "Cuota BWIN": st.column_config.NumberColumn(format="%.2f"),
+                        "Qué significa": st.column_config.Column(
+                            width="large", help="Solo en los mercados especiales (vista 🧪 Avanzada)."),
+                        "Prob. en vivo": st.column_config.NumberColumn(format="%.0f%%"),
                         "Valor": st.column_config.NumberColumn(format="%+.1f%%"),
-                    })
-                ayuda(titulo="ℹ️ Cómo leer esto · 1er tiempo", texto=(
-                    "Goles esperados de cada equipo solo en el 1er tiempo (modelo por tiempo) y, de ahí, la "
-                    "probabilidad de cada mercado del 1T. **Riesgo** = probabilidad de perder. BWIN publica cuota del "
-                    "1T solo para resultado y goles (0.5 / 1.5 / 2.5); el resto (doble oportunidad, empate no válido, "
-                    "ambos marcan) sale 'Falta cuota': compáralo con la cuota de tu casa contra la 'Cuota justa'. "
-                    "El modelo del 1T no tiene todavía una recalibración propia: tómalo con más cautela que los de 90'."))
-
-    # ------------------------- Tips EN VIVO (BWIN) -------------------------
-    # Misma regla de valor, con la probabilidad ajustada en vivo (la misma de
-    # la pestaña "En vivo") y la cuota en vivo de BWIN vía 365scores. No
-    # depende del botón de arriba: es liviano (reutiliza las cachés de "En vivo").
-    st.divider()
-    st.subheader("🔴 Tips en vivo (BWIN)")
-    live_refresh_button("refresh_tips_vivo")
-    try:
-        vivos = load_live_matches(tuple(config.COMPETITIONS.keys()))
-    except Exception:
-        vivos = pd.DataFrame()
-    if vivos.empty:
-        st.caption("No hay partidos en juego ahora mismo.")
-    else:
-        try:
-            cuotas_en_vivo = load_live_odds(tuple(sorted(set(vivos["competition"]))))
-        except Exception:
-            cuotas_en_vivo = []
-        if live_data_time(cuotas_en_vivo):
-            st.caption(f"Cuotas BWIN de las {live_data_time(cuotas_en_vivo)}.")
-        entradas, sin_ancla, sin_cuota = [], 0, 0
-        for _, row in vivos.iterrows():
-            row, evento, stats_365 = live_event_state(row, cuotas_en_vivo)
-            ajuste, ancla, _ = live_adjustment(row, stats_365)
-            if not ajuste:
-                continue
-            if not ancla:
-                sin_ancla += 1
-                continue
-            if not evento:
-                sin_cuota += 1
-                continue
-            entradas.append({
-                "competition": row.competition, "competition_name": row.competition_name,
-                "utc_date": row.utc_date, "home_team": row.home_team, "away_team": row.away_team,
-                "en_vivo": f"{row.minuto_estimado}' · {row.home_goals}-{row.away_goals}",
-                "probs": {
-                    "home_win": ajuste["home_win"], "draw": ajuste["draw"], "away_win": ajuste["away_win"],
-                    "over_2_5": ajuste["over_2_5"], "under_2_5": ajuste["under_2_5"],
-                    "dc_1x": ajuste["home_win"] + ajuste["draw"], "dc_x2": ajuste["away_win"] + ajuste["draw"],
-                },
-                "odds": {k: precio[0] for k in odds_api.PRICE_KEYS if (precio := odds_api.row_price(evento, k))},
-            })
-        candidatos_vivo = live_candidate_picks(entradas)
-        avisos_vivo = []
-        if sin_ancla:
-            avisos_vivo.append(f"{sin_ancla} partido(s) sin cuota previa guardada (el ajuste no está anclado "
-                               "al mercado): no se recomiendan")
-        if sin_cuota:
-            avisos_vivo.append(f"{sin_cuota} partido(s) sin cuota en vivo de BWIN ahora")
-        if candidatos_vivo.empty:
-            st.info(f"Ningún pick en vivo llega al {MIN_MODEL_PROB:.0%} de probabilidad en este momento "
-                    f"({len(vivos)} partido(s) en juego).")
-        else:
-            candidatos_vivo["cuota"] = pd.to_numeric(candidatos_vivo["cuota_auto"], errors="coerce")
-            evaluado_vivo = evaluate(candidatos_vivo, float(banca),
-                                     max_exposure=MAX_DAILY_EXPOSURE - expuesto_prepartido,
-                                     model_weight=LIVE_MODEL_WEIGHT)
-            tips_log.record(datetime.now(BOGOTA_TZ).date().isoformat(), "En vivo",
-                            tips_log.tickets_from_singles(evaluado_vivo), "app")
-            orden = {"Apostar": 0, "Sin valor": 1, "Otro pick del mismo partido": 2}
-            evaluado_vivo = evaluado_vivo.assign(_o=evaluado_vivo["estado"].map(orden).fillna(3))                 .sort_values(["_o", "valor"], ascending=[True, False])
-            n_apostar = int((evaluado_vivo["monto"] > 0).sum())
-            if n_apostar:
-                st.success(f"✅ {n_apostar} apuesta(s) en vivo con valor ahora mismo")
-            else:
-                st.warning("🚫 Ningún pick en vivo paga lo suficiente para su riesgo ahora: no apostar.")
-            st.dataframe(
-                pd.DataFrame({
-                    "Partido": evaluado_vivo["partido"],
-                    "En vivo": evaluado_vivo["en_vivo"],
-                    "Mercado": evaluado_vivo["mercado"],
-                    "Pick": evaluado_vivo["pick"],
-                    "Prob. en vivo": (evaluado_vivo["prob_modelo"] * 100).round(0),
-                    "Cuota justa": evaluado_vivo["cuota_justa"],
-                    "Cuota BWIN": evaluado_vivo["cuota"].round(2),
-                    "Valor": (evaluado_vivo["valor"] * 100).round(1),
-                    "Acción": evaluado_vivo["estado"],
-                    "Apostar": evaluado_vivo["monto"],
-                    "Recibes si acierta": (evaluado_vivo["monto"] * evaluado_vivo["cuota"].fillna(0)).round(0),
-                    "Ganancia neta": evaluado_vivo["ganancia"],
-                }),
-                hide_index=True, width="stretch",
-                column_config={
-                    "Partido": st.column_config.Column(pinned=True),
-                    "Qué significa": st.column_config.Column(
-                        width="large", help="Solo en los mercados especiales (vista 🧪 Avanzada)."),
-                    "Prob. en vivo": st.column_config.NumberColumn(format="%.0f%%"),
-                    "Valor": st.column_config.NumberColumn(format="%+.1f%%"),
-                    "Apostar": st.column_config.NumberColumn(format="$%d"),
-                    "Recibes si acierta": st.column_config.NumberColumn(format="$%d"),
-                    "Ganancia neta": st.column_config.NumberColumn(format="$%d"),
-                },
-            )
-            ayuda(titulo="ℹ️ Cómo leer esto · ajuste en vivo", texto=
-                "🧪 Experimental: el ajuste en vivo todavía no se validó contra el mercado, así que acá el "
-                f"modelo pesa solo {LIVE_MODEL_WEIGHT:.0%} y la cuota {1 - LIVE_MODEL_WEIGHT:.0%} al calcular el "
-                "valor. La cuota en vivo cambia en segundos: confirma en BWIN que siga igual o mejor antes de "
-                "apostar. 'Cuota justa' = la mínima para no perder plata a la larga según el modelo. "
-                "El tope de 20% diario se comparte con los tips prepartido."
-            )
-        if avisos_vivo:
-            st.caption(" · ".join(avisos_vivo))
+                        "Apostar": st.column_config.NumberColumn(format="$%d"),
+                        "Recibes si acierta": st.column_config.NumberColumn(format="$%d"),
+                        "Ganancia neta": st.column_config.NumberColumn(format="$%d"),
+                    },
+                )
+                ayuda(titulo="ℹ️ Cómo leer esto · ajuste en vivo", texto=
+                    "🧪 Experimental: el ajuste en vivo todavía no se validó contra el mercado, así que acá el "
+                    f"modelo pesa solo {LIVE_MODEL_WEIGHT:.0%} y la cuota {1 - LIVE_MODEL_WEIGHT:.0%} al calcular el "
+                    "valor. La cuota en vivo cambia en segundos: confirma en BWIN que siga igual o mejor antes de "
+                    "apostar. 'Cuota justa' = la mínima para no perder plata a la larga según el modelo. "
+                    "El tope de 20% diario se comparte con los tips prepartido."
+                )
+            if avisos_vivo:
+                st.caption(" · ".join(avisos_vivo))
 
 
 # ============================== PESTAÑA: REPORTES ==============================
