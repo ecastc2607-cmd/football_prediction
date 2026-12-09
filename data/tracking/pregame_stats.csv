@@ -5643,3 +5643,71 @@ fetched_at,competition,game_id,utc_date,home_team,away_team,side,stat_id,group,n
 2026-12-08T22:15:43Z,COL,4905247,2026-12-09T01:15:00Z,Millonarios,Deportivo Cali,away,171,2,Saques de Esquina,4.38,Últimos 48 partidos
 2026-12-08T22:15:43Z,COL,4905247,2026-12-09T01:15:00Z,Millonarios,Deportivo Cali,away,174,2,Tarjetas,2.83,Últimos 48 partidos
 2026-12-08T22:15:43Z,COL,4905247,2026-12-09T01:15:00Z,Millonarios,Deportivo Cali,away,175,2,Penales convertidos/penales ejecutados,6/9,Últimos 48 partidos
+2026-12-09T14:45:33Z,CL,4828402,2026-12-09T17:45:00Z,Slovan Bratislava,Shakhtar Donetsk,home,141,1,Partidos ganados,12 (50%),Últimos 24 partidos
+2026-12-09T14:45:33Z,CL,4828402,2026-12-09T17:45:00Z,Slovan Bratislava,Shakhtar Donetsk,home,142,1,Ambos equipos marcaron,14 (58%),Últimos 24 partidos
+2026-12-09T14:45:33Z,CL,4828402,2026-12-09T17:45:00Z,Slovan Bratislava,Shakhtar Donetsk,home,143,1,Más de 2.5 goles,15 (62%),Últimos 24 partidos
+2026-12-09T14:45:33Z,CL,4828402,2026-12-09T17:45:00Z,Slovan Bratislava,Shakhtar Donetsk,home,144,1,Marcó primero,9/23 (39%),Últimos 24 partidos
+2026-12-09T14:45:33Z,CL,4828402,2026-12-09T17:45:00Z,Slovan Bratislava,Shakhtar Donetsk,home,146,1,Recibió gol primero,12/23 (52%),Últimos 24 partidos
+2026-12-09T14:45:33Z,CL,4828402,2026-12-09T17:45:00Z,Slovan Bratislava,Shakhtar Donetsk,home,148,1,Empató o Ganó,19 (79%),Últimos 24 partidos
+2026-12-09T14:45:33Z,CL,4828402,2026-12-09T17:45:00Z,Slovan Bratislava,Shakhtar Donetsk,home,149,1,Vencedor al entretiempo,6/22 (27%),Últimos 24 partidos
+2026-12-09T14:45:33Z,CL,4828402,2026-12-09T17:45:00Z,Slovan Bratislava,Shakhtar Donetsk,home,150,1,Valla invicta,5 (21%),Últimos 24 partidos
+2026-12-09T14:45:33Z,CL,4828402,2026-12-09T17:45:00Z,Slovan Bratislava,Shakhtar Donetsk,home,153,2,Goles convertidos,1.96,Últimos 24 partidos
+2026-12-09T14:45:33Z,CL,4828402,2026-12-09T17:45:00Z,Slovan Bratislava,Shakhtar Donetsk,home,156,2,Goles recibidos,1.43,Últimos 24 partidos
+2026-12-09T14:45:33Z,CL,4828402,2026-12-09T17:45:00Z,Slovan Bratislava,Shakhtar Donetsk,home,159,2,Goles esperados,0.42,Últimos 24 partidos
+2026-12-09T14:45:33Z,CL,4828402,2026-12-09T17:45:00Z,Slovan Bratislava,Shakhtar Donetsk,home,162,2,Goles esperados recibidos,2.9,Últimos 24 partidos
+2026-12-09T14:45:33Z,CL,4828402,2026-12-09T17:45:00Z,Slovan Bratislava,Shakhtar Donetsk,home,165,2,Remates,15.56,Últimos 24 partidos
+2026-12-09T14:45:33Z,CL,4828402,2026-12-09T17:45:00Z,Slovan Bratislava,Shakhtar Donetsk,home,168,2,Remates al arco,5,Últimos 24 partidos
+2026-12-09T14:45:33Z,CL,4828402,2026-12-09T17:45:00Z,Slovan Bratislava,Shakhtar Donetsk,home,171,2,Saques de Esquina,5.47,Últimos 24 partidos
+2026-12-09T14:45:33Z,CL,4828402,2026-12-09T17:45:00Z,Slovan Bratislava,Shakhtar Donetsk,home,174,2,Tarjetas,1.52,Últimos 24 partidos
+2026-12-09T14:45:33Z,CL,4828402,2026-12-09T17:45:00Z,Slovan Bratislava,Shakhtar Donetsk,home,175,2,Penales convertidos/penales ejecutados,2/3,Últimos 24 partidos
+2026-12-09T14:45:33Z,CL,4828402,2026-12-09T17:45:00Z,Slovan Bratislava,Shakhtar Donetsk,away,141,1,Partidos ganados,12 (55%),Últimos 22 partidos
+2026-12-09T14:45:33Z,CL,4828402,2026-12-09T17:45:00Z,Slovan Bratislava,Shakhtar Donetsk,away,142,1,Ambos equipos marcaron,5 (23%),Últimos 22 partidos
+2026-12-09T14:45:33Z,CL,4828402,2026-12-09T17:45:00Z,Slovan Bratislava,Shakhtar Donetsk,away,143,1,Más de 2.5 goles,8 (36%),Últimos 22 partidos
+2026-12-09T14:45:33Z,CL,4828402,2026-12-09T17:45:00Z,Slovan Bratislava,Shakhtar Donetsk,away,144,1,Marcó primero,11/22 (50%),Últimos 22 partidos
+2026-12-09T14:45:33Z,CL,4828402,2026-12-09T17:45:00Z,Slovan Bratislava,Shakhtar Donetsk,away,146,1,Recibió gol primero,7/22 (32%),Últimos 22 partidos
+2026-12-09T14:45:33Z,CL,4828402,2026-12-09T17:45:00Z,Slovan Bratislava,Shakhtar Donetsk,away,148,1,Empató o Ganó,18 (82%),Últimos 22 partidos
+2026-12-09T14:45:33Z,CL,4828402,2026-12-09T17:45:00Z,Slovan Bratislava,Shakhtar Donetsk,away,149,1,Vencedor al entretiempo,6/21 (29%),Últimos 22 partidos
+2026-12-09T14:45:33Z,CL,4828402,2026-12-09T17:45:00Z,Slovan Bratislava,Shakhtar Donetsk,away,150,1,Valla invicta,13 (59%),Últimos 22 partidos
+2026-12-09T14:45:33Z,CL,4828402,2026-12-09T17:45:00Z,Slovan Bratislava,Shakhtar Donetsk,away,153,2,Goles convertidos,1.55,Últimos 22 partidos
+2026-12-09T14:45:33Z,CL,4828402,2026-12-09T17:45:00Z,Slovan Bratislava,Shakhtar Donetsk,away,156,2,Goles recibidos,0.45,Últimos 22 partidos
+2026-12-09T14:45:33Z,CL,4828402,2026-12-09T17:45:00Z,Slovan Bratislava,Shakhtar Donetsk,away,159,2,Goles esperados,0.98,Últimos 22 partidos
+2026-12-09T14:45:33Z,CL,4828402,2026-12-09T17:45:00Z,Slovan Bratislava,Shakhtar Donetsk,away,162,2,Goles esperados recibidos,1.07,Últimos 22 partidos
+2026-12-09T14:45:33Z,CL,4828402,2026-12-09T17:45:00Z,Slovan Bratislava,Shakhtar Donetsk,away,165,2,Remates,11.72,Últimos 22 partidos
+2026-12-09T14:45:33Z,CL,4828402,2026-12-09T17:45:00Z,Slovan Bratislava,Shakhtar Donetsk,away,168,2,Remates al arco,4.5,Últimos 22 partidos
+2026-12-09T14:45:33Z,CL,4828402,2026-12-09T17:45:00Z,Slovan Bratislava,Shakhtar Donetsk,away,171,2,Saques de Esquina,6.4,Últimos 22 partidos
+2026-12-09T14:45:33Z,CL,4828402,2026-12-09T17:45:00Z,Slovan Bratislava,Shakhtar Donetsk,away,174,2,Tarjetas,1.76,Últimos 22 partidos
+2026-12-09T14:45:33Z,CL,4828402,2026-12-09T17:45:00Z,Slovan Bratislava,Shakhtar Donetsk,away,175,2,Penales convertidos/penales ejecutados,2/2,Últimos 22 partidos
+2026-12-09T14:45:33Z,CL,4828403,2026-12-09T17:45:00Z,Real Betis,Como,home,141,1,Partidos ganados,13 (65%),Últimos 20 partidos
+2026-12-09T14:45:33Z,CL,4828403,2026-12-09T17:45:00Z,Real Betis,Como,home,142,1,Ambos equipos marcaron,11 (55%),Últimos 20 partidos
+2026-12-09T14:45:33Z,CL,4828403,2026-12-09T17:45:00Z,Real Betis,Como,home,143,1,Más de 2.5 goles,9 (45%),Últimos 20 partidos
+2026-12-09T14:45:33Z,CL,4828403,2026-12-09T17:45:00Z,Real Betis,Como,home,144,1,Marcó primero,14/20 (70%),Últimos 20 partidos
+2026-12-09T14:45:33Z,CL,4828403,2026-12-09T17:45:00Z,Real Betis,Como,home,146,1,Recibió gol primero,5/20 (25%),Últimos 20 partidos
+2026-12-09T14:45:33Z,CL,4828403,2026-12-09T17:45:00Z,Real Betis,Como,home,148,1,Empató o Ganó,17 (85%),Últimos 20 partidos
+2026-12-09T14:45:33Z,CL,4828403,2026-12-09T17:45:00Z,Real Betis,Como,home,149,1,Vencedor al entretiempo,7/20 (35%),Últimos 20 partidos
+2026-12-09T14:45:33Z,CL,4828403,2026-12-09T17:45:00Z,Real Betis,Como,home,150,1,Valla invicta,8 (40%),Últimos 20 partidos
+2026-12-09T14:45:33Z,CL,4828403,2026-12-09T17:45:00Z,Real Betis,Como,home,153,2,Goles convertidos,1.85,Últimos 20 partidos
+2026-12-09T14:45:33Z,CL,4828403,2026-12-09T17:45:00Z,Real Betis,Como,home,156,2,Goles recibidos,1.2,Últimos 20 partidos
+2026-12-09T14:45:33Z,CL,4828403,2026-12-09T17:45:00Z,Real Betis,Como,home,159,2,Goles esperados,1.6,Últimos 20 partidos
+2026-12-09T14:45:33Z,CL,4828403,2026-12-09T17:45:00Z,Real Betis,Como,home,162,2,Goles esperados recibidos,1.58,Últimos 20 partidos
+2026-12-09T14:45:33Z,CL,4828403,2026-12-09T17:45:00Z,Real Betis,Como,home,165,2,Remates,17.1,Últimos 20 partidos
+2026-12-09T14:45:33Z,CL,4828403,2026-12-09T17:45:00Z,Real Betis,Como,home,168,2,Remates al arco,6.35,Últimos 20 partidos
+2026-12-09T14:45:33Z,CL,4828403,2026-12-09T17:45:00Z,Real Betis,Como,home,171,2,Saques de Esquina,5.15,Últimos 20 partidos
+2026-12-09T14:45:33Z,CL,4828403,2026-12-09T17:45:00Z,Real Betis,Como,home,174,2,Tarjetas,1.75,Últimos 20 partidos
+2026-12-09T14:45:33Z,CL,4828403,2026-12-09T17:45:00Z,Real Betis,Como,home,175,2,Penales convertidos/penales ejecutados,3/3,Últimos 20 partidos
+2026-12-09T14:45:33Z,CL,4828403,2026-12-09T17:45:00Z,Real Betis,Como,away,141,1,Partidos ganados,12 (63%),Últimos 19 partidos
+2026-12-09T14:45:33Z,CL,4828403,2026-12-09T17:45:00Z,Real Betis,Como,away,142,1,Ambos equipos marcaron,8 (42%),Últimos 19 partidos
+2026-12-09T14:45:33Z,CL,4828403,2026-12-09T17:45:00Z,Real Betis,Como,away,143,1,Más de 2.5 goles,8 (42%),Últimos 19 partidos
+2026-12-09T14:45:33Z,CL,4828403,2026-12-09T17:45:00Z,Real Betis,Como,away,144,1,Marcó primero,10/18 (56%),Últimos 19 partidos
+2026-12-09T14:45:33Z,CL,4828403,2026-12-09T17:45:00Z,Real Betis,Como,away,146,1,Recibió gol primero,7/18 (39%),Últimos 19 partidos
+2026-12-09T14:45:33Z,CL,4828403,2026-12-09T17:45:00Z,Real Betis,Como,away,148,1,Empató o Ganó,14 (74%),Últimos 19 partidos
+2026-12-09T14:45:33Z,CL,4828403,2026-12-09T17:45:00Z,Real Betis,Como,away,149,1,Vencedor al entretiempo,9/18 (50%),Últimos 19 partidos
+2026-12-09T14:45:33Z,CL,4828403,2026-12-09T17:45:00Z,Real Betis,Como,away,150,1,Valla invicta,6 (32%),Últimos 19 partidos
+2026-12-09T14:45:33Z,CL,4828403,2026-12-09T17:45:00Z,Real Betis,Como,away,153,2,Goles convertidos,2.17,Últimos 19 partidos
+2026-12-09T14:45:33Z,CL,4828403,2026-12-09T17:45:00Z,Real Betis,Como,away,156,2,Goles recibidos,0.89,Últimos 19 partidos
+2026-12-09T14:45:33Z,CL,4828403,2026-12-09T17:45:00Z,Real Betis,Como,away,159,2,Goles esperados,1.74,Últimos 19 partidos
+2026-12-09T14:45:33Z,CL,4828403,2026-12-09T17:45:00Z,Real Betis,Como,away,162,2,Goles esperados recibidos,1.1,Últimos 19 partidos
+2026-12-09T14:45:33Z,CL,4828403,2026-12-09T17:45:00Z,Real Betis,Como,away,165,2,Remates,17.22,Últimos 19 partidos
+2026-12-09T14:45:33Z,CL,4828403,2026-12-09T17:45:00Z,Real Betis,Como,away,168,2,Remates al arco,6,Últimos 19 partidos
+2026-12-09T14:45:33Z,CL,4828403,2026-12-09T17:45:00Z,Real Betis,Como,away,171,2,Saques de Esquina,5.83,Últimos 19 partidos
+2026-12-09T14:45:33Z,CL,4828403,2026-12-09T17:45:00Z,Real Betis,Como,away,174,2,Tarjetas,1.11,Últimos 19 partidos
+2026-12-09T14:45:33Z,CL,4828403,2026-12-09T17:45:00Z,Real Betis,Como,away,175,2,Penales convertidos/penales ejecutados,1/2,Últimos 19 partidos
