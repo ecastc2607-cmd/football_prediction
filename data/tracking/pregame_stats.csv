@@ -5711,3 +5711,275 @@ fetched_at,competition,game_id,utc_date,home_team,away_team,side,stat_id,group,n
 2026-12-09T14:45:33Z,CL,4828403,2026-12-09T17:45:00Z,Real Betis,Como,away,171,2,Saques de Esquina,5.83,Últimos 19 partidos
 2026-12-09T14:45:33Z,CL,4828403,2026-12-09T17:45:00Z,Real Betis,Como,away,174,2,Tarjetas,1.11,Últimos 19 partidos
 2026-12-09T14:45:33Z,CL,4828403,2026-12-09T17:45:00Z,Real Betis,Como,away,175,2,Penales convertidos/penales ejecutados,1/2,Últimos 19 partidos
+2026-12-09T17:00:37Z,PD,4750833,2026-12-09T20:00:00Z,Rayo Vallecano,Athletic Bilbao,home,141,1,Partidos ganados,6 (35%),Últimos 17 partidos
+2026-12-09T17:00:37Z,PD,4750833,2026-12-09T20:00:00Z,Rayo Vallecano,Athletic Bilbao,home,142,1,Ambos equipos marcaron,11 (65%),Últimos 17 partidos
+2026-12-09T17:00:37Z,PD,4750833,2026-12-09T20:00:00Z,Rayo Vallecano,Athletic Bilbao,home,143,1,Más de 2.5 goles,10 (59%),Últimos 17 partidos
+2026-12-09T17:00:37Z,PD,4750833,2026-12-09T20:00:00Z,Rayo Vallecano,Athletic Bilbao,home,144,1,Marcó primero,9 (53%),Últimos 17 partidos
+2026-12-09T17:00:37Z,PD,4750833,2026-12-09T20:00:00Z,Rayo Vallecano,Athletic Bilbao,home,146,1,Recibió gol primero,7 (41%),Últimos 17 partidos
+2026-12-09T17:00:37Z,PD,4750833,2026-12-09T20:00:00Z,Rayo Vallecano,Athletic Bilbao,home,148,1,Empató o Ganó,11 (65%),Últimos 17 partidos
+2026-12-09T17:00:37Z,PD,4750833,2026-12-09T20:00:00Z,Rayo Vallecano,Athletic Bilbao,home,149,1,Vencedor al entretiempo,6/16 (38%),Últimos 17 partidos
+2026-12-09T17:00:37Z,PD,4750833,2026-12-09T20:00:00Z,Rayo Vallecano,Athletic Bilbao,home,150,1,Valla invicta,3 (18%),Últimos 17 partidos
+2026-12-09T17:00:37Z,PD,4750833,2026-12-09T20:00:00Z,Rayo Vallecano,Athletic Bilbao,home,153,2,Goles convertidos,1.47,Últimos 17 partidos
+2026-12-09T17:00:37Z,PD,4750833,2026-12-09T20:00:00Z,Rayo Vallecano,Athletic Bilbao,home,156,2,Goles recibidos,1.71,Últimos 17 partidos
+2026-12-09T17:00:37Z,PD,4750833,2026-12-09T20:00:00Z,Rayo Vallecano,Athletic Bilbao,home,159,2,Goles esperados,1.41,Últimos 17 partidos
+2026-12-09T17:00:37Z,PD,4750833,2026-12-09T20:00:00Z,Rayo Vallecano,Athletic Bilbao,home,162,2,Goles esperados recibidos,1.24,Últimos 17 partidos
+2026-12-09T17:00:37Z,PD,4750833,2026-12-09T20:00:00Z,Rayo Vallecano,Athletic Bilbao,home,165,2,Remates,14.71,Últimos 17 partidos
+2026-12-09T17:00:37Z,PD,4750833,2026-12-09T20:00:00Z,Rayo Vallecano,Athletic Bilbao,home,168,2,Remates al arco,4.65,Últimos 17 partidos
+2026-12-09T17:00:37Z,PD,4750833,2026-12-09T20:00:00Z,Rayo Vallecano,Athletic Bilbao,home,171,2,Saques de Esquina,5.41,Últimos 17 partidos
+2026-12-09T17:00:37Z,PD,4750833,2026-12-09T20:00:00Z,Rayo Vallecano,Athletic Bilbao,home,174,2,Tarjetas,2.29,Últimos 17 partidos
+2026-12-09T17:00:37Z,PD,4750833,2026-12-09T20:00:00Z,Rayo Vallecano,Athletic Bilbao,home,175,2,Penales convertidos/penales ejecutados,1/2,Últimos 17 partidos
+2026-12-09T17:00:37Z,PD,4750833,2026-12-09T20:00:00Z,Rayo Vallecano,Athletic Bilbao,away,141,1,Partidos ganados,7 (41%),Últimos 17 partidos
+2026-12-09T17:00:37Z,PD,4750833,2026-12-09T20:00:00Z,Rayo Vallecano,Athletic Bilbao,away,142,1,Ambos equipos marcaron,8 (47%),Últimos 17 partidos
+2026-12-09T17:00:37Z,PD,4750833,2026-12-09T20:00:00Z,Rayo Vallecano,Athletic Bilbao,away,143,1,Más de 2.5 goles,7 (41%),Últimos 17 partidos
+2026-12-09T17:00:37Z,PD,4750833,2026-12-09T20:00:00Z,Rayo Vallecano,Athletic Bilbao,away,144,1,Marcó primero,9 (53%),Últimos 17 partidos
+2026-12-09T17:00:37Z,PD,4750833,2026-12-09T20:00:00Z,Rayo Vallecano,Athletic Bilbao,away,146,1,Recibió gol primero,5 (29%),Últimos 17 partidos
+2026-12-09T17:00:37Z,PD,4750833,2026-12-09T20:00:00Z,Rayo Vallecano,Athletic Bilbao,away,148,1,Empató o Ganó,13 (76%),Últimos 17 partidos
+2026-12-09T17:00:37Z,PD,4750833,2026-12-09T20:00:00Z,Rayo Vallecano,Athletic Bilbao,away,149,1,Vencedor al entretiempo,6/16 (38%),Últimos 17 partidos
+2026-12-09T17:00:37Z,PD,4750833,2026-12-09T20:00:00Z,Rayo Vallecano,Athletic Bilbao,away,150,1,Valla invicta,7 (41%),Últimos 17 partidos
+2026-12-09T17:00:37Z,PD,4750833,2026-12-09T20:00:00Z,Rayo Vallecano,Athletic Bilbao,away,153,2,Goles convertidos,1.65,Últimos 17 partidos
+2026-12-09T17:00:37Z,PD,4750833,2026-12-09T20:00:00Z,Rayo Vallecano,Athletic Bilbao,away,156,2,Goles recibidos,1,Últimos 17 partidos
+2026-12-09T17:00:37Z,PD,4750833,2026-12-09T20:00:00Z,Rayo Vallecano,Athletic Bilbao,away,159,2,Goles esperados,1.76,Últimos 17 partidos
+2026-12-09T17:00:37Z,PD,4750833,2026-12-09T20:00:00Z,Rayo Vallecano,Athletic Bilbao,away,162,2,Goles esperados recibidos,0.93,Últimos 17 partidos
+2026-12-09T17:00:37Z,PD,4750833,2026-12-09T20:00:00Z,Rayo Vallecano,Athletic Bilbao,away,165,2,Remates,14.76,Últimos 17 partidos
+2026-12-09T17:00:37Z,PD,4750833,2026-12-09T20:00:00Z,Rayo Vallecano,Athletic Bilbao,away,168,2,Remates al arco,4.76,Últimos 17 partidos
+2026-12-09T17:00:37Z,PD,4750833,2026-12-09T20:00:00Z,Rayo Vallecano,Athletic Bilbao,away,171,2,Saques de Esquina,5.47,Últimos 17 partidos
+2026-12-09T17:00:37Z,PD,4750833,2026-12-09T20:00:00Z,Rayo Vallecano,Athletic Bilbao,away,174,2,Tarjetas,2.12,Últimos 17 partidos
+2026-12-09T17:00:37Z,PD,4750833,2026-12-09T20:00:00Z,Rayo Vallecano,Athletic Bilbao,away,175,2,Penales convertidos/penales ejecutados,2/3,Últimos 17 partidos
+2026-12-09T17:00:37Z,CL,4828395,2026-12-09T20:00:00Z,Stuttgart,Lille,home,141,1,Partidos ganados,8 (44%),Últimos 18 partidos
+2026-12-09T17:00:37Z,CL,4828395,2026-12-09T20:00:00Z,Stuttgart,Lille,home,142,1,Ambos equipos marcaron,9 (50%),Últimos 18 partidos
+2026-12-09T17:00:37Z,CL,4828395,2026-12-09T20:00:00Z,Stuttgart,Lille,home,143,1,Más de 2.5 goles,10 (56%),Últimos 18 partidos
+2026-12-09T17:00:37Z,CL,4828395,2026-12-09T20:00:00Z,Stuttgart,Lille,home,144,1,Marcó primero,11 (61%),Últimos 18 partidos
+2026-12-09T17:00:37Z,CL,4828395,2026-12-09T20:00:00Z,Stuttgart,Lille,home,146,1,Recibió gol primero,6 (33%),Últimos 18 partidos
+2026-12-09T17:00:37Z,CL,4828395,2026-12-09T20:00:00Z,Stuttgart,Lille,home,148,1,Empató o Ganó,11 (61%),Últimos 18 partidos
+2026-12-09T17:00:37Z,CL,4828395,2026-12-09T20:00:00Z,Stuttgart,Lille,home,149,1,Vencedor al entretiempo,7 (39%),Últimos 18 partidos
+2026-12-09T17:00:37Z,CL,4828395,2026-12-09T20:00:00Z,Stuttgart,Lille,home,150,1,Valla invicta,6 (33%),Últimos 18 partidos
+2026-12-09T17:00:37Z,CL,4828395,2026-12-09T20:00:00Z,Stuttgart,Lille,home,153,2,Goles convertidos,1.67,Últimos 18 partidos
+2026-12-09T17:00:37Z,CL,4828395,2026-12-09T20:00:00Z,Stuttgart,Lille,home,156,2,Goles recibidos,1.5,Últimos 18 partidos
+2026-12-09T17:00:37Z,CL,4828395,2026-12-09T20:00:00Z,Stuttgart,Lille,home,159,2,Goles esperados,1.94,Últimos 18 partidos
+2026-12-09T17:00:37Z,CL,4828395,2026-12-09T20:00:00Z,Stuttgart,Lille,home,162,2,Goles esperados recibidos,1.8,Últimos 18 partidos
+2026-12-09T17:00:37Z,CL,4828395,2026-12-09T20:00:00Z,Stuttgart,Lille,home,165,2,Remates,16.56,Últimos 18 partidos
+2026-12-09T17:00:37Z,CL,4828395,2026-12-09T20:00:00Z,Stuttgart,Lille,home,168,2,Remates al arco,5.56,Últimos 18 partidos
+2026-12-09T17:00:37Z,CL,4828395,2026-12-09T20:00:00Z,Stuttgart,Lille,home,171,2,Saques de Esquina,6.11,Últimos 18 partidos
+2026-12-09T17:00:37Z,CL,4828395,2026-12-09T20:00:00Z,Stuttgart,Lille,home,174,2,Tarjetas,1.89,Últimos 18 partidos
+2026-12-09T17:00:37Z,CL,4828395,2026-12-09T20:00:00Z,Stuttgart,Lille,home,175,2,Penales convertidos/penales ejecutados,0/0,Últimos 18 partidos
+2026-12-09T17:00:37Z,CL,4828395,2026-12-09T20:00:00Z,Stuttgart,Lille,away,141,1,Partidos ganados,7 (41%),Últimos 17 partidos
+2026-12-09T17:00:37Z,CL,4828395,2026-12-09T20:00:00Z,Stuttgart,Lille,away,142,1,Ambos equipos marcaron,9 (53%),Últimos 17 partidos
+2026-12-09T17:00:37Z,CL,4828395,2026-12-09T20:00:00Z,Stuttgart,Lille,away,143,1,Más de 2.5 goles,7 (41%),Últimos 17 partidos
+2026-12-09T17:00:37Z,CL,4828395,2026-12-09T20:00:00Z,Stuttgart,Lille,away,144,1,Marcó primero,8 (47%),Últimos 17 partidos
+2026-12-09T17:00:37Z,CL,4828395,2026-12-09T20:00:00Z,Stuttgart,Lille,away,146,1,Recibió gol primero,8 (47%),Últimos 17 partidos
+2026-12-09T17:00:37Z,CL,4828395,2026-12-09T20:00:00Z,Stuttgart,Lille,away,148,1,Empató o Ganó,12 (71%),Últimos 17 partidos
+2026-12-09T17:00:37Z,CL,4828395,2026-12-09T20:00:00Z,Stuttgart,Lille,away,149,1,Vencedor al entretiempo,5 (29%),Últimos 17 partidos
+2026-12-09T17:00:37Z,CL,4828395,2026-12-09T20:00:00Z,Stuttgart,Lille,away,150,1,Valla invicta,6 (35%),Últimos 17 partidos
+2026-12-09T17:00:37Z,CL,4828395,2026-12-09T20:00:00Z,Stuttgart,Lille,away,153,2,Goles convertidos,1.18,Últimos 17 partidos
+2026-12-09T17:00:37Z,CL,4828395,2026-12-09T20:00:00Z,Stuttgart,Lille,away,156,2,Goles recibidos,1.12,Últimos 17 partidos
+2026-12-09T17:00:37Z,CL,4828395,2026-12-09T20:00:00Z,Stuttgart,Lille,away,159,2,Goles esperados,1.37,Últimos 17 partidos
+2026-12-09T17:00:37Z,CL,4828395,2026-12-09T20:00:00Z,Stuttgart,Lille,away,162,2,Goles esperados recibidos,1.32,Últimos 17 partidos
+2026-12-09T17:00:37Z,CL,4828395,2026-12-09T20:00:00Z,Stuttgart,Lille,away,165,2,Remates,12.12,Últimos 17 partidos
+2026-12-09T17:00:37Z,CL,4828395,2026-12-09T20:00:00Z,Stuttgart,Lille,away,168,2,Remates al arco,4.35,Últimos 17 partidos
+2026-12-09T17:00:37Z,CL,4828395,2026-12-09T20:00:00Z,Stuttgart,Lille,away,171,2,Saques de Esquina,3.82,Últimos 17 partidos
+2026-12-09T17:00:37Z,CL,4828395,2026-12-09T20:00:00Z,Stuttgart,Lille,away,174,2,Tarjetas,1.76,Últimos 17 partidos
+2026-12-09T17:00:37Z,CL,4828395,2026-12-09T20:00:00Z,Stuttgart,Lille,away,175,2,Penales convertidos/penales ejecutados,2/2,Últimos 17 partidos
+2026-12-09T17:00:37Z,CL,4828396,2026-12-09T20:00:00Z,PSV Eindhoven,Atletico Madrid,home,141,1,Partidos ganados,12 (57%),Últimos 21 partidos
+2026-12-09T17:00:37Z,CL,4828396,2026-12-09T20:00:00Z,PSV Eindhoven,Atletico Madrid,home,142,1,Ambos equipos marcaron,15 (71%),Últimos 21 partidos
+2026-12-09T17:00:37Z,CL,4828396,2026-12-09T20:00:00Z,PSV Eindhoven,Atletico Madrid,home,143,1,Más de 2.5 goles,16 (76%),Últimos 21 partidos
+2026-12-09T17:00:37Z,CL,4828396,2026-12-09T20:00:00Z,PSV Eindhoven,Atletico Madrid,home,144,1,Marcó primero,12 (57%),Últimos 21 partidos
+2026-12-09T17:00:37Z,CL,4828396,2026-12-09T20:00:00Z,PSV Eindhoven,Atletico Madrid,home,146,1,Recibió gol primero,9 (43%),Últimos 21 partidos
+2026-12-09T17:00:37Z,CL,4828396,2026-12-09T20:00:00Z,PSV Eindhoven,Atletico Madrid,home,148,1,Empató o Ganó,15 (71%),Últimos 21 partidos
+2026-12-09T17:00:37Z,CL,4828396,2026-12-09T20:00:00Z,PSV Eindhoven,Atletico Madrid,home,149,1,Vencedor al entretiempo,15 (71%),Últimos 21 partidos
+2026-12-09T17:00:37Z,CL,4828396,2026-12-09T20:00:00Z,PSV Eindhoven,Atletico Madrid,home,150,1,Valla invicta,4 (19%),Últimos 21 partidos
+2026-12-09T17:00:37Z,CL,4828396,2026-12-09T20:00:00Z,PSV Eindhoven,Atletico Madrid,home,153,2,Goles convertidos,2.57,Últimos 21 partidos
+2026-12-09T17:00:37Z,CL,4828396,2026-12-09T20:00:00Z,PSV Eindhoven,Atletico Madrid,home,156,2,Goles recibidos,1.43,Últimos 21 partidos
+2026-12-09T17:00:37Z,CL,4828396,2026-12-09T20:00:00Z,PSV Eindhoven,Atletico Madrid,home,159,2,Goles esperados,2.07,Últimos 21 partidos
+2026-12-09T17:00:37Z,CL,4828396,2026-12-09T20:00:00Z,PSV Eindhoven,Atletico Madrid,home,162,2,Goles esperados recibidos,1.66,Últimos 21 partidos
+2026-12-09T17:00:37Z,CL,4828396,2026-12-09T20:00:00Z,PSV Eindhoven,Atletico Madrid,home,165,2,Remates,17.43,Últimos 21 partidos
+2026-12-09T17:00:37Z,CL,4828396,2026-12-09T20:00:00Z,PSV Eindhoven,Atletico Madrid,home,168,2,Remates al arco,6,Últimos 21 partidos
+2026-12-09T17:00:37Z,CL,4828396,2026-12-09T20:00:00Z,PSV Eindhoven,Atletico Madrid,home,171,2,Saques de Esquina,5.76,Últimos 21 partidos
+2026-12-09T17:00:37Z,CL,4828396,2026-12-09T20:00:00Z,PSV Eindhoven,Atletico Madrid,home,174,2,Tarjetas,1.86,Últimos 21 partidos
+2026-12-09T17:00:37Z,CL,4828396,2026-12-09T20:00:00Z,PSV Eindhoven,Atletico Madrid,home,175,2,Penales convertidos/penales ejecutados,3/5,Últimos 21 partidos
+2026-12-09T17:00:37Z,CL,4828396,2026-12-09T20:00:00Z,PSV Eindhoven,Atletico Madrid,away,141,1,Partidos ganados,13 (65%),Últimos 20 partidos
+2026-12-09T17:00:37Z,CL,4828396,2026-12-09T20:00:00Z,PSV Eindhoven,Atletico Madrid,away,142,1,Ambos equipos marcaron,9 (45%),Últimos 20 partidos
+2026-12-09T17:00:37Z,CL,4828396,2026-12-09T20:00:00Z,PSV Eindhoven,Atletico Madrid,away,143,1,Más de 2.5 goles,12 (60%),Últimos 20 partidos
+2026-12-09T17:00:37Z,CL,4828396,2026-12-09T20:00:00Z,PSV Eindhoven,Atletico Madrid,away,144,1,Marcó primero,16 (80%),Últimos 20 partidos
+2026-12-09T17:00:37Z,CL,4828396,2026-12-09T20:00:00Z,PSV Eindhoven,Atletico Madrid,away,146,1,Recibió gol primero,4 (20%),Últimos 20 partidos
+2026-12-09T17:00:37Z,CL,4828396,2026-12-09T20:00:00Z,PSV Eindhoven,Atletico Madrid,away,148,1,Empató o Ganó,15 (75%),Últimos 20 partidos
+2026-12-09T17:00:37Z,CL,4828396,2026-12-09T20:00:00Z,PSV Eindhoven,Atletico Madrid,away,149,1,Vencedor al entretiempo,8 (40%),Últimos 20 partidos
+2026-12-09T17:00:37Z,CL,4828396,2026-12-09T20:00:00Z,PSV Eindhoven,Atletico Madrid,away,150,1,Valla invicta,9 (45%),Últimos 20 partidos
+2026-12-09T17:00:37Z,CL,4828396,2026-12-09T20:00:00Z,PSV Eindhoven,Atletico Madrid,away,153,2,Goles convertidos,2,Últimos 20 partidos
+2026-12-09T17:00:37Z,CL,4828396,2026-12-09T20:00:00Z,PSV Eindhoven,Atletico Madrid,away,156,2,Goles recibidos,1.15,Últimos 20 partidos
+2026-12-09T17:00:37Z,CL,4828396,2026-12-09T20:00:00Z,PSV Eindhoven,Atletico Madrid,away,159,2,Goles esperados,1.62,Últimos 20 partidos
+2026-12-09T17:00:37Z,CL,4828396,2026-12-09T20:00:00Z,PSV Eindhoven,Atletico Madrid,away,162,2,Goles esperados recibidos,1.13,Últimos 20 partidos
+2026-12-09T17:00:37Z,CL,4828396,2026-12-09T20:00:00Z,PSV Eindhoven,Atletico Madrid,away,165,2,Remates,15.35,Últimos 20 partidos
+2026-12-09T17:00:37Z,CL,4828396,2026-12-09T20:00:00Z,PSV Eindhoven,Atletico Madrid,away,168,2,Remates al arco,5.85,Últimos 20 partidos
+2026-12-09T17:00:37Z,CL,4828396,2026-12-09T20:00:00Z,PSV Eindhoven,Atletico Madrid,away,171,2,Saques de Esquina,5.3,Últimos 20 partidos
+2026-12-09T17:00:37Z,CL,4828396,2026-12-09T20:00:00Z,PSV Eindhoven,Atletico Madrid,away,174,2,Tarjetas,1.85,Últimos 20 partidos
+2026-12-09T17:00:37Z,CL,4828396,2026-12-09T20:00:00Z,PSV Eindhoven,Atletico Madrid,away,175,2,Penales convertidos/penales ejecutados,5/6,Últimos 20 partidos
+2026-12-09T17:00:37Z,CL,4828397,2026-12-09T20:00:00Z,Arsenal,Real Madrid,home,141,1,Partidos ganados,13 (62%),Últimos 21 partidos
+2026-12-09T17:00:37Z,CL,4828397,2026-12-09T20:00:00Z,Arsenal,Real Madrid,home,142,1,Ambos equipos marcaron,12 (57%),Últimos 21 partidos
+2026-12-09T17:00:37Z,CL,4828397,2026-12-09T20:00:00Z,Arsenal,Real Madrid,home,143,1,Más de 2.5 goles,11 (52%),Últimos 21 partidos
+2026-12-09T17:00:37Z,CL,4828397,2026-12-09T20:00:00Z,Arsenal,Real Madrid,home,144,1,Marcó primero,15 (71%),Últimos 21 partidos
+2026-12-09T17:00:37Z,CL,4828397,2026-12-09T20:00:00Z,Arsenal,Real Madrid,home,146,1,Recibió gol primero,6 (29%),Últimos 21 partidos
+2026-12-09T17:00:37Z,CL,4828397,2026-12-09T20:00:00Z,Arsenal,Real Madrid,home,148,1,Empató o Ganó,20 (95%),Últimos 21 partidos
+2026-12-09T17:00:37Z,CL,4828397,2026-12-09T20:00:00Z,Arsenal,Real Madrid,home,149,1,Vencedor al entretiempo,9 (43%),Últimos 21 partidos
+2026-12-09T17:00:37Z,CL,4828397,2026-12-09T20:00:00Z,Arsenal,Real Madrid,home,150,1,Valla invicta,9 (43%),Últimos 21 partidos
+2026-12-09T17:00:37Z,CL,4828397,2026-12-09T20:00:00Z,Arsenal,Real Madrid,home,153,2,Goles convertidos,1.86,Últimos 21 partidos
+2026-12-09T17:00:37Z,CL,4828397,2026-12-09T20:00:00Z,Arsenal,Real Madrid,home,156,2,Goles recibidos,0.86,Últimos 21 partidos
+2026-12-09T17:00:37Z,CL,4828397,2026-12-09T20:00:00Z,Arsenal,Real Madrid,home,159,2,Goles esperados,1.69,Últimos 21 partidos
+2026-12-09T17:00:37Z,CL,4828397,2026-12-09T20:00:00Z,Arsenal,Real Madrid,home,162,2,Goles esperados recibidos,0.97,Últimos 21 partidos
+2026-12-09T17:00:37Z,CL,4828397,2026-12-09T20:00:00Z,Arsenal,Real Madrid,home,165,2,Remates,14.81,Últimos 21 partidos
+2026-12-09T17:00:37Z,CL,4828397,2026-12-09T20:00:00Z,Arsenal,Real Madrid,home,168,2,Remates al arco,5.24,Últimos 21 partidos
+2026-12-09T17:00:37Z,CL,4828397,2026-12-09T20:00:00Z,Arsenal,Real Madrid,home,171,2,Saques de Esquina,4.95,Últimos 21 partidos
+2026-12-09T17:00:37Z,CL,4828397,2026-12-09T20:00:00Z,Arsenal,Real Madrid,home,174,2,Tarjetas,1.52,Últimos 21 partidos
+2026-12-09T17:00:37Z,CL,4828397,2026-12-09T20:00:00Z,Arsenal,Real Madrid,home,175,2,Penales convertidos/penales ejecutados,2/2,Últimos 21 partidos
+2026-12-09T17:00:37Z,CL,4828397,2026-12-09T20:00:00Z,Arsenal,Real Madrid,away,141,1,Partidos ganados,15 (79%),Últimos 19 partidos
+2026-12-09T17:00:37Z,CL,4828397,2026-12-09T20:00:00Z,Arsenal,Real Madrid,away,142,1,Ambos equipos marcaron,13 (68%),Últimos 19 partidos
+2026-12-09T17:00:37Z,CL,4828397,2026-12-09T20:00:00Z,Arsenal,Real Madrid,away,143,1,Más de 2.5 goles,16 (84%),Últimos 19 partidos
+2026-12-09T17:00:37Z,CL,4828397,2026-12-09T20:00:00Z,Arsenal,Real Madrid,away,144,1,Marcó primero,12 (63%),Últimos 19 partidos
+2026-12-09T17:00:37Z,CL,4828397,2026-12-09T20:00:00Z,Arsenal,Real Madrid,away,146,1,Recibió gol primero,7 (37%),Últimos 19 partidos
+2026-12-09T17:00:37Z,CL,4828397,2026-12-09T20:00:00Z,Arsenal,Real Madrid,away,148,1,Empató o Ganó,16 (84%),Últimos 19 partidos
+2026-12-09T17:00:37Z,CL,4828397,2026-12-09T20:00:00Z,Arsenal,Real Madrid,away,149,1,Vencedor al entretiempo,8 (42%),Últimos 19 partidos
+2026-12-09T17:00:37Z,CL,4828397,2026-12-09T20:00:00Z,Arsenal,Real Madrid,away,150,1,Valla invicta,5 (26%),Últimos 19 partidos
+2026-12-09T17:00:37Z,CL,4828397,2026-12-09T20:00:00Z,Arsenal,Real Madrid,away,153,2,Goles convertidos,2.68,Últimos 19 partidos
+2026-12-09T17:00:37Z,CL,4828397,2026-12-09T20:00:00Z,Arsenal,Real Madrid,away,156,2,Goles recibidos,0.95,Últimos 19 partidos
+2026-12-09T17:00:37Z,CL,4828397,2026-12-09T20:00:00Z,Arsenal,Real Madrid,away,159,2,Goles esperados,2.49,Últimos 19 partidos
+2026-12-09T17:00:37Z,CL,4828397,2026-12-09T20:00:00Z,Arsenal,Real Madrid,away,162,2,Goles esperados recibidos,1.03,Últimos 19 partidos
+2026-12-09T17:00:37Z,CL,4828397,2026-12-09T20:00:00Z,Arsenal,Real Madrid,away,165,2,Remates,18.21,Últimos 19 partidos
+2026-12-09T17:00:37Z,CL,4828397,2026-12-09T20:00:00Z,Arsenal,Real Madrid,away,168,2,Remates al arco,7.42,Últimos 19 partidos
+2026-12-09T17:00:37Z,CL,4828397,2026-12-09T20:00:00Z,Arsenal,Real Madrid,away,171,2,Saques de Esquina,6.84,Últimos 19 partidos
+2026-12-09T17:00:37Z,CL,4828397,2026-12-09T20:00:00Z,Arsenal,Real Madrid,away,174,2,Tarjetas,2,Últimos 19 partidos
+2026-12-09T17:00:37Z,CL,4828397,2026-12-09T20:00:00Z,Arsenal,Real Madrid,away,175,2,Penales convertidos/penales ejecutados,3/5,Últimos 19 partidos
+2026-12-09T17:00:37Z,CL,4828398,2026-12-09T20:00:00Z,Borussia Dortmund,Inter Milan,home,141,1,Partidos ganados,13 (65%),Últimos 20 partidos
+2026-12-09T17:00:37Z,CL,4828398,2026-12-09T20:00:00Z,Borussia Dortmund,Inter Milan,home,142,1,Ambos equipos marcaron,12 (60%),Últimos 20 partidos
+2026-12-09T17:00:37Z,CL,4828398,2026-12-09T20:00:00Z,Borussia Dortmund,Inter Milan,home,143,1,Más de 2.5 goles,13 (65%),Últimos 20 partidos
+2026-12-09T17:00:37Z,CL,4828398,2026-12-09T20:00:00Z,Borussia Dortmund,Inter Milan,home,144,1,Marcó primero,14 (70%),Últimos 20 partidos
+2026-12-09T17:00:37Z,CL,4828398,2026-12-09T20:00:00Z,Borussia Dortmund,Inter Milan,home,146,1,Recibió gol primero,5 (25%),Últimos 20 partidos
+2026-12-09T17:00:37Z,CL,4828398,2026-12-09T20:00:00Z,Borussia Dortmund,Inter Milan,home,148,1,Empató o Ganó,17 (85%),Últimos 20 partidos
+2026-12-09T17:00:37Z,CL,4828398,2026-12-09T20:00:00Z,Borussia Dortmund,Inter Milan,home,149,1,Vencedor al entretiempo,7 (35%),Últimos 20 partidos
+2026-12-09T17:00:37Z,CL,4828398,2026-12-09T20:00:00Z,Borussia Dortmund,Inter Milan,home,150,1,Valla invicta,8 (40%),Últimos 20 partidos
+2026-12-09T17:00:37Z,CL,4828398,2026-12-09T20:00:00Z,Borussia Dortmund,Inter Milan,home,153,2,Goles convertidos,1.9,Últimos 20 partidos
+2026-12-09T17:00:37Z,CL,4828398,2026-12-09T20:00:00Z,Borussia Dortmund,Inter Milan,home,156,2,Goles recibidos,1.15,Últimos 20 partidos
+2026-12-09T17:00:37Z,CL,4828398,2026-12-09T20:00:00Z,Borussia Dortmund,Inter Milan,home,159,2,Goles esperados,1.7,Últimos 20 partidos
+2026-12-09T17:00:37Z,CL,4828398,2026-12-09T20:00:00Z,Borussia Dortmund,Inter Milan,home,162,2,Goles esperados recibidos,1.42,Últimos 20 partidos
+2026-12-09T17:00:37Z,CL,4828398,2026-12-09T20:00:00Z,Borussia Dortmund,Inter Milan,home,165,2,Remates,15.7,Últimos 20 partidos
+2026-12-09T17:00:37Z,CL,4828398,2026-12-09T20:00:00Z,Borussia Dortmund,Inter Milan,home,168,2,Remates al arco,5.35,Últimos 20 partidos
+2026-12-09T17:00:37Z,CL,4828398,2026-12-09T20:00:00Z,Borussia Dortmund,Inter Milan,home,171,2,Saques de Esquina,5.85,Últimos 20 partidos
+2026-12-09T17:00:37Z,CL,4828398,2026-12-09T20:00:00Z,Borussia Dortmund,Inter Milan,home,174,2,Tarjetas,1.6,Últimos 20 partidos
+2026-12-09T17:00:37Z,CL,4828398,2026-12-09T20:00:00Z,Borussia Dortmund,Inter Milan,home,175,2,Penales convertidos/penales ejecutados,0/0,Últimos 20 partidos
+2026-12-09T17:00:37Z,CL,4828398,2026-12-09T20:00:00Z,Borussia Dortmund,Inter Milan,away,141,1,Partidos ganados,14 (74%),Últimos 19 partidos
+2026-12-09T17:00:37Z,CL,4828398,2026-12-09T20:00:00Z,Borussia Dortmund,Inter Milan,away,142,1,Ambos equipos marcaron,10 (53%),Últimos 19 partidos
+2026-12-09T17:00:37Z,CL,4828398,2026-12-09T20:00:00Z,Borussia Dortmund,Inter Milan,away,143,1,Más de 2.5 goles,13 (68%),Últimos 19 partidos
+2026-12-09T17:00:37Z,CL,4828398,2026-12-09T20:00:00Z,Borussia Dortmund,Inter Milan,away,144,1,Marcó primero,11 (58%),Últimos 19 partidos
+2026-12-09T17:00:37Z,CL,4828398,2026-12-09T20:00:00Z,Borussia Dortmund,Inter Milan,away,146,1,Recibió gol primero,8 (42%),Últimos 19 partidos
+2026-12-09T17:00:37Z,CL,4828398,2026-12-09T20:00:00Z,Borussia Dortmund,Inter Milan,away,148,1,Empató o Ganó,17 (89%),Últimos 19 partidos
+2026-12-09T17:00:37Z,CL,4828398,2026-12-09T20:00:00Z,Borussia Dortmund,Inter Milan,away,149,1,Vencedor al entretiempo,7 (37%),Últimos 19 partidos
+2026-12-09T17:00:37Z,CL,4828398,2026-12-09T20:00:00Z,Borussia Dortmund,Inter Milan,away,150,1,Valla invicta,9 (47%),Últimos 19 partidos
+2026-12-09T17:00:37Z,CL,4828398,2026-12-09T20:00:00Z,Borussia Dortmund,Inter Milan,away,153,2,Goles convertidos,2.63,Últimos 19 partidos
+2026-12-09T17:00:37Z,CL,4828398,2026-12-09T20:00:00Z,Borussia Dortmund,Inter Milan,away,156,2,Goles recibidos,1.32,Últimos 19 partidos
+2026-12-09T17:00:37Z,CL,4828398,2026-12-09T20:00:00Z,Borussia Dortmund,Inter Milan,away,159,2,Goles esperados,2.43,Últimos 19 partidos
+2026-12-09T17:00:37Z,CL,4828398,2026-12-09T20:00:00Z,Borussia Dortmund,Inter Milan,away,162,2,Goles esperados recibidos,1.28,Últimos 19 partidos
+2026-12-09T17:00:37Z,CL,4828398,2026-12-09T20:00:00Z,Borussia Dortmund,Inter Milan,away,165,2,Remates,20,Últimos 19 partidos
+2026-12-09T17:00:37Z,CL,4828398,2026-12-09T20:00:00Z,Borussia Dortmund,Inter Milan,away,168,2,Remates al arco,6.68,Últimos 19 partidos
+2026-12-09T17:00:37Z,CL,4828398,2026-12-09T20:00:00Z,Borussia Dortmund,Inter Milan,away,171,2,Saques de Esquina,5.89,Últimos 19 partidos
+2026-12-09T17:00:37Z,CL,4828398,2026-12-09T20:00:00Z,Borussia Dortmund,Inter Milan,away,174,2,Tarjetas,1.58,Últimos 19 partidos
+2026-12-09T17:00:37Z,CL,4828398,2026-12-09T20:00:00Z,Borussia Dortmund,Inter Milan,away,175,2,Penales convertidos/penales ejecutados,5/5,Últimos 19 partidos
+2026-12-09T17:00:37Z,CL,4828399,2026-12-09T20:00:00Z,Liverpool,FC Porto,home,141,1,Partidos ganados,11 (55%),Últimos 20 partidos
+2026-12-09T17:00:37Z,CL,4828399,2026-12-09T20:00:00Z,Liverpool,FC Porto,home,142,1,Ambos equipos marcaron,11 (55%),Últimos 20 partidos
+2026-12-09T17:00:37Z,CL,4828399,2026-12-09T20:00:00Z,Liverpool,FC Porto,home,143,1,Más de 2.5 goles,13 (65%),Últimos 20 partidos
+2026-12-09T17:00:37Z,CL,4828399,2026-12-09T20:00:00Z,Liverpool,FC Porto,home,144,1,Marcó primero,11/19 (58%),Últimos 20 partidos
+2026-12-09T17:00:37Z,CL,4828399,2026-12-09T20:00:00Z,Liverpool,FC Porto,home,146,1,Recibió gol primero,7/19 (37%),Últimos 20 partidos
+2026-12-09T17:00:37Z,CL,4828399,2026-12-09T20:00:00Z,Liverpool,FC Porto,home,148,1,Empató o Ganó,16 (80%),Últimos 20 partidos
+2026-12-09T17:00:37Z,CL,4828399,2026-12-09T20:00:00Z,Liverpool,FC Porto,home,149,1,Vencedor al entretiempo,7 (35%),Últimos 20 partidos
+2026-12-09T17:00:37Z,CL,4828399,2026-12-09T20:00:00Z,Liverpool,FC Porto,home,150,1,Valla invicta,6 (30%),Últimos 20 partidos
+2026-12-09T17:00:37Z,CL,4828399,2026-12-09T20:00:00Z,Liverpool,FC Porto,home,153,2,Goles convertidos,2.1,Últimos 20 partidos
+2026-12-09T17:00:37Z,CL,4828399,2026-12-09T20:00:00Z,Liverpool,FC Porto,home,156,2,Goles recibidos,1.35,Últimos 20 partidos
+2026-12-09T17:00:37Z,CL,4828399,2026-12-09T20:00:00Z,Liverpool,FC Porto,home,159,2,Goles esperados,1.8,Últimos 20 partidos
+2026-12-09T17:00:37Z,CL,4828399,2026-12-09T20:00:00Z,Liverpool,FC Porto,home,162,2,Goles esperados recibidos,1.37,Últimos 20 partidos
+2026-12-09T17:00:37Z,CL,4828399,2026-12-09T20:00:00Z,Liverpool,FC Porto,home,165,2,Remates,17.2,Últimos 20 partidos
+2026-12-09T17:00:37Z,CL,4828399,2026-12-09T20:00:00Z,Liverpool,FC Porto,home,168,2,Remates al arco,5.35,Últimos 20 partidos
+2026-12-09T17:00:37Z,CL,4828399,2026-12-09T20:00:00Z,Liverpool,FC Porto,home,171,2,Saques de Esquina,6.45,Últimos 20 partidos
+2026-12-09T17:00:37Z,CL,4828399,2026-12-09T20:00:00Z,Liverpool,FC Porto,home,174,2,Tarjetas,1.8,Últimos 20 partidos
+2026-12-09T17:00:37Z,CL,4828399,2026-12-09T20:00:00Z,Liverpool,FC Porto,home,175,2,Penales convertidos/penales ejecutados,2/2,Últimos 20 partidos
+2026-12-09T17:00:37Z,CL,4828399,2026-12-09T20:00:00Z,Liverpool,FC Porto,away,141,1,Partidos ganados,16 (80%),Últimos 20 partidos
+2026-12-09T17:00:37Z,CL,4828399,2026-12-09T20:00:00Z,Liverpool,FC Porto,away,142,1,Ambos equipos marcaron,9 (45%),Últimos 20 partidos
+2026-12-09T17:00:37Z,CL,4828399,2026-12-09T20:00:00Z,Liverpool,FC Porto,away,143,1,Más de 2.5 goles,11 (55%),Últimos 20 partidos
+2026-12-09T17:00:37Z,CL,4828399,2026-12-09T20:00:00Z,Liverpool,FC Porto,away,144,1,Marcó primero,15/20 (75%),Últimos 20 partidos
+2026-12-09T17:00:37Z,CL,4828399,2026-12-09T20:00:00Z,Liverpool,FC Porto,away,146,1,Recibió gol primero,5/20 (25%),Últimos 20 partidos
+2026-12-09T17:00:37Z,CL,4828399,2026-12-09T20:00:00Z,Liverpool,FC Porto,away,148,1,Empató o Ganó,18 (90%),Últimos 20 partidos
+2026-12-09T17:00:37Z,CL,4828399,2026-12-09T20:00:00Z,Liverpool,FC Porto,away,149,1,Vencedor al entretiempo,11 (55%),Últimos 20 partidos
+2026-12-09T17:00:37Z,CL,4828399,2026-12-09T20:00:00Z,Liverpool,FC Porto,away,150,1,Valla invicta,10 (50%),Últimos 20 partidos
+2026-12-09T17:00:37Z,CL,4828399,2026-12-09T20:00:00Z,Liverpool,FC Porto,away,153,2,Goles convertidos,2.05,Últimos 20 partidos
+2026-12-09T17:00:37Z,CL,4828399,2026-12-09T20:00:00Z,Liverpool,FC Porto,away,156,2,Goles recibidos,0.65,Últimos 20 partidos
+2026-12-09T17:00:37Z,CL,4828399,2026-12-09T20:00:00Z,Liverpool,FC Porto,away,159,2,Goles esperados,1.94,Últimos 20 partidos
+2026-12-09T17:00:37Z,CL,4828399,2026-12-09T20:00:00Z,Liverpool,FC Porto,away,162,2,Goles esperados recibidos,0.92,Últimos 20 partidos
+2026-12-09T17:00:37Z,CL,4828399,2026-12-09T20:00:00Z,Liverpool,FC Porto,away,165,2,Remates,15.32,Últimos 20 partidos
+2026-12-09T17:00:37Z,CL,4828399,2026-12-09T20:00:00Z,Liverpool,FC Porto,away,168,2,Remates al arco,5.89,Últimos 20 partidos
+2026-12-09T17:00:37Z,CL,4828399,2026-12-09T20:00:00Z,Liverpool,FC Porto,away,171,2,Saques de Esquina,6,Últimos 20 partidos
+2026-12-09T17:00:37Z,CL,4828399,2026-12-09T20:00:00Z,Liverpool,FC Porto,away,174,2,Tarjetas,1.68,Últimos 20 partidos
+2026-12-09T17:00:37Z,CL,4828399,2026-12-09T20:00:00Z,Liverpool,FC Porto,away,175,2,Penales convertidos/penales ejecutados,5/5,Últimos 20 partidos
+2026-12-09T17:00:38Z,CL,4828400,2026-12-09T20:00:00Z,Lens,Bodo Glimt,home,141,1,Partidos ganados,7 (37%),Últimos 19 partidos
+2026-12-09T17:00:38Z,CL,4828400,2026-12-09T20:00:00Z,Lens,Bodo Glimt,home,142,1,Ambos equipos marcaron,13 (68%),Últimos 19 partidos
+2026-12-09T17:00:38Z,CL,4828400,2026-12-09T20:00:00Z,Lens,Bodo Glimt,home,143,1,Más de 2.5 goles,13 (68%),Últimos 19 partidos
+2026-12-09T17:00:38Z,CL,4828400,2026-12-09T20:00:00Z,Lens,Bodo Glimt,home,144,1,Marcó primero,5/19 (26%),Últimos 19 partidos
+2026-12-09T17:00:38Z,CL,4828400,2026-12-09T20:00:00Z,Lens,Bodo Glimt,home,146,1,Recibió gol primero,14/19 (74%),Últimos 19 partidos
+2026-12-09T17:00:38Z,CL,4828400,2026-12-09T20:00:00Z,Lens,Bodo Glimt,home,148,1,Empató o Ganó,9 (47%),Últimos 19 partidos
+2026-12-09T17:00:38Z,CL,4828400,2026-12-09T20:00:00Z,Lens,Bodo Glimt,home,149,1,Vencedor al entretiempo,5/19 (26%),Últimos 19 partidos
+2026-12-09T17:00:38Z,CL,4828400,2026-12-09T20:00:00Z,Lens,Bodo Glimt,home,150,1,Valla invicta,1 (5%),Últimos 19 partidos
+2026-12-09T17:00:38Z,CL,4828400,2026-12-09T20:00:00Z,Lens,Bodo Glimt,home,153,2,Goles convertidos,1.53,Últimos 19 partidos
+2026-12-09T17:00:38Z,CL,4828400,2026-12-09T20:00:00Z,Lens,Bodo Glimt,home,156,2,Goles recibidos,2,Últimos 19 partidos
+2026-12-09T17:00:38Z,CL,4828400,2026-12-09T20:00:00Z,Lens,Bodo Glimt,home,159,2,Goles esperados,1.58,Últimos 19 partidos
+2026-12-09T17:00:38Z,CL,4828400,2026-12-09T20:00:00Z,Lens,Bodo Glimt,home,162,2,Goles esperados recibidos,1.54,Últimos 19 partidos
+2026-12-09T17:00:38Z,CL,4828400,2026-12-09T20:00:00Z,Lens,Bodo Glimt,home,165,2,Remates,15.26,Últimos 19 partidos
+2026-12-09T17:00:38Z,CL,4828400,2026-12-09T20:00:00Z,Lens,Bodo Glimt,home,168,2,Remates al arco,5.42,Últimos 19 partidos
+2026-12-09T17:00:38Z,CL,4828400,2026-12-09T20:00:00Z,Lens,Bodo Glimt,home,171,2,Saques de Esquina,5.74,Últimos 19 partidos
+2026-12-09T17:00:38Z,CL,4828400,2026-12-09T20:00:00Z,Lens,Bodo Glimt,home,174,2,Tarjetas,2.05,Últimos 19 partidos
+2026-12-09T17:00:38Z,CL,4828400,2026-12-09T20:00:00Z,Lens,Bodo Glimt,home,175,2,Penales convertidos/penales ejecutados,3/3,Últimos 19 partidos
+2026-12-09T17:00:38Z,CL,4828400,2026-12-09T20:00:00Z,Lens,Bodo Glimt,away,141,1,Partidos ganados,27 (64%),Últimos 42 partidos
+2026-12-09T17:00:38Z,CL,4828400,2026-12-09T20:00:00Z,Lens,Bodo Glimt,away,142,1,Ambos equipos marcaron,18 (43%),Últimos 42 partidos
+2026-12-09T17:00:38Z,CL,4828400,2026-12-09T20:00:00Z,Lens,Bodo Glimt,away,143,1,Más de 2.5 goles,28 (67%),Últimos 42 partidos
+2026-12-09T17:00:38Z,CL,4828400,2026-12-09T20:00:00Z,Lens,Bodo Glimt,away,144,1,Marcó primero,29/37 (78%),Últimos 42 partidos
+2026-12-09T17:00:38Z,CL,4828400,2026-12-09T20:00:00Z,Lens,Bodo Glimt,away,146,1,Recibió gol primero,7/37 (19%),Últimos 42 partidos
+2026-12-09T17:00:38Z,CL,4828400,2026-12-09T20:00:00Z,Lens,Bodo Glimt,away,148,1,Empató o Ganó,32 (76%),Últimos 42 partidos
+2026-12-09T17:00:38Z,CL,4828400,2026-12-09T20:00:00Z,Lens,Bodo Glimt,away,149,1,Vencedor al entretiempo,23/38 (61%),Últimos 42 partidos
+2026-12-09T17:00:38Z,CL,4828400,2026-12-09T20:00:00Z,Lens,Bodo Glimt,away,150,1,Valla invicta,16 (38%),Últimos 42 partidos
+2026-12-09T17:00:38Z,CL,4828400,2026-12-09T20:00:00Z,Lens,Bodo Glimt,away,153,2,Goles convertidos,2.58,Últimos 42 partidos
+2026-12-09T17:00:38Z,CL,4828400,2026-12-09T20:00:00Z,Lens,Bodo Glimt,away,156,2,Goles recibidos,1.13,Últimos 42 partidos
+2026-12-09T17:00:38Z,CL,4828400,2026-12-09T20:00:00Z,Lens,Bodo Glimt,away,159,2,Goles esperados,1.24,Últimos 42 partidos
+2026-12-09T17:00:38Z,CL,4828400,2026-12-09T20:00:00Z,Lens,Bodo Glimt,away,162,2,Goles esperados recibidos,1.31,Últimos 42 partidos
+2026-12-09T17:00:38Z,CL,4828400,2026-12-09T20:00:00Z,Lens,Bodo Glimt,away,165,2,Remates,14.84,Últimos 42 partidos
+2026-12-09T17:00:38Z,CL,4828400,2026-12-09T20:00:00Z,Lens,Bodo Glimt,away,168,2,Remates al arco,5.71,Últimos 42 partidos
+2026-12-09T17:00:38Z,CL,4828400,2026-12-09T20:00:00Z,Lens,Bodo Glimt,away,171,2,Saques de Esquina,6.11,Últimos 42 partidos
+2026-12-09T17:00:38Z,CL,4828400,2026-12-09T20:00:00Z,Lens,Bodo Glimt,away,174,2,Tarjetas,0.62,Últimos 42 partidos
+2026-12-09T17:00:38Z,CL,4828400,2026-12-09T20:00:00Z,Lens,Bodo Glimt,away,175,2,Penales convertidos/penales ejecutados,7/8,Últimos 42 partidos
+2026-12-09T17:00:38Z,CL,4828401,2026-12-09T20:00:00Z,LASK Linz,Fenerbahçe SK,home,141,1,Partidos ganados,15 (65%),Últimos 23 partidos
+2026-12-09T17:00:38Z,CL,4828401,2026-12-09T20:00:00Z,LASK Linz,Fenerbahçe SK,home,142,1,Ambos equipos marcaron,13 (57%),Últimos 23 partidos
+2026-12-09T17:00:38Z,CL,4828401,2026-12-09T20:00:00Z,LASK Linz,Fenerbahçe SK,home,143,1,Más de 2.5 goles,18 (78%),Últimos 23 partidos
+2026-12-09T17:00:38Z,CL,4828401,2026-12-09T20:00:00Z,LASK Linz,Fenerbahçe SK,home,144,1,Marcó primero,12/24 (50%),Últimos 23 partidos
+2026-12-09T17:00:38Z,CL,4828401,2026-12-09T20:00:00Z,LASK Linz,Fenerbahçe SK,home,146,1,Recibió gol primero,12/24 (50%),Últimos 23 partidos
+2026-12-09T17:00:38Z,CL,4828401,2026-12-09T20:00:00Z,LASK Linz,Fenerbahçe SK,home,148,1,Empató o Ganó,18 (78%),Últimos 23 partidos
+2026-12-09T17:00:38Z,CL,4828401,2026-12-09T20:00:00Z,LASK Linz,Fenerbahçe SK,home,149,1,Vencedor al entretiempo,9/24 (38%),Últimos 23 partidos
+2026-12-09T17:00:38Z,CL,4828401,2026-12-09T20:00:00Z,LASK Linz,Fenerbahçe SK,home,150,1,Valla invicta,7 (30%),Últimos 23 partidos
+2026-12-09T17:00:38Z,CL,4828401,2026-12-09T20:00:00Z,LASK Linz,Fenerbahçe SK,home,153,2,Goles convertidos,2.54,Últimos 23 partidos
+2026-12-09T17:00:38Z,CL,4828401,2026-12-09T20:00:00Z,LASK Linz,Fenerbahçe SK,home,156,2,Goles recibidos,1.21,Últimos 23 partidos
+2026-12-09T17:00:38Z,CL,4828401,2026-12-09T20:00:00Z,LASK Linz,Fenerbahçe SK,home,159,2,Goles esperados,1.99,Últimos 23 partidos
+2026-12-09T17:00:38Z,CL,4828401,2026-12-09T20:00:00Z,LASK Linz,Fenerbahçe SK,home,162,2,Goles esperados recibidos,1.57,Últimos 23 partidos
+2026-12-09T17:00:38Z,CL,4828401,2026-12-09T20:00:00Z,LASK Linz,Fenerbahçe SK,home,165,2,Remates,18.43,Últimos 23 partidos
+2026-12-09T17:00:38Z,CL,4828401,2026-12-09T20:00:00Z,LASK Linz,Fenerbahçe SK,home,168,2,Remates al arco,6.3,Últimos 23 partidos
+2026-12-09T17:00:38Z,CL,4828401,2026-12-09T20:00:00Z,LASK Linz,Fenerbahçe SK,home,171,2,Saques de Esquina,6.17,Últimos 23 partidos
+2026-12-09T17:00:38Z,CL,4828401,2026-12-09T20:00:00Z,LASK Linz,Fenerbahçe SK,home,174,2,Tarjetas,1.58,Últimos 23 partidos
+2026-12-09T17:00:38Z,CL,4828401,2026-12-09T20:00:00Z,LASK Linz,Fenerbahçe SK,home,175,2,Penales convertidos/penales ejecutados,2/3,Últimos 23 partidos
+2026-12-09T17:00:38Z,CL,4828401,2026-12-09T20:00:00Z,LASK Linz,Fenerbahçe SK,away,141,1,Partidos ganados,13 (43%),Últimos 30 partidos
+2026-12-09T17:00:38Z,CL,4828401,2026-12-09T20:00:00Z,LASK Linz,Fenerbahçe SK,away,142,1,Ambos equipos marcaron,13 (43%),Últimos 30 partidos
+2026-12-09T17:00:38Z,CL,4828401,2026-12-09T20:00:00Z,LASK Linz,Fenerbahçe SK,away,143,1,Más de 2.5 goles,15 (50%),Últimos 30 partidos
+2026-12-09T17:00:38Z,CL,4828401,2026-12-09T20:00:00Z,LASK Linz,Fenerbahçe SK,away,144,1,Marcó primero,18/24 (75%),Últimos 30 partidos
+2026-12-09T17:00:38Z,CL,4828401,2026-12-09T20:00:00Z,LASK Linz,Fenerbahçe SK,away,146,1,Recibió gol primero,5/24 (21%),Últimos 30 partidos
+2026-12-09T17:00:38Z,CL,4828401,2026-12-09T20:00:00Z,LASK Linz,Fenerbahçe SK,away,148,1,Empató o Ganó,20 (67%),Últimos 30 partidos
+2026-12-09T17:00:38Z,CL,4828401,2026-12-09T20:00:00Z,LASK Linz,Fenerbahçe SK,away,149,1,Vencedor al entretiempo,11/24 (46%),Últimos 30 partidos
+2026-12-09T17:00:38Z,CL,4828401,2026-12-09T20:00:00Z,LASK Linz,Fenerbahçe SK,away,150,1,Valla invicta,11 (37%),Últimos 30 partidos
+2026-12-09T17:00:38Z,CL,4828401,2026-12-09T20:00:00Z,LASK Linz,Fenerbahçe SK,away,153,2,Goles convertidos,2.12,Últimos 30 partidos
+2026-12-09T17:00:38Z,CL,4828401,2026-12-09T20:00:00Z,LASK Linz,Fenerbahçe SK,away,156,2,Goles recibidos,0.92,Últimos 30 partidos
+2026-12-09T17:00:38Z,CL,4828401,2026-12-09T20:00:00Z,LASK Linz,Fenerbahçe SK,away,159,2,Goles esperados,1.84,Últimos 30 partidos
+2026-12-09T17:00:38Z,CL,4828401,2026-12-09T20:00:00Z,LASK Linz,Fenerbahçe SK,away,162,2,Goles esperados recibidos,1.1,Últimos 30 partidos
+2026-12-09T17:00:38Z,CL,4828401,2026-12-09T20:00:00Z,LASK Linz,Fenerbahçe SK,away,165,2,Remates,16.17,Últimos 30 partidos
+2026-12-09T17:00:38Z,CL,4828401,2026-12-09T20:00:00Z,LASK Linz,Fenerbahçe SK,away,168,2,Remates al arco,6.46,Últimos 30 partidos
+2026-12-09T17:00:38Z,CL,4828401,2026-12-09T20:00:00Z,LASK Linz,Fenerbahçe SK,away,171,2,Saques de Esquina,5.46,Últimos 30 partidos
+2026-12-09T17:00:38Z,CL,4828401,2026-12-09T20:00:00Z,LASK Linz,Fenerbahçe SK,away,174,2,Tarjetas,1.96,Últimos 30 partidos
+2026-12-09T17:00:38Z,CL,4828401,2026-12-09T20:00:00Z,LASK Linz,Fenerbahçe SK,away,175,2,Penales convertidos/penales ejecutados,3/6,Últimos 30 partidos
