@@ -64,20 +64,27 @@ def _matchdays() -> dict:
             for r in todo.itertuples(index=False)}
 
 
-def main() -> None:
+def main(campo_clave: str = "remates_a_puerta") -> None:
+    """campo_clave: el campo que marca un partido como ya cargado. Con
+    "atajadas" (dic-2026) se recorren todas las ligas, Colombia incluida,
+    para completar las paradas del portero de los partidos ya jugados."""
     bt = special_markets.load_backtest()
     partidos = (bt.dropna(subset=["game_id"]).drop_duplicates(["competition", "home_team", "away_team", "utc_date"])
                 [["competition", "season", "utc_date", "home_team", "away_team", "game_id"]])
-    partidos = partidos[partidos["competition"] != "COL"]  # Colombia ya está completa (col_stats_backfill)
+    if campo_clave == "remates_a_puerta":
+        partidos = partidos[partidos["competition"] != "COL"]  # Colombia ya está completa (col_stats_backfill)
     log = load_log()
+    for campo in CAMPOS:
+        if not log.empty and campo not in log.columns:
+            log[campo] = pd.NA
     clave = lambda c, u, h: (c, str(u)[:16], h)  # noqa: E731
     con_sot = set()
     if not log.empty:
-        sot = pd.to_numeric(log["remates_a_puerta"], errors="coerce").notna()
+        sot = pd.to_numeric(log[campo_clave], errors="coerce").notna()
         con_sot = {clave(c, u, h) for c, u, h in zip(log.loc[sot, "competition"], log.loc[sot, "utc_date"],
                                                       log.loc[sot, "home_team"])}
     pendientes = [r for r in partidos.itertuples(index=False) if clave(r.competition, r.utc_date, r.home_team) not in con_sot]
-    print(f"{len(pendientes)} partidos sin tiros al arco / fueras de juego", flush=True)
+    print(f"{len(pendientes)} partidos sin {campo_clave}", flush=True)
     with ThreadPoolExecutor(max_workers=4) as pool:
         resultados = list(pool.map(lambda r: (r, _stats(int(r.game_id))), pendientes))
 
@@ -112,4 +119,5 @@ def main() -> None:
 
 
 if __name__ == "__main__":
-    main()
+    import sys
+    main(sys.argv[1] if len(sys.argv) > 1 else "remates_a_puerta")

@@ -304,10 +304,11 @@ SPECIAL_EXCLUDED_FAMILIES = {"Eventos"}
 # Tiros al arco y fueras de juego (desde oct-2026, con las estadísticas
 # europeas de 365): mismo modelo que corners/tarjetas, misma regla de ligas.
 STAT_TIPS = {"off": "Fueras de juego", "sot": "Tiros al arco", "cor": "Corners", "tar": "Tarjetas",
-             "fal": "Faltas", "sho": "Remates totales"}
+             "fal": "Faltas", "sho": "Remates totales", "ata": "Paradas"}
 TEAM_STAT_TIPS_MARKET = "Tiros al arco por equipo"  # pick: "<equipo>: Más de 3.5 (esp. 4.6)"
 TEAM_FOULS_TIPS_MARKET = "Faltas por equipo"        # pick: "<equipo>: Más de 11.5 (esp. 12.3)"
-TEAM_TIPS_MARKET = {"sot": TEAM_STAT_TIPS_MARKET, "fal": TEAM_FOULS_TIPS_MARKET}
+TEAM_SAVES_TIPS_MARKET = "Paradas por equipo"      # pick: "<equipo>: Más de 2.5 (esp. 3.1)"
+TEAM_TIPS_MARKET = {"sot": TEAM_STAT_TIPS_MARKET, "fal": TEAM_FOULS_TIPS_MARKET, "ata": TEAM_SAVES_TIPS_MARKET}
 # Pedido del usuario (nov-2026): las casas de Colombia no siempre abren fueras de
 # juego ni tiros al arco. Esos picks entran a Tips solo si BWIN publica ese
 # mercado (tipo de línea de 365) en el partido. Tiros al arco por equipo no
@@ -529,6 +530,7 @@ TEAM_FORM_GAMES = 10
 TEAM_FORM_MIN = 3
 _STAT_PICK_COL = {"Corners": "cor", "Tarjetas": "tar", "Fueras de juego": "off", "Tiros al arco": "sot",
                   "Faltas": "fal", "Remates totales": "sho", TEAM_STAT_TIPS_MARKET: "sot", TEAM_FOULS_TIPS_MARKET: "fal", "Más tarjetas": "tar",
+                  "Paradas": "ata", TEAM_SAVES_TIPS_MARKET: "ata",
                   "Más corners": "cor", "Más tiros al arco": "sot", "Más fueras de juego": "off",
                   "Más faltas": "fal"}
 _FORM_CACHE: dict = {}
@@ -582,7 +584,7 @@ def _form_event(mercado: str, pick: str, home: str, away: str):
     m = re.match(r"^\s*(?:(.+?): )?(Más|Menos) de ([0-9]+(?:\.[0-9]+)?)", str(pick))
     if mercado in _STAT_PICK_COL and m:
         col, mas, linea = _STAT_PICK_COL[mercado], m.group(2) == "Más", float(m.group(3))
-        if mercado in (TEAM_STAT_TIPS_MARKET, TEAM_FOULS_TIPS_MARKET):
+        if mercado in (TEAM_STAT_TIPS_MARKET, TEAM_FOULS_TIPS_MARKET, TEAM_SAVES_TIPS_MARKET):
             def ev(f, propio):
                 v = f[f"{col}_own"] if propio else f[f"{col}_opp"]
                 return v > linea if mas else v < linea

@@ -525,17 +525,21 @@ STAT_LINES = {"sot": ("Tiros al arco", 139, [7.5, 8.5, 9.5, 10.5]),
               # Líneas de Rushbet (dic-2026, pedido del usuario): faltas 22.5-25.5,
               # remates totales desde 25.5 (Rushbet abre en 28.5).
               "fal": ("Faltas", None, [21.5, 22.5, 23.5, 24.5, 25.5]),
-              "sho": ("Remates totales", None, [24.5, 25.5, 26.5, 27.5, 28.5])}
+              "sho": ("Remates totales", None, [24.5, 25.5, 26.5, 27.5, 28.5]),
+              # Paradas del portero (Rushbet, dic-2026): la suma de los dos porteros.
+              "ata": ("Paradas", None, [4.5, 5.5, 6.5, 7.5])}
 # Mercados POR EQUIPO (lo de un solo equipo, no la suma), pedido del usuario
 # (nov-2026): tiros al arco del local / del visitante. BWIN no publica esas
 # líneas en 365: en Tips salen con "Falta cuota" para la cuota manual.
 TEAM_STAT_LINES = {"sot": ("Tiros al arco", [1.5, 2.5, 3.5, 4.5, 5.5, 6.5]),
                    # Faltas por equipo (Rushbet: 11.5 / 12.5 por equipo, dic-2026).
-                   "fal": ("Faltas", [9.5, 10.5, 11.5, 12.5, 13.5])}
+                   "fal": ("Faltas", [9.5, 10.5, 11.5, 12.5, 13.5]),
+                   "ata": ("Paradas", [1.5, 2.5, 3.5, 4.5])}
 SIDE_NAMES = {"home": "del local", "away": "del visitante"}
 # Columna(s) de match_stats_log de cada estadística (la suma si son varias).
 STAT_SOURCE = {"sot": ["remates_a_puerta"], "off": ["fueras_de_juego"], "cor": ["corners"],
-               "tar": ["tarjetas_amarillas", "tarjetas_rojas"], "fal": ["faltas"], "sho": ["remates_totales"]}
+               "tar": ["tarjetas_amarillas", "tarjetas_rojas"], "fal": ["faltas"], "sho": ["remates_totales"],
+               "ata": ["atajadas"]}
 
 
 def _stat_columns(log: pd.DataFrame) -> pd.DataFrame:
@@ -828,7 +832,7 @@ def market_help(mercado: str) -> str:
 
 
 # --- Predicción de tiros al arco / fueras de juego para la vista Jornada -------
-STAT_DISPLAY_LINES = {"off": 3.5, "sot": 9.5, "cor": 9.5, "tar": 4.5, "fal": 22.5, "sho": 25.5}  # líneas principales de BWIN (oct-2026)
+STAT_DISPLAY_LINES = {"off": 3.5, "sot": 9.5, "cor": 9.5, "tar": 4.5, "fal": 22.5, "sho": 25.5, "ata": 5.5}  # líneas principales de BWIN (oct-2026)
 _STAT_FIT_CACHE: dict = {}
 
 
