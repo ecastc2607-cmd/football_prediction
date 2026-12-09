@@ -1808,6 +1808,100 @@ with tab_amistosos:
                     if pred_row.low_confidence:
                         st.caption(f"⚠ {pred_row.confidence_note}")
 
+
+def _analizar_tips(fecha_tips, solo_colombia: bool) -> dict:
+    """Análisis pesado de Tips (partidos del día, cuotas, especiales, forma y
+    alerta 365). Pedido del usuario (dic-2026): un clic en una tabla re-ejecuta
+    toda la app; el resultado se guarda en la sesión para no repetir 2-3 min."""
+    avisos = []
+    try:
+        dia = load_day_predictions(fecha_tips.isoformat())
+    except Exception as e:
+        avisos.append(f"No se pudieron reunir los partidos del día: {e}")
+        dia = pd.DataFrame()
+
+    candidatos = candidate_picks(dia) if not dia.empty else pd.DataFrame()
+
+    # --- Cuotas del día (365scores; The Odds API de respaldo si hay clave) ---
+    # Para TODAS las competiciones del día (no solo las de los candidatos):
+    # corners/tarjetas necesitan la línea de la casa para armar su pick.
+    inicio_local = datetime.combine(fecha_tips, datetime.min.time(), tzinfo=BOGOTA_TZ)
+    desde = inicio_local.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+    hasta = (inicio_local + pd.Timedelta(days=1)).astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+    eventos_por_comp, restante = {}, None
+    for code in (dia["competition"].unique() if not dia.empty else []):
+        if code not in odds_api.SPORT_KEYS:
+            continue  # amistosos: sin competición mapeada -> cuota manual
+        eventos, rest, error = load_odds_table(code, desde, hasta, bool(ODDS_KEY))
+        restante = rest if rest is not None else restante
+        if error:
+            avisos.append(f"⚠ {config.COMPETITIONS.get(code, code)}: {error}")
+            continue
+        eventos_por_comp[code] = eventos
+
+    def _evento(r):
+        return odds_api.find_event(eventos_por_comp.get(r["competition"]) or [], r["home_team"], r["away_team"],
+                                   r["utc_date"], r.get("home_team_short") or "", r.get("away_team_short") or "")
+
+    if not candidatos.empty:
+        candidatos["cuota_auto"] = None
+        candidatos["casa"] = ""
+        for idx, r in candidatos.iterrows():
+            evento = _evento(r)
+            precio = odds_api.row_price(evento, r.odds_key, only_colombia=solo_colombia) if evento else None
+            if precio:
+                candidatos.at[idx, "cuota_auto"] = precio[0]
+                candidatos.at[idx, "casa"] = precio[1]
+    # Corners y tarjetas (experimental, ver value_tips.TOTALS_MODEL_WEIGHT):
+    # solo en la línea principal de la casa y con su cuota real.
+    totales = totals_candidates(dia[~dia.get("low_confidence", False).astype(bool)] if not dia.empty else dia,
+                                _evento)
+    if not totales.empty:
+        candidatos = pd.concat([candidatos, totales], ignore_index=True)
+    # Mercados especiales (vista Avanzada, experimental): solo los que el
+    # backtest aprueba en esa liga y que BWIN ofrece, con su cuota real.
+    # Todos los partidos: en los de baja confianza (modelo de goles con poca
+    # muestra, típico de Europa/Conference League) solo entran estadísticas.
+    try:
+        especiales = special_candidates(
+            dia, lambda r: load_bwin_special_lines(r["competition"], r["home_team"], r["away_team"],
+                                                        r["utc_date"]))
+    except Exception as e:
+        avisos.append(f"⚠ Mercados especiales: {e}")
+        especiales = pd.DataFrame()
+    if not especiales.empty:
+        candidatos = pd.concat([candidatos, especiales], ignore_index=True)
+    n_antes = len(candidatos)
+    candidatos = drop_redundant(candidatos).reset_index(drop=True)
+    if len(candidatos) < n_antes:
+        avisos.append(f"Se quitaron {n_antes - len(candidatos)} picks redundantes (mismo partido, mercado y lado a "
+                   "otra línea): queda el de mejor valor contra su cuota, o el de más fuerza si no hay cuota.")
+
+    forma_local = forma_visita = alerta_365 = None
+    if not candidatos.empty:
+        forma_local, forma_visita = team_form_columns(candidatos)
+        # Alarma 365 (pedido del usuario): el pick contra las cifras de 365scores.
+        from src import pregame_stats
+        alerta_365 = pd.Series("", index=candidatos.index)
+        for code, grupo in candidatos.groupby("competition"):
+            if code not in scores365.COMPETITION_IDS:
+                continue
+            partidos = tuple(dict.fromkeys(
+                (r.home_team, r.away_team, r.utc_date, r.home_team_short, r.away_team_short)
+                for r in grupo.itertuples()))
+            try:
+                ids_365, stats_365 = load_pregame_stats(code, partidos)
+            except Exception:
+                continue
+            for i, r in grupo.iterrows():
+                d = pregame_stats.for_match(stats_365, ids_365.get((r["home_team"], r["away_team"], r["utc_date"])))
+                alerta_365.at[i] = pregame_stats.alarm(d, r["mercado"], r["pick"], r["home_team"], r["away_team"],
+                                                       r.get("home_team_short") or "", r.get("away_team_short") or "")
+    return {"dia": dia, "candidatos": candidatos, "totales": totales, "especiales": especiales,
+            "restante": restante, "avisos": avisos, "forma_local": forma_local,
+            "forma_visita": forma_visita, "alerta_365": alerta_365}
+
+
 # ============================== PESTAÑA: TIPS ==============================
 with tab_tips:
     st.title("💡 Tips de valor del día")
@@ -1857,70 +1951,23 @@ with tab_tips:
                 st.session_state["tips_on"] = True
             else:
                 st.caption("La primera vez puede tardar 1-3 minutos (junta todas las ligas); luego queda en caché.")
+        else:
+            # El análisis queda guardado en la sesión: los clics en las tablas (aquí o
+            # en Jornada) ya no lo repiten. Este botón lo rehace con cuotas frescas.
+            if st.button("🔄 Volver a analizar (cuotas nuevas)", key="tips_reanalizar"):
+                st.session_state.pop("tips_cache", None)
     if st.session_state.get("tips_on"):
         with sub_90:
-            try:
-                dia = load_day_predictions(fecha_tips.isoformat())
-            except Exception as e:
-                st.error(f"No se pudieron reunir los partidos del día: {e}")
-                dia = pd.DataFrame()
-
-            candidatos = candidate_picks(dia) if not dia.empty else pd.DataFrame()
-
-            # --- Cuotas del día (365scores; The Odds API de respaldo si hay clave) ---
-            # Para TODAS las competiciones del día (no solo las de los candidatos):
-            # corners/tarjetas necesitan la línea de la casa para armar su pick.
-            inicio_local = datetime.combine(fecha_tips, datetime.min.time(), tzinfo=BOGOTA_TZ)
-            desde = inicio_local.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
-            hasta = (inicio_local + pd.Timedelta(days=1)).astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
-            eventos_por_comp, restante = {}, None
-            for code in (dia["competition"].unique() if not dia.empty else []):
-                if code not in odds_api.SPORT_KEYS:
-                    continue  # amistosos: sin competición mapeada -> cuota manual
-                eventos, rest, error = load_odds_table(code, desde, hasta, bool(ODDS_KEY))
-                restante = rest if rest is not None else restante
-                if error:
-                    st.caption(f"⚠ {config.COMPETITIONS.get(code, code)}: {error}")
-                    continue
-                eventos_por_comp[code] = eventos
-
-            def _evento(r):
-                return odds_api.find_event(eventos_por_comp.get(r["competition"]) or [], r["home_team"], r["away_team"],
-                                           r["utc_date"], r.get("home_team_short") or "", r.get("away_team_short") or "")
-
-            if not candidatos.empty:
-                candidatos["cuota_auto"] = None
-                candidatos["casa"] = ""
-                for idx, r in candidatos.iterrows():
-                    evento = _evento(r)
-                    precio = odds_api.row_price(evento, r.odds_key, only_colombia=solo_colombia) if evento else None
-                    if precio:
-                        candidatos.at[idx, "cuota_auto"] = precio[0]
-                        candidatos.at[idx, "casa"] = precio[1]
-            # Corners y tarjetas (experimental, ver value_tips.TOTALS_MODEL_WEIGHT):
-            # solo en la línea principal de la casa y con su cuota real.
-            totales = totals_candidates(dia[~dia.get("low_confidence", False).astype(bool)] if not dia.empty else dia,
-                                        _evento)
-            if not totales.empty:
-                candidatos = pd.concat([candidatos, totales], ignore_index=True)
-            # Mercados especiales (vista Avanzada, experimental): solo los que el
-            # backtest aprueba en esa liga y que BWIN ofrece, con su cuota real.
-            # Todos los partidos: en los de baja confianza (modelo de goles con poca
-            # muestra, típico de Europa/Conference League) solo entran estadísticas.
-            try:
-                especiales = special_candidates(
-                    dia, lambda r: load_bwin_special_lines(r["competition"], r["home_team"], r["away_team"],
-                                                                r["utc_date"]))
-            except Exception as e:
-                st.caption(f"⚠ Mercados especiales: {e}")
-                especiales = pd.DataFrame()
-            if not especiales.empty:
-                candidatos = pd.concat([candidatos, especiales], ignore_index=True)
-            n_antes = len(candidatos)
-            candidatos = drop_redundant(candidatos).reset_index(drop=True)
-            if len(candidatos) < n_antes:
-                st.caption(f"Se quitaron {n_antes - len(candidatos)} picks redundantes (mismo partido, mercado y lado a "
-                           "otra línea): queda el de mejor valor contra su cuota, o el de más fuerza si no hay cuota.")
+            clave_cache = (fecha_tips.isoformat(), bool(solo_colombia))
+            cache_tips = st.session_state.get("tips_cache")
+            if not cache_tips or cache_tips["clave"] != clave_cache:
+                cache_tips = {"clave": clave_cache, **_analizar_tips(fecha_tips, solo_colombia)}
+                st.session_state["tips_cache"] = cache_tips
+            dia, totales, especiales, restante = (cache_tips[k] for k in ("dia", "totales", "especiales", "restante"))
+            candidatos = cache_tips["candidatos"].copy()
+            forma_local, forma_visita, alerta_365 = (cache_tips[k] for k in ("forma_local", "forma_visita", "alerta_365"))
+            for aviso in cache_tips["avisos"]:
+                st.caption(aviso)
 
             st.caption(f"{len(dia)} partidos por jugar ese día · {len(candidatos)} picks con ≥{MIN_MODEL_PROB:.0%} "
                        "(goles y resultado solo en partidos sin baja confianza; estadísticas en todos)"
@@ -1941,24 +1988,6 @@ with tab_tips:
                     st.caption(f"Créditos de The Odds API restantes este mes: {restante}")
 
                 # --- Tabla editable: la cuota manual manda sobre la automática ---
-                forma_local, forma_visita = team_form_columns(candidatos)
-                # Alarma 365 (pedido del usuario): el pick contra las cifras de 365scores.
-                from src import pregame_stats
-                alerta_365 = pd.Series("", index=candidatos.index)
-                for code, grupo in candidatos.groupby("competition"):
-                    if code not in scores365.COMPETITION_IDS:
-                        continue
-                    partidos = tuple(dict.fromkeys(
-                        (r.home_team, r.away_team, r.utc_date, r.home_team_short, r.away_team_short)
-                        for r in grupo.itertuples()))
-                    try:
-                        ids_365, stats_365 = load_pregame_stats(code, partidos)
-                    except Exception:
-                        continue
-                    for i, r in grupo.iterrows():
-                        d = pregame_stats.for_match(stats_365, ids_365.get((r["home_team"], r["away_team"], r["utc_date"])))
-                        alerta_365.at[i] = pregame_stats.alarm(d, r["mercado"], r["pick"], r["home_team"], r["away_team"],
-                                                               r.get("home_team_short") or "", r.get("away_team_short") or "")
                 n_alertas = int((alerta_365 != "").sum())
                 if n_alertas:
                     st.warning(f"⚠ {n_alertas} pick(s) van en contra de las estadísticas de 365scores: mira la columna "
