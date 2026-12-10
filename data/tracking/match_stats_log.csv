@@ -7549,3 +7549,31 @@ EL,2026,6.0,2026-12-10T17:45:00Z,Jagiellonia Białystok,Crystal Palace,Jagiellon
 EL,2026,6.0,2026-12-10T17:45:00Z,Jagiellonia Białystok,Crystal Palace,Crystal Palace,False,2.0,7.0,1.0,0.0,53.0,3.0,5.0,1.0,0.0
 EL,2026,6.0,2026-12-10T20:00:00Z,Lech Poznań,Ferencváros,Lech Poznań,True,4.0,14.0,3.0,0.0,53.0,1.0,9.0,2.0,7.0
 EL,2026,6.0,2026-12-10T20:00:00Z,Lech Poznań,Ferencváros,Ferencváros,False,4.0,12.0,2.0,1.0,47.0,8.0,16.0,4.0,0.0
+EL,2026,6.0,2026-12-10T20:00:00Z,Olympique Lyonnais,Union Saint-Gilloise,Olympique Lyonnais,True,8.0,9.0,4.0,0.0,51.0,5.0,11.0,0.0,5.0
+EL,2026,6.0,2026-12-10T20:00:00Z,Olympique Lyonnais,Union Saint-Gilloise,Union Saint-Gilloise,False,3.0,13.0,3.0,0.0,49.0,8.0,15.0,0.0,3.0
+EL,2026,6.0,2026-12-10T20:00:00Z,Levski Sofia,Lillestrøm,Levski Sofia,True,4.0,13.0,2.0,0.0,55.0,6.0,12.0,2.0,1.0
+EL,2026,6.0,2026-12-10T20:00:00Z,Levski Sofia,Lillestrøm,Lillestrøm,False,3.0,8.0,1.0,0.0,45.0,4.0,9.0,1.0,4.0
+EL,2026,6.0,2026-12-10T20:00:00Z,Salzburg,Sparta Praha,Salzburg,True,2.0,13.0,0.0,0.0,48.0,10.0,15.0,1.0,3.0
+EL,2026,6.0,2026-12-10T20:00:00Z,Salzburg,Sparta Praha,Sparta Praha,False,4.0,11.0,3.0,0.0,52.0,3.0,13.0,4.0,9.0
+EL,2026,6.0,2026-12-10T20:00:00Z,Real Sociedad,Torreense,Real Sociedad,True,11.0,10.0,2.0,0.0,70.0,7.0,24.0,2.0,2.0
+EL,2026,6.0,2026-12-10T20:00:00Z,Real Sociedad,Torreense,Torreense,False,1.0,11.0,3.0,0.0,30.0,4.0,7.0,3.0,5.0
+EL,2026,6.0,2026-12-10T20:00:00Z,Benfica,OFI,Benfica,True,3.0,14.0,0.0,0.0,68.0,12.0,22.0,2.0,1.0
+EL,2026,6.0,2026-12-10T20:00:00Z,Benfica,OFI,OFI,False,1.0,4.0,1.0,0.0,32.0,2.0,4.0,1.0,5.0
+EL,2026,6.0,2026-12-10T20:00:00Z,Milan,Sunderland,Milan,True,1.0,6.0,0.0,0.0,58.0,6.0,11.0,0.0,4.0
+EL,2026,6.0,2026-12-10T20:00:00Z,Milan,Sunderland,Sunderland,False,4.0,8.0,0.0,0.0,42.0,4.0,8.0,2.0,2.0
+ECL,2026,5.0,2026-12-10T20:00:00Z,Mjällby,Pafos,Mjällby,True,5.0,15.0,2.0,0.0,59.0,3.0,16.0,0.0,1.0
+ECL,2026,5.0,2026-12-10T20:00:00Z,Mjällby,Pafos,Pafos,False,6.0,11.0,3.0,0.0,41.0,2.0,14.0,1.0,3.0
+ECL,2026,5.0,2026-12-10T20:00:00Z,Egnatia Rrogozhinë,Kauno Žalgiris,Egnatia Rrogozhinë,True,5.0,13.0,3.0,0.0,65.0,3.0,14.0,2.0,1.0
+ECL,2026,5.0,2026-12-10T20:00:00Z,Egnatia Rrogozhinë,Kauno Žalgiris,Kauno Žalgiris,False,2.0,11.0,2.0,1.0,35.0,2.0,5.0,3.0,2.0
+ECL,2026,5.0,2026-12-10T20:00:00Z,Sint-Truiden,Ajax,Sint-Truiden,True,0.0,7.0,2.0,0.0,42.0,6.0,15.0,0.0,3.0
+ECL,2026,5.0,2026-12-10T20:00:00Z,Sint-Truiden,Ajax,Ajax,False,2.0,12.0,2.0,0.0,58.0,3.0,12.0,2.0,4.0
+ECL,2026,5.0,2026-12-10T20:00:00Z,Hajduk Split,Nordsjælland,Hajduk Split,True,1.0,12.0,3.0,1.0,39.0,0.0,4.0,1.0,2.0
+ECL,2026,5.0,2026-12-10T20:00:00Z,Hajduk Split,Nordsjælland,Nordsjælland,False,3.0,7.0,2.0,0.0,61.0,5.0,9.0,2.0,0.0
+ECL,2026,5.0,2026-12-10T20:00:00Z,Hearts,Borac Banja Luka,Hearts,True,7.0,11.0,2.0,0.0,58.0,4.0,17.0,2.0,4.0
+ECL,2026,5.0,2026-12-10T20:00:00Z,Hearts,Borac Banja Luka,Borac Banja Luka,False,3.0,10.0,2.0,0.0,42.0,4.0,14.0,0.0,3.0
+ECL,2026,5.0,2026-12-10T20:00:00Z,Thun,Gent,Thun,True,3.0,11.0,0.0,0.0,49.0,4.0,11.0,3.0,6.0
+ECL,2026,5.0,2026-12-10T20:00:00Z,Thun,Gent,Gent,False,3.0,10.0,1.0,0.0,51.0,9.0,19.0,0.0,2.0
+ECL,2026,5.0,2026-12-10T20:00:00Z,Brighton & Hove Albion,Monaco,Brighton & Hove Albion,True,5.0,10.0,1.0,0.0,59.0,5.0,13.0,1.0,1.0
+ECL,2026,5.0,2026-12-10T20:00:00Z,Brighton & Hove Albion,Monaco,Monaco,False,2.0,4.0,0.0,0.0,41.0,2.0,6.0,1.0,3.0
+ECL,2026,5.0,2026-12-10T20:00:00Z,AGF,Twente,AGF,True,3.0,12.0,2.0,0.0,40.0,2.0,8.0,0.0,6.0
+ECL,2026,5.0,2026-12-10T20:00:00Z,AGF,Twente,Twente,False,3.0,10.0,1.0,0.0,60.0,6.0,19.0,0.0,1.0
