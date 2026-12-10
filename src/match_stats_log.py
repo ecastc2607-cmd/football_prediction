@@ -19,7 +19,7 @@ COLUMNS = [
     "competition", "season", "matchday", "utc_date",
     "home_team", "away_team", "team", "is_home",
     "corners", "faltas", "tarjetas_amarillas", "tarjetas_rojas",
-    "posesion", "remates_a_puerta", "remates_totales", "fueras_de_juego",
+    "posesion", "remates_a_puerta", "remates_totales", "fueras_de_juego", "atajadas",
 ]
 
 # Campos "bonus" que trae Goal API además de corners/faltas/tarjetas — se
