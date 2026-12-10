@@ -49,7 +49,7 @@ from src.parlay_backtest import backtest as parlay_backtest
 from src.parlay_backtest import summary as parlay_summary
 from src.parlay_builder import MIN_LEG_PROB
 from src.parlay_builder import TIERS as PARLAY_TIERS
-from src.parlay_builder import build_parlays
+from src.parlay_builder import build_parlays, legs_from_candidates
 from src.predict_matchday import LIVE_STATUSES, finished_fixtures
 from src.tips_log import FINISHED_AFTER  # 150 min desde el inicio = partido terminado
 from src.backtest_walkforward import SOURCE as BACKTEST_SOURCE
@@ -656,13 +656,13 @@ def make_odds_lookup(tables: dict, only_colombia: bool = True):
 
 
 def parlays_with_real_odds(df: pd.DataFrame, only_colombia: bool = True,
-                           paid_fallback: bool = True) -> tuple[list, list[str]]:
+                           paid_fallback: bool = True, extra_legs: dict | None = None) -> tuple[list, list[str]]:
     """Arma las combinadas, y solo para las competiciones que aparecen en ellas
     trae cuotas reales (2 créditos por competición, o 0 si están en el
     historial reciente) y las vuelve a armar ya con esas cuotas.
     Devuelve (combinadas, avisos)."""
     calibracion = load_calibrator()
-    base = build_parlays(df, calibracion)
+    base = build_parlays(df, calibracion, extra_legs=extra_legs)
     if not base:
         return base, []
     comp_por_partido = {(r.home_team, r.away_team): r.competition for r in df.itertuples()}
@@ -678,7 +678,7 @@ def parlays_with_real_odds(df: pd.DataFrame, only_colombia: bool = True,
             tablas[code] = eventos
     if restante is not None:
         avisos.append(f"Créditos de The Odds API restantes este mes: {restante}")
-    return build_parlays(df, calibracion, make_odds_lookup(tablas, only_colombia)), avisos
+    return build_parlays(df, calibracion, make_odds_lookup(tablas, only_colombia), extra_legs=extra_legs), avisos
 
 
 @st.cache_data(ttl=1800, show_spinner=False)
@@ -2295,7 +2295,8 @@ with tab_tips:
             if not dia.empty:
                 st.divider()
                 st.subheader("🎯 Combinadas del día — todas las ligas")
-                combinadas_dia, avisos_dia = parlays_with_real_odds(dia, only_colombia=solo_colombia)
+                combinadas_dia, avisos_dia = parlays_with_real_odds(
+                    dia, only_colombia=solo_colombia, extra_legs=legs_from_candidates(candidatos))
                 render_parlays(combinadas_dia, bankroll=float(banca), avisos=avisos_dia)
                 if fecha_tips >= hoy_col:
                     for nivel in sorted({c.risk for c in combinadas_dia}):

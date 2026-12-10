@@ -198,9 +198,48 @@ def _tier(prob: float) -> str | None:
     return None
 
 
+def legs_from_candidates(candidatos: pd.DataFrame) -> dict[str, list[Leg]]:
+    """Picks de estadísticas y mercados especiales de Tips (corners, tarjetas,
+    faltas, remates, tiros al arco, fueras de juego, paradas, "Más …") como
+    picks de combinada. Pedido del usuario (dic-2026). Solo los que Tips ya
+    aprobó (backtest de la liga); los de goles/resultado (sin peso_modelo) y
+    los del 1er tiempo se quedan fuera: esos ya los arma legs_by_match.
+    Probabilidad: la de Tips, mezclada con la cuota real si la hay."""
+    extra: dict[str, list[Leg]] = {}
+    if candidatos is None or candidatos.empty or "peso_modelo" not in candidatos:
+        return extra
+    d = candidatos[candidatos["peso_modelo"].notna()]
+    if "odds_key" in d:
+        d = d[~d["odds_key"].astype(str).str.startswith("1t:")]
+    for _, r in d.iterrows():
+        p = float(r["prob_modelo"])
+        cuota = pd.to_numeric(r.get("cuota_auto"), errors="coerce")
+        real = cuota if pd.notna(cuota) and cuota > 1 else None
+        if real:
+            if real > MAX_ODDS_VS_FAIR / p or real < MIN_LEG_ODDS:
+                continue
+            peso = float(r["peso_modelo"])
+            p = peso * p + (1 - peso) / real
+        if p < MIN_LEG_PROB or p >= 1:
+            continue
+        leg = Leg(r["partido"], r["mercado"], r["pick"], p, float(r["prob_modelo"]), round(1 / p, 2),
+                  r["home_team"], r["away_team"])
+        if real:
+            leg.book_odds, leg.bookmaker = round(float(real), 2), str(r.get("casa") or "")
+        extra.setdefault(r["partido"], []).append(leg)
+    return extra
+
+
 def build_parlays(predictions: pd.DataFrame, calibrator: Calibrator | None = None,
-                  odds_lookup=None, include_half: bool | None = None) -> list[Parlay]:
+                  odds_lookup=None, include_half: bool | None = None,
+                  extra_legs: dict[str, list[Leg]] | None = None) -> list[Parlay]:
     por_partido = legs_by_match(predictions, calibrator, odds_lookup, include_half)
+    # Estadísticas / especiales de Tips: compiten con los de goles por el cupo
+    # de cada partido (se queda lo más probable); nunca dos del mismo partido.
+    for partido, legs in (extra_legs or {}).items():
+        todos = por_partido.get(partido, []) + legs
+        todos.sort(key=lambda l: l.probability, reverse=True)
+        por_partido[partido] = todos[:LEGS_PER_MATCH]
     if len(por_partido) < MIN_LEGS:
         return []
     partidos = sorted(por_partido, key=lambda m: por_partido[m][0].probability,
