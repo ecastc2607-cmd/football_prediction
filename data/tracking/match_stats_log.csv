@@ -7515,3 +7515,31 @@ EL,2026,6.0,2026-12-10T17:45:00Z,Celje,Olympiakos Piraeus,Celje,True,1.0,9.0,2.0
 EL,2026,6.0,2026-12-10T17:45:00Z,Celje,Olympiakos Piraeus,Olympiakos Piraeus,False,6.0,15.0,3.0,0.0,53.0,9.0,27.0,2.0,2.0
 ECL,2026,5.0,2026-12-10T17:45:00Z,Brann,Sporting Braga,Brann,True,3.0,12.0,2.0,0.0,55.0,1.0,6.0,2.0,3.0
 ECL,2026,5.0,2026-12-10T17:45:00Z,Brann,Sporting Braga,Sporting Braga,False,8.0,18.0,1.0,0.0,45.0,3.0,8.0,0.0,0.0
+EL,2026,6.0,2026-12-10T17:45:00Z,AZ,Sturm Graz,AZ,True,9.0,12.0,2.0,1.0,48.0,7.0,18.0,4.0,3.0
+EL,2026,6.0,2026-12-10T17:45:00Z,AZ,Sturm Graz,Sturm Graz,False,2.0,10.0,3.0,0.0,52.0,3.0,9.0,1.0,7.0
+EL,2026,6.0,2026-12-10T17:45:00Z,Olympique Marseille,Celta de Vigo,Olympique Marseille,True,3.0,8.0,2.0,0.0,55.0,4.0,11.0,0.0,2.0
+EL,2026,6.0,2026-12-10T17:45:00Z,Olympique Marseille,Celta de Vigo,Celta de Vigo,False,3.0,12.0,0.0,0.0,45.0,4.0,7.0,0.0,3.0
+EL,2026,6.0,2026-12-10T17:45:00Z,Omonia Nicosia,Celtic,Omonia Nicosia,True,6.0,3.0,1.0,0.0,45.0,8.0,19.0,1.0,4.0
+EL,2026,6.0,2026-12-10T17:45:00Z,Omonia Nicosia,Celtic,Celtic,False,7.0,10.0,1.0,0.0,55.0,7.0,16.0,2.0,6.0
+EL,2026,6.0,2026-12-10T17:45:00Z,Hapoel Be'er Sheva,Juventus FC,Hapoel Be'er Sheva,True,6.0,10.0,1.0,0.0,57.0,1.0,7.0,1.0,8.0
+EL,2026,6.0,2026-12-10T17:45:00Z,Hapoel Be'er Sheva,Juventus FC,Juventus FC,False,4.0,7.0,0.0,0.0,43.0,12.0,18.0,0.0,0.0
+EL,2026,6.0,2026-12-10T17:45:00Z,Ararat-Armenia,NEC,Ararat-Armenia,True,3.0,12.0,2.0,0.0,43.0,7.0,8.0,4.0,5.0
+EL,2026,6.0,2026-12-10T17:45:00Z,Ararat-Armenia,NEC,NEC,False,3.0,17.0,2.0,0.0,57.0,8.0,15.0,2.0,5.0
+EL,2026,6.0,2026-12-10T17:45:00Z,Anderlecht,Hoffenheim,Anderlecht,True,5.0,8.0,0.0,0.0,44.0,1.0,11.0,1.0,11.0
+EL,2026,6.0,2026-12-10T17:45:00Z,Anderlecht,Hoffenheim,Hoffenheim,False,6.0,11.0,1.0,0.0,56.0,15.0,25.0,1.0,1.0
+ECL,2026,5.0,2026-12-10T17:45:00Z,Trabzonspor,Jablonec,Trabzonspor,True,10.0,9.0,0.0,0.0,62.0,10.0,18.0,0.0,2.0
+ECL,2026,5.0,2026-12-10T17:45:00Z,Trabzonspor,Jablonec,Jablonec,False,3.0,8.0,2.0,0.0,38.0,2.0,7.0,2.0,8.0
+ECL,2026,5.0,2026-12-10T17:45:00Z,Freiburg,Panathinaikos,Freiburg,True,1.0,11.0,2.0,0.0,53.0,3.0,10.0,0.0,1.0
+ECL,2026,5.0,2026-12-10T17:45:00Z,Freiburg,Panathinaikos,Panathinaikos,False,4.0,11.0,2.0,0.0,47.0,2.0,13.0,2.0,1.0
+ECL,2026,5.0,2026-12-10T17:45:00Z,Riga,Atalanta,Riga,True,2.0,15.0,1.0,0.0,61.0,5.0,16.0,5.0,3.0
+ECL,2026,5.0,2026-12-10T17:45:00Z,Riga,Atalanta,Atalanta,False,4.0,6.0,1.0,0.0,39.0,8.0,15.0,3.0,5.0
+ECL,2026,5.0,2026-12-10T17:45:00Z,Lincoln Red Imps,Midtjylland,Lincoln Red Imps,True,1.0,9.0,0.0,0.0,47.0,1.0,6.0,3.0,4.0
+ECL,2026,5.0,2026-12-10T17:45:00Z,Lincoln Red Imps,Midtjylland,Midtjylland,False,8.0,20.0,3.0,0.0,53.0,8.0,17.0,1.0,1.0
+ECL,2026,5.0,2026-12-10T17:45:00Z,KuPS,CSKA Sofia,KuPS,True,2.0,11.0,1.0,1.0,48.0,5.0,10.0,1.0,5.0
+ECL,2026,5.0,2026-12-10T17:45:00Z,KuPS,CSKA Sofia,CSKA Sofia,False,8.0,17.0,5.0,0.0,52.0,6.0,15.0,1.0,4.0
+ECL,2026,5.0,2026-12-10T17:45:00Z,Getafe,Inter Club d'Escaldes,Getafe,True,8.0,14.0,1.0,0.0,49.0,18.0,36.0,3.0,4.0
+ECL,2026,5.0,2026-12-10T17:45:00Z,Getafe,Inter Club d'Escaldes,Inter Club d'Escaldes,False,3.0,13.0,1.0,0.0,51.0,4.0,9.0,5.0,14.0
+ECL,2026,5.0,2026-12-10T17:45:00Z,Iberia 1999,Crvena zvezda,Iberia 1999,True,1.0,8.0,3.0,0.0,38.0,0.0,7.0,2.0,10.0
+ECL,2026,5.0,2026-12-10T17:45:00Z,Iberia 1999,Crvena zvezda,Crvena zvezda,False,8.0,15.0,4.0,0.0,62.0,11.0,26.0,0.0,0.0
+ECL,2026,5.0,2026-12-10T17:45:00Z,København,Lugano,København,True,4.0,13.0,0.0,0.0,50.0,5.0,16.0,0.0,2.0
+ECL,2026,5.0,2026-12-10T17:45:00Z,København,Lugano,Lugano,False,2.0,11.0,1.0,0.0,50.0,3.0,10.0,2.0,4.0

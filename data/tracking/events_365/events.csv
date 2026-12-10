@@ -41966,3 +41966,113 @@ game_id,side,minute,added_time,half,type,subtype,player
 4828861,away,80.0,0,2,Yellow Card,,Ege Tiknaz
 4828861,home,82.0,0,2,Yellow Card,,Kristall Ingason
 4828861,away,87.0,0,2,Yellow Card,,Franclim Carvalho
+4828667,home,26.0,0,1,Yellow Card,,Ro-Zangelo Daal
+4828667,home,29.0,0,1,Yellow Card,,Valdemar Byskov
+4828667,home,31.0,0,1,Yellow Card,,Peer Koopmeiners
+4828667,away,33.0,0,1,Yellow Card,,Jon Stankovič
+4828667,home,51.0,0,2,Red Card,Second Yellow Card,Ro-Zangelo Daal
+4828667,away,72.0,0,2,Yellow Card,,Paul Koller
+4828667,home,82.0,0,2,Goal,Field Goal,Bendegúz Kovács
+4828667,away,88.0,0,2,Yellow Card,,Filip Rozga
+4828668,away,29.0,0,1,Penalty Miss,,Borja Iglesias
+4828668,home,52.0,0,2,Yellow Card,,Tochukwu Nnadi
+4828668,away,70.0,0,2,Goal,Field Goal,Hugo Álvarez
+4828668,home,74.0,0,2,Goal,Penalty,Igor Paixão
+4828668,home,90.0,2,2,Yellow Card,,Kelyann Bezahaf
+4828671,home,11.0,0,1,Goal,Field Goal,Muamer Tankovic
+4828671,away,23.0,0,1,Goal,Field Goal,Camilo Duran
+4828671,home,23.0,0,1,Yellow Card,,Jure Balkovec
+4828671,home,34.0,0,1,Goal,Field Goal,Ewandro Costa
+4828671,away,39.0,0,1,Yellow Card,,Camilo Duran
+4828671,away,45.0,1,1,Woodwork,,Kieran Tierney
+4828671,away,48.0,0,2,Goal,Field Goal,Hyun-jun Yang
+4828671,home,63.0,0,2,Woodwork,,Lois Diony
+4828671,away,89.0,0,2,Goal,Penalty,Kasper Hogh
+4828672,away,1.0,0,1,Goal,Field Goal,Jeff Ekhator
+4828672,away,7.0,0,1,Goal,Field Goal,Nicolas Gonzalez
+4828672,away,32.0,0,1,Goal,Field Goal,Randal Kolo Muani
+4828672,away,53.0,0,2,Goal,Field Goal,Jeff Ekhator
+4828672,home,57.0,0,2,Yellow Card,,Miguel Vitor
+4828672,away,80.0,0,2,Goal,Field Goal,Randal Kolo Muani
+4828672,home,87.0,0,2,Goal,Field Goal,João Victor
+4828673,home,6.0,0,1,Goal,Field Goal,Carlos França
+4828673,away,32.0,0,1,Goal,Field Goal,Noé Lebreton
+4828673,home,35.0,0,1,Goal,Field Goal,Carlos França
+4828673,home,39.0,0,1,Yellow Card,,Bruno Pereira
+4828673,away,72.0,0,2,Goal,Field Goal,Kaj Sierhuis
+4828673,home,80.0,0,2,Woodwork,,Artur Serobyan
+4828673,home,83.0,0,2,Yellow Card,,Sandro Lima
+4828673,away,85.0,0,2,Yellow Card,,Noé Lebreton
+4828673,away,89.0,0,2,Goal,Field Goal,Bryan Linssen
+4828673,away,90.0,1,2,Yellow Card,,Yassin Moslih
+4828674,away,1.0,0,1,Yellow Card,,Koki Machida
+4828674,home,2.0,0,1,Woodwork,,Thelo Aasgaard
+4828674,away,10.0,0,1,Woodwork,,Alexander Prass
+4828674,away,22.0,0,1,Goal,Field Goal,Adam Hložek
+4828674,away,29.0,0,1,Goal,Field Goal,Fisnik Asllani
+4828674,away,43.0,0,1,Goal,Field Goal,Fisnik Asllani
+4828674,away,55.0,0,2,Goal,Field Goal,Fisnik Asllani
+4828674,home,90.0,2,2,Goal,Field Goal,Ali Maamar
+4828859,home,34.0,0,1,Goal,Field Goal,Paul Onuachu
+4828859,away,48.0,0,2,Yellow Card,,Garang Kuol
+4828859,away,83.0,0,2,Yellow Card,,Dusan Pavlovic
+4828859,home,90.0,2,2,Goal,Penalty,Fabinho
+4828862,away,32.0,0,1,Goal,Field Goal,Elmin Rastoder
+4828862,home,46.0,0,2,Yellow Card,,Yannik Engelhardt
+4828862,home,49.0,0,2,Goal,Field Goal,Matthias Ginter
+4828862,home,53.0,0,2,Goal,Field Goal,Igor Matanovic
+4828862,home,63.0,0,2,Yellow Card,,Igor Matanovic
+4828862,away,73.0,0,2,Yellow Card,,Levi Garcia
+4828862,away,81.0,0,2,Yellow Card,,Imran Louza
+4828862,home,82.0,0,2,Woodwork,,Vincenzo Grifo
+4828863,away,14.0,0,1,Goal,Field Goal,Éderson
+4828863,away,37.0,0,1,Yellow Card,,Sead Kolasinac
+4828863,away,38.0,0,1,Goal,Field Goal,Jonathan Rowe
+4828863,away,53.0,0,2,Goal,Field Goal,Charles de Ketelaere
+4828863,home,59.0,0,2,Yellow Card,,Didier Zanetti
+4828863,away,64.0,0,2,Goal,Field Goal,Jonathan Rowe
+4828863,away,75.0,0,2,Goal,Field Goal,Lazar Samardzic
+4828863,home,88.0,0,2,Goal,Field Goal,Raivis Jurkovskis
+4828863,home,90.0,2,2,Yellow Card,,Frenks Orols
+4828863,away,90.0,3,2,Goal,Penalty,Éderson
+4828864,away,17.0,0,1,Goal,Field Goal,Friday Etim
+4828864,away,26.0,0,1,Yellow Card,,Ousmane Diao
+4828864,away,32.0,0,1,Yellow Card,,Victor Bak Jensen
+4828864,away,41.0,0,1,Woodwork,,Mileta Rajovic
+4828864,away,53.0,0,2,Yellow Card,,Abdou Aziz Ndiaye
+4828864,away,60.0,0,2,Goal,Field Goal,Mileta Rajovic
+4828864,away,80.0,0,2,Goal,Field Goal,Rasmus Kristensen
+4828864,away,89.0,0,2,Goal,Field Goal,Stanley Iheanacho
+4828865,away,15.0,0,1,Goal,Field Goal,Leandro Godoy
+4828865,away,38.0,0,1,Yellow Card,,Tamimou Ouorou
+4828865,home,43.0,0,1,Yellow Card,,Tommi Jyry
+4828865,home,80.0,0,2,Yellow Card,,Petteri Pennanen
+4828865,away,83.0,0,2,Yellow Card,,Angelo Martino
+4828865,away,84.0,0,2,Yellow Card,,Joël Zwarts
+4828865,home,84.0,0,2,Red Card,Second Yellow Card,Petteri Pennanen
+4828865,away,90.0,0,2,Yellow Card,,Teodor Ivanov
+4828865,home,90.0,1,2,Penalty Miss,,Jaime Moreno
+4828865,away,90.0,5,2,Yellow Card,,James Eto'o
+4828866,home,14.0,0,1,Woodwork,,Mario Martín
+4828866,home,14.0,0,1,Woodwork,,Martín Satriano
+4828866,away,22.0,0,1,Goal,Field Goal,Faysal Chouaib
+4828866,away,33.0,0,1,Yellow Card,,Mamadou Diaby
+4828866,home,54.0,0,2,Goal,Field Goal,Ramón Terrats
+4828866,home,60.0,0,2,Goal,Field Goal,Ramón Terrats
+4828866,home,63.0,0,2,Goal,Field Goal,Enes Ünal
+4828866,home,71.0,0,2,Goal,Field Goal,Zaid Romero
+4828866,home,80.0,0,2,Yellow Card,,Francho Serrano
+4828867,away,18.0,0,1,Yellow Card,,Rade Krunić
+4828867,away,52.0,0,2,Woodwork,,Osman Bukari
+4828867,away,60.0,0,2,Goal,Field Goal,Mohammed Abu Fani
+4828867,home,62.0,0,2,Yellow Card,,Jemali-Giorgi Jinjolava
+4828867,away,62.0,0,2,Yellow Card,,Marko Arnautovic
+4828867,away,69.0,0,2,Yellow Card,,Loizos Loizou
+4828867,away,75.0,0,2,Yellow Card,,Vasilije Kostov
+4828867,home,82.0,0,2,Yellow Card,,Ibrahim Alhassan
+4828867,home,90.0,1,2,Yellow Card,,Eldar Kuliiev
+4828868,away,5.0,0,1,Goal,Field Goal,Dereck Moncada
+4828868,home,10.0,0,1,Goal,Field Goal,Andreas Cornelius
+4828868,away,34.0,0,1,Yellow Card,,Yanis Cimignani
+4828868,away,37.0,0,1,Yellow Card,,Mattia Croci-Torti
+4828868,away,58.0,0,2,Woodwork,,Beckham Castro
