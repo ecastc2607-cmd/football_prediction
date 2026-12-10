@@ -42224,3 +42224,14 @@ game_id,side,minute,added_time,half,type,subtype,player
 4828860,home,71.0,0,2,Goal,Field Goal,Frederik Emmery
 4828860,home,90.0,1,2,Yellow Card,,Magnus Knudsen
 4828860,away,90.0,1,2,Yellow Card,,Michał Rosiak
+4828661,home,7.0,0,1,Goal,Field Goal,Eli Kroupi
+4828661,home,16.0,0,1,Goal Disallowed,Var,Goal Disallowed
+4828661,away,17.0,0,1,Woodwork,,Patrik Hrošovský
+4828661,away,17.0,0,1,Goal,Field Goal,Christophe Kabongo
+4828661,home,40.0,0,1,Goal,Field Goal,Amine Adli
+4828661,away,46.0,0,2,Goal,Field Goal,Filip Prebsl
+4828661,home,50.0,0,2,Woodwork,,Amine Adli
+4828661,away,66.0,0,2,Goal,Field Goal,Tobiáš Pališčák
+4828661,home,85.0,0,2,Yellow Card,,Amine Adli
+4828661,away,86.0,0,2,Yellow Card,,Florian Wiegele
+4828661,away,87.0,0,2,Yellow Card,,Sampson Dweh
