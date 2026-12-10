@@ -42096,3 +42096,13 @@ game_id,side,minute,added_time,half,type,subtype,player
 4828670,home,45.0,5,1,Goal,Penalty,Kajetan Szmyt
 4828670,away,64.0,0,2,Goal,Field Goal,Eddie Nketiah
 4828670,home,65.0,0,2,Yellow Card,,Apostolos Konstantopoulos
+4828659,home,5.0,0,1,Goal,Field Goal,Yannick Agnero
+4828659,away,15.0,0,1,Yellow Card,,Nathan Zohoré
+4828659,away,37.0,0,1,Goal,Field Goal,Lenny Joseph
+4828659,home,56.0,0,2,Goal,Own Goal,Toon Raemaekers
+4828659,home,58.0,0,2,Yellow Card,,Yannick Agnero
+4828659,away,63.0,0,2,Red Card,Second Yellow Card,Nathan Zohoré
+4828659,home,80.0,0,2,Yellow Card,,Mateusz Skrzypczak
+4828659,away,80.0,0,2,Yellow Card,,Ádám Nagy
+4828659,home,80.0,0,2,Yellow Card,,Radoslaw Murawski
+4828659,home,87.0,0,2,Yellow Card,,Gustav Berggren
