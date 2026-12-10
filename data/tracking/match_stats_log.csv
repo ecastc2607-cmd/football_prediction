@@ -7485,3 +7485,29 @@ COL,2026,35.0,2026-10-26T01:15:00Z,Deportes Tolima,Deportivo Pasto,Deportes Toli
 COL,2026,35.0,2026-10-26T01:15:00Z,Deportes Tolima,Deportivo Pasto,Deportivo Pasto,False,1.0,10.0,4.0,0.0,28.0,2.0,11.0,0.0,5.0
 COL,2026,37.0,2026-11-08T01:45:00Z,America de Cali,Deportivo Cali,America de Cali,True,7.0,10.0,4.0,0.0,54.0,3.0,8.0,2.0,1.0
 COL,2026,37.0,2026-11-08T01:45:00Z,America de Cali,Deportivo Cali,Deportivo Cali,False,2.0,13.0,4.0,0.0,46.0,1.0,9.0,2.0,3.0
+CL,2026,6.0,2026-12-09T17:45:00Z,ŠK Slovan Bratislava,FK Shakhtar Donetsk,ŠK Slovan Bratislava,True,3.0,9.0,0.0,0.0,31.0,1.0,8.0,0.0,4.0
+CL,2026,6.0,2026-12-09T17:45:00Z,ŠK Slovan Bratislava,FK Shakhtar Donetsk,FK Shakhtar Donetsk,False,4.0,11.0,1.0,0.0,69.0,7.0,20.0,1.0,1.0
+CL,2026,6.0,2026-12-09T17:45:00Z,Real Betis Balompié,Como 1907,Real Betis Balompié,True,6.0,14.0,4.0,0.0,44.0,0.0,10.0,3.0,2.0
+CL,2026,6.0,2026-12-09T17:45:00Z,Real Betis Balompié,Como 1907,Como 1907,False,5.0,19.0,3.0,0.0,56.0,3.0,14.0,5.0,1.0
+PD,2026,8.0,2026-12-09T19:00:00Z,Rayo Vallecano de Madrid,Athletic Club,Rayo Vallecano de Madrid,True,3.0,8.0,1.0,0.0,50.0,6.0,15.0,6.0,1.0
+PD,2026,8.0,2026-12-09T19:00:00Z,Rayo Vallecano de Madrid,Athletic Club,Athletic Club,False,7.0,18.0,2.0,0.0,50.0,6.0,9.0,3.0,6.0
+CL,2026,6.0,2026-12-09T20:00:00Z,VfB Stuttgart,Lille OSC,VfB Stuttgart,True,9.0,17.0,2.0,0.0,56.0,0.0,12.0,2.0,4.0
+CL,2026,6.0,2026-12-09T20:00:00Z,VfB Stuttgart,Lille OSC,Lille OSC,False,3.0,11.0,3.0,0.0,44.0,5.0,13.0,0.0,0.0
+CL,2026,6.0,2026-12-09T20:00:00Z,PSV,Club Atlético de Madrid,PSV,True,3.0,16.0,3.0,0.0,53.0,2.0,9.0,2.0,3.0
+CL,2026,6.0,2026-12-09T20:00:00Z,PSV,Club Atlético de Madrid,Club Atlético de Madrid,False,4.0,12.0,2.0,0.0,47.0,5.0,15.0,3.0,2.0
+CL,2026,6.0,2026-12-09T20:00:00Z,Arsenal FC,Real Madrid CF,Arsenal FC,True,9.0,14.0,3.0,0.0,50.0,3.0,17.0,1.0,1.0
+CL,2026,6.0,2026-12-09T20:00:00Z,Arsenal FC,Real Madrid CF,Real Madrid CF,False,4.0,4.0,2.0,0.0,50.0,6.0,11.0,2.0,1.0
+CL,2026,6.0,2026-12-09T20:00:00Z,Borussia Dortmund,FC Internazionale Milano,Borussia Dortmund,True,4.0,11.0,1.0,0.0,57.0,5.0,9.0,2.0,2.0
+CL,2026,6.0,2026-12-09T20:00:00Z,Borussia Dortmund,FC Internazionale Milano,FC Internazionale Milano,False,6.0,9.0,3.0,0.0,43.0,4.0,11.0,4.0,3.0
+CL,2026,6.0,2026-12-09T20:00:00Z,Liverpool FC,FC Porto,Liverpool FC,True,8.0,16.0,3.0,0.0,59.0,7.0,21.0,2.0,1.0
+CL,2026,6.0,2026-12-09T20:00:00Z,Liverpool FC,FC Porto,FC Porto,False,3.0,9.0,4.0,0.0,41.0,3.0,14.0,2.0,6.0
+CL,2026,6.0,2026-12-09T20:00:00Z,Racing Club de Lens,FK Bodø/Glimt,Racing Club de Lens,True,3.0,9.0,0.0,0.0,50.0,7.0,14.0,2.0,2.0
+CL,2026,6.0,2026-12-09T20:00:00Z,Racing Club de Lens,FK Bodø/Glimt,FK Bodø/Glimt,False,6.0,13.0,1.0,0.0,50.0,2.0,12.0,1.0,3.0
+CL,2026,6.0,2026-12-09T20:00:00Z,LASK Linz,Fenerbahçe SK,LASK Linz,True,2.0,15.0,3.0,0.0,45.0,6.0,16.0,2.0,3.0
+CL,2026,6.0,2026-12-09T20:00:00Z,LASK Linz,Fenerbahçe SK,Fenerbahçe SK,False,6.0,8.0,2.0,0.0,55.0,5.0,23.0,1.0,4.0
+COL,2026,44.0,2026-12-10T00:30:00Z,Atletico Nacional,Once Caldas,Atletico Nacional,True,9.0,11.0,1.0,0.0,52.0,10.0,30.0,0.0,1.0
+COL,2026,44.0,2026-12-10T00:30:00Z,Atletico Nacional,Once Caldas,Once Caldas,False,3.0,6.0,3.0,0.0,48.0,3.0,6.0,2.0,8.0
+COL,2026,44.0,2026-12-10T00:30:00Z,Independiente Santa Fe,Independiente Medellin,Independiente Santa Fe,True,9.0,24.0,4.0,0.0,48.0,6.0,14.0,0.0,4.0
+COL,2026,44.0,2026-12-10T00:30:00Z,Independiente Santa Fe,Independiente Medellin,Independiente Medellin,False,3.0,7.0,1.0,0.0,52.0,4.0,9.0,3.0,4.0
+ECL,2026,5.0,2026-12-10T15:30:00Z,Kairat,Universitatea Craiova,Kairat,True,4.0,8.0,0.0,0.0,64.0,0.0,13.0,3.0,0.0
+ECL,2026,5.0,2026-12-10T15:30:00Z,Kairat,Universitatea Craiova,Universitatea Craiova,False,3.0,17.0,1.0,0.0,36.0,3.0,10.0,2.0,0.0

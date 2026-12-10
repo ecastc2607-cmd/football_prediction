@@ -5983,3 +5983,581 @@ fetched_at,competition,game_id,utc_date,home_team,away_team,side,stat_id,group,n
 2026-12-09T17:00:38Z,CL,4828401,2026-12-09T20:00:00Z,LASK Linz,Fenerbahçe SK,away,171,2,Saques de Esquina,5.46,Últimos 30 partidos
 2026-12-09T17:00:38Z,CL,4828401,2026-12-09T20:00:00Z,LASK Linz,Fenerbahçe SK,away,174,2,Tarjetas,1.96,Últimos 30 partidos
 2026-12-09T17:00:38Z,CL,4828401,2026-12-09T20:00:00Z,LASK Linz,Fenerbahçe SK,away,175,2,Penales convertidos/penales ejecutados,3/6,Últimos 30 partidos
+2026-12-10T19:05:43Z,EL,4828657,2026-12-10T20:00:00Z,Lyon,Union St. Gilloise,home,141,1,Partidos ganados,6 (43%),Últimos 14 partidos
+2026-12-10T19:05:43Z,EL,4828657,2026-12-10T20:00:00Z,Lyon,Union St. Gilloise,home,142,1,Ambos equipos marcaron,6 (43%),Últimos 14 partidos
+2026-12-10T19:05:43Z,EL,4828657,2026-12-10T20:00:00Z,Lyon,Union St. Gilloise,home,143,1,Más de 2.5 goles,7 (50%),Últimos 14 partidos
+2026-12-10T19:05:43Z,EL,4828657,2026-12-10T20:00:00Z,Lyon,Union St. Gilloise,home,144,1,Marcó primero,7 (50%),Últimos 14 partidos
+2026-12-10T19:05:43Z,EL,4828657,2026-12-10T20:00:00Z,Lyon,Union St. Gilloise,home,146,1,Recibió gol primero,7 (50%),Últimos 14 partidos
+2026-12-10T19:05:43Z,EL,4828657,2026-12-10T20:00:00Z,Lyon,Union St. Gilloise,home,148,1,Empató o Ganó,9 (64%),Últimos 14 partidos
+2026-12-10T19:05:43Z,EL,4828657,2026-12-10T20:00:00Z,Lyon,Union St. Gilloise,home,149,1,Vencedor al entretiempo,6 (43%),Últimos 14 partidos
+2026-12-10T19:05:43Z,EL,4828657,2026-12-10T20:00:00Z,Lyon,Union St. Gilloise,home,150,1,Valla invicta,7 (50%),Últimos 14 partidos
+2026-12-10T19:05:43Z,EL,4828657,2026-12-10T20:00:00Z,Lyon,Union St. Gilloise,home,153,2,Goles convertidos,1.21,Últimos 14 partidos
+2026-12-10T19:05:43Z,EL,4828657,2026-12-10T20:00:00Z,Lyon,Union St. Gilloise,home,156,2,Goles recibidos,1.21,Últimos 14 partidos
+2026-12-10T19:05:43Z,EL,4828657,2026-12-10T20:00:00Z,Lyon,Union St. Gilloise,home,159,2,Goles esperados,1.19,Últimos 14 partidos
+2026-12-10T19:05:43Z,EL,4828657,2026-12-10T20:00:00Z,Lyon,Union St. Gilloise,home,162,2,Goles esperados recibidos,1.2,Últimos 14 partidos
+2026-12-10T19:05:43Z,EL,4828657,2026-12-10T20:00:00Z,Lyon,Union St. Gilloise,home,165,2,Remates,11.93,Últimos 14 partidos
+2026-12-10T19:05:43Z,EL,4828657,2026-12-10T20:00:00Z,Lyon,Union St. Gilloise,home,168,2,Remates al arco,4.64,Últimos 14 partidos
+2026-12-10T19:05:43Z,EL,4828657,2026-12-10T20:00:00Z,Lyon,Union St. Gilloise,home,171,2,Saques de Esquina,4.71,Últimos 14 partidos
+2026-12-10T19:05:43Z,EL,4828657,2026-12-10T20:00:00Z,Lyon,Union St. Gilloise,home,174,2,Tarjetas,1.64,Últimos 14 partidos
+2026-12-10T19:05:43Z,EL,4828657,2026-12-10T20:00:00Z,Lyon,Union St. Gilloise,home,175,2,Penales convertidos/penales ejecutados,0/1,Últimos 14 partidos
+2026-12-10T19:05:43Z,EL,4828657,2026-12-10T20:00:00Z,Lyon,Union St. Gilloise,away,141,1,Partidos ganados,17 (77%),Últimos 22 partidos
+2026-12-10T19:05:43Z,EL,4828657,2026-12-10T20:00:00Z,Lyon,Union St. Gilloise,away,142,1,Ambos equipos marcaron,12 (55%),Últimos 22 partidos
+2026-12-10T19:05:43Z,EL,4828657,2026-12-10T20:00:00Z,Lyon,Union St. Gilloise,away,143,1,Más de 2.5 goles,17 (77%),Últimos 22 partidos
+2026-12-10T19:05:43Z,EL,4828657,2026-12-10T20:00:00Z,Lyon,Union St. Gilloise,away,144,1,Marcó primero,13 (59%),Últimos 22 partidos
+2026-12-10T19:05:43Z,EL,4828657,2026-12-10T20:00:00Z,Lyon,Union St. Gilloise,away,146,1,Recibió gol primero,8 (36%),Últimos 22 partidos
+2026-12-10T19:05:43Z,EL,4828657,2026-12-10T20:00:00Z,Lyon,Union St. Gilloise,away,148,1,Empató o Ganó,22 (100%),Últimos 22 partidos
+2026-12-10T19:05:43Z,EL,4828657,2026-12-10T20:00:00Z,Lyon,Union St. Gilloise,away,149,1,Vencedor al entretiempo,7 (32%),Últimos 22 partidos
+2026-12-10T19:05:43Z,EL,4828657,2026-12-10T20:00:00Z,Lyon,Union St. Gilloise,away,150,1,Valla invicta,10 (45%),Últimos 22 partidos
+2026-12-10T19:05:43Z,EL,4828657,2026-12-10T20:00:00Z,Lyon,Union St. Gilloise,away,153,2,Goles convertidos,2.82,Últimos 22 partidos
+2026-12-10T19:05:43Z,EL,4828657,2026-12-10T20:00:00Z,Lyon,Union St. Gilloise,away,156,2,Goles recibidos,1.05,Últimos 22 partidos
+2026-12-10T19:05:43Z,EL,4828657,2026-12-10T20:00:00Z,Lyon,Union St. Gilloise,away,159,2,Goles esperados,2.62,Últimos 22 partidos
+2026-12-10T19:05:43Z,EL,4828657,2026-12-10T20:00:00Z,Lyon,Union St. Gilloise,away,162,2,Goles esperados recibidos,1.14,Últimos 22 partidos
+2026-12-10T19:05:43Z,EL,4828657,2026-12-10T20:00:00Z,Lyon,Union St. Gilloise,away,165,2,Remates,17.67,Últimos 22 partidos
+2026-12-10T19:05:43Z,EL,4828657,2026-12-10T20:00:00Z,Lyon,Union St. Gilloise,away,168,2,Remates al arco,7.24,Últimos 22 partidos
+2026-12-10T19:05:43Z,EL,4828657,2026-12-10T20:00:00Z,Lyon,Union St. Gilloise,away,171,2,Saques de Esquina,5.71,Últimos 22 partidos
+2026-12-10T19:05:43Z,EL,4828657,2026-12-10T20:00:00Z,Lyon,Union St. Gilloise,away,174,2,Tarjetas,1.91,Últimos 22 partidos
+2026-12-10T19:05:43Z,EL,4828657,2026-12-10T20:00:00Z,Lyon,Union St. Gilloise,away,175,2,Penales convertidos/penales ejecutados,1/3,Últimos 22 partidos
+2026-12-10T19:05:43Z,EL,4828658,2026-12-10T20:00:00Z,Levski Sofia,Lillestrom,home,141,1,Partidos ganados,19 (61%),Últimos 31 partidos
+2026-12-10T19:05:43Z,EL,4828658,2026-12-10T20:00:00Z,Levski Sofia,Lillestrom,home,142,1,Ambos equipos marcaron,11 (35%),Últimos 31 partidos
+2026-12-10T19:05:43Z,EL,4828658,2026-12-10T20:00:00Z,Levski Sofia,Lillestrom,home,143,1,Más de 2.5 goles,13 (42%),Últimos 31 partidos
+2026-12-10T19:05:43Z,EL,4828658,2026-12-10T20:00:00Z,Levski Sofia,Lillestrom,home,144,1,Marcó primero,18/31 (58%),Últimos 31 partidos
+2026-12-10T19:05:43Z,EL,4828658,2026-12-10T20:00:00Z,Levski Sofia,Lillestrom,home,146,1,Recibió gol primero,11/31 (35%),Últimos 31 partidos
+2026-12-10T19:05:43Z,EL,4828658,2026-12-10T20:00:00Z,Levski Sofia,Lillestrom,home,148,1,Empató o Ganó,25 (81%),Últimos 31 partidos
+2026-12-10T19:05:43Z,EL,4828658,2026-12-10T20:00:00Z,Levski Sofia,Lillestrom,home,149,1,Vencedor al entretiempo,10 (32%),Últimos 31 partidos
+2026-12-10T19:05:43Z,EL,4828658,2026-12-10T20:00:00Z,Levski Sofia,Lillestrom,home,150,1,Valla invicta,14 (45%),Últimos 31 partidos
+2026-12-10T19:05:43Z,EL,4828658,2026-12-10T20:00:00Z,Levski Sofia,Lillestrom,home,153,2,Goles convertidos,1.55,Últimos 31 partidos
+2026-12-10T19:05:43Z,EL,4828658,2026-12-10T20:00:00Z,Levski Sofia,Lillestrom,home,156,2,Goles recibidos,0.77,Últimos 31 partidos
+2026-12-10T19:05:43Z,EL,4828658,2026-12-10T20:00:00Z,Levski Sofia,Lillestrom,home,159,2,Goles esperados,0.83,Últimos 31 partidos
+2026-12-10T19:05:43Z,EL,4828658,2026-12-10T20:00:00Z,Levski Sofia,Lillestrom,home,162,2,Goles esperados recibidos,1.48,Últimos 31 partidos
+2026-12-10T19:05:43Z,EL,4828658,2026-12-10T20:00:00Z,Levski Sofia,Lillestrom,home,165,2,Remates,13.76,Últimos 31 partidos
+2026-12-10T19:05:43Z,EL,4828658,2026-12-10T20:00:00Z,Levski Sofia,Lillestrom,home,168,2,Remates al arco,4.55,Últimos 31 partidos
+2026-12-10T19:05:43Z,EL,4828658,2026-12-10T20:00:00Z,Levski Sofia,Lillestrom,home,171,2,Saques de Esquina,5.21,Últimos 31 partidos
+2026-12-10T19:05:43Z,EL,4828658,2026-12-10T20:00:00Z,Levski Sofia,Lillestrom,home,174,2,Tarjetas,1.55,Últimos 31 partidos
+2026-12-10T19:05:43Z,EL,4828658,2026-12-10T20:00:00Z,Levski Sofia,Lillestrom,home,175,2,Penales convertidos/penales ejecutados,1/1,Últimos 31 partidos
+2026-12-10T19:05:43Z,EL,4828658,2026-12-10T20:00:00Z,Levski Sofia,Lillestrom,away,141,1,Partidos ganados,19 (49%),Últimos 39 partidos
+2026-12-10T19:05:43Z,EL,4828658,2026-12-10T20:00:00Z,Levski Sofia,Lillestrom,away,142,1,Ambos equipos marcaron,16 (41%),Últimos 39 partidos
+2026-12-10T19:05:43Z,EL,4828658,2026-12-10T20:00:00Z,Levski Sofia,Lillestrom,away,143,1,Más de 2.5 goles,20 (51%),Últimos 39 partidos
+2026-12-10T19:05:43Z,EL,4828658,2026-12-10T20:00:00Z,Levski Sofia,Lillestrom,away,144,1,Marcó primero,17/38 (45%),Últimos 39 partidos
+2026-12-10T19:05:43Z,EL,4828658,2026-12-10T20:00:00Z,Levski Sofia,Lillestrom,away,146,1,Recibió gol primero,18/38 (47%),Últimos 39 partidos
+2026-12-10T19:05:43Z,EL,4828658,2026-12-10T20:00:00Z,Levski Sofia,Lillestrom,away,148,1,Empató o Ganó,25 (64%),Últimos 39 partidos
+2026-12-10T19:05:43Z,EL,4828658,2026-12-10T20:00:00Z,Levski Sofia,Lillestrom,away,149,1,Vencedor al entretiempo,10 (26%),Últimos 39 partidos
+2026-12-10T19:05:43Z,EL,4828658,2026-12-10T20:00:00Z,Levski Sofia,Lillestrom,away,150,1,Valla invicta,13 (33%),Últimos 39 partidos
+2026-12-10T19:05:43Z,EL,4828658,2026-12-10T20:00:00Z,Levski Sofia,Lillestrom,away,153,2,Goles convertidos,1.38,Últimos 39 partidos
+2026-12-10T19:05:43Z,EL,4828658,2026-12-10T20:00:00Z,Levski Sofia,Lillestrom,away,156,2,Goles recibidos,1.41,Últimos 39 partidos
+2026-12-10T19:05:43Z,EL,4828658,2026-12-10T20:00:00Z,Levski Sofia,Lillestrom,away,159,2,Goles esperados,1.29,Últimos 39 partidos
+2026-12-10T19:05:43Z,EL,4828658,2026-12-10T20:00:00Z,Levski Sofia,Lillestrom,away,162,2,Goles esperados recibidos,1.47,Últimos 39 partidos
+2026-12-10T19:05:43Z,EL,4828658,2026-12-10T20:00:00Z,Levski Sofia,Lillestrom,away,165,2,Remates,11.66,Últimos 39 partidos
+2026-12-10T19:05:43Z,EL,4828658,2026-12-10T20:00:00Z,Levski Sofia,Lillestrom,away,168,2,Remates al arco,3.92,Últimos 39 partidos
+2026-12-10T19:05:43Z,EL,4828658,2026-12-10T20:00:00Z,Levski Sofia,Lillestrom,away,171,2,Saques de Esquina,5.39,Últimos 39 partidos
+2026-12-10T19:05:43Z,EL,4828658,2026-12-10T20:00:00Z,Levski Sofia,Lillestrom,away,174,2,Tarjetas,1.59,Últimos 39 partidos
+2026-12-10T19:05:43Z,EL,4828658,2026-12-10T20:00:00Z,Levski Sofia,Lillestrom,away,175,2,Penales convertidos/penales ejecutados,3/5,Últimos 39 partidos
+2026-12-10T19:05:44Z,EL,4828659,2026-12-10T20:00:00Z,Lech Poznan,Ferencvaros,home,141,1,Partidos ganados,16 (50%),Últimos 32 partidos
+2026-12-10T19:05:44Z,EL,4828659,2026-12-10T20:00:00Z,Lech Poznan,Ferencvaros,home,142,1,Ambos equipos marcaron,17 (53%),Últimos 32 partidos
+2026-12-10T19:05:44Z,EL,4828659,2026-12-10T20:00:00Z,Lech Poznan,Ferencvaros,home,143,1,Más de 2.5 goles,22 (69%),Últimos 32 partidos
+2026-12-10T19:05:44Z,EL,4828659,2026-12-10T20:00:00Z,Lech Poznan,Ferencvaros,home,144,1,Marcó primero,18/28 (64%),Últimos 32 partidos
+2026-12-10T19:05:44Z,EL,4828659,2026-12-10T20:00:00Z,Lech Poznan,Ferencvaros,home,146,1,Recibió gol primero,9/28 (32%),Últimos 32 partidos
+2026-12-10T19:05:44Z,EL,4828659,2026-12-10T20:00:00Z,Lech Poznan,Ferencvaros,home,148,1,Empató o Ganó,22 (69%),Últimos 32 partidos
+2026-12-10T19:05:44Z,EL,4828659,2026-12-10T20:00:00Z,Lech Poznan,Ferencvaros,home,149,1,Vencedor al entretiempo,10/28 (36%),Últimos 32 partidos
+2026-12-10T19:05:44Z,EL,4828659,2026-12-10T20:00:00Z,Lech Poznan,Ferencvaros,home,150,1,Valla invicta,7 (22%),Últimos 32 partidos
+2026-12-10T19:05:44Z,EL,4828659,2026-12-10T20:00:00Z,Lech Poznan,Ferencvaros,home,153,2,Goles convertidos,2.25,Últimos 32 partidos
+2026-12-10T19:05:44Z,EL,4828659,2026-12-10T20:00:00Z,Lech Poznan,Ferencvaros,home,156,2,Goles recibidos,1.29,Últimos 32 partidos
+2026-12-10T19:05:44Z,EL,4828659,2026-12-10T20:00:00Z,Lech Poznan,Ferencvaros,home,159,2,Goles esperados,1.38,Últimos 32 partidos
+2026-12-10T19:05:44Z,EL,4828659,2026-12-10T20:00:00Z,Lech Poznan,Ferencvaros,home,162,2,Goles esperados recibidos,2.23,Últimos 32 partidos
+2026-12-10T19:05:44Z,EL,4828659,2026-12-10T20:00:00Z,Lech Poznan,Ferencvaros,home,165,2,Remates,16.07,Últimos 32 partidos
+2026-12-10T19:05:44Z,EL,4828659,2026-12-10T20:00:00Z,Lech Poznan,Ferencvaros,home,168,2,Remates al arco,6.18,Últimos 32 partidos
+2026-12-10T19:05:44Z,EL,4828659,2026-12-10T20:00:00Z,Lech Poznan,Ferencvaros,home,171,2,Saques de Esquina,5.57,Últimos 32 partidos
+2026-12-10T19:05:44Z,EL,4828659,2026-12-10T20:00:00Z,Lech Poznan,Ferencvaros,home,174,2,Tarjetas,1.68,Últimos 32 partidos
+2026-12-10T19:05:44Z,EL,4828659,2026-12-10T20:00:00Z,Lech Poznan,Ferencvaros,home,175,2,Penales convertidos/penales ejecutados,1/1,Últimos 32 partidos
+2026-12-10T19:05:44Z,EL,4828659,2026-12-10T20:00:00Z,Lech Poznan,Ferencvaros,away,141,1,Partidos ganados,22 (71%),Últimos 31 partidos
+2026-12-10T19:05:44Z,EL,4828659,2026-12-10T20:00:00Z,Lech Poznan,Ferencvaros,away,142,1,Ambos equipos marcaron,14 (45%),Últimos 31 partidos
+2026-12-10T19:05:44Z,EL,4828659,2026-12-10T20:00:00Z,Lech Poznan,Ferencvaros,away,143,1,Más de 2.5 goles,18 (58%),Últimos 31 partidos
+2026-12-10T19:05:44Z,EL,4828659,2026-12-10T20:00:00Z,Lech Poznan,Ferencvaros,away,144,1,Marcó primero,25/30 (83%),Últimos 31 partidos
+2026-12-10T19:05:44Z,EL,4828659,2026-12-10T20:00:00Z,Lech Poznan,Ferencvaros,away,146,1,Recibió gol primero,3/30 (10%),Últimos 31 partidos
+2026-12-10T19:05:44Z,EL,4828659,2026-12-10T20:00:00Z,Lech Poznan,Ferencvaros,away,148,1,Empató o Ganó,29 (94%),Últimos 31 partidos
+2026-12-10T19:05:44Z,EL,4828659,2026-12-10T20:00:00Z,Lech Poznan,Ferencvaros,away,149,1,Vencedor al entretiempo,13/31 (42%),Últimos 31 partidos
+2026-12-10T19:05:44Z,EL,4828659,2026-12-10T20:00:00Z,Lech Poznan,Ferencvaros,away,150,1,Valla invicta,17 (55%),Últimos 31 partidos
+2026-12-10T19:05:44Z,EL,4828659,2026-12-10T20:00:00Z,Lech Poznan,Ferencvaros,away,153,2,Goles convertidos,2.26,Últimos 31 partidos
+2026-12-10T19:05:44Z,EL,4828659,2026-12-10T20:00:00Z,Lech Poznan,Ferencvaros,away,156,2,Goles recibidos,0.68,Últimos 31 partidos
+2026-12-10T19:05:44Z,EL,4828659,2026-12-10T20:00:00Z,Lech Poznan,Ferencvaros,away,159,2,Goles esperados,1.91,Últimos 31 partidos
+2026-12-10T19:05:44Z,EL,4828659,2026-12-10T20:00:00Z,Lech Poznan,Ferencvaros,away,162,2,Goles esperados recibidos,1.01,Últimos 31 partidos
+2026-12-10T19:05:44Z,EL,4828659,2026-12-10T20:00:00Z,Lech Poznan,Ferencvaros,away,165,2,Remates,14.87,Últimos 31 partidos
+2026-12-10T19:05:44Z,EL,4828659,2026-12-10T20:00:00Z,Lech Poznan,Ferencvaros,away,168,2,Remates al arco,5.48,Últimos 31 partidos
+2026-12-10T19:05:44Z,EL,4828659,2026-12-10T20:00:00Z,Lech Poznan,Ferencvaros,away,171,2,Saques de Esquina,5.94,Últimos 31 partidos
+2026-12-10T19:05:44Z,EL,4828659,2026-12-10T20:00:00Z,Lech Poznan,Ferencvaros,away,174,2,Tarjetas,1.71,Últimos 31 partidos
+2026-12-10T19:05:44Z,EL,4828659,2026-12-10T20:00:00Z,Lech Poznan,Ferencvaros,away,175,2,Penales convertidos/penales ejecutados,5/7,Últimos 31 partidos
+2026-12-10T19:05:44Z,EL,4828661,2026-12-10T20:00:00Z,Bournemouth,Viktoria Plzen,home,141,1,Partidos ganados,12 (60%),Últimos 20 partidos
+2026-12-10T19:05:44Z,EL,4828661,2026-12-10T20:00:00Z,Bournemouth,Viktoria Plzen,home,142,1,Ambos equipos marcaron,10 (50%),Últimos 20 partidos
+2026-12-10T19:05:44Z,EL,4828661,2026-12-10T20:00:00Z,Bournemouth,Viktoria Plzen,home,143,1,Más de 2.5 goles,14 (70%),Últimos 20 partidos
+2026-12-10T19:05:44Z,EL,4828661,2026-12-10T20:00:00Z,Bournemouth,Viktoria Plzen,home,144,1,Marcó primero,13 (65%),Últimos 20 partidos
+2026-12-10T19:05:44Z,EL,4828661,2026-12-10T20:00:00Z,Bournemouth,Viktoria Plzen,home,146,1,Recibió gol primero,6 (30%),Últimos 20 partidos
+2026-12-10T19:05:44Z,EL,4828661,2026-12-10T20:00:00Z,Bournemouth,Viktoria Plzen,home,148,1,Empató o Ganó,16 (80%),Últimos 20 partidos
+2026-12-10T19:05:44Z,EL,4828661,2026-12-10T20:00:00Z,Bournemouth,Viktoria Plzen,home,149,1,Vencedor al entretiempo,12 (60%),Últimos 20 partidos
+2026-12-10T19:05:44Z,EL,4828661,2026-12-10T20:00:00Z,Bournemouth,Viktoria Plzen,home,150,1,Valla invicta,8 (40%),Últimos 20 partidos
+2026-12-10T19:05:44Z,EL,4828661,2026-12-10T20:00:00Z,Bournemouth,Viktoria Plzen,home,153,2,Goles convertidos,1.9,Últimos 20 partidos
+2026-12-10T19:05:44Z,EL,4828661,2026-12-10T20:00:00Z,Bournemouth,Viktoria Plzen,home,156,2,Goles recibidos,1,Últimos 20 partidos
+2026-12-10T19:05:44Z,EL,4828661,2026-12-10T20:00:00Z,Bournemouth,Viktoria Plzen,home,159,2,Goles esperados,1.76,Últimos 20 partidos
+2026-12-10T19:05:44Z,EL,4828661,2026-12-10T20:00:00Z,Bournemouth,Viktoria Plzen,home,162,2,Goles esperados recibidos,1.19,Últimos 20 partidos
+2026-12-10T19:05:44Z,EL,4828661,2026-12-10T20:00:00Z,Bournemouth,Viktoria Plzen,home,165,2,Remates,15.9,Últimos 20 partidos
+2026-12-10T19:05:44Z,EL,4828661,2026-12-10T20:00:00Z,Bournemouth,Viktoria Plzen,home,168,2,Remates al arco,5.8,Últimos 20 partidos
+2026-12-10T19:05:44Z,EL,4828661,2026-12-10T20:00:00Z,Bournemouth,Viktoria Plzen,home,171,2,Saques de Esquina,5.55,Últimos 20 partidos
+2026-12-10T19:05:44Z,EL,4828661,2026-12-10T20:00:00Z,Bournemouth,Viktoria Plzen,home,174,2,Tarjetas,2.45,Últimos 20 partidos
+2026-12-10T19:05:44Z,EL,4828661,2026-12-10T20:00:00Z,Bournemouth,Viktoria Plzen,home,175,2,Penales convertidos/penales ejecutados,3/4,Últimos 20 partidos
+2026-12-10T19:05:44Z,EL,4828661,2026-12-10T20:00:00Z,Bournemouth,Viktoria Plzen,away,141,1,Partidos ganados,11 (44%),Últimos 25 partidos
+2026-12-10T19:05:44Z,EL,4828661,2026-12-10T20:00:00Z,Bournemouth,Viktoria Plzen,away,142,1,Ambos equipos marcaron,15 (60%),Últimos 25 partidos
+2026-12-10T19:05:44Z,EL,4828661,2026-12-10T20:00:00Z,Bournemouth,Viktoria Plzen,away,143,1,Más de 2.5 goles,19 (76%),Últimos 25 partidos
+2026-12-10T19:05:44Z,EL,4828661,2026-12-10T20:00:00Z,Bournemouth,Viktoria Plzen,away,144,1,Marcó primero,15 (60%),Últimos 25 partidos
+2026-12-10T19:05:44Z,EL,4828661,2026-12-10T20:00:00Z,Bournemouth,Viktoria Plzen,away,146,1,Recibió gol primero,8 (32%),Últimos 25 partidos
+2026-12-10T19:05:44Z,EL,4828661,2026-12-10T20:00:00Z,Bournemouth,Viktoria Plzen,away,148,1,Empató o Ganó,17 (68%),Últimos 25 partidos
+2026-12-10T19:05:44Z,EL,4828661,2026-12-10T20:00:00Z,Bournemouth,Viktoria Plzen,away,149,1,Vencedor al entretiempo,10 (40%),Últimos 25 partidos
+2026-12-10T19:05:44Z,EL,4828661,2026-12-10T20:00:00Z,Bournemouth,Viktoria Plzen,away,150,1,Valla invicta,7 (28%),Últimos 25 partidos
+2026-12-10T19:05:44Z,EL,4828661,2026-12-10T20:00:00Z,Bournemouth,Viktoria Plzen,away,153,2,Goles convertidos,2,Últimos 25 partidos
+2026-12-10T19:05:44Z,EL,4828661,2026-12-10T20:00:00Z,Bournemouth,Viktoria Plzen,away,156,2,Goles recibidos,1.52,Últimos 25 partidos
+2026-12-10T19:05:44Z,EL,4828661,2026-12-10T20:00:00Z,Bournemouth,Viktoria Plzen,away,159,2,Goles esperados,2.1,Últimos 25 partidos
+2026-12-10T19:05:44Z,EL,4828661,2026-12-10T20:00:00Z,Bournemouth,Viktoria Plzen,away,162,2,Goles esperados recibidos,1.36,Últimos 25 partidos
+2026-12-10T19:05:44Z,EL,4828661,2026-12-10T20:00:00Z,Bournemouth,Viktoria Plzen,away,165,2,Remates,15.6,Últimos 25 partidos
+2026-12-10T19:05:44Z,EL,4828661,2026-12-10T20:00:00Z,Bournemouth,Viktoria Plzen,away,168,2,Remates al arco,5.72,Últimos 25 partidos
+2026-12-10T19:05:44Z,EL,4828661,2026-12-10T20:00:00Z,Bournemouth,Viktoria Plzen,away,171,2,Saques de Esquina,5.04,Últimos 25 partidos
+2026-12-10T19:05:44Z,EL,4828661,2026-12-10T20:00:00Z,Bournemouth,Viktoria Plzen,away,174,2,Tarjetas,1.88,Últimos 25 partidos
+2026-12-10T19:05:44Z,EL,4828661,2026-12-10T20:00:00Z,Bournemouth,Viktoria Plzen,away,175,2,Penales convertidos/penales ejecutados,5/7,Últimos 25 partidos
+2026-12-10T19:05:44Z,EL,4828662,2026-12-10T20:00:00Z,Red Bull Salzburg,Sparta Praha,home,141,1,Partidos ganados,18 (72%),Últimos 25 partidos
+2026-12-10T19:05:44Z,EL,4828662,2026-12-10T20:00:00Z,Red Bull Salzburg,Sparta Praha,home,142,1,Ambos equipos marcaron,12 (48%),Últimos 25 partidos
+2026-12-10T19:05:44Z,EL,4828662,2026-12-10T20:00:00Z,Red Bull Salzburg,Sparta Praha,home,143,1,Más de 2.5 goles,15 (60%),Últimos 25 partidos
+2026-12-10T19:05:44Z,EL,4828662,2026-12-10T20:00:00Z,Red Bull Salzburg,Sparta Praha,home,144,1,Marcó primero,20 (80%),Últimos 25 partidos
+2026-12-10T19:05:44Z,EL,4828662,2026-12-10T20:00:00Z,Red Bull Salzburg,Sparta Praha,home,146,1,Recibió gol primero,4 (16%),Últimos 25 partidos
+2026-12-10T19:05:44Z,EL,4828662,2026-12-10T20:00:00Z,Red Bull Salzburg,Sparta Praha,home,148,1,Empató o Ganó,23 (92%),Últimos 25 partidos
+2026-12-10T19:05:44Z,EL,4828662,2026-12-10T20:00:00Z,Red Bull Salzburg,Sparta Praha,home,149,1,Vencedor al entretiempo,11 (44%),Últimos 25 partidos
+2026-12-10T19:05:44Z,EL,4828662,2026-12-10T20:00:00Z,Red Bull Salzburg,Sparta Praha,home,150,1,Valla invicta,11 (44%),Últimos 25 partidos
+2026-12-10T19:05:44Z,EL,4828662,2026-12-10T20:00:00Z,Red Bull Salzburg,Sparta Praha,home,153,2,Goles convertidos,2.6,Últimos 25 partidos
+2026-12-10T19:05:44Z,EL,4828662,2026-12-10T20:00:00Z,Red Bull Salzburg,Sparta Praha,home,156,2,Goles recibidos,0.84,Últimos 25 partidos
+2026-12-10T19:05:44Z,EL,4828662,2026-12-10T20:00:00Z,Red Bull Salzburg,Sparta Praha,home,159,2,Goles esperados,1.64,Últimos 25 partidos
+2026-12-10T19:05:44Z,EL,4828662,2026-12-10T20:00:00Z,Red Bull Salzburg,Sparta Praha,home,162,2,Goles esperados recibidos,1.37,Últimos 25 partidos
+2026-12-10T19:05:44Z,EL,4828662,2026-12-10T20:00:00Z,Red Bull Salzburg,Sparta Praha,home,165,2,Remates,16.64,Últimos 25 partidos
+2026-12-10T19:05:44Z,EL,4828662,2026-12-10T20:00:00Z,Red Bull Salzburg,Sparta Praha,home,168,2,Remates al arco,6.2,Últimos 25 partidos
+2026-12-10T19:05:44Z,EL,4828662,2026-12-10T20:00:00Z,Red Bull Salzburg,Sparta Praha,home,171,2,Saques de Esquina,6,Últimos 25 partidos
+2026-12-10T19:05:44Z,EL,4828662,2026-12-10T20:00:00Z,Red Bull Salzburg,Sparta Praha,home,174,2,Tarjetas,1.36,Últimos 25 partidos
+2026-12-10T19:05:44Z,EL,4828662,2026-12-10T20:00:00Z,Red Bull Salzburg,Sparta Praha,home,175,2,Penales convertidos/penales ejecutados,3/5,Últimos 25 partidos
+2026-12-10T19:05:44Z,EL,4828662,2026-12-10T20:00:00Z,Red Bull Salzburg,Sparta Praha,away,141,1,Partidos ganados,6 (40%),Últimos 15 partidos
+2026-12-10T19:05:44Z,EL,4828662,2026-12-10T20:00:00Z,Red Bull Salzburg,Sparta Praha,away,142,1,Ambos equipos marcaron,9 (60%),Últimos 15 partidos
+2026-12-10T19:05:44Z,EL,4828662,2026-12-10T20:00:00Z,Red Bull Salzburg,Sparta Praha,away,143,1,Más de 2.5 goles,8 (53%),Últimos 15 partidos
+2026-12-10T19:05:44Z,EL,4828662,2026-12-10T20:00:00Z,Red Bull Salzburg,Sparta Praha,away,144,1,Marcó primero,11 (73%),Últimos 15 partidos
+2026-12-10T19:05:44Z,EL,4828662,2026-12-10T20:00:00Z,Red Bull Salzburg,Sparta Praha,away,146,1,Recibió gol primero,3 (20%),Últimos 15 partidos
+2026-12-10T19:05:44Z,EL,4828662,2026-12-10T20:00:00Z,Red Bull Salzburg,Sparta Praha,away,148,1,Empató o Ganó,10 (67%),Últimos 15 partidos
+2026-12-10T19:05:44Z,EL,4828662,2026-12-10T20:00:00Z,Red Bull Salzburg,Sparta Praha,away,149,1,Vencedor al entretiempo,9 (60%),Últimos 15 partidos
+2026-12-10T19:05:44Z,EL,4828662,2026-12-10T20:00:00Z,Red Bull Salzburg,Sparta Praha,away,150,1,Valla invicta,4 (27%),Últimos 15 partidos
+2026-12-10T19:05:44Z,EL,4828662,2026-12-10T20:00:00Z,Red Bull Salzburg,Sparta Praha,away,153,2,Goles convertidos,1.8,Últimos 15 partidos
+2026-12-10T19:05:44Z,EL,4828662,2026-12-10T20:00:00Z,Red Bull Salzburg,Sparta Praha,away,156,2,Goles recibidos,1.27,Últimos 15 partidos
+2026-12-10T19:05:44Z,EL,4828662,2026-12-10T20:00:00Z,Red Bull Salzburg,Sparta Praha,away,159,2,Goles esperados,1.51,Últimos 15 partidos
+2026-12-10T19:05:44Z,EL,4828662,2026-12-10T20:00:00Z,Red Bull Salzburg,Sparta Praha,away,162,2,Goles esperados recibidos,1.66,Últimos 15 partidos
+2026-12-10T19:05:44Z,EL,4828662,2026-12-10T20:00:00Z,Red Bull Salzburg,Sparta Praha,away,165,2,Remates,16.67,Últimos 15 partidos
+2026-12-10T19:05:44Z,EL,4828662,2026-12-10T20:00:00Z,Red Bull Salzburg,Sparta Praha,away,168,2,Remates al arco,5.87,Últimos 15 partidos
+2026-12-10T19:05:44Z,EL,4828662,2026-12-10T20:00:00Z,Red Bull Salzburg,Sparta Praha,away,171,2,Saques de Esquina,6.4,Últimos 15 partidos
+2026-12-10T19:05:44Z,EL,4828662,2026-12-10T20:00:00Z,Red Bull Salzburg,Sparta Praha,away,174,2,Tarjetas,2,Últimos 15 partidos
+2026-12-10T19:05:44Z,EL,4828662,2026-12-10T20:00:00Z,Red Bull Salzburg,Sparta Praha,away,175,2,Penales convertidos/penales ejecutados,0/0,Últimos 15 partidos
+2026-12-10T19:05:44Z,EL,4828663,2026-12-10T20:00:00Z,Real Sociedad,Torreense,home,141,1,Partidos ganados,8 (40%),Últimos 20 partidos
+2026-12-10T19:05:44Z,EL,4828663,2026-12-10T20:00:00Z,Real Sociedad,Torreense,home,142,1,Ambos equipos marcaron,14 (70%),Últimos 20 partidos
+2026-12-10T19:05:44Z,EL,4828663,2026-12-10T20:00:00Z,Real Sociedad,Torreense,home,143,1,Más de 2.5 goles,16 (80%),Últimos 20 partidos
+2026-12-10T19:05:44Z,EL,4828663,2026-12-10T20:00:00Z,Real Sociedad,Torreense,home,144,1,Marcó primero,10 (50%),Últimos 20 partidos
+2026-12-10T19:05:44Z,EL,4828663,2026-12-10T20:00:00Z,Real Sociedad,Torreense,home,146,1,Recibió gol primero,9 (45%),Últimos 20 partidos
+2026-12-10T19:05:44Z,EL,4828663,2026-12-10T20:00:00Z,Real Sociedad,Torreense,home,148,1,Empató o Ganó,10 (50%),Últimos 20 partidos
+2026-12-10T19:05:44Z,EL,4828663,2026-12-10T20:00:00Z,Real Sociedad,Torreense,home,149,1,Vencedor al entretiempo,7 (35%),Últimos 20 partidos
+2026-12-10T19:05:44Z,EL,4828663,2026-12-10T20:00:00Z,Real Sociedad,Torreense,home,150,1,Valla invicta,3 (15%),Últimos 20 partidos
+2026-12-10T19:05:44Z,EL,4828663,2026-12-10T20:00:00Z,Real Sociedad,Torreense,home,153,2,Goles convertidos,1.75,Últimos 20 partidos
+2026-12-10T19:05:44Z,EL,4828663,2026-12-10T20:00:00Z,Real Sociedad,Torreense,home,156,2,Goles recibidos,1.95,Últimos 20 partidos
+2026-12-10T19:05:44Z,EL,4828663,2026-12-10T20:00:00Z,Real Sociedad,Torreense,home,159,2,Goles esperados,1.47,Últimos 20 partidos
+2026-12-10T19:05:44Z,EL,4828663,2026-12-10T20:00:00Z,Real Sociedad,Torreense,home,162,2,Goles esperados recibidos,1.7,Últimos 20 partidos
+2026-12-10T19:05:44Z,EL,4828663,2026-12-10T20:00:00Z,Real Sociedad,Torreense,home,165,2,Remates,15.35,Últimos 20 partidos
+2026-12-10T19:05:44Z,EL,4828663,2026-12-10T20:00:00Z,Real Sociedad,Torreense,home,168,2,Remates al arco,5.2,Últimos 20 partidos
+2026-12-10T19:05:44Z,EL,4828663,2026-12-10T20:00:00Z,Real Sociedad,Torreense,home,171,2,Saques de Esquina,6.45,Últimos 20 partidos
+2026-12-10T19:05:44Z,EL,4828663,2026-12-10T20:00:00Z,Real Sociedad,Torreense,home,174,2,Tarjetas,2.35,Últimos 20 partidos
+2026-12-10T19:05:44Z,EL,4828663,2026-12-10T20:00:00Z,Real Sociedad,Torreense,home,175,2,Penales convertidos/penales ejecutados,1/1,Últimos 20 partidos
+2026-12-10T19:05:44Z,EL,4828663,2026-12-10T20:00:00Z,Real Sociedad,Torreense,away,141,1,Partidos ganados,6 (30%),Últimos 20 partidos
+2026-12-10T19:05:44Z,EL,4828663,2026-12-10T20:00:00Z,Real Sociedad,Torreense,away,142,1,Ambos equipos marcaron,12 (60%),Últimos 20 partidos
+2026-12-10T19:05:44Z,EL,4828663,2026-12-10T20:00:00Z,Real Sociedad,Torreense,away,143,1,Más de 2.5 goles,13 (65%),Últimos 20 partidos
+2026-12-10T19:05:44Z,EL,4828663,2026-12-10T20:00:00Z,Real Sociedad,Torreense,away,144,1,Marcó primero,6 (30%),Últimos 20 partidos
+2026-12-10T19:05:44Z,EL,4828663,2026-12-10T20:00:00Z,Real Sociedad,Torreense,away,146,1,Recibió gol primero,11 (55%),Últimos 20 partidos
+2026-12-10T19:05:44Z,EL,4828663,2026-12-10T20:00:00Z,Real Sociedad,Torreense,away,148,1,Empató o Ganó,11 (55%),Últimos 20 partidos
+2026-12-10T19:05:44Z,EL,4828663,2026-12-10T20:00:00Z,Real Sociedad,Torreense,away,149,1,Vencedor al entretiempo,5 (25%),Últimos 20 partidos
+2026-12-10T19:05:44Z,EL,4828663,2026-12-10T20:00:00Z,Real Sociedad,Torreense,away,150,1,Valla invicta,5 (25%),Últimos 20 partidos
+2026-12-10T19:05:44Z,EL,4828663,2026-12-10T20:00:00Z,Real Sociedad,Torreense,away,153,2,Goles convertidos,1.25,Últimos 20 partidos
+2026-12-10T19:05:44Z,EL,4828663,2026-12-10T20:00:00Z,Real Sociedad,Torreense,away,156,2,Goles recibidos,1.6,Últimos 20 partidos
+2026-12-10T19:05:44Z,EL,4828663,2026-12-10T20:00:00Z,Real Sociedad,Torreense,away,159,2,Goles esperados,0.92,Últimos 20 partidos
+2026-12-10T19:05:44Z,EL,4828663,2026-12-10T20:00:00Z,Real Sociedad,Torreense,away,162,2,Goles esperados recibidos,1.9,Últimos 20 partidos
+2026-12-10T19:05:44Z,EL,4828663,2026-12-10T20:00:00Z,Real Sociedad,Torreense,away,165,2,Remates,10.55,Últimos 20 partidos
+2026-12-10T19:05:44Z,EL,4828663,2026-12-10T20:00:00Z,Real Sociedad,Torreense,away,168,2,Remates al arco,3.45,Últimos 20 partidos
+2026-12-10T19:05:44Z,EL,4828663,2026-12-10T20:00:00Z,Real Sociedad,Torreense,away,171,2,Saques de Esquina,4,Últimos 20 partidos
+2026-12-10T19:05:44Z,EL,4828663,2026-12-10T20:00:00Z,Real Sociedad,Torreense,away,174,2,Tarjetas,3.05,Últimos 20 partidos
+2026-12-10T19:05:44Z,EL,4828663,2026-12-10T20:00:00Z,Real Sociedad,Torreense,away,175,2,Penales convertidos/penales ejecutados,4/4,Últimos 20 partidos
+2026-12-10T19:05:44Z,EL,4828664,2026-12-10T20:00:00Z,Benfica,OFI Crete,home,141,1,Partidos ganados,21 (84%),Últimos 25 partidos
+2026-12-10T19:05:44Z,EL,4828664,2026-12-10T20:00:00Z,Benfica,OFI Crete,home,142,1,Ambos equipos marcaron,15 (60%),Últimos 25 partidos
+2026-12-10T19:05:44Z,EL,4828664,2026-12-10T20:00:00Z,Benfica,OFI Crete,home,143,1,Más de 2.5 goles,22 (88%),Últimos 25 partidos
+2026-12-10T19:05:44Z,EL,4828664,2026-12-10T20:00:00Z,Benfica,OFI Crete,home,144,1,Marcó primero,20/25 (80%),Últimos 25 partidos
+2026-12-10T19:05:44Z,EL,4828664,2026-12-10T20:00:00Z,Benfica,OFI Crete,home,146,1,Recibió gol primero,5/25 (20%),Últimos 25 partidos
+2026-12-10T19:05:44Z,EL,4828664,2026-12-10T20:00:00Z,Benfica,OFI Crete,home,148,1,Empató o Ganó,22 (88%),Últimos 25 partidos
+2026-12-10T19:05:44Z,EL,4828664,2026-12-10T20:00:00Z,Benfica,OFI Crete,home,149,1,Vencedor al entretiempo,18 (72%),Últimos 25 partidos
+2026-12-10T19:05:44Z,EL,4828664,2026-12-10T20:00:00Z,Benfica,OFI Crete,home,150,1,Valla invicta,9 (36%),Últimos 25 partidos
+2026-12-10T19:05:44Z,EL,4828664,2026-12-10T20:00:00Z,Benfica,OFI Crete,home,153,2,Goles convertidos,3.04,Últimos 25 partidos
+2026-12-10T19:05:44Z,EL,4828664,2026-12-10T20:00:00Z,Benfica,OFI Crete,home,156,2,Goles recibidos,0.96,Últimos 25 partidos
+2026-12-10T19:05:44Z,EL,4828664,2026-12-10T20:00:00Z,Benfica,OFI Crete,home,159,2,Goles esperados,2.22,Últimos 25 partidos
+2026-12-10T19:05:44Z,EL,4828664,2026-12-10T20:00:00Z,Benfica,OFI Crete,home,162,2,Goles esperados recibidos,0.83,Últimos 25 partidos
+2026-12-10T19:05:44Z,EL,4828664,2026-12-10T20:00:00Z,Benfica,OFI Crete,home,165,2,Remates,19.92,Últimos 25 partidos
+2026-12-10T19:05:44Z,EL,4828664,2026-12-10T20:00:00Z,Benfica,OFI Crete,home,168,2,Remates al arco,7.2,Últimos 25 partidos
+2026-12-10T19:05:44Z,EL,4828664,2026-12-10T20:00:00Z,Benfica,OFI Crete,home,171,2,Saques de Esquina,7,Últimos 25 partidos
+2026-12-10T19:05:44Z,EL,4828664,2026-12-10T20:00:00Z,Benfica,OFI Crete,home,174,2,Tarjetas,2.04,Últimos 25 partidos
+2026-12-10T19:05:44Z,EL,4828664,2026-12-10T20:00:00Z,Benfica,OFI Crete,home,175,2,Penales convertidos/penales ejecutados,9/9,Últimos 25 partidos
+2026-12-10T19:05:44Z,EL,4828664,2026-12-10T20:00:00Z,Benfica,OFI Crete,away,141,1,Partidos ganados,13 (54%),Últimos 24 partidos
+2026-12-10T19:05:44Z,EL,4828664,2026-12-10T20:00:00Z,Benfica,OFI Crete,away,142,1,Ambos equipos marcaron,7 (29%),Últimos 24 partidos
+2026-12-10T19:05:44Z,EL,4828664,2026-12-10T20:00:00Z,Benfica,OFI Crete,away,143,1,Más de 2.5 goles,10 (42%),Últimos 24 partidos
+2026-12-10T19:05:44Z,EL,4828664,2026-12-10T20:00:00Z,Benfica,OFI Crete,away,144,1,Marcó primero,13/23 (57%),Últimos 24 partidos
+2026-12-10T19:05:44Z,EL,4828664,2026-12-10T20:00:00Z,Benfica,OFI Crete,away,146,1,Recibió gol primero,8/23 (35%),Últimos 24 partidos
+2026-12-10T19:05:44Z,EL,4828664,2026-12-10T20:00:00Z,Benfica,OFI Crete,away,148,1,Empató o Ganó,17 (71%),Últimos 24 partidos
+2026-12-10T19:05:44Z,EL,4828664,2026-12-10T20:00:00Z,Benfica,OFI Crete,away,149,1,Vencedor al entretiempo,8 (33%),Últimos 24 partidos
+2026-12-10T19:05:44Z,EL,4828664,2026-12-10T20:00:00Z,Benfica,OFI Crete,away,150,1,Valla invicta,13 (54%),Últimos 24 partidos
+2026-12-10T19:05:44Z,EL,4828664,2026-12-10T20:00:00Z,Benfica,OFI Crete,away,153,2,Goles convertidos,1.42,Últimos 24 partidos
+2026-12-10T19:05:44Z,EL,4828664,2026-12-10T20:00:00Z,Benfica,OFI Crete,away,156,2,Goles recibidos,0.96,Últimos 24 partidos
+2026-12-10T19:05:44Z,EL,4828664,2026-12-10T20:00:00Z,Benfica,OFI Crete,away,159,2,Goles esperados,0.92,Últimos 24 partidos
+2026-12-10T19:05:44Z,EL,4828664,2026-12-10T20:00:00Z,Benfica,OFI Crete,away,162,2,Goles esperados recibidos,1.72,Últimos 24 partidos
+2026-12-10T19:05:44Z,EL,4828664,2026-12-10T20:00:00Z,Benfica,OFI Crete,away,165,2,Remates,10.52,Últimos 24 partidos
+2026-12-10T19:05:44Z,EL,4828664,2026-12-10T20:00:00Z,Benfica,OFI Crete,away,168,2,Remates al arco,3.43,Últimos 24 partidos
+2026-12-10T19:05:44Z,EL,4828664,2026-12-10T20:00:00Z,Benfica,OFI Crete,away,171,2,Saques de Esquina,4.87,Últimos 24 partidos
+2026-12-10T19:05:44Z,EL,4828664,2026-12-10T20:00:00Z,Benfica,OFI Crete,away,174,2,Tarjetas,1.7,Últimos 24 partidos
+2026-12-10T19:05:44Z,EL,4828664,2026-12-10T20:00:00Z,Benfica,OFI Crete,away,175,2,Penales convertidos/penales ejecutados,5/6,Últimos 24 partidos
+2026-12-10T19:05:44Z,EL,4828665,2026-12-10T20:00:00Z,Bayer Leverkusen,Besiktas,home,141,1,Partidos ganados,13 (68%),Últimos 19 partidos
+2026-12-10T19:05:44Z,EL,4828665,2026-12-10T20:00:00Z,Bayer Leverkusen,Besiktas,home,142,1,Ambos equipos marcaron,9 (47%),Últimos 19 partidos
+2026-12-10T19:05:44Z,EL,4828665,2026-12-10T20:00:00Z,Bayer Leverkusen,Besiktas,home,143,1,Más de 2.5 goles,14 (74%),Últimos 19 partidos
+2026-12-10T19:05:44Z,EL,4828665,2026-12-10T20:00:00Z,Bayer Leverkusen,Besiktas,home,144,1,Marcó primero,12 (63%),Últimos 19 partidos
+2026-12-10T19:05:44Z,EL,4828665,2026-12-10T20:00:00Z,Bayer Leverkusen,Besiktas,home,146,1,Recibió gol primero,7 (37%),Últimos 19 partidos
+2026-12-10T19:05:44Z,EL,4828665,2026-12-10T20:00:00Z,Bayer Leverkusen,Besiktas,home,148,1,Empató o Ganó,15 (79%),Últimos 19 partidos
+2026-12-10T19:05:44Z,EL,4828665,2026-12-10T20:00:00Z,Bayer Leverkusen,Besiktas,home,149,1,Vencedor al entretiempo,10 (53%),Últimos 19 partidos
+2026-12-10T19:05:44Z,EL,4828665,2026-12-10T20:00:00Z,Bayer Leverkusen,Besiktas,home,150,1,Valla invicta,8 (42%),Últimos 19 partidos
+2026-12-10T19:05:44Z,EL,4828665,2026-12-10T20:00:00Z,Bayer Leverkusen,Besiktas,home,153,2,Goles convertidos,2.58,Últimos 19 partidos
+2026-12-10T19:05:44Z,EL,4828665,2026-12-10T20:00:00Z,Bayer Leverkusen,Besiktas,home,156,2,Goles recibidos,1.26,Últimos 19 partidos
+2026-12-10T19:05:44Z,EL,4828665,2026-12-10T20:00:00Z,Bayer Leverkusen,Besiktas,home,159,2,Goles esperados,2.32,Últimos 19 partidos
+2026-12-10T19:05:44Z,EL,4828665,2026-12-10T20:00:00Z,Bayer Leverkusen,Besiktas,home,162,2,Goles esperados recibidos,1.15,Últimos 19 partidos
+2026-12-10T19:05:44Z,EL,4828665,2026-12-10T20:00:00Z,Bayer Leverkusen,Besiktas,home,165,2,Remates,19.74,Últimos 19 partidos
+2026-12-10T19:05:44Z,EL,4828665,2026-12-10T20:00:00Z,Bayer Leverkusen,Besiktas,home,168,2,Remates al arco,7.05,Últimos 19 partidos
+2026-12-10T19:05:44Z,EL,4828665,2026-12-10T20:00:00Z,Bayer Leverkusen,Besiktas,home,171,2,Saques de Esquina,7.58,Últimos 19 partidos
+2026-12-10T19:05:44Z,EL,4828665,2026-12-10T20:00:00Z,Bayer Leverkusen,Besiktas,home,174,2,Tarjetas,1.89,Últimos 19 partidos
+2026-12-10T19:05:44Z,EL,4828665,2026-12-10T20:00:00Z,Bayer Leverkusen,Besiktas,home,175,2,Penales convertidos/penales ejecutados,5/4,Últimos 19 partidos
+2026-12-10T19:05:44Z,EL,4828665,2026-12-10T20:00:00Z,Bayer Leverkusen,Besiktas,away,141,1,Partidos ganados,17 (68%),Últimos 25 partidos
+2026-12-10T19:05:44Z,EL,4828665,2026-12-10T20:00:00Z,Bayer Leverkusen,Besiktas,away,142,1,Ambos equipos marcaron,13 (52%),Últimos 25 partidos
+2026-12-10T19:05:44Z,EL,4828665,2026-12-10T20:00:00Z,Bayer Leverkusen,Besiktas,away,143,1,Más de 2.5 goles,15 (60%),Últimos 25 partidos
+2026-12-10T19:05:44Z,EL,4828665,2026-12-10T20:00:00Z,Bayer Leverkusen,Besiktas,away,144,1,Marcó primero,19 (76%),Últimos 25 partidos
+2026-12-10T19:05:44Z,EL,4828665,2026-12-10T20:00:00Z,Bayer Leverkusen,Besiktas,away,146,1,Recibió gol primero,6 (24%),Últimos 25 partidos
+2026-12-10T19:05:44Z,EL,4828665,2026-12-10T20:00:00Z,Bayer Leverkusen,Besiktas,away,148,1,Empató o Ganó,20 (80%),Últimos 25 partidos
+2026-12-10T19:05:44Z,EL,4828665,2026-12-10T20:00:00Z,Bayer Leverkusen,Besiktas,away,149,1,Vencedor al entretiempo,12 (48%),Últimos 25 partidos
+2026-12-10T19:05:44Z,EL,4828665,2026-12-10T20:00:00Z,Bayer Leverkusen,Besiktas,away,150,1,Valla invicta,9 (36%),Últimos 25 partidos
+2026-12-10T19:05:44Z,EL,4828665,2026-12-10T20:00:00Z,Bayer Leverkusen,Besiktas,away,153,2,Goles convertidos,2.2,Últimos 25 partidos
+2026-12-10T19:05:44Z,EL,4828665,2026-12-10T20:00:00Z,Bayer Leverkusen,Besiktas,away,156,2,Goles recibidos,1.08,Últimos 25 partidos
+2026-12-10T19:05:44Z,EL,4828665,2026-12-10T20:00:00Z,Bayer Leverkusen,Besiktas,away,159,2,Goles esperados,2.06,Últimos 25 partidos
+2026-12-10T19:05:44Z,EL,4828665,2026-12-10T20:00:00Z,Bayer Leverkusen,Besiktas,away,162,2,Goles esperados recibidos,0.84,Últimos 25 partidos
+2026-12-10T19:05:44Z,EL,4828665,2026-12-10T20:00:00Z,Bayer Leverkusen,Besiktas,away,165,2,Remates,17.84,Últimos 25 partidos
+2026-12-10T19:05:44Z,EL,4828665,2026-12-10T20:00:00Z,Bayer Leverkusen,Besiktas,away,168,2,Remates al arco,6.28,Últimos 25 partidos
+2026-12-10T19:05:44Z,EL,4828665,2026-12-10T20:00:00Z,Bayer Leverkusen,Besiktas,away,171,2,Saques de Esquina,5.88,Últimos 25 partidos
+2026-12-10T19:05:44Z,EL,4828665,2026-12-10T20:00:00Z,Bayer Leverkusen,Besiktas,away,174,2,Tarjetas,2.16,Últimos 25 partidos
+2026-12-10T19:05:44Z,EL,4828665,2026-12-10T20:00:00Z,Bayer Leverkusen,Besiktas,away,175,2,Penales convertidos/penales ejecutados,5/7,Últimos 25 partidos
+2026-12-10T19:05:44Z,EL,4828666,2026-12-10T20:00:00Z,AC Milan,Sunderland,home,141,1,Partidos ganados,11 (61%),Últimos 18 partidos
+2026-12-10T19:05:44Z,EL,4828666,2026-12-10T20:00:00Z,AC Milan,Sunderland,home,142,1,Ambos equipos marcaron,9 (50%),Últimos 18 partidos
+2026-12-10T19:05:44Z,EL,4828666,2026-12-10T20:00:00Z,AC Milan,Sunderland,home,143,1,Más de 2.5 goles,10 (56%),Últimos 18 partidos
+2026-12-10T19:05:44Z,EL,4828666,2026-12-10T20:00:00Z,AC Milan,Sunderland,home,144,1,Marcó primero,12/18 (67%),Últimos 18 partidos
+2026-12-10T19:05:44Z,EL,4828666,2026-12-10T20:00:00Z,AC Milan,Sunderland,home,146,1,Recibió gol primero,6/18 (33%),Últimos 18 partidos
+2026-12-10T19:05:44Z,EL,4828666,2026-12-10T20:00:00Z,AC Milan,Sunderland,home,148,1,Empató o Ganó,14 (78%),Últimos 18 partidos
+2026-12-10T19:05:44Z,EL,4828666,2026-12-10T20:00:00Z,AC Milan,Sunderland,home,149,1,Vencedor al entretiempo,8 (44%),Últimos 18 partidos
+2026-12-10T19:05:44Z,EL,4828666,2026-12-10T20:00:00Z,AC Milan,Sunderland,home,150,1,Valla invicta,6 (33%),Últimos 18 partidos
+2026-12-10T19:05:44Z,EL,4828666,2026-12-10T20:00:00Z,AC Milan,Sunderland,home,153,2,Goles convertidos,1.94,Últimos 18 partidos
+2026-12-10T19:05:44Z,EL,4828666,2026-12-10T20:00:00Z,AC Milan,Sunderland,home,156,2,Goles recibidos,1.17,Últimos 18 partidos
+2026-12-10T19:05:44Z,EL,4828666,2026-12-10T20:00:00Z,AC Milan,Sunderland,home,159,2,Goles esperados,1.5,Últimos 18 partidos
+2026-12-10T19:05:44Z,EL,4828666,2026-12-10T20:00:00Z,AC Milan,Sunderland,home,162,2,Goles esperados recibidos,1.29,Últimos 18 partidos
+2026-12-10T19:05:44Z,EL,4828666,2026-12-10T20:00:00Z,AC Milan,Sunderland,home,165,2,Remates,12.22,Últimos 18 partidos
+2026-12-10T19:05:44Z,EL,4828666,2026-12-10T20:00:00Z,AC Milan,Sunderland,home,168,2,Remates al arco,4.39,Últimos 18 partidos
+2026-12-10T19:05:44Z,EL,4828666,2026-12-10T20:00:00Z,AC Milan,Sunderland,home,171,2,Saques de Esquina,3.72,Últimos 18 partidos
+2026-12-10T19:05:44Z,EL,4828666,2026-12-10T20:00:00Z,AC Milan,Sunderland,home,174,2,Tarjetas,1.83,Últimos 18 partidos
+2026-12-10T19:05:44Z,EL,4828666,2026-12-10T20:00:00Z,AC Milan,Sunderland,home,175,2,Penales convertidos/penales ejecutados,0/0,Últimos 18 partidos
+2026-12-10T19:05:44Z,EL,4828666,2026-12-10T20:00:00Z,AC Milan,Sunderland,away,141,1,Partidos ganados,8 (36%),Últimos 22 partidos
+2026-12-10T19:05:44Z,EL,4828666,2026-12-10T20:00:00Z,AC Milan,Sunderland,away,142,1,Ambos equipos marcaron,10 (45%),Últimos 22 partidos
+2026-12-10T19:05:44Z,EL,4828666,2026-12-10T20:00:00Z,AC Milan,Sunderland,away,143,1,Más de 2.5 goles,7 (32%),Últimos 22 partidos
+2026-12-10T19:05:44Z,EL,4828666,2026-12-10T20:00:00Z,AC Milan,Sunderland,away,144,1,Marcó primero,9/21 (43%),Últimos 22 partidos
+2026-12-10T19:05:44Z,EL,4828666,2026-12-10T20:00:00Z,AC Milan,Sunderland,away,146,1,Recibió gol primero,10/21 (48%),Últimos 22 partidos
+2026-12-10T19:05:44Z,EL,4828666,2026-12-10T20:00:00Z,AC Milan,Sunderland,away,148,1,Empató o Ganó,13 (59%),Últimos 22 partidos
+2026-12-10T19:05:44Z,EL,4828666,2026-12-10T20:00:00Z,AC Milan,Sunderland,away,149,1,Vencedor al entretiempo,5 (23%),Últimos 22 partidos
+2026-12-10T19:05:44Z,EL,4828666,2026-12-10T20:00:00Z,AC Milan,Sunderland,away,150,1,Valla invicta,8 (36%),Últimos 22 partidos
+2026-12-10T19:05:44Z,EL,4828666,2026-12-10T20:00:00Z,AC Milan,Sunderland,away,153,2,Goles convertidos,1.05,Últimos 22 partidos
+2026-12-10T19:05:44Z,EL,4828666,2026-12-10T20:00:00Z,AC Milan,Sunderland,away,156,2,Goles recibidos,1.36,Últimos 22 partidos
+2026-12-10T19:05:44Z,EL,4828666,2026-12-10T20:00:00Z,AC Milan,Sunderland,away,159,2,Goles esperados,1.66,Últimos 22 partidos
+2026-12-10T19:05:44Z,EL,4828666,2026-12-10T20:00:00Z,AC Milan,Sunderland,away,162,2,Goles esperados recibidos,1.46,Últimos 22 partidos
+2026-12-10T19:05:44Z,EL,4828666,2026-12-10T20:00:00Z,AC Milan,Sunderland,away,165,2,Remates,13.45,Últimos 22 partidos
+2026-12-10T19:05:44Z,EL,4828666,2026-12-10T20:00:00Z,AC Milan,Sunderland,away,168,2,Remates al arco,4.41,Últimos 22 partidos
+2026-12-10T19:05:44Z,EL,4828666,2026-12-10T20:00:00Z,AC Milan,Sunderland,away,171,2,Saques de Esquina,4.32,Últimos 22 partidos
+2026-12-10T19:05:44Z,EL,4828666,2026-12-10T20:00:00Z,AC Milan,Sunderland,away,174,2,Tarjetas,1.95,Últimos 22 partidos
+2026-12-10T19:05:44Z,EL,4828666,2026-12-10T20:00:00Z,AC Milan,Sunderland,away,175,2,Penales convertidos/penales ejecutados,5/6,Últimos 22 partidos
+2026-12-10T19:05:44Z,ECL,4828852,2026-12-10T20:00:00Z,Mjällby AIF,Pafos FC,home,141,1,Partidos ganados,3 (8%),Últimos 39 partidos
+2026-12-10T19:05:44Z,ECL,4828852,2026-12-10T20:00:00Z,Mjällby AIF,Pafos FC,home,142,1,Ambos equipos marcaron,17 (44%),Últimos 39 partidos
+2026-12-10T19:05:44Z,ECL,4828852,2026-12-10T20:00:00Z,Mjällby AIF,Pafos FC,home,143,1,Más de 2.5 goles,3 (8%),Últimos 39 partidos
+2026-12-10T19:05:44Z,ECL,4828852,2026-12-10T20:00:00Z,Mjällby AIF,Pafos FC,home,144,1,Marcó primero,12/38 (32%),Últimos 39 partidos
+2026-12-10T19:05:44Z,ECL,4828852,2026-12-10T20:00:00Z,Mjällby AIF,Pafos FC,home,146,1,Recibió gol primero,6/38 (16%),Últimos 39 partidos
+2026-12-10T19:05:44Z,ECL,4828852,2026-12-10T20:00:00Z,Mjällby AIF,Pafos FC,home,148,1,Empató o Ganó,21 (54%),Últimos 39 partidos
+2026-12-10T19:05:44Z,ECL,4828852,2026-12-10T20:00:00Z,Mjällby AIF,Pafos FC,home,149,1,Vencedor al entretiempo,1/38 (3%),Últimos 39 partidos
+2026-12-10T19:05:44Z,ECL,4828852,2026-12-10T20:00:00Z,Mjällby AIF,Pafos FC,home,150,1,Valla invicta,4 (10%),Últimos 39 partidos
+2026-12-10T19:05:44Z,ECL,4828852,2026-12-10T20:00:00Z,Mjällby AIF,Pafos FC,home,153,2,Goles convertidos,1.08,Últimos 39 partidos
+2026-12-10T19:05:44Z,ECL,4828852,2026-12-10T20:00:00Z,Mjällby AIF,Pafos FC,home,156,2,Goles recibidos,1.42,Últimos 39 partidos
+2026-12-10T19:05:44Z,ECL,4828852,2026-12-10T20:00:00Z,Mjällby AIF,Pafos FC,home,159,2,Goles esperados,1.66,Últimos 39 partidos
+2026-12-10T19:05:44Z,ECL,4828852,2026-12-10T20:00:00Z,Mjällby AIF,Pafos FC,home,162,2,Goles esperados recibidos,0.93,Últimos 39 partidos
+2026-12-10T19:05:44Z,ECL,4828852,2026-12-10T20:00:00Z,Mjällby AIF,Pafos FC,home,165,2,Remates,11.3,Últimos 39 partidos
+2026-12-10T19:05:44Z,ECL,4828852,2026-12-10T20:00:00Z,Mjällby AIF,Pafos FC,home,168,2,Remates al arco,4.19,Últimos 39 partidos
+2026-12-10T19:05:44Z,ECL,4828852,2026-12-10T20:00:00Z,Mjällby AIF,Pafos FC,home,171,2,Saques de Esquina,4.65,Últimos 39 partidos
+2026-12-10T19:05:44Z,ECL,4828852,2026-12-10T20:00:00Z,Mjällby AIF,Pafos FC,home,174,2,Tarjetas,2.08,Últimos 39 partidos
+2026-12-10T19:05:44Z,ECL,4828852,2026-12-10T20:00:00Z,Mjällby AIF,Pafos FC,home,175,2,Penales convertidos/penales ejecutados,0/0,Últimos 39 partidos
+2026-12-10T19:05:44Z,ECL,4828852,2026-12-10T20:00:00Z,Mjällby AIF,Pafos FC,away,141,1,Partidos ganados,8 (33%),Últimos 24 partidos
+2026-12-10T19:05:44Z,ECL,4828852,2026-12-10T20:00:00Z,Mjällby AIF,Pafos FC,away,142,1,Ambos equipos marcaron,10 (42%),Últimos 24 partidos
+2026-12-10T19:05:44Z,ECL,4828852,2026-12-10T20:00:00Z,Mjällby AIF,Pafos FC,away,143,1,Más de 2.5 goles,9 (38%),Últimos 24 partidos
+2026-12-10T19:05:44Z,ECL,4828852,2026-12-10T20:00:00Z,Mjällby AIF,Pafos FC,away,144,1,Marcó primero,10/24 (42%),Últimos 24 partidos
+2026-12-10T19:05:44Z,ECL,4828852,2026-12-10T20:00:00Z,Mjällby AIF,Pafos FC,away,146,1,Recibió gol primero,10/24 (42%),Últimos 24 partidos
+2026-12-10T19:05:44Z,ECL,4828852,2026-12-10T20:00:00Z,Mjällby AIF,Pafos FC,away,148,1,Empató o Ganó,17 (71%),Últimos 24 partidos
+2026-12-10T19:05:44Z,ECL,4828852,2026-12-10T20:00:00Z,Mjällby AIF,Pafos FC,away,149,1,Vencedor al entretiempo,7/24 (29%),Últimos 24 partidos
+2026-12-10T19:05:44Z,ECL,4828852,2026-12-10T20:00:00Z,Mjällby AIF,Pafos FC,away,150,1,Valla invicta,9 (38%),Últimos 24 partidos
+2026-12-10T19:05:44Z,ECL,4828852,2026-12-10T20:00:00Z,Mjällby AIF,Pafos FC,away,153,2,Goles convertidos,1.21,Últimos 24 partidos
+2026-12-10T19:05:44Z,ECL,4828852,2026-12-10T20:00:00Z,Mjällby AIF,Pafos FC,away,156,2,Goles recibidos,1.12,Últimos 24 partidos
+2026-12-10T19:05:44Z,ECL,4828852,2026-12-10T20:00:00Z,Mjällby AIF,Pafos FC,away,159,2,Goles esperados,1.02,Últimos 24 partidos
+2026-12-10T19:05:44Z,ECL,4828852,2026-12-10T20:00:00Z,Mjällby AIF,Pafos FC,away,162,2,Goles esperados recibidos,2.08,Últimos 24 partidos
+2026-12-10T19:05:44Z,ECL,4828852,2026-12-10T20:00:00Z,Mjällby AIF,Pafos FC,away,165,2,Remates,13.7,Últimos 24 partidos
+2026-12-10T19:05:44Z,ECL,4828852,2026-12-10T20:00:00Z,Mjällby AIF,Pafos FC,away,168,2,Remates al arco,5,Últimos 24 partidos
+2026-12-10T19:05:44Z,ECL,4828852,2026-12-10T20:00:00Z,Mjällby AIF,Pafos FC,away,171,2,Saques de Esquina,5,Últimos 24 partidos
+2026-12-10T19:05:44Z,ECL,4828852,2026-12-10T20:00:00Z,Mjällby AIF,Pafos FC,away,174,2,Tarjetas,2.29,Últimos 24 partidos
+2026-12-10T19:05:44Z,ECL,4828852,2026-12-10T20:00:00Z,Mjällby AIF,Pafos FC,away,175,2,Penales convertidos/penales ejecutados,3/4,Últimos 24 partidos
+2026-12-10T19:05:44Z,ECL,4828853,2026-12-10T20:00:00Z,KF Egnatia,Kauno Zalgiris,home,141,1,Partidos ganados,14 (54%),Últimos 26 partidos
+2026-12-10T19:05:44Z,ECL,4828853,2026-12-10T20:00:00Z,KF Egnatia,Kauno Zalgiris,home,142,1,Ambos equipos marcaron,18 (69%),Últimos 26 partidos
+2026-12-10T19:05:44Z,ECL,4828853,2026-12-10T20:00:00Z,KF Egnatia,Kauno Zalgiris,home,143,1,Más de 2.5 goles,16 (62%),Últimos 26 partidos
+2026-12-10T19:05:44Z,ECL,4828853,2026-12-10T20:00:00Z,KF Egnatia,Kauno Zalgiris,home,144,1,Marcó primero,17/26 (65%),Últimos 26 partidos
+2026-12-10T19:05:44Z,ECL,4828853,2026-12-10T20:00:00Z,KF Egnatia,Kauno Zalgiris,home,146,1,Recibió gol primero,7/26 (27%),Últimos 26 partidos
+2026-12-10T19:05:44Z,ECL,4828853,2026-12-10T20:00:00Z,KF Egnatia,Kauno Zalgiris,home,148,1,Empató o Ganó,21 (81%),Últimos 26 partidos
+2026-12-10T19:05:44Z,ECL,4828853,2026-12-10T20:00:00Z,KF Egnatia,Kauno Zalgiris,home,149,1,Vencedor al entretiempo,10/26 (38%),Últimos 26 partidos
+2026-12-10T19:05:44Z,ECL,4828853,2026-12-10T20:00:00Z,KF Egnatia,Kauno Zalgiris,home,150,1,Valla invicta,6 (23%),Últimos 26 partidos
+2026-12-10T19:05:44Z,ECL,4828853,2026-12-10T20:00:00Z,KF Egnatia,Kauno Zalgiris,home,153,2,Goles convertidos,1.96,Últimos 26 partidos
+2026-12-10T19:05:44Z,ECL,4828853,2026-12-10T20:00:00Z,KF Egnatia,Kauno Zalgiris,home,156,2,Goles recibidos,1.04,Últimos 26 partidos
+2026-12-10T19:05:44Z,ECL,4828853,2026-12-10T20:00:00Z,KF Egnatia,Kauno Zalgiris,home,159,2,Goles esperados,1.2,Últimos 26 partidos
+2026-12-10T19:05:44Z,ECL,4828853,2026-12-10T20:00:00Z,KF Egnatia,Kauno Zalgiris,home,162,2,Goles esperados recibidos,1.24,Últimos 26 partidos
+2026-12-10T19:05:44Z,ECL,4828853,2026-12-10T20:00:00Z,KF Egnatia,Kauno Zalgiris,home,165,2,Remates,12.14,Últimos 26 partidos
+2026-12-10T19:05:44Z,ECL,4828853,2026-12-10T20:00:00Z,KF Egnatia,Kauno Zalgiris,home,168,2,Remates al arco,6.14,Últimos 26 partidos
+2026-12-10T19:05:44Z,ECL,4828853,2026-12-10T20:00:00Z,KF Egnatia,Kauno Zalgiris,home,171,2,Saques de Esquina,5.21,Últimos 26 partidos
+2026-12-10T19:05:44Z,ECL,4828853,2026-12-10T20:00:00Z,KF Egnatia,Kauno Zalgiris,home,174,2,Tarjetas,2.38,Últimos 26 partidos
+2026-12-10T19:05:44Z,ECL,4828853,2026-12-10T20:00:00Z,KF Egnatia,Kauno Zalgiris,home,175,2,Penales convertidos/penales ejecutados,1/3,Últimos 26 partidos
+2026-12-10T19:05:44Z,ECL,4828853,2026-12-10T20:00:00Z,KF Egnatia,Kauno Zalgiris,away,141,1,Partidos ganados,5 (12%),Últimos 41 partidos
+2026-12-10T19:05:44Z,ECL,4828853,2026-12-10T20:00:00Z,KF Egnatia,Kauno Zalgiris,away,142,1,Ambos equipos marcaron,7 (17%),Últimos 41 partidos
+2026-12-10T19:05:44Z,ECL,4828853,2026-12-10T20:00:00Z,KF Egnatia,Kauno Zalgiris,away,143,1,Más de 2.5 goles,13 (32%),Últimos 41 partidos
+2026-12-10T19:05:44Z,ECL,4828853,2026-12-10T20:00:00Z,KF Egnatia,Kauno Zalgiris,away,144,1,Marcó primero,5/24 (21%),Últimos 41 partidos
+2026-12-10T19:05:44Z,ECL,4828853,2026-12-10T20:00:00Z,KF Egnatia,Kauno Zalgiris,away,146,1,Recibió gol primero,7/24 (29%),Últimos 41 partidos
+2026-12-10T19:05:44Z,ECL,4828853,2026-12-10T20:00:00Z,KF Egnatia,Kauno Zalgiris,away,148,1,Empató o Ganó,6 (15%),Últimos 41 partidos
+2026-12-10T19:05:44Z,ECL,4828853,2026-12-10T20:00:00Z,KF Egnatia,Kauno Zalgiris,away,149,1,Vencedor al entretiempo,2/24 (8%),Últimos 41 partidos
+2026-12-10T19:05:44Z,ECL,4828853,2026-12-10T20:00:00Z,KF Egnatia,Kauno Zalgiris,away,150,1,Valla invicta,5 (12%),Últimos 41 partidos
+2026-12-10T19:05:44Z,ECL,4828853,2026-12-10T20:00:00Z,KF Egnatia,Kauno Zalgiris,away,153,2,Goles convertidos,1.67,Últimos 41 partidos
+2026-12-10T19:05:44Z,ECL,4828853,2026-12-10T20:00:00Z,KF Egnatia,Kauno Zalgiris,away,156,2,Goles recibidos,1.08,Últimos 41 partidos
+2026-12-10T19:05:44Z,ECL,4828853,2026-12-10T20:00:00Z,KF Egnatia,Kauno Zalgiris,away,159,2,Goles esperados,1.03,Últimos 41 partidos
+2026-12-10T19:05:44Z,ECL,4828853,2026-12-10T20:00:00Z,KF Egnatia,Kauno Zalgiris,away,162,2,Goles esperados recibidos,2.4,Últimos 41 partidos
+2026-12-10T19:05:44Z,ECL,4828853,2026-12-10T20:00:00Z,KF Egnatia,Kauno Zalgiris,away,165,2,Remates,12.92,Últimos 41 partidos
+2026-12-10T19:05:44Z,ECL,4828853,2026-12-10T20:00:00Z,KF Egnatia,Kauno Zalgiris,away,168,2,Remates al arco,5.29,Últimos 41 partidos
+2026-12-10T19:05:44Z,ECL,4828853,2026-12-10T20:00:00Z,KF Egnatia,Kauno Zalgiris,away,171,2,Saques de Esquina,4.79,Últimos 41 partidos
+2026-12-10T19:05:44Z,ECL,4828853,2026-12-10T20:00:00Z,KF Egnatia,Kauno Zalgiris,away,174,2,Tarjetas,2.21,Últimos 41 partidos
+2026-12-10T19:05:44Z,ECL,4828853,2026-12-10T20:00:00Z,KF Egnatia,Kauno Zalgiris,away,175,2,Penales convertidos/penales ejecutados,1/2,Últimos 41 partidos
+2026-12-10T19:05:44Z,ECL,4828854,2026-12-10T20:00:00Z,STVV,Ajax,home,141,1,Partidos ganados,7 (35%),Últimos 20 partidos
+2026-12-10T19:05:44Z,ECL,4828854,2026-12-10T20:00:00Z,STVV,Ajax,home,142,1,Ambos equipos marcaron,13 (65%),Últimos 20 partidos
+2026-12-10T19:05:44Z,ECL,4828854,2026-12-10T20:00:00Z,STVV,Ajax,home,143,1,Más de 2.5 goles,13 (65%),Últimos 20 partidos
+2026-12-10T19:05:44Z,ECL,4828854,2026-12-10T20:00:00Z,STVV,Ajax,home,144,1,Marcó primero,10/20 (50%),Últimos 20 partidos
+2026-12-10T19:05:44Z,ECL,4828854,2026-12-10T20:00:00Z,STVV,Ajax,home,146,1,Recibió gol primero,10/20 (50%),Últimos 20 partidos
+2026-12-10T19:05:44Z,ECL,4828854,2026-12-10T20:00:00Z,STVV,Ajax,home,148,1,Empató o Ganó,12 (60%),Últimos 20 partidos
+2026-12-10T19:05:44Z,ECL,4828854,2026-12-10T20:00:00Z,STVV,Ajax,home,149,1,Vencedor al entretiempo,8/20 (40%),Últimos 20 partidos
+2026-12-10T19:05:44Z,ECL,4828854,2026-12-10T20:00:00Z,STVV,Ajax,home,150,1,Valla invicta,4 (20%),Últimos 20 partidos
+2026-12-10T19:05:44Z,ECL,4828854,2026-12-10T20:00:00Z,STVV,Ajax,home,153,2,Goles convertidos,1.95,Últimos 20 partidos
+2026-12-10T19:05:44Z,ECL,4828854,2026-12-10T20:00:00Z,STVV,Ajax,home,156,2,Goles recibidos,1.75,Últimos 20 partidos
+2026-12-10T19:05:44Z,ECL,4828854,2026-12-10T20:00:00Z,STVV,Ajax,home,159,2,Goles esperados,1.49,Últimos 20 partidos
+2026-12-10T19:05:44Z,ECL,4828854,2026-12-10T20:00:00Z,STVV,Ajax,home,162,2,Goles esperados recibidos,1.52,Últimos 20 partidos
+2026-12-10T19:05:44Z,ECL,4828854,2026-12-10T20:00:00Z,STVV,Ajax,home,165,2,Remates,15.15,Últimos 20 partidos
+2026-12-10T19:05:44Z,ECL,4828854,2026-12-10T20:00:00Z,STVV,Ajax,home,168,2,Remates al arco,5.2,Últimos 20 partidos
+2026-12-10T19:05:44Z,ECL,4828854,2026-12-10T20:00:00Z,STVV,Ajax,home,171,2,Saques de Esquina,5.75,Últimos 20 partidos
+2026-12-10T19:05:44Z,ECL,4828854,2026-12-10T20:00:00Z,STVV,Ajax,home,174,2,Tarjetas,1.9,Últimos 20 partidos
+2026-12-10T19:05:44Z,ECL,4828854,2026-12-10T20:00:00Z,STVV,Ajax,home,175,2,Penales convertidos/penales ejecutados,2/4,Últimos 20 partidos
+2026-12-10T19:05:44Z,ECL,4828854,2026-12-10T20:00:00Z,STVV,Ajax,away,141,1,Partidos ganados,17 (74%),Últimos 23 partidos
+2026-12-10T19:05:44Z,ECL,4828854,2026-12-10T20:00:00Z,STVV,Ajax,away,142,1,Ambos equipos marcaron,18 (78%),Últimos 23 partidos
+2026-12-10T19:05:44Z,ECL,4828854,2026-12-10T20:00:00Z,STVV,Ajax,away,143,1,Más de 2.5 goles,20 (87%),Últimos 23 partidos
+2026-12-10T19:05:44Z,ECL,4828854,2026-12-10T20:00:00Z,STVV,Ajax,away,144,1,Marcó primero,21/24 (88%),Últimos 23 partidos
+2026-12-10T19:05:44Z,ECL,4828854,2026-12-10T20:00:00Z,STVV,Ajax,away,146,1,Recibió gol primero,3/24 (12%),Últimos 23 partidos
+2026-12-10T19:05:44Z,ECL,4828854,2026-12-10T20:00:00Z,STVV,Ajax,away,148,1,Empató o Ganó,23 (100%),Últimos 23 partidos
+2026-12-10T19:05:44Z,ECL,4828854,2026-12-10T20:00:00Z,STVV,Ajax,away,149,1,Vencedor al entretiempo,16/24 (67%),Últimos 23 partidos
+2026-12-10T19:05:44Z,ECL,4828854,2026-12-10T20:00:00Z,STVV,Ajax,away,150,1,Valla invicta,6 (26%),Últimos 23 partidos
+2026-12-10T19:05:44Z,ECL,4828854,2026-12-10T20:00:00Z,STVV,Ajax,away,153,2,Goles convertidos,3,Últimos 23 partidos
+2026-12-10T19:05:44Z,ECL,4828854,2026-12-10T20:00:00Z,STVV,Ajax,away,156,2,Goles recibidos,1.17,Últimos 23 partidos
+2026-12-10T19:05:44Z,ECL,4828854,2026-12-10T20:00:00Z,STVV,Ajax,away,159,2,Goles esperados,2.18,Últimos 23 partidos
+2026-12-10T19:05:44Z,ECL,4828854,2026-12-10T20:00:00Z,STVV,Ajax,away,162,2,Goles esperados recibidos,1.05,Últimos 23 partidos
+2026-12-10T19:05:44Z,ECL,4828854,2026-12-10T20:00:00Z,STVV,Ajax,away,165,2,Remates,21.04,Últimos 23 partidos
+2026-12-10T19:05:44Z,ECL,4828854,2026-12-10T20:00:00Z,STVV,Ajax,away,168,2,Remates al arco,8.42,Últimos 23 partidos
+2026-12-10T19:05:44Z,ECL,4828854,2026-12-10T20:00:00Z,STVV,Ajax,away,171,2,Saques de Esquina,7.08,Últimos 23 partidos
+2026-12-10T19:05:44Z,ECL,4828854,2026-12-10T20:00:00Z,STVV,Ajax,away,174,2,Tarjetas,1.5,Últimos 23 partidos
+2026-12-10T19:05:44Z,ECL,4828854,2026-12-10T20:00:00Z,STVV,Ajax,away,175,2,Penales convertidos/penales ejecutados,1/3,Últimos 23 partidos
+2026-12-10T19:05:44Z,ECL,4828855,2026-12-10T20:00:00Z,HNK Hajduk Split,FC Nordsjælland,home,141,1,Partidos ganados,18 (67%),Últimos 27 partidos
+2026-12-10T19:05:44Z,ECL,4828855,2026-12-10T20:00:00Z,HNK Hajduk Split,FC Nordsjælland,home,142,1,Ambos equipos marcaron,11 (41%),Últimos 27 partidos
+2026-12-10T19:05:44Z,ECL,4828855,2026-12-10T20:00:00Z,HNK Hajduk Split,FC Nordsjælland,home,143,1,Más de 2.5 goles,17 (63%),Últimos 27 partidos
+2026-12-10T19:05:44Z,ECL,4828855,2026-12-10T20:00:00Z,HNK Hajduk Split,FC Nordsjælland,home,144,1,Marcó primero,20 (74%),Últimos 27 partidos
+2026-12-10T19:05:44Z,ECL,4828855,2026-12-10T20:00:00Z,HNK Hajduk Split,FC Nordsjælland,home,146,1,Recibió gol primero,7 (26%),Últimos 27 partidos
+2026-12-10T19:05:44Z,ECL,4828855,2026-12-10T20:00:00Z,HNK Hajduk Split,FC Nordsjælland,home,148,1,Empató o Ganó,21 (78%),Últimos 27 partidos
+2026-12-10T19:05:44Z,ECL,4828855,2026-12-10T20:00:00Z,HNK Hajduk Split,FC Nordsjælland,home,149,1,Vencedor al entretiempo,17 (63%),Últimos 27 partidos
+2026-12-10T19:05:44Z,ECL,4828855,2026-12-10T20:00:00Z,HNK Hajduk Split,FC Nordsjælland,home,150,1,Valla invicta,12 (44%),Últimos 27 partidos
+2026-12-10T19:05:44Z,ECL,4828855,2026-12-10T20:00:00Z,HNK Hajduk Split,FC Nordsjælland,home,153,2,Goles convertidos,2.11,Últimos 27 partidos
+2026-12-10T19:05:44Z,ECL,4828855,2026-12-10T20:00:00Z,HNK Hajduk Split,FC Nordsjælland,home,156,2,Goles recibidos,0.93,Últimos 27 partidos
+2026-12-10T19:05:44Z,ECL,4828855,2026-12-10T20:00:00Z,HNK Hajduk Split,FC Nordsjælland,home,159,2,Goles esperados,1.33,Últimos 27 partidos
+2026-12-10T19:05:44Z,ECL,4828855,2026-12-10T20:00:00Z,HNK Hajduk Split,FC Nordsjælland,home,162,2,Goles esperados recibidos,1.21,Últimos 27 partidos
+2026-12-10T19:05:44Z,ECL,4828855,2026-12-10T20:00:00Z,HNK Hajduk Split,FC Nordsjælland,home,165,2,Remates,13.15,Últimos 27 partidos
+2026-12-10T19:05:44Z,ECL,4828855,2026-12-10T20:00:00Z,HNK Hajduk Split,FC Nordsjælland,home,168,2,Remates al arco,5.19,Últimos 27 partidos
+2026-12-10T19:05:44Z,ECL,4828855,2026-12-10T20:00:00Z,HNK Hajduk Split,FC Nordsjælland,home,171,2,Saques de Esquina,5.54,Últimos 27 partidos
+2026-12-10T19:05:44Z,ECL,4828855,2026-12-10T20:00:00Z,HNK Hajduk Split,FC Nordsjælland,home,174,2,Tarjetas,2.04,Últimos 27 partidos
+2026-12-10T19:05:44Z,ECL,4828855,2026-12-10T20:00:00Z,HNK Hajduk Split,FC Nordsjælland,home,175,2,Penales convertidos/penales ejecutados,4/7,Últimos 27 partidos
+2026-12-10T19:05:44Z,ECL,4828855,2026-12-10T20:00:00Z,HNK Hajduk Split,FC Nordsjælland,away,141,1,Partidos ganados,17 (55%),Últimos 31 partidos
+2026-12-10T19:05:44Z,ECL,4828855,2026-12-10T20:00:00Z,HNK Hajduk Split,FC Nordsjælland,away,142,1,Ambos equipos marcaron,13 (42%),Últimos 31 partidos
+2026-12-10T19:05:44Z,ECL,4828855,2026-12-10T20:00:00Z,HNK Hajduk Split,FC Nordsjælland,away,143,1,Más de 2.5 goles,17 (55%),Últimos 31 partidos
+2026-12-10T19:05:44Z,ECL,4828855,2026-12-10T20:00:00Z,HNK Hajduk Split,FC Nordsjælland,away,144,1,Marcó primero,18 (58%),Últimos 31 partidos
+2026-12-10T19:05:44Z,ECL,4828855,2026-12-10T20:00:00Z,HNK Hajduk Split,FC Nordsjælland,away,146,1,Recibió gol primero,11 (35%),Últimos 31 partidos
+2026-12-10T19:05:44Z,ECL,4828855,2026-12-10T20:00:00Z,HNK Hajduk Split,FC Nordsjælland,away,148,1,Empató o Ganó,24 (77%),Últimos 31 partidos
+2026-12-10T19:05:44Z,ECL,4828855,2026-12-10T20:00:00Z,HNK Hajduk Split,FC Nordsjælland,away,149,1,Vencedor al entretiempo,12 (39%),Últimos 31 partidos
+2026-12-10T19:05:44Z,ECL,4828855,2026-12-10T20:00:00Z,HNK Hajduk Split,FC Nordsjælland,away,150,1,Valla invicta,14 (45%),Últimos 31 partidos
+2026-12-10T19:05:44Z,ECL,4828855,2026-12-10T20:00:00Z,HNK Hajduk Split,FC Nordsjælland,away,153,2,Goles convertidos,1.97,Últimos 31 partidos
+2026-12-10T19:05:44Z,ECL,4828855,2026-12-10T20:00:00Z,HNK Hajduk Split,FC Nordsjælland,away,156,2,Goles recibidos,1.1,Últimos 31 partidos
+2026-12-10T19:05:44Z,ECL,4828855,2026-12-10T20:00:00Z,HNK Hajduk Split,FC Nordsjælland,away,159,2,Goles esperados,1.77,Últimos 31 partidos
+2026-12-10T19:05:44Z,ECL,4828855,2026-12-10T20:00:00Z,HNK Hajduk Split,FC Nordsjælland,away,162,2,Goles esperados recibidos,1.61,Últimos 31 partidos
+2026-12-10T19:05:44Z,ECL,4828855,2026-12-10T20:00:00Z,HNK Hajduk Split,FC Nordsjælland,away,165,2,Remates,16.04,Últimos 31 partidos
+2026-12-10T19:05:44Z,ECL,4828855,2026-12-10T20:00:00Z,HNK Hajduk Split,FC Nordsjælland,away,168,2,Remates al arco,5.79,Últimos 31 partidos
+2026-12-10T19:05:44Z,ECL,4828855,2026-12-10T20:00:00Z,HNK Hajduk Split,FC Nordsjælland,away,171,2,Saques de Esquina,5.43,Últimos 31 partidos
+2026-12-10T19:05:44Z,ECL,4828855,2026-12-10T20:00:00Z,HNK Hajduk Split,FC Nordsjælland,away,174,2,Tarjetas,1.84,Últimos 31 partidos
+2026-12-10T19:05:44Z,ECL,4828855,2026-12-10T20:00:00Z,HNK Hajduk Split,FC Nordsjælland,away,175,2,Penales convertidos/penales ejecutados,1/3,Últimos 31 partidos
+2026-12-10T19:05:44Z,ECL,4828856,2026-12-10T20:00:00Z,Hearts,Borac Banjaluka,home,141,1,Partidos ganados,10 (38%),Últimos 26 partidos
+2026-12-10T19:05:44Z,ECL,4828856,2026-12-10T20:00:00Z,Hearts,Borac Banjaluka,home,142,1,Ambos equipos marcaron,18 (69%),Últimos 26 partidos
+2026-12-10T19:05:44Z,ECL,4828856,2026-12-10T20:00:00Z,Hearts,Borac Banjaluka,home,143,1,Más de 2.5 goles,20 (77%),Últimos 26 partidos
+2026-12-10T19:05:44Z,ECL,4828856,2026-12-10T20:00:00Z,Hearts,Borac Banjaluka,home,144,1,Marcó primero,12/26 (46%),Últimos 26 partidos
+2026-12-10T19:05:44Z,ECL,4828856,2026-12-10T20:00:00Z,Hearts,Borac Banjaluka,home,146,1,Recibió gol primero,14/26 (54%),Últimos 26 partidos
+2026-12-10T19:05:44Z,ECL,4828856,2026-12-10T20:00:00Z,Hearts,Borac Banjaluka,home,148,1,Empató o Ganó,15 (58%),Últimos 26 partidos
+2026-12-10T19:05:44Z,ECL,4828856,2026-12-10T20:00:00Z,Hearts,Borac Banjaluka,home,149,1,Vencedor al entretiempo,9 (35%),Últimos 26 partidos
+2026-12-10T19:05:44Z,ECL,4828856,2026-12-10T20:00:00Z,Hearts,Borac Banjaluka,home,150,1,Valla invicta,5 (19%),Últimos 26 partidos
+2026-12-10T19:05:44Z,ECL,4828856,2026-12-10T20:00:00Z,Hearts,Borac Banjaluka,home,153,2,Goles convertidos,2.12,Últimos 26 partidos
+2026-12-10T19:05:44Z,ECL,4828856,2026-12-10T20:00:00Z,Hearts,Borac Banjaluka,home,156,2,Goles recibidos,1.92,Últimos 26 partidos
+2026-12-10T19:05:44Z,ECL,4828856,2026-12-10T20:00:00Z,Hearts,Borac Banjaluka,home,159,2,Goles esperados,1.01,Últimos 26 partidos
+2026-12-10T19:05:44Z,ECL,4828856,2026-12-10T20:00:00Z,Hearts,Borac Banjaluka,home,162,2,Goles esperados recibidos,1.74,Últimos 26 partidos
+2026-12-10T19:05:44Z,ECL,4828856,2026-12-10T20:00:00Z,Hearts,Borac Banjaluka,home,165,2,Remates,15.73,Últimos 26 partidos
+2026-12-10T19:05:44Z,ECL,4828856,2026-12-10T20:00:00Z,Hearts,Borac Banjaluka,home,168,2,Remates al arco,5.35,Últimos 26 partidos
+2026-12-10T19:05:44Z,ECL,4828856,2026-12-10T20:00:00Z,Hearts,Borac Banjaluka,home,171,2,Saques de Esquina,5.81,Últimos 26 partidos
+2026-12-10T19:05:44Z,ECL,4828856,2026-12-10T20:00:00Z,Hearts,Borac Banjaluka,home,174,2,Tarjetas,1.85,Últimos 26 partidos
+2026-12-10T19:05:44Z,ECL,4828856,2026-12-10T20:00:00Z,Hearts,Borac Banjaluka,home,175,2,Penales convertidos/penales ejecutados,8/8,Últimos 26 partidos
+2026-12-10T19:05:44Z,ECL,4828856,2026-12-10T20:00:00Z,Hearts,Borac Banjaluka,away,141,1,Partidos ganados,18 (67%),Últimos 27 partidos
+2026-12-10T19:05:44Z,ECL,4828856,2026-12-10T20:00:00Z,Hearts,Borac Banjaluka,away,142,1,Ambos equipos marcaron,14 (52%),Últimos 27 partidos
+2026-12-10T19:05:44Z,ECL,4828856,2026-12-10T20:00:00Z,Hearts,Borac Banjaluka,away,143,1,Más de 2.5 goles,15 (56%),Últimos 27 partidos
+2026-12-10T19:05:44Z,ECL,4828856,2026-12-10T20:00:00Z,Hearts,Borac Banjaluka,away,144,1,Marcó primero,9/13 (69%),Últimos 27 partidos
+2026-12-10T19:05:44Z,ECL,4828856,2026-12-10T20:00:00Z,Hearts,Borac Banjaluka,away,146,1,Recibió gol primero,4/13 (31%),Últimos 27 partidos
+2026-12-10T19:05:44Z,ECL,4828856,2026-12-10T20:00:00Z,Hearts,Borac Banjaluka,away,148,1,Empató o Ganó,22 (81%),Últimos 27 partidos
+2026-12-10T19:05:44Z,ECL,4828856,2026-12-10T20:00:00Z,Hearts,Borac Banjaluka,away,149,1,Vencedor al entretiempo,15 (56%),Últimos 27 partidos
+2026-12-10T19:05:44Z,ECL,4828856,2026-12-10T20:00:00Z,Hearts,Borac Banjaluka,away,150,1,Valla invicta,5 (19%),Últimos 27 partidos
+2026-12-10T19:05:44Z,ECL,4828856,2026-12-10T20:00:00Z,Hearts,Borac Banjaluka,away,153,2,Goles convertidos,2.04,Últimos 27 partidos
+2026-12-10T19:05:44Z,ECL,4828856,2026-12-10T20:00:00Z,Hearts,Borac Banjaluka,away,156,2,Goles recibidos,1.11,Últimos 27 partidos
+2026-12-10T19:05:44Z,ECL,4828856,2026-12-10T20:00:00Z,Hearts,Borac Banjaluka,away,159,2,Goles esperados,1.41,Últimos 27 partidos
+2026-12-10T19:05:44Z,ECL,4828856,2026-12-10T20:00:00Z,Hearts,Borac Banjaluka,away,162,2,Goles esperados recibidos,2.02,Últimos 27 partidos
+2026-12-10T19:05:44Z,ECL,4828856,2026-12-10T20:00:00Z,Hearts,Borac Banjaluka,away,165,2,Remates,12.74,Últimos 27 partidos
+2026-12-10T19:05:44Z,ECL,4828856,2026-12-10T20:00:00Z,Hearts,Borac Banjaluka,away,168,2,Remates al arco,5.63,Últimos 27 partidos
+2026-12-10T19:05:44Z,ECL,4828856,2026-12-10T20:00:00Z,Hearts,Borac Banjaluka,away,171,2,Saques de Esquina,5.3,Últimos 27 partidos
+2026-12-10T19:05:44Z,ECL,4828856,2026-12-10T20:00:00Z,Hearts,Borac Banjaluka,away,174,2,Tarjetas,1.56,Últimos 27 partidos
+2026-12-10T19:05:44Z,ECL,4828856,2026-12-10T20:00:00Z,Hearts,Borac Banjaluka,away,175,2,Penales convertidos/penales ejecutados,1/1,Últimos 27 partidos
+2026-12-10T19:05:44Z,ECL,4828857,2026-12-10T20:00:00Z,FC Thun,KAA Gent,home,141,1,Partidos ganados,4 (15%),Últimos 27 partidos
+2026-12-10T19:05:44Z,ECL,4828857,2026-12-10T20:00:00Z,FC Thun,KAA Gent,home,142,1,Ambos equipos marcaron,18 (67%),Últimos 27 partidos
+2026-12-10T19:05:44Z,ECL,4828857,2026-12-10T20:00:00Z,FC Thun,KAA Gent,home,143,1,Más de 2.5 goles,22 (81%),Últimos 27 partidos
+2026-12-10T19:05:44Z,ECL,4828857,2026-12-10T20:00:00Z,FC Thun,KAA Gent,home,144,1,Marcó primero,7 (26%),Últimos 27 partidos
+2026-12-10T19:05:44Z,ECL,4828857,2026-12-10T20:00:00Z,FC Thun,KAA Gent,home,146,1,Recibió gol primero,12 (44%),Últimos 27 partidos
+2026-12-10T19:05:44Z,ECL,4828857,2026-12-10T20:00:00Z,FC Thun,KAA Gent,home,148,1,Empató o Ganó,8 (30%),Últimos 27 partidos
+2026-12-10T19:05:44Z,ECL,4828857,2026-12-10T20:00:00Z,FC Thun,KAA Gent,home,149,1,Vencedor al entretiempo,3 (11%),Últimos 27 partidos
+2026-12-10T19:05:44Z,ECL,4828857,2026-12-10T20:00:00Z,FC Thun,KAA Gent,home,150,1,Valla invicta,1 (4%),Últimos 27 partidos
+2026-12-10T19:05:44Z,ECL,4828857,2026-12-10T20:00:00Z,FC Thun,KAA Gent,home,153,2,Goles convertidos,2.04,Últimos 27 partidos
+2026-12-10T19:05:44Z,ECL,4828857,2026-12-10T20:00:00Z,FC Thun,KAA Gent,home,156,2,Goles recibidos,2.37,Últimos 27 partidos
+2026-12-10T19:05:44Z,ECL,4828857,2026-12-10T20:00:00Z,FC Thun,KAA Gent,home,159,2,Goles esperados,1.01,Últimos 27 partidos
+2026-12-10T19:05:44Z,ECL,4828857,2026-12-10T20:00:00Z,FC Thun,KAA Gent,home,162,2,Goles esperados recibidos,1.82,Últimos 27 partidos
+2026-12-10T19:05:44Z,ECL,4828857,2026-12-10T20:00:00Z,FC Thun,KAA Gent,home,165,2,Remates,14.48,Últimos 27 partidos
+2026-12-10T19:05:44Z,ECL,4828857,2026-12-10T20:00:00Z,FC Thun,KAA Gent,home,168,2,Remates al arco,4.84,Últimos 27 partidos
+2026-12-10T19:05:44Z,ECL,4828857,2026-12-10T20:00:00Z,FC Thun,KAA Gent,home,171,2,Saques de Esquina,4.88,Últimos 27 partidos
+2026-12-10T19:05:44Z,ECL,4828857,2026-12-10T20:00:00Z,FC Thun,KAA Gent,home,174,2,Tarjetas,2.15,Últimos 27 partidos
+2026-12-10T19:05:44Z,ECL,4828857,2026-12-10T20:00:00Z,FC Thun,KAA Gent,home,175,2,Penales convertidos/penales ejecutados,2/2,Últimos 27 partidos
+2026-12-10T19:05:44Z,ECL,4828857,2026-12-10T20:00:00Z,FC Thun,KAA Gent,away,141,1,Partidos ganados,11 (50%),Últimos 22 partidos
+2026-12-10T19:05:44Z,ECL,4828857,2026-12-10T20:00:00Z,FC Thun,KAA Gent,away,142,1,Ambos equipos marcaron,8 (36%),Últimos 22 partidos
+2026-12-10T19:05:44Z,ECL,4828857,2026-12-10T20:00:00Z,FC Thun,KAA Gent,away,143,1,Más de 2.5 goles,8 (36%),Últimos 22 partidos
+2026-12-10T19:05:44Z,ECL,4828857,2026-12-10T20:00:00Z,FC Thun,KAA Gent,away,144,1,Marcó primero,13 (59%),Últimos 22 partidos
+2026-12-10T19:05:44Z,ECL,4828857,2026-12-10T20:00:00Z,FC Thun,KAA Gent,away,146,1,Recibió gol primero,5 (23%),Últimos 22 partidos
+2026-12-10T19:05:44Z,ECL,4828857,2026-12-10T20:00:00Z,FC Thun,KAA Gent,away,148,1,Empató o Ganó,18 (82%),Últimos 22 partidos
+2026-12-10T19:05:44Z,ECL,4828857,2026-12-10T20:00:00Z,FC Thun,KAA Gent,away,149,1,Vencedor al entretiempo,9 (41%),Últimos 22 partidos
+2026-12-10T19:05:44Z,ECL,4828857,2026-12-10T20:00:00Z,FC Thun,KAA Gent,away,150,1,Valla invicta,11 (50%),Últimos 22 partidos
+2026-12-10T19:05:44Z,ECL,4828857,2026-12-10T20:00:00Z,FC Thun,KAA Gent,away,153,2,Goles convertidos,1.32,Últimos 22 partidos
+2026-12-10T19:05:44Z,ECL,4828857,2026-12-10T20:00:00Z,FC Thun,KAA Gent,away,156,2,Goles recibidos,0.82,Últimos 22 partidos
+2026-12-10T19:05:44Z,ECL,4828857,2026-12-10T20:00:00Z,FC Thun,KAA Gent,away,159,2,Goles esperados,1.12,Últimos 22 partidos
+2026-12-10T19:05:44Z,ECL,4828857,2026-12-10T20:00:00Z,FC Thun,KAA Gent,away,162,2,Goles esperados recibidos,0.9,Últimos 22 partidos
+2026-12-10T19:05:44Z,ECL,4828857,2026-12-10T20:00:00Z,FC Thun,KAA Gent,away,165,2,Remates,12.19,Últimos 22 partidos
+2026-12-10T19:05:44Z,ECL,4828857,2026-12-10T20:00:00Z,FC Thun,KAA Gent,away,168,2,Remates al arco,4.24,Últimos 22 partidos
+2026-12-10T19:05:44Z,ECL,4828857,2026-12-10T20:00:00Z,FC Thun,KAA Gent,away,171,2,Saques de Esquina,4.86,Últimos 22 partidos
+2026-12-10T19:05:44Z,ECL,4828857,2026-12-10T20:00:00Z,FC Thun,KAA Gent,away,174,2,Tarjetas,1.59,Últimos 22 partidos
+2026-12-10T19:05:44Z,ECL,4828857,2026-12-10T20:00:00Z,FC Thun,KAA Gent,away,175,2,Penales convertidos/penales ejecutados,1/1,Últimos 22 partidos
+2026-12-10T19:05:44Z,ECL,4828858,2026-12-10T20:00:00Z,Brighton,Monaco,home,141,1,Partidos ganados,10 (50%),Últimos 20 partidos
+2026-12-10T19:05:44Z,ECL,4828858,2026-12-10T20:00:00Z,Brighton,Monaco,home,142,1,Ambos equipos marcaron,4 (20%),Últimos 20 partidos
+2026-12-10T19:05:44Z,ECL,4828858,2026-12-10T20:00:00Z,Brighton,Monaco,home,143,1,Más de 2.5 goles,8 (40%),Últimos 20 partidos
+2026-12-10T19:05:44Z,ECL,4828858,2026-12-10T20:00:00Z,Brighton,Monaco,home,144,1,Marcó primero,10 (50%),Últimos 20 partidos
+2026-12-10T19:05:44Z,ECL,4828858,2026-12-10T20:00:00Z,Brighton,Monaco,home,146,1,Recibió gol primero,6 (30%),Últimos 20 partidos
+2026-12-10T19:05:44Z,ECL,4828858,2026-12-10T20:00:00Z,Brighton,Monaco,home,148,1,Empató o Ganó,16 (80%),Últimos 20 partidos
+2026-12-10T19:05:44Z,ECL,4828858,2026-12-10T20:00:00Z,Brighton,Monaco,home,149,1,Vencedor al entretiempo,7 (35%),Últimos 20 partidos
+2026-12-10T19:05:44Z,ECL,4828858,2026-12-10T20:00:00Z,Brighton,Monaco,home,150,1,Valla invicta,13 (65%),Últimos 20 partidos
+2026-12-10T19:05:44Z,ECL,4828858,2026-12-10T20:00:00Z,Brighton,Monaco,home,153,2,Goles convertidos,1.85,Últimos 20 partidos
+2026-12-10T19:05:44Z,ECL,4828858,2026-12-10T20:00:00Z,Brighton,Monaco,home,156,2,Goles recibidos,0.7,Últimos 20 partidos
+2026-12-10T19:05:44Z,ECL,4828858,2026-12-10T20:00:00Z,Brighton,Monaco,home,159,2,Goles esperados,1.9,Últimos 20 partidos
+2026-12-10T19:05:44Z,ECL,4828858,2026-12-10T20:00:00Z,Brighton,Monaco,home,162,2,Goles esperados recibidos,1.1,Últimos 20 partidos
+2026-12-10T19:05:44Z,ECL,4828858,2026-12-10T20:00:00Z,Brighton,Monaco,home,165,2,Remates,18.45,Últimos 20 partidos
+2026-12-10T19:05:44Z,ECL,4828858,2026-12-10T20:00:00Z,Brighton,Monaco,home,168,2,Remates al arco,5.4,Últimos 20 partidos
+2026-12-10T19:05:44Z,ECL,4828858,2026-12-10T20:00:00Z,Brighton,Monaco,home,171,2,Saques de Esquina,5.6,Últimos 20 partidos
+2026-12-10T19:05:44Z,ECL,4828858,2026-12-10T20:00:00Z,Brighton,Monaco,home,174,2,Tarjetas,2.45,Últimos 20 partidos
+2026-12-10T19:05:44Z,ECL,4828858,2026-12-10T20:00:00Z,Brighton,Monaco,home,175,2,Penales convertidos/penales ejecutados,2/2,Últimos 20 partidos
+2026-12-10T19:05:44Z,ECL,4828858,2026-12-10T20:00:00Z,Brighton,Monaco,away,141,1,Partidos ganados,12 (67%),Últimos 18 partidos
+2026-12-10T19:05:44Z,ECL,4828858,2026-12-10T20:00:00Z,Brighton,Monaco,away,142,1,Ambos equipos marcaron,14 (78%),Últimos 18 partidos
+2026-12-10T19:05:44Z,ECL,4828858,2026-12-10T20:00:00Z,Brighton,Monaco,away,143,1,Más de 2.5 goles,11 (61%),Últimos 18 partidos
+2026-12-10T19:05:44Z,ECL,4828858,2026-12-10T20:00:00Z,Brighton,Monaco,away,144,1,Marcó primero,10 (56%),Últimos 18 partidos
+2026-12-10T19:05:44Z,ECL,4828858,2026-12-10T20:00:00Z,Brighton,Monaco,away,146,1,Recibió gol primero,8 (44%),Últimos 18 partidos
+2026-12-10T19:05:44Z,ECL,4828858,2026-12-10T20:00:00Z,Brighton,Monaco,away,148,1,Empató o Ganó,17 (94%),Últimos 18 partidos
+2026-12-10T19:05:44Z,ECL,4828858,2026-12-10T20:00:00Z,Brighton,Monaco,away,149,1,Vencedor al entretiempo,10 (56%),Últimos 18 partidos
+2026-12-10T19:05:44Z,ECL,4828858,2026-12-10T20:00:00Z,Brighton,Monaco,away,150,1,Valla invicta,4 (22%),Últimos 18 partidos
+2026-12-10T19:05:44Z,ECL,4828858,2026-12-10T20:00:00Z,Brighton,Monaco,away,153,2,Goles convertidos,2,Últimos 18 partidos
+2026-12-10T19:05:44Z,ECL,4828858,2026-12-10T20:00:00Z,Brighton,Monaco,away,156,2,Goles recibidos,1.06,Últimos 18 partidos
+2026-12-10T19:05:44Z,ECL,4828858,2026-12-10T20:00:00Z,Brighton,Monaco,away,159,2,Goles esperados,1.36,Últimos 18 partidos
+2026-12-10T19:05:44Z,ECL,4828858,2026-12-10T20:00:00Z,Brighton,Monaco,away,162,2,Goles esperados recibidos,1.05,Últimos 18 partidos
+2026-12-10T19:05:44Z,ECL,4828858,2026-12-10T20:00:00Z,Brighton,Monaco,away,165,2,Remates,12.22,Últimos 18 partidos
+2026-12-10T19:05:44Z,ECL,4828858,2026-12-10T20:00:00Z,Brighton,Monaco,away,168,2,Remates al arco,4.83,Últimos 18 partidos
+2026-12-10T19:05:44Z,ECL,4828858,2026-12-10T20:00:00Z,Brighton,Monaco,away,171,2,Saques de Esquina,4.39,Últimos 18 partidos
+2026-12-10T19:05:44Z,ECL,4828858,2026-12-10T20:00:00Z,Brighton,Monaco,away,174,2,Tarjetas,1.67,Últimos 18 partidos
+2026-12-10T19:05:44Z,ECL,4828858,2026-12-10T20:00:00Z,Brighton,Monaco,away,175,2,Penales convertidos/penales ejecutados,1/1,Últimos 18 partidos
+2026-12-10T19:05:44Z,ECL,4828860,2026-12-10T20:00:00Z,Aarhus,Twente,home,141,1,Partidos ganados,8 (50%),Últimos 16 partidos
+2026-12-10T19:05:44Z,ECL,4828860,2026-12-10T20:00:00Z,Aarhus,Twente,home,142,1,Ambos equipos marcaron,10 (62%),Últimos 16 partidos
+2026-12-10T19:05:44Z,ECL,4828860,2026-12-10T20:00:00Z,Aarhus,Twente,home,143,1,Más de 2.5 goles,10 (62%),Últimos 16 partidos
+2026-12-10T19:05:44Z,ECL,4828860,2026-12-10T20:00:00Z,Aarhus,Twente,home,144,1,Marcó primero,9 (56%),Últimos 16 partidos
+2026-12-10T19:05:44Z,ECL,4828860,2026-12-10T20:00:00Z,Aarhus,Twente,home,146,1,Recibió gol primero,5 (31%),Últimos 16 partidos
+2026-12-10T19:05:44Z,ECL,4828860,2026-12-10T20:00:00Z,Aarhus,Twente,home,148,1,Empató o Ganó,14 (88%),Últimos 16 partidos
+2026-12-10T19:05:44Z,ECL,4828860,2026-12-10T20:00:00Z,Aarhus,Twente,home,149,1,Vencedor al entretiempo,7 (44%),Últimos 16 partidos
+2026-12-10T19:05:44Z,ECL,4828860,2026-12-10T20:00:00Z,Aarhus,Twente,home,150,1,Valla invicta,4 (25%),Últimos 16 partidos
+2026-12-10T19:05:44Z,ECL,4828860,2026-12-10T20:00:00Z,Aarhus,Twente,home,153,2,Goles convertidos,2,Últimos 16 partidos
+2026-12-10T19:05:44Z,ECL,4828860,2026-12-10T20:00:00Z,Aarhus,Twente,home,156,2,Goles recibidos,1.06,Últimos 16 partidos
+2026-12-10T19:05:44Z,ECL,4828860,2026-12-10T20:00:00Z,Aarhus,Twente,home,159,2,Goles esperados,1.41,Últimos 16 partidos
+2026-12-10T19:05:44Z,ECL,4828860,2026-12-10T20:00:00Z,Aarhus,Twente,home,162,2,Goles esperados recibidos,1.71,Últimos 16 partidos
+2026-12-10T19:05:44Z,ECL,4828860,2026-12-10T20:00:00Z,Aarhus,Twente,home,165,2,Remates,15.29,Últimos 16 partidos
+2026-12-10T19:05:44Z,ECL,4828860,2026-12-10T20:00:00Z,Aarhus,Twente,home,168,2,Remates al arco,4.71,Últimos 16 partidos
+2026-12-10T19:05:44Z,ECL,4828860,2026-12-10T20:00:00Z,Aarhus,Twente,home,171,2,Saques de Esquina,5.5,Últimos 16 partidos
+2026-12-10T19:05:44Z,ECL,4828860,2026-12-10T20:00:00Z,Aarhus,Twente,home,174,2,Tarjetas,1.12,Últimos 16 partidos
+2026-12-10T19:05:44Z,ECL,4828860,2026-12-10T20:00:00Z,Aarhus,Twente,home,175,2,Penales convertidos/penales ejecutados,2/2,Últimos 16 partidos
+2026-12-10T19:05:44Z,ECL,4828860,2026-12-10T20:00:00Z,Aarhus,Twente,away,141,1,Partidos ganados,13 (54%),Últimos 24 partidos
+2026-12-10T19:05:44Z,ECL,4828860,2026-12-10T20:00:00Z,Aarhus,Twente,away,142,1,Ambos equipos marcaron,16 (67%),Últimos 24 partidos
+2026-12-10T19:05:44Z,ECL,4828860,2026-12-10T20:00:00Z,Aarhus,Twente,away,143,1,Más de 2.5 goles,17 (71%),Últimos 24 partidos
+2026-12-10T19:05:44Z,ECL,4828860,2026-12-10T20:00:00Z,Aarhus,Twente,away,144,1,Marcó primero,12 (50%),Últimos 24 partidos
+2026-12-10T19:05:44Z,ECL,4828860,2026-12-10T20:00:00Z,Aarhus,Twente,away,146,1,Recibió gol primero,12 (50%),Últimos 24 partidos
+2026-12-10T19:05:44Z,ECL,4828860,2026-12-10T20:00:00Z,Aarhus,Twente,away,148,1,Empató o Ganó,18 (75%),Últimos 24 partidos
+2026-12-10T19:05:44Z,ECL,4828860,2026-12-10T20:00:00Z,Aarhus,Twente,away,149,1,Vencedor al entretiempo,7 (29%),Últimos 24 partidos
+2026-12-10T19:05:44Z,ECL,4828860,2026-12-10T20:00:00Z,Aarhus,Twente,away,150,1,Valla invicta,6 (25%),Últimos 24 partidos
+2026-12-10T19:05:44Z,ECL,4828860,2026-12-10T20:00:00Z,Aarhus,Twente,away,153,2,Goles convertidos,2.38,Últimos 24 partidos
+2026-12-10T19:05:44Z,ECL,4828860,2026-12-10T20:00:00Z,Aarhus,Twente,away,156,2,Goles recibidos,1.21,Últimos 24 partidos
+2026-12-10T19:05:44Z,ECL,4828860,2026-12-10T20:00:00Z,Aarhus,Twente,away,159,2,Goles esperados,2.19,Últimos 24 partidos
+2026-12-10T19:05:44Z,ECL,4828860,2026-12-10T20:00:00Z,Aarhus,Twente,away,162,2,Goles esperados recibidos,0.93,Últimos 24 partidos
+2026-12-10T19:05:44Z,ECL,4828860,2026-12-10T20:00:00Z,Aarhus,Twente,away,165,2,Remates,20.5,Últimos 24 partidos
+2026-12-10T19:05:44Z,ECL,4828860,2026-12-10T20:00:00Z,Aarhus,Twente,away,168,2,Remates al arco,7.29,Últimos 24 partidos
+2026-12-10T19:05:44Z,ECL,4828860,2026-12-10T20:00:00Z,Aarhus,Twente,away,171,2,Saques de Esquina,6.83,Últimos 24 partidos
+2026-12-10T19:05:44Z,ECL,4828860,2026-12-10T20:00:00Z,Aarhus,Twente,away,174,2,Tarjetas,1.62,Últimos 24 partidos
+2026-12-10T19:05:44Z,ECL,4828860,2026-12-10T20:00:00Z,Aarhus,Twente,away,175,2,Penales convertidos/penales ejecutados,4/5,Últimos 24 partidos
