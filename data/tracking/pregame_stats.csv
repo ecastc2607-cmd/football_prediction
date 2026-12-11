@@ -6663,3 +6663,37 @@ fetched_at,competition,game_id,utc_date,home_team,away_team,side,stat_id,group,n
 2026-12-11T16:45:33Z,FL1,4735180,2026-12-11T19:45:00Z,Auxerre,Toulouse,away,171,2,Saques de Esquina,4.23,Últimos 13 partidos
 2026-12-11T16:45:33Z,FL1,4735180,2026-12-11T19:45:00Z,Auxerre,Toulouse,away,174,2,Tarjetas,1.92,Últimos 13 partidos
 2026-12-11T16:45:33Z,FL1,4735180,2026-12-11T19:45:00Z,Auxerre,Toulouse,away,175,2,Penales convertidos/penales ejecutados,3/3,Últimos 13 partidos
+2026-12-11T17:00:32Z,PD,4750758,2026-12-11T20:00:00Z,Elche,Sevilla,home,141,1,Partidos ganados,3 (17%),Últimos 18 partidos
+2026-12-11T17:00:32Z,PD,4750758,2026-12-11T20:00:00Z,Elche,Sevilla,home,142,1,Ambos equipos marcaron,11 (61%),Últimos 18 partidos
+2026-12-11T17:00:32Z,PD,4750758,2026-12-11T20:00:00Z,Elche,Sevilla,home,143,1,Más de 2.5 goles,9 (50%),Últimos 18 partidos
+2026-12-11T17:00:32Z,PD,4750758,2026-12-11T20:00:00Z,Elche,Sevilla,home,144,1,Marcó primero,5 (28%),Últimos 18 partidos
+2026-12-11T17:00:32Z,PD,4750758,2026-12-11T20:00:00Z,Elche,Sevilla,home,146,1,Recibió gol primero,11 (61%),Últimos 18 partidos
+2026-12-11T17:00:32Z,PD,4750758,2026-12-11T20:00:00Z,Elche,Sevilla,home,148,1,Empató o Ganó,9 (50%),Últimos 18 partidos
+2026-12-11T17:00:32Z,PD,4750758,2026-12-11T20:00:00Z,Elche,Sevilla,home,149,1,Vencedor al entretiempo,3 (17%),Últimos 18 partidos
+2026-12-11T17:00:32Z,PD,4750758,2026-12-11T20:00:00Z,Elche,Sevilla,home,150,1,Valla invicta,3 (17%),Últimos 18 partidos
+2026-12-11T17:00:32Z,PD,4750758,2026-12-11T20:00:00Z,Elche,Sevilla,home,153,2,Goles convertidos,1.33,Últimos 18 partidos
+2026-12-11T17:00:32Z,PD,4750758,2026-12-11T20:00:00Z,Elche,Sevilla,home,156,2,Goles recibidos,1.78,Últimos 18 partidos
+2026-12-11T17:00:32Z,PD,4750758,2026-12-11T20:00:00Z,Elche,Sevilla,home,159,2,Goles esperados,1.35,Últimos 18 partidos
+2026-12-11T17:00:32Z,PD,4750758,2026-12-11T20:00:00Z,Elche,Sevilla,home,162,2,Goles esperados recibidos,1.59,Últimos 18 partidos
+2026-12-11T17:00:32Z,PD,4750758,2026-12-11T20:00:00Z,Elche,Sevilla,home,165,2,Remates,13.06,Últimos 18 partidos
+2026-12-11T17:00:32Z,PD,4750758,2026-12-11T20:00:00Z,Elche,Sevilla,home,168,2,Remates al arco,4.71,Últimos 18 partidos
+2026-12-11T17:00:32Z,PD,4750758,2026-12-11T20:00:00Z,Elche,Sevilla,home,171,2,Saques de Esquina,5.53,Últimos 18 partidos
+2026-12-11T17:00:32Z,PD,4750758,2026-12-11T20:00:00Z,Elche,Sevilla,home,174,2,Tarjetas,2.67,Últimos 18 partidos
+2026-12-11T17:00:32Z,PD,4750758,2026-12-11T20:00:00Z,Elche,Sevilla,home,175,2,Penales convertidos/penales ejecutados,4/4,Últimos 18 partidos
+2026-12-11T17:00:32Z,PD,4750758,2026-12-11T20:00:00Z,Elche,Sevilla,away,141,1,Partidos ganados,9 (53%),Últimos 17 partidos
+2026-12-11T17:00:32Z,PD,4750758,2026-12-11T20:00:00Z,Elche,Sevilla,away,142,1,Ambos equipos marcaron,12 (71%),Últimos 17 partidos
+2026-12-11T17:00:32Z,PD,4750758,2026-12-11T20:00:00Z,Elche,Sevilla,away,143,1,Más de 2.5 goles,11 (65%),Últimos 17 partidos
+2026-12-11T17:00:32Z,PD,4750758,2026-12-11T20:00:00Z,Elche,Sevilla,away,144,1,Marcó primero,12 (71%),Últimos 17 partidos
+2026-12-11T17:00:32Z,PD,4750758,2026-12-11T20:00:00Z,Elche,Sevilla,away,146,1,Recibió gol primero,4 (24%),Últimos 17 partidos
+2026-12-11T17:00:32Z,PD,4750758,2026-12-11T20:00:00Z,Elche,Sevilla,away,148,1,Empató o Ganó,13 (76%),Últimos 17 partidos
+2026-12-11T17:00:32Z,PD,4750758,2026-12-11T20:00:00Z,Elche,Sevilla,away,149,1,Vencedor al entretiempo,8 (47%),Últimos 17 partidos
+2026-12-11T17:00:32Z,PD,4750758,2026-12-11T20:00:00Z,Elche,Sevilla,away,150,1,Valla invicta,5 (29%),Últimos 17 partidos
+2026-12-11T17:00:32Z,PD,4750758,2026-12-11T20:00:00Z,Elche,Sevilla,away,153,2,Goles convertidos,2.29,Últimos 17 partidos
+2026-12-11T17:00:32Z,PD,4750758,2026-12-11T20:00:00Z,Elche,Sevilla,away,156,2,Goles recibidos,1.41,Últimos 17 partidos
+2026-12-11T17:00:32Z,PD,4750758,2026-12-11T20:00:00Z,Elche,Sevilla,away,159,2,Goles esperados,1.54,Últimos 17 partidos
+2026-12-11T17:00:32Z,PD,4750758,2026-12-11T20:00:00Z,Elche,Sevilla,away,162,2,Goles esperados recibidos,1.11,Últimos 17 partidos
+2026-12-11T17:00:32Z,PD,4750758,2026-12-11T20:00:00Z,Elche,Sevilla,away,165,2,Remates,14.76,Últimos 17 partidos
+2026-12-11T17:00:32Z,PD,4750758,2026-12-11T20:00:00Z,Elche,Sevilla,away,168,2,Remates al arco,5.65,Últimos 17 partidos
+2026-12-11T17:00:32Z,PD,4750758,2026-12-11T20:00:00Z,Elche,Sevilla,away,171,2,Saques de Esquina,4,Últimos 17 partidos
+2026-12-11T17:00:32Z,PD,4750758,2026-12-11T20:00:00Z,Elche,Sevilla,away,174,2,Tarjetas,3.12,Últimos 17 partidos
+2026-12-11T17:00:32Z,PD,4750758,2026-12-11T20:00:00Z,Elche,Sevilla,away,175,2,Penales convertidos/penales ejecutados,4/5,Últimos 17 partidos
