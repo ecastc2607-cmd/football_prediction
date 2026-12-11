@@ -6561,3 +6561,37 @@ fetched_at,competition,game_id,utc_date,home_team,away_team,side,stat_id,group,n
 2026-12-10T19:05:44Z,ECL,4828860,2026-12-10T20:00:00Z,Aarhus,Twente,away,171,2,Saques de Esquina,6.83,Últimos 24 partidos
 2026-12-10T19:05:44Z,ECL,4828860,2026-12-10T20:00:00Z,Aarhus,Twente,away,174,2,Tarjetas,1.62,Últimos 24 partidos
 2026-12-10T19:05:44Z,ECL,4828860,2026-12-10T20:00:00Z,Aarhus,Twente,away,175,2,Penales convertidos/penales ejecutados,4/5,Últimos 24 partidos
+2026-12-11T16:30:34Z,BL1,4755312,2026-12-11T19:30:00Z,Hamburger SV,Schalke 04,home,141,1,Partidos ganados,6 (43%),Últimos 14 partidos
+2026-12-11T16:30:34Z,BL1,4755312,2026-12-11T19:30:00Z,Hamburger SV,Schalke 04,home,142,1,Ambos equipos marcaron,6 (43%),Últimos 14 partidos
+2026-12-11T16:30:34Z,BL1,4755312,2026-12-11T19:30:00Z,Hamburger SV,Schalke 04,home,143,1,Más de 2.5 goles,10 (71%),Últimos 14 partidos
+2026-12-11T16:30:34Z,BL1,4755312,2026-12-11T19:30:00Z,Hamburger SV,Schalke 04,home,144,1,Marcó primero,6/14 (43%),Últimos 14 partidos
+2026-12-11T16:30:34Z,BL1,4755312,2026-12-11T19:30:00Z,Hamburger SV,Schalke 04,home,146,1,Recibió gol primero,7/14 (50%),Últimos 14 partidos
+2026-12-11T16:30:34Z,BL1,4755312,2026-12-11T19:30:00Z,Hamburger SV,Schalke 04,home,148,1,Empató o Ganó,7 (50%),Últimos 14 partidos
+2026-12-11T16:30:34Z,BL1,4755312,2026-12-11T19:30:00Z,Hamburger SV,Schalke 04,home,149,1,Vencedor al entretiempo,2/14 (14%),Últimos 14 partidos
+2026-12-11T16:30:34Z,BL1,4755312,2026-12-11T19:30:00Z,Hamburger SV,Schalke 04,home,150,1,Valla invicta,3 (21%),Últimos 14 partidos
+2026-12-11T16:30:34Z,BL1,4755312,2026-12-11T19:30:00Z,Hamburger SV,Schalke 04,home,153,2,Goles convertidos,1.14,Últimos 14 partidos
+2026-12-11T16:30:34Z,BL1,4755312,2026-12-11T19:30:00Z,Hamburger SV,Schalke 04,home,156,2,Goles recibidos,2,Últimos 14 partidos
+2026-12-11T16:30:34Z,BL1,4755312,2026-12-11T19:30:00Z,Hamburger SV,Schalke 04,home,159,2,Goles esperados,1.32,Últimos 14 partidos
+2026-12-11T16:30:34Z,BL1,4755312,2026-12-11T19:30:00Z,Hamburger SV,Schalke 04,home,162,2,Goles esperados recibidos,1.61,Últimos 14 partidos
+2026-12-11T16:30:34Z,BL1,4755312,2026-12-11T19:30:00Z,Hamburger SV,Schalke 04,home,165,2,Remates,12.14,Últimos 14 partidos
+2026-12-11T16:30:34Z,BL1,4755312,2026-12-11T19:30:00Z,Hamburger SV,Schalke 04,home,168,2,Remates al arco,4.14,Últimos 14 partidos
+2026-12-11T16:30:34Z,BL1,4755312,2026-12-11T19:30:00Z,Hamburger SV,Schalke 04,home,171,2,Saques de Esquina,4.21,Últimos 14 partidos
+2026-12-11T16:30:34Z,BL1,4755312,2026-12-11T19:30:00Z,Hamburger SV,Schalke 04,home,174,2,Tarjetas,1.64,Últimos 14 partidos
+2026-12-11T16:30:34Z,BL1,4755312,2026-12-11T19:30:00Z,Hamburger SV,Schalke 04,home,175,2,Penales convertidos/penales ejecutados,1/2,Últimos 14 partidos
+2026-12-11T16:30:34Z,BL1,4755312,2026-12-11T19:30:00Z,Hamburger SV,Schalke 04,away,141,1,Partidos ganados,1 (7%),Últimos 14 partidos
+2026-12-11T16:30:34Z,BL1,4755312,2026-12-11T19:30:00Z,Hamburger SV,Schalke 04,away,142,1,Ambos equipos marcaron,5 (36%),Últimos 14 partidos
+2026-12-11T16:30:34Z,BL1,4755312,2026-12-11T19:30:00Z,Hamburger SV,Schalke 04,away,143,1,Más de 2.5 goles,6 (43%),Últimos 14 partidos
+2026-12-11T16:30:34Z,BL1,4755312,2026-12-11T19:30:00Z,Hamburger SV,Schalke 04,away,144,1,Marcó primero,1/13 (8%),Últimos 14 partidos
+2026-12-11T16:30:34Z,BL1,4755312,2026-12-11T19:30:00Z,Hamburger SV,Schalke 04,away,146,1,Recibió gol primero,9/13 (69%),Últimos 14 partidos
+2026-12-11T16:30:34Z,BL1,4755312,2026-12-11T19:30:00Z,Hamburger SV,Schalke 04,away,148,1,Empató o Ganó,5 (36%),Últimos 14 partidos
+2026-12-11T16:30:34Z,BL1,4755312,2026-12-11T19:30:00Z,Hamburger SV,Schalke 04,away,149,1,Vencedor al entretiempo,1/13 (8%),Últimos 14 partidos
+2026-12-11T16:30:34Z,BL1,4755312,2026-12-11T19:30:00Z,Hamburger SV,Schalke 04,away,150,1,Valla invicta,3 (21%),Últimos 14 partidos
+2026-12-11T16:30:34Z,BL1,4755312,2026-12-11T19:30:00Z,Hamburger SV,Schalke 04,away,153,2,Goles convertidos,0.57,Últimos 14 partidos
+2026-12-11T16:30:34Z,BL1,4755312,2026-12-11T19:30:00Z,Hamburger SV,Schalke 04,away,156,2,Goles recibidos,1.71,Últimos 14 partidos
+2026-12-11T16:30:34Z,BL1,4755312,2026-12-11T19:30:00Z,Hamburger SV,Schalke 04,away,159,2,Goles esperados,1.26,Últimos 14 partidos
+2026-12-11T16:30:34Z,BL1,4755312,2026-12-11T19:30:00Z,Hamburger SV,Schalke 04,away,162,2,Goles esperados recibidos,1.99,Últimos 14 partidos
+2026-12-11T16:30:34Z,BL1,4755312,2026-12-11T19:30:00Z,Hamburger SV,Schalke 04,away,165,2,Remates,12.21,Últimos 14 partidos
+2026-12-11T16:30:34Z,BL1,4755312,2026-12-11T19:30:00Z,Hamburger SV,Schalke 04,away,168,2,Remates al arco,3.71,Últimos 14 partidos
+2026-12-11T16:30:34Z,BL1,4755312,2026-12-11T19:30:00Z,Hamburger SV,Schalke 04,away,171,2,Saques de Esquina,3.85,Últimos 14 partidos
+2026-12-11T16:30:34Z,BL1,4755312,2026-12-11T19:30:00Z,Hamburger SV,Schalke 04,away,174,2,Tarjetas,1.69,Últimos 14 partidos
+2026-12-11T16:30:34Z,BL1,4755312,2026-12-11T19:30:00Z,Hamburger SV,Schalke 04,away,175,2,Penales convertidos/penales ejecutados,1/1,Últimos 14 partidos
