@@ -6595,3 +6595,71 @@ fetched_at,competition,game_id,utc_date,home_team,away_team,side,stat_id,group,n
 2026-12-11T16:30:34Z,BL1,4755312,2026-12-11T19:30:00Z,Hamburger SV,Schalke 04,away,171,2,Saques de Esquina,3.85,Últimos 14 partidos
 2026-12-11T16:30:34Z,BL1,4755312,2026-12-11T19:30:00Z,Hamburger SV,Schalke 04,away,174,2,Tarjetas,1.69,Últimos 14 partidos
 2026-12-11T16:30:34Z,BL1,4755312,2026-12-11T19:30:00Z,Hamburger SV,Schalke 04,away,175,2,Penales convertidos/penales ejecutados,1/1,Últimos 14 partidos
+2026-12-11T16:45:32Z,SA,4732591,2026-12-11T19:45:00Z,Udinese,Frosinone,home,141,1,Partidos ganados,4 (25%),Últimos 16 partidos
+2026-12-11T16:45:32Z,SA,4732591,2026-12-11T19:45:00Z,Udinese,Frosinone,home,142,1,Ambos equipos marcaron,9 (56%),Últimos 16 partidos
+2026-12-11T16:45:32Z,SA,4732591,2026-12-11T19:45:00Z,Udinese,Frosinone,home,143,1,Más de 2.5 goles,9 (56%),Últimos 16 partidos
+2026-12-11T16:45:32Z,SA,4732591,2026-12-11T19:45:00Z,Udinese,Frosinone,home,144,1,Marcó primero,6 (38%),Últimos 16 partidos
+2026-12-11T16:45:32Z,SA,4732591,2026-12-11T19:45:00Z,Udinese,Frosinone,home,146,1,Recibió gol primero,9 (56%),Últimos 16 partidos
+2026-12-11T16:45:32Z,SA,4732591,2026-12-11T19:45:00Z,Udinese,Frosinone,home,148,1,Empató o Ganó,7 (44%),Últimos 16 partidos
+2026-12-11T16:45:32Z,SA,4732591,2026-12-11T19:45:00Z,Udinese,Frosinone,home,149,1,Vencedor al entretiempo,4 (25%),Últimos 16 partidos
+2026-12-11T16:45:32Z,SA,4732591,2026-12-11T19:45:00Z,Udinese,Frosinone,home,150,1,Valla invicta,3 (19%),Últimos 16 partidos
+2026-12-11T16:45:32Z,SA,4732591,2026-12-11T19:45:00Z,Udinese,Frosinone,home,153,2,Goles convertidos,1.06,Últimos 16 partidos
+2026-12-11T16:45:32Z,SA,4732591,2026-12-11T19:45:00Z,Udinese,Frosinone,home,156,2,Goles recibidos,1.94,Últimos 16 partidos
+2026-12-11T16:45:32Z,SA,4732591,2026-12-11T19:45:00Z,Udinese,Frosinone,home,159,2,Goles esperados,1.06,Últimos 16 partidos
+2026-12-11T16:45:32Z,SA,4732591,2026-12-11T19:45:00Z,Udinese,Frosinone,home,162,2,Goles esperados recibidos,1.77,Últimos 16 partidos
+2026-12-11T16:45:32Z,SA,4732591,2026-12-11T19:45:00Z,Udinese,Frosinone,home,165,2,Remates,13.31,Últimos 16 partidos
+2026-12-11T16:45:32Z,SA,4732591,2026-12-11T19:45:00Z,Udinese,Frosinone,home,168,2,Remates al arco,4.12,Últimos 16 partidos
+2026-12-11T16:45:32Z,SA,4732591,2026-12-11T19:45:00Z,Udinese,Frosinone,home,171,2,Saques de Esquina,4.25,Últimos 16 partidos
+2026-12-11T16:45:32Z,SA,4732591,2026-12-11T19:45:00Z,Udinese,Frosinone,home,174,2,Tarjetas,1.69,Últimos 16 partidos
+2026-12-11T16:45:32Z,SA,4732591,2026-12-11T19:45:00Z,Udinese,Frosinone,home,175,2,Penales convertidos/penales ejecutados,0/0,Últimos 16 partidos
+2026-12-11T16:45:32Z,SA,4732591,2026-12-11T19:45:00Z,Udinese,Frosinone,away,141,1,Partidos ganados,8 (50%),Últimos 16 partidos
+2026-12-11T16:45:32Z,SA,4732591,2026-12-11T19:45:00Z,Udinese,Frosinone,away,142,1,Ambos equipos marcaron,9 (56%),Últimos 16 partidos
+2026-12-11T16:45:32Z,SA,4732591,2026-12-11T19:45:00Z,Udinese,Frosinone,away,143,1,Más de 2.5 goles,10 (62%),Últimos 16 partidos
+2026-12-11T16:45:32Z,SA,4732591,2026-12-11T19:45:00Z,Udinese,Frosinone,away,144,1,Marcó primero,11 (69%),Últimos 16 partidos
+2026-12-11T16:45:32Z,SA,4732591,2026-12-11T19:45:00Z,Udinese,Frosinone,away,146,1,Recibió gol primero,5 (31%),Últimos 16 partidos
+2026-12-11T16:45:32Z,SA,4732591,2026-12-11T19:45:00Z,Udinese,Frosinone,away,148,1,Empató o Ganó,12 (75%),Últimos 16 partidos
+2026-12-11T16:45:32Z,SA,4732591,2026-12-11T19:45:00Z,Udinese,Frosinone,away,149,1,Vencedor al entretiempo,8 (50%),Últimos 16 partidos
+2026-12-11T16:45:32Z,SA,4732591,2026-12-11T19:45:00Z,Udinese,Frosinone,away,150,1,Valla invicta,4 (25%),Últimos 16 partidos
+2026-12-11T16:45:32Z,SA,4732591,2026-12-11T19:45:00Z,Udinese,Frosinone,away,153,2,Goles convertidos,2.31,Últimos 16 partidos
+2026-12-11T16:45:32Z,SA,4732591,2026-12-11T19:45:00Z,Udinese,Frosinone,away,156,2,Goles recibidos,1.62,Últimos 16 partidos
+2026-12-11T16:45:32Z,SA,4732591,2026-12-11T19:45:00Z,Udinese,Frosinone,away,159,2,Goles esperados,1.81,Últimos 16 partidos
+2026-12-11T16:45:32Z,SA,4732591,2026-12-11T19:45:00Z,Udinese,Frosinone,away,162,2,Goles esperados recibidos,1.84,Últimos 16 partidos
+2026-12-11T16:45:32Z,SA,4732591,2026-12-11T19:45:00Z,Udinese,Frosinone,away,165,2,Remates,19.5,Últimos 16 partidos
+2026-12-11T16:45:32Z,SA,4732591,2026-12-11T19:45:00Z,Udinese,Frosinone,away,168,2,Remates al arco,6.75,Últimos 16 partidos
+2026-12-11T16:45:32Z,SA,4732591,2026-12-11T19:45:00Z,Udinese,Frosinone,away,171,2,Saques de Esquina,6.94,Últimos 16 partidos
+2026-12-11T16:45:32Z,SA,4732591,2026-12-11T19:45:00Z,Udinese,Frosinone,away,174,2,Tarjetas,1.88,Últimos 16 partidos
+2026-12-11T16:45:32Z,SA,4732591,2026-12-11T19:45:00Z,Udinese,Frosinone,away,175,2,Penales convertidos/penales ejecutados,1/1,Últimos 16 partidos
+2026-12-11T16:45:33Z,FL1,4735180,2026-12-11T19:45:00Z,Auxerre,Toulouse,home,141,1,Partidos ganados,3 (21%),Últimos 14 partidos
+2026-12-11T16:45:33Z,FL1,4735180,2026-12-11T19:45:00Z,Auxerre,Toulouse,home,142,1,Ambos equipos marcaron,10 (71%),Últimos 14 partidos
+2026-12-11T16:45:33Z,FL1,4735180,2026-12-11T19:45:00Z,Auxerre,Toulouse,home,143,1,Más de 2.5 goles,7 (50%),Últimos 14 partidos
+2026-12-11T16:45:33Z,FL1,4735180,2026-12-11T19:45:00Z,Auxerre,Toulouse,home,144,1,Marcó primero,4 (29%),Últimos 14 partidos
+2026-12-11T16:45:33Z,FL1,4735180,2026-12-11T19:45:00Z,Auxerre,Toulouse,home,146,1,Recibió gol primero,9 (64%),Últimos 14 partidos
+2026-12-11T16:45:33Z,FL1,4735180,2026-12-11T19:45:00Z,Auxerre,Toulouse,home,148,1,Empató o Ganó,7 (50%),Últimos 14 partidos
+2026-12-11T16:45:33Z,FL1,4735180,2026-12-11T19:45:00Z,Auxerre,Toulouse,home,149,1,Vencedor al entretiempo,3 (21%),Últimos 14 partidos
+2026-12-11T16:45:33Z,FL1,4735180,2026-12-11T19:45:00Z,Auxerre,Toulouse,home,150,1,Valla invicta,2 (14%),Últimos 14 partidos
+2026-12-11T16:45:33Z,FL1,4735180,2026-12-11T19:45:00Z,Auxerre,Toulouse,home,153,2,Goles convertidos,1.07,Últimos 14 partidos
+2026-12-11T16:45:33Z,FL1,4735180,2026-12-11T19:45:00Z,Auxerre,Toulouse,home,156,2,Goles recibidos,2,Últimos 14 partidos
+2026-12-11T16:45:33Z,FL1,4735180,2026-12-11T19:45:00Z,Auxerre,Toulouse,home,159,2,Goles esperados,1.12,Últimos 14 partidos
+2026-12-11T16:45:33Z,FL1,4735180,2026-12-11T19:45:00Z,Auxerre,Toulouse,home,162,2,Goles esperados recibidos,2.01,Últimos 14 partidos
+2026-12-11T16:45:33Z,FL1,4735180,2026-12-11T19:45:00Z,Auxerre,Toulouse,home,165,2,Remates,10.85,Últimos 14 partidos
+2026-12-11T16:45:33Z,FL1,4735180,2026-12-11T19:45:00Z,Auxerre,Toulouse,home,168,2,Remates al arco,4.15,Últimos 14 partidos
+2026-12-11T16:45:33Z,FL1,4735180,2026-12-11T19:45:00Z,Auxerre,Toulouse,home,171,2,Saques de Esquina,4.38,Últimos 14 partidos
+2026-12-11T16:45:33Z,FL1,4735180,2026-12-11T19:45:00Z,Auxerre,Toulouse,home,174,2,Tarjetas,2.21,Últimos 14 partidos
+2026-12-11T16:45:33Z,FL1,4735180,2026-12-11T19:45:00Z,Auxerre,Toulouse,home,175,2,Penales convertidos/penales ejecutados,1/1,Últimos 14 partidos
+2026-12-11T16:45:33Z,FL1,4735180,2026-12-11T19:45:00Z,Auxerre,Toulouse,away,141,1,Partidos ganados,4 (31%),Últimos 13 partidos
+2026-12-11T16:45:33Z,FL1,4735180,2026-12-11T19:45:00Z,Auxerre,Toulouse,away,142,1,Ambos equipos marcaron,7 (54%),Últimos 13 partidos
+2026-12-11T16:45:33Z,FL1,4735180,2026-12-11T19:45:00Z,Auxerre,Toulouse,away,143,1,Más de 2.5 goles,7 (54%),Últimos 13 partidos
+2026-12-11T16:45:33Z,FL1,4735180,2026-12-11T19:45:00Z,Auxerre,Toulouse,away,144,1,Marcó primero,6 (46%),Últimos 13 partidos
+2026-12-11T16:45:33Z,FL1,4735180,2026-12-11T19:45:00Z,Auxerre,Toulouse,away,146,1,Recibió gol primero,6 (46%),Últimos 13 partidos
+2026-12-11T16:45:33Z,FL1,4735180,2026-12-11T19:45:00Z,Auxerre,Toulouse,away,148,1,Empató o Ganó,9 (69%),Últimos 13 partidos
+2026-12-11T16:45:33Z,FL1,4735180,2026-12-11T19:45:00Z,Auxerre,Toulouse,away,149,1,Vencedor al entretiempo,3 (23%),Últimos 13 partidos
+2026-12-11T16:45:33Z,FL1,4735180,2026-12-11T19:45:00Z,Auxerre,Toulouse,away,150,1,Valla invicta,2 (15%),Últimos 13 partidos
+2026-12-11T16:45:33Z,FL1,4735180,2026-12-11T19:45:00Z,Auxerre,Toulouse,away,153,2,Goles convertidos,1.46,Últimos 13 partidos
+2026-12-11T16:45:33Z,FL1,4735180,2026-12-11T19:45:00Z,Auxerre,Toulouse,away,156,2,Goles recibidos,1.46,Últimos 13 partidos
+2026-12-11T16:45:33Z,FL1,4735180,2026-12-11T19:45:00Z,Auxerre,Toulouse,away,159,2,Goles esperados,1.61,Últimos 13 partidos
+2026-12-11T16:45:33Z,FL1,4735180,2026-12-11T19:45:00Z,Auxerre,Toulouse,away,162,2,Goles esperados recibidos,1.2,Últimos 13 partidos
+2026-12-11T16:45:33Z,FL1,4735180,2026-12-11T19:45:00Z,Auxerre,Toulouse,away,165,2,Remates,11.85,Últimos 13 partidos
+2026-12-11T16:45:33Z,FL1,4735180,2026-12-11T19:45:00Z,Auxerre,Toulouse,away,168,2,Remates al arco,4.46,Últimos 13 partidos
+2026-12-11T16:45:33Z,FL1,4735180,2026-12-11T19:45:00Z,Auxerre,Toulouse,away,171,2,Saques de Esquina,4.23,Últimos 13 partidos
+2026-12-11T16:45:33Z,FL1,4735180,2026-12-11T19:45:00Z,Auxerre,Toulouse,away,174,2,Tarjetas,1.92,Últimos 13 partidos
+2026-12-11T16:45:33Z,FL1,4735180,2026-12-11T19:45:00Z,Auxerre,Toulouse,away,175,2,Penales convertidos/penales ejecutados,3/3,Últimos 13 partidos
