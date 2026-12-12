@@ -6697,3 +6697,37 @@ fetched_at,competition,game_id,utc_date,home_team,away_team,side,stat_id,group,n
 2026-12-11T17:00:32Z,PD,4750758,2026-12-11T20:00:00Z,Elche,Sevilla,away,171,2,Saques de Esquina,4,Últimos 17 partidos
 2026-12-11T17:00:32Z,PD,4750758,2026-12-11T20:00:00Z,Elche,Sevilla,away,174,2,Tarjetas,3.12,Últimos 17 partidos
 2026-12-11T17:00:32Z,PD,4750758,2026-12-11T20:00:00Z,Elche,Sevilla,away,175,2,Penales convertidos/penales ejecutados,4/5,Últimos 17 partidos
+2026-12-12T10:00:35Z,PD,4750756,2026-12-12T13:00:00Z,Levante,Alaves,home,141,1,Partidos ganados,2 (12%),Últimos 17 partidos
+2026-12-12T10:00:35Z,PD,4750756,2026-12-12T13:00:00Z,Levante,Alaves,home,142,1,Ambos equipos marcaron,11 (65%),Últimos 17 partidos
+2026-12-12T10:00:35Z,PD,4750756,2026-12-12T13:00:00Z,Levante,Alaves,home,143,1,Más de 2.5 goles,9 (53%),Últimos 17 partidos
+2026-12-12T10:00:35Z,PD,4750756,2026-12-12T13:00:00Z,Levante,Alaves,home,144,1,Marcó primero,3 (18%),Últimos 17 partidos
+2026-12-12T10:00:35Z,PD,4750756,2026-12-12T13:00:00Z,Levante,Alaves,home,146,1,Recibió gol primero,11 (65%),Últimos 17 partidos
+2026-12-12T10:00:35Z,PD,4750756,2026-12-12T13:00:00Z,Levante,Alaves,home,148,1,Empató o Ganó,9 (53%),Últimos 17 partidos
+2026-12-12T10:00:35Z,PD,4750756,2026-12-12T13:00:00Z,Levante,Alaves,home,149,1,Vencedor al entretiempo,2 (12%),Últimos 17 partidos
+2026-12-12T10:00:35Z,PD,4750756,2026-12-12T13:00:00Z,Levante,Alaves,home,150,1,Valla invicta,3 (18%),Últimos 17 partidos
+2026-12-12T10:00:35Z,PD,4750756,2026-12-12T13:00:00Z,Levante,Alaves,home,153,2,Goles convertidos,1.18,Últimos 17 partidos
+2026-12-12T10:00:35Z,PD,4750756,2026-12-12T13:00:00Z,Levante,Alaves,home,156,2,Goles recibidos,1.76,Últimos 17 partidos
+2026-12-12T10:00:35Z,PD,4750756,2026-12-12T13:00:00Z,Levante,Alaves,home,159,2,Goles esperados,1.18,Últimos 17 partidos
+2026-12-12T10:00:35Z,PD,4750756,2026-12-12T13:00:00Z,Levante,Alaves,home,162,2,Goles esperados recibidos,1.74,Últimos 17 partidos
+2026-12-12T10:00:35Z,PD,4750756,2026-12-12T13:00:00Z,Levante,Alaves,home,165,2,Remates,12.71,Últimos 17 partidos
+2026-12-12T10:00:35Z,PD,4750756,2026-12-12T13:00:00Z,Levante,Alaves,home,168,2,Remates al arco,3.59,Últimos 17 partidos
+2026-12-12T10:00:35Z,PD,4750756,2026-12-12T13:00:00Z,Levante,Alaves,home,171,2,Saques de Esquina,4.18,Últimos 17 partidos
+2026-12-12T10:00:35Z,PD,4750756,2026-12-12T13:00:00Z,Levante,Alaves,home,174,2,Tarjetas,1.47,Últimos 17 partidos
+2026-12-12T10:00:35Z,PD,4750756,2026-12-12T13:00:00Z,Levante,Alaves,home,175,2,Penales convertidos/penales ejecutados,0/0,Últimos 17 partidos
+2026-12-12T10:00:35Z,PD,4750756,2026-12-12T13:00:00Z,Levante,Alaves,away,141,1,Partidos ganados,7 (41%),Últimos 17 partidos
+2026-12-12T10:00:35Z,PD,4750756,2026-12-12T13:00:00Z,Levante,Alaves,away,142,1,Ambos equipos marcaron,11 (65%),Últimos 17 partidos
+2026-12-12T10:00:35Z,PD,4750756,2026-12-12T13:00:00Z,Levante,Alaves,away,143,1,Más de 2.5 goles,10 (59%),Últimos 17 partidos
+2026-12-12T10:00:35Z,PD,4750756,2026-12-12T13:00:00Z,Levante,Alaves,away,144,1,Marcó primero,9 (53%),Últimos 17 partidos
+2026-12-12T10:00:35Z,PD,4750756,2026-12-12T13:00:00Z,Levante,Alaves,away,146,1,Recibió gol primero,6 (35%),Últimos 17 partidos
+2026-12-12T10:00:35Z,PD,4750756,2026-12-12T13:00:00Z,Levante,Alaves,away,148,1,Empató o Ganó,12 (71%),Últimos 17 partidos
+2026-12-12T10:00:35Z,PD,4750756,2026-12-12T13:00:00Z,Levante,Alaves,away,149,1,Vencedor al entretiempo,5 (29%),Últimos 17 partidos
+2026-12-12T10:00:35Z,PD,4750756,2026-12-12T13:00:00Z,Levante,Alaves,away,150,1,Valla invicta,5 (29%),Últimos 17 partidos
+2026-12-12T10:00:35Z,PD,4750756,2026-12-12T13:00:00Z,Levante,Alaves,away,153,2,Goles convertidos,1.76,Últimos 17 partidos
+2026-12-12T10:00:35Z,PD,4750756,2026-12-12T13:00:00Z,Levante,Alaves,away,156,2,Goles recibidos,1.29,Últimos 17 partidos
+2026-12-12T10:00:35Z,PD,4750756,2026-12-12T13:00:00Z,Levante,Alaves,away,159,2,Goles esperados,1.49,Últimos 17 partidos
+2026-12-12T10:00:35Z,PD,4750756,2026-12-12T13:00:00Z,Levante,Alaves,away,162,2,Goles esperados recibidos,1.2,Últimos 17 partidos
+2026-12-12T10:00:35Z,PD,4750756,2026-12-12T13:00:00Z,Levante,Alaves,away,165,2,Remates,14.18,Últimos 17 partidos
+2026-12-12T10:00:35Z,PD,4750756,2026-12-12T13:00:00Z,Levante,Alaves,away,168,2,Remates al arco,5.06,Últimos 17 partidos
+2026-12-12T10:00:35Z,PD,4750756,2026-12-12T13:00:00Z,Levante,Alaves,away,171,2,Saques de Esquina,4.35,Últimos 17 partidos
+2026-12-12T10:00:35Z,PD,4750756,2026-12-12T13:00:00Z,Levante,Alaves,away,174,2,Tarjetas,2.12,Últimos 17 partidos
+2026-12-12T10:00:35Z,PD,4750756,2026-12-12T13:00:00Z,Levante,Alaves,away,175,2,Penales convertidos/penales ejecutados,3/4,Últimos 17 partidos
