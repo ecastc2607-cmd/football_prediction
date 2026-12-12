@@ -5163,3 +5163,6 @@ game_id,competition,start_utc,home_team,away_team,home_goals,away_goals,ht_home_
 4750755,PD,2026-12-12T17:30:00Z,Malaga,FC Barcelona,0,6,0.0,3.0,True,2026-12-12T19:25:28Z
 4755313,BL1,2026-12-12T17:30:00Z,Borussia Mönchengladbach,Eintracht Frankfurt,2,2,1.0,1.0,True,2026-12-12T19:25:28Z
 4741953,PL,2026-12-12T17:30:00Z,Manchester City,Chelsea,3,3,0.0,1.0,True,2026-12-12T19:35:37Z
+4732598,SA,2026-12-12T19:45:00Z,Como,Bologna,2,1,0.0,1.0,True,2026-12-12T21:40:31Z
+4735176,FL1,2026-12-12T19:45:00Z,OGC Nice,Lens,1,2,0.0,1.0,True,2026-12-12T21:40:31Z
+4735178,FL1,2026-12-12T19:45:00Z,Le Havre,Le Mans,2,0,1.0,0.0,True,2026-12-12T21:40:31Z
