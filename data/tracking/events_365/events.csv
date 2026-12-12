@@ -42278,3 +42278,20 @@ game_id,side,minute,added_time,half,type,subtype,player
 4750758,away,42.0,0,1,Yellow Card,,Gabriel Suazo
 4750758,home,54.0,0,2,Yellow Card,,Marc Aguado
 4750758,home,65.0,0,2,Yellow Card,,Federico Redondo
+4750756,home,5.0,0,1,Goal,Field Goal,Petar Ratkov
+4750756,home,18.0,0,1,Woodwork,,Iván Romero
+4750756,home,18.0,0,1,Goal,Field Goal,Petar Ratkov
+4750756,home,51.0,0,2,Goal,Field Goal,Petar Ratkov
+4750756,away,56.0,0,2,Goal,Field Goal,Toni Martinez
+4750756,away,62.0,0,2,Woodwork,,Miguel Rodríguez
+4750756,away,64.0,0,2,Goal,Penalty,Toni Martinez
+4750756,home,71.0,0,2,Yellow Card,,Álex Primo
+4750756,home,80.0,0,2,Yellow Card,,Etta Eyong
+4750756,away,88.0,0,2,Yellow Card,,Ville Koski
+4750756,home,89.0,0,2,Yellow Card,,Dani Requena
+4750756,away,90.0,3,2,Red Card,,Antonio Sivera
+4750756,home,90.0,6,2,Yellow Card,,Jon Ander Olasagasti
+4750756,home,90.0,9,2,Yellow Card,,Hugo Sotelo
+4750756,home,90.0,10,2,Yellow Card,,Mathew Ryan
+4750756,away,90.0,12,2,Goal,Penalty,Toni Martinez
+4750756,away,90.0,14,2,Yellow Card,,Carlos Protesoni
