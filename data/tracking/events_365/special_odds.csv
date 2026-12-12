@@ -80258,3 +80258,259 @@ game_id,line_type_id,market,line,option,odds,opening_odds,won
 4732599,139,Total Shots On Target,9.5,Over,2.08,2.08,False
 4732599,13,Both Teams To Score 2nd Half,,Yes,3.25,3.1,False
 4732599,13,Both Teams To Score 2nd Half,,No,1.3,1.32,True
+4755311,1,Full Time Result,,1,3.75,3.72,True
+4755311,1,Full Time Result,,X,4.33,4.13,False
+4755311,1,Full Time Result,,2,1.8,1.81,False
+4755311,14,Double Chance,,1X,1.98,1.93,True
+4755311,14,Double Chance,,12,1.21,1.23,True
+4755311,14,Double Chance,,X2,1.26,1.27,False
+4755311,3,Total Goals In Match,3.5,Under,1.95,1.8,False
+4755311,3,Total Goals In Match,3.5,Over,1.75,1.9,True
+4755311,3,Total Goals In Match,4.5,Under,1.42,1.33,False
+4755311,3,Total Goals In Match,4.5,Over,2.65,3.1,True
+4755311,3,Total Goals In Match,2.5,Under,3.25,3.22,False
+4755311,3,Total Goals In Match,2.5,Over,1.3,1.37,True
+4755311,12,Both Teams To Score,,Yes,1.33,1.39,True
+4755311,12,Both Teams To Score,,No,3.0,2.75,False
+4755311,7,First To Score,,Home,2.19,2.19,True
+4755311,7,First To Score,,No Goal,29.0,26.0,False
+4755311,7,First To Score,,Away,1.61,1.61,False
+4755311,11,Asian Handicap,0.75,Home,1.89,1.79,True
+4755311,11,Asian Handicap,0.75,Away,1.99,2.04,False
+4755311,11,Asian Handicap,0.5,Home,2.05,2.02,True
+4755311,11,Asian Handicap,0.5,Away,1.75,1.82,False
+4755311,11,Asian Handicap,1,Home,1.64,1.57,True
+4755311,11,Asian Handicap,1,Away,2.19,2.34,False
+4755311,15,Draw No Bet,,Home,2.8,2.75,True
+4755311,15,Draw No Bet,,Away,1.38,1.39,False
+4755311,5,1st Half Result,,1,3.6,3.5,True
+4755311,5,1st Half Result,,X,2.7,2.75,False
+4755311,5,1st Half Result,,2,2.1,2.1,False
+4755311,6,2nd Half Result,,1,3.4,3.4,True
+4755311,6,2nd Half Result,,X,3.0,2.87,False
+4755311,6,2nd Half Result,,2,2.0,2.05,False
+4755311,9,1st Half Goals,1.5,Under,1.83,1.8,False
+4755311,9,1st Half Goals,1.5,Over,1.83,1.91,True
+4755311,9,1st Half Goals,2.5,Under,1.24,1.21,False
+4755311,9,1st Half Goals,2.5,Over,3.71,3.96,True
+4755311,9,1st Half Goals,0.5,Under,4.5,4.33,False
+4755311,9,1st Half Goals,0.5,Over,1.18,1.2,True
+4755311,137,Total Corners,10.5,Under,1.73,1.66,False
+4755311,137,Total Corners,10.5,Over,2.0,2.1,True
+4755311,127,Half Time Correct Score,0-0,Yes,4.47,4.3,False
+4755311,127,Half Time Correct Score,1-0,Yes,6.5,6.5,False
+4755311,127,Half Time Correct Score,0-1,Yes,4.48,4.48,False
+4755311,127,Half Time Correct Score,1-1,Yes,6.0,6.5,False
+4755311,127,Half Time Correct Score,2-0,Yes,17.0,19.0,False
+4755311,127,Half Time Correct Score,0-2,Yes,8.0,9.0,False
+4755311,127,Half Time Correct Score,1-2,Yes,11.0,13.0,False
+4755311,127,Half Time Correct Score,2-1,Yes,17.0,19.0,False
+4755311,127,Half Time Correct Score,2-2,Yes,29.0,34.0,False
+4755311,127,Half Time Correct Score,3-0,Yes,41.0,51.0,False
+4755311,127,Half Time Correct Score,0-3,Yes,21.0,23.0,False
+4755311,127,Half Time Correct Score,1-3,Yes,29.0,34.0,False
+4755311,127,Half Time Correct Score,3-1,Yes,41.0,51.0,True
+4755311,127,Half Time Correct Score,2-3,Yes,51.0,67.0,False
+4755311,127,Half Time Correct Score,3-2,Yes,67.0,81.0,False
+4755311,127,Half Time Correct Score,3-3,Yes,151.0,201.0,False
+4755311,127,Half Time Correct Score,0-4,Yes,51.0,51.0,False
+4755311,127,Half Time Correct Score,4-0,Yes,151.0,151.0,False
+4755311,127,Half Time Correct Score,4-1,Yes,151.0,201.0,False
+4755311,127,Half Time Correct Score,1-4,Yes,67.0,81.0,False
+4755311,127,Half Time Correct Score,4-2,Yes,251.0,351.0,False
+4755311,127,Half Time Correct Score,2-4,Yes,126.0,201.0,False
+4755311,127,Half Time Correct Score,3-4,Yes,501.0,501.0,False
+4755311,127,Half Time Correct Score,0-5,Yes,151.0,201.0,False
+4755311,127,Half Time Correct Score,1-5,Yes,201.0,301.0,False
+4755311,126,Correct Score,0-0,Yes,29.0,26.0,False
+4755311,126,Correct Score,1-0,Yes,23.0,21.0,False
+4755311,126,Correct Score,0-1,Yes,15.0,15.0,False
+4755311,126,Correct Score,1-1,Yes,9.5,9.0,False
+4755311,126,Correct Score,2-0,Yes,29.0,26.0,False
+4755311,126,Correct Score,0-2,Yes,13.0,13.0,False
+4755311,126,Correct Score,2-1,Yes,15.0,13.0,False
+4755311,126,Correct Score,1-2,Yes,9.5,9.0,False
+4755311,126,Correct Score,2-2,Yes,11.0,11.0,False
+4755311,126,Correct Score,0-3,Yes,17.0,19.0,False
+4755311,126,Correct Score,3-0,Yes,41.0,41.0,False
+4755311,126,Correct Score,3-1,Yes,26.0,23.0,False
+4755311,126,Correct Score,1-3,Yes,12.0,12.0,False
+4755311,126,Correct Score,3-2,Yes,23.0,23.0,False
+4755311,126,Correct Score,2-3,Yes,15.0,17.0,False
+4755311,126,Correct Score,3-3,Yes,23.0,29.0,False
+4755311,126,Correct Score,4-0,Yes,81.0,81.0,False
+4755311,126,Correct Score,0-4,Yes,29.0,29.0,False
+4755311,126,Correct Score,1-4,Yes,19.0,21.0,False
+4755311,126,Correct Score,4-1,Yes,41.0,51.0,True
+4755311,126,Correct Score,2-4,Yes,23.0,29.0,False
+4755311,126,Correct Score,4-2,Yes,41.0,41.0,False
+4755311,126,Correct Score,3-4,Yes,41.0,41.0,False
+4755311,126,Correct Score,4-3,Yes,51.0,51.0,False
+4755311,126,Correct Score,4-4,Yes,67.0,81.0,False
+4755311,126,Correct Score,5-0,Yes,151.0,201.0,False
+4755311,126,Correct Score,0-5,Yes,41.0,51.0,False
+4755311,126,Correct Score,5-1,Yes,101.0,101.0,False
+4755311,126,Correct Score,1-5,Yes,34.0,41.0,False
+4755311,126,Correct Score,2-5,Yes,41.0,51.0,False
+4755311,126,Correct Score,5-2,Yes,81.0,101.0,False
+4755311,126,Correct Score,3-5,Yes,51.0,67.0,False
+4755311,126,Correct Score,5-3,Yes,101.0,126.0,False
+4755311,126,Correct Score,5-4,Yes,151.0,201.0,False
+4755311,126,Correct Score,4-5,Yes,101.0,151.0,False
+4755311,126,Correct Score,5-5,Yes,251.0,251.0,False
+4755311,126,Correct Score,0-6,Yes,81.0,101.0,False
+4755311,126,Correct Score,1-6,Yes,67.0,67.0,False
+4755311,126,Correct Score,6-1,Yes,301.0,301.0,False
+4755311,126,Correct Score,6-2,Yes,251.0,251.0,False
+4755311,126,Correct Score,2-6,Yes,67.0,81.0,False
+4755311,126,Correct Score,6-3,Yes,301.0,301.0,False
+4755311,126,Correct Score,3-6,Yes,101.0,151.0,False
+4755311,126,Correct Score,4-6,Yes,251.0,251.0,False
+4755311,126,Correct Score,0-7,Yes,201.0,201.0,False
+4755311,126,Correct Score,1-7,Yes,126.0,151.0,False
+4755311,126,Correct Score,2-7,Yes,151.0,201.0,False
+4755311,126,Correct Score,3-7,Yes,301.0,301.0,False
+4755311,126,Correct Score,1-8,Yes,351.0,351.0,False
+4755311,126,Correct Score,2-8,Yes,451.0,451.0,False
+4755311,144,Home Team - Clean Sheet,,Yes,9.0,7.0,False
+4755311,144,Home Team - Clean Sheet,,No,1.07,1.1,True
+4755311,145,Away Team - Clean Sheet,,Yes,4.3,3.72,False
+4755311,145,Away Team - Clean Sheet,,No,1.19,1.24,True
+4755311,143,A Penalty In The Match,,Yes,3.49,3.49,True
+4755311,143,A Penalty In The Match,,No,1.28,1.28,False
+4755311,141,Total Cards,3.5,Under,1.84,1.84,True
+4755311,141,Total Cards,3.5,Over,1.84,1.84,False
+4755311,142,A Red Card in Match,,Yes,8.0,8.0,False
+4755311,142,A Red Card in Match,,No,1.09,1.09,True
+4755311,139,Total Shots On Target,10.5,Under,1.9,1.83,False
+4755311,139,Total Shots On Target,10.5,Over,1.79,1.83,True
+4755311,13,Both Teams To Score 2nd Half,,Yes,2.2,2.4,False
+4755311,13,Both Teams To Score 2nd Half,,No,1.6,1.5,True
+4755317,1,Full Time Result,,1,1.55,1.32,True
+4755317,1,Full Time Result,,X,4.75,5.2,False
+4755317,1,Full Time Result,,2,5.0,7.0,False
+4755317,14,Double Chance,,1X,1.17,1.1,True
+4755317,14,Double Chance,,12,1.19,1.14,True
+4755317,14,Double Chance,,X2,2.37,3.1,False
+4755317,12,Both Teams To Score,,Yes,1.43,1.52,True
+4755317,12,Both Teams To Score,,No,2.6,2.35,False
+4755317,3,Total Goals In Match,3.5,Under,1.88,1.95,False
+4755317,3,Total Goals In Match,3.5,Over,1.82,1.75,True
+4755317,3,Total Goals In Match,4.5,Under,1.38,1.41,False
+4755317,3,Total Goals In Match,4.5,Over,2.8,2.7,True
+4755317,3,Total Goals In Match,2.5,Under,3.1,3.51,False
+4755317,3,Total Goals In Match,2.5,Over,1.32,1.3,True
+4755317,7,First To Score,,Home,1.51,1.41,True
+4755317,7,First To Score,,No Goal,26.0,29.0,False
+4755317,7,First To Score,,Away,2.52,2.77,False
+4755317,11,Asian Handicap,-1,Home,1.87,1.49,True
+4755317,11,Asian Handicap,-1,Away,2.02,2.62,False
+4755317,11,Asian Handicap,-0.75,Home,1.64,1.39,True
+4755317,11,Asian Handicap,-0.75,Away,2.19,2.84,False
+4755317,11,Asian Handicap,-1.25,Home,2.06,1.68,True
+4755317,11,Asian Handicap,-1.25,Away,1.76,2.16,False
+4755317,15,Draw No Bet,,Home,1.23,1.12,True
+4755317,15,Draw No Bet,,Away,3.7,5.5,False
+4755317,5,1st Half Result,,1,1.9,1.66,True
+4755317,5,1st Half Result,,X,2.75,3.0,False
+4755317,5,1st Half Result,,2,4.33,5.5,False
+4755317,6,2nd Half Result,,1,1.77,1.57,False
+4755317,6,2nd Half Result,,X,3.2,3.3,False
+4755317,6,2nd Half Result,,2,4.2,5.5,True
+4755317,9,1st Half Goals,1.5,Under,1.83,1.83,False
+4755317,9,1st Half Goals,1.5,Over,1.83,1.83,True
+4755317,9,1st Half Goals,0.5,Under,4.5,5.0,False
+4755317,9,1st Half Goals,0.5,Over,1.18,1.16,True
+4755317,9,1st Half Goals,2.5,Under,1.25,1.25,False
+4755317,9,1st Half Goals,2.5,Over,3.75,3.75,True
+4755317,137,Total Corners,10.5,Under,1.81,1.68,False
+4755317,137,Total Corners,10.5,Over,1.92,2.11,True
+4755317,127,Half Time Correct Score,0-0,Yes,4.54,5.04,False
+4755317,127,Half Time Correct Score,1-0,Yes,3.99,3.99,False
+4755317,127,Half Time Correct Score,0-1,Yes,7.0,9.5,False
+4755317,127,Half Time Correct Score,1-1,Yes,6.5,8.0,False
+4755317,127,Half Time Correct Score,2-0,Yes,7.0,6.0,False
+4755317,127,Half Time Correct Score,0-2,Yes,21.0,34.0,False
+4755317,127,Half Time Correct Score,2-1,Yes,11.0,12.0,False
+4755317,127,Half Time Correct Score,1-2,Yes,21.0,26.0,False
+4755317,127,Half Time Correct Score,2-2,Yes,34.0,41.0,False
+4755317,127,Half Time Correct Score,3-0,Yes,17.0,15.0,False
+4755317,127,Half Time Correct Score,0-3,Yes,51.0,101.0,False
+4755317,127,Half Time Correct Score,1-3,Yes,51.0,81.0,False
+4755317,127,Half Time Correct Score,3-1,Yes,26.0,26.0,False
+4755317,127,Half Time Correct Score,2-3,Yes,81.0,126.0,False
+4755317,127,Half Time Correct Score,3-2,Yes,51.0,67.0,False
+4755317,127,Half Time Correct Score,3-3,Yes,151.0,251.0,False
+4755317,127,Half Time Correct Score,4-0,Yes,41.0,41.0,True
+4755317,127,Half Time Correct Score,0-4,Yes,251.0,501.0,False
+4755317,127,Half Time Correct Score,4-1,Yes,51.0,51.0,False
+4755317,127,Half Time Correct Score,1-4,Yes,201.0,451.0,False
+4755317,127,Half Time Correct Score,4-2,Yes,126.0,151.0,False
+4755317,127,Half Time Correct Score,2-4,Yes,501.0,501.0,False
+4755317,127,Half Time Correct Score,5-0,Yes,101.0,81.0,False
+4755317,127,Half Time Correct Score,5-1,Yes,151.0,151.0,False
+4755317,127,Half Time Correct Score,5-2,Yes,501.0,451.0,False
+4755317,127,Half Time Correct Score,6-0,Yes,501.0,301.0,False
+4755317,127,Half Time Correct Score,6-1,Yes,501.0,501.0,False
+4755317,126,Correct Score,0-0,Yes,26.0,29.0,False
+4755317,126,Correct Score,0-1,Yes,23.0,29.0,False
+4755317,126,Correct Score,1-0,Yes,13.0,13.0,False
+4755317,126,Correct Score,1-1,Yes,10.0,12.0,False
+4755317,126,Correct Score,2-0,Yes,11.0,10.0,False
+4755317,126,Correct Score,0-2,Yes,34.0,41.0,False
+4755317,126,Correct Score,2-1,Yes,9.0,9.0,False
+4755317,126,Correct Score,1-2,Yes,17.0,21.0,False
+4755317,126,Correct Score,2-2,Yes,12.0,15.0,False
+4755317,126,Correct Score,0-3,Yes,51.0,81.0,False
+4755317,126,Correct Score,3-0,Yes,13.0,11.0,False
+4755317,126,Correct Score,1-3,Yes,34.0,41.0,False
+4755317,126,Correct Score,3-1,Yes,11.0,10.0,False
+4755317,126,Correct Score,2-3,Yes,29.0,41.0,False
+4755317,126,Correct Score,3-2,Yes,15.0,17.0,False
+4755317,126,Correct Score,3-3,Yes,29.0,41.0,False
+4755317,126,Correct Score,4-0,Yes,21.0,15.0,False
+4755317,126,Correct Score,0-4,Yes,101.0,201.0,False
+4755317,126,Correct Score,4-1,Yes,17.0,15.0,False
+4755317,126,Correct Score,1-4,Yes,67.0,101.0,False
+4755317,126,Correct Score,4-2,Yes,23.0,23.0,True
+4755317,126,Correct Score,2-4,Yes,51.0,81.0,False
+4755317,126,Correct Score,4-3,Yes,41.0,41.0,False
+4755317,126,Correct Score,3-4,Yes,67.0,81.0,False
+4755317,126,Correct Score,4-4,Yes,81.0,101.0,False
+4755317,126,Correct Score,0-5,Yes,351.0,351.0,False
+4755317,126,Correct Score,5-0,Yes,41.0,26.0,False
+4755317,126,Correct Score,5-1,Yes,29.0,23.0,False
+4755317,126,Correct Score,1-5,Yes,151.0,201.0,False
+4755317,126,Correct Score,2-5,Yes,151.0,201.0,False
+4755317,126,Correct Score,5-2,Yes,41.0,41.0,False
+4755317,126,Correct Score,3-5,Yes,151.0,201.0,False
+4755317,126,Correct Score,5-3,Yes,67.0,67.0,False
+4755317,126,Correct Score,5-4,Yes,151.0,151.0,False
+4755317,126,Correct Score,4-5,Yes,251.0,251.0,False
+4755317,126,Correct Score,5-5,Yes,401.0,401.0,False
+4755317,126,Correct Score,6-0,Yes,51.0,41.0,False
+4755317,126,Correct Score,6-1,Yes,51.0,41.0,False
+4755317,126,Correct Score,6-2,Yes,67.0,51.0,False
+4755317,126,Correct Score,6-3,Yes,126.0,126.0,False
+4755317,126,Correct Score,6-4,Yes,301.0,301.0,False
+4755317,126,Correct Score,7-0,Yes,126.0,81.0,False
+4755317,126,Correct Score,7-1,Yes,101.0,67.0,False
+4755317,126,Correct Score,7-2,Yes,151.0,101.0,False
+4755317,126,Correct Score,7-3,Yes,251.0,251.0,False
+4755317,126,Correct Score,8-0,Yes,351.0,151.0,False
+4755317,126,Correct Score,8-1,Yes,251.0,151.0,False
+4755317,126,Correct Score,8-2,Yes,351.0,401.0,False
+4755317,144,Home Team - Clean Sheet,,Yes,3.38,2.98,False
+4755317,144,Home Team - Clean Sheet,,No,1.29,1.35,True
+4755317,145,Away Team - Clean Sheet,,Yes,10.0,11.0,False
+4755317,145,Away Team - Clean Sheet,,No,1.07,1.06,True
+4755317,143,A Penalty In The Match,,Yes,2.65,2.65,False
+4755317,143,A Penalty In The Match,,No,1.46,1.46,True
+4755317,141,Total Cards,3.5,Under,1.6,1.82,False
+4755317,141,Total Cards,3.5,Over,2.18,1.82,True
+4755317,142,A Red Card in Match,,Yes,7.0,7.0,False
+4755317,142,A Red Card in Match,,No,1.11,1.11,True
+4755317,139,Total Shots On Target,10.5,Under,2.01,1.92,False
+4755317,139,Total Shots On Target,10.5,Over,1.74,1.81,True
+4755317,13,Both Teams To Score 2nd Half,,Yes,2.35,2.55,False
+4755317,13,Both Teams To Score 2nd Half,,No,1.52,1.44,True

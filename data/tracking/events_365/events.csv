@@ -42298,3 +42298,23 @@ game_id,side,minute,added_time,half,type,subtype,player
 4732599,away,60.0,0,2,Yellow Card,,Redouane Halhal
 4732599,home,60.0,0,2,Yellow Card,,Daniel Maldini
 4732599,away,71.0,0,2,Yellow Card,,Toma Basic
+4755311,home,5.0,0,1,Goal,Field Goal,Mikey Moore
+4755311,away,29.0,0,1,Yellow Card,,Rômulo
+4755311,home,32.0,0,1,Goal,Field Goal,Mikey Moore
+4755311,home,36.0,0,1,Goal,Penalty,Said El Mala
+4755311,away,45.0,0,1,Woodwork,,Rômulo
+4755311,away,45.0,1,1,Goal,Field Goal,Christoph Baumgartner
+4755311,home,51.0,0,2,Yellow Card,,Tom Krauss
+4755311,home,56.0,0,2,Yellow Card,,Mikey Moore
+4755311,home,73.0,0,2,Goal,Field Goal,Ragnar Ache
+4755317,away,5.0,0,1,Woodwork,,Mert Kömür
+4755317,home,17.0,0,1,Goal,Own Goal,Juma Bah
+4755317,home,27.0,0,1,Goal,Field Goal,Fábio Silva
+4755317,home,36.0,0,1,Goal,Field Goal,Felix Nmecha
+4755317,home,41.0,0,1,Goal,Field Goal,Serhou Guirassy
+4755317,away,46.0,0,2,Goal,Field Goal,Anton Kade
+4755317,home,48.0,0,2,Yellow Card,,Jobe Bellingham
+4755317,away,57.0,0,2,Yellow Card,,Marius Wolf
+4755317,away,63.0,0,2,Yellow Card,,Juma Bah
+4755317,away,69.0,0,2,Goal,Field Goal,Fabian Rieder
+4755317,home,83.0,0,2,Yellow Card,,Felix Nmecha
