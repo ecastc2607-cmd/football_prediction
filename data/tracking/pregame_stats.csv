@@ -7037,3 +7037,37 @@ fetched_at,competition,game_id,utc_date,home_team,away_team,side,stat_id,group,n
 2026-12-12T12:15:29Z,PD,4750751,2026-12-12T15:15:00Z,Villarreal,Rayo Vallecano,away,171,2,Saques de Esquina,5.28,Últimos 18 partidos
 2026-12-12T12:15:29Z,PD,4750751,2026-12-12T15:15:00Z,Villarreal,Rayo Vallecano,away,174,2,Tarjetas,2.22,Últimos 18 partidos
 2026-12-12T12:15:29Z,PD,4750751,2026-12-12T15:15:00Z,Villarreal,Rayo Vallecano,away,175,2,Penales convertidos/penales ejecutados,1/2,Últimos 18 partidos
+2026-12-12T13:15:27Z,FL1,4735175,2026-12-12T16:15:00Z,PSG,Paris FC,home,141,1,Partidos ganados,13 (68%),Últimos 19 partidos
+2026-12-12T13:15:27Z,FL1,4735175,2026-12-12T16:15:00Z,PSG,Paris FC,home,142,1,Ambos equipos marcaron,12 (63%),Últimos 19 partidos
+2026-12-12T13:15:27Z,FL1,4735175,2026-12-12T16:15:00Z,PSG,Paris FC,home,143,1,Más de 2.5 goles,12 (63%),Últimos 19 partidos
+2026-12-12T13:15:27Z,FL1,4735175,2026-12-12T16:15:00Z,PSG,Paris FC,home,144,1,Marcó primero,12 (63%),Últimos 19 partidos
+2026-12-12T13:15:27Z,FL1,4735175,2026-12-12T16:15:00Z,PSG,Paris FC,home,146,1,Recibió gol primero,7 (37%),Últimos 19 partidos
+2026-12-12T13:15:27Z,FL1,4735175,2026-12-12T16:15:00Z,PSG,Paris FC,home,148,1,Empató o Ganó,17 (89%),Últimos 19 partidos
+2026-12-12T13:15:27Z,FL1,4735175,2026-12-12T16:15:00Z,PSG,Paris FC,home,149,1,Vencedor al entretiempo,11 (58%),Últimos 19 partidos
+2026-12-12T13:15:27Z,FL1,4735175,2026-12-12T16:15:00Z,PSG,Paris FC,home,150,1,Valla invicta,6 (32%),Últimos 19 partidos
+2026-12-12T13:15:27Z,FL1,4735175,2026-12-12T16:15:00Z,PSG,Paris FC,home,153,2,Goles convertidos,2.37,Últimos 19 partidos
+2026-12-12T13:15:27Z,FL1,4735175,2026-12-12T16:15:00Z,PSG,Paris FC,home,156,2,Goles recibidos,1.05,Últimos 19 partidos
+2026-12-12T13:15:27Z,FL1,4735175,2026-12-12T16:15:00Z,PSG,Paris FC,home,159,2,Goles esperados,2.1,Últimos 19 partidos
+2026-12-12T13:15:27Z,FL1,4735175,2026-12-12T16:15:00Z,PSG,Paris FC,home,162,2,Goles esperados recibidos,1.34,Últimos 19 partidos
+2026-12-12T13:15:27Z,FL1,4735175,2026-12-12T16:15:00Z,PSG,Paris FC,home,165,2,Remates,18.42,Últimos 19 partidos
+2026-12-12T13:15:27Z,FL1,4735175,2026-12-12T16:15:00Z,PSG,Paris FC,home,168,2,Remates al arco,7.68,Últimos 19 partidos
+2026-12-12T13:15:27Z,FL1,4735175,2026-12-12T16:15:00Z,PSG,Paris FC,home,171,2,Saques de Esquina,5.05,Últimos 19 partidos
+2026-12-12T13:15:27Z,FL1,4735175,2026-12-12T16:15:00Z,PSG,Paris FC,home,174,2,Tarjetas,1.16,Últimos 19 partidos
+2026-12-12T13:15:27Z,FL1,4735175,2026-12-12T16:15:00Z,PSG,Paris FC,home,175,2,Penales convertidos/penales ejecutados,3/4,Últimos 19 partidos
+2026-12-12T13:15:27Z,FL1,4735175,2026-12-12T16:15:00Z,PSG,Paris FC,away,141,1,Partidos ganados,7 (54%),Últimos 13 partidos
+2026-12-12T13:15:27Z,FL1,4735175,2026-12-12T16:15:00Z,PSG,Paris FC,away,142,1,Ambos equipos marcaron,5 (38%),Últimos 13 partidos
+2026-12-12T13:15:27Z,FL1,4735175,2026-12-12T16:15:00Z,PSG,Paris FC,away,143,1,Más de 2.5 goles,7 (54%),Últimos 13 partidos
+2026-12-12T13:15:27Z,FL1,4735175,2026-12-12T16:15:00Z,PSG,Paris FC,away,144,1,Marcó primero,8 (62%),Últimos 13 partidos
+2026-12-12T13:15:27Z,FL1,4735175,2026-12-12T16:15:00Z,PSG,Paris FC,away,146,1,Recibió gol primero,2 (15%),Últimos 13 partidos
+2026-12-12T13:15:27Z,FL1,4735175,2026-12-12T16:15:00Z,PSG,Paris FC,away,148,1,Empató o Ganó,10 (77%),Últimos 13 partidos
+2026-12-12T13:15:27Z,FL1,4735175,2026-12-12T16:15:00Z,PSG,Paris FC,away,149,1,Vencedor al entretiempo,6 (46%),Últimos 13 partidos
+2026-12-12T13:15:27Z,FL1,4735175,2026-12-12T16:15:00Z,PSG,Paris FC,away,150,1,Valla invicta,6 (46%),Últimos 13 partidos
+2026-12-12T13:15:27Z,FL1,4735175,2026-12-12T16:15:00Z,PSG,Paris FC,away,153,2,Goles convertidos,1.62,Últimos 13 partidos
+2026-12-12T13:15:27Z,FL1,4735175,2026-12-12T16:15:00Z,PSG,Paris FC,away,156,2,Goles recibidos,0.85,Últimos 13 partidos
+2026-12-12T13:15:27Z,FL1,4735175,2026-12-12T16:15:00Z,PSG,Paris FC,away,159,2,Goles esperados,1.79,Últimos 13 partidos
+2026-12-12T13:15:27Z,FL1,4735175,2026-12-12T16:15:00Z,PSG,Paris FC,away,162,2,Goles esperados recibidos,0.83,Últimos 13 partidos
+2026-12-12T13:15:27Z,FL1,4735175,2026-12-12T16:15:00Z,PSG,Paris FC,away,165,2,Remates,14.15,Últimos 13 partidos
+2026-12-12T13:15:27Z,FL1,4735175,2026-12-12T16:15:00Z,PSG,Paris FC,away,168,2,Remates al arco,5.69,Últimos 13 partidos
+2026-12-12T13:15:27Z,FL1,4735175,2026-12-12T16:15:00Z,PSG,Paris FC,away,171,2,Saques de Esquina,4.08,Últimos 13 partidos
+2026-12-12T13:15:27Z,FL1,4735175,2026-12-12T16:15:00Z,PSG,Paris FC,away,174,2,Tarjetas,2.38,Últimos 13 partidos
+2026-12-12T13:15:27Z,FL1,4735175,2026-12-12T16:15:00Z,PSG,Paris FC,away,175,2,Penales convertidos/penales ejecutados,2/3,Últimos 13 partidos
