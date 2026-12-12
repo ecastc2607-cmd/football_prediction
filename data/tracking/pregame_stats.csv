@@ -6731,3 +6731,37 @@ fetched_at,competition,game_id,utc_date,home_team,away_team,side,stat_id,group,n
 2026-12-12T10:00:35Z,PD,4750756,2026-12-12T13:00:00Z,Levante,Alaves,away,171,2,Saques de Esquina,4.35,Últimos 17 partidos
 2026-12-12T10:00:35Z,PD,4750756,2026-12-12T13:00:00Z,Levante,Alaves,away,174,2,Tarjetas,2.12,Últimos 17 partidos
 2026-12-12T10:00:35Z,PD,4750756,2026-12-12T13:00:00Z,Levante,Alaves,away,175,2,Penales convertidos/penales ejecutados,3/4,Últimos 17 partidos
+2026-12-12T11:00:28Z,SA,4732599,2026-12-12T14:00:00Z,Cagliari,Venezia,home,141,1,Partidos ganados,6 (38%),Últimos 16 partidos
+2026-12-12T11:00:28Z,SA,4732599,2026-12-12T14:00:00Z,Cagliari,Venezia,home,142,1,Ambos equipos marcaron,6 (38%),Últimos 16 partidos
+2026-12-12T11:00:28Z,SA,4732599,2026-12-12T14:00:00Z,Cagliari,Venezia,home,143,1,Más de 2.5 goles,6 (38%),Últimos 16 partidos
+2026-12-12T11:00:28Z,SA,4732599,2026-12-12T14:00:00Z,Cagliari,Venezia,home,144,1,Marcó primero,10 (62%),Últimos 16 partidos
+2026-12-12T11:00:28Z,SA,4732599,2026-12-12T14:00:00Z,Cagliari,Venezia,home,146,1,Recibió gol primero,6 (38%),Últimos 16 partidos
+2026-12-12T11:00:28Z,SA,4732599,2026-12-12T14:00:00Z,Cagliari,Venezia,home,148,1,Empató o Ganó,7 (44%),Últimos 16 partidos
+2026-12-12T11:00:28Z,SA,4732599,2026-12-12T14:00:00Z,Cagliari,Venezia,home,149,1,Vencedor al entretiempo,4 (25%),Últimos 16 partidos
+2026-12-12T11:00:28Z,SA,4732599,2026-12-12T14:00:00Z,Cagliari,Venezia,home,150,1,Valla invicta,5 (31%),Últimos 16 partidos
+2026-12-12T11:00:28Z,SA,4732599,2026-12-12T14:00:00Z,Cagliari,Venezia,home,153,2,Goles convertidos,0.81,Últimos 16 partidos
+2026-12-12T11:00:28Z,SA,4732599,2026-12-12T14:00:00Z,Cagliari,Venezia,home,156,2,Goles recibidos,1.44,Últimos 16 partidos
+2026-12-12T11:00:28Z,SA,4732599,2026-12-12T14:00:00Z,Cagliari,Venezia,home,159,2,Goles esperados,0.98,Últimos 16 partidos
+2026-12-12T11:00:28Z,SA,4732599,2026-12-12T14:00:00Z,Cagliari,Venezia,home,162,2,Goles esperados recibidos,1.64,Últimos 16 partidos
+2026-12-12T11:00:28Z,SA,4732599,2026-12-12T14:00:00Z,Cagliari,Venezia,home,165,2,Remates,10.81,Últimos 16 partidos
+2026-12-12T11:00:28Z,SA,4732599,2026-12-12T14:00:00Z,Cagliari,Venezia,home,168,2,Remates al arco,3.62,Últimos 16 partidos
+2026-12-12T11:00:28Z,SA,4732599,2026-12-12T14:00:00Z,Cagliari,Venezia,home,171,2,Saques de Esquina,3.69,Últimos 16 partidos
+2026-12-12T11:00:28Z,SA,4732599,2026-12-12T14:00:00Z,Cagliari,Venezia,home,174,2,Tarjetas,1.75,Últimos 16 partidos
+2026-12-12T11:00:28Z,SA,4732599,2026-12-12T14:00:00Z,Cagliari,Venezia,home,175,2,Penales convertidos/penales ejecutados,3/3,Últimos 16 partidos
+2026-12-12T11:00:28Z,SA,4732599,2026-12-12T14:00:00Z,Cagliari,Venezia,away,141,1,Partidos ganados,4 (25%),Últimos 16 partidos
+2026-12-12T11:00:28Z,SA,4732599,2026-12-12T14:00:00Z,Cagliari,Venezia,away,142,1,Ambos equipos marcaron,7 (44%),Últimos 16 partidos
+2026-12-12T11:00:28Z,SA,4732599,2026-12-12T14:00:00Z,Cagliari,Venezia,away,143,1,Más de 2.5 goles,8 (50%),Últimos 16 partidos
+2026-12-12T11:00:28Z,SA,4732599,2026-12-12T14:00:00Z,Cagliari,Venezia,away,144,1,Marcó primero,4 (25%),Últimos 16 partidos
+2026-12-12T11:00:28Z,SA,4732599,2026-12-12T14:00:00Z,Cagliari,Venezia,away,146,1,Recibió gol primero,11 (69%),Últimos 16 partidos
+2026-12-12T11:00:28Z,SA,4732599,2026-12-12T14:00:00Z,Cagliari,Venezia,away,148,1,Empató o Ganó,5 (31%),Últimos 16 partidos
+2026-12-12T11:00:28Z,SA,4732599,2026-12-12T14:00:00Z,Cagliari,Venezia,away,149,1,Vencedor al entretiempo,0 (0%),Últimos 16 partidos
+2026-12-12T11:00:28Z,SA,4732599,2026-12-12T14:00:00Z,Cagliari,Venezia,away,150,1,Valla invicta,2 (12%),Últimos 16 partidos
+2026-12-12T11:00:28Z,SA,4732599,2026-12-12T14:00:00Z,Cagliari,Venezia,away,153,2,Goles convertidos,0.88,Últimos 16 partidos
+2026-12-12T11:00:28Z,SA,4732599,2026-12-12T14:00:00Z,Cagliari,Venezia,away,156,2,Goles recibidos,1.88,Últimos 16 partidos
+2026-12-12T11:00:28Z,SA,4732599,2026-12-12T14:00:00Z,Cagliari,Venezia,away,159,2,Goles esperados,1.55,Últimos 16 partidos
+2026-12-12T11:00:28Z,SA,4732599,2026-12-12T14:00:00Z,Cagliari,Venezia,away,162,2,Goles esperados recibidos,1.64,Últimos 16 partidos
+2026-12-12T11:00:28Z,SA,4732599,2026-12-12T14:00:00Z,Cagliari,Venezia,away,165,2,Remates,15.19,Últimos 16 partidos
+2026-12-12T11:00:28Z,SA,4732599,2026-12-12T14:00:00Z,Cagliari,Venezia,away,168,2,Remates al arco,4.44,Últimos 16 partidos
+2026-12-12T11:00:28Z,SA,4732599,2026-12-12T14:00:00Z,Cagliari,Venezia,away,171,2,Saques de Esquina,4.19,Últimos 16 partidos
+2026-12-12T11:00:28Z,SA,4732599,2026-12-12T14:00:00Z,Cagliari,Venezia,away,174,2,Tarjetas,2,Últimos 16 partidos
+2026-12-12T11:00:28Z,SA,4732599,2026-12-12T14:00:00Z,Cagliari,Venezia,away,175,2,Penales convertidos/penales ejecutados,0/1,Últimos 16 partidos
