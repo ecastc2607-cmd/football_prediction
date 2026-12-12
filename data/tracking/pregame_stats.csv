@@ -7071,3 +7071,37 @@ fetched_at,competition,game_id,utc_date,home_team,away_team,side,stat_id,group,n
 2026-12-12T13:15:27Z,FL1,4735175,2026-12-12T16:15:00Z,PSG,Paris FC,away,171,2,Saques de Esquina,4.08,Últimos 13 partidos
 2026-12-12T13:15:27Z,FL1,4735175,2026-12-12T16:15:00Z,PSG,Paris FC,away,174,2,Tarjetas,2.38,Últimos 13 partidos
 2026-12-12T13:15:27Z,FL1,4735175,2026-12-12T16:15:00Z,PSG,Paris FC,away,175,2,Penales convertidos/penales ejecutados,2/3,Últimos 13 partidos
+2026-12-12T14:00:42Z,SA,4732594,2026-12-12T17:00:00Z,Lecce,Sassuolo,home,141,1,Partidos ganados,4 (27%),Últimos 15 partidos
+2026-12-12T14:00:42Z,SA,4732594,2026-12-12T17:00:00Z,Lecce,Sassuolo,home,142,1,Ambos equipos marcaron,6 (40%),Últimos 15 partidos
+2026-12-12T14:00:42Z,SA,4732594,2026-12-12T17:00:00Z,Lecce,Sassuolo,home,143,1,Más de 2.5 goles,9 (60%),Últimos 15 partidos
+2026-12-12T14:00:42Z,SA,4732594,2026-12-12T17:00:00Z,Lecce,Sassuolo,home,144,1,Marcó primero,4 (27%),Últimos 15 partidos
+2026-12-12T14:00:42Z,SA,4732594,2026-12-12T17:00:00Z,Lecce,Sassuolo,home,146,1,Recibió gol primero,11 (73%),Últimos 15 partidos
+2026-12-12T14:00:42Z,SA,4732594,2026-12-12T17:00:00Z,Lecce,Sassuolo,home,148,1,Empató o Ganó,5 (33%),Últimos 15 partidos
+2026-12-12T14:00:42Z,SA,4732594,2026-12-12T17:00:00Z,Lecce,Sassuolo,home,149,1,Vencedor al entretiempo,3 (20%),Últimos 15 partidos
+2026-12-12T14:00:42Z,SA,4732594,2026-12-12T17:00:00Z,Lecce,Sassuolo,home,150,1,Valla invicta,3 (20%),Últimos 15 partidos
+2026-12-12T14:00:42Z,SA,4732594,2026-12-12T17:00:00Z,Lecce,Sassuolo,home,153,2,Goles convertidos,0.93,Últimos 15 partidos
+2026-12-12T14:00:42Z,SA,4732594,2026-12-12T17:00:00Z,Lecce,Sassuolo,home,156,2,Goles recibidos,1.93,Últimos 15 partidos
+2026-12-12T14:00:42Z,SA,4732594,2026-12-12T17:00:00Z,Lecce,Sassuolo,home,159,2,Goles esperados,1.28,Últimos 15 partidos
+2026-12-12T14:00:42Z,SA,4732594,2026-12-12T17:00:00Z,Lecce,Sassuolo,home,162,2,Goles esperados recibidos,1.79,Últimos 15 partidos
+2026-12-12T14:00:42Z,SA,4732594,2026-12-12T17:00:00Z,Lecce,Sassuolo,home,165,2,Remates,12.33,Últimos 15 partidos
+2026-12-12T14:00:42Z,SA,4732594,2026-12-12T17:00:00Z,Lecce,Sassuolo,home,168,2,Remates al arco,4.6,Últimos 15 partidos
+2026-12-12T14:00:42Z,SA,4732594,2026-12-12T17:00:00Z,Lecce,Sassuolo,home,171,2,Saques de Esquina,4.93,Últimos 15 partidos
+2026-12-12T14:00:42Z,SA,4732594,2026-12-12T17:00:00Z,Lecce,Sassuolo,home,174,2,Tarjetas,1.93,Últimos 15 partidos
+2026-12-12T14:00:42Z,SA,4732594,2026-12-12T17:00:00Z,Lecce,Sassuolo,home,175,2,Penales convertidos/penales ejecutados,0/0,Últimos 15 partidos
+2026-12-12T14:00:42Z,SA,4732594,2026-12-12T17:00:00Z,Lecce,Sassuolo,away,141,1,Partidos ganados,3 (18%),Últimos 17 partidos
+2026-12-12T14:00:42Z,SA,4732594,2026-12-12T17:00:00Z,Lecce,Sassuolo,away,142,1,Ambos equipos marcaron,12 (71%),Últimos 17 partidos
+2026-12-12T14:00:42Z,SA,4732594,2026-12-12T17:00:00Z,Lecce,Sassuolo,away,143,1,Más de 2.5 goles,12 (71%),Últimos 17 partidos
+2026-12-12T14:00:42Z,SA,4732594,2026-12-12T17:00:00Z,Lecce,Sassuolo,away,144,1,Marcó primero,7 (41%),Últimos 17 partidos
+2026-12-12T14:00:42Z,SA,4732594,2026-12-12T17:00:00Z,Lecce,Sassuolo,away,146,1,Recibió gol primero,9 (53%),Últimos 17 partidos
+2026-12-12T14:00:42Z,SA,4732594,2026-12-12T17:00:00Z,Lecce,Sassuolo,away,148,1,Empató o Ganó,7 (41%),Últimos 17 partidos
+2026-12-12T14:00:42Z,SA,4732594,2026-12-12T17:00:00Z,Lecce,Sassuolo,away,149,1,Vencedor al entretiempo,3 (18%),Últimos 17 partidos
+2026-12-12T14:00:42Z,SA,4732594,2026-12-12T17:00:00Z,Lecce,Sassuolo,away,150,1,Valla invicta,2 (12%),Últimos 17 partidos
+2026-12-12T14:00:42Z,SA,4732594,2026-12-12T17:00:00Z,Lecce,Sassuolo,away,153,2,Goles convertidos,1.29,Últimos 17 partidos
+2026-12-12T14:00:42Z,SA,4732594,2026-12-12T17:00:00Z,Lecce,Sassuolo,away,156,2,Goles recibidos,2.12,Últimos 17 partidos
+2026-12-12T14:00:42Z,SA,4732594,2026-12-12T17:00:00Z,Lecce,Sassuolo,away,159,2,Goles esperados,1.18,Últimos 17 partidos
+2026-12-12T14:00:42Z,SA,4732594,2026-12-12T17:00:00Z,Lecce,Sassuolo,away,162,2,Goles esperados recibidos,1.87,Últimos 17 partidos
+2026-12-12T14:00:42Z,SA,4732594,2026-12-12T17:00:00Z,Lecce,Sassuolo,away,165,2,Remates,13.18,Últimos 17 partidos
+2026-12-12T14:00:42Z,SA,4732594,2026-12-12T17:00:00Z,Lecce,Sassuolo,away,168,2,Remates al arco,4.29,Últimos 17 partidos
+2026-12-12T14:00:42Z,SA,4732594,2026-12-12T17:00:00Z,Lecce,Sassuolo,away,171,2,Saques de Esquina,3.94,Últimos 17 partidos
+2026-12-12T14:00:42Z,SA,4732594,2026-12-12T17:00:00Z,Lecce,Sassuolo,away,174,2,Tarjetas,1.47,Últimos 17 partidos
+2026-12-12T14:00:42Z,SA,4732594,2026-12-12T17:00:00Z,Lecce,Sassuolo,away,175,2,Penales convertidos/penales ejecutados,0/0,Últimos 17 partidos
