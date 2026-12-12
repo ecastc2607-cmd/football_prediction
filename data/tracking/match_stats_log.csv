@@ -7617,3 +7617,5 @@ PD,2026,16.0,2026-12-12T17:30:00Z,Málaga CF,FC Barcelona,Málaga CF,True,2.0,15
 PD,2026,16.0,2026-12-12T17:30:00Z,Málaga CF,FC Barcelona,FC Barcelona,False,5.0,6.0,0.0,0.0,80.0,12.0,21.0,2.0,2.0
 BL1,2026,13.0,2026-12-12T17:30:00Z,Borussia Mönchengladbach,Eintracht Frankfurt,Borussia Mönchengladbach,True,2.0,10.0,5.0,0.0,30.0,4.0,18.0,1.0,5.0
 BL1,2026,13.0,2026-12-12T17:30:00Z,Borussia Mönchengladbach,Eintracht Frankfurt,Eintracht Frankfurt,False,12.0,7.0,4.0,0.0,70.0,7.0,23.0,0.0,1.0
+PL,2026,15.0,2026-12-12T17:30:00Z,Manchester City FC,Chelsea FC,Manchester City FC,True,13.0,14.0,2.0,0.0,68.0,6.0,15.0,2.0,0.0
+PL,2026,15.0,2026-12-12T17:30:00Z,Manchester City FC,Chelsea FC,Chelsea FC,False,5.0,9.0,4.0,0.0,32.0,3.0,7.0,0.0,4.0
