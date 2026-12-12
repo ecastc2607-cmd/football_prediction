@@ -42318,3 +42318,21 @@ game_id,side,minute,added_time,half,type,subtype,player
 4755317,away,63.0,0,2,Yellow Card,,Juma Bah
 4755317,away,69.0,0,2,Goal,Field Goal,Fabian Rieder
 4755317,home,83.0,0,2,Yellow Card,,Felix Nmecha
+4755308,away,35.0,0,1,Yellow Card,,Francis Onyeka
+4755308,away,43.0,0,1,Goal,Field Goal,Lukas Petkov
+4755308,away,45.0,1,1,Goal,Field Goal,Francis Onyeka
+4755308,away,49.0,0,2,Goal,Field Goal,Noel Futkeu
+4755308,away,51.0,0,2,Goal,Field Goal,Francis Onyeka
+4755308,home,53.0,0,2,Yellow Card,,Steffen Tigges
+4755308,home,81.0,0,2,Goal,Field Goal,Deniz Zeitler
+4755308,home,84.0,0,2,Yellow Card,,Jano ter Horst
+4755308,away,86.0,0,2,Yellow Card,,Felix Keidel
+4755316,away,34.0,0,1,Yellow Card,,Derrick Kohn
+4755316,away,36.0,0,1,Red Card,Second Yellow Card,Derrick Kohn
+4755316,home,37.0,0,1,Goal,Field Goal,Chris Fuhrich
+4755316,away,44.0,0,1,Yellow Card,,Woo-Yeong Jeong
+4755316,home,65.0,0,2,Goal,Field Goal,Bilel El Khanouss
+4755316,away,75.0,0,2,Goal,Field Goal,Tom Rothe
+4755316,away,90.0,1,2,Yellow Card,,Tim Skarke
+4755316,away,90.0,2,2,Yellow Card,,Tom Rothe
+4755316,home,90.0,3,2,Yellow Card,,Fabian Bredlow

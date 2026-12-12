@@ -5152,3 +5152,5 @@ game_id,competition,start_utc,home_team,away_team,home_goals,away_goals,ht_home_
 4732599,SA,2026-12-12T14:00:00Z,Cagliari,Venezia,0,0,0.0,0.0,True,2026-12-12T15:50:32Z
 4755311,BL1,2026-12-12T14:30:00Z,1. FC Köln,RB Leipzig,4,1,3.0,1.0,True,2026-12-12T16:25:30Z
 4755317,BL1,2026-12-12T14:30:00Z,Borussia Dortmund,FC Augsburg,4,2,4.0,0.0,True,2026-12-12T16:25:30Z
+4755308,BL1,2026-12-12T14:30:00Z,SC Paderborn 07,SV 07 Elversberg,1,4,0.0,2.0,True,2026-12-12T16:30:38Z
+4755316,BL1,2026-12-12T14:30:00Z,Stuttgart,Union Berlin,2,1,1.0,0.0,True,2026-12-12T16:30:38Z
