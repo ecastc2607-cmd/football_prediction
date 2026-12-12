@@ -7377,3 +7377,37 @@ fetched_at,competition,game_id,utc_date,home_team,away_team,side,stat_id,group,n
 2026-12-12T16:45:29Z,FL1,4735181,2026-12-12T19:45:00Z,Angers,Strasbourg,away,171,2,Saques de Esquina,3.54,Últimos 13 partidos
 2026-12-12T16:45:29Z,FL1,4735181,2026-12-12T19:45:00Z,Angers,Strasbourg,away,174,2,Tarjetas,1.92,Últimos 13 partidos
 2026-12-12T16:45:29Z,FL1,4735181,2026-12-12T19:45:00Z,Angers,Strasbourg,away,175,2,Penales convertidos/penales ejecutados,1/2,Últimos 13 partidos
+2026-12-12T17:00:37Z,PD,4750760,2026-12-12T20:00:00Z,Real Betis,Racing Santander,home,141,1,Partidos ganados,13 (62%),Últimos 21 partidos
+2026-12-12T17:00:37Z,PD,4750760,2026-12-12T20:00:00Z,Real Betis,Racing Santander,home,142,1,Ambos equipos marcaron,11 (52%),Últimos 21 partidos
+2026-12-12T17:00:37Z,PD,4750760,2026-12-12T20:00:00Z,Real Betis,Racing Santander,home,143,1,Más de 2.5 goles,9 (43%),Últimos 21 partidos
+2026-12-12T17:00:37Z,PD,4750760,2026-12-12T20:00:00Z,Real Betis,Racing Santander,home,144,1,Marcó primero,14 (67%),Últimos 21 partidos
+2026-12-12T17:00:37Z,PD,4750760,2026-12-12T20:00:00Z,Real Betis,Racing Santander,home,146,1,Recibió gol primero,5 (24%),Últimos 21 partidos
+2026-12-12T17:00:37Z,PD,4750760,2026-12-12T20:00:00Z,Real Betis,Racing Santander,home,148,1,Empató o Ganó,18 (86%),Últimos 21 partidos
+2026-12-12T17:00:37Z,PD,4750760,2026-12-12T20:00:00Z,Real Betis,Racing Santander,home,149,1,Vencedor al entretiempo,7 (33%),Últimos 21 partidos
+2026-12-12T17:00:37Z,PD,4750760,2026-12-12T20:00:00Z,Real Betis,Racing Santander,home,150,1,Valla invicta,9 (43%),Últimos 21 partidos
+2026-12-12T17:00:37Z,PD,4750760,2026-12-12T20:00:00Z,Real Betis,Racing Santander,home,153,2,Goles convertidos,1.76,Últimos 21 partidos
+2026-12-12T17:00:37Z,PD,4750760,2026-12-12T20:00:00Z,Real Betis,Racing Santander,home,156,2,Goles recibidos,1.14,Últimos 21 partidos
+2026-12-12T17:00:37Z,PD,4750760,2026-12-12T20:00:00Z,Real Betis,Racing Santander,home,159,2,Goles esperados,1.54,Últimos 21 partidos
+2026-12-12T17:00:37Z,PD,4750760,2026-12-12T20:00:00Z,Real Betis,Racing Santander,home,162,2,Goles esperados recibidos,1.54,Últimos 21 partidos
+2026-12-12T17:00:37Z,PD,4750760,2026-12-12T20:00:00Z,Real Betis,Racing Santander,home,165,2,Remates,16.76,Últimos 21 partidos
+2026-12-12T17:00:37Z,PD,4750760,2026-12-12T20:00:00Z,Real Betis,Racing Santander,home,168,2,Remates al arco,6.05,Últimos 21 partidos
+2026-12-12T17:00:37Z,PD,4750760,2026-12-12T20:00:00Z,Real Betis,Racing Santander,home,171,2,Saques de Esquina,5.19,Últimos 21 partidos
+2026-12-12T17:00:37Z,PD,4750760,2026-12-12T20:00:00Z,Real Betis,Racing Santander,home,174,2,Tarjetas,1.9,Últimos 21 partidos
+2026-12-12T17:00:37Z,PD,4750760,2026-12-12T20:00:00Z,Real Betis,Racing Santander,home,175,2,Penales convertidos/penales ejecutados,3/3,Últimos 21 partidos
+2026-12-12T17:00:37Z,PD,4750760,2026-12-12T20:00:00Z,Real Betis,Racing Santander,away,141,1,Partidos ganados,7 (41%),Últimos 17 partidos
+2026-12-12T17:00:37Z,PD,4750760,2026-12-12T20:00:00Z,Real Betis,Racing Santander,away,142,1,Ambos equipos marcaron,12 (71%),Últimos 17 partidos
+2026-12-12T17:00:37Z,PD,4750760,2026-12-12T20:00:00Z,Real Betis,Racing Santander,away,143,1,Más de 2.5 goles,14 (82%),Últimos 17 partidos
+2026-12-12T17:00:37Z,PD,4750760,2026-12-12T20:00:00Z,Real Betis,Racing Santander,away,144,1,Marcó primero,6 (35%),Últimos 17 partidos
+2026-12-12T17:00:37Z,PD,4750760,2026-12-12T20:00:00Z,Real Betis,Racing Santander,away,146,1,Recibió gol primero,11 (65%),Últimos 17 partidos
+2026-12-12T17:00:37Z,PD,4750760,2026-12-12T20:00:00Z,Real Betis,Racing Santander,away,148,1,Empató o Ganó,9 (53%),Últimos 17 partidos
+2026-12-12T17:00:37Z,PD,4750760,2026-12-12T20:00:00Z,Real Betis,Racing Santander,away,149,1,Vencedor al entretiempo,2 (12%),Últimos 17 partidos
+2026-12-12T17:00:37Z,PD,4750760,2026-12-12T20:00:00Z,Real Betis,Racing Santander,away,150,1,Valla invicta,1 (6%),Últimos 17 partidos
+2026-12-12T17:00:37Z,PD,4750760,2026-12-12T20:00:00Z,Real Betis,Racing Santander,away,153,2,Goles convertidos,1.59,Últimos 17 partidos
+2026-12-12T17:00:37Z,PD,4750760,2026-12-12T20:00:00Z,Real Betis,Racing Santander,away,156,2,Goles recibidos,2.24,Últimos 17 partidos
+2026-12-12T17:00:37Z,PD,4750760,2026-12-12T20:00:00Z,Real Betis,Racing Santander,away,159,2,Goles esperados,1.63,Últimos 17 partidos
+2026-12-12T17:00:37Z,PD,4750760,2026-12-12T20:00:00Z,Real Betis,Racing Santander,away,162,2,Goles esperados recibidos,2,Últimos 17 partidos
+2026-12-12T17:00:37Z,PD,4750760,2026-12-12T20:00:00Z,Real Betis,Racing Santander,away,165,2,Remates,14.82,Últimos 17 partidos
+2026-12-12T17:00:37Z,PD,4750760,2026-12-12T20:00:00Z,Real Betis,Racing Santander,away,168,2,Remates al arco,5.71,Últimos 17 partidos
+2026-12-12T17:00:37Z,PD,4750760,2026-12-12T20:00:00Z,Real Betis,Racing Santander,away,171,2,Saques de Esquina,5.47,Últimos 17 partidos
+2026-12-12T17:00:37Z,PD,4750760,2026-12-12T20:00:00Z,Real Betis,Racing Santander,away,174,2,Tarjetas,2.35,Últimos 17 partidos
+2026-12-12T17:00:37Z,PD,4750760,2026-12-12T20:00:00Z,Real Betis,Racing Santander,away,175,2,Penales convertidos/penales ejecutados,2/3,Últimos 17 partidos
