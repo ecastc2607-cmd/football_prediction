@@ -6901,3 +6901,105 @@ fetched_at,competition,game_id,utc_date,home_team,away_team,side,stat_id,group,n
 2026-12-12T11:30:28Z,BL1,4755317,2026-12-12T14:30:00Z,Borussia Dortmund,FC Augsburg,away,171,2,Saques de Esquina,5.33,Últimos 15 partidos
 2026-12-12T11:30:28Z,BL1,4755317,2026-12-12T14:30:00Z,Borussia Dortmund,FC Augsburg,away,174,2,Tarjetas,1.73,Últimos 15 partidos
 2026-12-12T11:30:28Z,BL1,4755317,2026-12-12T14:30:00Z,Borussia Dortmund,FC Augsburg,away,175,2,Penales convertidos/penales ejecutados,3/3,Últimos 15 partidos
+2026-12-12T12:00:31Z,PL,4741954,2026-12-12T15:00:00Z,Liverpool,Leeds United,home,141,1,Partidos ganados,11 (52%),Últimos 21 partidos
+2026-12-12T12:00:31Z,PL,4741954,2026-12-12T15:00:00Z,Liverpool,Leeds United,home,142,1,Ambos equipos marcaron,12 (57%),Últimos 21 partidos
+2026-12-12T12:00:31Z,PL,4741954,2026-12-12T15:00:00Z,Liverpool,Leeds United,home,143,1,Más de 2.5 goles,14 (67%),Últimos 21 partidos
+2026-12-12T12:00:31Z,PL,4741954,2026-12-12T15:00:00Z,Liverpool,Leeds United,home,144,1,Marcó primero,12/20 (60%),Últimos 21 partidos
+2026-12-12T12:00:31Z,PL,4741954,2026-12-12T15:00:00Z,Liverpool,Leeds United,home,146,1,Recibió gol primero,7/20 (35%),Últimos 21 partidos
+2026-12-12T12:00:31Z,PL,4741954,2026-12-12T15:00:00Z,Liverpool,Leeds United,home,148,1,Empató o Ganó,16 (76%),Últimos 21 partidos
+2026-12-12T12:00:31Z,PL,4741954,2026-12-12T15:00:00Z,Liverpool,Leeds United,home,149,1,Vencedor al entretiempo,7 (33%),Últimos 21 partidos
+2026-12-12T12:00:31Z,PL,4741954,2026-12-12T15:00:00Z,Liverpool,Leeds United,home,150,1,Valla invicta,6 (29%),Últimos 21 partidos
+2026-12-12T12:00:31Z,PL,4741954,2026-12-12T15:00:00Z,Liverpool,Leeds United,home,153,2,Goles convertidos,2.05,Últimos 21 partidos
+2026-12-12T12:00:31Z,PL,4741954,2026-12-12T15:00:00Z,Liverpool,Leeds United,home,156,2,Goles recibidos,1.38,Últimos 21 partidos
+2026-12-12T12:00:31Z,PL,4741954,2026-12-12T15:00:00Z,Liverpool,Leeds United,home,159,2,Goles esperados,1.82,Últimos 21 partidos
+2026-12-12T12:00:31Z,PL,4741954,2026-12-12T15:00:00Z,Liverpool,Leeds United,home,162,2,Goles esperados recibidos,1.36,Últimos 21 partidos
+2026-12-12T12:00:31Z,PL,4741954,2026-12-12T15:00:00Z,Liverpool,Leeds United,home,165,2,Remates,17.38,Últimos 21 partidos
+2026-12-12T12:00:31Z,PL,4741954,2026-12-12T15:00:00Z,Liverpool,Leeds United,home,168,2,Remates al arco,5.43,Últimos 21 partidos
+2026-12-12T12:00:31Z,PL,4741954,2026-12-12T15:00:00Z,Liverpool,Leeds United,home,171,2,Saques de Esquina,6.52,Últimos 21 partidos
+2026-12-12T12:00:31Z,PL,4741954,2026-12-12T15:00:00Z,Liverpool,Leeds United,home,174,2,Tarjetas,1.86,Últimos 21 partidos
+2026-12-12T12:00:31Z,PL,4741954,2026-12-12T15:00:00Z,Liverpool,Leeds United,home,175,2,Penales convertidos/penales ejecutados,2/2,Últimos 21 partidos
+2026-12-12T12:00:31Z,PL,4741954,2026-12-12T15:00:00Z,Liverpool,Leeds United,away,141,1,Partidos ganados,7 (44%),Últimos 16 partidos
+2026-12-12T12:00:31Z,PL,4741954,2026-12-12T15:00:00Z,Liverpool,Leeds United,away,142,1,Ambos equipos marcaron,8 (50%),Últimos 16 partidos
+2026-12-12T12:00:31Z,PL,4741954,2026-12-12T15:00:00Z,Liverpool,Leeds United,away,143,1,Más de 2.5 goles,6 (38%),Últimos 16 partidos
+2026-12-12T12:00:31Z,PL,4741954,2026-12-12T15:00:00Z,Liverpool,Leeds United,away,144,1,Marcó primero,9/16 (56%),Últimos 16 partidos
+2026-12-12T12:00:31Z,PL,4741954,2026-12-12T15:00:00Z,Liverpool,Leeds United,away,146,1,Recibió gol primero,5/16 (31%),Últimos 16 partidos
+2026-12-12T12:00:31Z,PL,4741954,2026-12-12T15:00:00Z,Liverpool,Leeds United,away,148,1,Empató o Ganó,12 (75%),Últimos 16 partidos
+2026-12-12T12:00:31Z,PL,4741954,2026-12-12T15:00:00Z,Liverpool,Leeds United,away,149,1,Vencedor al entretiempo,5 (31%),Últimos 16 partidos
+2026-12-12T12:00:31Z,PL,4741954,2026-12-12T15:00:00Z,Liverpool,Leeds United,away,150,1,Valla invicta,6 (38%),Últimos 16 partidos
+2026-12-12T12:00:31Z,PL,4741954,2026-12-12T15:00:00Z,Liverpool,Leeds United,away,153,2,Goles convertidos,1.5,Últimos 16 partidos
+2026-12-12T12:00:31Z,PL,4741954,2026-12-12T15:00:00Z,Liverpool,Leeds United,away,156,2,Goles recibidos,1.12,Últimos 16 partidos
+2026-12-12T12:00:31Z,PL,4741954,2026-12-12T15:00:00Z,Liverpool,Leeds United,away,159,2,Goles esperados,1.55,Últimos 16 partidos
+2026-12-12T12:00:31Z,PL,4741954,2026-12-12T15:00:00Z,Liverpool,Leeds United,away,162,2,Goles esperados recibidos,1.06,Últimos 16 partidos
+2026-12-12T12:00:31Z,PL,4741954,2026-12-12T15:00:00Z,Liverpool,Leeds United,away,165,2,Remates,13.38,Últimos 16 partidos
+2026-12-12T12:00:31Z,PL,4741954,2026-12-12T15:00:00Z,Liverpool,Leeds United,away,168,2,Remates al arco,4.12,Últimos 16 partidos
+2026-12-12T12:00:31Z,PL,4741954,2026-12-12T15:00:00Z,Liverpool,Leeds United,away,171,2,Saques de Esquina,4.31,Últimos 16 partidos
+2026-12-12T12:00:31Z,PL,4741954,2026-12-12T15:00:00Z,Liverpool,Leeds United,away,174,2,Tarjetas,1.69,Últimos 16 partidos
+2026-12-12T12:00:31Z,PL,4741954,2026-12-12T15:00:00Z,Liverpool,Leeds United,away,175,2,Penales convertidos/penales ejecutados,1/1,Últimos 16 partidos
+2026-12-12T12:00:31Z,PL,4741955,2026-12-12T15:00:00Z,Ipswich,Newcastle United,home,141,1,Partidos ganados,4 (25%),Últimos 16 partidos
+2026-12-12T12:00:31Z,PL,4741955,2026-12-12T15:00:00Z,Ipswich,Newcastle United,home,142,1,Ambos equipos marcaron,12 (75%),Últimos 16 partidos
+2026-12-12T12:00:31Z,PL,4741955,2026-12-12T15:00:00Z,Ipswich,Newcastle United,home,143,1,Más de 2.5 goles,11 (69%),Últimos 16 partidos
+2026-12-12T12:00:31Z,PL,4741955,2026-12-12T15:00:00Z,Ipswich,Newcastle United,home,144,1,Marcó primero,4 (25%),Últimos 16 partidos
+2026-12-12T12:00:31Z,PL,4741955,2026-12-12T15:00:00Z,Ipswich,Newcastle United,home,146,1,Recibió gol primero,12 (75%),Últimos 16 partidos
+2026-12-12T12:00:31Z,PL,4741955,2026-12-12T15:00:00Z,Ipswich,Newcastle United,home,148,1,Empató o Ganó,7 (44%),Últimos 16 partidos
+2026-12-12T12:00:31Z,PL,4741955,2026-12-12T15:00:00Z,Ipswich,Newcastle United,home,149,1,Vencedor al entretiempo,2 (12%),Últimos 16 partidos
+2026-12-12T12:00:31Z,PL,4741955,2026-12-12T15:00:00Z,Ipswich,Newcastle United,home,150,1,Valla invicta,0 (0%),Últimos 16 partidos
+2026-12-12T12:00:31Z,PL,4741955,2026-12-12T15:00:00Z,Ipswich,Newcastle United,home,153,2,Goles convertidos,1.44,Últimos 16 partidos
+2026-12-12T12:00:31Z,PL,4741955,2026-12-12T15:00:00Z,Ipswich,Newcastle United,home,156,2,Goles recibidos,2.06,Últimos 16 partidos
+2026-12-12T12:00:31Z,PL,4741955,2026-12-12T15:00:00Z,Ipswich,Newcastle United,home,159,2,Goles esperados,1.1,Últimos 16 partidos
+2026-12-12T12:00:31Z,PL,4741955,2026-12-12T15:00:00Z,Ipswich,Newcastle United,home,162,2,Goles esperados recibidos,1.87,Últimos 16 partidos
+2026-12-12T12:00:31Z,PL,4741955,2026-12-12T15:00:00Z,Ipswich,Newcastle United,home,165,2,Remates,10.88,Últimos 16 partidos
+2026-12-12T12:00:31Z,PL,4741955,2026-12-12T15:00:00Z,Ipswich,Newcastle United,home,168,2,Remates al arco,3.88,Últimos 16 partidos
+2026-12-12T12:00:31Z,PL,4741955,2026-12-12T15:00:00Z,Ipswich,Newcastle United,home,171,2,Saques de Esquina,3.44,Últimos 16 partidos
+2026-12-12T12:00:31Z,PL,4741955,2026-12-12T15:00:00Z,Ipswich,Newcastle United,home,174,2,Tarjetas,2,Últimos 16 partidos
+2026-12-12T12:00:31Z,PL,4741955,2026-12-12T15:00:00Z,Ipswich,Newcastle United,home,175,2,Penales convertidos/penales ejecutados,2/2,Últimos 16 partidos
+2026-12-12T12:00:31Z,PL,4741955,2026-12-12T15:00:00Z,Ipswich,Newcastle United,away,141,1,Partidos ganados,7 (41%),Últimos 17 partidos
+2026-12-12T12:00:31Z,PL,4741955,2026-12-12T15:00:00Z,Ipswich,Newcastle United,away,142,1,Ambos equipos marcaron,10 (59%),Últimos 17 partidos
+2026-12-12T12:00:31Z,PL,4741955,2026-12-12T15:00:00Z,Ipswich,Newcastle United,away,143,1,Más de 2.5 goles,9 (53%),Últimos 17 partidos
+2026-12-12T12:00:31Z,PL,4741955,2026-12-12T15:00:00Z,Ipswich,Newcastle United,away,144,1,Marcó primero,8 (47%),Últimos 17 partidos
+2026-12-12T12:00:31Z,PL,4741955,2026-12-12T15:00:00Z,Ipswich,Newcastle United,away,146,1,Recibió gol primero,9 (53%),Últimos 17 partidos
+2026-12-12T12:00:31Z,PL,4741955,2026-12-12T15:00:00Z,Ipswich,Newcastle United,away,148,1,Empató o Ganó,11 (65%),Últimos 17 partidos
+2026-12-12T12:00:31Z,PL,4741955,2026-12-12T15:00:00Z,Ipswich,Newcastle United,away,149,1,Vencedor al entretiempo,4 (24%),Últimos 17 partidos
+2026-12-12T12:00:31Z,PL,4741955,2026-12-12T15:00:00Z,Ipswich,Newcastle United,away,150,1,Valla invicta,4 (24%),Últimos 17 partidos
+2026-12-12T12:00:31Z,PL,4741955,2026-12-12T15:00:00Z,Ipswich,Newcastle United,away,153,2,Goles convertidos,1.35,Últimos 17 partidos
+2026-12-12T12:00:31Z,PL,4741955,2026-12-12T15:00:00Z,Ipswich,Newcastle United,away,156,2,Goles recibidos,1.47,Últimos 17 partidos
+2026-12-12T12:00:31Z,PL,4741955,2026-12-12T15:00:00Z,Ipswich,Newcastle United,away,159,2,Goles esperados,1.4,Últimos 17 partidos
+2026-12-12T12:00:31Z,PL,4741955,2026-12-12T15:00:00Z,Ipswich,Newcastle United,away,162,2,Goles esperados recibidos,1.4,Últimos 17 partidos
+2026-12-12T12:00:31Z,PL,4741955,2026-12-12T15:00:00Z,Ipswich,Newcastle United,away,165,2,Remates,14.12,Últimos 17 partidos
+2026-12-12T12:00:31Z,PL,4741955,2026-12-12T15:00:00Z,Ipswich,Newcastle United,away,168,2,Remates al arco,4.18,Últimos 17 partidos
+2026-12-12T12:00:31Z,PL,4741955,2026-12-12T15:00:00Z,Ipswich,Newcastle United,away,171,2,Saques de Esquina,6.18,Últimos 17 partidos
+2026-12-12T12:00:31Z,PL,4741955,2026-12-12T15:00:00Z,Ipswich,Newcastle United,away,174,2,Tarjetas,2.76,Últimos 17 partidos
+2026-12-12T12:00:31Z,PL,4741955,2026-12-12T15:00:00Z,Ipswich,Newcastle United,away,175,2,Penales convertidos/penales ejecutados,1/2,Últimos 17 partidos
+2026-12-12T12:00:31Z,PL,4741957,2026-12-12T15:00:00Z,Fulham,Brentford,home,141,1,Partidos ganados,4 (24%),Últimos 17 partidos
+2026-12-12T12:00:31Z,PL,4741957,2026-12-12T15:00:00Z,Fulham,Brentford,home,142,1,Ambos equipos marcaron,11 (65%),Últimos 17 partidos
+2026-12-12T12:00:31Z,PL,4741957,2026-12-12T15:00:00Z,Fulham,Brentford,home,143,1,Más de 2.5 goles,7 (41%),Últimos 17 partidos
+2026-12-12T12:00:31Z,PL,4741957,2026-12-12T15:00:00Z,Fulham,Brentford,home,144,1,Marcó primero,9 (53%),Últimos 17 partidos
+2026-12-12T12:00:31Z,PL,4741957,2026-12-12T15:00:00Z,Fulham,Brentford,home,146,1,Recibió gol primero,7 (41%),Últimos 17 partidos
+2026-12-12T12:00:31Z,PL,4741957,2026-12-12T15:00:00Z,Fulham,Brentford,home,148,1,Empató o Ganó,11 (65%),Últimos 17 partidos
+2026-12-12T12:00:31Z,PL,4741957,2026-12-12T15:00:00Z,Fulham,Brentford,home,149,1,Vencedor al entretiempo,5 (29%),Últimos 17 partidos
+2026-12-12T12:00:31Z,PL,4741957,2026-12-12T15:00:00Z,Fulham,Brentford,home,150,1,Valla invicta,4 (24%),Últimos 17 partidos
+2026-12-12T12:00:31Z,PL,4741957,2026-12-12T15:00:00Z,Fulham,Brentford,home,153,2,Goles convertidos,1.24,Últimos 17 partidos
+2026-12-12T12:00:31Z,PL,4741957,2026-12-12T15:00:00Z,Fulham,Brentford,home,156,2,Goles recibidos,1.24,Últimos 17 partidos
+2026-12-12T12:00:31Z,PL,4741957,2026-12-12T15:00:00Z,Fulham,Brentford,home,159,2,Goles esperados,1.48,Últimos 17 partidos
+2026-12-12T12:00:31Z,PL,4741957,2026-12-12T15:00:00Z,Fulham,Brentford,home,162,2,Goles esperados recibidos,1.25,Últimos 17 partidos
+2026-12-12T12:00:31Z,PL,4741957,2026-12-12T15:00:00Z,Fulham,Brentford,home,165,2,Remates,13.35,Últimos 17 partidos
+2026-12-12T12:00:31Z,PL,4741957,2026-12-12T15:00:00Z,Fulham,Brentford,home,168,2,Remates al arco,4.71,Últimos 17 partidos
+2026-12-12T12:00:31Z,PL,4741957,2026-12-12T15:00:00Z,Fulham,Brentford,home,171,2,Saques de Esquina,5.82,Últimos 17 partidos
+2026-12-12T12:00:31Z,PL,4741957,2026-12-12T15:00:00Z,Fulham,Brentford,home,174,2,Tarjetas,1.88,Últimos 17 partidos
+2026-12-12T12:00:31Z,PL,4741957,2026-12-12T15:00:00Z,Fulham,Brentford,home,175,2,Penales convertidos/penales ejecutados,1/1,Últimos 17 partidos
+2026-12-12T12:00:31Z,PL,4741957,2026-12-12T15:00:00Z,Fulham,Brentford,away,141,1,Partidos ganados,7 (41%),Últimos 17 partidos
+2026-12-12T12:00:31Z,PL,4741957,2026-12-12T15:00:00Z,Fulham,Brentford,away,142,1,Ambos equipos marcaron,11 (65%),Últimos 17 partidos
+2026-12-12T12:00:31Z,PL,4741957,2026-12-12T15:00:00Z,Fulham,Brentford,away,143,1,Más de 2.5 goles,10 (59%),Últimos 17 partidos
+2026-12-12T12:00:31Z,PL,4741957,2026-12-12T15:00:00Z,Fulham,Brentford,away,144,1,Marcó primero,12 (71%),Últimos 17 partidos
+2026-12-12T12:00:31Z,PL,4741957,2026-12-12T15:00:00Z,Fulham,Brentford,away,146,1,Recibió gol primero,5 (29%),Últimos 17 partidos
+2026-12-12T12:00:31Z,PL,4741957,2026-12-12T15:00:00Z,Fulham,Brentford,away,148,1,Empató o Ganó,14 (82%),Últimos 17 partidos
+2026-12-12T12:00:31Z,PL,4741957,2026-12-12T15:00:00Z,Fulham,Brentford,away,149,1,Vencedor al entretiempo,8 (47%),Últimos 17 partidos
+2026-12-12T12:00:31Z,PL,4741957,2026-12-12T15:00:00Z,Fulham,Brentford,away,150,1,Valla invicta,5 (29%),Últimos 17 partidos
+2026-12-12T12:00:31Z,PL,4741957,2026-12-12T15:00:00Z,Fulham,Brentford,away,153,2,Goles convertidos,2.12,Últimos 17 partidos
+2026-12-12T12:00:31Z,PL,4741957,2026-12-12T15:00:00Z,Fulham,Brentford,away,156,2,Goles recibidos,1.06,Últimos 17 partidos
+2026-12-12T12:00:31Z,PL,4741957,2026-12-12T15:00:00Z,Fulham,Brentford,away,159,2,Goles esperados,1.83,Últimos 17 partidos
+2026-12-12T12:00:31Z,PL,4741957,2026-12-12T15:00:00Z,Fulham,Brentford,away,162,2,Goles esperados recibidos,1.61,Últimos 17 partidos
+2026-12-12T12:00:31Z,PL,4741957,2026-12-12T15:00:00Z,Fulham,Brentford,away,165,2,Remates,14.59,Últimos 17 partidos
+2026-12-12T12:00:31Z,PL,4741957,2026-12-12T15:00:00Z,Fulham,Brentford,away,168,2,Remates al arco,4.59,Últimos 17 partidos
+2026-12-12T12:00:31Z,PL,4741957,2026-12-12T15:00:00Z,Fulham,Brentford,away,171,2,Saques de Esquina,4.59,Últimos 17 partidos
+2026-12-12T12:00:31Z,PL,4741957,2026-12-12T15:00:00Z,Fulham,Brentford,away,174,2,Tarjetas,1.94,Últimos 17 partidos
+2026-12-12T12:00:31Z,PL,4741957,2026-12-12T15:00:00Z,Fulham,Brentford,away,175,2,Penales convertidos/penales ejecutados,0/1,Últimos 17 partidos
