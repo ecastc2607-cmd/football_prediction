@@ -42363,3 +42363,7 @@ game_id,side,minute,added_time,half,type,subtype,player
 4750751,home,76.0,0,2,Yellow Card,,Luiz Júnior
 4750751,away,81.0,0,2,Red Card,Second Yellow Card,Pedro Díaz
 4750751,home,90.0,1,2,Goal,Field Goal,Pape Gueye
+4735175,home,10.0,0,1,Goal,Penalty,Vitinha
+4735175,home,35.0,0,1,Woodwork,,Quentin Ndjantou
+4735175,home,42.0,0,1,Goal,Field Goal,Quentin Ndjantou
+4735175,away,66.0,0,2,Yellow Card,,Patrick Zabi
