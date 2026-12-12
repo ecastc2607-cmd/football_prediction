@@ -42375,3 +42375,29 @@ game_id,side,minute,added_time,half,type,subtype,player
 4732594,away,44.0,0,1,Goal Disallowed,Var,Armand Lauriente
 4732594,away,66.0,0,2,Yellow Card,,Rafael Obrador
 4732594,away,75.0,0,2,Yellow Card,,Benja Domínguez
+4750755,away,15.0,0,1,Goal,Field Goal,Fermín López
+4750755,away,33.0,0,1,Goal,Field Goal,Fermín López
+4750755,home,45.0,0,1,Yellow Card,,Rafa Rodríguez
+4750755,home,45.0,2,1,Yellow Card,,Alfonso Herrero
+4750755,away,45.0,4,1,Goal,Penalty,Raphinha
+4750755,home,57.0,0,2,Yellow Card,,Carlos Puga
+4750755,home,63.0,0,2,Woodwork,,Adrián Niño
+4750755,away,76.0,0,2,Goal,Field Goal,Gabriel Jesus
+4750755,away,80.0,0,2,Goal,Field Goal,Gabriel Jesus
+4750755,home,82.0,0,2,Yellow Card,,Joaquín Muñoz
+4750755,away,85.0,0,2,Goal,Field Goal,Karim Adeyemi
+4755313,home,6.0,0,1,Goal,Field Goal,Florian Neuhaus
+4755313,away,36.0,0,1,Goal,Field Goal,Younes Ebnoutalib
+4755313,away,39.0,0,1,Woodwork,,Lilian Brassier
+4755313,away,41.0,0,1,Yellow Card,,Fares Chaibi
+4755313,away,43.0,0,1,Yellow Card,,Younes Ebnoutalib
+4755313,home,43.0,0,1,Yellow Card,,Fabio Chiarodia
+4755313,home,50.0,0,2,Yellow Card,,Jens Castrop
+4755313,home,67.0,0,2,Goal,Field Goal,Wael Mohya
+4755313,away,78.0,0,2,Yellow Card,,Lilian Brassier
+4755313,away,79.0,0,2,Goal,Field Goal,Jeremiaha Maluze
+4755313,away,83.0,0,2,Yellow Card,,Noel Aseko-Nkili
+4755313,home,85.0,0,2,Yellow Card,,Hugo Bolin
+4755313,home,90.0,0,2,Yellow Card,,Tim Kleindienst
+4755313,home,90.0,0,2,Yellow Card,,Florian Neuhaus
+4755313,home,90.0,0,2,Yellow Card,,Alexander Blessin

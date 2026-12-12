@@ -7613,3 +7613,7 @@ FL1,2026,14.0,2026-12-12T16:15:00Z,Paris Saint-Germain FC,Paris FC,Paris Saint-G
 FL1,2026,14.0,2026-12-12T16:15:00Z,Paris Saint-Germain FC,Paris FC,Paris FC,False,5.0,9.0,1.0,0.0,42.0,3.0,12.0,2.0,3.0
 SA,2026,15.0,2026-12-12T17:00:00Z,US Lecce,US Sassuolo Calcio,US Lecce,True,5.0,17.0,3.0,0.0,42.0,3.0,15.0,0.0,1.0
 SA,2026,15.0,2026-12-12T17:00:00Z,US Lecce,US Sassuolo Calcio,US Sassuolo Calcio,False,4.0,12.0,3.0,0.0,58.0,2.0,11.0,5.0,3.0
+PD,2026,16.0,2026-12-12T17:30:00Z,Málaga CF,FC Barcelona,Málaga CF,True,2.0,15.0,4.0,0.0,20.0,2.0,7.0,7.0,5.0
+PD,2026,16.0,2026-12-12T17:30:00Z,Málaga CF,FC Barcelona,FC Barcelona,False,5.0,6.0,0.0,0.0,80.0,12.0,21.0,2.0,2.0
+BL1,2026,13.0,2026-12-12T17:30:00Z,Borussia Mönchengladbach,Eintracht Frankfurt,Borussia Mönchengladbach,True,2.0,10.0,5.0,0.0,30.0,4.0,18.0,1.0,5.0
+BL1,2026,13.0,2026-12-12T17:30:00Z,Borussia Mönchengladbach,Eintracht Frankfurt,Eintracht Frankfurt,False,12.0,7.0,4.0,0.0,70.0,7.0,23.0,0.0,1.0
