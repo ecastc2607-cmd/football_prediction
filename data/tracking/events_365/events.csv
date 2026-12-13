@@ -42537,3 +42537,10 @@ game_id,side,minute,added_time,half,type,subtype,player
 4755314,home,77.0,0,2,Yellow Card,,Anthony Caci
 4755314,away,79.0,0,2,Goal,Field Goal,Jan-Niklas Beste
 4755314,away,86.0,0,2,Goal,Field Goal,Yuito Suzuki
+4750759,away,18.0,0,1,Goal Disallowed,Var,Iñaki Williams
+4750759,home,19.0,0,1,Goal,Field Goal,Bil Nsongo
+4750759,away,56.0,0,2,Yellow Card,,Aitor Paredes
+4750759,home,79.0,0,2,Yellow Card,,Antonio Hidalgo
+4750759,home,82.0,0,2,Yellow Card,,Jose Maria Gimenez
+4750759,away,85.0,0,2,Goal,Own Goal,Diego Villares
+4750759,home,87.0,0,2,Yellow Card,,Luismi Cruz
