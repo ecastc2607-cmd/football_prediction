@@ -5171,3 +5171,6 @@ game_id,competition,start_utc,home_team,away_team,home_goals,away_goals,ht_home_
 4750760,PD,2026-12-12T20:00:00Z,Real Betis,Racing Santander,1,1,0.0,1.0,True,2026-12-12T21:55:30Z
 4732595,SA,2026-12-13T11:30:00Z,Lazio,AS Roma,2,1,1.0,1.0,True,2026-12-13T13:30:30Z
 4750761,PD,2026-12-13T13:00:00Z,Atletico Madrid,Valencia,2,2,2.0,2.0,True,2026-12-13T15:00:35Z
+4741961,PL,2026-12-13T14:00:00Z,Arsenal,Bournemouth,4,1,1.0,1.0,True,2026-12-13T15:55:30Z
+4732597,SA,2026-12-13T14:00:00Z,Inter Milan,Torino,3,3,1.0,2.0,True,2026-12-13T15:55:30Z
+4735177,FL1,2026-12-13T14:00:00Z,Lorient,Lille,2,0,0.0,0.0,True,2026-12-13T15:55:30Z

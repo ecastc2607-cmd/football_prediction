@@ -42482,3 +42482,29 @@ game_id,side,minute,added_time,half,type,subtype,player
 4750761,home,45.0,1,1,Yellow Card,,Giuliano Simeone
 4750761,away,87.0,0,2,Red Card,,Hugo Duro
 4750761,home,90.0,1,2,Yellow Card,,Jonathan David
+4741961,home,9.0,0,1,Goal,Penalty,Kai Havertz
+4741961,away,22.0,0,1,Woodwork,,Alex Scott
+4741961,away,32.0,0,1,Goal,Field Goal,James Hill
+4741961,home,52.0,0,2,Goal,Penalty,Martin Odegaard
+4741961,home,56.0,0,2,Goal,Field Goal,Bruno Guimarães
+4741961,home,75.0,0,2,Goal,Field Goal,Martin Odegaard
+4741961,away,90.0,3,2,Yellow Card,,Ryan Christie
+4732597,away,8.0,0,1,Goal,Field Goal,Che Adams
+4732597,home,14.0,0,1,Goal,Field Goal,Nicolo Barella
+4732597,away,29.0,0,1,Goal,Field Goal,Rolando Mandragora
+4732597,home,50.0,0,2,Goal,Field Goal,Lautaro Martinez
+4732597,away,60.0,0,2,Goal,Field Goal,Giovanni Simeone
+4732597,away,62.0,0,2,Yellow Card,,Pietro Comuzzo
+4732597,away,63.0,0,2,Yellow Card,,Ignazio Abate
+4732597,home,68.0,0,2,Woodwork,,Aleksandar Stankovic
+4732597,away,84.0,0,2,Red Card,Second Yellow Card,Pietro Comuzzo
+4732597,home,89.0,0,2,Goal,Field Goal,Lautaro Martinez
+4732597,home,90.0,2,2,Yellow Card,,Djed Spence
+4735177,away,18.0,0,1,Red Card,,Ngal'ayel Mukau
+4735177,home,72.0,0,2,Woodwork,,Noah Cadiou
+4735177,away,73.0,0,2,Yellow Card,,Alexsandro Ribeiro
+4735177,home,84.0,0,2,Goal,Field Goal,Noah Mbamba
+4735177,away,87.0,0,2,Yellow Card,,Isaac Cossier
+4735177,home,90.0,0,2,Goal,Penalty,Gabin Bernardeau
+4735177,home,90.0,2,2,Yellow Card,,Gabin Bernardeau
+4735177,home,90.0,4,2,Woodwork,,Isak Jensen

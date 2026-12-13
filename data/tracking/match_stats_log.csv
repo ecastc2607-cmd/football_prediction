@@ -7635,3 +7635,9 @@ SA,2026,15.0,2026-12-13T11:30:00Z,SS Lazio,AS Roma,SS Lazio,True,2.0,14.0,3.0,0.
 SA,2026,15.0,2026-12-13T11:30:00Z,SS Lazio,AS Roma,AS Roma,False,13.0,18.0,5.0,0.0,53.0,2.0,18.0,0.0,0.0
 PD,2026,16.0,2026-12-13T13:00:00Z,Club Atlético de Madrid,Valencia CF,Club Atlético de Madrid,True,3.0,14.0,3.0,0.0,63.0,2.0,12.0,0.0,1.0
 PD,2026,16.0,2026-12-13T13:00:00Z,Club Atlético de Madrid,Valencia CF,Valencia CF,False,2.0,13.0,1.0,1.0,37.0,3.0,4.0,3.0,1.0
+PL,2026,15.0,2026-12-13T14:00:00Z,Arsenal FC,AFC Bournemouth,Arsenal FC,True,5.0,6.0,0.0,0.0,54.0,8.0,13.0,2.0,2.0
+PL,2026,15.0,2026-12-13T14:00:00Z,Arsenal FC,AFC Bournemouth,AFC Bournemouth,False,6.0,12.0,1.0,0.0,46.0,3.0,18.0,0.0,4.0
+SA,2026,15.0,2026-12-13T14:00:00Z,FC Internazionale Milano,Torino FC,FC Internazionale Milano,True,9.0,10.0,1.0,0.0,67.0,7.0,24.0,2.0,2.0
+SA,2026,15.0,2026-12-13T14:00:00Z,FC Internazionale Milano,Torino FC,Torino FC,False,6.0,12.0,1.0,1.0,33.0,5.0,12.0,2.0,4.0
+FL1,2026,14.0,2026-12-13T14:00:00Z,FC Lorient,Lille OSC,FC Lorient,True,8.0,12.0,1.0,0.0,54.0,10.0,34.0,2.0,2.0
+FL1,2026,14.0,2026-12-13T14:00:00Z,FC Lorient,Lille OSC,Lille OSC,False,1.0,6.0,2.0,1.0,46.0,2.0,7.0,2.0,8.0
