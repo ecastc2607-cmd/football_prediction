@@ -7887,3 +7887,37 @@ fetched_at,competition,game_id,utc_date,home_team,away_team,side,stat_id,group,n
 2026-12-13T14:30:35Z,PD,4750753,2026-12-13T17:30:00Z,Real Sociedad,Getafe,away,171,2,Saques de Esquina,5.04,Últimos 24 partidos
 2026-12-13T14:30:35Z,PD,4750753,2026-12-13T17:30:00Z,Real Sociedad,Getafe,away,174,2,Tarjetas,3.21,Últimos 24 partidos
 2026-12-13T14:30:35Z,PD,4750753,2026-12-13T17:30:00Z,Real Sociedad,Getafe,away,175,2,Penales convertidos/penales ejecutados,0/0,Últimos 24 partidos
+2026-12-13T15:30:41Z,BL1,4755310,2026-12-13T18:30:00Z,Werder Bremen,Bayer Leverkusen,home,141,1,Partidos ganados,6 (43%),Últimos 14 partidos
+2026-12-13T15:30:41Z,BL1,4755310,2026-12-13T18:30:00Z,Werder Bremen,Bayer Leverkusen,home,142,1,Ambos equipos marcaron,10 (71%),Últimos 14 partidos
+2026-12-13T15:30:41Z,BL1,4755310,2026-12-13T18:30:00Z,Werder Bremen,Bayer Leverkusen,home,143,1,Más de 2.5 goles,11 (79%),Últimos 14 partidos
+2026-12-13T15:30:41Z,BL1,4755310,2026-12-13T18:30:00Z,Werder Bremen,Bayer Leverkusen,home,144,1,Marcó primero,6 (43%),Últimos 14 partidos
+2026-12-13T15:30:41Z,BL1,4755310,2026-12-13T18:30:00Z,Werder Bremen,Bayer Leverkusen,home,146,1,Recibió gol primero,8 (57%),Últimos 14 partidos
+2026-12-13T15:30:41Z,BL1,4755310,2026-12-13T18:30:00Z,Werder Bremen,Bayer Leverkusen,home,148,1,Empató o Ganó,10 (71%),Últimos 14 partidos
+2026-12-13T15:30:41Z,BL1,4755310,2026-12-13T18:30:00Z,Werder Bremen,Bayer Leverkusen,home,149,1,Vencedor al entretiempo,3 (21%),Últimos 14 partidos
+2026-12-13T15:30:41Z,BL1,4755310,2026-12-13T18:30:00Z,Werder Bremen,Bayer Leverkusen,home,150,1,Valla invicta,3 (21%),Últimos 14 partidos
+2026-12-13T15:30:41Z,BL1,4755310,2026-12-13T18:30:00Z,Werder Bremen,Bayer Leverkusen,home,153,2,Goles convertidos,2.14,Últimos 14 partidos
+2026-12-13T15:30:41Z,BL1,4755310,2026-12-13T18:30:00Z,Werder Bremen,Bayer Leverkusen,home,156,2,Goles recibidos,1.64,Últimos 14 partidos
+2026-12-13T15:30:41Z,BL1,4755310,2026-12-13T18:30:00Z,Werder Bremen,Bayer Leverkusen,home,159,2,Goles esperados,1.54,Últimos 14 partidos
+2026-12-13T15:30:41Z,BL1,4755310,2026-12-13T18:30:00Z,Werder Bremen,Bayer Leverkusen,home,162,2,Goles esperados recibidos,1.48,Últimos 14 partidos
+2026-12-13T15:30:41Z,BL1,4755310,2026-12-13T18:30:00Z,Werder Bremen,Bayer Leverkusen,home,165,2,Remates,16.21,Últimos 14 partidos
+2026-12-13T15:30:41Z,BL1,4755310,2026-12-13T18:30:00Z,Werder Bremen,Bayer Leverkusen,home,168,2,Remates al arco,6.57,Últimos 14 partidos
+2026-12-13T15:30:41Z,BL1,4755310,2026-12-13T18:30:00Z,Werder Bremen,Bayer Leverkusen,home,171,2,Saques de Esquina,4.29,Últimos 14 partidos
+2026-12-13T15:30:41Z,BL1,4755310,2026-12-13T18:30:00Z,Werder Bremen,Bayer Leverkusen,home,174,2,Tarjetas,1.86,Últimos 14 partidos
+2026-12-13T15:30:41Z,BL1,4755310,2026-12-13T18:30:00Z,Werder Bremen,Bayer Leverkusen,home,175,2,Penales convertidos/penales ejecutados,5/5,Últimos 14 partidos
+2026-12-13T15:30:41Z,BL1,4755310,2026-12-13T18:30:00Z,Werder Bremen,Bayer Leverkusen,away,141,1,Partidos ganados,14 (70%),Últimos 20 partidos
+2026-12-13T15:30:41Z,BL1,4755310,2026-12-13T18:30:00Z,Werder Bremen,Bayer Leverkusen,away,142,1,Ambos equipos marcaron,9 (45%),Últimos 20 partidos
+2026-12-13T15:30:41Z,BL1,4755310,2026-12-13T18:30:00Z,Werder Bremen,Bayer Leverkusen,away,143,1,Más de 2.5 goles,15 (75%),Últimos 20 partidos
+2026-12-13T15:30:41Z,BL1,4755310,2026-12-13T18:30:00Z,Werder Bremen,Bayer Leverkusen,away,144,1,Marcó primero,13 (65%),Últimos 20 partidos
+2026-12-13T15:30:41Z,BL1,4755310,2026-12-13T18:30:00Z,Werder Bremen,Bayer Leverkusen,away,146,1,Recibió gol primero,7 (35%),Últimos 20 partidos
+2026-12-13T15:30:41Z,BL1,4755310,2026-12-13T18:30:00Z,Werder Bremen,Bayer Leverkusen,away,148,1,Empató o Ganó,16 (80%),Últimos 20 partidos
+2026-12-13T15:30:41Z,BL1,4755310,2026-12-13T18:30:00Z,Werder Bremen,Bayer Leverkusen,away,149,1,Vencedor al entretiempo,11 (55%),Últimos 20 partidos
+2026-12-13T15:30:41Z,BL1,4755310,2026-12-13T18:30:00Z,Werder Bremen,Bayer Leverkusen,away,150,1,Valla invicta,9 (45%),Últimos 20 partidos
+2026-12-13T15:30:41Z,BL1,4755310,2026-12-13T18:30:00Z,Werder Bremen,Bayer Leverkusen,away,153,2,Goles convertidos,2.65,Últimos 20 partidos
+2026-12-13T15:30:41Z,BL1,4755310,2026-12-13T18:30:00Z,Werder Bremen,Bayer Leverkusen,away,156,2,Goles recibidos,1.2,Últimos 20 partidos
+2026-12-13T15:30:41Z,BL1,4755310,2026-12-13T18:30:00Z,Werder Bremen,Bayer Leverkusen,away,159,2,Goles esperados,2.35,Últimos 20 partidos
+2026-12-13T15:30:41Z,BL1,4755310,2026-12-13T18:30:00Z,Werder Bremen,Bayer Leverkusen,away,162,2,Goles esperados recibidos,1.13,Últimos 20 partidos
+2026-12-13T15:30:41Z,BL1,4755310,2026-12-13T18:30:00Z,Werder Bremen,Bayer Leverkusen,away,165,2,Remates,19.85,Últimos 20 partidos
+2026-12-13T15:30:41Z,BL1,4755310,2026-12-13T18:30:00Z,Werder Bremen,Bayer Leverkusen,away,168,2,Remates al arco,7,Últimos 20 partidos
+2026-12-13T15:30:41Z,BL1,4755310,2026-12-13T18:30:00Z,Werder Bremen,Bayer Leverkusen,away,171,2,Saques de Esquina,7.8,Últimos 20 partidos
+2026-12-13T15:30:41Z,BL1,4755310,2026-12-13T18:30:00Z,Werder Bremen,Bayer Leverkusen,away,174,2,Tarjetas,1.9,Últimos 20 partidos
+2026-12-13T15:30:41Z,BL1,4755310,2026-12-13T18:30:00Z,Werder Bremen,Bayer Leverkusen,away,175,2,Penales convertidos/penales ejecutados,5/4,Últimos 20 partidos
