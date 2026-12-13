@@ -7717,3 +7717,37 @@ fetched_at,competition,game_id,utc_date,home_team,away_team,side,stat_id,group,n
 2026-12-13T12:15:26Z,PD,4750759,2026-12-13T15:15:00Z,Deportivo A Coruña,Athletic Bilbao,away,171,2,Saques de Esquina,5.5,Últimos 18 partidos
 2026-12-13T12:15:26Z,PD,4750759,2026-12-13T15:15:00Z,Deportivo A Coruña,Athletic Bilbao,away,174,2,Tarjetas,2.11,Últimos 18 partidos
 2026-12-13T12:15:26Z,PD,4750759,2026-12-13T15:15:00Z,Deportivo A Coruña,Athletic Bilbao,away,175,2,Penales convertidos/penales ejecutados,2/3,Últimos 18 partidos
+2026-12-13T13:15:39Z,FL1,4735174,2026-12-13T16:15:00Z,Rennes,Monaco,home,141,1,Partidos ganados,7 (39%),Últimos 18 partidos
+2026-12-13T13:15:39Z,FL1,4735174,2026-12-13T16:15:00Z,Rennes,Monaco,home,142,1,Ambos equipos marcaron,13 (72%),Últimos 18 partidos
+2026-12-13T13:15:39Z,FL1,4735174,2026-12-13T16:15:00Z,Rennes,Monaco,home,143,1,Más de 2.5 goles,14 (78%),Últimos 18 partidos
+2026-12-13T13:15:39Z,FL1,4735174,2026-12-13T16:15:00Z,Rennes,Monaco,home,144,1,Marcó primero,7 (39%),Últimos 18 partidos
+2026-12-13T13:15:39Z,FL1,4735174,2026-12-13T16:15:00Z,Rennes,Monaco,home,146,1,Recibió gol primero,9 (50%),Últimos 18 partidos
+2026-12-13T13:15:39Z,FL1,4735174,2026-12-13T16:15:00Z,Rennes,Monaco,home,148,1,Empató o Ganó,12 (67%),Últimos 18 partidos
+2026-12-13T13:15:39Z,FL1,4735174,2026-12-13T16:15:00Z,Rennes,Monaco,home,149,1,Vencedor al entretiempo,6 (33%),Últimos 18 partidos
+2026-12-13T13:15:39Z,FL1,4735174,2026-12-13T16:15:00Z,Rennes,Monaco,home,150,1,Valla invicta,4 (22%),Últimos 18 partidos
+2026-12-13T13:15:39Z,FL1,4735174,2026-12-13T16:15:00Z,Rennes,Monaco,home,153,2,Goles convertidos,1.83,Últimos 18 partidos
+2026-12-13T13:15:39Z,FL1,4735174,2026-12-13T16:15:00Z,Rennes,Monaco,home,156,2,Goles recibidos,1.89,Últimos 18 partidos
+2026-12-13T13:15:39Z,FL1,4735174,2026-12-13T16:15:00Z,Rennes,Monaco,home,159,2,Goles esperados,1.79,Últimos 18 partidos
+2026-12-13T13:15:39Z,FL1,4735174,2026-12-13T16:15:00Z,Rennes,Monaco,home,162,2,Goles esperados recibidos,1.87,Últimos 18 partidos
+2026-12-13T13:15:39Z,FL1,4735174,2026-12-13T16:15:00Z,Rennes,Monaco,home,165,2,Remates,16.67,Últimos 18 partidos
+2026-12-13T13:15:39Z,FL1,4735174,2026-12-13T16:15:00Z,Rennes,Monaco,home,168,2,Remates al arco,6,Últimos 18 partidos
+2026-12-13T13:15:39Z,FL1,4735174,2026-12-13T16:15:00Z,Rennes,Monaco,home,171,2,Saques de Esquina,5.44,Últimos 18 partidos
+2026-12-13T13:15:39Z,FL1,4735174,2026-12-13T16:15:00Z,Rennes,Monaco,home,174,2,Tarjetas,2.06,Últimos 18 partidos
+2026-12-13T13:15:39Z,FL1,4735174,2026-12-13T16:15:00Z,Rennes,Monaco,home,175,2,Penales convertidos/penales ejecutados,8/9,Últimos 18 partidos
+2026-12-13T13:15:39Z,FL1,4735174,2026-12-13T16:15:00Z,Rennes,Monaco,away,141,1,Partidos ganados,12 (63%),Últimos 19 partidos
+2026-12-13T13:15:39Z,FL1,4735174,2026-12-13T16:15:00Z,Rennes,Monaco,away,142,1,Ambos equipos marcaron,15 (79%),Últimos 19 partidos
+2026-12-13T13:15:39Z,FL1,4735174,2026-12-13T16:15:00Z,Rennes,Monaco,away,143,1,Más de 2.5 goles,12 (63%),Últimos 19 partidos
+2026-12-13T13:15:39Z,FL1,4735174,2026-12-13T16:15:00Z,Rennes,Monaco,away,144,1,Marcó primero,10 (53%),Últimos 19 partidos
+2026-12-13T13:15:39Z,FL1,4735174,2026-12-13T16:15:00Z,Rennes,Monaco,away,146,1,Recibió gol primero,9 (47%),Últimos 19 partidos
+2026-12-13T13:15:39Z,FL1,4735174,2026-12-13T16:15:00Z,Rennes,Monaco,away,148,1,Empató o Ganó,18 (95%),Últimos 19 partidos
+2026-12-13T13:15:39Z,FL1,4735174,2026-12-13T16:15:00Z,Rennes,Monaco,away,149,1,Vencedor al entretiempo,10 (53%),Últimos 19 partidos
+2026-12-13T13:15:39Z,FL1,4735174,2026-12-13T16:15:00Z,Rennes,Monaco,away,150,1,Valla invicta,4 (21%),Últimos 19 partidos
+2026-12-13T13:15:39Z,FL1,4735174,2026-12-13T16:15:00Z,Rennes,Monaco,away,153,2,Goles convertidos,2,Últimos 19 partidos
+2026-12-13T13:15:39Z,FL1,4735174,2026-12-13T16:15:00Z,Rennes,Monaco,away,156,2,Goles recibidos,1.11,Últimos 19 partidos
+2026-12-13T13:15:39Z,FL1,4735174,2026-12-13T16:15:00Z,Rennes,Monaco,away,159,2,Goles esperados,1.34,Últimos 19 partidos
+2026-12-13T13:15:39Z,FL1,4735174,2026-12-13T16:15:00Z,Rennes,Monaco,away,162,2,Goles esperados recibidos,1.08,Últimos 19 partidos
+2026-12-13T13:15:39Z,FL1,4735174,2026-12-13T16:15:00Z,Rennes,Monaco,away,165,2,Remates,11.89,Últimos 19 partidos
+2026-12-13T13:15:39Z,FL1,4735174,2026-12-13T16:15:00Z,Rennes,Monaco,away,168,2,Remates al arco,4.68,Últimos 19 partidos
+2026-12-13T13:15:39Z,FL1,4735174,2026-12-13T16:15:00Z,Rennes,Monaco,away,171,2,Saques de Esquina,4.26,Últimos 19 partidos
+2026-12-13T13:15:39Z,FL1,4735174,2026-12-13T16:15:00Z,Rennes,Monaco,away,174,2,Tarjetas,1.63,Últimos 19 partidos
+2026-12-13T13:15:39Z,FL1,4735174,2026-12-13T16:15:00Z,Rennes,Monaco,away,175,2,Penales convertidos/penales ejecutados,1/1,Últimos 19 partidos
