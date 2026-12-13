@@ -42555,3 +42555,23 @@ game_id,side,minute,added_time,half,type,subtype,player
 4735174,home,78.0,0,2,Goal,Field Goal,Boulaye Dia
 4735174,away,80.0,0,2,Yellow Card,,Sadibou Sané
 4735174,away,90.0,1,2,Yellow Card,,Edan Diop
+4741959,away,13.0,0,1,Goal,Field Goal,Nicolas Jackson
+4741959,away,18.0,0,1,Goal,Field Goal,Johan Manzambi
+4741959,away,31.0,0,1,Woodwork,,Johan Manzambi
+4741959,away,33.0,0,1,Goal Disallowed,Var,Ibrahim Mbaye
+4741959,home,40.0,0,1,Yellow Card,,Milan van Ewijk
+4741959,away,49.0,0,2,Goal,Field Goal,Nicolas Jackson
+4741959,away,51.0,0,2,Yellow Card,,Johan Manzambi
+4741959,away,52.0,0,2,Yellow Card,,Victor Lindelof
+4741959,home,68.0,0,2,Yellow Card,,Gustavo Hamer
+4741959,away,78.0,0,2,Goal,Field Goal,Alysson
+4741959,away,80.0,0,2,Goal,Field Goal,Alysson
+4741959,away,89.0,0,2,Goal,Field Goal,Nicolas Jackson
+4755315,home,19.0,0,1,Goal,Penalty,Adam Hložek
+4755315,away,29.0,0,1,Goal,Field Goal,Nathaniel Brown
+4755315,home,32.0,0,1,Penalty Miss,,Fisnik Asllani
+4755315,home,55.0,0,2,Yellow Card,,Leon Avdullahu
+4755315,home,65.0,0,2,Goal,Field Goal,Adam Hložek
+4755315,home,81.0,0,2,Yellow Card,,Tim Lemperle
+4755315,home,85.0,0,2,Goal,Field Goal,Fisnik Asllani
+4755315,home,90.0,3,2,Yellow Card,,Wouter Burger
