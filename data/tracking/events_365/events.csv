@@ -42456,3 +42456,18 @@ game_id,side,minute,added_time,half,type,subtype,player
 4750760,away,30.0,0,1,Goal,Field Goal,Yassir Zabiri
 4750760,home,62.0,0,2,Woodwork,,Marc Roca
 4750760,home,66.0,0,2,Goal,Field Goal,Isco
+4732595,home,4.0,0,1,Goal,Field Goal,Tijanni Noslin
+4732595,away,31.0,0,1,Goal,Field Goal,Donyell Malen
+4732595,away,39.0,0,1,Yellow Card,,Paulo Dybala
+4732595,home,42.0,0,1,Yellow Card,,Diogo Leite
+4732595,away,45.0,2,1,Goal Disallowed,Var,Matías Soulé
+4732595,away,45.0,4,1,Red Card,,Gian Piero Gasperini
+4732595,away,45.0,6,1,Yellow Card,,Leonardo Balerdi
+4732595,away,46.0,0,2,Yellow Card,,Evan N'Dicka
+4732595,away,71.0,0,2,Yellow Card,,Mile Svilar
+4732595,home,73.0,0,2,Goal,Penalty,Mattia Zaccagni
+4732595,away,80.0,0,2,Yellow Card,,Mario Hermoso
+4732595,home,84.0,0,2,Yellow Card,,Oliver Provstgaard
+4732595,home,90.0,0,2,Yellow Card,,Nicolo Rovella
+4732595,away,90.0,5,2,Yellow Card,,Santiago Castro
+4732595,home,90.0,5,2,Yellow Card,,Luca Pellegrini

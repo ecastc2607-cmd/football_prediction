@@ -7751,3 +7751,71 @@ fetched_at,competition,game_id,utc_date,home_team,away_team,side,stat_id,group,n
 2026-12-13T13:15:39Z,FL1,4735174,2026-12-13T16:15:00Z,Rennes,Monaco,away,171,2,Saques de Esquina,4.26,Últimos 19 partidos
 2026-12-13T13:15:39Z,FL1,4735174,2026-12-13T16:15:00Z,Rennes,Monaco,away,174,2,Tarjetas,1.63,Últimos 19 partidos
 2026-12-13T13:15:39Z,FL1,4735174,2026-12-13T16:15:00Z,Rennes,Monaco,away,175,2,Penales convertidos/penales ejecutados,1/1,Últimos 19 partidos
+2026-12-13T13:30:32Z,PL,4741959,2026-12-13T16:30:00Z,Coventry,Aston Villa,home,141,1,Partidos ganados,7 (41%),Últimos 17 partidos
+2026-12-13T13:30:32Z,PL,4741959,2026-12-13T16:30:00Z,Coventry,Aston Villa,home,142,1,Ambos equipos marcaron,8 (47%),Últimos 17 partidos
+2026-12-13T13:30:32Z,PL,4741959,2026-12-13T16:30:00Z,Coventry,Aston Villa,home,143,1,Más de 2.5 goles,11 (65%),Últimos 17 partidos
+2026-12-13T13:30:32Z,PL,4741959,2026-12-13T16:30:00Z,Coventry,Aston Villa,home,144,1,Marcó primero,8 (47%),Últimos 17 partidos
+2026-12-13T13:30:32Z,PL,4741959,2026-12-13T16:30:00Z,Coventry,Aston Villa,home,146,1,Recibió gol primero,9 (53%),Últimos 17 partidos
+2026-12-13T13:30:32Z,PL,4741959,2026-12-13T16:30:00Z,Coventry,Aston Villa,home,148,1,Empató o Ganó,7 (41%),Últimos 17 partidos
+2026-12-13T13:30:32Z,PL,4741959,2026-12-13T16:30:00Z,Coventry,Aston Villa,home,149,1,Vencedor al entretiempo,4/16 (25%),Últimos 17 partidos
+2026-12-13T13:30:32Z,PL,4741959,2026-12-13T16:30:00Z,Coventry,Aston Villa,home,150,1,Valla invicta,3 (18%),Últimos 17 partidos
+2026-12-13T13:30:32Z,PL,4741959,2026-12-13T16:30:00Z,Coventry,Aston Villa,home,153,2,Goles convertidos,1.29,Últimos 17 partidos
+2026-12-13T13:30:32Z,PL,4741959,2026-12-13T16:30:00Z,Coventry,Aston Villa,home,156,2,Goles recibidos,1.88,Últimos 17 partidos
+2026-12-13T13:30:32Z,PL,4741959,2026-12-13T16:30:00Z,Coventry,Aston Villa,home,159,2,Goles esperados,1.18,Últimos 17 partidos
+2026-12-13T13:30:32Z,PL,4741959,2026-12-13T16:30:00Z,Coventry,Aston Villa,home,162,2,Goles esperados recibidos,1.73,Últimos 17 partidos
+2026-12-13T13:30:32Z,PL,4741959,2026-12-13T16:30:00Z,Coventry,Aston Villa,home,165,2,Remates,11.81,Últimos 17 partidos
+2026-12-13T13:30:32Z,PL,4741959,2026-12-13T16:30:00Z,Coventry,Aston Villa,home,168,2,Remates al arco,4.19,Últimos 17 partidos
+2026-12-13T13:30:32Z,PL,4741959,2026-12-13T16:30:00Z,Coventry,Aston Villa,home,171,2,Saques de Esquina,3.56,Últimos 17 partidos
+2026-12-13T13:30:32Z,PL,4741959,2026-12-13T16:30:00Z,Coventry,Aston Villa,home,174,2,Tarjetas,1.31,Últimos 17 partidos
+2026-12-13T13:30:32Z,PL,4741959,2026-12-13T16:30:00Z,Coventry,Aston Villa,home,175,2,Penales convertidos/penales ejecutados,3/3,Últimos 17 partidos
+2026-12-13T13:30:32Z,PL,4741959,2026-12-13T16:30:00Z,Coventry,Aston Villa,away,141,1,Partidos ganados,6 (29%),Últimos 21 partidos
+2026-12-13T13:30:32Z,PL,4741959,2026-12-13T16:30:00Z,Coventry,Aston Villa,away,142,1,Ambos equipos marcaron,13 (62%),Últimos 21 partidos
+2026-12-13T13:30:32Z,PL,4741959,2026-12-13T16:30:00Z,Coventry,Aston Villa,away,143,1,Más de 2.5 goles,15 (71%),Últimos 21 partidos
+2026-12-13T13:30:32Z,PL,4741959,2026-12-13T16:30:00Z,Coventry,Aston Villa,away,144,1,Marcó primero,9 (43%),Últimos 21 partidos
+2026-12-13T13:30:32Z,PL,4741959,2026-12-13T16:30:00Z,Coventry,Aston Villa,away,146,1,Recibió gol primero,10 (48%),Últimos 21 partidos
+2026-12-13T13:30:32Z,PL,4741959,2026-12-13T16:30:00Z,Coventry,Aston Villa,away,148,1,Empató o Ganó,14 (67%),Últimos 21 partidos
+2026-12-13T13:30:32Z,PL,4741959,2026-12-13T16:30:00Z,Coventry,Aston Villa,away,149,1,Vencedor al entretiempo,8/21 (38%),Últimos 21 partidos
+2026-12-13T13:30:32Z,PL,4741959,2026-12-13T16:30:00Z,Coventry,Aston Villa,away,150,1,Valla invicta,3 (14%),Últimos 21 partidos
+2026-12-13T13:30:32Z,PL,4741959,2026-12-13T16:30:00Z,Coventry,Aston Villa,away,153,2,Goles convertidos,1.62,Últimos 21 partidos
+2026-12-13T13:30:32Z,PL,4741959,2026-12-13T16:30:00Z,Coventry,Aston Villa,away,156,2,Goles recibidos,1.67,Últimos 21 partidos
+2026-12-13T13:30:32Z,PL,4741959,2026-12-13T16:30:00Z,Coventry,Aston Villa,away,159,2,Goles esperados,1.57,Últimos 21 partidos
+2026-12-13T13:30:32Z,PL,4741959,2026-12-13T16:30:00Z,Coventry,Aston Villa,away,162,2,Goles esperados recibidos,1.48,Últimos 21 partidos
+2026-12-13T13:30:32Z,PL,4741959,2026-12-13T16:30:00Z,Coventry,Aston Villa,away,165,2,Remates,14.33,Últimos 21 partidos
+2026-12-13T13:30:32Z,PL,4741959,2026-12-13T16:30:00Z,Coventry,Aston Villa,away,168,2,Remates al arco,4.9,Últimos 21 partidos
+2026-12-13T13:30:32Z,PL,4741959,2026-12-13T16:30:00Z,Coventry,Aston Villa,away,171,2,Saques de Esquina,5.1,Últimos 21 partidos
+2026-12-13T13:30:32Z,PL,4741959,2026-12-13T16:30:00Z,Coventry,Aston Villa,away,174,2,Tarjetas,2.29,Últimos 21 partidos
+2026-12-13T13:30:32Z,PL,4741959,2026-12-13T16:30:00Z,Coventry,Aston Villa,away,175,2,Penales convertidos/penales ejecutados,3/4,Últimos 21 partidos
+2026-12-13T13:30:32Z,BL1,4755315,2026-12-13T16:30:00Z,Hoffenheim,Bayern Munich,home,141,1,Partidos ganados,8 (42%),Últimos 19 partidos
+2026-12-13T13:30:32Z,BL1,4755315,2026-12-13T16:30:00Z,Hoffenheim,Bayern Munich,home,142,1,Ambos equipos marcaron,12 (63%),Últimos 19 partidos
+2026-12-13T13:30:32Z,BL1,4755315,2026-12-13T16:30:00Z,Hoffenheim,Bayern Munich,home,143,1,Más de 2.5 goles,13 (68%),Últimos 19 partidos
+2026-12-13T13:30:32Z,BL1,4755315,2026-12-13T16:30:00Z,Hoffenheim,Bayern Munich,home,144,1,Marcó primero,11/19 (58%),Últimos 19 partidos
+2026-12-13T13:30:32Z,BL1,4755315,2026-12-13T16:30:00Z,Hoffenheim,Bayern Munich,home,146,1,Recibió gol primero,8/19 (42%),Últimos 19 partidos
+2026-12-13T13:30:32Z,BL1,4755315,2026-12-13T16:30:00Z,Hoffenheim,Bayern Munich,home,148,1,Empató o Ganó,11 (58%),Últimos 19 partidos
+2026-12-13T13:30:32Z,BL1,4755315,2026-12-13T16:30:00Z,Hoffenheim,Bayern Munich,home,149,1,Vencedor al entretiempo,9/19 (47%),Últimos 19 partidos
+2026-12-13T13:30:32Z,BL1,4755315,2026-12-13T16:30:00Z,Hoffenheim,Bayern Munich,home,150,1,Valla invicta,3 (16%),Últimos 19 partidos
+2026-12-13T13:30:32Z,BL1,4755315,2026-12-13T16:30:00Z,Hoffenheim,Bayern Munich,home,153,2,Goles convertidos,1.74,Últimos 19 partidos
+2026-12-13T13:30:32Z,BL1,4755315,2026-12-13T16:30:00Z,Hoffenheim,Bayern Munich,home,156,2,Goles recibidos,1.53,Últimos 19 partidos
+2026-12-13T13:30:32Z,BL1,4755315,2026-12-13T16:30:00Z,Hoffenheim,Bayern Munich,home,159,2,Goles esperados,1.81,Últimos 19 partidos
+2026-12-13T13:30:32Z,BL1,4755315,2026-12-13T16:30:00Z,Hoffenheim,Bayern Munich,home,162,2,Goles esperados recibidos,1.3,Últimos 19 partidos
+2026-12-13T13:30:32Z,BL1,4755315,2026-12-13T16:30:00Z,Hoffenheim,Bayern Munich,home,165,2,Remates,17.79,Últimos 19 partidos
+2026-12-13T13:30:32Z,BL1,4755315,2026-12-13T16:30:00Z,Hoffenheim,Bayern Munich,home,168,2,Remates al arco,5.79,Últimos 19 partidos
+2026-12-13T13:30:32Z,BL1,4755315,2026-12-13T16:30:00Z,Hoffenheim,Bayern Munich,home,171,2,Saques de Esquina,7.05,Últimos 19 partidos
+2026-12-13T13:30:32Z,BL1,4755315,2026-12-13T16:30:00Z,Hoffenheim,Bayern Munich,home,174,2,Tarjetas,2,Últimos 19 partidos
+2026-12-13T13:30:32Z,BL1,4755315,2026-12-13T16:30:00Z,Hoffenheim,Bayern Munich,home,175,2,Penales convertidos/penales ejecutados,1/3,Últimos 19 partidos
+2026-12-13T13:30:32Z,BL1,4755315,2026-12-13T16:30:00Z,Hoffenheim,Bayern Munich,away,141,1,Partidos ganados,13 (59%),Últimos 22 partidos
+2026-12-13T13:30:32Z,BL1,4755315,2026-12-13T16:30:00Z,Hoffenheim,Bayern Munich,away,142,1,Ambos equipos marcaron,16 (73%),Últimos 22 partidos
+2026-12-13T13:30:32Z,BL1,4755315,2026-12-13T16:30:00Z,Hoffenheim,Bayern Munich,away,143,1,Más de 2.5 goles,17 (77%),Últimos 22 partidos
+2026-12-13T13:30:32Z,BL1,4755315,2026-12-13T16:30:00Z,Hoffenheim,Bayern Munich,away,144,1,Marcó primero,15/21 (71%),Últimos 22 partidos
+2026-12-13T13:30:32Z,BL1,4755315,2026-12-13T16:30:00Z,Hoffenheim,Bayern Munich,away,146,1,Recibió gol primero,5/21 (24%),Últimos 22 partidos
+2026-12-13T13:30:32Z,BL1,4755315,2026-12-13T16:30:00Z,Hoffenheim,Bayern Munich,away,148,1,Empató o Ganó,19 (86%),Últimos 22 partidos
+2026-12-13T13:30:32Z,BL1,4755315,2026-12-13T16:30:00Z,Hoffenheim,Bayern Munich,away,149,1,Vencedor al entretiempo,13/21 (62%),Últimos 22 partidos
+2026-12-13T13:30:32Z,BL1,4755315,2026-12-13T16:30:00Z,Hoffenheim,Bayern Munich,away,150,1,Valla invicta,5 (23%),Últimos 22 partidos
+2026-12-13T13:30:32Z,BL1,4755315,2026-12-13T16:30:00Z,Hoffenheim,Bayern Munich,away,153,2,Goles convertidos,2.95,Últimos 22 partidos
+2026-12-13T13:30:32Z,BL1,4755315,2026-12-13T16:30:00Z,Hoffenheim,Bayern Munich,away,156,2,Goles recibidos,1.18,Últimos 22 partidos
+2026-12-13T13:30:32Z,BL1,4755315,2026-12-13T16:30:00Z,Hoffenheim,Bayern Munich,away,159,2,Goles esperados,2.7,Últimos 22 partidos
+2026-12-13T13:30:32Z,BL1,4755315,2026-12-13T16:30:00Z,Hoffenheim,Bayern Munich,away,162,2,Goles esperados recibidos,0.95,Últimos 22 partidos
+2026-12-13T13:30:32Z,BL1,4755315,2026-12-13T16:30:00Z,Hoffenheim,Bayern Munich,away,165,2,Remates,21.41,Últimos 22 partidos
+2026-12-13T13:30:32Z,BL1,4755315,2026-12-13T16:30:00Z,Hoffenheim,Bayern Munich,away,168,2,Remates al arco,8.41,Últimos 22 partidos
+2026-12-13T13:30:32Z,BL1,4755315,2026-12-13T16:30:00Z,Hoffenheim,Bayern Munich,away,171,2,Saques de Esquina,7.29,Últimos 22 partidos
+2026-12-13T13:30:32Z,BL1,4755315,2026-12-13T16:30:00Z,Hoffenheim,Bayern Munich,away,174,2,Tarjetas,1.05,Últimos 22 partidos
+2026-12-13T13:30:32Z,BL1,4755315,2026-12-13T16:30:00Z,Hoffenheim,Bayern Munich,away,175,2,Penales convertidos/penales ejecutados,5/6,Últimos 22 partidos
