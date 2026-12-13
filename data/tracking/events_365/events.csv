@@ -42471,3 +42471,14 @@ game_id,side,minute,added_time,half,type,subtype,player
 4732595,home,90.0,0,2,Yellow Card,,Nicolo Rovella
 4732595,away,90.0,5,2,Yellow Card,,Santiago Castro
 4732595,home,90.0,5,2,Yellow Card,,Luca Pellegrini
+4750761,away,6.0,0,1,Goal Disallowed,Var,Arnaut Danjuma
+4750761,home,10.0,0,1,Woodwork,,Lee Kang-in
+4750761,home,18.0,0,1,Goal,Own Goal,Copete
+4750761,away,29.0,0,1,Goal,Field Goal,Umar Sadiq
+4750761,away,33.0,0,1,Yellow Card,,Guido Rodriguez
+4750761,home,34.0,0,1,Goal,Field Goal,Alex Grimaldo
+4750761,home,42.0,0,1,Yellow Card,,Pablo Barrios
+4750761,away,44.0,0,1,Goal,Field Goal,Arnaut Danjuma
+4750761,home,45.0,1,1,Yellow Card,,Giuliano Simeone
+4750761,away,87.0,0,2,Red Card,,Hugo Duro
+4750761,home,90.0,1,2,Yellow Card,,Jonathan David
