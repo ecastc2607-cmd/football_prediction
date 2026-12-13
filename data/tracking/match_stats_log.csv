@@ -7663,3 +7663,7 @@ BL1,2026,13.0,2026-12-13T18:30:00Z,SV Werder Bremen,Bayer 04 Leverkusen,SV Werde
 BL1,2026,13.0,2026-12-13T18:30:00Z,SV Werder Bremen,Bayer 04 Leverkusen,Bayer 04 Leverkusen,False,6.0,8.0,2.0,0.0,60.0,5.0,18.0,1.0,3.0
 PL,2026,15.0,2026-12-13T19:00:00Z,Crystal Palace FC,Manchester United FC,Crystal Palace FC,True,0.0,10.0,2.0,0.0,36.0,4.0,9.0,3.0,7.0
 PL,2026,15.0,2026-12-13T19:00:00Z,Crystal Palace FC,Manchester United FC,Manchester United FC,False,10.0,11.0,1.0,0.0,64.0,8.0,25.0,1.0,2.0
+SA,2026,15.0,2026-12-13T19:45:00Z,SSC Napoli,AC Milan,SSC Napoli,True,3.0,8.0,1.0,0.0,52.0,8.0,13.0,0.0,6.0
+SA,2026,15.0,2026-12-13T19:45:00Z,SSC Napoli,AC Milan,AC Milan,False,5.0,6.0,2.0,0.0,48.0,7.0,13.0,1.0,7.0
+FL1,2026,14.0,2026-12-13T19:45:00Z,Olympique Lyonnais,Olympique de Marseille,Olympique Lyonnais,True,11.0,11.0,1.0,0.0,61.0,7.0,27.0,0.0,1.0
+FL1,2026,14.0,2026-12-13T19:45:00Z,Olympique Lyonnais,Olympique de Marseille,Olympique de Marseille,False,2.0,13.0,0.0,0.0,39.0,3.0,6.0,4.0,6.0

@@ -5185,3 +5185,5 @@ game_id,competition,start_utc,home_team,away_team,home_goals,away_goals,ht_home_
 4750753,PD,2026-12-13T17:30:00Z,Real Sociedad,Getafe,2,0,1.0,0.0,True,2026-12-13T19:30:33Z
 4755310,BL1,2026-12-13T18:30:00Z,Werder Bremen,Bayer Leverkusen,0,3,0.0,1.0,True,2026-12-13T20:25:32Z
 4741958,PL,2026-12-13T19:00:00Z,Crystal Palace,Manchester United,2,1,1.0,0.0,True,2026-12-13T20:55:48Z
+4732593,SA,2026-12-13T19:45:00Z,Napoli,AC Milan,1,1,0.0,0.0,True,2026-12-13T21:40:27Z
+4735173,FL1,2026-12-13T19:45:00Z,Lyon,Olympique de Marseille,1,2,1.0,2.0,True,2026-12-13T21:40:27Z
