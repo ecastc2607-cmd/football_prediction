@@ -7479,3 +7479,173 @@ fetched_at,competition,game_id,utc_date,home_team,away_team,side,stat_id,group,n
 2026-12-13T10:00:41Z,PD,4750761,2026-12-13T13:00:00Z,Atletico Madrid,Valencia,away,171,2,Saques de Esquina,4,Últimos 17 partidos
 2026-12-13T10:00:41Z,PD,4750761,2026-12-13T13:00:00Z,Atletico Madrid,Valencia,away,174,2,Tarjetas,2.53,Últimos 17 partidos
 2026-12-13T10:00:41Z,PD,4750761,2026-12-13T13:00:00Z,Atletico Madrid,Valencia,away,175,2,Penales convertidos/penales ejecutados,2/2,Últimos 17 partidos
+2026-12-13T11:00:30Z,PL,4741952,2026-12-13T14:00:00Z,Sunderland,Nottingham Forest,home,141,1,Partidos ganados,8 (35%),Últimos 23 partidos
+2026-12-13T11:00:30Z,PL,4741952,2026-12-13T14:00:00Z,Sunderland,Nottingham Forest,home,142,1,Ambos equipos marcaron,10 (43%),Últimos 23 partidos
+2026-12-13T11:00:30Z,PL,4741952,2026-12-13T14:00:00Z,Sunderland,Nottingham Forest,home,143,1,Más de 2.5 goles,8 (35%),Últimos 23 partidos
+2026-12-13T11:00:30Z,PL,4741952,2026-12-13T14:00:00Z,Sunderland,Nottingham Forest,home,144,1,Marcó primero,9/22 (41%),Últimos 23 partidos
+2026-12-13T11:00:30Z,PL,4741952,2026-12-13T14:00:00Z,Sunderland,Nottingham Forest,home,146,1,Recibió gol primero,11/22 (50%),Últimos 23 partidos
+2026-12-13T11:00:30Z,PL,4741952,2026-12-13T14:00:00Z,Sunderland,Nottingham Forest,home,148,1,Empató o Ganó,13 (57%),Últimos 23 partidos
+2026-12-13T11:00:30Z,PL,4741952,2026-12-13T14:00:00Z,Sunderland,Nottingham Forest,home,149,1,Vencedor al entretiempo,5 (22%),Últimos 23 partidos
+2026-12-13T11:00:30Z,PL,4741952,2026-12-13T14:00:00Z,Sunderland,Nottingham Forest,home,150,1,Valla invicta,8 (35%),Últimos 23 partidos
+2026-12-13T11:00:30Z,PL,4741952,2026-12-13T14:00:00Z,Sunderland,Nottingham Forest,home,153,2,Goles convertidos,1,Últimos 23 partidos
+2026-12-13T11:00:30Z,PL,4741952,2026-12-13T14:00:00Z,Sunderland,Nottingham Forest,home,156,2,Goles recibidos,1.43,Últimos 23 partidos
+2026-12-13T11:00:30Z,PL,4741952,2026-12-13T14:00:00Z,Sunderland,Nottingham Forest,home,159,2,Goles esperados,1.6,Últimos 23 partidos
+2026-12-13T11:00:30Z,PL,4741952,2026-12-13T14:00:00Z,Sunderland,Nottingham Forest,home,162,2,Goles esperados recibidos,1.48,Últimos 23 partidos
+2026-12-13T11:00:30Z,PL,4741952,2026-12-13T14:00:00Z,Sunderland,Nottingham Forest,home,165,2,Remates,13.22,Últimos 23 partidos
+2026-12-13T11:00:30Z,PL,4741952,2026-12-13T14:00:00Z,Sunderland,Nottingham Forest,home,168,2,Remates al arco,4.39,Últimos 23 partidos
+2026-12-13T11:00:30Z,PL,4741952,2026-12-13T14:00:00Z,Sunderland,Nottingham Forest,home,171,2,Saques de Esquina,4.3,Últimos 23 partidos
+2026-12-13T11:00:30Z,PL,4741952,2026-12-13T14:00:00Z,Sunderland,Nottingham Forest,home,174,2,Tarjetas,1.91,Últimos 23 partidos
+2026-12-13T11:00:30Z,PL,4741952,2026-12-13T14:00:00Z,Sunderland,Nottingham Forest,home,175,2,Penales convertidos/penales ejecutados,5/6,Últimos 23 partidos
+2026-12-13T11:00:30Z,PL,4741952,2026-12-13T14:00:00Z,Sunderland,Nottingham Forest,away,141,1,Partidos ganados,3 (20%),Últimos 15 partidos
+2026-12-13T11:00:30Z,PL,4741952,2026-12-13T14:00:00Z,Sunderland,Nottingham Forest,away,142,1,Ambos equipos marcaron,7 (47%),Últimos 15 partidos
+2026-12-13T11:00:30Z,PL,4741952,2026-12-13T14:00:00Z,Sunderland,Nottingham Forest,away,143,1,Más de 2.5 goles,5 (33%),Últimos 15 partidos
+2026-12-13T11:00:30Z,PL,4741952,2026-12-13T14:00:00Z,Sunderland,Nottingham Forest,away,144,1,Marcó primero,7/15 (47%),Últimos 15 partidos
+2026-12-13T11:00:30Z,PL,4741952,2026-12-13T14:00:00Z,Sunderland,Nottingham Forest,away,146,1,Recibió gol primero,6/15 (40%),Últimos 15 partidos
+2026-12-13T11:00:30Z,PL,4741952,2026-12-13T14:00:00Z,Sunderland,Nottingham Forest,away,148,1,Empató o Ganó,8 (53%),Últimos 15 partidos
+2026-12-13T11:00:30Z,PL,4741952,2026-12-13T14:00:00Z,Sunderland,Nottingham Forest,away,149,1,Vencedor al entretiempo,3 (20%),Últimos 15 partidos
+2026-12-13T11:00:30Z,PL,4741952,2026-12-13T14:00:00Z,Sunderland,Nottingham Forest,away,150,1,Valla invicta,2 (13%),Últimos 15 partidos
+2026-12-13T11:00:30Z,PL,4741952,2026-12-13T14:00:00Z,Sunderland,Nottingham Forest,away,153,2,Goles convertidos,0.87,Últimos 15 partidos
+2026-12-13T11:00:30Z,PL,4741952,2026-12-13T14:00:00Z,Sunderland,Nottingham Forest,away,156,2,Goles recibidos,1.33,Últimos 15 partidos
+2026-12-13T11:00:30Z,PL,4741952,2026-12-13T14:00:00Z,Sunderland,Nottingham Forest,away,159,2,Goles esperados,1.41,Últimos 15 partidos
+2026-12-13T11:00:30Z,PL,4741952,2026-12-13T14:00:00Z,Sunderland,Nottingham Forest,away,162,2,Goles esperados recibidos,1.38,Últimos 15 partidos
+2026-12-13T11:00:30Z,PL,4741952,2026-12-13T14:00:00Z,Sunderland,Nottingham Forest,away,165,2,Remates,15.07,Últimos 15 partidos
+2026-12-13T11:00:30Z,PL,4741952,2026-12-13T14:00:00Z,Sunderland,Nottingham Forest,away,168,2,Remates al arco,3.53,Últimos 15 partidos
+2026-12-13T11:00:30Z,PL,4741952,2026-12-13T14:00:00Z,Sunderland,Nottingham Forest,away,171,2,Saques de Esquina,3.93,Últimos 15 partidos
+2026-12-13T11:00:30Z,PL,4741952,2026-12-13T14:00:00Z,Sunderland,Nottingham Forest,away,174,2,Tarjetas,2.33,Últimos 15 partidos
+2026-12-13T11:00:30Z,PL,4741952,2026-12-13T14:00:00Z,Sunderland,Nottingham Forest,away,175,2,Penales convertidos/penales ejecutados,2/2,Últimos 15 partidos
+2026-12-13T11:00:30Z,PL,4741960,2026-12-13T14:00:00Z,Brighton,Everton,home,141,1,Partidos ganados,10 (48%),Últimos 21 partidos
+2026-12-13T11:00:30Z,PL,4741960,2026-12-13T14:00:00Z,Brighton,Everton,home,142,1,Ambos equipos marcaron,5 (24%),Últimos 21 partidos
+2026-12-13T11:00:30Z,PL,4741960,2026-12-13T14:00:00Z,Brighton,Everton,home,143,1,Más de 2.5 goles,9 (43%),Últimos 21 partidos
+2026-12-13T11:00:30Z,PL,4741960,2026-12-13T14:00:00Z,Brighton,Everton,home,144,1,Marcó primero,11 (52%),Últimos 21 partidos
+2026-12-13T11:00:30Z,PL,4741960,2026-12-13T14:00:00Z,Brighton,Everton,home,146,1,Recibió gol primero,6 (29%),Últimos 21 partidos
+2026-12-13T11:00:30Z,PL,4741960,2026-12-13T14:00:00Z,Brighton,Everton,home,148,1,Empató o Ganó,17 (81%),Últimos 21 partidos
+2026-12-13T11:00:30Z,PL,4741960,2026-12-13T14:00:00Z,Brighton,Everton,home,149,1,Vencedor al entretiempo,8 (38%),Últimos 21 partidos
+2026-12-13T11:00:30Z,PL,4741960,2026-12-13T14:00:00Z,Brighton,Everton,home,150,1,Valla invicta,13 (62%),Últimos 21 partidos
+2026-12-13T11:00:30Z,PL,4741960,2026-12-13T14:00:00Z,Brighton,Everton,home,153,2,Goles convertidos,1.86,Últimos 21 partidos
+2026-12-13T11:00:30Z,PL,4741960,2026-12-13T14:00:00Z,Brighton,Everton,home,156,2,Goles recibidos,0.76,Últimos 21 partidos
+2026-12-13T11:00:30Z,PL,4741960,2026-12-13T14:00:00Z,Brighton,Everton,home,159,2,Goles esperados,1.89,Últimos 21 partidos
+2026-12-13T11:00:30Z,PL,4741960,2026-12-13T14:00:00Z,Brighton,Everton,home,162,2,Goles esperados recibidos,1.09,Últimos 21 partidos
+2026-12-13T11:00:30Z,PL,4741960,2026-12-13T14:00:00Z,Brighton,Everton,home,165,2,Remates,18.19,Últimos 21 partidos
+2026-12-13T11:00:30Z,PL,4741960,2026-12-13T14:00:00Z,Brighton,Everton,home,168,2,Remates al arco,5.38,Últimos 21 partidos
+2026-12-13T11:00:30Z,PL,4741960,2026-12-13T14:00:00Z,Brighton,Everton,home,171,2,Saques de Esquina,5.57,Últimos 21 partidos
+2026-12-13T11:00:30Z,PL,4741960,2026-12-13T14:00:00Z,Brighton,Everton,home,174,2,Tarjetas,2.38,Últimos 21 partidos
+2026-12-13T11:00:30Z,PL,4741960,2026-12-13T14:00:00Z,Brighton,Everton,home,175,2,Penales convertidos/penales ejecutados,2/2,Últimos 21 partidos
+2026-12-13T11:00:30Z,PL,4741960,2026-12-13T14:00:00Z,Brighton,Everton,away,141,1,Partidos ganados,7 (41%),Últimos 17 partidos
+2026-12-13T11:00:30Z,PL,4741960,2026-12-13T14:00:00Z,Brighton,Everton,away,142,1,Ambos equipos marcaron,8 (47%),Últimos 17 partidos
+2026-12-13T11:00:30Z,PL,4741960,2026-12-13T14:00:00Z,Brighton,Everton,away,143,1,Más de 2.5 goles,8 (47%),Últimos 17 partidos
+2026-12-13T11:00:30Z,PL,4741960,2026-12-13T14:00:00Z,Brighton,Everton,away,144,1,Marcó primero,8 (47%),Últimos 17 partidos
+2026-12-13T11:00:30Z,PL,4741960,2026-12-13T14:00:00Z,Brighton,Everton,away,146,1,Recibió gol primero,8 (47%),Últimos 17 partidos
+2026-12-13T11:00:30Z,PL,4741960,2026-12-13T14:00:00Z,Brighton,Everton,away,148,1,Empató o Ganó,13 (76%),Últimos 17 partidos
+2026-12-13T11:00:30Z,PL,4741960,2026-12-13T14:00:00Z,Brighton,Everton,away,149,1,Vencedor al entretiempo,5 (29%),Últimos 17 partidos
+2026-12-13T11:00:30Z,PL,4741960,2026-12-13T14:00:00Z,Brighton,Everton,away,150,1,Valla invicta,6 (35%),Últimos 17 partidos
+2026-12-13T11:00:30Z,PL,4741960,2026-12-13T14:00:00Z,Brighton,Everton,away,153,2,Goles convertidos,1.41,Últimos 17 partidos
+2026-12-13T11:00:30Z,PL,4741960,2026-12-13T14:00:00Z,Brighton,Everton,away,156,2,Goles recibidos,1.18,Últimos 17 partidos
+2026-12-13T11:00:30Z,PL,4741960,2026-12-13T14:00:00Z,Brighton,Everton,away,159,2,Goles esperados,1.61,Últimos 17 partidos
+2026-12-13T11:00:30Z,PL,4741960,2026-12-13T14:00:00Z,Brighton,Everton,away,162,2,Goles esperados recibidos,1.44,Últimos 17 partidos
+2026-12-13T11:00:30Z,PL,4741960,2026-12-13T14:00:00Z,Brighton,Everton,away,165,2,Remates,14.71,Últimos 17 partidos
+2026-12-13T11:00:30Z,PL,4741960,2026-12-13T14:00:00Z,Brighton,Everton,away,168,2,Remates al arco,5.06,Últimos 17 partidos
+2026-12-13T11:00:30Z,PL,4741960,2026-12-13T14:00:00Z,Brighton,Everton,away,171,2,Saques de Esquina,5.06,Últimos 17 partidos
+2026-12-13T11:00:30Z,PL,4741960,2026-12-13T14:00:00Z,Brighton,Everton,away,174,2,Tarjetas,1.94,Últimos 17 partidos
+2026-12-13T11:00:30Z,PL,4741960,2026-12-13T14:00:00Z,Brighton,Everton,away,175,2,Penales convertidos/penales ejecutados,0/0,Últimos 17 partidos
+2026-12-13T11:00:31Z,PL,4741961,2026-12-13T14:00:00Z,Arsenal,Bournemouth,home,141,1,Partidos ganados,13 (59%),Últimos 22 partidos
+2026-12-13T11:00:31Z,PL,4741961,2026-12-13T14:00:00Z,Arsenal,Bournemouth,home,142,1,Ambos equipos marcaron,13 (59%),Últimos 22 partidos
+2026-12-13T11:00:31Z,PL,4741961,2026-12-13T14:00:00Z,Arsenal,Bournemouth,home,143,1,Más de 2.5 goles,12 (55%),Últimos 22 partidos
+2026-12-13T11:00:31Z,PL,4741961,2026-12-13T14:00:00Z,Arsenal,Bournemouth,home,144,1,Marcó primero,15 (68%),Últimos 22 partidos
+2026-12-13T11:00:31Z,PL,4741961,2026-12-13T14:00:00Z,Arsenal,Bournemouth,home,146,1,Recibió gol primero,7 (32%),Últimos 22 partidos
+2026-12-13T11:00:31Z,PL,4741961,2026-12-13T14:00:00Z,Arsenal,Bournemouth,home,148,1,Empató o Ganó,20 (91%),Últimos 22 partidos
+2026-12-13T11:00:31Z,PL,4741961,2026-12-13T14:00:00Z,Arsenal,Bournemouth,home,149,1,Vencedor al entretiempo,9 (41%),Últimos 22 partidos
+2026-12-13T11:00:31Z,PL,4741961,2026-12-13T14:00:00Z,Arsenal,Bournemouth,home,150,1,Valla invicta,9 (41%),Últimos 22 partidos
+2026-12-13T11:00:31Z,PL,4741961,2026-12-13T14:00:00Z,Arsenal,Bournemouth,home,153,2,Goles convertidos,1.86,Últimos 22 partidos
+2026-12-13T11:00:31Z,PL,4741961,2026-12-13T14:00:00Z,Arsenal,Bournemouth,home,156,2,Goles recibidos,1,Últimos 22 partidos
+2026-12-13T11:00:31Z,PL,4741961,2026-12-13T14:00:00Z,Arsenal,Bournemouth,home,159,2,Goles esperados,1.66,Últimos 22 partidos
+2026-12-13T11:00:31Z,PL,4741961,2026-12-13T14:00:00Z,Arsenal,Bournemouth,home,162,2,Goles esperados recibidos,1.01,Últimos 22 partidos
+2026-12-13T11:00:31Z,PL,4741961,2026-12-13T14:00:00Z,Arsenal,Bournemouth,home,165,2,Remates,14.77,Últimos 22 partidos
+2026-12-13T11:00:31Z,PL,4741961,2026-12-13T14:00:00Z,Arsenal,Bournemouth,home,168,2,Remates al arco,5.14,Últimos 22 partidos
+2026-12-13T11:00:31Z,PL,4741961,2026-12-13T14:00:00Z,Arsenal,Bournemouth,home,171,2,Saques de Esquina,5.14,Últimos 22 partidos
+2026-12-13T11:00:31Z,PL,4741961,2026-12-13T14:00:00Z,Arsenal,Bournemouth,home,174,2,Tarjetas,1.59,Últimos 22 partidos
+2026-12-13T11:00:31Z,PL,4741961,2026-12-13T14:00:00Z,Arsenal,Bournemouth,home,175,2,Penales convertidos/penales ejecutados,2/2,Últimos 22 partidos
+2026-12-13T11:00:31Z,PL,4741961,2026-12-13T14:00:00Z,Arsenal,Bournemouth,away,141,1,Partidos ganados,12 (57%),Últimos 21 partidos
+2026-12-13T11:00:31Z,PL,4741961,2026-12-13T14:00:00Z,Arsenal,Bournemouth,away,142,1,Ambos equipos marcaron,11 (52%),Últimos 21 partidos
+2026-12-13T11:00:31Z,PL,4741961,2026-12-13T14:00:00Z,Arsenal,Bournemouth,away,143,1,Más de 2.5 goles,15 (71%),Últimos 21 partidos
+2026-12-13T11:00:31Z,PL,4741961,2026-12-13T14:00:00Z,Arsenal,Bournemouth,away,144,1,Marcó primero,14 (67%),Últimos 21 partidos
+2026-12-13T11:00:31Z,PL,4741961,2026-12-13T14:00:00Z,Arsenal,Bournemouth,away,146,1,Recibió gol primero,6 (29%),Últimos 21 partidos
+2026-12-13T11:00:31Z,PL,4741961,2026-12-13T14:00:00Z,Arsenal,Bournemouth,away,148,1,Empató o Ganó,16 (76%),Últimos 21 partidos
+2026-12-13T11:00:31Z,PL,4741961,2026-12-13T14:00:00Z,Arsenal,Bournemouth,away,149,1,Vencedor al entretiempo,13 (62%),Últimos 21 partidos
+2026-12-13T11:00:31Z,PL,4741961,2026-12-13T14:00:00Z,Arsenal,Bournemouth,away,150,1,Valla invicta,8 (38%),Últimos 21 partidos
+2026-12-13T11:00:31Z,PL,4741961,2026-12-13T14:00:00Z,Arsenal,Bournemouth,away,153,2,Goles convertidos,1.9,Últimos 21 partidos
+2026-12-13T11:00:31Z,PL,4741961,2026-12-13T14:00:00Z,Arsenal,Bournemouth,away,156,2,Goles recibidos,1.1,Últimos 21 partidos
+2026-12-13T11:00:31Z,PL,4741961,2026-12-13T14:00:00Z,Arsenal,Bournemouth,away,159,2,Goles esperados,1.77,Últimos 21 partidos
+2026-12-13T11:00:31Z,PL,4741961,2026-12-13T14:00:00Z,Arsenal,Bournemouth,away,162,2,Goles esperados recibidos,1.21,Últimos 21 partidos
+2026-12-13T11:00:31Z,PL,4741961,2026-12-13T14:00:00Z,Arsenal,Bournemouth,away,165,2,Remates,16.1,Últimos 21 partidos
+2026-12-13T11:00:31Z,PL,4741961,2026-12-13T14:00:00Z,Arsenal,Bournemouth,away,168,2,Remates al arco,5.81,Últimos 21 partidos
+2026-12-13T11:00:31Z,PL,4741961,2026-12-13T14:00:00Z,Arsenal,Bournemouth,away,171,2,Saques de Esquina,5.76,Últimos 21 partidos
+2026-12-13T11:00:31Z,PL,4741961,2026-12-13T14:00:00Z,Arsenal,Bournemouth,away,174,2,Tarjetas,2.38,Últimos 21 partidos
+2026-12-13T11:00:31Z,PL,4741961,2026-12-13T14:00:00Z,Arsenal,Bournemouth,away,175,2,Penales convertidos/penales ejecutados,3/4,Últimos 21 partidos
+2026-12-13T11:00:31Z,SA,4732597,2026-12-13T14:00:00Z,Inter Milan,Torino,home,141,1,Partidos ganados,14 (70%),Últimos 20 partidos
+2026-12-13T11:00:31Z,SA,4732597,2026-12-13T14:00:00Z,Inter Milan,Torino,home,142,1,Ambos equipos marcaron,11 (55%),Últimos 20 partidos
+2026-12-13T11:00:31Z,SA,4732597,2026-12-13T14:00:00Z,Inter Milan,Torino,home,143,1,Más de 2.5 goles,14 (70%),Últimos 20 partidos
+2026-12-13T11:00:31Z,SA,4732597,2026-12-13T14:00:00Z,Inter Milan,Torino,home,144,1,Marcó primero,12 (60%),Últimos 20 partidos
+2026-12-13T11:00:31Z,SA,4732597,2026-12-13T14:00:00Z,Inter Milan,Torino,home,146,1,Recibió gol primero,8 (40%),Últimos 20 partidos
+2026-12-13T11:00:31Z,SA,4732597,2026-12-13T14:00:00Z,Inter Milan,Torino,home,148,1,Empató o Ganó,17 (85%),Últimos 20 partidos
+2026-12-13T11:00:31Z,SA,4732597,2026-12-13T14:00:00Z,Inter Milan,Torino,home,149,1,Vencedor al entretiempo,8 (40%),Últimos 20 partidos
+2026-12-13T11:00:31Z,SA,4732597,2026-12-13T14:00:00Z,Inter Milan,Torino,home,150,1,Valla invicta,9 (45%),Últimos 20 partidos
+2026-12-13T11:00:31Z,SA,4732597,2026-12-13T14:00:00Z,Inter Milan,Torino,home,153,2,Goles convertidos,2.55,Últimos 20 partidos
+2026-12-13T11:00:31Z,SA,4732597,2026-12-13T14:00:00Z,Inter Milan,Torino,home,156,2,Goles recibidos,1.35,Últimos 20 partidos
+2026-12-13T11:00:31Z,SA,4732597,2026-12-13T14:00:00Z,Inter Milan,Torino,home,159,2,Goles esperados,2.41,Últimos 20 partidos
+2026-12-13T11:00:31Z,SA,4732597,2026-12-13T14:00:00Z,Inter Milan,Torino,home,162,2,Goles esperados recibidos,1.31,Últimos 20 partidos
+2026-12-13T11:00:31Z,SA,4732597,2026-12-13T14:00:00Z,Inter Milan,Torino,home,165,2,Remates,19.55,Últimos 20 partidos
+2026-12-13T11:00:31Z,SA,4732597,2026-12-13T14:00:00Z,Inter Milan,Torino,home,168,2,Remates al arco,6.55,Últimos 20 partidos
+2026-12-13T11:00:31Z,SA,4732597,2026-12-13T14:00:00Z,Inter Milan,Torino,home,171,2,Saques de Esquina,5.9,Últimos 20 partidos
+2026-12-13T11:00:31Z,SA,4732597,2026-12-13T14:00:00Z,Inter Milan,Torino,home,174,2,Tarjetas,1.65,Últimos 20 partidos
+2026-12-13T11:00:31Z,SA,4732597,2026-12-13T14:00:00Z,Inter Milan,Torino,home,175,2,Penales convertidos/penales ejecutados,5/5,Últimos 20 partidos
+2026-12-13T11:00:31Z,SA,4732597,2026-12-13T14:00:00Z,Inter Milan,Torino,away,141,1,Partidos ganados,5 (31%),Últimos 16 partidos
+2026-12-13T11:00:31Z,SA,4732597,2026-12-13T14:00:00Z,Inter Milan,Torino,away,142,1,Ambos equipos marcaron,10 (62%),Últimos 16 partidos
+2026-12-13T11:00:31Z,SA,4732597,2026-12-13T14:00:00Z,Inter Milan,Torino,away,143,1,Más de 2.5 goles,9 (56%),Últimos 16 partidos
+2026-12-13T11:00:31Z,SA,4732597,2026-12-13T14:00:00Z,Inter Milan,Torino,away,144,1,Marcó primero,7 (44%),Últimos 16 partidos
+2026-12-13T11:00:31Z,SA,4732597,2026-12-13T14:00:00Z,Inter Milan,Torino,away,146,1,Recibió gol primero,9 (56%),Últimos 16 partidos
+2026-12-13T11:00:31Z,SA,4732597,2026-12-13T14:00:00Z,Inter Milan,Torino,away,148,1,Empató o Ganó,8 (50%),Últimos 16 partidos
+2026-12-13T11:00:31Z,SA,4732597,2026-12-13T14:00:00Z,Inter Milan,Torino,away,149,1,Vencedor al entretiempo,4 (25%),Últimos 16 partidos
+2026-12-13T11:00:31Z,SA,4732597,2026-12-13T14:00:00Z,Inter Milan,Torino,away,150,1,Valla invicta,2 (12%),Últimos 16 partidos
+2026-12-13T11:00:31Z,SA,4732597,2026-12-13T14:00:00Z,Inter Milan,Torino,away,153,2,Goles convertidos,1.19,Últimos 16 partidos
+2026-12-13T11:00:31Z,SA,4732597,2026-12-13T14:00:00Z,Inter Milan,Torino,away,156,2,Goles recibidos,1.44,Últimos 16 partidos
+2026-12-13T11:00:31Z,SA,4732597,2026-12-13T14:00:00Z,Inter Milan,Torino,away,159,2,Goles esperados,1.09,Últimos 16 partidos
+2026-12-13T11:00:31Z,SA,4732597,2026-12-13T14:00:00Z,Inter Milan,Torino,away,162,2,Goles esperados recibidos,1.28,Últimos 16 partidos
+2026-12-13T11:00:31Z,SA,4732597,2026-12-13T14:00:00Z,Inter Milan,Torino,away,165,2,Remates,11.38,Últimos 16 partidos
+2026-12-13T11:00:31Z,SA,4732597,2026-12-13T14:00:00Z,Inter Milan,Torino,away,168,2,Remates al arco,3.38,Últimos 16 partidos
+2026-12-13T11:00:31Z,SA,4732597,2026-12-13T14:00:00Z,Inter Milan,Torino,away,171,2,Saques de Esquina,3.94,Últimos 16 partidos
+2026-12-13T11:00:31Z,SA,4732597,2026-12-13T14:00:00Z,Inter Milan,Torino,away,174,2,Tarjetas,1.12,Últimos 16 partidos
+2026-12-13T11:00:31Z,SA,4732597,2026-12-13T14:00:00Z,Inter Milan,Torino,away,175,2,Penales convertidos/penales ejecutados,0/0,Últimos 16 partidos
+2026-12-13T11:00:31Z,FL1,4735177,2026-12-13T14:00:00Z,Lorient,Lille,home,141,1,Partidos ganados,6 (43%),Últimos 14 partidos
+2026-12-13T11:00:31Z,FL1,4735177,2026-12-13T14:00:00Z,Lorient,Lille,home,142,1,Ambos equipos marcaron,4 (29%),Últimos 14 partidos
+2026-12-13T11:00:31Z,FL1,4735177,2026-12-13T14:00:00Z,Lorient,Lille,home,143,1,Más de 2.5 goles,4 (29%),Últimos 14 partidos
+2026-12-13T11:00:31Z,FL1,4735177,2026-12-13T14:00:00Z,Lorient,Lille,home,144,1,Marcó primero,7 (50%),Últimos 14 partidos
+2026-12-13T11:00:31Z,FL1,4735177,2026-12-13T14:00:00Z,Lorient,Lille,home,146,1,Recibió gol primero,5 (36%),Últimos 14 partidos
+2026-12-13T11:00:31Z,FL1,4735177,2026-12-13T14:00:00Z,Lorient,Lille,home,148,1,Empató o Ganó,10 (71%),Últimos 14 partidos
+2026-12-13T11:00:31Z,FL1,4735177,2026-12-13T14:00:00Z,Lorient,Lille,home,149,1,Vencedor al entretiempo,2/13 (15%),Últimos 14 partidos
+2026-12-13T11:00:31Z,FL1,4735177,2026-12-13T14:00:00Z,Lorient,Lille,home,150,1,Valla invicta,8 (57%),Últimos 14 partidos
+2026-12-13T11:00:31Z,FL1,4735177,2026-12-13T14:00:00Z,Lorient,Lille,home,153,2,Goles convertidos,1.07,Últimos 14 partidos
+2026-12-13T11:00:31Z,FL1,4735177,2026-12-13T14:00:00Z,Lorient,Lille,home,156,2,Goles recibidos,0.79,Últimos 14 partidos
+2026-12-13T11:00:31Z,FL1,4735177,2026-12-13T14:00:00Z,Lorient,Lille,home,159,2,Goles esperados,1.17,Últimos 14 partidos
+2026-12-13T11:00:31Z,FL1,4735177,2026-12-13T14:00:00Z,Lorient,Lille,home,162,2,Goles esperados recibidos,1.01,Últimos 14 partidos
+2026-12-13T11:00:31Z,FL1,4735177,2026-12-13T14:00:00Z,Lorient,Lille,home,165,2,Remates,9.85,Últimos 14 partidos
+2026-12-13T11:00:31Z,FL1,4735177,2026-12-13T14:00:00Z,Lorient,Lille,home,168,2,Remates al arco,2.85,Últimos 14 partidos
+2026-12-13T11:00:31Z,FL1,4735177,2026-12-13T14:00:00Z,Lorient,Lille,home,171,2,Saques de Esquina,3.62,Últimos 14 partidos
+2026-12-13T11:00:31Z,FL1,4735177,2026-12-13T14:00:00Z,Lorient,Lille,home,174,2,Tarjetas,1.23,Últimos 14 partidos
+2026-12-13T11:00:31Z,FL1,4735177,2026-12-13T14:00:00Z,Lorient,Lille,home,175,2,Penales convertidos/penales ejecutados,1/4,Últimos 14 partidos
+2026-12-13T11:00:31Z,FL1,4735177,2026-12-13T14:00:00Z,Lorient,Lille,away,141,1,Partidos ganados,8 (44%),Últimos 18 partidos
+2026-12-13T11:00:31Z,FL1,4735177,2026-12-13T14:00:00Z,Lorient,Lille,away,142,1,Ambos equipos marcaron,9 (50%),Últimos 18 partidos
+2026-12-13T11:00:31Z,FL1,4735177,2026-12-13T14:00:00Z,Lorient,Lille,away,143,1,Más de 2.5 goles,7 (39%),Últimos 18 partidos
+2026-12-13T11:00:31Z,FL1,4735177,2026-12-13T14:00:00Z,Lorient,Lille,away,144,1,Marcó primero,9 (50%),Últimos 18 partidos
+2026-12-13T11:00:31Z,FL1,4735177,2026-12-13T14:00:00Z,Lorient,Lille,away,146,1,Recibió gol primero,8 (44%),Últimos 18 partidos
+2026-12-13T11:00:31Z,FL1,4735177,2026-12-13T14:00:00Z,Lorient,Lille,away,148,1,Empató o Ganó,13 (72%),Últimos 18 partidos
+2026-12-13T11:00:31Z,FL1,4735177,2026-12-13T14:00:00Z,Lorient,Lille,away,149,1,Vencedor al entretiempo,6/18 (33%),Últimos 18 partidos
+2026-12-13T11:00:31Z,FL1,4735177,2026-12-13T14:00:00Z,Lorient,Lille,away,150,1,Valla invicta,7 (39%),Últimos 18 partidos
+2026-12-13T11:00:31Z,FL1,4735177,2026-12-13T14:00:00Z,Lorient,Lille,away,153,2,Goles convertidos,1.17,Últimos 18 partidos
+2026-12-13T11:00:31Z,FL1,4735177,2026-12-13T14:00:00Z,Lorient,Lille,away,156,2,Goles recibidos,1.06,Últimos 18 partidos
+2026-12-13T11:00:31Z,FL1,4735177,2026-12-13T14:00:00Z,Lorient,Lille,away,159,2,Goles esperados,1.35,Últimos 18 partidos
+2026-12-13T11:00:31Z,FL1,4735177,2026-12-13T14:00:00Z,Lorient,Lille,away,162,2,Goles esperados recibidos,1.29,Últimos 18 partidos
+2026-12-13T11:00:31Z,FL1,4735177,2026-12-13T14:00:00Z,Lorient,Lille,away,165,2,Remates,12.17,Últimos 18 partidos
+2026-12-13T11:00:31Z,FL1,4735177,2026-12-13T14:00:00Z,Lorient,Lille,away,168,2,Remates al arco,4.39,Últimos 18 partidos
+2026-12-13T11:00:31Z,FL1,4735177,2026-12-13T14:00:00Z,Lorient,Lille,away,171,2,Saques de Esquina,3.78,Últimos 18 partidos
+2026-12-13T11:00:31Z,FL1,4735177,2026-12-13T14:00:00Z,Lorient,Lille,away,174,2,Tarjetas,1.83,Últimos 18 partidos
+2026-12-13T11:00:31Z,FL1,4735177,2026-12-13T14:00:00Z,Lorient,Lille,away,175,2,Penales convertidos/penales ejecutados,2/2,Últimos 18 partidos
