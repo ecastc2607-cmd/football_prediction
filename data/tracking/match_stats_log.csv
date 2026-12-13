@@ -7641,3 +7641,7 @@ SA,2026,15.0,2026-12-13T14:00:00Z,FC Internazionale Milano,Torino FC,FC Internaz
 SA,2026,15.0,2026-12-13T14:00:00Z,FC Internazionale Milano,Torino FC,Torino FC,False,6.0,12.0,1.0,1.0,33.0,5.0,12.0,2.0,4.0
 FL1,2026,14.0,2026-12-13T14:00:00Z,FC Lorient,Lille OSC,FC Lorient,True,8.0,12.0,1.0,0.0,54.0,10.0,34.0,2.0,2.0
 FL1,2026,14.0,2026-12-13T14:00:00Z,FC Lorient,Lille OSC,Lille OSC,False,1.0,6.0,2.0,1.0,46.0,2.0,7.0,2.0,8.0
+PL,2026,15.0,2026-12-13T14:00:00Z,Sunderland AFC,Nottingham Forest FC,Sunderland AFC,True,3.0,12.0,2.0,0.0,43.0,3.0,13.0,1.0,2.0
+PL,2026,15.0,2026-12-13T14:00:00Z,Sunderland AFC,Nottingham Forest FC,Nottingham Forest FC,False,2.0,19.0,3.0,0.0,57.0,5.0,13.0,1.0,1.0
+PL,2026,15.0,2026-12-13T14:00:00Z,Brighton & Hove Albion FC,Everton FC,Brighton & Hove Albion FC,True,1.0,12.0,2.0,0.0,46.0,6.0,18.0,1.0,1.0
+PL,2026,15.0,2026-12-13T14:00:00Z,Brighton & Hove Albion FC,Everton FC,Everton FC,False,6.0,9.0,2.0,0.0,54.0,3.0,13.0,1.0,4.0

@@ -42508,3 +42508,22 @@ game_id,side,minute,added_time,half,type,subtype,player
 4735177,home,90.0,0,2,Goal,Penalty,Gabin Bernardeau
 4735177,home,90.0,2,2,Yellow Card,,Gabin Bernardeau
 4735177,home,90.0,4,2,Woodwork,,Isak Jensen
+4741952,home,4.0,0,1,Goal,Field Goal,Wilson Isidor
+4741952,away,45.0,2,1,Goal,Field Goal,Dan Ndoye
+4741952,away,52.0,0,2,Goal,Field Goal,Liam Delap
+4741952,home,56.0,0,2,Yellow Card,,Luke O'Nien
+4741952,home,61.0,0,2,Goal,Field Goal,Luke O'Nien
+4741952,away,71.0,0,2,Yellow Card,,Ousmane Diomande
+4741952,away,81.0,0,2,Yellow Card,,Murillo
+4741952,home,86.0,0,2,Yellow Card,,Nordi Mukiele
+4741952,away,90.0,5,2,Yellow Card,,Ibrahim Sangare
+4741960,home,18.0,0,1,Goal Disallowed,Var,Jack Hinshelwood
+4741960,home,21.0,0,1,Goal,Field Goal,Pascal Gross
+4741960,home,39.0,0,1,Yellow Card,,Pascal Struijk
+4741960,away,40.0,0,1,Yellow Card,,Jack Grealish
+4741960,home,58.0,0,2,Woodwork,,Pascal Gross
+4741960,home,59.0,0,2,Yellow Card,,Mats Wieffer
+4741960,home,61.0,0,2,Goal,Field Goal,Charalampos Kostoulas
+4741960,away,72.0,0,2,Goal,Field Goal,Tyler Dibling
+4741960,away,90.0,2,2,Yellow Card,,Carlos Alcaraz
+4741960,away,90.0,4,2,Yellow Card,,David Moyes

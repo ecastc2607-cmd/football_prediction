@@ -7921,3 +7921,37 @@ fetched_at,competition,game_id,utc_date,home_team,away_team,side,stat_id,group,n
 2026-12-13T15:30:41Z,BL1,4755310,2026-12-13T18:30:00Z,Werder Bremen,Bayer Leverkusen,away,171,2,Saques de Esquina,7.8,Últimos 20 partidos
 2026-12-13T15:30:41Z,BL1,4755310,2026-12-13T18:30:00Z,Werder Bremen,Bayer Leverkusen,away,174,2,Tarjetas,1.9,Últimos 20 partidos
 2026-12-13T15:30:41Z,BL1,4755310,2026-12-13T18:30:00Z,Werder Bremen,Bayer Leverkusen,away,175,2,Penales convertidos/penales ejecutados,5/4,Últimos 20 partidos
+2026-12-13T16:00:36Z,PL,4741958,2026-12-13T19:00:00Z,Crystal Palace,Manchester United,home,141,1,Partidos ganados,6 (29%),Últimos 21 partidos
+2026-12-13T16:00:36Z,PL,4741958,2026-12-13T19:00:00Z,Crystal Palace,Manchester United,home,142,1,Ambos equipos marcaron,14 (67%),Últimos 21 partidos
+2026-12-13T16:00:36Z,PL,4741958,2026-12-13T19:00:00Z,Crystal Palace,Manchester United,home,143,1,Más de 2.5 goles,15 (71%),Últimos 21 partidos
+2026-12-13T16:00:36Z,PL,4741958,2026-12-13T19:00:00Z,Crystal Palace,Manchester United,home,144,1,Marcó primero,7 (33%),Últimos 21 partidos
+2026-12-13T16:00:36Z,PL,4741958,2026-12-13T19:00:00Z,Crystal Palace,Manchester United,home,146,1,Recibió gol primero,13 (62%),Últimos 21 partidos
+2026-12-13T16:00:36Z,PL,4741958,2026-12-13T19:00:00Z,Crystal Palace,Manchester United,home,148,1,Empató o Ganó,11 (52%),Últimos 21 partidos
+2026-12-13T16:00:36Z,PL,4741958,2026-12-13T19:00:00Z,Crystal Palace,Manchester United,home,149,1,Vencedor al entretiempo,5 (24%),Últimos 21 partidos
+2026-12-13T16:00:36Z,PL,4741958,2026-12-13T19:00:00Z,Crystal Palace,Manchester United,home,150,1,Valla invicta,4 (19%),Últimos 21 partidos
+2026-12-13T16:00:36Z,PL,4741958,2026-12-13T19:00:00Z,Crystal Palace,Manchester United,home,153,2,Goles convertidos,1.67,Últimos 21 partidos
+2026-12-13T16:00:36Z,PL,4741958,2026-12-13T19:00:00Z,Crystal Palace,Manchester United,home,156,2,Goles recibidos,1.86,Últimos 21 partidos
+2026-12-13T16:00:36Z,PL,4741958,2026-12-13T19:00:00Z,Crystal Palace,Manchester United,home,159,2,Goles esperados,1.29,Últimos 21 partidos
+2026-12-13T16:00:36Z,PL,4741958,2026-12-13T19:00:00Z,Crystal Palace,Manchester United,home,162,2,Goles esperados recibidos,1.73,Últimos 21 partidos
+2026-12-13T16:00:36Z,PL,4741958,2026-12-13T19:00:00Z,Crystal Palace,Manchester United,home,165,2,Remates,10.62,Últimos 21 partidos
+2026-12-13T16:00:36Z,PL,4741958,2026-12-13T19:00:00Z,Crystal Palace,Manchester United,home,168,2,Remates al arco,4.05,Últimos 21 partidos
+2026-12-13T16:00:36Z,PL,4741958,2026-12-13T19:00:00Z,Crystal Palace,Manchester United,home,171,2,Saques de Esquina,2.9,Últimos 21 partidos
+2026-12-13T16:00:36Z,PL,4741958,2026-12-13T19:00:00Z,Crystal Palace,Manchester United,home,174,2,Tarjetas,2.05,Últimos 21 partidos
+2026-12-13T16:00:36Z,PL,4741958,2026-12-13T19:00:00Z,Crystal Palace,Manchester United,home,175,2,Penales convertidos/penales ejecutados,3/4,Últimos 21 partidos
+2026-12-13T16:00:36Z,PL,4741958,2026-12-13T19:00:00Z,Crystal Palace,Manchester United,away,141,1,Partidos ganados,4 (19%),Últimos 21 partidos
+2026-12-13T16:00:36Z,PL,4741958,2026-12-13T19:00:00Z,Crystal Palace,Manchester United,away,142,1,Ambos equipos marcaron,13 (62%),Últimos 21 partidos
+2026-12-13T16:00:36Z,PL,4741958,2026-12-13T19:00:00Z,Crystal Palace,Manchester United,away,143,1,Más de 2.5 goles,13 (62%),Últimos 21 partidos
+2026-12-13T16:00:36Z,PL,4741958,2026-12-13T19:00:00Z,Crystal Palace,Manchester United,away,144,1,Marcó primero,7 (33%),Últimos 21 partidos
+2026-12-13T16:00:36Z,PL,4741958,2026-12-13T19:00:00Z,Crystal Palace,Manchester United,away,146,1,Recibió gol primero,14 (67%),Últimos 21 partidos
+2026-12-13T16:00:36Z,PL,4741958,2026-12-13T19:00:00Z,Crystal Palace,Manchester United,away,148,1,Empató o Ganó,11 (52%),Últimos 21 partidos
+2026-12-13T16:00:36Z,PL,4741958,2026-12-13T19:00:00Z,Crystal Palace,Manchester United,away,149,1,Vencedor al entretiempo,5 (24%),Últimos 21 partidos
+2026-12-13T16:00:36Z,PL,4741958,2026-12-13T19:00:00Z,Crystal Palace,Manchester United,away,150,1,Valla invicta,1 (5%),Últimos 21 partidos
+2026-12-13T16:00:36Z,PL,4741958,2026-12-13T19:00:00Z,Crystal Palace,Manchester United,away,153,2,Goles convertidos,1.48,Últimos 21 partidos
+2026-12-13T16:00:36Z,PL,4741958,2026-12-13T19:00:00Z,Crystal Palace,Manchester United,away,156,2,Goles recibidos,2.1,Últimos 21 partidos
+2026-12-13T16:00:36Z,PL,4741958,2026-12-13T19:00:00Z,Crystal Palace,Manchester United,away,159,2,Goles esperados,1.62,Últimos 21 partidos
+2026-12-13T16:00:36Z,PL,4741958,2026-12-13T19:00:00Z,Crystal Palace,Manchester United,away,162,2,Goles esperados recibidos,1.91,Últimos 21 partidos
+2026-12-13T16:00:36Z,PL,4741958,2026-12-13T19:00:00Z,Crystal Palace,Manchester United,away,165,2,Remates,16.43,Últimos 21 partidos
+2026-12-13T16:00:36Z,PL,4741958,2026-12-13T19:00:00Z,Crystal Palace,Manchester United,away,168,2,Remates al arco,5.38,Últimos 21 partidos
+2026-12-13T16:00:36Z,PL,4741958,2026-12-13T19:00:00Z,Crystal Palace,Manchester United,away,171,2,Saques de Esquina,5,Últimos 21 partidos
+2026-12-13T16:00:36Z,PL,4741958,2026-12-13T19:00:00Z,Crystal Palace,Manchester United,away,174,2,Tarjetas,2.24,Últimos 21 partidos
+2026-12-13T16:00:36Z,PL,4741958,2026-12-13T19:00:00Z,Crystal Palace,Manchester United,away,175,2,Penales convertidos/penales ejecutados,4/4,Últimos 21 partidos
