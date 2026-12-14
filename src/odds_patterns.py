@@ -114,6 +114,25 @@ def por_favorito(df: pd.DataFrame, cortes=(1, 1.3, 1.5, 1.7, 2.0, 2.5, 10)) -> p
     return t.round(1)
 
 
+def grandes_por_equipo(df: pd.DataFrame, min_cuota: float = 1.5, min_partidos: int = 8) -> pd.DataFrame:
+    """Cada grande como favorito con cuota >= `min_cuota`: lo que prometía la
+    cuota contra lo que pasó."""
+    alta = df[df.fav.isin(GRANDES) & (df.c_fav >= min_cuota)]
+    if alta.empty:
+        return pd.DataFrame()
+    gana = alta.gf > alta.gc
+    t = pd.DataFrame({"equipo": alta.fav.map(GRANDES), "c": alta.c_fav, "p": alta.p_fav, "gana": gana,
+                      "empata": alta.gf == alta.gc, "pierde": alta.gf < alta.gc, "rival_marca": alta.gc > 0,
+                      "retorno": np.where(gana, alta.c_fav - 1, -1)}).groupby("equipo").agg(
+        partidos=("c", "size"), cuota_media=("c", "mean"), cuota_promete=("p", "mean"), gana=("gana", "mean"),
+        empata=("empata", "mean"), pierde=("pierde", "mean"), rival_marca=("rival_marca", "mean"),
+        retorno=("retorno", "mean"))
+    for c in ("cuota_promete", "gana", "empata", "pierde", "rival_marca", "retorno"):
+        t[c] *= 100
+    t["diferencia_pts"] = t.gana - t.cuota_promete
+    return t[t.partidos >= min_partidos].sort_values("diferencia_pts", ascending=False).round(1)
+
+
 def precios(df: pd.DataFrame) -> pd.DataFrame:
     partes = [
         _precio("Más de 2.5 goles", df["Avg>2.5"], (df.goles > 2.5).astype(float), df["Avg<2.5"],
@@ -212,14 +231,7 @@ def main() -> None:
     print(f"\n== Solo los GRANDES como favoritos ({len(g)} partidos)")
     print(por_favorito(g).to_string())
     print("\n== GRANDES con cuota 1.50 o más, por equipo")
-    alta = g[g.c_fav >= 1.5]
-    t = alta.groupby(alta.fav.map(GRANDES)).agg(
-        partidos=("gf", "size"), cuota_media=("c_fav", "mean"), cuota_promete=("p_fav", "mean"),
-        gana=("gf", lambda s: (s > alta.loc[s.index, "gc"]).mean()),
-        rival_marca=("gc", lambda s: (s > 0).mean()))
-    t[["cuota_promete", "gana", "rival_marca"]] *= 100
-    t["diferencia_pts"] = t.gana - t.cuota_promete
-    print(t[t.partidos >= 8].sort_values("diferencia_pts").round(1).to_string())
+    print(grandes_por_equipo(df).to_string())
     print("\n== Cuota vs. realidad (goles 2.5 y hándicap del no favorito)")
     print(precios(df).to_string())
 

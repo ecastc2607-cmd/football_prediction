@@ -1065,8 +1065,8 @@ FORMA_TIPS_AYUDA = (
     "partidos el rival no perdió por 2 o más. '–' = sin historial suficiente o mercado que no se mide así "
     "(1er tiempo, primer gol).")
 
-tab_jornada, tab_vivo, tab_amistosos, tab_tips, tab_reportes, tab_avanzada = st.tabs(
-    ["📅 Jornada", "🔴 En vivo", "🌍 Amistosos", "💡 Tips", "📊 Reportes", "🧪 Avanzada"]
+tab_jornada, tab_vivo, tab_amistosos, tab_tips, tab_reportes, tab_cuotas, tab_avanzada = st.tabs(
+    ["📅 Jornada", "🔴 En vivo", "🌍 Amistosos", "💡 Tips", "📊 Reportes", "📈 Cuotas", "🧪 Avanzada"]
 )
 
 # ============================== PESTAÑA: JORNADA ==============================
@@ -3619,6 +3619,104 @@ def _render_special_upcoming(cand: pd.DataFrame, resumen: pd.DataFrame, umbral: 
     })
     st.caption("Experimental: estos mercados no entran todavía en el Plan del día de Tips. Un valor positivo con "
                "una cuota de 1.20 sigue fallando 1 de cada 5 veces; apuesta montos chicos.")
+
+
+# ============================== PESTAÑA: CUOTAS ==============================
+# Patrones por cuota previa (dic-2026, pedido del usuario): football-data.co.uk,
+# 5 grandes ligas desde 2021/22 (src/odds_patterns.py; la tarea semanal los actualiza).
+
+@st.cache_data(ttl=6 * 3600, show_spinner="Cargando cuotas históricas...")
+def load_odds_history() -> pd.DataFrame:
+    from src import odds_patterns
+    return odds_patterns.load()
+
+
+def _rango_cuota(iv) -> str:
+    """Intervalo (1.3, 1.5] -> '1,30–1,50' (la última franja: '2,50 o más')."""
+    if iv.right >= 10:
+        return f"{iv.left:.2f} o más".replace(".", ",")
+    return f"{iv.left:.2f}–{iv.right:.2f}".replace(".", ",")
+
+
+def _tabla_diferencia(t: pd.DataFrame, col: str = "diferencia_pts", tope: float = 10.0):
+    """Colorea la diferencia real − cuota: azul = pasa más de lo que dice la cuota."""
+    return t.style.apply(lambda s: [_diverging_cell_css(v, tope) for v in s], subset=[col]) \
+        .format(precision=1, na_rep="-")
+
+
+def render_odds_tab() -> None:
+    from src import odds_patterns as op
+
+    st.title("📈 Patrones por cuota")
+    ayuda(titulo="ℹ️ Cómo leer esto · patrones por cuota", texto=(
+        "Partidos de las 5 grandes ligas (football-data.co.uk) con la **cuota promedio del mercado ANTES del "
+        "partido** y lo que pasó. **Cuota promete** = probabilidad que da la cuota sin el margen de la casa. "
+        "**Diferencia** = real − promete, en puntos: 🔵 pasa más de lo que dice la cuota, 🔴 menos. "
+        "**Retorno** = ganancia por cada $100 apostados a la cuota promedio (la casa cobra su margen: lo "
+        "normal es −2% a −8%). Con 100 partidos, una diferencia de ±8 puntos todavía puede ser azar; con "
+        "1.000, ±3. Ambos marcan, corners, tarjetas y tiros al arco no tienen cuota en estos archivos: se "
+        "muestran según la cuota del favorito. Se actualiza solo cada lunes."))
+    try:
+        df = load_odds_history()
+    except Exception as e:
+        st.warning(f"No se pudieron leer las cuotas históricas: {e}")
+        return
+    if df.empty:
+        st.info("Todavía no hay cuotas históricas en data/external/football_data.")
+        return
+    c1, c2, c3 = st.columns([2, 2, 1])
+    ligas = c1.multiselect("Ligas", sorted(df.liga.unique()), default=sorted(df.liga.unique()), key="cu_ligas")
+    temporadas = sorted(df.temporada.unique())
+    etiqueta = lambda t: f"20{t[:2]}/{t[2:]}"  # noqa: E731
+    elegidas = c2.multiselect("Temporadas", temporadas, default=temporadas, format_func=etiqueta, key="cu_temp")
+    solo_grandes = c3.toggle("Solo grandes", key="cu_grandes",
+                             help="Bayern, Leverkusen, Arsenal, Real Madrid, Barcelona, City, United, Liverpool, "
+                                  "Inter, Juventus, Atlético, PSG y Milan como favoritos.")
+    d = df[df.liga.isin(ligas) & df.temporada.isin(elegidas)]
+    if solo_grandes:
+        d = d[d.fav.isin(op.GRANDES)]
+    st.caption(f"{len(d):,} partidos".replace(",", "."))
+    if d.empty:
+        return
+
+    st.subheader("Según la cuota del favorito")
+    t = op.por_favorito(d).reset_index().rename(columns={"b": "Cuota del favorito"})
+    t["Cuota del favorito"] = t["Cuota del favorito"].map(_rango_cuota)
+    t["diferencia_pts"] = t["gana"] - t["cuota_promete"]
+    t = t.rename(columns={"partidos": "Partidos", "cuota_promete": "Cuota promete %", "gana": "Gana %",
+                          "empata": "Empata %", "pierde": "Pierde %", "rival_marca": "Rival marca %",
+                          "ambos_marcan": "Ambos marcan %", "mas_2_5": "Más de 2.5 %", "corners": "Corners",
+                          "tarjetas": "Tarjetas", "al_arco": "Tiros al arco", "al_arco_rival": "Al arco del rival",
+                          "diferencia_pts": "Diferencia (gana)"})
+    st.dataframe(_tabla_diferencia(t, "Diferencia (gana)"), hide_index=True, width="stretch")
+
+    st.subheader("Grandes como favoritos, por equipo")
+    minimo = st.slider("Cuota mínima del grande", 1.10, 2.50, 1.50, 0.05, key="cu_min")
+    g = op.grandes_por_equipo(d, minimo).reset_index().rename(columns={
+        "equipo": "Equipo", "partidos": "Partidos", "cuota_media": "Cuota media", "cuota_promete": "Cuota promete %",
+        "gana": "Gana %", "empata": "Empata %", "pierde": "Pierde %", "rival_marca": "Rival marca %",
+        "retorno": "Retorno %", "diferencia_pts": "Diferencia (gana)"})
+    if g.empty:
+        st.caption("Ningún grande tiene 8+ partidos con esa cuota en la selección.")
+    else:
+        st.dataframe(_tabla_diferencia(g, "Diferencia (gana)"), hide_index=True, width="stretch")
+
+    st.subheader("Cuota vs. realidad: goles 2.5 y hándicap del no favorito")
+    pr = op.precios(d).reset_index().rename(columns={
+        "b": "Rango de cuota", "mercado": "Mercado", "partidos": "Partidos", "cuota_promete": "Cuota promete %",
+        "real": "Real %", "diferencia_pts": "Diferencia", "retorno_%": "Retorno %"})
+    if pr.empty:
+        st.caption("Muy pocos partidos en la selección (se piden 50+ por rango).")
+    else:
+        pr["Rango de cuota"] = pr["Rango de cuota"].map(_rango_cuota)
+        mercados = list(dict.fromkeys(pr["Mercado"]))
+        ver = st.multiselect("Mercados", mercados, default=mercados[:2], key="cu_merc")
+        st.dataframe(_tabla_diferencia(pr[pr["Mercado"].isin(ver)], "Diferencia"), hide_index=True,
+                     width="stretch")
+
+
+with tab_cuotas:
+    render_odds_tab()
 
 
 with tab_avanzada:
