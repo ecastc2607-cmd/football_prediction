@@ -12,16 +12,31 @@ tarjetas y tiros al arco se miran según la cuota del favorito (no tienen cuota
 propia en estos archivos).
 
 Uso:
-    python -m src.odds_patterns
+    python -m src.odds_patterns               # análisis en pantalla
+    python -m src.odds_patterns --actualizar  # baja la temporada en curso y guarda el reporte
+
+La tarea semanal (capture.yml, los lunes) corre --actualizar: refresca los CSV
+de la temporada en curso (y de la anterior, por si se cerró) y escribe
+data/tracking/odds_patterns_report.txt.
 """
 from __future__ import annotations
 
 import numpy as np
 import pandas as pd
 
+import contextlib
+import io
+import json
+import sys
+import time
+import urllib.request
+from datetime import datetime, timezone
+
 from . import config
 
 DATA_DIR = config.ROOT_DIR / "data" / "external" / "football_data"
+REPORT_PATH = config.ROOT_DIR / "data" / "tracking" / "odds_patterns_report.txt"
+URL = "https://www.football-data.co.uk/mmz4281/{temporada}/{liga}.csv"
 LIGAS = {"E0": "Premier", "SP1": "LaLiga", "I1": "Serie A", "D1": "Bundesliga", "F1": "Ligue 1"}
 GRANDES = {  # nombres de football-data.co.uk
     "Bayern Munich": "Bayern", "Leverkusen": "Leverkusen", "Arsenal": "Arsenal", "Real Madrid": "Real Madrid",
@@ -122,6 +137,70 @@ def precios(df: pd.DataFrame) -> pd.DataFrame:
     return pd.concat(partes)
 
 
+def _temporadas_recientes(hoy: datetime | None = None) -> list[str]:
+    """Temporada en curso y la anterior en formato '2627' (arrancan en julio)."""
+    hoy = hoy or datetime.now(timezone.utc)
+    ini = hoy.year if hoy.month >= 7 else hoy.year - 1
+    return [f"{(ini - 1) % 100:02d}{ini % 100:02d}", f"{ini % 100:02d}{(ini + 1) % 100:02d}"]
+
+
+def _bajar(url: str) -> bytes:
+    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+    return urllib.request.urlopen(req, timeout=60).read()
+
+
+def _es_csv(b: bytes) -> bool:
+    return b[:3] == b"Div" or b"FTHG" in b[:400]
+
+
+def update(temporadas: list[str] | None = None) -> dict[str, str]:
+    """Baja los CSV de `temporadas`: directo del sitio y, si no responde (desde
+    Colombia está bloqueado), la copia más reciente del Internet Archive. Solo
+    reemplaza un archivo si el nuevo tiene al menos las mismas filas."""
+    DATA_DIR.mkdir(parents=True, exist_ok=True)
+    estado = {}
+    for temporada in temporadas or _temporadas_recientes():
+        for liga in LIGAS:
+            url, destino, datos = URL.format(temporada=temporada, liga=liga), DATA_DIR / f"{liga}_{temporada}.csv", None
+            for fuente in ("sitio", "archivo"):
+                try:
+                    if fuente == "sitio":
+                        b = _bajar(url)
+                    else:
+                        time.sleep(3)  # el Internet Archive limita las consultas seguidas
+                        cdx = json.loads(_bajar("http://web.archive.org/cdx/search/cdx?url=" + url.split("://", 1)[1]
+                                                + "&output=json&filter=statuscode:200&limit=-1"))
+                        if len(cdx) < 2:
+                            continue
+                        time.sleep(3)
+                        b = _bajar(f"http://web.archive.org/web/{cdx[-1][1]}id_/{url}")
+                    if _es_csv(b):
+                        datos = (b, fuente)
+                        break
+                except Exception:
+                    continue
+            if not datos:
+                estado[destino.name] = "sin respuesta"
+                continue
+            filas = lambda x: x.count(b"\n")  # noqa: E731
+            if destino.exists() and filas(datos[0]) < filas(destino.read_bytes()):
+                estado[destino.name] = "más viejo que el guardado: se deja el actual"
+                continue
+            destino.write_bytes(datos[0])
+            estado[destino.name] = f"actualizado ({datos[1]}, {filas(datos[0]) - 1} partidos)"
+    return estado
+
+
+def save_report() -> None:
+    """Corre el análisis y lo guarda en REPORT_PATH (para la tarea semanal)."""
+    salida = io.StringIO()
+    with contextlib.redirect_stdout(salida):
+        main()
+    REPORT_PATH.parent.mkdir(parents=True, exist_ok=True)
+    REPORT_PATH.write_text(f"Generado {datetime.now(timezone.utc):%Y-%m-%d %H:%M} UTC\n\n" + salida.getvalue(),
+                           encoding="utf-8")
+
+
 def main() -> None:
     pd.set_option("display.width", 250)
     pd.set_option("display.max_rows", 200)
@@ -146,4 +225,10 @@ def main() -> None:
 
 
 if __name__ == "__main__":
-    main()
+    if "--actualizar" in sys.argv:
+        for archivo, est in update().items():
+            print(archivo, est)
+        save_report()
+        print("Reporte:", REPORT_PATH)
+    else:
+        main()

@@ -69,6 +69,8 @@ TRACKED_FILES = [
     "data/tracking/events_365",  # eventos y cuotas especiales (vista Avanzada)
     "data/tracking/special_markets_backtest.csv.gz", "data/tracking/special_markets_share.csv",
     "data/tracking/pregame_stats.csv",  # estadísticas previas de 365 (columna de la Jornada)
+    # Análisis semanal de cuotas históricas (odds_patterns, dic-2026).
+    "data/external/football_data", "data/tracking/odds_patterns_report.txt",
 ]
 
 
