@@ -8159,3 +8159,71 @@ fetched_at,competition,game_id,utc_date,home_team,away_team,side,stat_id,group,n
 2026-12-14T16:45:23Z,SA,4732596,2026-12-14T19:45:00Z,Juventus,Monza,away,171,2,Saques de Esquina,4.12,Últimos 16 partidos
 2026-12-14T16:45:23Z,SA,4732596,2026-12-14T19:45:00Z,Juventus,Monza,away,174,2,Tarjetas,1.56,Últimos 16 partidos
 2026-12-14T16:45:23Z,SA,4732596,2026-12-14T19:45:00Z,Juventus,Monza,away,175,2,Penales convertidos/penales ejecutados,3/4,Últimos 16 partidos
+2026-12-14T17:00:31Z,PL,4741956,2026-12-14T20:00:00Z,Hull City,Tottenham,home,141,1,Partidos ganados,5 (29%),Últimos 17 partidos
+2026-12-14T17:00:31Z,PL,4741956,2026-12-14T20:00:00Z,Hull City,Tottenham,home,142,1,Ambos equipos marcaron,8 (47%),Últimos 17 partidos
+2026-12-14T17:00:31Z,PL,4741956,2026-12-14T20:00:00Z,Hull City,Tottenham,home,143,1,Más de 2.5 goles,5 (29%),Últimos 17 partidos
+2026-12-14T17:00:31Z,PL,4741956,2026-12-14T20:00:00Z,Hull City,Tottenham,home,144,1,Marcó primero,7 (41%),Últimos 17 partidos
+2026-12-14T17:00:31Z,PL,4741956,2026-12-14T20:00:00Z,Hull City,Tottenham,home,146,1,Recibió gol primero,8 (47%),Últimos 17 partidos
+2026-12-14T17:00:31Z,PL,4741956,2026-12-14T20:00:00Z,Hull City,Tottenham,home,148,1,Empató o Ganó,13 (76%),Últimos 17 partidos
+2026-12-14T17:00:31Z,PL,4741956,2026-12-14T20:00:00Z,Hull City,Tottenham,home,149,1,Vencedor al entretiempo,5 (29%),Últimos 17 partidos
+2026-12-14T17:00:31Z,PL,4741956,2026-12-14T20:00:00Z,Hull City,Tottenham,home,150,1,Valla invicta,6 (35%),Últimos 17 partidos
+2026-12-14T17:00:31Z,PL,4741956,2026-12-14T20:00:00Z,Hull City,Tottenham,home,153,2,Goles convertidos,1.18,Últimos 17 partidos
+2026-12-14T17:00:31Z,PL,4741956,2026-12-14T20:00:00Z,Hull City,Tottenham,home,156,2,Goles recibidos,0.94,Últimos 17 partidos
+2026-12-14T17:00:31Z,PL,4741956,2026-12-14T20:00:00Z,Hull City,Tottenham,home,159,2,Goles esperados,1.08,Últimos 17 partidos
+2026-12-14T17:00:31Z,PL,4741956,2026-12-14T20:00:00Z,Hull City,Tottenham,home,162,2,Goles esperados recibidos,1.35,Últimos 17 partidos
+2026-12-14T17:00:31Z,PL,4741956,2026-12-14T20:00:00Z,Hull City,Tottenham,home,165,2,Remates,10.53,Últimos 17 partidos
+2026-12-14T17:00:31Z,PL,4741956,2026-12-14T20:00:00Z,Hull City,Tottenham,home,168,2,Remates al arco,3.53,Últimos 17 partidos
+2026-12-14T17:00:31Z,PL,4741956,2026-12-14T20:00:00Z,Hull City,Tottenham,home,171,2,Saques de Esquina,4.94,Últimos 17 partidos
+2026-12-14T17:00:31Z,PL,4741956,2026-12-14T20:00:00Z,Hull City,Tottenham,home,174,2,Tarjetas,2.65,Últimos 17 partidos
+2026-12-14T17:00:31Z,PL,4741956,2026-12-14T20:00:00Z,Hull City,Tottenham,home,175,2,Penales convertidos/penales ejecutados,2/2,Últimos 17 partidos
+2026-12-14T17:00:31Z,PL,4741956,2026-12-14T20:00:00Z,Hull City,Tottenham,away,141,1,Partidos ganados,6 (38%),Últimos 16 partidos
+2026-12-14T17:00:31Z,PL,4741956,2026-12-14T20:00:00Z,Hull City,Tottenham,away,142,1,Ambos equipos marcaron,7 (44%),Últimos 16 partidos
+2026-12-14T17:00:31Z,PL,4741956,2026-12-14T20:00:00Z,Hull City,Tottenham,away,143,1,Más de 2.5 goles,5 (31%),Últimos 16 partidos
+2026-12-14T17:00:31Z,PL,4741956,2026-12-14T20:00:00Z,Hull City,Tottenham,away,144,1,Marcó primero,7 (44%),Últimos 16 partidos
+2026-12-14T17:00:31Z,PL,4741956,2026-12-14T20:00:00Z,Hull City,Tottenham,away,146,1,Recibió gol primero,7 (44%),Últimos 16 partidos
+2026-12-14T17:00:31Z,PL,4741956,2026-12-14T20:00:00Z,Hull City,Tottenham,away,148,1,Empató o Ganó,11 (69%),Últimos 16 partidos
+2026-12-14T17:00:31Z,PL,4741956,2026-12-14T20:00:00Z,Hull City,Tottenham,away,149,1,Vencedor al entretiempo,6 (38%),Últimos 16 partidos
+2026-12-14T17:00:31Z,PL,4741956,2026-12-14T20:00:00Z,Hull City,Tottenham,away,150,1,Valla invicta,6 (38%),Últimos 16 partidos
+2026-12-14T17:00:31Z,PL,4741956,2026-12-14T20:00:00Z,Hull City,Tottenham,away,153,2,Goles convertidos,1.38,Últimos 16 partidos
+2026-12-14T17:00:31Z,PL,4741956,2026-12-14T20:00:00Z,Hull City,Tottenham,away,156,2,Goles recibidos,1.06,Últimos 16 partidos
+2026-12-14T17:00:31Z,PL,4741956,2026-12-14T20:00:00Z,Hull City,Tottenham,away,159,2,Goles esperados,1.32,Últimos 16 partidos
+2026-12-14T17:00:31Z,PL,4741956,2026-12-14T20:00:00Z,Hull City,Tottenham,away,162,2,Goles esperados recibidos,1.02,Últimos 16 partidos
+2026-12-14T17:00:31Z,PL,4741956,2026-12-14T20:00:00Z,Hull City,Tottenham,away,165,2,Remates,15.38,Últimos 16 partidos
+2026-12-14T17:00:31Z,PL,4741956,2026-12-14T20:00:00Z,Hull City,Tottenham,away,168,2,Remates al arco,4.94,Últimos 16 partidos
+2026-12-14T17:00:31Z,PL,4741956,2026-12-14T20:00:00Z,Hull City,Tottenham,away,171,2,Saques de Esquina,7.19,Últimos 16 partidos
+2026-12-14T17:00:31Z,PL,4741956,2026-12-14T20:00:00Z,Hull City,Tottenham,away,174,2,Tarjetas,1.81,Últimos 16 partidos
+2026-12-14T17:00:31Z,PL,4741956,2026-12-14T20:00:00Z,Hull City,Tottenham,away,175,2,Penales convertidos/penales ejecutados,0/0,Últimos 16 partidos
+2026-12-14T17:00:31Z,PD,4750757,2026-12-14T20:00:00Z,Espanyol,Celta Vigo,home,141,1,Partidos ganados,4 (25%),Últimos 16 partidos
+2026-12-14T17:00:31Z,PD,4750757,2026-12-14T20:00:00Z,Espanyol,Celta Vigo,home,142,1,Ambos equipos marcaron,9 (56%),Últimos 16 partidos
+2026-12-14T17:00:31Z,PD,4750757,2026-12-14T20:00:00Z,Espanyol,Celta Vigo,home,143,1,Más de 2.5 goles,8 (50%),Últimos 16 partidos
+2026-12-14T17:00:31Z,PD,4750757,2026-12-14T20:00:00Z,Espanyol,Celta Vigo,home,144,1,Marcó primero,7 (44%),Últimos 16 partidos
+2026-12-14T17:00:31Z,PD,4750757,2026-12-14T20:00:00Z,Espanyol,Celta Vigo,home,146,1,Recibió gol primero,7 (44%),Últimos 16 partidos
+2026-12-14T17:00:31Z,PD,4750757,2026-12-14T20:00:00Z,Espanyol,Celta Vigo,home,148,1,Empató o Ganó,10 (62%),Últimos 16 partidos
+2026-12-14T17:00:31Z,PD,4750757,2026-12-14T20:00:00Z,Espanyol,Celta Vigo,home,149,1,Vencedor al entretiempo,3 (19%),Últimos 16 partidos
+2026-12-14T17:00:31Z,PD,4750757,2026-12-14T20:00:00Z,Espanyol,Celta Vigo,home,150,1,Valla invicta,6 (38%),Últimos 16 partidos
+2026-12-14T17:00:31Z,PD,4750757,2026-12-14T20:00:00Z,Espanyol,Celta Vigo,home,153,2,Goles convertidos,1.12,Últimos 16 partidos
+2026-12-14T17:00:31Z,PD,4750757,2026-12-14T20:00:00Z,Espanyol,Celta Vigo,home,156,2,Goles recibidos,1.12,Últimos 16 partidos
+2026-12-14T17:00:31Z,PD,4750757,2026-12-14T20:00:00Z,Espanyol,Celta Vigo,home,159,2,Goles esperados,1.12,Últimos 16 partidos
+2026-12-14T17:00:31Z,PD,4750757,2026-12-14T20:00:00Z,Espanyol,Celta Vigo,home,162,2,Goles esperados recibidos,1.2,Últimos 16 partidos
+2026-12-14T17:00:31Z,PD,4750757,2026-12-14T20:00:00Z,Espanyol,Celta Vigo,home,165,2,Remates,11.44,Últimos 16 partidos
+2026-12-14T17:00:31Z,PD,4750757,2026-12-14T20:00:00Z,Espanyol,Celta Vigo,home,168,2,Remates al arco,3.31,Últimos 16 partidos
+2026-12-14T17:00:31Z,PD,4750757,2026-12-14T20:00:00Z,Espanyol,Celta Vigo,home,171,2,Saques de Esquina,3.62,Últimos 16 partidos
+2026-12-14T17:00:31Z,PD,4750757,2026-12-14T20:00:00Z,Espanyol,Celta Vigo,home,174,2,Tarjetas,3,Últimos 16 partidos
+2026-12-14T17:00:31Z,PD,4750757,2026-12-14T20:00:00Z,Espanyol,Celta Vigo,home,175,2,Penales convertidos/penales ejecutados,2/2,Últimos 16 partidos
+2026-12-14T17:00:31Z,PD,4750757,2026-12-14T20:00:00Z,Espanyol,Celta Vigo,away,141,1,Partidos ganados,4 (18%),Últimos 22 partidos
+2026-12-14T17:00:31Z,PD,4750757,2026-12-14T20:00:00Z,Espanyol,Celta Vigo,away,142,1,Ambos equipos marcaron,11 (50%),Últimos 22 partidos
+2026-12-14T17:00:31Z,PD,4750757,2026-12-14T20:00:00Z,Espanyol,Celta Vigo,away,143,1,Más de 2.5 goles,11 (50%),Últimos 22 partidos
+2026-12-14T17:00:31Z,PD,4750757,2026-12-14T20:00:00Z,Espanyol,Celta Vigo,away,144,1,Marcó primero,9 (41%),Últimos 22 partidos
+2026-12-14T17:00:31Z,PD,4750757,2026-12-14T20:00:00Z,Espanyol,Celta Vigo,away,146,1,Recibió gol primero,8 (36%),Últimos 22 partidos
+2026-12-14T17:00:31Z,PD,4750757,2026-12-14T20:00:00Z,Espanyol,Celta Vigo,away,148,1,Empató o Ganó,12 (55%),Últimos 22 partidos
+2026-12-14T17:00:31Z,PD,4750757,2026-12-14T20:00:00Z,Espanyol,Celta Vigo,away,149,1,Vencedor al entretiempo,6 (27%),Últimos 22 partidos
+2026-12-14T17:00:31Z,PD,4750757,2026-12-14T20:00:00Z,Espanyol,Celta Vigo,away,150,1,Valla invicta,7 (32%),Últimos 22 partidos
+2026-12-14T17:00:31Z,PD,4750757,2026-12-14T20:00:00Z,Espanyol,Celta Vigo,away,153,2,Goles convertidos,1.05,Últimos 22 partidos
+2026-12-14T17:00:31Z,PD,4750757,2026-12-14T20:00:00Z,Espanyol,Celta Vigo,away,156,2,Goles recibidos,1.18,Últimos 22 partidos
+2026-12-14T17:00:31Z,PD,4750757,2026-12-14T20:00:00Z,Espanyol,Celta Vigo,away,159,2,Goles esperados,1.31,Últimos 22 partidos
+2026-12-14T17:00:31Z,PD,4750757,2026-12-14T20:00:00Z,Espanyol,Celta Vigo,away,162,2,Goles esperados recibidos,1.18,Últimos 22 partidos
+2026-12-14T17:00:31Z,PD,4750757,2026-12-14T20:00:00Z,Espanyol,Celta Vigo,away,165,2,Remates,12.64,Últimos 22 partidos
+2026-12-14T17:00:31Z,PD,4750757,2026-12-14T20:00:00Z,Espanyol,Celta Vigo,away,168,2,Remates al arco,4.05,Últimos 22 partidos
+2026-12-14T17:00:31Z,PD,4750757,2026-12-14T20:00:00Z,Espanyol,Celta Vigo,away,171,2,Saques de Esquina,4.27,Últimos 22 partidos
+2026-12-14T17:00:31Z,PD,4750757,2026-12-14T20:00:00Z,Espanyol,Celta Vigo,away,174,2,Tarjetas,1.64,Últimos 22 partidos
+2026-12-14T17:00:31Z,PD,4750757,2026-12-14T20:00:00Z,Espanyol,Celta Vigo,away,175,2,Penales convertidos/penales ejecutados,1/2,Últimos 22 partidos
