@@ -8091,3 +8091,37 @@ fetched_at,competition,game_id,utc_date,home_team,away_team,side,stat_id,group,n
 2026-12-13T20:30:28Z,COL,4911868,2026-12-13T23:30:00Z,Independiente Santa Fe,Atlético Bucaramanga,away,171,2,Saques de Esquina,3.73,Últimos 49 partidos
 2026-12-13T20:30:28Z,COL,4911868,2026-12-13T23:30:00Z,Independiente Santa Fe,Atlético Bucaramanga,away,174,2,Tarjetas,2.76,Últimos 49 partidos
 2026-12-13T20:30:28Z,COL,4911868,2026-12-13T23:30:00Z,Independiente Santa Fe,Atlético Bucaramanga,away,175,2,Penales convertidos/penales ejecutados,2/5,Últimos 49 partidos
+2026-12-14T14:30:42Z,SA,4732600,2026-12-14T17:30:00Z,Atalanta,Genoa,home,141,1,Partidos ganados,9 (45%),Últimos 20 partidos
+2026-12-14T14:30:42Z,SA,4732600,2026-12-14T17:30:00Z,Atalanta,Genoa,home,142,1,Ambos equipos marcaron,13 (65%),Últimos 20 partidos
+2026-12-14T14:30:42Z,SA,4732600,2026-12-14T17:30:00Z,Atalanta,Genoa,home,143,1,Más de 2.5 goles,13 (65%),Últimos 20 partidos
+2026-12-14T14:30:42Z,SA,4732600,2026-12-14T17:30:00Z,Atalanta,Genoa,home,144,1,Marcó primero,11 (55%),Últimos 20 partidos
+2026-12-14T14:30:42Z,SA,4732600,2026-12-14T17:30:00Z,Atalanta,Genoa,home,146,1,Recibió gol primero,8 (40%),Últimos 20 partidos
+2026-12-14T14:30:42Z,SA,4732600,2026-12-14T17:30:00Z,Atalanta,Genoa,home,148,1,Empató o Ganó,15 (75%),Últimos 20 partidos
+2026-12-14T14:30:42Z,SA,4732600,2026-12-14T17:30:00Z,Atalanta,Genoa,home,149,1,Vencedor al entretiempo,8 (40%),Últimos 20 partidos
+2026-12-14T14:30:42Z,SA,4732600,2026-12-14T17:30:00Z,Atalanta,Genoa,home,150,1,Valla invicta,4 (20%),Últimos 20 partidos
+2026-12-14T14:30:42Z,SA,4732600,2026-12-14T17:30:00Z,Atalanta,Genoa,home,153,2,Goles convertidos,1.85,Últimos 20 partidos
+2026-12-14T14:30:42Z,SA,4732600,2026-12-14T17:30:00Z,Atalanta,Genoa,home,156,2,Goles recibidos,1.55,Últimos 20 partidos
+2026-12-14T14:30:42Z,SA,4732600,2026-12-14T17:30:00Z,Atalanta,Genoa,home,159,2,Goles esperados,1.69,Últimos 20 partidos
+2026-12-14T14:30:42Z,SA,4732600,2026-12-14T17:30:00Z,Atalanta,Genoa,home,162,2,Goles esperados recibidos,1.59,Últimos 20 partidos
+2026-12-14T14:30:42Z,SA,4732600,2026-12-14T17:30:00Z,Atalanta,Genoa,home,165,2,Remates,14.4,Últimos 20 partidos
+2026-12-14T14:30:42Z,SA,4732600,2026-12-14T17:30:00Z,Atalanta,Genoa,home,168,2,Remates al arco,5.7,Últimos 20 partidos
+2026-12-14T14:30:42Z,SA,4732600,2026-12-14T17:30:00Z,Atalanta,Genoa,home,171,2,Saques de Esquina,4.65,Últimos 20 partidos
+2026-12-14T14:30:42Z,SA,4732600,2026-12-14T17:30:00Z,Atalanta,Genoa,home,174,2,Tarjetas,1.3,Últimos 20 partidos
+2026-12-14T14:30:42Z,SA,4732600,2026-12-14T17:30:00Z,Atalanta,Genoa,home,175,2,Penales convertidos/penales ejecutados,5/5,Últimos 20 partidos
+2026-12-14T14:30:42Z,SA,4732600,2026-12-14T17:30:00Z,Atalanta,Genoa,away,141,1,Partidos ganados,6 (38%),Últimos 16 partidos
+2026-12-14T14:30:42Z,SA,4732600,2026-12-14T17:30:00Z,Atalanta,Genoa,away,142,1,Ambos equipos marcaron,8 (50%),Últimos 16 partidos
+2026-12-14T14:30:42Z,SA,4732600,2026-12-14T17:30:00Z,Atalanta,Genoa,away,143,1,Más de 2.5 goles,8 (50%),Últimos 16 partidos
+2026-12-14T14:30:42Z,SA,4732600,2026-12-14T17:30:00Z,Atalanta,Genoa,away,144,1,Marcó primero,6 (38%),Últimos 16 partidos
+2026-12-14T14:30:42Z,SA,4732600,2026-12-14T17:30:00Z,Atalanta,Genoa,away,146,1,Recibió gol primero,10 (62%),Últimos 16 partidos
+2026-12-14T14:30:42Z,SA,4732600,2026-12-14T17:30:00Z,Atalanta,Genoa,away,148,1,Empató o Ganó,8 (50%),Últimos 16 partidos
+2026-12-14T14:30:42Z,SA,4732600,2026-12-14T17:30:00Z,Atalanta,Genoa,away,149,1,Vencedor al entretiempo,6 (38%),Últimos 16 partidos
+2026-12-14T14:30:42Z,SA,4732600,2026-12-14T17:30:00Z,Atalanta,Genoa,away,150,1,Valla invicta,3 (19%),Últimos 16 partidos
+2026-12-14T14:30:42Z,SA,4732600,2026-12-14T17:30:00Z,Atalanta,Genoa,away,153,2,Goles convertidos,1.19,Últimos 16 partidos
+2026-12-14T14:30:42Z,SA,4732600,2026-12-14T17:30:00Z,Atalanta,Genoa,away,156,2,Goles recibidos,1.5,Últimos 16 partidos
+2026-12-14T14:30:42Z,SA,4732600,2026-12-14T17:30:00Z,Atalanta,Genoa,away,159,2,Goles esperados,1.07,Últimos 16 partidos
+2026-12-14T14:30:42Z,SA,4732600,2026-12-14T17:30:00Z,Atalanta,Genoa,away,162,2,Goles esperados recibidos,1.28,Últimos 16 partidos
+2026-12-14T14:30:42Z,SA,4732600,2026-12-14T17:30:00Z,Atalanta,Genoa,away,165,2,Remates,12.25,Últimos 16 partidos
+2026-12-14T14:30:42Z,SA,4732600,2026-12-14T17:30:00Z,Atalanta,Genoa,away,168,2,Remates al arco,3.62,Últimos 16 partidos
+2026-12-14T14:30:42Z,SA,4732600,2026-12-14T17:30:00Z,Atalanta,Genoa,away,171,2,Saques de Esquina,4.5,Últimos 16 partidos
+2026-12-14T14:30:42Z,SA,4732600,2026-12-14T17:30:00Z,Atalanta,Genoa,away,174,2,Tarjetas,1.62,Últimos 16 partidos
+2026-12-14T14:30:42Z,SA,4732600,2026-12-14T17:30:00Z,Atalanta,Genoa,away,175,2,Penales convertidos/penales ejecutados,0/2,Últimos 16 partidos
