@@ -67,7 +67,15 @@ def _num(texto: str) -> float | None:
 
 
 def _fecha(linea: str) -> str | None:
-    """'25 de oct de 2026 • 05:23 p. m.' -> ISO UTC (la hora de bwin es de Colombia)."""
+    """'25 de oct de 2026 • 05:23 p. m.' -> ISO UTC (la hora de bwin es de Colombia).
+    También el historial de Rushbet (dic-2026): '13 dic 2026 • 10:03' (24 h)."""
+    m24 = re.match(r"\s*(\d{1,2}) (\w+)\.? (\d{4})\s*•\s*(\d{1,2}):(\d{2})\s*$", linea)
+    if m24:
+        dia, mes, anio, hh, mm = m24.groups()
+        mes_n = MESES.get(mes.lower()[:4].rstrip(".")) or MESES.get(mes.lower()[:3])
+        if mes_n:
+            local = datetime(int(anio), mes_n, int(dia), int(hh), int(mm), tzinfo=BOGOTA)
+            return local.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     m = re.match(r"\s*(\d{1,2}) de (\w+)\.? de (\d{4})\s*•\s*(\d{1,2}):(\d{2})\s*([ap])\.?\s*m\.?", linea, re.I)
     if not m:
         return None
@@ -90,6 +98,40 @@ def _cabecera(linea: str) -> tuple[str, str | None] | None:
             for e in sorted(ESTADOS, key=len, reverse=True):
                 if resto.startswith(e):
                     return tipo, ESTADOS[e]
+    return None
+
+
+_PICK_SIMPLE = re.compile(r"^(Sí|No|Más de \d+(?:\.\d+)?|Menos de \d+(?:\.\d+)?)")
+
+
+def _rushbet_leg(linea: str) -> tuple[str, str, str] | None:
+    """Historial de Rushbet: mercado, pick y partido pegados en una línea:
+    'Total de goles: Más de 2.5TSG Hoffenheim - Bayern Múnich' o
+    'Apuesta sin empate: CagliariCagliari - Venezia'. -> (mercado, pick, partido)."""
+    if ":" not in linea or " - " not in linea:
+        return None
+    mercado, resto = [x.strip() for x in linea.rsplit(":", 1)] if linea.count(":") > 1 else \
+        [x.strip() for x in linea.split(":", 1)]
+    if " - " not in resto:
+        return None
+    mercado = re.sub(r"\s*\(Resuelta usando [^)]*\)", "", mercado).strip()
+    m = _PICK_SIMPLE.match(resto)
+    if m and " - " in resto[m.end():]:
+        return mercado, m.group(1), resto[m.end():].strip()
+    # Pick de equipo: el partido empieza donde se repite un nombre de equipo.
+    # Del pick más largo al más corto: "América de Cali o Empate" antes que
+    # "América de Cali" (que dejaría "o Empate…" pegado al partido).
+    for k in range(len(resto) - 1, 0, -1):
+        partido = resto[k:]
+        if " - " not in partido:
+            continue
+        local, _, visita = partido.partition(" - ")
+        pick = resto[:k].strip()
+        if not partido[:1].isalpha():
+            continue  # "-1.5Málaga - FC Barcelona": el hándicap es del pick
+        base = re.sub(r"\s*([+-]\d+(?:\.\d+)?|o Empate)$", "", pick).strip()
+        if base and (base == local.strip() or base == visita.strip()):
+            return mercado, pick, partido.strip()
     return None
 
 
@@ -123,6 +165,20 @@ def parse_coupons(texto: str) -> list[dict]:
                 c["placed_at"] = _fecha(l); i += 1; continue
             if l.startswith("ID del cupón"):
                 c["coupon_id"] = l.split(":", 1)[1].strip(); i += 1; continue
+            # Rushbet: "Cuotas: 1.98(3.71)" en la misma línea (la cuota real es la
+            # del paréntesis cuando hay "sin empate"; la de afuera es la ganancia neta).
+            m_val = re.match(r"(Cuotas|Apuesta|Pago):\s*(\S+)", l)
+            if m_val:
+                clave = {"Cuotas": "cuota", "Apuesta": "monto", "Pago": "pago"}[m_val.group(1)]
+                bruto = m_val.group(2)
+                par = re.search(r"\(([\d.,]+)\)", bruto)
+                valor = par.group(1) if par else bruto.split("(")[0]
+                if clave != "cuota":  # pesos con punto de miles: "$20.000"
+                    valor = re.sub(r"\.(?=\d{3}(\D|$))", "", valor)
+                c[clave] = _num(valor); i += 1; continue
+            pierna = _rushbet_leg(l)
+            if pierna:
+                c["piernas"].append(pierna); i += 1; continue
             if l.rstrip(":") in ("Cuotas", "Apuesta", "Pago"):
                 clave = {"Cuotas": "cuota", "Apuesta": "monto", "Pago": "pago"}[l.rstrip(":")]
                 c[clave] = _num(sig); i += 2; continue
@@ -194,6 +250,16 @@ def classify(mercado: str, pick: str, local: str, visita: str) -> tuple[str, str
         return "Hándicap asiático", equipo(hm.group(1)), float(hm.group(2).replace(",", "."))
     if "esquina" in m:
         return "Corners", lado_total, linea
+    # Rushbet (dic-2026): tiros a puerta (total o de un equipo), tiros y faltas.
+    if "tiros a puerta por parte de" in m:
+        quien = mercado.split("por parte de", 1)[1].strip()
+        return f"Tiros al arco {equipo(quien)}", lado_total, linea
+    if "tiros a puerta" in m:
+        return "Tiros al arco", lado_total, linea
+    if re.search(r"\btiros\b", m):
+        return "Remates totales", lado_total, linea
+    if "faltas" in m:
+        return "Faltas", lado_total, linea
     if "tarjeta" in m:
         return "Tarjetas", lado_total, linea
     if "goles" in m and ("1.ª parte" in m or "1a parte" in m or "primera parte" in m or "1er tiempo" in m):
@@ -260,6 +326,13 @@ def _medio_tiempo(game_id: int) -> tuple | None:
     return (ht.get("homeCompetitorScore"), ht.get("awayCompetitorScore")) if ht else None
 
 
+_STAT_SETTLE = {"Tiros al arco": ("remates_a_puerta", ("home", "away")),
+                "Tiros al arco local": ("remates_a_puerta", ("home",)),
+                "Tiros al arco visita": ("remates_a_puerta", ("away",)),
+                "Remates totales": ("remates_totales", ("home", "away")),
+                "Faltas": ("faltas", ("home", "away"))}
+
+
 def settle_leg(mercado: str, lado, linea, hg: int, ag: int, game_id: int) -> tuple[str, str]:
     """(resultado, dato usado)."""
     if mercado == "1X2":
@@ -291,6 +364,13 @@ def settle_leg(mercado: str, lado, linea, hg: int, ag: int, game_id: int) -> tup
         if not ht or None in ht:
             return SIN_DATO, ""
         total = int(ht[0]) + int(ht[1])
+    elif mercado in _STAT_SETTLE:
+        st = _stats(game_id)
+        campo, lados = _STAT_SETTLE[mercado]
+        vals = [(st.get(s) or {}).get(campo) for s in lados] if st else [None]
+        if any(v is None for v in vals):
+            return SIN_DATO, ""
+        total = sum(vals)
     elif mercado in ("Corners", "Tarjetas"):
         st = _stats(game_id)
         if not st:
@@ -416,6 +496,21 @@ def model_prob(local: str, visita: str, inicio: str | None, mercado: str, lado, 
     if mercado == "Goles" and linea == 2.5 and lado in ("Más", "Menos"):
         o = 100 * recalibrate_over(num("over_2_5_pct") / 100)
         return o if lado == "Más" else 100 - o
+    # Estadísticas (dic-2026): el mismo modelo de Tips (special_markets).
+    stat_col = {"Corners": "cor", "Tarjetas": "tar", "Faltas": "fal", "Remates totales": "sho",
+                "Tiros al arco": "sot", "Tiros al arco local": "sot", "Tiros al arco visita": "sot"}.get(mercado)
+    if stat_col and linea is not None and lado in ("Más", "Menos"):
+        from . import special_markets as sm
+
+        comp, h, a = r.get("competition"), r["home_team"], r["away_team"]
+        if mercado.endswith(("local", "visita")):
+            pr = sm.stat_prediction_side(comp, h, a, stat_col, "home" if mercado.endswith("local") else "away",
+                                         float(linea))
+        else:
+            pr = sm.stat_prediction(comp, h, a, stat_col, float(linea))
+        if not pr:
+            return None
+        return 100 * (pr["p_mas"] if lado == "Más" else 1 - pr["p_mas"])
     hx, ax = num("home_xg"), num("away_xg")
     if pd.notna(hx) and pd.notna(ax):
         from .special_markets import score_matrix

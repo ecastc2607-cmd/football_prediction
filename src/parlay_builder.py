@@ -35,7 +35,10 @@ from .calibration import HALF_MARKETS, Calibrator, candidate_legs
 # `python -m src.parlay_backtest` cuando haya más jornadas.
 MIN_LEG_PROB = 0.60  # probabilidad CALIBRADA mínima de cada pick
 MIN_LEGS = 2
-MAX_LEGS = 5
+# Dic-2026 (análisis de las apuestas del usuario): con piernas de 65-70%, una
+# cuádruple o quíntuple gana 1 de cada 5-8 veces y 11 de 14 combinadas perdidas
+# cayeron por UNA pierna. Máximo 3 piernas.
+MAX_LEGS = 3
 LEGS_PER_MATCH = 2  # mejores picks por partido que se consideran (se usa 1 por combinada)
 MAX_MATCHES_CONSIDERED = 12
 BOOKMAKER_MARGIN = 0.05  # margen típico por selección de una casa
@@ -269,6 +272,9 @@ def build_parlays(predictions: pd.DataFrame, calibrator: Calibrator | None = Non
         # casa): con cuotas reales premia los picks que la casa paga de más; sin
         # ellas, castiga cada pick extra con su margen. A igual valor, la que
         # más paga; a igual paga, la de menos picks.
+        # Con todas las cuotas reales, solo las de valor esperado positivo
+        # (dic-2026): si la casa paga menos de lo que vale, no se sugiere.
+        candidatas[nombre] = [p for p in candidatas[nombre] if not p.all_real_odds or p.expected_value > 0]
         orden = sorted(candidatas[nombre],
                        key=lambda p: (-round(p.expected_value, 4), -p.estimated_odds, len(p.legs)))
         del_nivel: list[Parlay] = []
