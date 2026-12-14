@@ -114,16 +114,16 @@ match_id,competition,season_start_year,matchday,utc_date,status,home_team,away_t
 567371,PPL,2026,13,2026-12-06T15:30:00Z,FINISHED,Rio Ave FC,Casa Pia AC,Rio Ave,Casa Pia,2.0,2.0,2.0,1.0,DRAW
 567370,PPL,2026,13,2026-12-06T18:00:00Z,FINISHED,GD Estoril Praia,Vitória SC,Estoril Praia,Vitória SC,0.0,0.0,0.0,0.0,DRAW
 567373,PPL,2026,13,2026-12-06T20:30:00Z,FINISHED,FC Famalicão,Académico de Viseu FC,Famalicão,Acad. Viseu,3.0,1.0,1.0,0.0,HOME_TEAM
-567367,PPL,2026,13,2026-12-07T20:15:00Z,TIMED,FC Alverca,Moreirense FC,Alverca,Moreirense,,,,,
-567375,PPL,2026,14,2026-12-11T20:15:00Z,TIMED,Académico de Viseu FC,FC Arouca,Acad. Viseu,Arouca,,,,,
-567380,PPL,2026,14,2026-12-12T15:30:00Z,TIMED,GD Estoril Praia,CD Santa Clara,Estoril Praia,Santa Clara,,,,,
-567374,PPL,2026,14,2026-12-12T18:00:00Z,TIMED,CS Marítimo,Rio Ave FC,Marítimo,Rio Ave,,,,,
-567376,PPL,2026,14,2026-12-12T20:30:00Z,TIMED,Gil Vicente FC,Sporting Clube de Portugal,Gil Vicente,Sporting CP,,,,,
-567377,PPL,2026,14,2026-12-13T15:30:00Z,TIMED,Casa Pia AC,CD Nacional,Casa Pia,CD Nacional,,,,,
-567379,PPL,2026,14,2026-12-13T15:30:00Z,TIMED,Moreirense FC,FC Famalicão,Moreirense,Famalicão,,,,,
-567378,PPL,2026,14,2026-12-13T18:00:00Z,TIMED,Vitória SC,FC Alverca,Vitória SC,Alverca,,,,,
-567382,PPL,2026,14,2026-12-13T20:30:00Z,TIMED,FC Porto,CF Estrela da Amadora,Porto,Amadora,,,,,
-567381,PPL,2026,14,2026-12-14T20:15:00Z,TIMED,Sport Lisboa e Benfica,Sporting Clube de Braga,SL Benfica,Braga,,,,,
+567367,PPL,2026,13,2026-12-07T20:15:00Z,FINISHED,FC Alverca,Moreirense FC,Alverca,Moreirense,4.0,2.0,2.0,0.0,HOME_TEAM
+567375,PPL,2026,14,2026-12-11T20:15:00Z,FINISHED,Académico de Viseu FC,FC Arouca,Acad. Viseu,Arouca,1.0,1.0,0.0,1.0,DRAW
+567380,PPL,2026,14,2026-12-12T15:30:00Z,FINISHED,GD Estoril Praia,CD Santa Clara,Estoril Praia,Santa Clara,2.0,0.0,1.0,0.0,HOME_TEAM
+567374,PPL,2026,14,2026-12-12T18:00:00Z,FINISHED,CS Marítimo,Rio Ave FC,Marítimo,Rio Ave,1.0,2.0,0.0,1.0,AWAY_TEAM
+567376,PPL,2026,14,2026-12-12T20:30:00Z,FINISHED,Gil Vicente FC,Sporting Clube de Portugal,Gil Vicente,Sporting CP,0.0,4.0,0.0,0.0,AWAY_TEAM
+567377,PPL,2026,14,2026-12-13T15:30:00Z,FINISHED,Casa Pia AC,CD Nacional,Casa Pia,CD Nacional,0.0,1.0,0.0,1.0,AWAY_TEAM
+567379,PPL,2026,14,2026-12-13T15:30:00Z,FINISHED,Moreirense FC,FC Famalicão,Moreirense,Famalicão,2.0,2.0,2.0,1.0,DRAW
+567378,PPL,2026,14,2026-12-13T18:00:00Z,FINISHED,Vitória SC,FC Alverca,Vitória SC,Alverca,2.0,1.0,2.0,0.0,HOME_TEAM
+567382,PPL,2026,14,2026-12-13T20:30:00Z,FINISHED,FC Porto,CF Estrela da Amadora,Porto,Amadora,3.0,2.0,1.0,1.0,HOME_TEAM
+567381,PPL,2026,14,2026-12-14T20:15:00Z,IN_PLAY,Sport Lisboa e Benfica,Sporting Clube de Braga,SL Benfica,Braga,1.0,0.0,1.0,0.0,HOME_TEAM
 567388,PPL,2026,15,2026-12-19T18:00:00Z,TIMED,FC Alverca,Gil Vicente FC,Alverca,Gil Vicente,,,,,
 567391,PPL,2026,15,2026-12-19T20:30:00Z,TIMED,FC Arouca,Casa Pia AC,Arouca,Casa Pia,,,,,
 567390,PPL,2026,15,2026-12-20T15:30:00Z,TIMED,CD Nacional,Moreirense FC,CD Nacional,Moreirense,,,,,
