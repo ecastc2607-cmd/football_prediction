@@ -261,7 +261,9 @@ def day_predictions(fecha_iso: str) -> pd.DataFrame:
                 if comp is not None:
                     rt, _, _ = ratings(comp, mes)
                     at, de = rt.get(int(eq.get("id")), (0.0, 0.0))
-                fila.update({f"cat_{lado}": t, f"at_{lado}": at, f"de_{lado}": de})
+                fila.update({f"cat_{lado}": t, f"at_{lado}": at, f"de_{lado}": de, f"{lado}_id": int(eq.get("id") or 0),
+                             f"liga_{lado}": comp})
+            fila["home_id"], fila["away_id"] = fila.pop("h_id"), fila.pop("a_id")
             if fila["cat_h"] == 3 and fila["cat_a"] == 3:
                 continue  # dos amateurs: sin datos para nada
             filas.append(fila)

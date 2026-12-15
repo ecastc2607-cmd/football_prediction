@@ -772,7 +772,16 @@ def special_candidates(day_predictions: pd.DataFrame, lines_for) -> pd.DataFrame
                         respaldo[merc] = p25
         # Tiros al arco / fueras de juego en las líneas que el backtest aprueba en la liga.
         stat_picks = []
-        for col, nombre in STAT_TIPS.items():
+        # Copas nacionales (dic-2026): modelo propio por categoría (src/cup_stats.py),
+        # solo en los mercados que acertaron lo prometido en la prueba con 2026/27.
+        es_copa = comp in config.DOMESTIC_CUPS
+        if es_copa:
+            from . import cup_stats
+            try:
+                stat_picks = cup_stats.match_picks(r)
+            except Exception:
+                stat_picks = []
+        for col, nombre in ({} if es_copa else STAT_TIPS).items():
             for linea in sm.STAT_LINES[col][2]:
                 pr = sm.stat_prediction(comp, r["home_team"], r["away_team"], col, linea)
                 if not pr:
@@ -783,7 +792,7 @@ def special_candidates(day_predictions: pd.DataFrame, lines_for) -> pd.DataFrame
                             or (merc == CORNERS_PRIORITY_MARKET and prob >= CORNERS_PRIORITY_PROB):
                         stat_picks.append((merc, nombre, lado, linea, prob, pr["esperado"], None))
         # Por equipo (tiros al arco del local / del visitante).
-        for col, (nombre, lineas_eq) in sm.TEAM_STAT_LINES.items():
+        for col, (nombre, lineas_eq) in ({} if es_copa else sm.TEAM_STAT_LINES).items():
             for side, equipo in (("home", r["home_team"]), ("away", r["away_team"])):
                 for linea in lineas_eq:
                     pr = sm.stat_prediction_side(comp, r["home_team"], r["away_team"], col, side, linea)
@@ -795,7 +804,7 @@ def special_candidates(day_predictions: pd.DataFrame, lines_for) -> pd.DataFrame
                             stat_picks.append((merc, TEAM_TIPS_MARKET[col], lado, linea, prob, pr["esperado"], equipo))
         # Más tarjetas / corners / tiros al arco: el equipo con más probabilidad de superar al rival.
         mas_filas = []
-        for mercado_mt, funcion, umbral, que, verbo, backtest in MORE_MARKETS:
+        for mercado_mt, funcion, umbral, que, verbo, backtest in ([] if es_copa else MORE_MARKETS):
             mt = getattr(sm, funcion)(comp, r["home_team"], r["away_team"])
             if not mt:
                 continue

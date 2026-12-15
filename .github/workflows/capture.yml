@@ -82,7 +82,7 @@ jobs:
           # Lunes: cuotas históricas de football-data.co.uk (temporada en curso)
           # y reporte de patrones por cuota previa. Si falla, no frena la captura.
           if [ "$(date -u +%u)" = "1" ]; then python -m src.odds_patterns --actualizar || true; fi
-          if [ "$(date -u +%u)" = "1" ]; then (python -m src.domestic_cups && python -m src.cup_model --guardar) || true; fi
+          if [ "$(date -u +%u)" = "1" ]; then (python -m src.domestic_cups && python -m src.cup_model --guardar && python -m src.cup_stats --guardar) || true; fi
 
       - name: Identidad para el commit
         run: |
