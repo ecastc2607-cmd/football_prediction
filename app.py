@@ -3698,8 +3698,9 @@ def render_odds_tab() -> None:
     t["diferencia_pts"] = t["gana"] - t["cuota_promete"]
     t = t.rename(columns={"partidos": "Partidos", "cuota_promete": "Cuota promete %", "gana": "Gana %",
                           "empata": "Empata %", "pierde": "Pierde %", "rival_marca": "Rival marca %",
-                          "ambos_marcan": "Ambos marcan %", "mas_2_5": "Más de 2.5 %", "corners": "Corners",
-                          "tarjetas": "Tarjetas", "al_arco": "Tiros al arco", "al_arco_rival": "Al arco del rival",
+                          "ambos_marcan": "Ambos marcan %", "mas_2_5": "Más de 2.5 %", "corners": "Corners (total partido)",
+                          "tarjetas": "Tarjetas (total partido)", "al_arco": "Tiros al arco (total partido)",
+                          "al_arco_rival": "Tiros al arco (solo rival)",
                           "diferencia_pts": "Diferencia (gana)"})
     st.dataframe(_tabla_diferencia(t, "Diferencia (gana)"), hide_index=True, width="stretch")
 
