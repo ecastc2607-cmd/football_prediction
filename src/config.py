@@ -41,6 +41,21 @@ COMPETITIONS = {
     "NT": "Selecciones (Nations League)",
 }
 
+# Copas nacionales (dic-2026): solo en Tips, con su propio modelo por categoría
+# (src/cup_model.py). No van en COMPETITIONS: no tienen jornadas que seguir.
+DOMESTIC_CUPS = {
+    "CDR": "Copa del Rey",
+    "FAC": "FA Cup",
+    "EFL": "EFL Cup",
+    "CIT": "Coppa Italia",
+    "DFB": "DFB-Pokal",
+    "CDF": "Coupe de France",
+}
+
+
+def competition_name(code: str) -> str:
+    return COMPETITIONS.get(code) or DOMESTIC_CUPS.get(code) or code
+
 # Competiciones que NO vienen de football-data.org (ver comentario arriba).
 # "NT" (selecciones) tampoco: football-data.org solo tiene Mundial/Eurocopa, y
 # nada de eso corre fuera de esos torneos — ver src/national_teams.py.

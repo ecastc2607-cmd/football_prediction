@@ -71,6 +71,8 @@ TRACKED_FILES = [
     "data/tracking/pregame_stats.csv",  # estadísticas previas de 365 (columna de la Jornada)
     # Análisis semanal de cuotas históricas (odds_patterns, dic-2026).
     "data/external/football_data", "data/tracking/odds_patterns_report.txt",
+    # Copas nacionales: historial 365 y parámetros del modelo (semanal, dic-2026).
+    "data/tracking/domestic_cups",
 ]
 
 

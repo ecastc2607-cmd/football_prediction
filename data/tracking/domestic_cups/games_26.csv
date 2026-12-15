@@ -1,0 +1,611 @@
+game_id,comp_id,fecha,temporada,ronda,home_id,away_id,home,away,hg,ag,hg90,ag90,estado
+4168242,26,2024-12-15T12:30:00Z,2024,Round,350,346,1. FC Köln,FC Nürnberg,3.0,1.0,3.0,1.0,Ended
+4168245,26,2024-12-15T12:30:00Z,2024,Round,353,340,Greuther Fürth,Hannover,1.0,0.0,1.0,0.0,Ended
+4168249,26,2024-12-15T12:30:00Z,2024,Round,401,418,Eintracht Braunschweig,SV 07 Elversberg,0.0,3.0,0.0,3.0,Ended
+4168251,26,2024-12-20T17:30:00Z,2024,Round,393,400,Fortuna Düsseldorf,FC Magdeburg,2.0,5.0,2.0,5.0,Ended
+4168255,26,2024-12-20T17:30:00Z,2024,Round,418,335,SV 07 Elversberg,Schalke 04,1.0,4.0,1.0,4.0,Ended
+4168252,26,2024-12-21T12:00:00Z,2024,Round,334,353,Hamburger SV,Greuther Fürth,5.0,0.0,5.0,0.0,Ended
+4168254,26,2024-12-21T12:00:00Z,2024,Round,366,336,SC Paderborn 07,Karlsruher,1.0,2.0,1.0,2.0,Ended
+4168258,26,2024-12-21T12:00:00Z,2024,Round,423,461,Preußen Münster,SSV Ulm 1846,0.0,0.0,0.0,0.0,Ended
+4168256,26,2024-12-21T19:30:00Z,2024,Round,346,401,FC Nürnberg,Eintracht Braunschweig,1.0,0.0,1.0,0.0,Ended
+4168259,26,2024-12-22T12:30:00Z,2024,Round,414,454,SSV Jahn Regensburg,SV Darmstadt 98,2.0,1.0,2.0,1.0,Ended
+4168253,26,2024-12-22T12:30:00Z,2024,Round,340,342,Hannover,Hertha Berlin,0.0,0.0,0.0,0.0,Ended
+4168257,26,2024-12-22T12:30:00Z,2024,Round,364,350,FC Kaiserslautern,1. FC Köln,0.0,1.0,0.0,1.0,Ended
+4168260,26,2025-01-17T17:30:00Z,2024,Round,393,454,Fortuna Düsseldorf,SV Darmstadt 98,2.0,2.0,2.0,2.0,Ended
+4168268,26,2025-01-17T17:30:00Z,2024,Round,414,340,SSV Jahn Regensburg,Hannover,0.0,1.0,0.0,1.0,Ended
+4168264,26,2025-01-18T12:00:00Z,2024,Round,364,461,FC Kaiserslautern,SSV Ulm 1846,2.0,1.0,2.0,1.0,Ended
+4168266,26,2025-01-18T12:00:00Z,2024,Round,401,335,Eintracht Braunschweig,Schalke 04,0.0,0.0,0.0,0.0,Ended
+4168267,26,2025-01-18T12:00:00Z,2024,Round,423,353,Preußen Münster,Greuther Fürth,2.0,1.0,2.0,1.0,Ended
+4168261,26,2025-01-18T19:30:00Z,2024,Round,334,350,Hamburger SV,1. FC Köln,1.0,0.0,1.0,0.0,Ended
+4168265,26,2025-01-19T12:30:00Z,2024,Round,346,336,FC Nürnberg,Karlsruher,2.0,1.0,2.0,1.0,Ended
+4168262,26,2025-01-19T12:30:00Z,2024,Round,366,342,SC Paderborn 07,Hertha Berlin,1.0,2.0,1.0,2.0,Ended
+4168263,26,2025-01-19T12:30:00Z,2024,Round,418,400,SV 07 Elversberg,FC Magdeburg,2.0,5.0,2.0,5.0,Ended
+4168273,26,2025-01-24T17:30:00Z,2024,Round,353,364,Greuther Fürth,FC Kaiserslautern,2.0,4.0,2.0,4.0,Ended
+4168276,26,2025-01-24T17:30:00Z,2024,Round,400,401,FC Magdeburg,Eintracht Braunschweig,1.0,1.0,1.0,1.0,Ended
+4168269,26,2025-01-25T12:00:00Z,2024,Round,350,418,1. FC Köln,SV 07 Elversberg,1.0,0.0,1.0,0.0,Ended
+4168271,26,2025-01-25T12:00:00Z,2024,Round,336,393,Karlsruher,Fortuna Düsseldorf,2.0,3.0,2.0,3.0,Ended
+4168275,26,2025-01-25T12:00:00Z,2024,Round,335,346,Schalke 04,FC Nürnberg,3.0,1.0,3.0,1.0,Ended
+4168274,26,2025-01-25T19:30:00Z,2024,Round,342,334,Hertha Berlin,Hamburger SV,2.0,3.0,2.0,3.0,Ended
+4168272,26,2025-01-26T12:30:00Z,2024,Round,340,423,Hannover,Preußen Münster,2.0,2.0,2.0,2.0,Ended
+4168270,26,2025-01-26T12:30:00Z,2024,Round,454,366,SV Darmstadt 98,SC Paderborn 07,0.0,1.0,0.0,1.0,Ended
+4168277,26,2025-01-26T12:30:00Z,2024,Round,461,414,SSV Ulm 1846,SSV Jahn Regensburg,5.0,1.0,5.0,1.0,Ended
+4168282,26,2025-01-31T17:30:00Z,2024,Round,418,336,SV 07 Elversberg,Karlsruher,2.0,2.0,2.0,2.0,Ended
+4168283,26,2025-01-31T17:30:00Z,2024,Round,346,454,FC Nürnberg,SV Darmstadt 98,1.0,0.0,1.0,0.0,Ended
+4168278,26,2025-02-01T12:00:00Z,2024,Round,393,461,Fortuna Düsseldorf,SSV Ulm 1846,3.0,2.0,3.0,2.0,Ended
+4168285,26,2025-02-01T12:00:00Z,2024,Round,401,350,Eintracht Braunschweig,1. FC Köln,1.0,2.0,1.0,2.0,Ended
+4168286,26,2025-02-01T12:00:00Z,2024,Round,414,342,SSV Jahn Regensburg,Hertha Berlin,2.0,0.0,2.0,0.0,Ended
+4168281,26,2025-02-01T19:30:00Z,2024,Round,335,400,Schalke 04,FC Magdeburg,2.0,5.0,2.0,5.0,Ended
+4168284,26,2025-02-02T12:30:00Z,2024,Round,364,423,FC Kaiserslautern,Preußen Münster,2.0,1.0,2.0,1.0,Ended
+4168280,26,2025-02-02T12:30:00Z,2024,Round,366,353,SC Paderborn 07,Greuther Fürth,1.0,2.0,1.0,2.0,Ended
+4168279,26,2025-02-02T12:30:00Z,2024,Round,334,340,Hamburger SV,Hannover,2.0,2.0,2.0,2.0,Ended
+4168291,26,2025-02-07T17:30:00Z,2024,Round,353,414,Greuther Fürth,SSV Jahn Regensburg,2.0,1.0,2.0,1.0,Ended
+4168295,26,2025-02-07T17:30:00Z,2024,Round,423,334,Preußen Münster,Hamburger SV,1.0,2.0,1.0,2.0,Ended
+4168288,26,2025-02-08T12:00:00Z,2024,Round,454,418,SV Darmstadt 98,SV 07 Elversberg,0.0,3.0,0.0,3.0,Ended
+4168293,26,2025-02-08T12:00:00Z,2024,Round,400,346,FC Magdeburg,FC Nürnberg,3.0,4.0,3.0,4.0,Ended
+4168294,26,2025-02-08T12:00:00Z,2024,Round,461,366,SSV Ulm 1846,SC Paderborn 07,0.0,2.0,0.0,2.0,Ended
+4168292,26,2025-02-08T19:30:00Z,2024,Round,342,364,Hertha Berlin,FC Kaiserslautern,0.0,1.0,0.0,1.0,Ended
+4168290,26,2025-02-09T12:30:00Z,2024,Round,336,401,Karlsruher,Eintracht Braunschweig,0.0,2.0,0.0,2.0,Ended
+4168289,26,2025-02-09T12:30:00Z,2024,Round,340,393,Hannover,Fortuna Düsseldorf,1.0,1.0,1.0,1.0,Ended
+4168287,26,2025-02-09T12:30:00Z,2024,Round,350,335,1. FC Köln,Schalke 04,1.0,0.0,1.0,0.0,Ended
+4168297,26,2025-02-14T17:30:00Z,2024,Round,366,423,SC Paderborn 07,Preußen Münster,2.0,0.0,2.0,0.0,Ended
+4168302,26,2025-02-14T17:30:00Z,2024,Round,400,350,FC Magdeburg,1. FC Köln,3.0,0.0,3.0,0.0,Ended
+4168299,26,2025-02-15T12:00:00Z,2024,Round,418,353,SV 07 Elversberg,Greuther Fürth,2.0,0.0,2.0,0.0,Ended
+4168301,26,2025-02-15T12:00:00Z,2024,Round,364,340,FC Kaiserslautern,Hannover,0.0,0.0,0.0,0.0,Ended
+4168303,26,2025-02-15T12:00:00Z,2024,Round,401,454,Eintracht Braunschweig,SV Darmstadt 98,1.0,0.0,1.0,0.0,Ended
+4168296,26,2025-02-15T19:30:00Z,2024,Round,393,342,Fortuna Düsseldorf,Hertha Berlin,2.0,1.0,2.0,1.0,Ended
+4168300,26,2025-02-16T12:30:00Z,2024,Round,346,461,FC Nürnberg,SSV Ulm 1846,2.0,0.0,2.0,0.0,Ended
+4168304,26,2025-02-16T12:30:00Z,2024,Round,414,334,SSV Jahn Regensburg,Hamburger SV,1.0,1.0,1.0,1.0,Ended
+4168298,26,2025-02-16T12:30:00Z,2024,Round,335,336,Schalke 04,Karlsruher,2.0,1.0,2.0,1.0,Ended
+4168307,26,2025-02-21T17:30:00Z,2024,Round,334,364,Hamburger SV,FC Kaiserslautern,3.0,0.0,3.0,0.0,Ended
+4168311,26,2025-02-21T17:30:00Z,2024,Round,342,346,Hertha Berlin,FC Nürnberg,0.0,0.0,0.0,0.0,Ended
+4168308,26,2025-02-22T12:00:00Z,2024,Round,336,400,Karlsruher,FC Magdeburg,3.0,1.0,3.0,1.0,Ended
+4168312,26,2025-02-22T12:00:00Z,2024,Round,461,418,SSV Ulm 1846,SV 07 Elversberg,0.0,0.0,0.0,0.0,Ended
+4168313,26,2025-02-22T12:00:00Z,2024,Round,423,414,Preußen Münster,SSV Jahn Regensburg,2.0,0.0,2.0,0.0,Ended
+4168309,26,2025-02-22T19:30:00Z,2024,Round,340,366,Hannover,SC Paderborn 07,1.0,1.0,1.0,1.0,Ended
+4168310,26,2025-02-23T12:30:00Z,2024,Round,353,401,Greuther Fürth,Eintracht Braunschweig,3.0,0.0,3.0,0.0,Ended
+4168306,26,2025-02-23T12:30:00Z,2024,Round,454,335,SV Darmstadt 98,Schalke 04,2.0,0.0,2.0,0.0,Ended
+4168305,26,2025-02-23T12:30:00Z,2024,Round,350,393,1. FC Köln,Fortuna Düsseldorf,1.0,1.0,1.0,1.0,Ended
+4168314,26,2025-02-28T17:30:00Z,2024,Round,393,353,Fortuna Düsseldorf,Greuther Fürth,1.0,2.0,1.0,2.0,Ended
+4168318,26,2025-02-28T17:30:00Z,2024,Round,335,423,Schalke 04,Preußen Münster,1.0,0.0,1.0,0.0,Ended
+4168319,26,2025-03-01T12:00:00Z,2024,Round,346,340,FC Nürnberg,Hannover,1.0,2.0,1.0,2.0,Ended
+4168320,26,2025-03-01T12:00:00Z,2024,Round,364,414,FC Kaiserslautern,SSV Jahn Regensburg,3.0,0.0,3.0,0.0,Ended
+4168322,26,2025-03-01T12:00:00Z,2024,Round,401,461,Eintracht Braunschweig,SSV Ulm 1846,1.0,1.0,1.0,1.0,Ended
+4168315,26,2025-03-01T19:30:00Z,2024,Round,336,350,Karlsruher,1. FC Köln,1.0,0.0,1.0,0.0,Ended
+4168317,26,2025-03-02T12:30:00Z,2024,Round,418,342,SV 07 Elversberg,Hertha Berlin,4.0,0.0,4.0,0.0,Ended
+4168321,26,2025-03-02T12:30:00Z,2024,Round,400,454,FC Magdeburg,SV Darmstadt 98,4.0,1.0,4.0,1.0,Ended
+4168316,26,2025-03-02T12:30:00Z,2024,Round,366,334,SC Paderborn 07,Hamburger SV,2.0,0.0,2.0,0.0,Ended
+4168328,26,2025-03-07T17:30:00Z,2024,Round,364,418,FC Kaiserslautern,SV 07 Elversberg,1.0,1.0,1.0,1.0,Ended
+4168323,26,2025-03-07T17:30:00Z,2024,Round,454,336,SV Darmstadt 98,Karlsruher,3.0,0.0,3.0,0.0,Ended
+4168325,26,2025-03-08T12:00:00Z,2024,Round,353,400,Greuther Fürth,FC Magdeburg,1.0,1.0,1.0,1.0,Ended
+4168327,26,2025-03-08T12:00:00Z,2024,Round,342,335,Hertha Berlin,Schalke 04,1.0,2.0,1.0,2.0,Ended
+4168329,26,2025-03-08T12:00:00Z,2024,Round,461,350,SSV Ulm 1846,1. FC Köln,0.0,1.0,0.0,1.0,Ended
+4168324,26,2025-03-08T19:30:00Z,2024,Round,334,393,Hamburger SV,Fortuna Düsseldorf,4.0,1.0,4.0,1.0,Ended
+4168326,26,2025-03-09T12:30:00Z,2024,Round,340,401,Hannover,Eintracht Braunschweig,1.0,1.0,1.0,1.0,Ended
+4168330,26,2025-03-09T12:30:00Z,2024,Round,423,346,Preußen Münster,FC Nürnberg,0.0,1.0,0.0,1.0,Ended
+4168331,26,2025-03-09T12:30:00Z,2024,Round,414,366,SSV Jahn Regensburg,SC Paderborn 07,0.0,0.0,0.0,0.0,Ended
+4168335,26,2025-03-14T17:30:00Z,2024,Round,335,340,Schalke 04,Hannover,1.0,2.0,1.0,2.0,Ended
+4168339,26,2025-03-14T17:30:00Z,2024,Round,400,334,FC Magdeburg,Hamburger SV,0.0,3.0,0.0,3.0,Ended
+4168337,26,2025-03-15T12:00:00Z,2024,Round,418,423,SV 07 Elversberg,Preußen Münster,0.0,1.0,0.0,1.0,Ended
+4168333,26,2025-03-15T12:00:00Z,2024,Round,393,414,Fortuna Düsseldorf,SSV Jahn Regensburg,1.0,0.0,1.0,0.0,Ended
+4168336,26,2025-03-15T12:00:00Z,2024,Round,366,364,SC Paderborn 07,FC Kaiserslautern,5.0,3.0,5.0,3.0,Ended
+4168332,26,2025-03-15T19:30:00Z,2024,Round,350,454,1. FC Köln,SV Darmstadt 98,2.0,1.0,2.0,1.0,Ended
+4168334,26,2025-03-16T12:30:00Z,2024,Round,336,461,Karlsruher,SSV Ulm 1846,0.0,0.0,0.0,0.0,Ended
+4168338,26,2025-03-16T12:30:00Z,2024,Round,346,353,FC Nürnberg,Greuther Fürth,3.0,0.0,3.0,0.0,Ended
+4168340,26,2025-03-16T12:30:00Z,2024,Round,401,342,Eintracht Braunschweig,Hertha Berlin,1.0,5.0,1.0,5.0,Ended
+4168347,26,2025-03-28T17:30:00Z,2024,Round,461,454,SSV Ulm 1846,SV Darmstadt 98,2.0,1.0,2.0,1.0,Ended
+4168341,26,2025-03-28T17:30:00Z,2024,Round,334,418,Hamburger SV,SV 07 Elversberg,0.0,0.0,0.0,0.0,Ended
+4168345,26,2025-03-29T12:00:00Z,2024,Round,342,336,Hertha Berlin,Karlsruher,3.0,1.0,3.0,1.0,Ended
+4168342,26,2025-03-29T12:00:00Z,2024,Round,340,400,Hannover,FC Magdeburg,0.0,0.0,0.0,0.0,Ended
+4168343,26,2025-03-29T12:00:00Z,2024,Round,366,350,SC Paderborn 07,1. FC Köln,1.0,2.0,1.0,2.0,Ended
+4168346,26,2025-03-29T19:30:00Z,2024,Round,364,393,FC Kaiserslautern,Fortuna Düsseldorf,3.0,1.0,3.0,1.0,Ended
+4168344,26,2025-03-30T11:30:00Z,2024,Round,353,335,Greuther Fürth,Schalke 04,3.0,3.0,3.0,3.0,Ended
+4168348,26,2025-03-30T11:30:00Z,2024,Round,423,401,Preußen Münster,Eintracht Braunschweig,1.0,1.0,1.0,1.0,Ended
+4168349,26,2025-03-30T11:30:00Z,2024,Round,414,346,SSV Jahn Regensburg,FC Nürnberg,2.0,1.0,2.0,1.0,Ended
+4168353,26,2025-04-04T16:30:00Z,2024,Round,336,340,Karlsruher,Hannover,1.0,0.0,1.0,0.0,Ended
+4168358,26,2025-04-04T16:30:00Z,2024,Round,401,366,Eintracht Braunschweig,SC Paderborn 07,3.0,2.0,3.0,2.0,Ended
+4168352,26,2025-04-05T11:00:00Z,2024,Round,393,423,Fortuna Düsseldorf,Preußen Münster,1.0,0.0,1.0,0.0,Ended
+4168351,26,2025-04-05T11:00:00Z,2024,Round,454,353,SV Darmstadt 98,Greuther Fürth,1.0,0.0,1.0,0.0,Ended
+4168357,26,2025-04-05T11:00:00Z,2024,Round,346,334,FC Nürnberg,Hamburger SV,0.0,3.0,0.0,3.0,Ended
+4168350,26,2025-04-05T18:30:00Z,2024,Round,350,342,1. FC Köln,Hertha Berlin,0.0,1.0,0.0,1.0,Ended
+4168354,26,2025-04-06T11:30:00Z,2024,Round,335,461,Schalke 04,SSV Ulm 1846,2.0,1.0,2.0,1.0,Ended
+4168355,26,2025-04-06T11:30:00Z,2024,Round,418,414,SV 07 Elversberg,SSV Jahn Regensburg,6.0,0.0,6.0,0.0,Ended
+4168356,26,2025-04-06T11:30:00Z,2024,Round,400,364,FC Magdeburg,FC Kaiserslautern,2.0,0.0,2.0,0.0,Ended
+4168362,26,2025-04-11T16:30:00Z,2024,Round,353,350,Greuther Fürth,1. FC Köln,1.0,1.0,1.0,1.0,Ended
+4168359,26,2025-04-11T16:30:00Z,2024,Round,334,401,Hamburger SV,Eintracht Braunschweig,2.0,4.0,2.0,4.0,Ended
+4168365,26,2025-04-12T11:00:00Z,2024,Round,461,400,SSV Ulm 1846,FC Magdeburg,1.0,0.0,1.0,0.0,Ended
+4168363,26,2025-04-12T11:00:00Z,2024,Round,342,454,Hertha Berlin,SV Darmstadt 98,1.0,1.0,1.0,1.0,Ended
+4168360,26,2025-04-12T11:00:00Z,2024,Round,340,418,Hannover,SV 07 Elversberg,1.0,3.0,1.0,3.0,Ended
+4168364,26,2025-04-12T18:30:00Z,2024,Round,364,346,FC Kaiserslautern,FC Nürnberg,1.0,2.0,1.0,2.0,Ended
+4168361,26,2025-04-13T11:30:00Z,2024,Round,366,393,SC Paderborn 07,Fortuna Düsseldorf,1.0,2.0,1.0,2.0,Ended
+4168366,26,2025-04-13T11:30:00Z,2024,Round,423,336,Preußen Münster,Karlsruher,1.0,1.0,1.0,1.0,Ended
+4168367,26,2025-04-13T11:30:00Z,2024,Round,414,335,SSV Jahn Regensburg,Schalke 04,2.0,0.0,2.0,0.0,Ended
+4168372,26,2025-04-19T11:00:00Z,2024,Round,418,393,SV 07 Elversberg,Fortuna Düsseldorf,1.0,1.0,1.0,1.0,Ended
+4168373,26,2025-04-19T11:00:00Z,2024,Round,346,366,FC Nürnberg,SC Paderborn 07,2.0,3.0,2.0,3.0,Ended
+4168375,26,2025-04-19T11:00:00Z,2024,Round,401,364,Eintracht Braunschweig,FC Kaiserslautern,2.0,0.0,2.0,0.0,Ended
+4168371,26,2025-04-19T18:30:00Z,2024,Round,335,334,Schalke 04,Hamburger SV,2.0,2.0,2.0,2.0,Ended
+4168368,26,2025-04-20T11:30:00Z,2024,Round,350,423,1. FC Köln,Preußen Münster,3.0,1.0,3.0,1.0,Ended
+4168369,26,2025-04-20T11:30:00Z,2024,Round,454,340,SV Darmstadt 98,Hannover,3.0,1.0,3.0,1.0,Ended
+4168370,26,2025-04-20T11:30:00Z,2024,Round,336,353,Karlsruher,Greuther Fürth,1.0,0.0,1.0,0.0,Ended
+4168374,26,2025-04-20T11:30:00Z,2024,Round,400,414,FC Magdeburg,SSV Jahn Regensburg,3.0,0.0,3.0,0.0,Ended
+4168376,26,2025-04-20T11:30:00Z,2024,Round,461,342,SSV Ulm 1846,Hertha Berlin,2.0,3.0,2.0,3.0,Ended
+4168381,26,2025-04-25T16:30:00Z,2024,Round,353,461,Greuther Fürth,SSV Ulm 1846,0.0,1.0,0.0,1.0,Ended
+4168382,26,2025-04-25T16:30:00Z,2024,Round,342,400,Hertha Berlin,FC Magdeburg,1.0,1.0,1.0,1.0,Ended
+4168384,26,2025-04-26T11:00:00Z,2024,Round,423,454,Preußen Münster,SV Darmstadt 98,1.0,1.0,1.0,1.0,Ended
+4168385,26,2025-04-26T11:00:00Z,2024,Round,414,401,SSV Jahn Regensburg,Eintracht Braunschweig,1.0,1.0,1.0,1.0,Ended
+4168380,26,2025-04-26T11:00:00Z,2024,Round,366,418,SC Paderborn 07,SV 07 Elversberg,1.0,1.0,1.0,1.0,Ended
+4168377,26,2025-04-26T18:30:00Z,2024,Round,393,346,Fortuna Düsseldorf,FC Nürnberg,3.0,3.0,3.0,3.0,Ended
+4168378,26,2025-04-27T11:30:00Z,2024,Round,334,336,Hamburger SV,Karlsruher,1.0,2.0,1.0,2.0,Ended
+4168379,26,2025-04-27T11:30:00Z,2024,Round,340,350,Hannover,1. FC Köln,1.0,0.0,1.0,0.0,Ended
+4168383,26,2025-04-27T11:30:00Z,2024,Round,364,335,FC Kaiserslautern,Schalke 04,2.0,1.0,2.0,1.0,Ended
+4168391,26,2025-05-02T16:30:00Z,2024,Round,335,366,Schalke 04,SC Paderborn 07,0.0,2.0,0.0,2.0,Ended
+4168392,26,2025-05-02T16:30:00Z,2024,Round,400,423,FC Magdeburg,Preußen Münster,0.0,5.0,0.0,5.0,Ended
+4168394,26,2025-05-03T11:00:00Z,2024,Round,461,340,SSV Ulm 1846,Hannover,1.0,2.0,1.0,2.0,Ended
+4168387,26,2025-05-03T11:00:00Z,2024,Round,454,334,SV Darmstadt 98,Hamburger SV,0.0,4.0,0.0,4.0,Ended
+4168393,26,2025-05-03T11:00:00Z,2024,Round,401,393,Eintracht Braunschweig,Fortuna Düsseldorf,2.0,2.0,2.0,2.0,Ended
+4168386,26,2025-05-03T18:30:00Z,2024,Round,350,414,1. FC Köln,SSV Jahn Regensburg,1.0,1.0,1.0,1.0,Ended
+4168388,26,2025-05-04T11:30:00Z,2024,Round,336,364,Karlsruher,FC Kaiserslautern,2.0,2.0,2.0,2.0,Ended
+4168389,26,2025-05-04T11:30:00Z,2024,Round,342,353,Hertha Berlin,Greuther Fürth,1.0,0.0,1.0,0.0,Ended
+4168390,26,2025-05-04T11:30:00Z,2024,Round,346,418,FC Nürnberg,SV 07 Elversberg,1.0,3.0,1.0,3.0,Ended
+4168400,26,2025-05-09T16:30:00Z,2024,Round,346,350,FC Nürnberg,1. FC Köln,1.0,2.0,1.0,2.0,Ended
+4168402,26,2025-05-09T16:30:00Z,2024,Round,423,342,Preußen Münster,Hertha Berlin,2.0,0.0,2.0,0.0,Ended
+4168398,26,2025-05-10T11:00:00Z,2024,Round,366,400,SC Paderborn 07,FC Magdeburg,2.0,1.0,2.0,1.0,Ended
+4168395,26,2025-05-10T11:00:00Z,2024,Round,393,335,Fortuna Düsseldorf,Schalke 04,2.0,0.0,2.0,0.0,Ended
+4168399,26,2025-05-10T11:00:00Z,2024,Round,418,401,SV 07 Elversberg,Eintracht Braunschweig,3.0,0.0,3.0,0.0,Ended
+4168396,26,2025-05-10T18:30:00Z,2024,Round,334,461,Hamburger SV,SSV Ulm 1846,6.0,1.0,6.0,1.0,Ended
+4168397,26,2025-05-11T11:30:00Z,2024,Round,340,353,Hannover,Greuther Fürth,1.0,1.0,1.0,1.0,Ended
+4168401,26,2025-05-11T11:30:00Z,2024,Round,364,454,FC Kaiserslautern,SV Darmstadt 98,2.0,1.0,2.0,1.0,Ended
+4168403,26,2025-05-11T11:30:00Z,2024,Round,414,336,SSV Jahn Regensburg,Karlsruher,2.0,2.0,2.0,2.0,Ended
+4168404,26,2025-05-18T13:30:00Z,2024,Round,350,364,1. FC Köln,FC Kaiserslautern,4.0,0.0,4.0,0.0,Ended
+4168405,26,2025-05-18T13:30:00Z,2024,Round,454,414,SV Darmstadt 98,SSV Jahn Regensburg,3.0,1.0,3.0,1.0,Ended
+4168406,26,2025-05-18T13:30:00Z,2024,Round,336,366,Karlsruher,SC Paderborn 07,3.0,0.0,3.0,0.0,Ended
+4168407,26,2025-05-18T13:30:00Z,2024,Round,353,334,Greuther Fürth,Hamburger SV,3.0,2.0,3.0,2.0,Ended
+4168408,26,2025-05-18T13:30:00Z,2024,Round,342,340,Hertha Berlin,Hannover,1.0,1.0,1.0,1.0,Ended
+4168409,26,2025-05-18T13:30:00Z,2024,Round,335,418,Schalke 04,SV 07 Elversberg,1.0,2.0,1.0,2.0,Ended
+4168410,26,2025-05-18T13:30:00Z,2024,Round,400,393,FC Magdeburg,Fortuna Düsseldorf,4.0,2.0,4.0,2.0,Ended
+4168411,26,2025-05-18T13:30:00Z,2024,Round,401,346,Eintracht Braunschweig,FC Nürnberg,1.0,4.0,1.0,4.0,Ended
+4168412,26,2025-05-18T13:30:00Z,2024,Round,461,423,SSV Ulm 1846,Preußen Münster,2.0,2.0,2.0,2.0,Ended
+4429302,26,2025-05-23T18:30:00Z,2024,Round,7551,401,1. FC Saarbrücken,Eintracht Braunschweig,0.0,2.0,0.0,2.0,Ended
+4429303,26,2025-05-27T18:30:00Z,2024,Round,401,7551,Eintracht Braunschweig,1. FC Saarbrücken,2.0,2.0,0.0,2.0,After ET
+4464612,26,2025-08-01T18:30:00Z,2025,Round,335,342,Schalke 04,Hertha Berlin,2.0,1.0,2.0,1.0,Ended
+4465306,26,2025-08-02T11:00:00Z,2025,Round,454,343,SV Darmstadt 98,VfL Bochum,4.0,1.0,4.0,1.0,Ended
+4465307,26,2025-08-02T11:00:00Z,2025,Round,366,430,SC Paderborn 07,Holstein Kiel,2.0,1.0,2.0,1.0,Ended
+4464610,26,2025-08-02T11:00:00Z,2025,Round,336,423,Karlsruher,Preußen Münster,3.0,2.0,3.0,2.0,Ended
+4464611,26,2025-08-02T11:00:00Z,2025,Round,418,346,SV 07 Elversberg,FC Nürnberg,1.0,0.0,1.0,0.0,Ended
+4465304,26,2025-08-02T18:30:00Z,2025,Round,345,393,Arminia Bielefeld,Fortuna Düsseldorf,5.0,1.0,5.0,1.0,Ended
+4464608,26,2025-08-03T11:30:00Z,2025,Round,340,364,Hannover,FC Kaiserslautern,1.0,0.0,1.0,0.0,Ended
+4464609,26,2025-08-03T11:30:00Z,2025,Round,400,401,FC Magdeburg,Eintracht Braunschweig,0.0,1.0,0.0,1.0,Ended
+4465305,26,2025-08-03T11:30:00Z,2025,Round,353,396,Greuther Fürth,Dynamo Dresden,3.0,2.0,3.0,2.0,Ended
+4464603,26,2025-08-08T16:30:00Z,2025,Round,423,366,Preußen Münster,SC Paderborn 07,1.0,1.0,1.0,1.0,Ended
+4464605,26,2025-08-08T16:30:00Z,2025,Round,346,454,FC Nürnberg,SV Darmstadt 98,0.0,1.0,0.0,1.0,Ended
+4465301,26,2025-08-09T11:00:00Z,2025,Round,396,400,Dynamo Dresden,FC Magdeburg,1.0,2.0,1.0,2.0,Ended
+4464607,26,2025-08-09T11:00:00Z,2025,Round,393,340,Fortuna Düsseldorf,Hannover,0.0,2.0,0.0,2.0,Ended
+4464602,26,2025-08-09T11:00:00Z,2025,Round,401,353,Eintracht Braunschweig,Greuther Fürth,3.0,2.0,3.0,2.0,Ended
+4464606,26,2025-08-09T18:30:00Z,2025,Round,364,335,FC Kaiserslautern,Schalke 04,1.0,0.0,1.0,0.0,Ended
+4464604,26,2025-08-10T11:30:00Z,2025,Round,342,336,Hertha Berlin,Karlsruher,0.0,0.0,0.0,0.0,Ended
+4465302,26,2025-08-10T11:30:00Z,2025,Round,343,418,VfL Bochum,SV 07 Elversberg,2.0,0.0,2.0,0.0,Ended
+4465303,26,2025-08-10T11:30:00Z,2025,Round,430,345,Holstein Kiel,Arminia Bielefeld,0.0,2.0,0.0,2.0,Ended
+4464596,26,2025-08-22T16:30:00Z,2025,Round,423,346,Preußen Münster,FC Nürnberg,2.0,1.0,2.0,1.0,Ended
+4464601,26,2025-08-22T16:30:00Z,2025,Round,418,364,SV 07 Elversberg,FC Kaiserslautern,2.0,1.0,2.0,1.0,Ended
+4464599,26,2025-08-23T11:00:00Z,2025,Round,336,401,Karlsruher,Eintracht Braunschweig,2.0,0.0,2.0,0.0,Ended
+4464598,26,2025-08-23T11:00:00Z,2025,Round,340,400,Hannover,FC Magdeburg,3.0,1.0,3.0,1.0,Ended
+4464600,26,2025-08-23T11:00:00Z,2025,Round,366,393,SC Paderborn 07,Fortuna Düsseldorf,1.0,2.0,1.0,2.0,Ended
+4465299,26,2025-08-23T18:30:00Z,2025,Round,335,343,Schalke 04,VfL Bochum,2.0,1.0,2.0,1.0,Ended
+4464597,26,2025-08-24T11:30:00Z,2025,Round,454,342,SV Darmstadt 98,Hertha Berlin,0.0,0.0,0.0,0.0,Ended
+4465298,26,2025-08-24T11:30:00Z,2025,Round,345,396,Arminia Bielefeld,Dynamo Dresden,1.0,2.0,1.0,2.0,Ended
+4465300,26,2025-08-24T11:30:00Z,2025,Round,353,430,Greuther Fürth,Holstein Kiel,0.0,2.0,0.0,2.0,Ended
+4464591,26,2025-08-29T16:30:00Z,2025,Round,342,418,Hertha Berlin,SV 07 Elversberg,0.0,2.0,0.0,2.0,Ended
+4464592,26,2025-08-29T16:30:00Z,2025,Round,346,366,FC Nürnberg,SC Paderborn 07,0.0,0.0,0.0,0.0,Ended
+4465294,26,2025-08-30T11:00:00Z,2025,Round,401,345,Eintracht Braunschweig,Arminia Bielefeld,1.0,1.0,1.0,1.0,Ended
+4465296,26,2025-08-30T11:00:00Z,2025,Round,343,423,VfL Bochum,Preußen Münster,1.0,2.0,1.0,2.0,Ended
+4465297,26,2025-08-30T11:00:00Z,2025,Round,430,340,Holstein Kiel,Hannover,1.0,2.0,1.0,2.0,Ended
+4464594,26,2025-08-30T18:30:00Z,2025,Round,393,336,Fortuna Düsseldorf,Karlsruher,0.0,0.0,0.0,0.0,Ended
+4465295,26,2025-08-31T11:30:00Z,2025,Round,396,335,Dynamo Dresden,Schalke 04,0.0,1.0,0.0,1.0,Ended
+4464593,26,2025-08-31T11:30:00Z,2025,Round,364,454,FC Kaiserslautern,SV Darmstadt 98,3.0,1.0,3.0,1.0,Ended
+4464595,26,2025-08-31T11:30:00Z,2025,Round,400,353,FC Magdeburg,Greuther Fürth,4.0,5.0,4.0,5.0,Ended
+4465290,26,2025-09-12T16:30:00Z,2025,Round,345,400,Arminia Bielefeld,FC Magdeburg,2.0,0.0,2.0,0.0,Ended
+4465292,26,2025-09-12T16:30:00Z,2025,Round,366,343,SC Paderborn 07,VfL Bochum,1.0,0.0,1.0,0.0,Ended
+4464589,26,2025-09-13T11:00:00Z,2025,Round,336,346,Karlsruher,FC Nürnberg,2.0,1.0,2.0,1.0,Ended
+4464590,26,2025-09-13T11:00:00Z,2025,Round,454,401,SV Darmstadt 98,Eintracht Braunschweig,2.0,1.0,2.0,1.0,Ended
+4465291,26,2025-09-13T11:00:00Z,2025,Round,335,430,Schalke 04,Holstein Kiel,0.0,1.0,0.0,1.0,Ended
+4464588,26,2025-09-13T18:30:00Z,2025,Round,340,342,Hannover,Hertha Berlin,0.0,3.0,0.0,3.0,Ended
+4465293,26,2025-09-14T11:30:00Z,2025,Round,418,396,SV 07 Elversberg,Dynamo Dresden,2.0,2.0,2.0,2.0,Ended
+4464586,26,2025-09-14T11:30:00Z,2025,Round,423,393,Preußen Münster,Fortuna Düsseldorf,1.0,2.0,1.0,2.0,Ended
+4464587,26,2025-09-14T11:30:00Z,2025,Round,353,364,Greuther Fürth,FC Kaiserslautern,0.0,3.0,0.0,3.0,Ended
+4464583,26,2025-09-19T16:30:00Z,2025,Round,364,423,FC Kaiserslautern,Preußen Münster,4.0,1.0,4.0,1.0,Ended
+4465287,26,2025-09-19T16:30:00Z,2025,Round,345,353,Arminia Bielefeld,Greuther Fürth,1.0,3.0,1.0,3.0,Ended
+4464581,26,2025-09-20T11:00:00Z,2025,Round,342,366,Hertha Berlin,SC Paderborn 07,0.0,2.0,0.0,2.0,Ended
+4464582,26,2025-09-20T11:00:00Z,2025,Round,401,418,Eintracht Braunschweig,SV 07 Elversberg,1.0,4.0,1.0,4.0,Ended
+4464585,26,2025-09-20T11:00:00Z,2025,Round,400,335,FC Magdeburg,Schalke 04,0.0,2.0,0.0,2.0,Ended
+4465288,26,2025-09-20T18:30:00Z,2025,Round,346,343,FC Nürnberg,VfL Bochum,2.0,1.0,2.0,1.0,Ended
+4465286,26,2025-09-21T11:30:00Z,2025,Round,396,340,Dynamo Dresden,Hannover,2.0,2.0,2.0,2.0,Ended
+4464584,26,2025-09-21T11:30:00Z,2025,Round,393,454,Fortuna Düsseldorf,SV Darmstadt 98,0.0,3.0,0.0,3.0,Ended
+4465289,26,2025-09-21T11:30:00Z,2025,Round,430,336,Holstein Kiel,Karlsruher,3.0,0.0,3.0,0.0,Ended
+4464577,26,2025-09-26T16:30:00Z,2025,Round,335,353,Schalke 04,Greuther Fürth,1.0,0.0,1.0,0.0,Ended
+4465282,26,2025-09-26T16:30:00Z,2025,Round,454,396,SV Darmstadt 98,Dynamo Dresden,2.0,0.0,2.0,0.0,Ended
+4464579,26,2025-09-27T11:00:00Z,2025,Round,336,400,Karlsruher,FC Magdeburg,1.0,0.0,1.0,0.0,Ended
+4464580,26,2025-09-27T11:00:00Z,2025,Round,366,364,SC Paderborn 07,FC Kaiserslautern,2.0,0.0,2.0,0.0,Ended
+4465284,26,2025-09-27T11:00:00Z,2025,Round,418,430,SV 07 Elversberg,Holstein Kiel,1.0,0.0,1.0,0.0,Ended
+4465285,26,2025-09-27T18:30:00Z,2025,Round,343,393,VfL Bochum,Fortuna Düsseldorf,0.0,1.0,0.0,1.0,Ended
+4465283,26,2025-09-28T11:30:00Z,2025,Round,340,345,Hannover,Arminia Bielefeld,3.0,1.0,3.0,1.0,Ended
+4464578,26,2025-09-28T11:30:00Z,2025,Round,346,342,FC Nürnberg,Hertha Berlin,0.0,3.0,0.0,3.0,Ended
+4464576,26,2025-09-28T11:30:00Z,2025,Round,423,401,Preußen Münster,Eintracht Braunschweig,3.0,1.0,3.0,1.0,Ended
+4464571,26,2025-10-03T16:30:00Z,2025,Round,401,366,Eintracht Braunschweig,SC Paderborn 07,1.0,2.0,1.0,2.0,Ended
+4464574,26,2025-10-03T16:30:00Z,2025,Round,393,346,Fortuna Düsseldorf,FC Nürnberg,2.0,3.0,2.0,3.0,Ended
+4464573,26,2025-10-04T11:00:00Z,2025,Round,342,423,Hertha Berlin,Preußen Münster,2.0,1.0,2.0,1.0,Ended
+4465279,26,2025-10-04T11:00:00Z,2025,Round,364,343,FC Kaiserslautern,VfL Bochum,3.0,2.0,3.0,2.0,Ended
+4465281,26,2025-10-04T11:00:00Z,2025,Round,430,454,Holstein Kiel,SV Darmstadt 98,1.0,1.0,1.0,1.0,Ended
+4465277,26,2025-10-04T18:30:00Z,2025,Round,396,336,Dynamo Dresden,Karlsruher,3.0,3.0,3.0,3.0,Ended
+4465280,26,2025-10-05T11:30:00Z,2025,Round,345,335,Arminia Bielefeld,Schalke 04,1.0,2.0,1.0,2.0,Ended
+4464575,26,2025-10-05T11:30:00Z,2025,Round,400,418,FC Magdeburg,SV 07 Elversberg,0.0,4.0,0.0,4.0,Ended
+4464572,26,2025-10-05T11:30:00Z,2025,Round,353,340,Greuther Fürth,Hannover,2.0,2.0,2.0,2.0,Ended
+4464567,26,2025-10-17T16:30:00Z,2025,Round,340,335,Hannover,Schalke 04,0.0,3.0,0.0,3.0,Ended
+4464569,26,2025-10-17T16:30:00Z,2025,Round,393,401,Fortuna Düsseldorf,Eintracht Braunschweig,1.0,2.0,1.0,2.0,Ended
+4464568,26,2025-10-18T11:00:00Z,2025,Round,336,364,Karlsruher,FC Kaiserslautern,2.0,3.0,2.0,3.0,Ended
+4465274,26,2025-10-18T11:00:00Z,2025,Round,423,396,Preußen Münster,Dynamo Dresden,2.0,2.0,2.0,2.0,Ended
+4465276,26,2025-10-18T11:00:00Z,2025,Round,366,345,SC Paderborn 07,Arminia Bielefeld,4.0,3.0,4.0,3.0,Ended
+4465278,26,2025-10-18T18:30:00Z,2025,Round,343,342,VfL Bochum,Hertha Berlin,3.0,2.0,3.0,2.0,Ended
+4464570,26,2025-10-19T11:30:00Z,2025,Round,418,353,SV 07 Elversberg,Greuther Fürth,6.0,0.0,6.0,0.0,Ended
+4465275,26,2025-10-19T11:30:00Z,2025,Round,346,430,FC Nürnberg,Holstein Kiel,1.0,1.0,1.0,1.0,Ended
+4464566,26,2025-10-19T11:30:00Z,2025,Round,454,400,SV Darmstadt 98,FC Magdeburg,0.0,0.0,0.0,0.0,Ended
+4464561,26,2025-10-24T16:30:00Z,2025,Round,353,336,Greuther Fürth,Karlsruher,1.0,4.0,1.0,4.0,Ended
+4464562,26,2025-10-24T16:30:00Z,2025,Round,335,454,Schalke 04,SV Darmstadt 98,1.0,0.0,1.0,0.0,Ended
+4465271,26,2025-10-25T11:00:00Z,2025,Round,396,366,Dynamo Dresden,SC Paderborn 07,1.0,2.0,1.0,2.0,Ended
+4465272,26,2025-10-25T11:00:00Z,2025,Round,345,418,Arminia Bielefeld,SV 07 Elversberg,2.0,0.0,2.0,0.0,Ended
+4465273,26,2025-10-25T11:00:00Z,2025,Round,430,343,Holstein Kiel,VfL Bochum,1.0,1.0,1.0,1.0,Ended
+4464563,26,2025-10-25T18:30:00Z,2025,Round,342,393,Hertha Berlin,Fortuna Düsseldorf,1.0,0.0,1.0,0.0,Ended
+4464565,26,2025-10-26T12:30:00Z,2025,Round,364,346,FC Kaiserslautern,FC Nürnberg,1.0,1.0,1.0,1.0,Ended
+4464564,26,2025-10-26T12:30:00Z,2025,Round,400,423,FC Magdeburg,Preußen Münster,2.0,0.0,2.0,0.0,Ended
+4464560,26,2025-10-26T12:30:00Z,2025,Round,401,340,Eintracht Braunschweig,Hannover,0.0,3.0,0.0,3.0,Ended
+4464559,26,2025-10-31T17:30:00Z,2025,Round,418,340,SV 07 Elversberg,Hannover,2.0,2.0,2.0,2.0,Ended
+4465267,26,2025-10-31T17:30:00Z,2025,Round,423,430,Preußen Münster,Holstein Kiel,2.0,1.0,2.0,1.0,Ended
+4464555,26,2025-11-01T12:00:00Z,2025,Round,346,401,FC Nürnberg,Eintracht Braunschweig,2.0,1.0,2.0,1.0,Ended
+4464556,26,2025-11-01T12:00:00Z,2025,Round,336,335,Karlsruher,Schalke 04,2.0,1.0,2.0,1.0,Ended
+4465269,26,2025-11-01T12:00:00Z,2025,Round,342,396,Hertha Berlin,Dynamo Dresden,2.0,0.0,2.0,0.0,Ended
+4465268,26,2025-11-01T19:30:00Z,2025,Round,454,345,SV Darmstadt 98,Arminia Bielefeld,2.0,2.0,2.0,2.0,Ended
+4464558,26,2025-11-02T12:30:00Z,2025,Round,393,364,Fortuna Düsseldorf,FC Kaiserslautern,1.0,1.0,1.0,1.0,Ended
+4465270,26,2025-11-02T12:30:00Z,2025,Round,343,400,VfL Bochum,FC Magdeburg,2.0,0.0,2.0,0.0,Ended
+4464557,26,2025-11-02T12:30:00Z,2025,Round,366,353,SC Paderborn 07,Greuther Fürth,2.0,1.0,2.0,1.0,Ended
+4465263,26,2025-11-07T17:30:00Z,2025,Round,396,346,Dynamo Dresden,FC Nürnberg,1.0,2.0,1.0,2.0,Ended
+4464552,26,2025-11-07T17:30:00Z,2025,Round,353,423,Greuther Fürth,Preußen Münster,1.0,0.0,1.0,0.0,Ended
+4464550,26,2025-11-08T12:00:00Z,2025,Round,335,418,Schalke 04,SV 07 Elversberg,1.0,0.0,1.0,0.0,Ended
+4464551,26,2025-11-08T12:00:00Z,2025,Round,340,454,Hannover,SV Darmstadt 98,2.0,3.0,2.0,3.0,Ended
+4465264,26,2025-11-08T12:00:00Z,2025,Round,345,336,Arminia Bielefeld,Karlsruher,4.0,0.0,4.0,0.0,Ended
+4464553,26,2025-11-08T19:30:00Z,2025,Round,364,342,FC Kaiserslautern,Hertha Berlin,0.0,1.0,0.0,1.0,Ended
+4464554,26,2025-11-09T12:30:00Z,2025,Round,400,366,FC Magdeburg,SC Paderborn 07,0.0,1.0,0.0,1.0,Ended
+4465265,26,2025-11-09T12:30:00Z,2025,Round,401,343,Eintracht Braunschweig,VfL Bochum,0.0,2.0,0.0,2.0,Ended
+4465266,26,2025-11-09T12:30:00Z,2025,Round,430,393,Holstein Kiel,Fortuna Düsseldorf,1.0,0.0,1.0,0.0,Ended
+4464546,26,2025-11-21T17:30:00Z,2025,Round,342,401,Hertha Berlin,Eintracht Braunschweig,1.0,0.0,1.0,0.0,Ended
+4465262,26,2025-11-21T17:30:00Z,2025,Round,343,396,VfL Bochum,Dynamo Dresden,1.0,2.0,1.0,2.0,Ended
+4464549,26,2025-11-22T12:00:00Z,2025,Round,366,340,SC Paderborn 07,Hannover,0.0,2.0,0.0,2.0,Ended
+4464544,26,2025-11-22T12:00:00Z,2025,Round,423,335,Preußen Münster,Schalke 04,0.0,0.0,0.0,0.0,Ended
+4464548,26,2025-11-22T12:00:00Z,2025,Round,393,400,Fortuna Düsseldorf,FC Magdeburg,2.0,1.0,2.0,1.0,Ended
+4464545,26,2025-11-22T19:30:00Z,2025,Round,454,353,SV Darmstadt 98,Greuther Fürth,4.0,2.0,4.0,2.0,Ended
+4464547,26,2025-11-23T12:30:00Z,2025,Round,336,418,Karlsruher,SV 07 Elversberg,2.0,3.0,2.0,3.0,Ended
+4465260,26,2025-11-23T12:30:00Z,2025,Round,346,345,FC Nürnberg,Arminia Bielefeld,2.0,0.0,2.0,0.0,Ended
+4465261,26,2025-11-23T12:30:00Z,2025,Round,364,430,FC Kaiserslautern,Holstein Kiel,4.0,1.0,4.0,1.0,Ended
+4464541,26,2025-11-28T17:30:00Z,2025,Round,340,336,Hannover,Karlsruher,3.0,0.0,3.0,0.0,Ended
+4464540,26,2025-11-28T17:30:00Z,2025,Round,335,366,Schalke 04,SC Paderborn 07,2.0,1.0,2.0,1.0,Ended
+4465259,26,2025-11-29T12:00:00Z,2025,Round,430,342,Holstein Kiel,Hertha Berlin,0.0,1.0,0.0,1.0,Ended
+4464539,26,2025-11-29T12:00:00Z,2025,Round,401,364,Eintracht Braunschweig,FC Kaiserslautern,2.0,0.0,2.0,0.0,Ended
+4465258,26,2025-11-29T12:00:00Z,2025,Round,353,343,Greuther Fürth,VfL Bochum,0.0,3.0,0.0,3.0,Ended
+4464542,26,2025-11-29T19:30:00Z,2025,Round,400,346,FC Magdeburg,FC Nürnberg,3.0,0.0,3.0,0.0,Ended
+4464543,26,2025-11-30T12:30:00Z,2025,Round,418,454,SV 07 Elversberg,SV Darmstadt 98,0.0,0.0,0.0,0.0,Ended
+4465256,26,2025-11-30T12:30:00Z,2025,Round,396,393,Dynamo Dresden,Fortuna Düsseldorf,2.0,1.0,2.0,1.0,Ended
+4465257,26,2025-11-30T12:30:00Z,2025,Round,345,423,Arminia Bielefeld,Preußen Münster,1.0,2.0,1.0,2.0,Ended
+4464533,26,2025-12-05T17:30:00Z,2025,Round,423,340,Preußen Münster,Hannover,2.0,2.0,2.0,2.0,Ended
+4464536,26,2025-12-05T17:30:00Z,2025,Round,393,335,Fortuna Düsseldorf,Schalke 04,0.0,2.0,0.0,2.0,Ended
+4465254,26,2025-12-06T12:00:00Z,2025,Round,364,396,FC Kaiserslautern,Dynamo Dresden,3.0,1.0,3.0,1.0,Ended
+4464538,26,2025-12-06T12:00:00Z,2025,Round,366,418,SC Paderborn 07,SV 07 Elversberg,1.0,2.0,1.0,2.0,Ended
+4465255,26,2025-12-06T12:00:00Z,2025,Round,343,345,VfL Bochum,Arminia Bielefeld,1.0,0.0,1.0,0.0,Ended
+4464534,26,2025-12-06T19:30:00Z,2025,Round,454,336,SV Darmstadt 98,Karlsruher,3.0,2.0,3.0,2.0,Ended
+4464535,26,2025-12-07T12:30:00Z,2025,Round,342,400,Hertha Berlin,FC Magdeburg,0.0,2.0,0.0,2.0,Ended
+4464537,26,2025-12-07T12:30:00Z,2025,Round,346,353,FC Nürnberg,Greuther Fürth,2.0,2.0,2.0,2.0,Ended
+4465253,26,2025-12-07T12:30:00Z,2025,Round,401,430,Eintracht Braunschweig,Holstein Kiel,1.0,1.0,1.0,1.0,Ended
+4465249,26,2025-12-12T17:30:00Z,2025,Round,396,401,Dynamo Dresden,Eintracht Braunschweig,2.0,3.0,2.0,3.0,Ended
+4464528,26,2025-12-12T17:30:00Z,2025,Round,353,342,Greuther Fürth,Hertha Berlin,3.0,3.0,3.0,3.0,Ended
+4465252,26,2025-12-13T12:00:00Z,2025,Round,400,430,FC Magdeburg,Holstein Kiel,3.0,3.0,3.0,3.0,Ended
+4464531,26,2025-12-13T12:00:00Z,2025,Round,336,366,Karlsruher,SC Paderborn 07,0.0,4.0,0.0,4.0,Ended
+4465250,26,2025-12-13T12:00:00Z,2025,Round,345,364,Arminia Bielefeld,FC Kaiserslautern,0.0,0.0,0.0,0.0,Ended
+4465251,26,2025-12-13T19:30:00Z,2025,Round,340,343,Hannover,VfL Bochum,0.0,0.0,0.0,0.0,Ended
+4464529,26,2025-12-14T12:30:00Z,2025,Round,454,423,SV Darmstadt 98,Preußen Münster,1.0,0.0,1.0,0.0,Ended
+4464530,26,2025-12-14T12:30:00Z,2025,Round,335,346,Schalke 04,FC Nürnberg,1.0,0.0,1.0,0.0,Ended
+4464532,26,2025-12-14T12:30:00Z,2025,Round,418,393,SV 07 Elversberg,Fortuna Düsseldorf,1.0,0.0,1.0,0.0,Ended
+4464527,26,2025-12-19T17:30:00Z,2025,Round,366,454,SC Paderborn 07,SV Darmstadt 98,2.0,2.0,2.0,2.0,Ended
+4465246,26,2025-12-19T17:30:00Z,2025,Round,342,345,Hertha Berlin,Arminia Bielefeld,1.0,1.0,1.0,1.0,Ended
+4465247,26,2025-12-20T12:00:00Z,2025,Round,343,336,VfL Bochum,Karlsruher,2.0,2.0,2.0,2.0,Ended
+4464526,26,2025-12-20T12:00:00Z,2025,Round,393,353,Fortuna Düsseldorf,Greuther Fürth,2.0,1.0,2.0,1.0,Ended
+4464525,26,2025-12-20T12:00:00Z,2025,Round,364,400,FC Kaiserslautern,FC Magdeburg,2.0,3.0,2.0,3.0,Ended
+4465248,26,2025-12-20T19:30:00Z,2025,Round,430,396,Holstein Kiel,Dynamo Dresden,2.0,1.0,2.0,1.0,Ended
+4464522,26,2025-12-21T12:30:00Z,2025,Round,401,335,Eintracht Braunschweig,Schalke 04,2.0,1.0,2.0,1.0,Ended
+4464523,26,2025-12-21T12:30:00Z,2025,Round,423,418,Preußen Münster,SV 07 Elversberg,1.0,1.0,1.0,1.0,Ended
+4464524,26,2025-12-21T12:30:00Z,2025,Round,346,340,FC Nürnberg,Hannover,2.0,1.0,2.0,1.0,Ended
+4464517,26,2026-01-16T17:30:00Z,2025,Round,401,400,Eintracht Braunschweig,FC Magdeburg,0.0,3.0,0.0,3.0,Ended
+4465243,26,2026-01-16T17:30:00Z,2025,Round,393,345,Fortuna Düsseldorf,Arminia Bielefeld,1.0,0.0,1.0,0.0,Ended
+4464520,26,2026-01-17T12:00:00Z,2025,Round,346,418,FC Nürnberg,SV 07 Elversberg,3.0,2.0,3.0,2.0,Ended
+4465242,26,2026-01-17T12:00:00Z,2025,Round,396,353,Dynamo Dresden,Greuther Fürth,2.0,0.0,2.0,0.0,Ended
+4464518,26,2026-01-17T12:00:00Z,2025,Round,423,336,Preußen Münster,Karlsruher,0.0,2.0,0.0,2.0,Ended
+4464519,26,2026-01-17T19:30:00Z,2025,Round,342,335,Hertha Berlin,Schalke 04,0.0,0.0,0.0,0.0,Ended
+4464521,26,2026-01-18T12:30:00Z,2025,Round,364,340,FC Kaiserslautern,Hannover,3.0,1.0,3.0,1.0,Ended
+4465244,26,2026-01-18T12:30:00Z,2025,Round,343,454,VfL Bochum,SV Darmstadt 98,3.0,3.0,3.0,3.0,Ended
+4465245,26,2026-01-18T12:30:00Z,2025,Round,430,366,Holstein Kiel,SC Paderborn 07,2.0,0.0,2.0,0.0,Ended
+4464513,26,2026-01-23T17:30:00Z,2025,Round,454,346,SV Darmstadt 98,FC Nürnberg,2.0,0.0,2.0,0.0,Ended
+4465239,26,2026-01-23T17:30:00Z,2025,Round,345,430,Arminia Bielefeld,Holstein Kiel,2.0,2.0,2.0,2.0,Ended
+4464515,26,2026-01-24T12:00:00Z,2025,Round,336,342,Karlsruher,Hertha Berlin,2.0,2.0,2.0,2.0,Ended
+4464512,26,2026-01-24T12:00:00Z,2025,Round,353,401,Greuther Fürth,Eintracht Braunschweig,0.0,0.0,0.0,0.0,Ended
+4464514,26,2026-01-24T12:00:00Z,2025,Round,340,393,Hannover,Fortuna Düsseldorf,2.0,1.0,2.0,1.0,Ended
+4465240,26,2026-01-24T19:30:00Z,2025,Round,400,396,FC Magdeburg,Dynamo Dresden,1.0,2.0,1.0,2.0,Ended
+4464511,26,2026-01-25T12:30:00Z,2025,Round,335,364,Schalke 04,FC Kaiserslautern,2.0,2.0,2.0,2.0,Ended
+4464516,26,2026-01-25T12:30:00Z,2025,Round,366,423,SC Paderborn 07,Preußen Münster,2.0,1.0,2.0,1.0,Ended
+4465241,26,2026-01-25T12:30:00Z,2025,Round,418,343,SV 07 Elversberg,VfL Bochum,1.0,1.0,1.0,1.0,Ended
+4464507,26,2026-01-30T17:30:00Z,2025,Round,346,423,FC Nürnberg,Preußen Münster,1.0,1.0,1.0,1.0,Ended
+4464510,26,2026-01-30T17:30:00Z,2025,Round,400,340,FC Magdeburg,Hannover,1.0,2.0,1.0,2.0,Ended
+4465237,26,2026-01-31T12:00:00Z,2025,Round,343,335,VfL Bochum,Schalke 04,2.0,0.0,2.0,0.0,Ended
+4464505,26,2026-01-31T12:00:00Z,2025,Round,401,336,Eintracht Braunschweig,Karlsruher,1.0,0.0,1.0,0.0,Ended
+4465238,26,2026-01-31T12:00:00Z,2025,Round,430,353,Holstein Kiel,Greuther Fürth,1.0,2.0,1.0,2.0,Ended
+4464508,26,2026-01-31T19:30:00Z,2025,Round,364,418,FC Kaiserslautern,SV 07 Elversberg,1.0,3.0,1.0,3.0,Ended
+4464506,26,2026-02-01T12:30:00Z,2025,Round,342,454,Hertha Berlin,SV Darmstadt 98,2.0,2.0,2.0,2.0,Ended
+4464509,26,2026-02-01T12:30:00Z,2025,Round,393,366,Fortuna Düsseldorf,SC Paderborn 07,2.0,1.0,2.0,1.0,Ended
+4465236,26,2026-02-01T12:30:00Z,2025,Round,396,345,Dynamo Dresden,Arminia Bielefeld,1.0,1.0,1.0,1.0,Ended
+4464502,26,2026-02-06T17:30:00Z,2025,Round,353,400,Greuther Fürth,FC Magdeburg,4.0,5.0,4.0,5.0,Ended
+4465233,26,2026-02-06T17:30:00Z,2025,Round,423,343,Preußen Münster,VfL Bochum,1.0,1.0,1.0,1.0,Ended
+4464503,26,2026-02-07T12:00:00Z,2025,Round,366,346,SC Paderborn 07,FC Nürnberg,2.0,1.0,2.0,1.0,Ended
+4464504,26,2026-02-07T12:00:00Z,2025,Round,418,342,SV 07 Elversberg,Hertha Berlin,0.0,3.0,0.0,3.0,Ended
+4465234,26,2026-02-07T12:00:00Z,2025,Round,335,396,Schalke 04,Dynamo Dresden,2.0,2.0,2.0,2.0,Ended
+4464500,26,2026-02-07T19:30:00Z,2025,Round,454,364,SV Darmstadt 98,FC Kaiserslautern,4.0,0.0,4.0,0.0,Ended
+4465235,26,2026-02-08T12:30:00Z,2025,Round,340,430,Hannover,Holstein Kiel,3.0,1.0,3.0,1.0,Ended
+4464501,26,2026-02-08T12:30:00Z,2025,Round,336,393,Karlsruher,Fortuna Düsseldorf,1.0,1.0,1.0,1.0,Ended
+4465232,26,2026-02-08T12:30:00Z,2025,Round,345,401,Arminia Bielefeld,Eintracht Braunschweig,3.0,2.0,3.0,2.0,Ended
+4464497,26,2026-02-13T17:30:00Z,2025,Round,346,336,FC Nürnberg,Karlsruher,5.0,1.0,5.0,1.0,Ended
+4464499,26,2026-02-13T17:30:00Z,2025,Round,393,423,Fortuna Düsseldorf,Preußen Münster,0.0,0.0,0.0,0.0,Ended
+4464495,26,2026-02-14T12:00:00Z,2025,Round,401,454,Eintracht Braunschweig,SV Darmstadt 98,2.0,2.0,2.0,2.0,Ended
+4464496,26,2026-02-14T12:00:00Z,2025,Round,342,340,Hertha Berlin,Hannover,2.0,3.0,2.0,3.0,Ended
+4464498,26,2026-02-14T12:00:00Z,2025,Round,364,353,FC Kaiserslautern,Greuther Fürth,1.0,0.0,1.0,0.0,Ended
+4465228,26,2026-02-14T19:30:00Z,2025,Round,396,418,Dynamo Dresden,SV 07 Elversberg,1.0,2.0,1.0,2.0,Ended
+4465231,26,2026-02-15T12:30:00Z,2025,Round,430,335,Holstein Kiel,Schalke 04,1.0,2.0,1.0,2.0,Ended
+4465229,26,2026-02-15T12:30:00Z,2025,Round,400,345,FC Magdeburg,Arminia Bielefeld,0.0,2.0,0.0,2.0,Ended
+4465230,26,2026-02-15T12:30:00Z,2025,Round,343,366,VfL Bochum,SC Paderborn 07,0.0,0.0,0.0,0.0,Ended
+4465224,26,2026-02-20T17:30:00Z,2025,Round,353,345,Greuther Fürth,Arminia Bielefeld,2.0,1.0,2.0,1.0,Ended
+4465227,26,2026-02-20T17:30:00Z,2025,Round,343,346,VfL Bochum,FC Nürnberg,1.0,1.0,1.0,1.0,Ended
+4464492,26,2026-02-21T12:00:00Z,2025,Round,454,393,SV Darmstadt 98,Fortuna Düsseldorf,2.0,1.0,2.0,1.0,Ended
+4464494,26,2026-02-21T12:00:00Z,2025,Round,418,401,SV 07 Elversberg,Eintracht Braunschweig,3.0,1.0,3.0,1.0,Ended
+4465226,26,2026-02-21T12:00:00Z,2025,Round,336,430,Karlsruher,Holstein Kiel,3.0,1.0,3.0,1.0,Ended
+4464490,26,2026-02-21T19:30:00Z,2025,Round,335,400,Schalke 04,FC Magdeburg,5.0,3.0,5.0,3.0,Ended
+4464493,26,2026-02-22T12:30:00Z,2025,Round,366,342,SC Paderborn 07,Hertha Berlin,5.0,2.0,5.0,2.0,Ended
+4464491,26,2026-02-22T12:30:00Z,2025,Round,423,364,Preußen Münster,FC Kaiserslautern,2.0,3.0,2.0,3.0,Ended
+4465225,26,2026-02-22T12:30:00Z,2025,Round,340,396,Hannover,Dynamo Dresden,0.0,0.0,0.0,0.0,Ended
+4465220,26,2026-02-27T17:30:00Z,2025,Round,396,454,Dynamo Dresden,SV Darmstadt 98,3.0,1.0,3.0,1.0,Ended
+4465222,26,2026-02-27T17:30:00Z,2025,Round,393,343,Fortuna Düsseldorf,VfL Bochum,2.0,1.0,2.0,1.0,Ended
+4464489,26,2026-02-28T12:00:00Z,2025,Round,364,366,FC Kaiserslautern,SC Paderborn 07,1.0,2.0,1.0,2.0,Ended
+4465221,26,2026-02-28T12:00:00Z,2025,Round,345,340,Arminia Bielefeld,Hannover,0.0,1.0,0.0,1.0,Ended
+4465223,26,2026-02-28T12:00:00Z,2025,Round,430,418,Holstein Kiel,SV 07 Elversberg,1.0,1.0,1.0,1.0,Ended
+4464486,26,2026-02-28T19:30:00Z,2025,Round,353,335,Greuther Fürth,Schalke 04,1.0,1.0,1.0,1.0,Ended
+4464488,26,2026-03-01T12:30:00Z,2025,Round,400,336,FC Magdeburg,Karlsruher,1.0,3.0,1.0,3.0,Ended
+4464487,26,2026-03-01T12:30:00Z,2025,Round,342,346,Hertha Berlin,FC Nürnberg,2.0,1.0,2.0,1.0,Ended
+4464485,26,2026-03-01T12:30:00Z,2025,Round,401,423,Eintracht Braunschweig,Preußen Münster,1.0,2.0,1.0,2.0,Ended
+4464483,26,2026-03-06T17:30:00Z,2025,Round,418,400,SV 07 Elversberg,FC Magdeburg,1.0,0.0,1.0,0.0,Ended
+4465215,26,2026-03-06T17:30:00Z,2025,Round,335,345,Schalke 04,Arminia Bielefeld,1.0,0.0,1.0,0.0,Ended
+4464481,26,2026-03-07T12:00:00Z,2025,Round,346,393,FC Nürnberg,Fortuna Düsseldorf,0.0,1.0,0.0,1.0,Ended
+4464484,26,2026-03-07T12:00:00Z,2025,Round,366,401,SC Paderborn 07,Eintracht Braunschweig,1.0,1.0,1.0,1.0,Ended
+4465217,26,2026-03-07T12:00:00Z,2025,Round,454,430,SV Darmstadt 98,Holstein Kiel,2.0,0.0,2.0,0.0,Ended
+4465219,26,2026-03-07T19:30:00Z,2025,Round,343,364,VfL Bochum,FC Kaiserslautern,3.0,2.0,3.0,2.0,Ended
+4465218,26,2026-03-08T12:30:00Z,2025,Round,336,396,Karlsruher,Dynamo Dresden,3.0,3.0,3.0,3.0,Ended
+4464482,26,2026-03-08T12:30:00Z,2025,Round,340,353,Hannover,Greuther Fürth,1.0,2.0,1.0,2.0,Ended
+4464480,26,2026-03-08T12:30:00Z,2025,Round,423,342,Preußen Münster,Hertha Berlin,1.0,2.0,1.0,2.0,Ended
+4464477,26,2026-03-13T17:30:00Z,2025,Round,353,418,Greuther Fürth,SV 07 Elversberg,2.0,0.0,2.0,0.0,Ended
+4464479,26,2026-03-13T17:30:00Z,2025,Round,400,454,FC Magdeburg,SV Darmstadt 98,1.0,1.0,1.0,1.0,Ended
+4464475,26,2026-03-14T12:00:00Z,2025,Round,401,393,Eintracht Braunschweig,Fortuna Düsseldorf,1.0,0.0,1.0,0.0,Ended
+4465213,26,2026-03-14T12:00:00Z,2025,Round,345,366,Arminia Bielefeld,SC Paderborn 07,2.0,2.0,2.0,2.0,Ended
+4465216,26,2026-03-14T12:00:00Z,2025,Round,430,346,Holstein Kiel,FC Nürnberg,2.0,3.0,2.0,3.0,Ended
+4465214,26,2026-03-14T19:30:00Z,2025,Round,342,343,Hertha Berlin,VfL Bochum,1.0,1.0,1.0,1.0,Ended
+4464478,26,2026-03-15T12:30:00Z,2025,Round,364,336,FC Kaiserslautern,Karlsruher,3.0,0.0,3.0,0.0,Ended
+4465212,26,2026-03-15T12:30:00Z,2025,Round,396,423,Dynamo Dresden,Preußen Münster,6.0,0.0,6.0,0.0,Ended
+4464476,26,2026-03-15T12:30:00Z,2025,Round,335,340,Schalke 04,Hannover,2.0,2.0,2.0,2.0,Ended
+4464472,26,2026-03-20T17:30:00Z,2025,Round,340,401,Hannover,Eintracht Braunschweig,1.0,0.0,1.0,0.0,Ended
+4464473,26,2026-03-20T17:30:00Z,2025,Round,336,353,Karlsruher,Greuther Fürth,3.0,1.0,3.0,1.0,Ended
+4464471,26,2026-03-21T12:00:00Z,2025,Round,346,364,FC Nürnberg,FC Kaiserslautern,3.0,0.0,3.0,0.0,Ended
+4465209,26,2026-03-21T12:00:00Z,2025,Round,366,396,SC Paderborn 07,Dynamo Dresden,2.0,1.0,2.0,1.0,Ended
+4465210,26,2026-03-21T12:00:00Z,2025,Round,418,345,SV 07 Elversberg,Arminia Bielefeld,3.0,1.0,3.0,1.0,Ended
+4464470,26,2026-03-21T19:30:00Z,2025,Round,454,335,SV Darmstadt 98,Schalke 04,1.0,1.0,1.0,1.0,Ended
+4465211,26,2026-03-22T12:30:00Z,2025,Round,343,430,VfL Bochum,Holstein Kiel,2.0,3.0,2.0,3.0,Ended
+4464469,26,2026-03-22T12:30:00Z,2025,Round,423,400,Preußen Münster,FC Magdeburg,1.0,3.0,1.0,3.0,Ended
+4464474,26,2026-03-22T12:30:00Z,2025,Round,393,342,Fortuna Düsseldorf,Hertha Berlin,2.0,5.0,2.0,5.0,Ended
+4464468,26,2026-04-04T11:00:00Z,2025,Round,364,393,FC Kaiserslautern,Fortuna Düsseldorf,3.0,0.0,3.0,0.0,Ended
+4465206,26,2026-04-04T11:00:00Z,2025,Round,345,454,Arminia Bielefeld,SV Darmstadt 98,2.0,1.0,2.0,1.0,Ended
+4465207,26,2026-04-04T11:00:00Z,2025,Round,400,343,FC Magdeburg,VfL Bochum,4.0,1.0,4.0,1.0,Ended
+4465205,26,2026-04-04T18:30:00Z,2025,Round,396,342,Dynamo Dresden,Hertha Berlin,0.0,1.0,0.0,1.0,Ended
+4464467,26,2026-04-05T11:30:00Z,2025,Round,340,418,Hannover,SV 07 Elversberg,1.0,1.0,1.0,1.0,Ended
+4464466,26,2026-04-05T11:30:00Z,2025,Round,353,366,Greuther Fürth,SC Paderborn 07,0.0,2.0,0.0,2.0,Ended
+4465208,26,2026-04-05T11:30:00Z,2025,Round,430,423,Holstein Kiel,Preußen Münster,0.0,0.0,0.0,0.0,Ended
+4464464,26,2026-04-05T11:30:00Z,2025,Round,401,346,Eintracht Braunschweig,FC Nürnberg,1.0,1.0,1.0,1.0,Ended
+4464465,26,2026-04-05T11:30:00Z,2025,Round,335,336,Schalke 04,Karlsruher,1.0,0.0,1.0,0.0,Ended
+4465203,26,2026-04-10T16:30:00Z,2025,Round,393,430,Fortuna Düsseldorf,Holstein Kiel,1.0,2.0,1.0,2.0,Ended
+4465202,26,2026-04-10T16:30:00Z,2025,Round,336,345,Karlsruher,Arminia Bielefeld,4.0,1.0,4.0,1.0,Ended
+4464459,26,2026-04-11T11:00:00Z,2025,Round,423,353,Preußen Münster,Greuther Fürth,0.0,0.0,0.0,0.0,Ended
+4464461,26,2026-04-11T11:00:00Z,2025,Round,342,364,Hertha Berlin,FC Kaiserslautern,0.0,1.0,0.0,1.0,Ended
+4465201,26,2026-04-11T11:00:00Z,2025,Round,346,396,FC Nürnberg,Dynamo Dresden,0.0,2.0,0.0,2.0,Ended
+4464460,26,2026-04-11T18:30:00Z,2025,Round,454,340,SV Darmstadt 98,Hannover,0.0,2.0,0.0,2.0,Ended
+4464462,26,2026-04-12T11:30:00Z,2025,Round,366,400,SC Paderborn 07,FC Magdeburg,4.0,3.0,4.0,3.0,Ended
+4464463,26,2026-04-12T11:30:00Z,2025,Round,418,335,SV 07 Elversberg,Schalke 04,1.0,2.0,1.0,2.0,Ended
+4465204,26,2026-04-12T11:30:00Z,2025,Round,343,401,VfL Bochum,Eintracht Braunschweig,4.0,1.0,4.0,1.0,Ended
+4464458,26,2026-04-17T16:30:00Z,2025,Round,418,336,SV 07 Elversberg,Karlsruher,3.0,0.0,3.0,0.0,Ended
+4465200,26,2026-04-17T16:30:00Z,2025,Round,430,364,Holstein Kiel,FC Kaiserslautern,3.0,0.0,3.0,0.0,Ended
+4465199,26,2026-04-18T11:00:00Z,2025,Round,345,346,Arminia Bielefeld,FC Nürnberg,1.0,1.0,1.0,1.0,Ended
+4464457,26,2026-04-18T11:00:00Z,2025,Round,400,393,FC Magdeburg,Fortuna Düsseldorf,2.0,0.0,2.0,0.0,Ended
+4465198,26,2026-04-18T11:00:00Z,2025,Round,396,343,Dynamo Dresden,VfL Bochum,2.0,0.0,2.0,0.0,Ended
+4464456,26,2026-04-18T18:30:00Z,2025,Round,340,366,Hannover,SC Paderborn 07,1.0,1.0,1.0,1.0,Ended
+4464453,26,2026-04-19T11:30:00Z,2025,Round,335,423,Schalke 04,Preußen Münster,4.0,1.0,4.0,1.0,Ended
+4464454,26,2026-04-19T11:30:00Z,2025,Round,401,342,Eintracht Braunschweig,Hertha Berlin,1.0,1.0,1.0,1.0,Ended
+4464455,26,2026-04-19T11:30:00Z,2025,Round,353,454,Greuther Fürth,SV Darmstadt 98,3.0,2.0,3.0,2.0,Ended
+4465196,26,2026-04-24T16:30:00Z,2025,Round,393,396,Fortuna Düsseldorf,Dynamo Dresden,3.0,1.0,3.0,1.0,Ended
+4464451,26,2026-04-24T16:30:00Z,2025,Round,364,401,FC Kaiserslautern,Eintracht Braunschweig,0.0,2.0,0.0,2.0,Ended
+4465195,26,2026-04-25T11:00:00Z,2025,Round,342,430,Hertha Berlin,Holstein Kiel,0.0,1.0,0.0,1.0,Ended
+4464449,26,2026-04-25T11:00:00Z,2025,Round,336,340,Karlsruher,Hannover,1.0,3.0,1.0,3.0,Ended
+4465194,26,2026-04-25T11:00:00Z,2025,Round,423,345,Preußen Münster,Arminia Bielefeld,2.0,3.0,2.0,3.0,Ended
+4464448,26,2026-04-25T18:30:00Z,2025,Round,454,418,SV Darmstadt 98,SV 07 Elversberg,3.0,3.0,3.0,3.0,Ended
+4464450,26,2026-04-26T11:30:00Z,2025,Round,346,400,FC Nürnberg,FC Magdeburg,1.0,0.0,1.0,0.0,Ended
+4464452,26,2026-04-26T11:30:00Z,2025,Round,366,335,SC Paderborn 07,Schalke 04,2.0,3.0,2.0,3.0,Ended
+4465197,26,2026-04-26T11:30:00Z,2025,Round,343,353,VfL Bochum,Greuther Fürth,2.0,1.0,2.0,1.0,Ended
+4465190,26,2026-05-02T11:00:00Z,2025,Round,345,343,Arminia Bielefeld,VfL Bochum,1.0,1.0,1.0,1.0,Ended
+4465192,26,2026-05-02T11:00:00Z,2025,Round,396,364,Dynamo Dresden,FC Kaiserslautern,1.0,0.0,1.0,0.0,Ended
+4465193,26,2026-05-02T11:00:00Z,2025,Round,430,401,Holstein Kiel,Eintracht Braunschweig,2.0,0.0,2.0,0.0,Ended
+4464443,26,2026-05-02T18:30:00Z,2025,Round,335,393,Schalke 04,Fortuna Düsseldorf,1.0,0.0,1.0,0.0,Ended
+4464442,26,2026-05-03T11:30:00Z,2025,Round,353,346,Greuther Fürth,FC Nürnberg,1.0,1.0,1.0,1.0,Ended
+4464444,26,2026-05-03T11:30:00Z,2025,Round,340,423,Hannover,Preußen Münster,3.0,3.0,3.0,3.0,Ended
+4464445,26,2026-05-03T11:30:00Z,2025,Round,336,454,Karlsruher,SV Darmstadt 98,2.0,1.0,2.0,1.0,Ended
+4464446,26,2026-05-03T11:30:00Z,2025,Round,400,342,FC Magdeburg,Hertha Berlin,1.0,0.0,1.0,0.0,Ended
+4464447,26,2026-05-03T11:30:00Z,2025,Round,418,366,SV 07 Elversberg,SC Paderborn 07,5.0,1.0,5.0,1.0,Ended
+4465186,26,2026-05-08T16:30:00Z,2025,Round,364,345,FC Kaiserslautern,Arminia Bielefeld,2.0,0.0,2.0,0.0,Ended
+4464441,26,2026-05-08T16:30:00Z,2025,Round,366,336,SC Paderborn 07,Karlsruher,2.0,2.0,2.0,2.0,Ended
+4465191,26,2026-05-09T11:00:00Z,2025,Round,430,400,Holstein Kiel,FC Magdeburg,1.0,3.0,1.0,3.0,Ended
+4465187,26,2026-05-09T11:00:00Z,2025,Round,401,396,Eintracht Braunschweig,Dynamo Dresden,2.0,1.0,2.0,1.0,Ended
+4465189,26,2026-05-09T11:00:00Z,2025,Round,343,340,VfL Bochum,Hannover,1.0,1.0,1.0,1.0,Ended
+4464439,26,2026-05-09T18:30:00Z,2025,Round,346,335,FC Nürnberg,Schalke 04,3.0,0.0,3.0,0.0,Ended
+4464437,26,2026-05-10T11:30:00Z,2025,Round,342,353,Hertha Berlin,Greuther Fürth,2.0,1.0,2.0,1.0,Ended
+4464438,26,2026-05-10T11:30:00Z,2025,Round,423,454,Preußen Münster,SV Darmstadt 98,1.0,1.0,1.0,1.0,Ended
+4464440,26,2026-05-10T11:30:00Z,2025,Round,393,418,Fortuna Düsseldorf,SV 07 Elversberg,3.0,1.0,3.0,1.0,Ended
+4465188,26,2026-05-17T13:30:00Z,2025,Round,336,343,Karlsruher,VfL Bochum,1.0,2.0,1.0,2.0,Ended
+4465185,26,2026-05-17T13:30:00Z,2025,Round,345,342,Arminia Bielefeld,Hertha Berlin,6.0,1.0,6.0,1.0,Ended
+4465184,26,2026-05-17T13:30:00Z,2025,Round,396,430,Dynamo Dresden,Holstein Kiel,2.0,1.0,2.0,1.0,Ended
+4464436,26,2026-05-17T13:30:00Z,2025,Round,418,423,SV 07 Elversberg,Preußen Münster,3.0,0.0,3.0,0.0,Ended
+4464435,26,2026-05-17T13:30:00Z,2025,Round,400,364,FC Magdeburg,FC Kaiserslautern,0.0,1.0,0.0,1.0,Ended
+4464434,26,2026-05-17T13:30:00Z,2025,Round,340,346,Hannover,FC Nürnberg,3.0,3.0,3.0,3.0,Ended
+4464433,26,2026-05-17T13:30:00Z,2025,Round,454,366,SV Darmstadt 98,SC Paderborn 07,0.0,2.0,0.0,2.0,Ended
+4464432,26,2026-05-17T13:30:00Z,2025,Round,335,401,Schalke 04,Eintracht Braunschweig,1.0,0.0,1.0,0.0,Ended
+4464431,26,2026-05-17T13:30:00Z,2025,Round,353,393,Greuther Fürth,Fortuna Düsseldorf,3.0,0.0,3.0,0.0,Ended
+4715785,26,2026-05-22T18:30:00Z,2025,Round,402,353,Rot-Weiss Essen,Greuther Fürth,1.0,0.0,1.0,0.0,Ended
+4715787,26,2026-05-26T18:30:00Z,2025,Round,353,402,Greuther Fürth,Rot-Weiss Essen,2.0,0.0,2.0,0.0,Ended
+4757071,26,2026-08-07T18:30:00Z,2026,Round,343,342,VfL Bochum,Hertha Berlin,0.0,1.0,0.0,1.0,Ended
+4757078,26,2026-08-08T11:00:00Z,2026,Round,336,345,Karlsruher,Arminia Bielefeld,2.0,1.0,2.0,1.0,Ended
+4757077,26,2026-08-08T11:00:00Z,2026,Round,400,401,FC Magdeburg,Eintracht Braunschweig,1.0,6.0,1.0,6.0,Ended
+4757073,26,2026-08-08T11:00:00Z,2026,Round,454,430,SV Darmstadt 98,Holstein Kiel,2.0,2.0,2.0,2.0,Ended
+4757072,26,2026-08-08T11:00:00Z,2026,Round,434,360,FC Heidenheim,Osnabrück,4.0,3.0,4.0,3.0,Ended
+4757074,26,2026-08-08T18:30:00Z,2026,Round,339,364,Wolfsburg,FC Kaiserslautern,0.0,0.0,0.0,0.0,Ended
+4757070,26,2026-08-09T11:30:00Z,2026,Round,359,353,St. Pauli,Greuther Fürth,1.0,1.0,1.0,1.0,Ended
+4757075,26,2026-08-09T11:30:00Z,2026,Round,9914,340,Energie Cottbus,Hannover,3.0,1.0,3.0,1.0,Ended
+4757076,26,2026-08-09T11:30:00Z,2026,Round,346,396,FC Nürnberg,Dynamo Dresden,3.0,0.0,3.0,0.0,Ended
+4757703,26,2026-08-14T16:30:00Z,2026,Round,401,343,Eintracht Braunschweig,VfL Bochum,0.0,1.0,0.0,1.0,Ended
+4757705,26,2026-08-14T16:30:00Z,2026,Round,430,359,Holstein Kiel,St. Pauli,2.0,2.0,2.0,2.0,Ended
+4757707,26,2026-08-15T11:00:00Z,2026,Round,342,434,Hertha Berlin,FC Heidenheim,4.0,1.0,4.0,1.0,Ended
+4757702,26,2026-08-15T11:00:00Z,2026,Round,353,346,Greuther Fürth,FC Nürnberg,2.0,4.0,2.0,4.0,Ended
+4757701,26,2026-08-15T11:00:00Z,2026,Round,360,400,Osnabrück,FC Magdeburg,0.0,3.0,0.0,3.0,Ended
+4757708,26,2026-08-15T18:30:00Z,2026,Round,364,336,FC Kaiserslautern,Karlsruher,0.0,0.0,0.0,0.0,Ended
+4757704,26,2026-08-16T11:30:00Z,2026,Round,345,9914,Arminia Bielefeld,Energie Cottbus,3.0,0.0,3.0,0.0,Ended
+4757706,26,2026-08-16T11:30:00Z,2026,Round,396,454,Dynamo Dresden,SV Darmstadt 98,1.0,0.0,1.0,0.0,Ended
+4757709,26,2026-08-16T11:30:00Z,2026,Round,340,339,Hannover,Wolfsburg,0.0,1.0,0.0,1.0,Ended
+4757692,26,2026-08-28T16:30:00Z,2026,Round,401,342,Eintracht Braunschweig,Hertha Berlin,3.0,5.0,3.0,5.0,Ended
+4757695,26,2026-08-28T16:30:00Z,2026,Round,343,360,VfL Bochum,Osnabrück,0.0,1.0,0.0,1.0,Ended
+4757699,26,2026-08-29T11:00:00Z,2026,Round,434,396,FC Heidenheim,Dynamo Dresden,5.0,3.0,5.0,3.0,Ended
+4757691,26,2026-08-29T11:00:00Z,2026,Round,9914,353,Energie Cottbus,Greuther Fürth,3.0,4.0,3.0,4.0,Ended
+4757696,26,2026-08-29T11:00:00Z,2026,Round,336,339,Karlsruher,Wolfsburg,2.0,5.0,2.0,5.0,Ended
+4757697,26,2026-08-29T18:30:00Z,2026,Round,346,345,FC Nürnberg,Arminia Bielefeld,4.0,1.0,4.0,1.0,Ended
+4757694,26,2026-08-30T11:30:00Z,2026,Round,400,430,FC Magdeburg,Holstein Kiel,2.0,0.0,2.0,0.0,Ended
+4757698,26,2026-08-30T11:30:00Z,2026,Round,454,340,SV Darmstadt 98,Hannover,0.0,1.0,0.0,1.0,Ended
+4757700,26,2026-08-30T11:30:00Z,2026,Round,359,364,St. Pauli,FC Kaiserslautern,1.0,2.0,1.0,2.0,Ended
+4757685,26,2026-09-04T16:30:00Z,2026,Round,345,359,Arminia Bielefeld,St. Pauli,2.0,2.0,2.0,2.0,Ended
+4757689,26,2026-09-04T16:30:00Z,2026,Round,340,336,Hannover,Karlsruher,2.0,2.0,2.0,2.0,Ended
+4757693,26,2026-09-05T11:00:00Z,2026,Round,364,454,FC Kaiserslautern,SV Darmstadt 98,3.0,0.0,3.0,0.0,Ended
+4757690,26,2026-09-05T11:00:00Z,2026,Round,339,9914,Wolfsburg,Energie Cottbus,4.0,4.0,4.0,4.0,Ended
+4757687,26,2026-09-05T11:00:00Z,2026,Round,430,346,Holstein Kiel,FC Nürnberg,2.0,2.0,2.0,2.0,Ended
+4757686,26,2026-09-05T18:30:00Z,2026,Round,396,343,Dynamo Dresden,VfL Bochum,1.0,2.0,1.0,2.0,Ended
+4757683,26,2026-09-06T11:30:00Z,2026,Round,360,401,Osnabrück,Eintracht Braunschweig,3.0,1.0,3.0,1.0,Ended
+4757684,26,2026-09-06T11:30:00Z,2026,Round,353,434,Greuther Fürth,FC Heidenheim,0.0,1.0,0.0,1.0,Ended
+4757688,26,2026-09-06T11:30:00Z,2026,Round,342,400,Hertha Berlin,FC Magdeburg,2.0,1.0,2.0,1.0,Ended
+4757679,26,2026-09-11T16:30:00Z,2026,Round,346,340,FC Nürnberg,Hannover,2.0,1.0,2.0,1.0,Ended
+4757680,26,2026-09-11T16:30:00Z,2026,Round,454,345,SV Darmstadt 98,Arminia Bielefeld,2.0,1.0,2.0,1.0,Ended
+4757678,26,2026-09-12T11:00:00Z,2026,Round,343,353,VfL Bochum,Greuther Fürth,1.0,1.0,1.0,1.0,Ended
+4757676,26,2026-09-12T11:00:00Z,2026,Round,400,364,FC Magdeburg,FC Kaiserslautern,3.0,0.0,3.0,0.0,Ended
+4757675,26,2026-09-12T11:00:00Z,2026,Round,401,396,Eintracht Braunschweig,Dynamo Dresden,2.0,2.0,2.0,2.0,Ended
+4757682,26,2026-09-12T18:30:00Z,2026,Round,359,339,St. Pauli,Wolfsburg,1.0,0.0,1.0,0.0,Ended
+4757674,26,2026-09-13T11:30:00Z,2026,Round,360,342,Osnabrück,Hertha Berlin,1.0,3.0,1.0,3.0,Ended
+4757677,26,2026-09-13T11:30:00Z,2026,Round,336,9914,Karlsruher,Energie Cottbus,0.0,3.0,0.0,3.0,Ended
+4757681,26,2026-09-13T11:30:00Z,2026,Round,434,430,FC Heidenheim,Holstein Kiel,1.0,0.0,1.0,0.0,Ended
+4757666,26,2026-09-18T16:30:00Z,2026,Round,353,400,Greuther Fürth,FC Magdeburg,1.0,1.0,1.0,1.0,Ended
+4757673,26,2026-09-18T16:30:00Z,2026,Round,339,454,Wolfsburg,SV Darmstadt 98,5.0,1.0,5.0,1.0,Ended
+4757668,26,2026-09-19T11:00:00Z,2026,Round,430,360,Holstein Kiel,Osnabrück,1.0,1.0,1.0,1.0,Ended
+4757670,26,2026-09-19T11:00:00Z,2026,Round,336,346,Karlsruher,FC Nürnberg,0.0,1.0,0.0,1.0,Ended
+4757671,26,2026-09-19T11:00:00Z,2026,Round,364,401,FC Kaiserslautern,Eintracht Braunschweig,1.0,0.0,1.0,0.0,Ended
+4757669,26,2026-09-19T18:30:00Z,2026,Round,396,342,Dynamo Dresden,Hertha Berlin,1.0,2.0,1.0,2.0,Ended
+4757665,26,2026-09-20T11:30:00Z,2026,Round,9914,359,Energie Cottbus,St. Pauli,1.0,1.0,1.0,1.0,Ended
+4757667,26,2026-09-20T11:30:00Z,2026,Round,345,434,Arminia Bielefeld,FC Heidenheim,2.0,2.0,2.0,2.0,Ended
+4757672,26,2026-09-20T11:30:00Z,2026,Round,340,343,Hannover,VfL Bochum,2.0,1.0,2.0,1.0,Ended
+4757657,26,2026-10-09T16:30:00Z,2026,Round,401,430,Eintracht Braunschweig,Holstein Kiel,1.0,0.0,1.0,0.0,Ended
+4757663,26,2026-10-09T16:30:00Z,2026,Round,434,364,FC Heidenheim,FC Kaiserslautern,0.0,0.0,0.0,0.0,Ended
+4757662,26,2026-10-10T11:00:00Z,2026,Round,454,9914,SV Darmstadt 98,Energie Cottbus,3.0,1.0,3.0,1.0,Ended
+4757658,26,2026-10-10T11:00:00Z,2026,Round,400,340,FC Magdeburg,Hannover,3.0,0.0,3.0,0.0,Ended
+4757656,26,2026-10-10T11:00:00Z,2026,Round,360,396,Osnabrück,Dynamo Dresden,1.0,1.0,1.0,1.0,Ended
+4757660,26,2026-10-10T18:30:00Z,2026,Round,346,339,FC Nürnberg,Wolfsburg,4.0,4.0,4.0,4.0,Ended
+4757659,26,2026-10-11T11:30:00Z,2026,Round,343,345,VfL Bochum,Arminia Bielefeld,0.0,1.0,0.0,1.0,Ended
+4757661,26,2026-10-11T11:30:00Z,2026,Round,342,353,Hertha Berlin,Greuther Fürth,2.0,1.0,2.0,1.0,Ended
+4757664,26,2026-10-11T11:30:00Z,2026,Round,359,336,St. Pauli,Karlsruher,2.0,0.0,2.0,0.0,Ended
+4757647,26,2026-10-16T16:30:00Z,2026,Round,9914,346,Energie Cottbus,FC Nürnberg,1.0,1.0,1.0,1.0,Ended
+4757650,26,2026-10-16T16:30:00Z,2026,Round,430,342,Holstein Kiel,Hertha Berlin,0.0,0.0,0.0,0.0,Ended
+4757648,26,2026-10-17T11:00:00Z,2026,Round,353,401,Greuther Fürth,Eintracht Braunschweig,2.0,0.0,2.0,0.0,Ended
+4757653,26,2026-10-17T11:00:00Z,2026,Round,364,343,FC Kaiserslautern,VfL Bochum,2.0,0.0,2.0,0.0,Ended
+4757655,26,2026-10-17T11:00:00Z,2026,Round,339,434,Wolfsburg,FC Heidenheim,3.0,1.0,3.0,1.0,Ended
+4757654,26,2026-10-17T18:30:00Z,2026,Round,340,359,Hannover,St. Pauli,1.0,1.0,1.0,1.0,Ended
+4757649,26,2026-10-18T11:30:00Z,2026,Round,345,360,Arminia Bielefeld,Osnabrück,2.0,1.0,2.0,1.0,Ended
+4757651,26,2026-10-18T11:30:00Z,2026,Round,396,400,Dynamo Dresden,FC Magdeburg,2.0,0.0,2.0,0.0,Ended
+4757652,26,2026-10-18T11:30:00Z,2026,Round,336,454,Karlsruher,SV Darmstadt 98,4.0,0.0,4.0,0.0,Ended
+4757641,26,2026-10-23T16:30:00Z,2026,Round,343,339,VfL Bochum,Wolfsburg,1.0,1.0,1.0,1.0,Ended
+4757644,26,2026-10-23T16:30:00Z,2026,Round,454,359,SV Darmstadt 98,St. Pauli,0.0,0.0,0.0,0.0,Ended
+4757646,26,2026-10-24T11:00:00Z,2026,Round,434,9914,FC Heidenheim,Energie Cottbus,1.0,1.0,1.0,1.0,Ended
+4757645,26,2026-10-24T11:00:00Z,2026,Round,342,345,Hertha Berlin,Arminia Bielefeld,1.0,0.0,1.0,0.0,Ended
+4757640,26,2026-10-24T11:00:00Z,2026,Round,400,336,FC Magdeburg,Karlsruher,6.0,1.0,6.0,1.0,Ended
+4757642,26,2026-10-24T18:30:00Z,2026,Round,346,364,FC Nürnberg,FC Kaiserslautern,0.0,1.0,0.0,1.0,Ended
+4757637,26,2026-10-25T12:30:00Z,2026,Round,360,353,Osnabrück,Greuther Fürth,3.0,0.0,3.0,0.0,Ended
+4757639,26,2026-10-25T12:30:00Z,2026,Round,401,340,Eintracht Braunschweig,Hannover,2.0,0.0,2.0,0.0,Ended
+4757643,26,2026-10-25T12:30:00Z,2026,Round,430,396,Holstein Kiel,Dynamo Dresden,3.0,0.0,3.0,0.0,Ended
+4757629,26,2026-10-30T17:30:00Z,2026,Round,9914,343,Energie Cottbus,VfL Bochum,1.0,2.0,1.0,2.0,Ended
+4757631,26,2026-10-30T17:30:00Z,2026,Round,345,401,Arminia Bielefeld,Eintracht Braunschweig,3.0,1.0,3.0,1.0,Ended
+4757636,26,2026-10-31T12:00:00Z,2026,Round,339,360,Wolfsburg,Osnabrück,2.0,0.0,2.0,0.0,Ended
+4757634,26,2026-10-31T12:00:00Z,2026,Round,454,400,SV Darmstadt 98,FC Magdeburg,1.0,1.0,1.0,1.0,Ended
+4757633,26,2026-10-31T12:00:00Z,2026,Round,364,342,FC Kaiserslautern,Hertha Berlin,0.0,3.0,0.0,3.0,Ended
+4757632,26,2026-10-31T19:30:00Z,2026,Round,336,434,Karlsruher,FC Heidenheim,2.0,1.0,2.0,1.0,Ended
+4757630,26,2026-11-01T12:30:00Z,2026,Round,353,430,Greuther Fürth,Holstein Kiel,1.0,0.0,1.0,0.0,Ended
+4757635,26,2026-11-01T12:30:00Z,2026,Round,340,396,Hannover,Dynamo Dresden,2.0,1.0,2.0,1.0,Ended
+4757638,26,2026-11-01T12:30:00Z,2026,Round,359,346,St. Pauli,FC Nürnberg,1.0,3.0,1.0,3.0,Ended
+4757621,26,2026-11-06T17:30:00Z,2026,Round,401,9914,Eintracht Braunschweig,Energie Cottbus,0.0,0.0,0.0,0.0,Ended
+4757624,26,2026-11-06T17:30:00Z,2026,Round,396,353,Dynamo Dresden,Greuther Fürth,3.0,0.0,3.0,0.0,Ended
+4757626,26,2026-11-07T12:00:00Z,2026,Round,346,454,FC Nürnberg,SV Darmstadt 98,2.0,0.0,2.0,0.0,Ended
+4757623,26,2026-11-07T12:00:00Z,2026,Round,430,345,Holstein Kiel,Arminia Bielefeld,1.0,2.0,1.0,2.0,Ended
+4757620,26,2026-11-07T12:00:00Z,2026,Round,360,364,Osnabrück,FC Kaiserslautern,0.0,1.0,0.0,1.0,Ended
+4757627,26,2026-11-07T19:30:00Z,2026,Round,342,339,Hertha Berlin,Wolfsburg,2.0,1.0,2.0,1.0,Ended
+4757622,26,2026-11-08T12:30:00Z,2026,Round,400,359,FC Magdeburg,St. Pauli,4.0,1.0,4.0,1.0,Ended
+4757625,26,2026-11-08T12:30:00Z,2026,Round,343,336,VfL Bochum,Karlsruher,3.0,2.0,3.0,2.0,Ended
+4757628,26,2026-11-08T12:30:00Z,2026,Round,434,340,FC Heidenheim,Hannover,2.0,2.0,2.0,2.0,Ended
+4757612,26,2026-11-20T17:30:00Z,2026,Round,345,400,Arminia Bielefeld,FC Magdeburg,1.0,2.0,1.0,2.0,Ended
+4757616,26,2026-11-20T17:30:00Z,2026,Round,454,434,SV Darmstadt 98,FC Heidenheim,3.0,1.0,3.0,1.0,Ended
+4757619,26,2026-11-21T12:00:00Z,2026,Round,339,430,Wolfsburg,Holstein Kiel,3.0,0.0,3.0,0.0,Ended
+4757617,26,2026-11-21T12:00:00Z,2026,Round,340,353,Hannover,Greuther Fürth,2.0,1.0,2.0,1.0,Ended
+4757615,26,2026-11-21T12:00:00Z,2026,Round,346,401,FC Nürnberg,Eintracht Braunschweig,1.0,2.0,1.0,2.0,Ended
+4757618,26,2026-11-21T19:30:00Z,2026,Round,359,343,St. Pauli,VfL Bochum,2.0,0.0,2.0,0.0,Ended
+4757611,26,2026-11-22T12:30:00Z,2026,Round,9914,342,Energie Cottbus,Hertha Berlin,0.0,4.0,0.0,4.0,Ended
+4757613,26,2026-11-22T12:30:00Z,2026,Round,336,360,Karlsruher,Osnabrück,0.0,0.0,0.0,0.0,Ended
+4757614,26,2026-11-22T12:30:00Z,2026,Round,364,396,FC Kaiserslautern,Dynamo Dresden,2.0,2.0,2.0,2.0,Ended
+4757608,26,2026-11-27T17:30:00Z,2026,Round,343,454,VfL Bochum,SV Darmstadt 98,2.0,0.0,2.0,0.0,Ended
+4757610,26,2026-11-27T17:30:00Z,2026,Round,434,346,FC Heidenheim,FC Nürnberg,3.0,1.0,3.0,1.0,Ended
+4757609,26,2026-11-28T12:00:00Z,2026,Round,342,336,Hertha Berlin,Karlsruher,4.0,0.0,4.0,0.0,Ended
+4757607,26,2026-11-28T12:00:00Z,2026,Round,396,359,Dynamo Dresden,St. Pauli,2.0,1.0,2.0,1.0,Ended
+4757606,26,2026-11-28T12:00:00Z,2026,Round,430,364,Holstein Kiel,FC Kaiserslautern,3.0,0.0,3.0,0.0,Ended
+4757602,26,2026-11-28T19:30:00Z,2026,Round,360,340,Osnabrück,Hannover,0.0,1.0,0.0,1.0,Ended
+4757603,26,2026-11-29T12:30:00Z,2026,Round,353,345,Greuther Fürth,Arminia Bielefeld,0.0,0.0,0.0,0.0,Ended
+4757604,26,2026-11-29T12:30:00Z,2026,Round,401,339,Eintracht Braunschweig,Wolfsburg,1.0,1.0,1.0,1.0,Ended
+4757605,26,2026-11-29T12:30:00Z,2026,Round,400,9914,FC Magdeburg,Energie Cottbus,2.0,1.0,2.0,1.0,Ended
+4757593,26,2026-12-04T17:30:00Z,2026,Round,9914,360,Energie Cottbus,Osnabrück,2.0,1.0,2.0,1.0,Ended
+4757594,26,2026-12-04T17:30:00Z,2026,Round,345,396,Arminia Bielefeld,Dynamo Dresden,0.0,0.0,0.0,0.0,Ended
+4757597,26,2026-12-05T12:00:00Z,2026,Round,364,353,FC Kaiserslautern,Greuther Fürth,3.0,2.0,3.0,2.0,Ended
+4757596,26,2026-12-05T12:00:00Z,2026,Round,346,343,FC Nürnberg,VfL Bochum,1.0,3.0,1.0,3.0,Ended
+4757595,26,2026-12-05T12:00:00Z,2026,Round,336,430,Karlsruher,Holstein Kiel,0.0,1.0,0.0,1.0,Ended
+4757599,26,2026-12-05T19:30:00Z,2026,Round,340,342,Hannover,Hertha Berlin,3.0,3.0,3.0,3.0,Ended
+4757598,26,2026-12-06T12:30:00Z,2026,Round,454,401,SV Darmstadt 98,Eintracht Braunschweig,1.0,0.0,1.0,0.0,Ended
+4757600,26,2026-12-06T12:30:00Z,2026,Round,359,434,St. Pauli,FC Heidenheim,2.0,1.0,2.0,1.0,Ended
+4757601,26,2026-12-06T12:30:00Z,2026,Round,339,400,Wolfsburg,FC Magdeburg,0.0,3.0,0.0,3.0,Ended
+4757587,26,2026-12-11T17:30:00Z,2026,Round,400,346,FC Magdeburg,FC Nürnberg,1.0,1.0,1.0,1.0,Ended
+4757588,26,2026-12-11T17:30:00Z,2026,Round,345,364,Arminia Bielefeld,FC Kaiserslautern,2.0,2.0,2.0,2.0,Ended
+4757589,26,2026-12-12T12:00:00Z,2026,Round,430,340,Holstein Kiel,Hannover,4.0,0.0,4.0,0.0,Ended
+4757592,26,2026-12-12T12:00:00Z,2026,Round,342,454,Hertha Berlin,SV Darmstadt 98,1.0,1.0,1.0,1.0,Ended
+4757586,26,2026-12-12T12:00:00Z,2026,Round,401,336,Eintracht Braunschweig,Karlsruher,4.0,2.0,4.0,2.0,Ended
+4757590,26,2026-12-12T19:30:00Z,2026,Round,396,9914,Dynamo Dresden,Energie Cottbus,3.0,0.0,3.0,0.0,Ended
+4757585,26,2026-12-13T12:30:00Z,2026,Round,353,339,Greuther Fürth,Wolfsburg,0.0,2.0,0.0,2.0,Ended
+4757584,26,2026-12-13T12:30:00Z,2026,Round,360,359,Osnabrück,St. Pauli,0.0,0.0,0.0,0.0,Ended
+4757591,26,2026-12-13T12:30:00Z,2026,Round,343,434,VfL Bochum,FC Heidenheim,4.0,2.0,4.0,2.0,Ended

@@ -171,7 +171,7 @@ def _load_goal_api_competition(code: str, season: int) -> pd.DataFrame:
         if not path.exists():
             raise
         st.warning(
-            f"⏳ {config.COMPETITIONS.get(code, code)}: no se pudo actualizar desde Goal API "
+            f"⏳ {config.competition_name(code)}: no se pudo actualizar desde Goal API "
             f"({e}). Se muestran los últimos datos guardados."
         )
         return pd.read_csv(path)
@@ -432,6 +432,17 @@ def load_day_predictions(fecha_iso: str) -> pd.DataFrame:
             frames.append(amistosos.assign(competition="AMI", competition_name="Amistoso internacional"))
     except Exception:
         pass
+    if not frames and not fecha_iso:
+        return pd.DataFrame()
+    # Copas nacionales (dic-2026): Copa del Rey, FA Cup, EFL Cup, Coppa Italia,
+    # DFB-Pokal y Coupe de France, con el modelo por categoría (src/cup_model.py).
+    try:
+        from src import cup_model
+        copas = cup_model.day_predictions(fecha_iso)
+        if not copas.empty:
+            frames.append(copas)
+    except Exception:
+        pass
     if not frames:
         return pd.DataFrame()
 
@@ -668,12 +679,13 @@ def parlays_with_real_odds(df: pd.DataFrame, only_colombia: bool = True,
     comp_por_partido = {(r.home_team, r.away_team): r.competition for r in df.itertuples()}
     comps = {comp_por_partido.get((l.home_team, l.away_team)) for p in base for l in p.legs}
     tablas, avisos, restante = {}, [], None
-    for code in sorted(c for c in comps if c in odds_api.SPORT_KEYS):
+    for code in sorted(c for c in comps if c in odds_api.SPORT_KEYS or c in scores365.CUP_COMPETITION_IDS):
         desde, hasta = odds_window(df[df["competition"] == code])
-        eventos, rest, error = load_odds_table(code, desde, hasta, paid_fallback and bool(ODDS_KEY))
+        eventos, rest, error = load_odds_table(code, desde, hasta, paid_fallback and bool(ODDS_KEY)
+                                               and code not in scores365.CUP_COMPETITION_IDS)
         restante = rest if rest is not None else restante
         if error:
-            avisos.append(f"{config.COMPETITIONS.get(code, code)}: {error}")
+            avisos.append(f"{config.competition_name(code)}: {error}")
         else:
             tablas[code] = eventos
     if restante is not None:
@@ -1524,7 +1536,7 @@ with tab_jornada:
         )
         filas = []
         for comp, grupo in resolved.groupby("competition"):
-            fila = {"Liga": config.COMPETITIONS.get(comp, comp)}
+            fila = {"Liga": config.competition_name(comp)}
             for label, columna in MARKETS:
                 if columna == "hit":
                     serie = grupo["hit"]  # ya convertida arriba
@@ -1830,12 +1842,13 @@ def _analizar_tips(fecha_tips, solo_colombia: bool) -> dict:
     hasta = (inicio_local + pd.Timedelta(days=1)).astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     eventos_por_comp, restante = {}, None
     for code in (dia["competition"].unique() if not dia.empty else []):
-        if code not in odds_api.SPORT_KEYS:
+        copa = code in scores365.CUP_COMPETITION_IDS  # copas: solo 365 (BWIN), sin The Odds API
+        if code not in odds_api.SPORT_KEYS and not copa:
             continue  # amistosos: sin competición mapeada -> cuota manual
-        eventos, rest, error = load_odds_table(code, desde, hasta, bool(ODDS_KEY))
+        eventos, rest, error = load_odds_table(code, desde, hasta, bool(ODDS_KEY) and not copa)
         restante = rest if rest is not None else restante
         if error:
-            avisos.append(f"⚠ {config.COMPETITIONS.get(code, code)}: {error}")
+            avisos.append(f"⚠ {config.competition_name(code)}: {error}")
             continue
         eventos_por_comp[code] = eventos
 
@@ -2542,7 +2555,7 @@ def _render_detail(long: pd.DataFrame, caption: str | None = None) -> None:
     if detalle.empty:
         st.caption("Sin predicciones para ese detalle.")
         return
-    detalle["Liga"] = detalle["Liga"].map(lambda c: config.COMPETITIONS.get(c, c))
+    detalle["Liga"] = detalle["Liga"].map(lambda c: config.competition_name(c))
     st.dataframe(detalle, hide_index=True, width="stretch", column_config={
         "Prob.": st.column_config.NumberColumn("Prob. del pick", format="%.0f%%",
                                                help="Probabilidad que el modelo le daba a su pick."),
@@ -2564,7 +2577,7 @@ def _league_multiselect(container, label: str, opciones: list, key: str) -> list
         st.session_state[key] = [c for c in st.session_state[key] if c in opciones] + nuevas
     st.session_state[vistas_key] = list(opciones)
     return container.multiselect(label, opciones, default=None if key in st.session_state else opciones, key=key,
-                                 format_func=lambda c: config.COMPETITIONS.get(c, c))
+                                 format_func=lambda c: config.competition_name(c))
 
 
 def _min_sample_slider(label: str, conteos: pd.Series, defecto: int, key: str, help: str | None = None,
@@ -2598,7 +2611,7 @@ def _render_strengths_map(datos: pd.DataFrame) -> None:
     if mapa.empty:
         st.caption("Ninguna combinación llega a ese mínimo en el filtro.")
         return
-    mapa["liga"] = mapa["competition"].map(lambda c: config.COMPETITIONS.get(c, c))
+    mapa["liga"] = mapa["competition"].map(lambda c: config.competition_name(c))
     mapa["etiqueta"] = [f"{a:.0f}% · {n}" for a, n in zip(mapa["acierto_pct"], mapa["predicciones"])]
     tope = max(15.0, float(mapa["diferencia"].abs().max()))
     # Cuadrícula de celdas que se pueden cliquear (pedido del usuario: clic en una
@@ -3169,12 +3182,12 @@ with tab_reportes:
         with t_liga:
             tabla = reports.summarize(datos, ["competition"])
             if not tabla.empty:
-                tabla["competition"] = tabla["competition"].map(lambda c: config.COMPETITIONS.get(c, c))
+                tabla["competition"] = tabla["competition"].map(lambda c: config.competition_name(c))
                 st.altair_chart(_bars_vs_expected(tabla, "competition", "Liga"), use_container_width=True)
                 _summary_table(tabla.sort_values("acierto_pct", ascending=False), "competition", "Liga")
                 ligas_det = sorted(datos["competition"].dropna().unique())
                 liga_det = st.selectbox("Ver el detalle de predicciones de la liga", ligas_det, key="rep_liga_detalle",
-                                        format_func=lambda c: config.COMPETITIONS.get(c, c))
+                                        format_func=lambda c: config.competition_name(c))
                 _render_detail(datos[datos["competition"] == liga_det], PICK_NOTE)
 
         with t_equipo:
@@ -3325,7 +3338,7 @@ def _render_special_detail(picks: pd.DataFrame) -> None:
         return
     d = picks.sort_values("utc_date", ascending=False).copy()
     d["Día"] = d["utc_date"].map(lambda x: to_bogota(x).strftime("%Y-%m-%d") if to_bogota(x) else str(x)[:10])
-    d["Liga"] = d["competition"].map(lambda c: config.COMPETITIONS.get(c, c))
+    d["Liga"] = d["competition"].map(lambda c: config.competition_name(c))
     d["Partido"] = d["home_team"] + " vs " + d["away_team"]
     d["Resultado"] = d["gano"].map(lambda g: "✔ acertado" if g == 1 else ("✘ fallado" if g == 0 else "↺ devuelto"))
     st.dataframe(d[["Día", "Partido", "marcador", "Resultado", "prob", "cuota", "mercado", "Liga"]],
@@ -3465,7 +3478,7 @@ def render_advanced_tab() -> None:
         if mapa.empty:
             st.caption("Ninguna combinación llega a ese mínimo.")
         else:
-            mapa["liga"] = mapa["competition"].map(lambda c: config.COMPETITIONS.get(c, c))
+            mapa["liga"] = mapa["competition"].map(lambda c: config.competition_name(c))
             mapa["etiqueta"] = [f"{a:.0f}% · {n}" for a, n in zip(mapa["acierto_pct"], mapa["picks"])]
             filas_l = sorted(mapa["liga"].unique())
             cols_m = [m for m in elegidos if m in set(mapa["mercado"])]
@@ -3511,7 +3524,7 @@ def render_advanced_tab() -> None:
             if solo_consistentes:
                 p = p[(p["primera_mitad_pct"] >= umbral * 100) & (p["segunda_mitad_pct"] >= umbral * 100)]
             p = p.sort_values(["piso_pct", "picks"], ascending=False)
-            p["competition"] = p["competition"].map(lambda c: config.COMPETITIONS.get(c, c))
+            p["competition"] = p["competition"].map(lambda c: config.competition_name(c))
             columnas_eq = ["equipo", "mercado", "picks", "acierto_pct", "primera_mitad_pct", "segunda_mitad_pct",
                            "piso_pct", "esperado_pct", "competition", "familia"]
             st.dataframe(p[columnas_eq], hide_index=True, width="stretch", column_config={
@@ -3549,7 +3562,7 @@ def render_advanced_tab() -> None:
             v = gol[gol["goles"] >= min_goles]
             if equipos_g:
                 v = v[v["equipo"].isin(equipos_g)]
-            v = v.assign(competition=v["competition"].map(lambda c: config.COMPETITIONS.get(c, c)))
+            v = v.assign(competition=v["competition"].map(lambda c: config.competition_name(c)))
             st.dataframe(v.head(200), hide_index=True, width="stretch", column_config={
                 "competition": "Liga", "equipo": "Equipo", "player": "Jugador", "goles": "Goles",
                 "partidos_con_gol": "Partidos con gol", "penales": "De penal",
@@ -3600,7 +3613,7 @@ def _render_special_upcoming(cand: pd.DataFrame, resumen: pd.DataFrame, umbral: 
     picks["valor"] = 100 * (picks["prob_ajustada"] * picks["cuota"] - 1)
     picks["Hora"] = picks["utc_date"].map(lambda x: to_bogota(x).strftime("%H:%M") if to_bogota(x) else "")
     picks["Partido"] = picks["home_team"] + " vs " + picks["away_team"]
-    picks["Liga"] = picks["competition"].map(lambda c: config.COMPETITIONS.get(c, c))
+    picks["Liga"] = picks["competition"].map(lambda c: config.competition_name(c))
     picks = picks.sort_values(["valor", "prob_ajustada"], ascending=False, na_position="last")
     picks["que_es"] = picks["mercado"].map(special_markets.market_help)
     st.dataframe(picks[["Hora", "Liga", "Partido", "favorito", "mercado", "veredicto", "prob", "prob_ajustada",

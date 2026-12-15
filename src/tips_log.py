@@ -286,6 +286,13 @@ def _final_scores(code: str, dia: str) -> list[dict]:
         hg, ag = scores365._score(g.get("homeCompetitor")), scores365._score(g.get("awayCompetitor"))
         if hg is None or ag is None:
             continue
+        # Copa con prórroga o penales: las apuestas se liquidan a los 90'.
+        if code in scores365.CUP_COMPETITION_IDS and str(g.get("shortStatusText") or "") not in ("Ended", "FT"):
+            from .domestic_cups import _score_90
+            h90, a90 = _score_90(int(g["id"]))
+            if h90 is None or a90 is None:
+                continue
+            hg, ag = h90, a90
         eventos.append({"home_team": (g.get("homeCompetitor") or {}).get("name"),
                         "away_team": (g.get("awayCompetitor") or {}).get("name"),
                         "commence_time": scores365._utc(g.get("startTime")), "hg": hg, "ag": ag,
@@ -332,7 +339,9 @@ def resolve(now: datetime | None = None) -> int:
             dia = inicio[i].strftime("%Y-%m-%d")
             clave = (r["competition"], dia)
             if clave not in cache:
-                cache[clave] = _final_scores(r["competition"], dia) if r["competition"] in scores365.COMPETITION_IDS else []
+                cache[clave] = _final_scores(r["competition"], dia) if (
+                    r["competition"] in scores365.COMPETITION_IDS
+                    or r["competition"] in scores365.CUP_COMPETITION_IDS) else []
             ev = find_event(cache[clave], r["home_team"], r["away_team"], r["utc_date"]) if cache[clave] else None
             if ev:
                 stats = None

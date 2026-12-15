@@ -1,0 +1,757 @@
+game_id,comp_id,fecha,temporada,ronda,home_id,away_id,home,away,hg,ag,hg90,ag90,estado
+4147172,7,2024-12-15T14:00:00Z,2024,Round,38,10,Brighton,Crystal Palace,1.0,3.0,1.0,3.0,Ended
+4147175,7,2024-12-15T16:30:00Z,2024,Round,110,105,Manchester City,Manchester United,1.0,2.0,1.0,2.0,Ended
+4147173,7,2024-12-15T19:00:00Z,2024,Round,106,63,Chelsea,Brentford,2.0,1.0,2.0,1.0,Ended
+4147178,7,2024-12-15T19:00:00Z,2024,Round,21,114,Southampton,Tottenham,0.0,5.0,0.0,5.0,Ended
+4147170,7,2024-12-16T20:00:00Z,2024,Round,50,113,Bournemouth,West Ham United,1.0,1.0,1.0,1.0,Ended
+4147180,7,2024-12-21T12:30:00Z,2024,Round,109,110,Aston Villa,Manchester City,2.0,1.0,2.0,1.0,Ended
+4147181,7,2024-12-21T15:00:00Z,2024,Round,63,29,Brentford,Nottingham Forest,0.0,2.0,0.0,2.0,Ended
+4147185,7,2024-12-21T15:00:00Z,2024,Round,9,116,Ipswich,Newcastle United,0.0,4.0,0.0,4.0,Ended
+4147189,7,2024-12-21T15:00:00Z,2024,Round,113,38,West Ham United,Brighton,1.0,1.0,1.0,1.0,Ended
+4147182,7,2024-12-21T17:30:00Z,2024,Round,10,104,Crystal Palace,Arsenal,1.0,5.0,1.0,5.0,Ended
+4147187,7,2024-12-22T14:00:00Z,2024,Round,105,50,Manchester United,Bournemouth,0.0,3.0,0.0,3.0,Ended
+4147186,7,2024-12-22T14:00:00Z,2024,Round,22,15,Leicester City,Wolves,0.0,3.0,0.0,3.0,Ended
+4147183,7,2024-12-22T14:00:00Z,2024,Round,107,106,Everton,Chelsea,0.0,0.0,0.0,0.0,Ended
+4147184,7,2024-12-22T14:00:00Z,2024,Round,120,21,Fulham,Southampton,0.0,0.0,0.0,0.0,Ended
+4147188,7,2024-12-22T16:30:00Z,2024,Round,114,108,Tottenham,Liverpool,3.0,6.0,3.0,6.0,Ended
+4147195,7,2024-12-26T12:30:00Z,2024,Round,110,107,Manchester City,Everton,1.0,1.0,1.0,1.0,Ended
+4147198,7,2024-12-26T15:00:00Z,2024,Round,21,113,Southampton,West Ham United,0.0,1.0,0.0,1.0,Ended
+4147190,7,2024-12-26T15:00:00Z,2024,Round,50,10,Bournemouth,Crystal Palace,0.0,0.0,0.0,0.0,Ended
+4147193,7,2024-12-26T15:00:00Z,2024,Round,106,120,Chelsea,Fulham,1.0,2.0,1.0,2.0,Ended
+4147196,7,2024-12-26T15:00:00Z,2024,Round,116,109,Newcastle United,Aston Villa,3.0,0.0,3.0,0.0,Ended
+4147197,7,2024-12-26T15:00:00Z,2024,Round,29,114,Nottingham Forest,Tottenham,1.0,0.0,1.0,0.0,Ended
+4147199,7,2024-12-26T17:30:00Z,2024,Round,15,105,Wolves,Manchester United,2.0,0.0,2.0,0.0,Ended
+4147194,7,2024-12-26T20:00:00Z,2024,Round,108,22,Liverpool,Leicester City,3.0,1.0,3.0,1.0,Ended
+4147192,7,2024-12-27T19:30:00Z,2024,Round,38,63,Brighton,Brentford,0.0,0.0,0.0,0.0,Ended
+4147191,7,2024-12-27T20:15:00Z,2024,Round,104,9,Arsenal,Ipswich,1.0,0.0,1.0,0.0,Ended
+4147206,7,2024-12-29T14:30:00Z,2024,Round,22,110,Leicester City,Manchester City,0.0,2.0,0.0,2.0,Ended
+4147202,7,2024-12-29T15:00:00Z,2024,Round,10,21,Crystal Palace,Southampton,2.0,1.0,2.0,1.0,Ended
+4147203,7,2024-12-29T15:00:00Z,2024,Round,107,29,Everton,Nottingham Forest,0.0,2.0,0.0,2.0,Ended
+4147204,7,2024-12-29T15:00:00Z,2024,Round,120,50,Fulham,Bournemouth,2.0,2.0,2.0,2.0,Ended
+4147208,7,2024-12-29T15:00:00Z,2024,Round,114,15,Tottenham,Wolves,2.0,2.0,2.0,2.0,Ended
+4147209,7,2024-12-29T17:15:00Z,2024,Round,113,108,West Ham United,Liverpool,0.0,5.0,0.0,5.0,Ended
+4147200,7,2024-12-30T19:45:00Z,2024,Round,109,38,Aston Villa,Brighton,2.0,2.0,2.0,2.0,Ended
+4147205,7,2024-12-30T19:45:00Z,2024,Round,9,106,Ipswich,Chelsea,2.0,0.0,2.0,0.0,Ended
+4147207,7,2024-12-30T20:00:00Z,2024,Round,105,116,Manchester United,Newcastle United,0.0,2.0,0.0,2.0,Ended
+4147201,7,2025-01-01T17:30:00Z,2024,Round,63,104,Brentford,Arsenal,1.0,3.0,1.0,3.0,Ended
+4147218,7,2025-01-04T12:30:00Z,2024,Round,114,116,Tottenham,Newcastle United,1.0,2.0,1.0,2.0,Ended
+4147210,7,2025-01-04T15:00:00Z,2024,Round,50,107,Bournemouth,Everton,1.0,0.0,1.0,0.0,Ended
+4147211,7,2025-01-04T15:00:00Z,2024,Round,109,22,Aston Villa,Leicester City,2.0,1.0,2.0,1.0,Ended
+4147213,7,2025-01-04T15:00:00Z,2024,Round,10,106,Crystal Palace,Chelsea,1.0,1.0,1.0,1.0,Ended
+4147216,7,2025-01-04T15:00:00Z,2024,Round,110,113,Manchester City,West Ham United,4.0,1.0,4.0,1.0,Ended
+4147217,7,2025-01-04T15:00:00Z,2024,Round,21,63,Southampton,Brentford,0.0,5.0,0.0,5.0,Ended
+4147212,7,2025-01-04T17:30:00Z,2024,Round,38,104,Brighton,Arsenal,1.0,1.0,1.0,1.0,Ended
+4147214,7,2025-01-05T14:00:00Z,2024,Round,120,9,Fulham,Ipswich,2.0,2.0,2.0,2.0,Ended
+4147215,7,2025-01-05T16:30:00Z,2024,Round,108,105,Liverpool,Manchester United,2.0,2.0,2.0,2.0,Ended
+4147219,7,2025-01-06T20:00:00Z,2024,Round,15,29,Wolves,Nottingham Forest,0.0,3.0,0.0,3.0,Ended
+4147227,7,2025-01-14T19:30:00Z,2024,Round,106,50,Chelsea,Bournemouth,2.0,2.0,2.0,2.0,Ended
+4147226,7,2025-01-14T19:30:00Z,2024,Round,113,120,West Ham United,Fulham,3.0,2.0,3.0,2.0,Ended
+4147221,7,2025-01-14T19:30:00Z,2024,Round,63,110,Brentford,Manchester City,2.0,2.0,2.0,2.0,Ended
+4147225,7,2025-01-14T20:00:00Z,2024,Round,29,108,Nottingham Forest,Liverpool,1.0,1.0,1.0,1.0,Ended
+4147222,7,2025-01-15T19:30:00Z,2024,Round,107,109,Everton,Aston Villa,0.0,1.0,0.0,1.0,Ended
+4147224,7,2025-01-15T19:30:00Z,2024,Round,22,10,Leicester City,Crystal Palace,0.0,2.0,0.0,2.0,Ended
+4147229,7,2025-01-15T19:30:00Z,2024,Round,116,15,Newcastle United,Wolves,3.0,0.0,3.0,0.0,Ended
+4147220,7,2025-01-15T20:00:00Z,2024,Round,104,114,Arsenal,Tottenham,2.0,1.0,2.0,1.0,Ended
+4147223,7,2025-01-16T19:30:00Z,2024,Round,9,38,Ipswich,Brighton,0.0,2.0,0.0,2.0,Ended
+4147228,7,2025-01-16T20:00:00Z,2024,Round,105,21,Manchester United,Southampton,3.0,1.0,3.0,1.0,Ended
+4147237,7,2025-01-18T12:30:00Z,2024,Round,116,50,Newcastle United,Bournemouth,1.0,4.0,1.0,4.0,Ended
+4147241,7,2025-01-18T15:00:00Z,2024,Round,113,10,West Ham United,Crystal Palace,0.0,2.0,0.0,2.0,Ended
+4147231,7,2025-01-18T15:00:00Z,2024,Round,63,108,Brentford,Liverpool,0.0,2.0,0.0,2.0,Ended
+4147235,7,2025-01-18T15:00:00Z,2024,Round,22,120,Leicester City,Fulham,0.0,2.0,0.0,2.0,Ended
+4147230,7,2025-01-18T17:30:00Z,2024,Round,104,109,Arsenal,Aston Villa,2.0,2.0,2.0,2.0,Ended
+4147233,7,2025-01-19T14:00:00Z,2024,Round,107,114,Everton,Tottenham,3.0,2.0,3.0,2.0,Ended
+4147236,7,2025-01-19T14:00:00Z,2024,Round,105,38,Manchester United,Brighton,1.0,3.0,1.0,3.0,Ended
+4147238,7,2025-01-19T14:00:00Z,2024,Round,29,21,Nottingham Forest,Southampton,3.0,2.0,3.0,2.0,Ended
+4147234,7,2025-01-19T16:30:00Z,2024,Round,9,110,Ipswich,Manchester City,0.0,6.0,0.0,6.0,Ended
+4147232,7,2025-01-20T20:00:00Z,2024,Round,106,15,Chelsea,Wolves,3.0,1.0,3.0,1.0,Ended
+4147247,7,2025-01-25T15:00:00Z,2024,Round,21,116,Southampton,Newcastle United,1.0,3.0,1.0,3.0,Ended
+4147245,7,2025-01-25T15:00:00Z,2024,Round,108,9,Liverpool,Ipswich,4.0,1.0,4.0,1.0,Ended
+4147249,7,2025-01-25T15:00:00Z,2024,Round,15,104,Wolves,Arsenal,0.0,1.0,0.0,1.0,Ended
+4147239,7,2025-01-25T15:00:00Z,2024,Round,50,29,Bournemouth,Nottingham Forest,5.0,0.0,5.0,0.0,Ended
+4147242,7,2025-01-25T15:00:00Z,2024,Round,38,107,Brighton,Everton,0.0,1.0,0.0,1.0,Ended
+4147246,7,2025-01-25T17:30:00Z,2024,Round,110,106,Manchester City,Chelsea,3.0,1.0,3.0,1.0,Ended
+4147243,7,2025-01-26T14:00:00Z,2024,Round,10,63,Crystal Palace,Brentford,1.0,2.0,1.0,2.0,Ended
+4147248,7,2025-01-26T14:00:00Z,2024,Round,114,22,Tottenham,Leicester City,1.0,2.0,1.0,2.0,Ended
+4147240,7,2025-01-26T16:30:00Z,2024,Round,109,113,Aston Villa,West Ham United,1.0,1.0,1.0,1.0,Ended
+4147244,7,2025-01-26T19:00:00Z,2024,Round,120,105,Fulham,Manchester United,0.0,1.0,0.0,1.0,Ended
+4147258,7,2025-02-01T12:30:00Z,2024,Round,29,38,Nottingham Forest,Brighton,7.0,0.0,7.0,0.0,Ended
+4147250,7,2025-02-01T15:00:00Z,2024,Round,50,108,Bournemouth,Liverpool,0.0,2.0,0.0,2.0,Ended
+4147254,7,2025-02-01T15:00:00Z,2024,Round,107,22,Everton,Leicester City,4.0,0.0,4.0,0.0,Ended
+4147255,7,2025-02-01T15:00:00Z,2024,Round,9,21,Ipswich,Southampton,1.0,2.0,1.0,2.0,Ended
+4147257,7,2025-02-01T15:00:00Z,2024,Round,116,120,Newcastle United,Fulham,1.0,2.0,1.0,2.0,Ended
+4147259,7,2025-02-01T17:30:00Z,2024,Round,15,109,Wolves,Aston Villa,2.0,0.0,2.0,0.0,Ended
+4147252,7,2025-02-02T14:00:00Z,2024,Round,63,114,Brentford,Tottenham,0.0,2.0,0.0,2.0,Ended
+4147256,7,2025-02-02T14:00:00Z,2024,Round,105,10,Manchester United,Crystal Palace,0.0,2.0,0.0,2.0,Ended
+4147251,7,2025-02-02T16:30:00Z,2024,Round,104,110,Arsenal,Manchester City,5.0,1.0,5.0,1.0,Ended
+4147253,7,2025-02-03T20:00:00Z,2024,Round,106,113,Chelsea,West Ham United,2.0,1.0,2.0,1.0,Ended
+4147163,7,2025-02-12T19:30:00Z,2024,Round,107,108,Everton,Liverpool,2.0,2.0,2.0,2.0,Ended
+4147261,7,2025-02-14T20:00:00Z,2024,Round,38,106,Brighton,Chelsea,3.0,0.0,3.0,0.0,Ended
+4147264,7,2025-02-15T12:30:00Z,2024,Round,22,104,Leicester City,Arsenal,0.0,2.0,0.0,2.0,Ended
+4147260,7,2025-02-15T15:00:00Z,2024,Round,109,9,Aston Villa,Ipswich,1.0,1.0,1.0,1.0,Ended
+4147263,7,2025-02-15T15:00:00Z,2024,Round,120,29,Fulham,Nottingham Forest,2.0,1.0,2.0,1.0,Ended
+4147266,7,2025-02-15T15:00:00Z,2024,Round,110,116,Manchester City,Newcastle United,4.0,0.0,4.0,0.0,Ended
+4147268,7,2025-02-15T15:00:00Z,2024,Round,21,50,Southampton,Bournemouth,1.0,3.0,1.0,3.0,Ended
+4147269,7,2025-02-15T15:00:00Z,2024,Round,113,63,West Ham United,Brentford,0.0,1.0,0.0,1.0,Ended
+4147262,7,2025-02-15T17:30:00Z,2024,Round,10,107,Crystal Palace,Everton,1.0,2.0,1.0,2.0,Ended
+4147265,7,2025-02-16T14:00:00Z,2024,Round,108,15,Liverpool,Wolves,2.0,1.0,2.0,1.0,Ended
+4147267,7,2025-02-16T16:30:00Z,2024,Round,114,105,Tottenham,Manchester United,1.0,0.0,1.0,0.0,Ended
+4147302,7,2025-02-19T19:30:00Z,2024,Round,109,108,Aston Villa,Liverpool,2.0,2.0,2.0,2.0,Ended
+4147276,7,2025-02-21T20:00:00Z,2024,Round,22,63,Leicester City,Brentford,0.0,4.0,0.0,4.0,Ended
+4147273,7,2025-02-22T12:30:00Z,2024,Round,107,105,Everton,Manchester United,2.0,2.0,2.0,2.0,Ended
+4147270,7,2025-02-22T15:00:00Z,2024,Round,50,15,Bournemouth,Wolves,0.0,1.0,0.0,1.0,Ended
+4147271,7,2025-02-22T15:00:00Z,2024,Round,104,113,Arsenal,West Ham United,0.0,1.0,0.0,1.0,Ended
+4147274,7,2025-02-22T15:00:00Z,2024,Round,120,10,Fulham,Crystal Palace,0.0,2.0,0.0,2.0,Ended
+4147275,7,2025-02-22T15:00:00Z,2024,Round,9,114,Ipswich,Tottenham,1.0,4.0,1.0,4.0,Ended
+4147278,7,2025-02-22T15:00:00Z,2024,Round,21,38,Southampton,Brighton,0.0,4.0,0.0,4.0,Ended
+4147272,7,2025-02-22T17:30:00Z,2024,Round,109,106,Aston Villa,Chelsea,2.0,1.0,2.0,1.0,Ended
+4147280,7,2025-02-23T14:00:00Z,2024,Round,116,29,Newcastle United,Nottingham Forest,4.0,3.0,4.0,3.0,Ended
+4147277,7,2025-02-23T16:30:00Z,2024,Round,110,108,Manchester City,Liverpool,0.0,2.0,0.0,2.0,Ended
+4147281,7,2025-02-25T19:30:00Z,2024,Round,38,50,Brighton,Bournemouth,2.0,1.0,2.0,1.0,Ended
+4147285,7,2025-02-25T19:30:00Z,2024,Round,15,120,Wolves,Fulham,1.0,2.0,1.0,2.0,Ended
+4147286,7,2025-02-25T19:30:00Z,2024,Round,10,109,Crystal Palace,Aston Villa,4.0,1.0,4.0,1.0,Ended
+4147287,7,2025-02-25T20:15:00Z,2024,Round,106,21,Chelsea,Southampton,4.0,0.0,4.0,0.0,Ended
+4147279,7,2025-02-26T19:30:00Z,2024,Round,63,107,Brentford,Everton,1.0,1.0,1.0,1.0,Ended
+4147282,7,2025-02-26T19:30:00Z,2024,Round,29,104,Nottingham Forest,Arsenal,0.0,0.0,0.0,0.0,Ended
+4147283,7,2025-02-26T19:30:00Z,2024,Round,114,110,Tottenham,Manchester City,0.0,1.0,0.0,1.0,Ended
+4147289,7,2025-02-26T19:30:00Z,2024,Round,105,9,Manchester United,Ipswich,3.0,2.0,3.0,2.0,Ended
+4147288,7,2025-02-26T20:15:00Z,2024,Round,108,116,Liverpool,Newcastle United,2.0,0.0,2.0,0.0,Ended
+4147284,7,2025-02-27T20:00:00Z,2024,Round,113,22,West Ham United,Leicester City,2.0,0.0,2.0,0.0,Ended
+4147296,7,2025-03-08T12:30:00Z,2024,Round,29,110,Nottingham Forest,Manchester City,1.0,0.0,1.0,0.0,Ended
+4147291,7,2025-03-08T15:00:00Z,2024,Round,38,120,Brighton,Fulham,2.0,1.0,2.0,1.0,Ended
+4147293,7,2025-03-08T15:00:00Z,2024,Round,10,9,Crystal Palace,Ipswich,1.0,0.0,1.0,0.0,Ended
+4147294,7,2025-03-08T15:00:00Z,2024,Round,108,21,Liverpool,Southampton,3.0,1.0,3.0,1.0,Ended
+4147290,7,2025-03-08T17:30:00Z,2024,Round,63,109,Brentford,Aston Villa,0.0,1.0,0.0,1.0,Ended
+4147299,7,2025-03-08T20:00:00Z,2024,Round,15,107,Wolves,Everton,1.0,1.0,1.0,1.0,Ended
+4147292,7,2025-03-09T14:00:00Z,2024,Round,106,22,Chelsea,Leicester City,1.0,0.0,1.0,0.0,Ended
+4147297,7,2025-03-09T14:00:00Z,2024,Round,114,50,Tottenham,Bournemouth,2.0,2.0,2.0,2.0,Ended
+4147295,7,2025-03-09T16:30:00Z,2024,Round,105,104,Manchester United,Arsenal,1.0,1.0,1.0,1.0,Ended
+4147298,7,2025-03-10T20:00:00Z,2024,Round,113,116,West Ham United,Newcastle United,0.0,1.0,0.0,1.0,Ended
+4147309,7,2025-03-15T15:00:00Z,2024,Round,21,15,Southampton,Wolves,1.0,2.0,1.0,2.0,Ended
+4147307,7,2025-03-15T15:00:00Z,2024,Round,110,38,Manchester City,Brighton,2.0,2.0,2.0,2.0,Ended
+4147305,7,2025-03-15T15:00:00Z,2024,Round,9,29,Ipswich,Nottingham Forest,2.0,4.0,2.0,4.0,Ended
+4147303,7,2025-03-15T15:00:00Z,2024,Round,107,113,Everton,West Ham United,1.0,1.0,1.0,1.0,Ended
+4147300,7,2025-03-15T17:30:00Z,2024,Round,50,63,Bournemouth,Brentford,1.0,2.0,1.0,2.0,Ended
+4147301,7,2025-03-16T13:30:00Z,2024,Round,104,106,Arsenal,Chelsea,1.0,0.0,1.0,0.0,Ended
+4147304,7,2025-03-16T13:30:00Z,2024,Round,120,114,Fulham,Tottenham,2.0,0.0,2.0,0.0,Ended
+4147306,7,2025-03-16T19:00:00Z,2024,Round,22,105,Leicester City,Manchester United,0.0,3.0,0.0,3.0,Ended
+4147311,7,2025-04-01T18:45:00Z,2024,Round,104,120,Arsenal,Fulham,2.0,1.0,2.0,1.0,Ended
+4147314,7,2025-04-01T18:45:00Z,2024,Round,15,113,Wolves,West Ham United,1.0,0.0,1.0,0.0,Ended
+4147313,7,2025-04-01T19:00:00Z,2024,Round,29,105,Nottingham Forest,Manchester United,1.0,0.0,1.0,0.0,Ended
+4147318,7,2025-04-02T18:45:00Z,2024,Round,21,10,Southampton,Crystal Palace,1.0,1.0,1.0,1.0,Ended
+4147317,7,2025-04-02T18:45:00Z,2024,Round,116,63,Newcastle United,Brentford,2.0,1.0,2.0,1.0,Ended
+4147316,7,2025-04-02T18:45:00Z,2024,Round,110,22,Manchester City,Leicester City,2.0,0.0,2.0,0.0,Ended
+4147312,7,2025-04-02T18:45:00Z,2024,Round,38,109,Brighton,Aston Villa,0.0,3.0,0.0,3.0,Ended
+4147310,7,2025-04-02T18:45:00Z,2024,Round,50,9,Bournemouth,Ipswich,1.0,2.0,1.0,2.0,Ended
+4147319,7,2025-04-02T19:00:00Z,2024,Round,108,107,Liverpool,Everton,1.0,0.0,1.0,0.0,Ended
+4147315,7,2025-04-03T19:00:00Z,2024,Round,106,114,Chelsea,Tottenham,1.0,0.0,1.0,0.0,Ended
+4147323,7,2025-04-05T11:30:00Z,2024,Round,107,104,Everton,Arsenal,1.0,1.0,1.0,1.0,Ended
+4147322,7,2025-04-05T14:00:00Z,2024,Round,10,38,Crystal Palace,Brighton,2.0,1.0,2.0,1.0,Ended
+4147326,7,2025-04-05T14:00:00Z,2024,Round,9,15,Ipswich,Wolves,1.0,2.0,1.0,2.0,Ended
+4147329,7,2025-04-05T14:00:00Z,2024,Round,113,50,West Ham United,Bournemouth,2.0,2.0,2.0,2.0,Ended
+4147320,7,2025-04-05T16:30:00Z,2024,Round,109,29,Aston Villa,Nottingham Forest,2.0,1.0,2.0,1.0,Ended
+4147328,7,2025-04-06T13:00:00Z,2024,Round,114,21,Tottenham,Southampton,3.0,1.0,3.0,1.0,Ended
+4147324,7,2025-04-06T13:00:00Z,2024,Round,120,108,Fulham,Liverpool,3.0,2.0,3.0,2.0,Ended
+4147321,7,2025-04-06T13:00:00Z,2024,Round,63,106,Brentford,Chelsea,0.0,0.0,0.0,0.0,Ended
+4147327,7,2025-04-06T15:30:00Z,2024,Round,105,110,Manchester United,Manchester City,0.0,0.0,0.0,0.0,Ended
+4147325,7,2025-04-07T19:00:00Z,2024,Round,22,116,Leicester City,Newcastle United,0.0,3.0,0.0,3.0,Ended
+4147335,7,2025-04-12T11:30:00Z,2024,Round,110,10,Manchester City,Crystal Palace,5.0,2.0,5.0,2.0,Ended
+4147332,7,2025-04-12T14:00:00Z,2024,Round,38,22,Brighton,Leicester City,2.0,2.0,2.0,2.0,Ended
+4147337,7,2025-04-12T14:00:00Z,2024,Round,21,109,Southampton,Aston Villa,0.0,3.0,0.0,3.0,Ended
+4147338,7,2025-04-12T14:00:00Z,2024,Round,29,107,Nottingham Forest,Everton,0.0,1.0,0.0,1.0,Ended
+4147331,7,2025-04-12T16:30:00Z,2024,Round,104,63,Arsenal,Brentford,1.0,1.0,1.0,1.0,Ended
+4147333,7,2025-04-13T13:00:00Z,2024,Round,106,9,Chelsea,Ipswich,2.0,2.0,2.0,2.0,Ended
+4147334,7,2025-04-13T13:00:00Z,2024,Round,108,113,Liverpool,West Ham United,2.0,1.0,2.0,1.0,Ended
+4147339,7,2025-04-13T13:00:00Z,2024,Round,15,114,Wolves,Tottenham,4.0,2.0,4.0,2.0,Ended
+4147336,7,2025-04-13T15:30:00Z,2024,Round,116,105,Newcastle United,Manchester United,4.0,1.0,4.0,1.0,Ended
+4147330,7,2025-04-14T19:00:00Z,2024,Round,50,120,Bournemouth,Fulham,1.0,0.0,1.0,0.0,Ended
+4147308,7,2025-04-16T18:30:00Z,2024,Round,116,10,Newcastle United,Crystal Palace,5.0,0.0,5.0,0.0,Ended
+4147341,7,2025-04-19T14:00:00Z,2024,Round,63,38,Brentford,Brighton,4.0,2.0,4.0,2.0,Ended
+4147342,7,2025-04-19T14:00:00Z,2024,Round,10,50,Crystal Palace,Bournemouth,0.0,0.0,0.0,0.0,Ended
+4147344,7,2025-04-19T14:00:00Z,2024,Round,107,110,Everton,Manchester City,0.0,2.0,0.0,2.0,Ended
+4147347,7,2025-04-19T14:00:00Z,2024,Round,113,21,West Ham United,Southampton,1.0,1.0,1.0,1.0,Ended
+4147340,7,2025-04-19T16:30:00Z,2024,Round,109,116,Aston Villa,Newcastle United,4.0,1.0,4.0,1.0,Ended
+4147343,7,2025-04-20T13:00:00Z,2024,Round,120,106,Fulham,Chelsea,1.0,2.0,1.0,2.0,Ended
+4147345,7,2025-04-20T13:00:00Z,2024,Round,9,104,Ipswich,Arsenal,0.0,4.0,0.0,4.0,Ended
+4147348,7,2025-04-20T13:00:00Z,2024,Round,105,15,Manchester United,Wolves,0.0,1.0,0.0,1.0,Ended
+4147346,7,2025-04-20T15:30:00Z,2024,Round,22,108,Leicester City,Liverpool,0.0,1.0,0.0,1.0,Ended
+4147349,7,2025-04-21T19:00:00Z,2024,Round,114,29,Tottenham,Nottingham Forest,1.0,2.0,1.0,2.0,Ended
+4147355,7,2025-04-22T19:00:00Z,2024,Round,110,109,Manchester City,Aston Villa,2.0,1.0,2.0,1.0,Ended
+4147351,7,2025-04-23T19:00:00Z,2024,Round,104,10,Arsenal,Crystal Palace,2.0,2.0,2.0,2.0,Ended
+4147354,7,2025-04-26T11:30:00Z,2024,Round,106,107,Chelsea,Everton,1.0,0.0,1.0,0.0,Ended
+4147352,7,2025-04-26T14:00:00Z,2024,Round,38,113,Brighton,West Ham United,3.0,2.0,3.0,2.0,Ended
+4147356,7,2025-04-26T14:00:00Z,2024,Round,116,9,Newcastle United,Ipswich,3.0,0.0,3.0,0.0,Ended
+4147358,7,2025-04-26T14:00:00Z,2024,Round,15,22,Wolves,Leicester City,3.0,0.0,3.0,0.0,Ended
+4147359,7,2025-04-26T14:00:00Z,2024,Round,21,120,Southampton,Fulham,1.0,2.0,1.0,2.0,Ended
+4147350,7,2025-04-27T13:00:00Z,2024,Round,50,105,Bournemouth,Manchester United,1.0,1.0,1.0,1.0,Ended
+4147353,7,2025-04-27T15:30:00Z,2024,Round,108,114,Liverpool,Tottenham,5.0,1.0,5.0,1.0,Ended
+4147357,7,2025-05-01T18:30:00Z,2024,Round,29,63,Nottingham Forest,Brentford,0.0,2.0,0.0,2.0,Ended
+4147368,7,2025-05-02T19:00:00Z,2024,Round,110,15,Manchester City,Wolves,1.0,0.0,1.0,0.0,Ended
+4147361,7,2025-05-03T11:30:00Z,2024,Round,109,120,Aston Villa,Fulham,1.0,0.0,1.0,0.0,Ended
+4147366,7,2025-05-03T14:00:00Z,2024,Round,107,9,Everton,Ipswich,2.0,2.0,2.0,2.0,Ended
+4147367,7,2025-05-03T14:00:00Z,2024,Round,22,21,Leicester City,Southampton,2.0,0.0,2.0,0.0,Ended
+4147360,7,2025-05-03T16:30:00Z,2024,Round,104,50,Arsenal,Bournemouth,1.0,2.0,1.0,2.0,Ended
+4147362,7,2025-05-04T13:00:00Z,2024,Round,63,105,Brentford,Manchester United,4.0,3.0,4.0,3.0,Ended
+4147363,7,2025-05-04T13:00:00Z,2024,Round,38,116,Brighton,Newcastle United,1.0,1.0,1.0,1.0,Ended
+4147369,7,2025-05-04T13:00:00Z,2024,Round,113,114,West Ham United,Tottenham,1.0,1.0,1.0,1.0,Ended
+4147364,7,2025-05-04T15:30:00Z,2024,Round,106,108,Chelsea,Liverpool,3.0,1.0,3.0,1.0,Ended
+4147365,7,2025-05-05T19:00:00Z,2024,Round,10,29,Crystal Palace,Nottingham Forest,1.0,1.0,1.0,1.0,Ended
+4147377,7,2025-05-10T14:00:00Z,2024,Round,21,110,Southampton,Manchester City,0.0,0.0,0.0,0.0,Ended
+4147379,7,2025-05-10T14:00:00Z,2024,Round,15,38,Wolves,Brighton,0.0,2.0,0.0,2.0,Ended
+4147371,7,2025-05-10T14:00:00Z,2024,Round,120,107,Fulham,Everton,1.0,3.0,1.0,3.0,Ended
+4147372,7,2025-05-10T14:00:00Z,2024,Round,9,63,Ipswich,Brentford,0.0,1.0,0.0,1.0,Ended
+4147370,7,2025-05-10T16:30:00Z,2024,Round,50,109,Bournemouth,Aston Villa,0.0,1.0,0.0,1.0,Ended
+4147375,7,2025-05-11T11:00:00Z,2024,Round,116,106,Newcastle United,Chelsea,2.0,0.0,2.0,0.0,Ended
+4147376,7,2025-05-11T13:15:00Z,2024,Round,29,22,Nottingham Forest,Leicester City,2.0,2.0,2.0,2.0,Ended
+4147378,7,2025-05-11T13:15:00Z,2024,Round,114,10,Tottenham,Crystal Palace,0.0,2.0,0.0,2.0,Ended
+4147374,7,2025-05-11T13:15:00Z,2024,Round,105,113,Manchester United,West Ham United,0.0,2.0,0.0,2.0,Ended
+4147373,7,2025-05-11T15:30:00Z,2024,Round,108,104,Liverpool,Arsenal,2.0,2.0,2.0,2.0,Ended
+4147381,7,2025-05-16T18:30:00Z,2024,Round,109,114,Aston Villa,Tottenham,2.0,0.0,2.0,0.0,Ended
+4147384,7,2025-05-16T19:15:00Z,2024,Round,106,105,Chelsea,Manchester United,1.0,0.0,1.0,0.0,Ended
+4147386,7,2025-05-18T11:00:00Z,2024,Round,107,21,Everton,Southampton,2.0,0.0,2.0,0.0,Ended
+4147389,7,2025-05-18T13:15:00Z,2024,Round,113,29,West Ham United,Nottingham Forest,1.0,2.0,1.0,2.0,Ended
+4147387,7,2025-05-18T14:00:00Z,2024,Round,22,9,Leicester City,Ipswich,2.0,0.0,2.0,0.0,Ended
+4147382,7,2025-05-18T14:00:00Z,2024,Round,63,120,Brentford,Fulham,2.0,3.0,2.0,3.0,Ended
+4147380,7,2025-05-18T15:30:00Z,2024,Round,104,116,Arsenal,Newcastle United,1.0,0.0,1.0,0.0,Ended
+4147383,7,2025-05-19T19:00:00Z,2024,Round,38,108,Brighton,Liverpool,3.0,2.0,3.0,2.0,Ended
+4147388,7,2025-05-20T19:00:00Z,2024,Round,110,50,Manchester City,Bournemouth,3.0,1.0,3.0,1.0,Ended
+4147385,7,2025-05-20T19:00:00Z,2024,Round,10,15,Crystal Palace,Wolves,4.0,2.0,4.0,2.0,Ended
+4147399,7,2025-05-25T15:00:00Z,2024,Round,15,63,Wolves,Brentford,1.0,1.0,1.0,1.0,Ended
+4147392,7,2025-05-25T15:00:00Z,2024,Round,9,113,Ipswich,West Ham United,1.0,3.0,1.0,3.0,Ended
+4147398,7,2025-05-25T15:00:00Z,2024,Round,114,38,Tottenham,Brighton,1.0,4.0,1.0,4.0,Ended
+4147396,7,2025-05-25T15:00:00Z,2024,Round,29,106,Nottingham Forest,Chelsea,0.0,1.0,0.0,1.0,Ended
+4147397,7,2025-05-25T15:00:00Z,2024,Round,21,104,Southampton,Arsenal,1.0,2.0,1.0,2.0,Ended
+4147394,7,2025-05-25T15:00:00Z,2024,Round,105,109,Manchester United,Aston Villa,2.0,0.0,2.0,0.0,Ended
+4147393,7,2025-05-25T15:00:00Z,2024,Round,108,10,Liverpool,Crystal Palace,1.0,1.0,1.0,1.0,Ended
+4147391,7,2025-05-25T15:00:00Z,2024,Round,120,110,Fulham,Manchester City,0.0,2.0,0.0,2.0,Ended
+4147390,7,2025-05-25T15:00:00Z,2024,Round,50,22,Bournemouth,Leicester City,2.0,0.0,2.0,0.0,Ended
+4147395,7,2025-05-25T15:00:00Z,2024,Round,116,107,Newcastle United,Everton,0.0,1.0,0.0,1.0,Ended
+4452551,7,2025-08-15T19:00:00Z,2025,Round,108,50,Liverpool,Bournemouth,4.0,2.0,4.0,2.0,Ended
+4452552,7,2025-08-16T11:30:00Z,2025,Round,109,116,Aston Villa,Newcastle United,0.0,0.0,0.0,0.0,Ended
+4452553,7,2025-08-16T14:00:00Z,2025,Round,38,120,Brighton,Fulham,1.0,1.0,1.0,1.0,Ended
+4452558,7,2025-08-16T14:00:00Z,2025,Round,117,113,Sunderland,West Ham United,3.0,0.0,3.0,0.0,Ended
+4452559,7,2025-08-16T14:00:00Z,2025,Round,114,12,Tottenham,Burnley,3.0,0.0,3.0,0.0,Ended
+4452555,7,2025-08-16T16:30:00Z,2025,Round,15,110,Wolves,Manchester City,0.0,4.0,0.0,4.0,Ended
+4452554,7,2025-08-17T13:00:00Z,2025,Round,29,63,Nottingham Forest,Brentford,3.0,1.0,3.0,1.0,Ended
+4452556,7,2025-08-17T13:00:00Z,2025,Round,106,10,Chelsea,Crystal Palace,0.0,0.0,0.0,0.0,Ended
+4452557,7,2025-08-17T15:30:00Z,2025,Round,105,104,Manchester United,Arsenal,0.0,1.0,0.0,1.0,Ended
+4452560,7,2025-08-18T19:00:00Z,2025,Round,36,107,Leeds United,Everton,1.0,0.0,1.0,0.0,Ended
+4452818,7,2025-08-22T19:00:00Z,2025,Round,113,106,West Ham United,Chelsea,1.0,5.0,1.0,5.0,Ended
+4452819,7,2025-08-23T11:30:00Z,2025,Round,110,114,Manchester City,Tottenham,0.0,2.0,0.0,2.0,Ended
+4452824,7,2025-08-23T14:00:00Z,2025,Round,63,109,Brentford,Aston Villa,1.0,0.0,1.0,0.0,Ended
+4452825,7,2025-08-23T14:00:00Z,2025,Round,50,15,Bournemouth,Wolves,1.0,0.0,1.0,0.0,Ended
+4452930,7,2025-08-23T14:00:00Z,2025,Round,12,117,Burnley,Sunderland,2.0,0.0,2.0,0.0,Ended
+4452827,7,2025-08-23T16:30:00Z,2025,Round,104,36,Arsenal,Leeds United,5.0,0.0,5.0,0.0,Ended
+4452822,7,2025-08-24T13:00:00Z,2025,Round,107,38,Everton,Brighton,2.0,0.0,2.0,0.0,Ended
+4452823,7,2025-08-24T13:00:00Z,2025,Round,10,29,Crystal Palace,Nottingham Forest,1.0,1.0,1.0,1.0,Ended
+4452821,7,2025-08-24T15:30:00Z,2025,Round,120,105,Fulham,Manchester United,1.0,1.0,1.0,1.0,Ended
+4452820,7,2025-08-25T19:00:00Z,2025,Round,116,108,Newcastle United,Liverpool,2.0,3.0,2.0,3.0,Ended
+4452815,7,2025-08-30T11:30:00Z,2025,Round,106,120,Chelsea,Fulham,2.0,0.0,2.0,0.0,Ended
+4452811,7,2025-08-30T14:00:00Z,2025,Round,15,107,Wolves,Everton,2.0,3.0,2.0,3.0,Ended
+4452812,7,2025-08-30T14:00:00Z,2025,Round,114,50,Tottenham,Bournemouth,0.0,1.0,0.0,1.0,Ended
+4452929,7,2025-08-30T14:00:00Z,2025,Round,105,12,Manchester United,Burnley,3.0,2.0,3.0,2.0,Ended
+4452931,7,2025-08-30T14:00:00Z,2025,Round,117,63,Sunderland,Brentford,2.0,1.0,2.0,1.0,Ended
+4452928,7,2025-08-30T16:30:00Z,2025,Round,36,116,Leeds United,Newcastle United,0.0,0.0,0.0,0.0,Ended
+4452813,7,2025-08-31T13:00:00Z,2025,Round,29,113,Nottingham Forest,West Ham United,0.0,3.0,0.0,3.0,Ended
+4452816,7,2025-08-31T13:00:00Z,2025,Round,38,110,Brighton,Manchester City,2.0,1.0,2.0,1.0,Ended
+4452814,7,2025-08-31T15:30:00Z,2025,Round,108,104,Liverpool,Arsenal,1.0,0.0,1.0,0.0,Ended
+4452817,7,2025-08-31T18:00:00Z,2025,Round,109,10,Aston Villa,Crystal Palace,0.0,3.0,0.0,3.0,Ended
+4452809,7,2025-09-13T11:30:00Z,2025,Round,104,29,Arsenal,Nottingham Forest,3.0,0.0,3.0,0.0,Ended
+4452926,7,2025-09-13T14:00:00Z,2025,Round,10,117,Crystal Palace,Sunderland,0.0,0.0,0.0,0.0,Ended
+4452925,7,2025-09-13T14:00:00Z,2025,Round,120,36,Fulham,Leeds United,1.0,0.0,1.0,0.0,Ended
+4452805,7,2025-09-13T14:00:00Z,2025,Round,116,15,Newcastle United,Wolves,1.0,0.0,1.0,0.0,Ended
+4452807,7,2025-09-13T14:00:00Z,2025,Round,107,109,Everton,Aston Villa,0.0,0.0,0.0,0.0,Ended
+4452810,7,2025-09-13T14:00:00Z,2025,Round,50,38,Bournemouth,Brighton,2.0,1.0,2.0,1.0,Ended
+4452804,7,2025-09-13T16:30:00Z,2025,Round,113,114,West Ham United,Tottenham,0.0,3.0,0.0,3.0,Ended
+4452808,7,2025-09-13T19:00:00Z,2025,Round,63,106,Brentford,Chelsea,2.0,2.0,2.0,2.0,Ended
+4452927,7,2025-09-14T13:00:00Z,2025,Round,12,108,Burnley,Liverpool,0.0,1.0,0.0,1.0,Ended
+4452806,7,2025-09-14T15:30:00Z,2025,Round,110,105,Manchester City,Manchester United,3.0,0.0,3.0,0.0,Ended
+4452799,7,2025-09-20T11:30:00Z,2025,Round,108,107,Liverpool,Everton,2.0,1.0,2.0,1.0,Ended
+4452922,7,2025-09-20T14:00:00Z,2025,Round,15,36,Wolves,Leeds United,1.0,3.0,1.0,3.0,Ended
+4452924,7,2025-09-20T14:00:00Z,2025,Round,12,29,Burnley,Nottingham Forest,1.0,1.0,1.0,1.0,Ended
+4452797,7,2025-09-20T14:00:00Z,2025,Round,113,10,West Ham United,Crystal Palace,1.0,2.0,1.0,2.0,Ended
+4452802,7,2025-09-20T14:00:00Z,2025,Round,38,114,Brighton,Tottenham,2.0,2.0,2.0,2.0,Ended
+4452798,7,2025-09-20T16:30:00Z,2025,Round,105,106,Manchester United,Chelsea,2.0,1.0,2.0,1.0,Ended
+4452800,7,2025-09-20T19:00:00Z,2025,Round,120,63,Fulham,Brentford,3.0,1.0,3.0,1.0,Ended
+4452803,7,2025-09-21T13:00:00Z,2025,Round,50,116,Bournemouth,Newcastle United,0.0,0.0,0.0,0.0,Ended
+4452923,7,2025-09-21T13:00:00Z,2025,Round,117,109,Sunderland,Aston Villa,1.0,1.0,1.0,1.0,Ended
+4452801,7,2025-09-21T15:30:00Z,2025,Round,104,110,Arsenal,Manchester City,1.0,1.0,1.0,1.0,Ended
+4452795,7,2025-09-27T11:30:00Z,2025,Round,63,105,Brentford,Manchester United,3.0,1.0,3.0,1.0,Ended
+4452920,7,2025-09-27T14:00:00Z,2025,Round,110,12,Manchester City,Burnley,5.0,1.0,5.0,1.0,Ended
+4452793,7,2025-09-27T14:00:00Z,2025,Round,10,108,Crystal Palace,Liverpool,2.0,1.0,2.0,1.0,Ended
+4452794,7,2025-09-27T14:00:00Z,2025,Round,106,38,Chelsea,Brighton,1.0,3.0,1.0,3.0,Ended
+4452921,7,2025-09-27T14:00:00Z,2025,Round,36,50,Leeds United,Bournemouth,2.0,2.0,2.0,2.0,Ended
+4452919,7,2025-09-27T16:30:00Z,2025,Round,29,117,Nottingham Forest,Sunderland,0.0,1.0,0.0,1.0,Ended
+4452790,7,2025-09-27T19:00:00Z,2025,Round,114,15,Tottenham,Wolves,1.0,1.0,1.0,1.0,Ended
+4452796,7,2025-09-28T13:00:00Z,2025,Round,109,120,Aston Villa,Fulham,3.0,1.0,3.0,1.0,Ended
+4452791,7,2025-09-28T15:30:00Z,2025,Round,116,104,Newcastle United,Arsenal,1.0,2.0,1.0,2.0,Ended
+4452792,7,2025-09-29T19:00:00Z,2025,Round,107,113,Everton,West Ham United,1.0,1.0,1.0,1.0,Ended
+4452789,7,2025-10-03T19:00:00Z,2025,Round,50,120,Bournemouth,Fulham,3.0,1.0,3.0,1.0,Ended
+4452915,7,2025-10-04T11:30:00Z,2025,Round,36,114,Leeds United,Tottenham,1.0,2.0,1.0,2.0,Ended
+4452788,7,2025-10-04T14:00:00Z,2025,Round,104,113,Arsenal,West Ham United,2.0,0.0,2.0,0.0,Ended
+4452916,7,2025-10-04T14:00:00Z,2025,Round,105,117,Manchester United,Sunderland,2.0,0.0,2.0,0.0,Ended
+4452786,7,2025-10-04T16:30:00Z,2025,Round,106,108,Chelsea,Liverpool,2.0,1.0,2.0,1.0,Ended
+4452918,7,2025-10-05T13:00:00Z,2025,Round,109,12,Aston Villa,Burnley,2.0,1.0,2.0,1.0,Ended
+4452785,7,2025-10-05T13:00:00Z,2025,Round,107,10,Everton,Crystal Palace,2.0,1.0,2.0,1.0,Ended
+4452784,7,2025-10-05T13:00:00Z,2025,Round,116,29,Newcastle United,Nottingham Forest,2.0,0.0,2.0,0.0,Ended
+4452783,7,2025-10-05T13:00:00Z,2025,Round,15,38,Wolves,Brighton,1.0,1.0,1.0,1.0,Ended
+4452787,7,2025-10-05T15:30:00Z,2025,Round,63,110,Brentford,Manchester City,0.0,1.0,0.0,1.0,Ended
+4452778,7,2025-10-18T11:30:00Z,2025,Round,29,106,Nottingham Forest,Chelsea,0.0,3.0,0.0,3.0,Ended
+4452775,7,2025-10-18T14:00:00Z,2025,Round,110,107,Manchester City,Everton,2.0,0.0,2.0,0.0,Ended
+4452781,7,2025-10-18T14:00:00Z,2025,Round,10,50,Crystal Palace,Bournemouth,3.0,3.0,3.0,3.0,Ended
+4452782,7,2025-10-18T14:00:00Z,2025,Round,38,116,Brighton,Newcastle United,2.0,1.0,2.0,1.0,Ended
+4452914,7,2025-10-18T14:00:00Z,2025,Round,117,15,Sunderland,Wolves,2.0,0.0,2.0,0.0,Ended
+4452917,7,2025-10-18T14:00:00Z,2025,Round,12,36,Burnley,Leeds United,2.0,0.0,2.0,0.0,Ended
+4452780,7,2025-10-18T16:30:00Z,2025,Round,120,104,Fulham,Arsenal,0.0,1.0,0.0,1.0,Ended
+4452776,7,2025-10-19T13:00:00Z,2025,Round,114,109,Tottenham,Aston Villa,1.0,2.0,1.0,2.0,Ended
+4452779,7,2025-10-19T15:30:00Z,2025,Round,108,105,Liverpool,Manchester United,1.0,2.0,1.0,2.0,Ended
+4452777,7,2025-10-20T19:00:00Z,2025,Round,113,63,West Ham United,Brentford,0.0,2.0,0.0,2.0,Ended
+4452912,7,2025-10-24T19:00:00Z,2025,Round,36,113,Leeds United,West Ham United,2.0,1.0,2.0,1.0,Ended
+4452769,7,2025-10-25T14:00:00Z,2025,Round,116,120,Newcastle United,Fulham,2.0,1.0,2.0,1.0,Ended
+4452913,7,2025-10-25T14:00:00Z,2025,Round,106,117,Chelsea,Sunderland,1.0,2.0,1.0,2.0,Ended
+4452768,7,2025-10-25T16:30:00Z,2025,Round,105,38,Manchester United,Brighton,4.0,2.0,4.0,2.0,Ended
+4452771,7,2025-10-25T19:00:00Z,2025,Round,63,108,Brentford,Liverpool,3.0,2.0,3.0,2.0,Ended
+4452772,7,2025-10-26T14:00:00Z,2025,Round,109,110,Aston Villa,Manchester City,1.0,0.0,1.0,0.0,Ended
+4452773,7,2025-10-26T14:00:00Z,2025,Round,104,10,Arsenal,Crystal Palace,1.0,0.0,1.0,0.0,Ended
+4452774,7,2025-10-26T14:00:00Z,2025,Round,50,29,Bournemouth,Nottingham Forest,2.0,0.0,2.0,0.0,Ended
+4452909,7,2025-10-26T14:00:00Z,2025,Round,15,12,Wolves,Burnley,2.0,3.0,2.0,3.0,Ended
+4452770,7,2025-10-26T16:30:00Z,2025,Round,107,114,Everton,Tottenham,0.0,3.0,0.0,3.0,Ended
+4452763,7,2025-11-01T15:00:00Z,2025,Round,29,105,Nottingham Forest,Manchester United,2.0,2.0,2.0,2.0,Ended
+4452766,7,2025-11-01T15:00:00Z,2025,Round,120,15,Fulham,Wolves,3.0,0.0,3.0,0.0,Ended
+4452767,7,2025-11-01T15:00:00Z,2025,Round,10,63,Crystal Palace,Brentford,2.0,0.0,2.0,0.0,Ended
+4452910,7,2025-11-01T15:00:00Z,2025,Round,12,104,Burnley,Arsenal,0.0,2.0,0.0,2.0,Ended
+4452911,7,2025-11-01T15:00:00Z,2025,Round,38,36,Brighton,Leeds United,3.0,0.0,3.0,0.0,Ended
+4452762,7,2025-11-01T17:30:00Z,2025,Round,114,106,Tottenham,Chelsea,0.0,1.0,0.0,1.0,Ended
+4452765,7,2025-11-01T20:00:00Z,2025,Round,108,109,Liverpool,Aston Villa,2.0,0.0,2.0,0.0,Ended
+4452761,7,2025-11-02T14:00:00Z,2025,Round,113,116,West Ham United,Newcastle United,3.0,1.0,3.0,1.0,Ended
+4452764,7,2025-11-02T16:30:00Z,2025,Round,110,50,Manchester City,Bournemouth,3.0,1.0,3.0,1.0,Ended
+4452908,7,2025-11-03T20:00:00Z,2025,Round,117,107,Sunderland,Everton,1.0,1.0,1.0,1.0,Ended
+4452754,7,2025-11-08T12:30:00Z,2025,Round,114,105,Tottenham,Manchester United,2.0,2.0,2.0,2.0,Ended
+4452905,7,2025-11-08T15:00:00Z,2025,Round,113,12,West Ham United,Burnley,3.0,2.0,3.0,2.0,Ended
+4452756,7,2025-11-08T15:00:00Z,2025,Round,107,120,Everton,Fulham,2.0,0.0,2.0,0.0,Ended
+4452906,7,2025-11-08T17:30:00Z,2025,Round,117,104,Sunderland,Arsenal,2.0,2.0,2.0,2.0,Ended
+4452758,7,2025-11-08T20:00:00Z,2025,Round,106,15,Chelsea,Wolves,3.0,0.0,3.0,0.0,Ended
+4452757,7,2025-11-09T14:00:00Z,2025,Round,10,38,Crystal Palace,Brighton,0.0,0.0,0.0,0.0,Ended
+4452759,7,2025-11-09T14:00:00Z,2025,Round,63,116,Brentford,Newcastle United,3.0,1.0,3.0,1.0,Ended
+4452760,7,2025-11-09T14:00:00Z,2025,Round,109,50,Aston Villa,Bournemouth,4.0,0.0,4.0,0.0,Ended
+4452907,7,2025-11-09T14:00:00Z,2025,Round,29,36,Nottingham Forest,Leeds United,3.0,1.0,3.0,1.0,Ended
+4452755,7,2025-11-09T16:30:00Z,2025,Round,110,108,Manchester City,Liverpool,3.0,0.0,3.0,0.0,Ended
+4452904,7,2025-11-22T12:30:00Z,2025,Round,12,106,Burnley,Chelsea,0.0,2.0,0.0,2.0,Ended
+4452903,7,2025-11-22T15:00:00Z,2025,Round,120,117,Fulham,Sunderland,1.0,0.0,1.0,0.0,Ended
+4452753,7,2025-11-22T15:00:00Z,2025,Round,50,113,Bournemouth,West Ham United,2.0,2.0,2.0,2.0,Ended
+4452752,7,2025-11-22T15:00:00Z,2025,Round,38,63,Brighton,Brentford,2.0,1.0,2.0,1.0,Ended
+4452750,7,2025-11-22T15:00:00Z,2025,Round,108,29,Liverpool,Nottingham Forest,0.0,3.0,0.0,3.0,Ended
+4452747,7,2025-11-22T15:00:00Z,2025,Round,15,10,Wolves,Crystal Palace,0.0,2.0,0.0,2.0,Ended
+4452748,7,2025-11-22T17:30:00Z,2025,Round,116,110,Newcastle United,Manchester City,2.0,1.0,2.0,1.0,Ended
+4452902,7,2025-11-23T14:00:00Z,2025,Round,36,109,Leeds United,Aston Villa,1.0,2.0,1.0,2.0,Ended
+4452751,7,2025-11-23T16:30:00Z,2025,Round,104,114,Arsenal,Tottenham,4.0,1.0,4.0,1.0,Ended
+4452749,7,2025-11-24T20:00:00Z,2025,Round,105,107,Manchester United,Everton,0.0,1.0,0.0,1.0,Ended
+4452899,7,2025-11-29T15:00:00Z,2025,Round,110,36,Manchester City,Leeds United,3.0,2.0,3.0,2.0,Ended
+4452900,7,2025-11-29T15:00:00Z,2025,Round,117,50,Sunderland,Bournemouth,3.0,2.0,3.0,2.0,Ended
+4452901,7,2025-11-29T15:00:00Z,2025,Round,63,12,Brentford,Burnley,3.0,1.0,3.0,1.0,Ended
+4452744,7,2025-11-29T17:30:00Z,2025,Round,107,116,Everton,Newcastle United,1.0,4.0,1.0,4.0,Ended
+4452741,7,2025-11-29T20:00:00Z,2025,Round,114,120,Tottenham,Fulham,1.0,2.0,1.0,2.0,Ended
+4452743,7,2025-11-30T12:00:00Z,2025,Round,10,105,Crystal Palace,Manchester United,1.0,2.0,1.0,2.0,Ended
+4452740,7,2025-11-30T14:05:00Z,2025,Round,113,108,West Ham United,Liverpool,0.0,2.0,0.0,2.0,Ended
+4452742,7,2025-11-30T14:05:00Z,2025,Round,29,38,Nottingham Forest,Brighton,0.0,2.0,0.0,2.0,Ended
+4452746,7,2025-11-30T14:05:00Z,2025,Round,109,15,Aston Villa,Wolves,1.0,0.0,1.0,0.0,Ended
+4452745,7,2025-11-30T16:30:00Z,2025,Round,106,104,Chelsea,Arsenal,1.0,1.0,1.0,1.0,Ended
+4452736,7,2025-12-02T19:30:00Z,2025,Round,120,110,Fulham,Manchester City,4.0,5.0,4.0,5.0,Ended
+4452739,7,2025-12-02T19:30:00Z,2025,Round,50,107,Bournemouth,Everton,0.0,1.0,0.0,1.0,Ended
+4452734,7,2025-12-02T20:15:00Z,2025,Round,116,114,Newcastle United,Tottenham,2.0,2.0,2.0,2.0,Ended
+4452738,7,2025-12-03T19:30:00Z,2025,Round,104,63,Arsenal,Brentford,2.0,0.0,2.0,0.0,Ended
+4452898,7,2025-12-03T19:30:00Z,2025,Round,12,10,Burnley,Crystal Palace,0.0,1.0,0.0,1.0,Ended
+4452733,7,2025-12-03T19:30:00Z,2025,Round,15,29,Wolves,Nottingham Forest,0.0,1.0,0.0,1.0,Ended
+4452737,7,2025-12-03T19:30:00Z,2025,Round,38,109,Brighton,Aston Villa,3.0,4.0,3.0,4.0,Ended
+4452896,7,2025-12-03T20:15:00Z,2025,Round,108,117,Liverpool,Sunderland,1.0,1.0,1.0,1.0,Ended
+4452897,7,2025-12-03T20:15:00Z,2025,Round,36,106,Leeds United,Chelsea,3.0,1.0,3.0,1.0,Ended
+4452735,7,2025-12-04T20:00:00Z,2025,Round,105,113,Manchester United,West Ham United,1.0,1.0,1.0,1.0,Ended
+4452731,7,2025-12-06T12:30:00Z,2025,Round,109,104,Aston Villa,Arsenal,2.0,1.0,2.0,1.0,Ended
+4452727,7,2025-12-06T15:00:00Z,2025,Round,114,63,Tottenham,Brentford,2.0,0.0,2.0,0.0,Ended
+4452729,7,2025-12-06T15:00:00Z,2025,Round,107,29,Everton,Nottingham Forest,3.0,0.0,3.0,0.0,Ended
+4452732,7,2025-12-06T15:00:00Z,2025,Round,50,106,Bournemouth,Chelsea,0.0,0.0,0.0,0.0,Ended
+4452893,7,2025-12-06T15:00:00Z,2025,Round,116,12,Newcastle United,Burnley,2.0,1.0,2.0,1.0,Ended
+4452895,7,2025-12-06T15:00:00Z,2025,Round,110,117,Manchester City,Sunderland,3.0,0.0,3.0,0.0,Ended
+4452894,7,2025-12-06T17:30:00Z,2025,Round,36,108,Leeds United,Liverpool,3.0,3.0,3.0,3.0,Ended
+4452730,7,2025-12-07T14:00:00Z,2025,Round,38,113,Brighton,West Ham United,1.0,1.0,1.0,1.0,Ended
+4452728,7,2025-12-07T16:30:00Z,2025,Round,120,10,Fulham,Crystal Palace,1.0,2.0,1.0,2.0,Ended
+4452726,7,2025-12-08T20:00:00Z,2025,Round,15,105,Wolves,Manchester United,1.0,4.0,1.0,4.0,Ended
+4452724,7,2025-12-13T15:00:00Z,2025,Round,106,107,Chelsea,Everton,2.0,0.0,2.0,0.0,Ended
+4452722,7,2025-12-13T15:00:00Z,2025,Round,108,38,Liverpool,Brighton,2.0,0.0,2.0,0.0,Ended
+4452891,7,2025-12-13T17:30:00Z,2025,Round,12,120,Burnley,Fulham,2.0,3.0,2.0,3.0,Ended
+4452725,7,2025-12-13T20:00:00Z,2025,Round,104,15,Arsenal,Wolves,2.0,1.0,2.0,1.0,Ended
+4452719,7,2025-12-14T14:00:00Z,2025,Round,113,109,West Ham United,Aston Villa,2.0,3.0,2.0,3.0,Ended
+4452720,7,2025-12-14T14:00:00Z,2025,Round,29,114,Nottingham Forest,Tottenham,3.0,0.0,3.0,0.0,Ended
+4452723,7,2025-12-14T14:00:00Z,2025,Round,10,110,Crystal Palace,Manchester City,0.0,3.0,0.0,3.0,Ended
+4452888,7,2025-12-14T14:00:00Z,2025,Round,117,116,Sunderland,Newcastle United,1.0,0.0,1.0,0.0,Ended
+4452892,7,2025-12-14T16:30:00Z,2025,Round,63,36,Brentford,Leeds United,1.0,1.0,1.0,1.0,Ended
+4452721,7,2025-12-15T20:00:00Z,2025,Round,105,50,Manchester United,Bournemouth,4.0,4.0,4.0,4.0,Ended
+4452714,7,2025-12-20T12:30:00Z,2025,Round,116,106,Newcastle United,Chelsea,2.0,2.0,2.0,2.0,Ended
+4452890,7,2025-12-20T15:00:00Z,2025,Round,38,117,Brighton,Sunderland,0.0,0.0,0.0,0.0,Ended
+4452889,7,2025-12-20T15:00:00Z,2025,Round,50,12,Bournemouth,Burnley,1.0,1.0,1.0,1.0,Ended
+4452715,7,2025-12-20T15:00:00Z,2025,Round,110,113,Manchester City,West Ham United,3.0,0.0,3.0,0.0,Ended
+4452712,7,2025-12-20T15:00:00Z,2025,Round,15,63,Wolves,Brentford,0.0,2.0,0.0,2.0,Ended
+4452713,7,2025-12-20T17:30:00Z,2025,Round,114,108,Tottenham,Liverpool,1.0,2.0,1.0,2.0,Ended
+4452716,7,2025-12-20T20:00:00Z,2025,Round,107,104,Everton,Arsenal,0.0,1.0,0.0,1.0,Ended
+4452887,7,2025-12-20T20:00:00Z,2025,Round,36,10,Leeds United,Crystal Palace,4.0,1.0,4.0,1.0,Ended
+4452718,7,2025-12-21T16:30:00Z,2025,Round,109,105,Aston Villa,Manchester United,2.0,1.0,2.0,1.0,Ended
+4452717,7,2025-12-22T20:00:00Z,2025,Round,120,29,Fulham,Nottingham Forest,1.0,0.0,1.0,0.0,Ended
+4452706,7,2025-12-26T20:00:00Z,2025,Round,105,116,Manchester United,Newcastle United,1.0,0.0,1.0,0.0,Ended
+4452705,7,2025-12-27T12:30:00Z,2025,Round,29,110,Nottingham Forest,Manchester City,1.0,2.0,1.0,2.0,Ended
+4452886,7,2025-12-27T15:00:00Z,2025,Round,12,107,Burnley,Everton,0.0,0.0,0.0,0.0,Ended
+4452711,7,2025-12-27T15:00:00Z,2025,Round,104,38,Arsenal,Brighton,2.0,1.0,2.0,1.0,Ended
+4452707,7,2025-12-27T15:00:00Z,2025,Round,108,15,Liverpool,Wolves,2.0,1.0,2.0,1.0,Ended
+4452704,7,2025-12-27T15:00:00Z,2025,Round,113,120,West Ham United,Fulham,0.0,1.0,0.0,1.0,Ended
+4452710,7,2025-12-27T15:00:00Z,2025,Round,63,50,Brentford,Bournemouth,4.0,1.0,4.0,1.0,Ended
+4452709,7,2025-12-27T17:30:00Z,2025,Round,106,109,Chelsea,Aston Villa,1.0,2.0,1.0,2.0,Ended
+4452885,7,2025-12-28T14:00:00Z,2025,Round,117,36,Sunderland,Leeds United,1.0,1.0,1.0,1.0,Ended
+4452708,7,2025-12-28T16:30:00Z,2025,Round,10,114,Crystal Palace,Tottenham,0.0,1.0,0.0,1.0,Ended
+4452697,7,2025-12-30T19:30:00Z,2025,Round,113,38,West Ham United,Brighton,2.0,2.0,2.0,2.0,Ended
+4452698,7,2025-12-30T19:30:00Z,2025,Round,29,107,Nottingham Forest,Everton,0.0,2.0,0.0,2.0,Ended
+4452701,7,2025-12-30T19:30:00Z,2025,Round,106,50,Chelsea,Bournemouth,2.0,2.0,2.0,2.0,Ended
+4452884,7,2025-12-30T19:30:00Z,2025,Round,12,116,Burnley,Newcastle United,1.0,3.0,1.0,3.0,Ended
+4452703,7,2025-12-30T20:15:00Z,2025,Round,104,109,Arsenal,Aston Villa,4.0,1.0,4.0,1.0,Ended
+4452699,7,2025-12-30T20:15:00Z,2025,Round,105,15,Manchester United,Wolves,1.0,1.0,1.0,1.0,Ended
+4452700,7,2026-01-01T17:30:00Z,2025,Round,10,120,Crystal Palace,Fulham,1.0,1.0,1.0,1.0,Ended
+4452883,7,2026-01-01T17:30:00Z,2025,Round,108,36,Liverpool,Leeds United,0.0,0.0,0.0,0.0,Ended
+4452702,7,2026-01-01T20:00:00Z,2025,Round,63,114,Brentford,Tottenham,0.0,0.0,0.0,0.0,Ended
+4452882,7,2026-01-01T20:00:00Z,2025,Round,117,110,Sunderland,Manchester City,0.0,0.0,0.0,0.0,Ended
+4452695,7,2026-01-03T12:30:00Z,2025,Round,109,29,Aston Villa,Nottingham Forest,3.0,1.0,3.0,1.0,Ended
+4452690,7,2026-01-03T15:00:00Z,2025,Round,15,113,Wolves,West Ham United,3.0,0.0,3.0,0.0,Ended
+4452881,7,2026-01-03T15:00:00Z,2025,Round,38,12,Brighton,Burnley,2.0,0.0,2.0,0.0,Ended
+4452696,7,2026-01-03T17:30:00Z,2025,Round,50,104,Bournemouth,Arsenal,2.0,3.0,2.0,3.0,Ended
+4452880,7,2026-01-04T12:30:00Z,2025,Round,36,105,Leeds United,Manchester United,1.0,1.0,1.0,1.0,Ended
+4452694,7,2026-01-04T15:00:00Z,2025,Round,107,63,Everton,Brentford,2.0,4.0,2.0,4.0,Ended
+4452879,7,2026-01-04T15:00:00Z,2025,Round,114,117,Tottenham,Sunderland,1.0,1.0,1.0,1.0,Ended
+4452691,7,2026-01-04T15:00:00Z,2025,Round,116,10,Newcastle United,Crystal Palace,2.0,0.0,2.0,0.0,Ended
+4452693,7,2026-01-04T15:15:00Z,2025,Round,120,108,Fulham,Liverpool,2.0,2.0,2.0,2.0,Ended
+4452692,7,2026-01-04T17:30:00Z,2025,Round,110,106,Manchester City,Chelsea,1.0,1.0,1.0,1.0,Ended
+4452683,7,2026-01-06T20:00:00Z,2025,Round,113,29,West Ham United,Nottingham Forest,1.0,2.0,1.0,2.0,Ended
+4452684,7,2026-01-07T19:30:00Z,2025,Round,110,38,Manchester City,Brighton,1.0,1.0,1.0,1.0,Ended
+4452685,7,2026-01-07T19:30:00Z,2025,Round,120,106,Fulham,Chelsea,2.0,1.0,2.0,1.0,Ended
+4452686,7,2026-01-07T19:30:00Z,2025,Round,107,15,Everton,Wolves,1.0,1.0,1.0,1.0,Ended
+4452687,7,2026-01-07T19:30:00Z,2025,Round,10,109,Crystal Palace,Aston Villa,0.0,0.0,0.0,0.0,Ended
+4452689,7,2026-01-07T19:30:00Z,2025,Round,50,114,Bournemouth,Tottenham,3.0,2.0,3.0,2.0,Ended
+4452878,7,2026-01-07T19:30:00Z,2025,Round,63,117,Brentford,Sunderland,3.0,0.0,3.0,0.0,Ended
+4452877,7,2026-01-07T20:15:00Z,2025,Round,12,105,Burnley,Manchester United,2.0,2.0,2.0,2.0,Ended
+4452876,7,2026-01-07T20:15:00Z,2025,Round,116,36,Newcastle United,Leeds United,4.0,3.0,4.0,3.0,Ended
+4452688,7,2026-01-08T20:00:00Z,2025,Round,104,108,Arsenal,Liverpool,0.0,0.0,0.0,0.0,Ended
+4452679,7,2026-01-17T12:30:00Z,2025,Round,105,110,Manchester United,Manchester City,2.0,0.0,2.0,0.0,Ended
+4452677,7,2026-01-17T15:00:00Z,2025,Round,114,113,Tottenham,West Ham United,1.0,2.0,1.0,2.0,Ended
+4452680,7,2026-01-17T15:00:00Z,2025,Round,106,63,Chelsea,Brentford,2.0,0.0,2.0,0.0,Ended
+4452873,7,2026-01-17T15:00:00Z,2025,Round,117,10,Sunderland,Crystal Palace,2.0,1.0,2.0,1.0,Ended
+4452874,7,2026-01-17T15:00:00Z,2025,Round,108,12,Liverpool,Burnley,1.0,1.0,1.0,1.0,Ended
+4452875,7,2026-01-17T15:00:00Z,2025,Round,36,120,Leeds United,Fulham,1.0,0.0,1.0,0.0,Ended
+4452678,7,2026-01-17T17:30:00Z,2025,Round,29,104,Nottingham Forest,Arsenal,0.0,0.0,0.0,0.0,Ended
+4452676,7,2026-01-18T14:00:00Z,2025,Round,15,116,Wolves,Newcastle United,0.0,0.0,0.0,0.0,Ended
+4452682,7,2026-01-18T16:30:00Z,2025,Round,109,107,Aston Villa,Everton,0.0,1.0,0.0,1.0,Ended
+4452681,7,2026-01-19T20:00:00Z,2025,Round,38,50,Brighton,Bournemouth,1.0,1.0,1.0,1.0,Ended
+4452870,7,2026-01-24T12:30:00Z,2025,Round,113,117,West Ham United,Sunderland,3.0,1.0,3.0,1.0,Ended
+4452670,7,2026-01-24T15:00:00Z,2025,Round,110,15,Manchester City,Wolves,2.0,0.0,2.0,0.0,Ended
+4452671,7,2026-01-24T15:00:00Z,2025,Round,120,38,Fulham,Brighton,2.0,1.0,2.0,1.0,Ended
+4452872,7,2026-01-24T15:00:00Z,2025,Round,12,114,Burnley,Tottenham,2.0,2.0,2.0,2.0,Ended
+4452675,7,2026-01-24T17:30:00Z,2025,Round,50,108,Bournemouth,Liverpool,3.0,2.0,3.0,2.0,Ended
+4452669,7,2026-01-25T14:00:00Z,2025,Round,116,109,Newcastle United,Aston Villa,0.0,2.0,0.0,2.0,Ended
+4452672,7,2026-01-25T14:00:00Z,2025,Round,10,106,Crystal Palace,Chelsea,1.0,3.0,1.0,3.0,Ended
+4452673,7,2026-01-25T14:00:00Z,2025,Round,63,29,Brentford,Nottingham Forest,0.0,2.0,0.0,2.0,Ended
+4452674,7,2026-01-25T16:30:00Z,2025,Round,104,105,Arsenal,Manchester United,2.0,3.0,2.0,3.0,Ended
+4452871,7,2026-01-26T20:00:00Z,2025,Round,107,36,Everton,Leeds United,1.0,1.0,1.0,1.0,Ended
+4452869,7,2026-01-31T15:00:00Z,2025,Round,36,104,Leeds United,Arsenal,0.0,4.0,0.0,4.0,Ended
+4452667,7,2026-01-31T15:00:00Z,2025,Round,38,107,Brighton,Everton,1.0,1.0,1.0,1.0,Ended
+4452661,7,2026-01-31T15:00:00Z,2025,Round,15,50,Wolves,Bournemouth,0.0,2.0,0.0,2.0,Ended
+4452666,7,2026-01-31T17:30:00Z,2025,Round,106,113,Chelsea,West Ham United,3.0,2.0,3.0,2.0,Ended
+4452665,7,2026-01-31T20:00:00Z,2025,Round,108,116,Liverpool,Newcastle United,4.0,1.0,4.0,1.0,Ended
+4452663,7,2026-02-01T14:00:00Z,2025,Round,29,10,Nottingham Forest,Crystal Palace,1.0,1.0,1.0,1.0,Ended
+4452664,7,2026-02-01T14:00:00Z,2025,Round,105,120,Manchester United,Fulham,3.0,2.0,3.0,2.0,Ended
+4452668,7,2026-02-01T14:00:00Z,2025,Round,109,63,Aston Villa,Brentford,0.0,1.0,0.0,1.0,Ended
+4452662,7,2026-02-01T16:30:00Z,2025,Round,114,110,Tottenham,Manchester City,2.0,2.0,2.0,2.0,Ended
+4452868,7,2026-02-02T20:00:00Z,2025,Round,117,12,Sunderland,Burnley,3.0,0.0,3.0,0.0,Ended
+4452866,7,2026-02-06T20:00:00Z,2025,Round,36,29,Leeds United,Nottingham Forest,3.0,1.0,3.0,1.0,Ended
+4452656,7,2026-02-07T12:30:00Z,2025,Round,105,114,Manchester United,Tottenham,2.0,0.0,2.0,0.0,Ended
+4452867,7,2026-02-07T15:00:00Z,2025,Round,104,117,Arsenal,Sunderland,3.0,0.0,3.0,0.0,Ended
+4452660,7,2026-02-07T15:00:00Z,2025,Round,50,109,Bournemouth,Aston Villa,1.0,1.0,1.0,1.0,Ended
+4452865,7,2026-02-07T15:00:00Z,2025,Round,12,113,Burnley,West Ham United,0.0,2.0,0.0,2.0,Ended
+4452658,7,2026-02-07T15:00:00Z,2025,Round,120,107,Fulham,Everton,1.0,2.0,1.0,2.0,Ended
+4452654,7,2026-02-07T15:00:00Z,2025,Round,15,106,Wolves,Chelsea,1.0,3.0,1.0,3.0,Ended
+4452655,7,2026-02-07T17:30:00Z,2025,Round,116,63,Newcastle United,Brentford,2.0,3.0,2.0,3.0,Ended
+4452659,7,2026-02-08T14:00:00Z,2025,Round,38,10,Brighton,Crystal Palace,0.0,1.0,0.0,1.0,Ended
+4452657,7,2026-02-08T16:30:00Z,2025,Round,108,110,Liverpool,Manchester City,1.0,2.0,1.0,2.0,Ended
+4452648,7,2026-02-10T19:30:00Z,2025,Round,114,116,Tottenham,Newcastle United,1.0,2.0,1.0,2.0,Ended
+4452651,7,2026-02-10T19:30:00Z,2025,Round,107,50,Everton,Bournemouth,1.0,2.0,1.0,2.0,Ended
+4452864,7,2026-02-10T19:30:00Z,2025,Round,106,36,Chelsea,Leeds United,2.0,2.0,2.0,2.0,Ended
+4452647,7,2026-02-10T20:15:00Z,2025,Round,113,105,West Ham United,Manchester United,1.0,1.0,1.0,1.0,Ended
+4452653,7,2026-02-11T19:30:00Z,2025,Round,109,38,Aston Villa,Brighton,1.0,0.0,1.0,0.0,Ended
+4452650,7,2026-02-11T19:30:00Z,2025,Round,110,120,Manchester City,Fulham,3.0,0.0,3.0,0.0,Ended
+4452649,7,2026-02-11T19:30:00Z,2025,Round,29,15,Nottingham Forest,Wolves,0.0,0.0,0.0,0.0,Ended
+4452863,7,2026-02-11T19:40:00Z,2025,Round,10,12,Crystal Palace,Burnley,2.0,3.0,2.0,3.0,Ended
+4452862,7,2026-02-11T20:15:00Z,2025,Round,117,108,Sunderland,Liverpool,0.0,1.0,0.0,1.0,Ended
+4452652,7,2026-02-12T20:00:00Z,2025,Round,63,104,Brentford,Arsenal,1.0,1.0,1.0,1.0,Ended
+4452611,7,2026-02-18T20:00:00Z,2025,Round,15,104,Wolves,Arsenal,2.0,2.0,2.0,2.0,Ended
+4452646,7,2026-02-21T15:00:00Z,2025,Round,63,38,Brentford,Brighton,0.0,2.0,0.0,2.0,Ended
+4452860,7,2026-02-21T15:00:00Z,2025,Round,106,12,Chelsea,Burnley,1.0,1.0,1.0,1.0,Ended
+4452861,7,2026-02-21T15:00:00Z,2025,Round,109,36,Aston Villa,Leeds United,1.0,1.0,1.0,1.0,Ended
+4452640,7,2026-02-21T17:30:00Z,2025,Round,113,50,West Ham United,Bournemouth,0.0,0.0,0.0,0.0,Ended
+4452643,7,2026-02-21T20:00:00Z,2025,Round,110,116,Manchester City,Newcastle United,2.0,1.0,2.0,1.0,Ended
+4452645,7,2026-02-22T14:00:00Z,2025,Round,10,15,Crystal Palace,Wolves,1.0,0.0,1.0,0.0,Ended
+4452859,7,2026-02-22T14:00:00Z,2025,Round,117,120,Sunderland,Fulham,1.0,3.0,1.0,3.0,Ended
+4452642,7,2026-02-22T14:00:00Z,2025,Round,29,108,Nottingham Forest,Liverpool,0.0,1.0,0.0,1.0,Ended
+4452641,7,2026-02-22T16:30:00Z,2025,Round,114,104,Tottenham,Arsenal,1.0,4.0,1.0,4.0,Ended
+4452644,7,2026-02-23T20:00:00Z,2025,Round,107,105,Everton,Manchester United,0.0,1.0,0.0,1.0,Ended
+4452633,7,2026-02-27T20:00:00Z,2025,Round,15,109,Wolves,Aston Villa,2.0,0.0,2.0,0.0,Ended
+4452858,7,2026-02-28T12:30:00Z,2025,Round,50,117,Bournemouth,Sunderland,1.0,1.0,1.0,1.0,Ended
+4452634,7,2026-02-28T15:00:00Z,2025,Round,116,107,Newcastle United,Everton,2.0,3.0,2.0,3.0,Ended
+4452636,7,2026-02-28T15:00:00Z,2025,Round,108,113,Liverpool,West Ham United,5.0,2.0,5.0,2.0,Ended
+4452857,7,2026-02-28T15:00:00Z,2025,Round,12,63,Burnley,Brentford,3.0,4.0,3.0,4.0,Ended
+4452856,7,2026-02-28T17:30:00Z,2025,Round,36,110,Leeds United,Manchester City,0.0,1.0,0.0,1.0,Ended
+4452638,7,2026-03-01T14:00:00Z,2025,Round,38,29,Brighton,Nottingham Forest,2.0,1.0,2.0,1.0,Ended
+4452637,7,2026-03-01T14:00:00Z,2025,Round,120,114,Fulham,Tottenham,2.0,1.0,2.0,1.0,Ended
+4452635,7,2026-03-01T14:00:00Z,2025,Round,105,10,Manchester United,Crystal Palace,2.0,1.0,2.0,1.0,Ended
+4452639,7,2026-03-01T16:30:00Z,2025,Round,104,106,Arsenal,Chelsea,2.0,1.0,2.0,1.0,Ended
+4452632,7,2026-03-03T19:30:00Z,2025,Round,50,63,Bournemouth,Brentford,0.0,0.0,0.0,0.0,Ended
+4452854,7,2026-03-03T19:30:00Z,2025,Round,36,117,Leeds United,Sunderland,0.0,1.0,0.0,1.0,Ended
+4452855,7,2026-03-03T19:30:00Z,2025,Round,107,12,Everton,Burnley,2.0,0.0,2.0,0.0,Ended
+4452625,7,2026-03-03T20:15:00Z,2025,Round,15,108,Wolves,Liverpool,2.0,1.0,2.0,1.0,Ended
+4452628,7,2026-03-04T19:30:00Z,2025,Round,110,29,Manchester City,Nottingham Forest,2.0,2.0,2.0,2.0,Ended
+4452629,7,2026-03-04T19:30:00Z,2025,Round,120,113,Fulham,West Ham United,0.0,1.0,0.0,1.0,Ended
+4452630,7,2026-03-04T19:30:00Z,2025,Round,38,104,Brighton,Arsenal,0.0,1.0,0.0,1.0,Ended
+4452631,7,2026-03-04T19:30:00Z,2025,Round,109,106,Aston Villa,Chelsea,1.0,4.0,1.0,4.0,Ended
+4452627,7,2026-03-04T20:15:00Z,2025,Round,116,105,Newcastle United,Manchester United,2.0,1.0,2.0,1.0,Ended
+4452626,7,2026-03-05T20:00:00Z,2025,Round,114,10,Tottenham,Crystal Palace,1.0,3.0,1.0,3.0,Ended
+4452853,7,2026-03-14T15:00:00Z,2025,Round,12,50,Burnley,Bournemouth,0.0,0.0,0.0,0.0,Ended
+4452851,7,2026-03-14T15:00:00Z,2025,Round,117,38,Sunderland,Brighton,0.0,1.0,0.0,1.0,Ended
+4452622,7,2026-03-14T17:30:00Z,2025,Round,106,116,Chelsea,Newcastle United,0.0,1.0,0.0,1.0,Ended
+4452624,7,2026-03-14T17:30:00Z,2025,Round,104,107,Arsenal,Everton,2.0,0.0,2.0,0.0,Ended
+4452618,7,2026-03-14T20:00:00Z,2025,Round,113,110,West Ham United,Manchester City,1.0,1.0,1.0,1.0,Ended
+4452619,7,2026-03-15T14:00:00Z,2025,Round,29,120,Nottingham Forest,Fulham,0.0,0.0,0.0,0.0,Ended
+4452620,7,2026-03-15T14:00:00Z,2025,Round,105,109,Manchester United,Aston Villa,3.0,1.0,3.0,1.0,Ended
+4452852,7,2026-03-15T14:00:00Z,2025,Round,10,36,Crystal Palace,Leeds United,0.0,0.0,0.0,0.0,Ended
+4452621,7,2026-03-15T16:30:00Z,2025,Round,108,114,Liverpool,Tottenham,1.0,1.0,1.0,1.0,Ended
+4452623,7,2026-03-16T20:00:00Z,2025,Round,63,15,Brentford,Wolves,2.0,2.0,2.0,2.0,Ended
+4452617,7,2026-03-20T20:00:00Z,2025,Round,50,105,Bournemouth,Manchester United,2.0,2.0,2.0,2.0,Ended
+4452615,7,2026-03-21T12:30:00Z,2025,Round,38,108,Brighton,Liverpool,2.0,1.0,2.0,1.0,Ended
+4452850,7,2026-03-21T15:00:00Z,2025,Round,120,12,Fulham,Burnley,3.0,1.0,3.0,1.0,Ended
+4452614,7,2026-03-21T17:30:00Z,2025,Round,107,106,Everton,Chelsea,3.0,0.0,3.0,0.0,Ended
+4452849,7,2026-03-21T20:00:00Z,2025,Round,36,63,Leeds United,Brentford,0.0,0.0,0.0,0.0,Ended
+4452848,7,2026-03-22T12:00:00Z,2025,Round,116,117,Newcastle United,Sunderland,1.0,2.0,1.0,2.0,Ended
+4452612,7,2026-03-22T14:15:00Z,2025,Round,114,29,Tottenham,Nottingham Forest,0.0,3.0,0.0,3.0,Ended
+4452616,7,2026-03-22T14:15:00Z,2025,Round,109,113,Aston Villa,West Ham United,2.0,0.0,2.0,0.0,Ended
+4452605,7,2026-04-10T19:00:00Z,2025,Round,113,15,West Ham United,Wolves,4.0,0.0,4.0,0.0,Ended
+4452610,7,2026-04-11T11:30:00Z,2025,Round,104,50,Arsenal,Bournemouth,1.0,2.0,1.0,2.0,Ended
+4452609,7,2026-04-11T14:00:00Z,2025,Round,63,107,Brentford,Everton,2.0,2.0,2.0,2.0,Ended
+4452847,7,2026-04-11T14:00:00Z,2025,Round,12,38,Burnley,Brighton,0.0,2.0,0.0,2.0,Ended
+4452606,7,2026-04-11T16:30:00Z,2025,Round,108,120,Liverpool,Fulham,2.0,0.0,2.0,0.0,Ended
+4452845,7,2026-04-12T13:00:00Z,2025,Round,117,114,Sunderland,Tottenham,1.0,0.0,1.0,0.0,Ended
+4452607,7,2026-04-12T13:00:00Z,2025,Round,10,116,Crystal Palace,Newcastle United,2.0,1.0,2.0,1.0,Ended
+4452604,7,2026-04-12T13:00:00Z,2025,Round,29,109,Nottingham Forest,Aston Villa,1.0,1.0,1.0,1.0,Ended
+4452608,7,2026-04-12T15:30:00Z,2025,Round,106,110,Chelsea,Manchester City,0.0,3.0,0.0,3.0,Ended
+4452846,7,2026-04-13T19:00:00Z,2025,Round,105,36,Manchester United,Leeds United,1.0,2.0,1.0,2.0,Ended
+4452603,7,2026-04-18T11:30:00Z,2025,Round,63,120,Brentford,Fulham,0.0,0.0,0.0,0.0,Ended
+4452599,7,2026-04-18T14:00:00Z,2025,Round,116,50,Newcastle United,Bournemouth,1.0,2.0,1.0,2.0,Ended
+4452843,7,2026-04-18T14:00:00Z,2025,Round,36,15,Leeds United,Wolves,3.0,0.0,3.0,0.0,Ended
+4452597,7,2026-04-18T16:30:00Z,2025,Round,114,38,Tottenham,Brighton,2.0,2.0,2.0,2.0,Ended
+4452602,7,2026-04-18T19:00:00Z,2025,Round,106,105,Chelsea,Manchester United,0.0,1.0,0.0,1.0,Ended
+4452600,7,2026-04-19T13:00:00Z,2025,Round,107,108,Everton,Liverpool,1.0,2.0,1.0,2.0,Ended
+4452842,7,2026-04-19T13:00:00Z,2025,Round,29,12,Nottingham Forest,Burnley,4.0,1.0,4.0,1.0,Ended
+4452844,7,2026-04-19T13:00:00Z,2025,Round,109,117,Aston Villa,Sunderland,4.0,3.0,4.0,3.0,Ended
+4452598,7,2026-04-19T15:30:00Z,2025,Round,110,104,Manchester City,Arsenal,2.0,1.0,2.0,1.0,Ended
+4452601,7,2026-04-20T19:00:00Z,2025,Round,10,113,Crystal Palace,West Ham United,0.0,0.0,0.0,0.0,Ended
+4452595,7,2026-04-21T19:00:00Z,2025,Round,38,106,Brighton,Chelsea,3.0,0.0,3.0,0.0,Ended
+4452840,7,2026-04-22T19:00:00Z,2025,Round,12,110,Burnley,Manchester City,0.0,1.0,0.0,1.0,Ended
+4452841,7,2026-04-22T19:00:00Z,2025,Round,50,36,Bournemouth,Leeds United,2.0,2.0,2.0,2.0,Ended
+4452839,7,2026-04-24T19:00:00Z,2025,Round,117,29,Sunderland,Nottingham Forest,0.0,5.0,0.0,5.0,Ended
+4452594,7,2026-04-25T11:30:00Z,2025,Round,120,109,Fulham,Aston Villa,1.0,0.0,1.0,0.0,Ended
+4452590,7,2026-04-25T14:00:00Z,2025,Round,15,114,Wolves,Tottenham,0.0,1.0,0.0,1.0,Ended
+4452591,7,2026-04-25T14:00:00Z,2025,Round,113,107,West Ham United,Everton,2.0,1.0,2.0,1.0,Ended
+4452593,7,2026-04-25T14:00:00Z,2025,Round,108,10,Liverpool,Crystal Palace,3.0,1.0,3.0,1.0,Ended
+4452596,7,2026-04-25T16:30:00Z,2025,Round,104,116,Arsenal,Newcastle United,1.0,0.0,1.0,0.0,Ended
+4452592,7,2026-04-27T19:00:00Z,2025,Round,105,63,Manchester United,Brentford,2.0,1.0,2.0,1.0,Ended
+4452838,7,2026-05-01T19:00:00Z,2025,Round,36,12,Leeds United,Burnley,3.0,1.0,3.0,1.0,Ended
+4452837,7,2026-05-02T14:00:00Z,2025,Round,15,117,Wolves,Sunderland,1.0,1.0,1.0,1.0,Ended
+4452582,7,2026-05-02T14:00:00Z,2025,Round,116,38,Newcastle United,Brighton,3.0,1.0,3.0,1.0,Ended
+4452586,7,2026-05-02T14:00:00Z,2025,Round,63,113,Brentford,West Ham United,3.0,0.0,3.0,0.0,Ended
+4452588,7,2026-05-02T16:30:00Z,2025,Round,104,120,Arsenal,Fulham,3.0,0.0,3.0,0.0,Ended
+4452589,7,2026-05-03T13:00:00Z,2025,Round,50,10,Bournemouth,Crystal Palace,3.0,0.0,3.0,0.0,Ended
+4452583,7,2026-05-03T14:30:00Z,2025,Round,105,108,Manchester United,Liverpool,3.0,2.0,3.0,2.0,Ended
+4452587,7,2026-05-03T18:00:00Z,2025,Round,109,114,Aston Villa,Tottenham,1.0,2.0,1.0,2.0,Ended
+4452585,7,2026-05-04T14:00:00Z,2025,Round,106,29,Chelsea,Nottingham Forest,1.0,3.0,1.0,3.0,Ended
+4452584,7,2026-05-04T19:00:00Z,2025,Round,107,110,Everton,Manchester City,3.0,3.0,3.0,3.0,Ended
+4452578,7,2026-05-09T11:30:00Z,2025,Round,108,106,Liverpool,Chelsea,1.0,1.0,1.0,1.0,Ended
+4452581,7,2026-05-09T14:00:00Z,2025,Round,38,15,Brighton,Wolves,3.0,0.0,3.0,0.0,Ended
+4452835,7,2026-05-09T14:00:00Z,2025,Round,117,105,Sunderland,Manchester United,0.0,0.0,0.0,0.0,Ended
+4452579,7,2026-05-09T14:00:00Z,2025,Round,120,50,Fulham,Bournemouth,0.0,1.0,0.0,1.0,Ended
+4452577,7,2026-05-09T16:30:00Z,2025,Round,110,63,Manchester City,Brentford,3.0,0.0,3.0,0.0,Ended
+4452576,7,2026-05-10T13:00:00Z,2025,Round,29,116,Nottingham Forest,Newcastle United,1.0,1.0,1.0,1.0,Ended
+4452580,7,2026-05-10T13:00:00Z,2025,Round,10,107,Crystal Palace,Everton,2.0,2.0,2.0,2.0,Ended
+4452836,7,2026-05-10T13:00:00Z,2025,Round,12,109,Burnley,Aston Villa,2.0,2.0,2.0,2.0,Ended
+4452575,7,2026-05-10T15:30:00Z,2025,Round,113,104,West Ham United,Arsenal,0.0,1.0,0.0,1.0,Ended
+4452834,7,2026-05-11T19:00:00Z,2025,Round,114,36,Tottenham,Leeds United,1.0,1.0,1.0,1.0,Ended
+4452613,7,2026-05-13T19:00:00Z,2025,Round,110,10,Manchester City,Crystal Palace,3.0,0.0,3.0,0.0,Ended
+4452573,7,2026-05-15T19:00:00Z,2025,Round,109,108,Aston Villa,Liverpool,4.0,2.0,4.0,2.0,Ended
+4452569,7,2026-05-17T11:30:00Z,2025,Round,105,29,Manchester United,Nottingham Forest,3.0,2.0,3.0,2.0,Ended
+4452832,7,2026-05-17T14:00:00Z,2025,Round,36,38,Leeds United,Brighton,1.0,0.0,1.0,0.0,Ended
+4452831,7,2026-05-17T14:00:00Z,2025,Round,107,117,Everton,Sunderland,1.0,3.0,1.0,3.0,Ended
+4452568,7,2026-05-17T14:00:00Z,2025,Round,15,120,Wolves,Fulham,1.0,1.0,1.0,1.0,Ended
+4452572,7,2026-05-17T14:00:00Z,2025,Round,63,10,Brentford,Crystal Palace,2.0,2.0,2.0,2.0,Ended
+4452570,7,2026-05-17T16:30:00Z,2025,Round,116,113,Newcastle United,West Ham United,3.0,1.0,3.0,1.0,Ended
+4452833,7,2026-05-18T19:00:00Z,2025,Round,104,12,Arsenal,Burnley,1.0,0.0,1.0,0.0,Ended
+4452574,7,2026-05-19T18:30:00Z,2025,Round,50,110,Bournemouth,Manchester City,1.0,1.0,1.0,1.0,Ended
+4452571,7,2026-05-19T19:15:00Z,2025,Round,106,114,Chelsea,Tottenham,2.0,1.0,2.0,1.0,Ended
+4452566,7,2026-05-24T15:00:00Z,2025,Round,10,104,Crystal Palace,Arsenal,1.0,2.0,1.0,2.0,Ended
+4452830,7,2026-05-24T15:00:00Z,2025,Round,117,106,Sunderland,Chelsea,2.0,1.0,2.0,1.0,Ended
+4452829,7,2026-05-24T15:00:00Z,2025,Round,12,15,Burnley,Wolves,1.0,1.0,1.0,1.0,Ended
+4452828,7,2026-05-24T15:00:00Z,2025,Round,113,36,West Ham United,Leeds United,3.0,0.0,3.0,0.0,Ended
+4452567,7,2026-05-24T15:00:00Z,2025,Round,38,105,Brighton,Manchester United,0.0,3.0,0.0,3.0,Ended
+4452565,7,2026-05-24T15:00:00Z,2025,Round,120,116,Fulham,Newcastle United,2.0,0.0,2.0,0.0,Ended
+4452564,7,2026-05-24T15:00:00Z,2025,Round,108,63,Liverpool,Brentford,1.0,1.0,1.0,1.0,Ended
+4452563,7,2026-05-24T15:00:00Z,2025,Round,29,50,Nottingham Forest,Bournemouth,1.0,1.0,1.0,1.0,Ended
+4452562,7,2026-05-24T15:00:00Z,2025,Round,110,109,Manchester City,Aston Villa,1.0,2.0,1.0,2.0,Ended
+4452561,7,2026-05-24T15:00:00Z,2025,Round,114,107,Tottenham,Everton,1.0,0.0,1.0,0.0,Ended
+4741712,7,2026-08-21T19:00:00Z,2026,Round,104,24,Arsenal,Coventry,3.0,0.0,3.0,0.0,Ended
+4741713,7,2026-08-22T11:30:00Z,2026,Round,11,105,Hull City,Manchester United,2.0,0.0,2.0,0.0,Ended
+4741714,7,2026-08-22T14:00:00Z,2026,Round,107,10,Everton,Crystal Palace,2.0,0.0,2.0,0.0,Ended
+4741715,7,2026-08-22T14:00:00Z,2026,Round,9,117,Ipswich,Sunderland,2.0,1.0,2.0,1.0,Ended
+4741716,7,2026-08-22T14:00:00Z,2026,Round,29,36,Nottingham Forest,Leeds United,0.0,1.0,0.0,1.0,Ended
+4741717,7,2026-08-22T16:30:00Z,2026,Round,63,114,Brentford,Tottenham,3.0,0.0,3.0,0.0,Ended
+4741719,7,2026-08-23T13:00:00Z,2026,Round,110,50,Manchester City,Bournemouth,2.0,1.0,2.0,1.0,Ended
+4741718,7,2026-08-23T13:00:00Z,2026,Round,38,109,Brighton,Aston Villa,4.0,0.0,4.0,0.0,Ended
+4741720,7,2026-08-23T15:30:00Z,2026,Round,116,108,Newcastle United,Liverpool,2.0,2.0,2.0,2.0,Ended
+4741721,7,2026-08-24T19:00:00Z,2026,Round,120,106,Fulham,Chelsea,2.0,3.0,2.0,3.0,Ended
+4742087,7,2026-08-28T19:00:00Z,2026,Round,10,110,Crystal Palace,Manchester City,1.0,4.0,1.0,4.0,Ended
+4742085,7,2026-08-29T11:30:00Z,2026,Round,108,29,Liverpool,Nottingham Forest,2.0,2.0,2.0,2.0,Ended
+4742088,7,2026-08-29T14:00:00Z,2026,Round,24,11,Coventry,Hull City,0.0,1.0,0.0,1.0,Ended
+4742091,7,2026-08-29T14:00:00Z,2026,Round,50,107,Bournemouth,Everton,1.0,1.0,1.0,1.0,Ended
+4742082,7,2026-08-29T16:30:00Z,2026,Round,114,116,Tottenham,Newcastle United,0.0,2.0,0.0,2.0,Ended
+4742084,7,2026-08-30T13:00:00Z,2026,Round,117,120,Sunderland,Fulham,1.0,0.0,1.0,0.0,Ended
+4742086,7,2026-08-30T13:00:00Z,2026,Round,36,63,Leeds United,Brentford,1.0,1.0,1.0,1.0,Ended
+4742089,7,2026-08-30T13:00:00Z,2026,Round,106,38,Chelsea,Brighton,4.0,3.0,4.0,3.0,Ended
+4742083,7,2026-08-30T15:30:00Z,2026,Round,105,9,Manchester United,Ipswich,5.0,2.0,5.0,2.0,Ended
+4742090,7,2026-08-31T19:00:00Z,2026,Round,109,104,Aston Villa,Arsenal,0.0,1.0,0.0,1.0,Ended
+4742075,7,2026-09-04T19:00:00Z,2026,Round,9,108,Ipswich,Liverpool,0.0,2.0,0.0,2.0,Ended
+4742073,7,2026-09-05T11:30:00Z,2026,Round,116,50,Newcastle United,Bournemouth,2.0,2.0,2.0,2.0,Ended
+4742072,7,2026-09-05T14:00:00Z,2026,Round,29,114,Nottingham Forest,Tottenham,0.0,0.0,0.0,0.0,Ended
+4742074,7,2026-09-05T14:00:00Z,2026,Round,110,24,Manchester City,Coventry,1.0,0.0,1.0,0.0,Ended
+4742077,7,2026-09-05T14:00:00Z,2026,Round,120,10,Fulham,Crystal Palace,2.0,3.0,2.0,3.0,Ended
+4742079,7,2026-09-05T14:00:00Z,2026,Round,38,36,Brighton,Leeds United,1.0,1.0,1.0,1.0,Ended
+4742080,7,2026-09-05T14:00:00Z,2026,Round,63,117,Brentford,Sunderland,1.0,1.0,1.0,1.0,Ended
+4742076,7,2026-09-05T16:30:00Z,2026,Round,11,109,Hull City,Aston Villa,0.0,0.0,0.0,0.0,Ended
+4742078,7,2026-09-06T13:00:00Z,2026,Round,107,105,Everton,Manchester United,2.0,2.0,2.0,2.0,Ended
+4742081,7,2026-09-06T15:30:00Z,2026,Round,104,106,Arsenal,Chelsea,2.0,1.0,2.0,1.0,Ended
+4742065,7,2026-09-12T14:00:00Z,2026,Round,108,120,Liverpool,Fulham,0.0,0.0,0.0,0.0,Ended
+4742067,7,2026-09-12T14:00:00Z,2026,Round,10,9,Crystal Palace,Ipswich,2.0,3.0,2.0,3.0,Ended
+4742069,7,2026-09-12T14:00:00Z,2026,Round,106,11,Chelsea,Hull City,2.0,2.0,2.0,2.0,Ended
+4742070,7,2026-09-12T14:00:00Z,2026,Round,109,29,Aston Villa,Nottingham Forest,1.0,2.0,1.0,2.0,Ended
+4742071,7,2026-09-12T14:00:00Z,2026,Round,50,63,Bournemouth,Brentford,2.0,2.0,2.0,2.0,Ended
+4742062,7,2026-09-12T16:30:00Z,2026,Round,114,107,Tottenham,Everton,0.0,0.0,0.0,0.0,Ended
+4742063,7,2026-09-12T19:00:00Z,2026,Round,117,104,Sunderland,Arsenal,0.0,2.0,0.0,2.0,Ended
+4742068,7,2026-09-13T13:00:00Z,2026,Round,24,38,Coventry,Brighton,0.0,5.0,0.0,5.0,Ended
+4742064,7,2026-09-13T15:30:00Z,2026,Round,105,110,Manchester United,Manchester City,0.0,1.0,0.0,1.0,Ended
+4742066,7,2026-09-14T19:00:00Z,2026,Round,36,116,Leeds United,Newcastle United,4.0,1.0,4.0,1.0,Ended
+4742060,7,2026-09-18T19:00:00Z,2026,Round,63,106,Brentford,Chelsea,3.0,0.0,3.0,0.0,Ended
+4742054,7,2026-09-19T11:30:00Z,2026,Round,114,109,Tottenham,Aston Villa,2.0,3.0,2.0,3.0,Ended
+4742052,7,2026-09-19T14:00:00Z,2026,Round,116,11,Newcastle United,Hull City,2.0,1.0,2.0,1.0,Ended
+4742058,7,2026-09-19T14:00:00Z,2026,Round,107,9,Everton,Ipswich,1.0,0.0,1.0,0.0,Ended
+4742059,7,2026-09-19T14:00:00Z,2026,Round,38,104,Brighton,Arsenal,3.0,0.0,3.0,0.0,Ended
+4742053,7,2026-09-19T16:30:00Z,2026,Round,29,24,Nottingham Forest,Coventry,0.0,1.0,0.0,1.0,Ended
+4742055,7,2026-09-20T13:00:00Z,2026,Round,110,117,Manchester City,Sunderland,5.0,3.0,5.0,3.0,Ended
+4742056,7,2026-09-20T13:00:00Z,2026,Round,36,10,Leeds United,Crystal Palace,0.0,0.0,0.0,0.0,Ended
+4742061,7,2026-09-20T13:00:00Z,2026,Round,50,108,Bournemouth,Liverpool,0.0,1.0,0.0,1.0,Ended
+4742057,7,2026-09-20T15:30:00Z,2026,Round,120,105,Fulham,Manchester United,1.0,1.0,1.0,1.0,Ended
+4742051,7,2026-10-10T11:30:00Z,2026,Round,104,36,Arsenal,Leeds United,2.0,1.0,2.0,1.0,Ended
+4742049,7,2026-10-10T14:00:00Z,2026,Round,109,63,Aston Villa,Brentford,2.0,2.0,2.0,2.0,Ended
+4742048,7,2026-10-10T14:00:00Z,2026,Round,106,50,Chelsea,Bournemouth,5.0,1.0,5.0,1.0,Ended
+4742044,7,2026-10-10T14:00:00Z,2026,Round,9,120,Ipswich,Fulham,2.0,1.0,2.0,1.0,Ended
+4742040,7,2026-10-10T14:00:00Z,2026,Round,117,38,Sunderland,Brighton,0.0,2.0,0.0,2.0,Ended
+4742041,7,2026-10-10T16:30:00Z,2026,Round,105,114,Manchester United,Tottenham,1.0,1.0,1.0,1.0,Ended
+4742045,7,2026-10-11T13:00:00Z,2026,Round,11,107,Hull City,Everton,2.0,2.0,2.0,2.0,Ended
+4742046,7,2026-10-11T13:00:00Z,2026,Round,10,29,Crystal Palace,Nottingham Forest,3.0,1.0,3.0,1.0,Ended
+4742042,7,2026-10-11T15:30:00Z,2026,Round,108,110,Liverpool,Manchester City,0.0,3.0,0.0,3.0,Ended
+4742047,7,2026-10-12T19:00:00Z,2026,Round,24,116,Coventry,Newcastle United,4.0,1.0,4.0,1.0,Ended
+4742036,7,2026-10-17T11:30:00Z,2026,Round,107,106,Everton,Chelsea,0.0,2.0,0.0,2.0,Ended
+4742038,7,2026-10-17T14:00:00Z,2026,Round,63,108,Brentford,Liverpool,1.0,2.0,1.0,2.0,Ended
+4742043,7,2026-10-17T14:00:00Z,2026,Round,110,9,Manchester City,Ipswich,3.0,2.0,3.0,2.0,Ended
+4742035,7,2026-10-17T14:00:00Z,2026,Round,120,11,Fulham,Hull City,1.0,0.0,1.0,0.0,Ended
+4742050,7,2026-10-17T16:30:00Z,2026,Round,116,109,Newcastle United,Aston Villa,0.0,1.0,0.0,1.0,Ended
+4742034,7,2026-10-18T13:00:00Z,2026,Round,36,105,Leeds United,Manchester United,1.0,1.0,1.0,1.0,Ended
+4742037,7,2026-10-18T13:00:00Z,2026,Round,38,10,Brighton,Crystal Palace,5.0,0.0,5.0,0.0,Ended
+4742039,7,2026-10-18T13:00:00Z,2026,Round,50,117,Bournemouth,Sunderland,2.0,0.0,2.0,0.0,Ended
+4742033,7,2026-10-18T15:30:00Z,2026,Round,29,104,Nottingham Forest,Arsenal,0.0,1.0,0.0,1.0,Ended
+4742032,7,2026-10-19T19:00:00Z,2026,Round,114,24,Tottenham,Coventry,3.0,1.0,3.0,1.0,Ended
+4742024,7,2026-10-23T19:00:00Z,2026,Round,9,29,Ipswich,Nottingham Forest,1.0,1.0,1.0,1.0,Ended
+4742030,7,2026-10-24T11:30:00Z,2026,Round,109,110,Aston Villa,Manchester City,2.0,1.0,2.0,1.0,Ended
+4742027,7,2026-10-24T14:00:00Z,2026,Round,24,120,Coventry,Fulham,0.0,1.0,0.0,1.0,Ended
+4742031,7,2026-10-24T14:00:00Z,2026,Round,104,107,Arsenal,Everton,2.0,0.0,2.0,0.0,Ended
+4742028,7,2026-10-24T16:30:00Z,2026,Round,106,114,Chelsea,Tottenham,0.0,2.0,0.0,2.0,Ended
+4742022,7,2026-10-25T14:00:00Z,2026,Round,105,50,Manchester United,Bournemouth,0.0,3.0,0.0,3.0,Ended
+4742023,7,2026-10-25T14:00:00Z,2026,Round,108,38,Liverpool,Brighton,2.0,0.0,2.0,0.0,Ended
+4742025,7,2026-10-25T14:00:00Z,2026,Round,11,63,Hull City,Brentford,1.0,1.0,1.0,1.0,Ended
+4742026,7,2026-10-25T14:00:00Z,2026,Round,10,116,Crystal Palace,Newcastle United,0.0,2.0,0.0,2.0,Ended
+4742021,7,2026-10-25T16:30:00Z,2026,Round,117,36,Sunderland,Leeds United,0.0,0.0,0.0,0.0,Ended
+4742017,7,2026-10-31T12:30:00Z,2026,Round,106,105,Chelsea,Manchester United,2.0,0.0,2.0,0.0,Ended
+4742018,7,2026-10-31T15:00:00Z,2026,Round,63,29,Brentford,Nottingham Forest,2.0,0.0,2.0,0.0,Ended
+4742016,7,2026-10-31T15:00:00Z,2026,Round,24,117,Coventry,Sunderland,3.0,1.0,3.0,1.0,Ended
+4742020,7,2026-10-31T15:00:00Z,2026,Round,50,36,Bournemouth,Leeds United,2.0,0.0,2.0,0.0,Ended
+4742013,7,2026-10-31T15:00:00Z,2026,Round,110,38,Manchester City,Brighton,0.0,1.0,0.0,1.0,Ended
+4742015,7,2026-10-31T15:00:00Z,2026,Round,11,9,Hull City,Ipswich,2.0,2.0,2.0,2.0,Ended
+4742029,7,2026-10-31T17:30:00Z,2026,Round,114,10,Tottenham,Crystal Palace,2.0,0.0,2.0,0.0,Ended
+4742019,7,2026-10-31T20:00:00Z,2026,Round,109,120,Aston Villa,Fulham,1.0,1.0,1.0,1.0,Ended
+4742014,7,2026-11-01T16:30:00Z,2026,Round,108,104,Liverpool,Arsenal,0.0,1.0,0.0,1.0,Ended
+4742012,7,2026-11-02T20:00:00Z,2026,Round,116,107,Newcastle United,Everton,0.0,1.0,0.0,1.0,Ended
+4742008,7,2026-11-06T20:00:00Z,2026,Round,107,24,Everton,Coventry,3.0,1.0,3.0,1.0,Ended
+4742005,7,2026-11-07T12:30:00Z,2026,Round,36,114,Leeds United,Tottenham,1.0,0.0,1.0,0.0,Ended
+4742007,7,2026-11-07T15:00:00Z,2026,Round,120,116,Fulham,Newcastle United,1.0,1.0,1.0,1.0,Ended
+4742011,7,2026-11-07T15:00:00Z,2026,Round,104,11,Arsenal,Hull City,1.0,0.0,1.0,0.0,Ended
+4742003,7,2026-11-07T17:30:00Z,2026,Round,29,110,Nottingham Forest,Manchester City,3.0,1.0,3.0,1.0,Ended
+4742010,7,2026-11-08T14:00:00Z,2026,Round,38,63,Brighton,Brentford,2.0,0.0,2.0,0.0,Ended
+4742009,7,2026-11-08T14:00:00Z,2026,Round,10,108,Crystal Palace,Liverpool,1.0,3.0,1.0,3.0,Ended
+4742006,7,2026-11-08T14:00:00Z,2026,Round,9,50,Ipswich,Bournemouth,1.0,2.0,1.0,2.0,Ended
+4742002,7,2026-11-08T14:00:00Z,2026,Round,117,106,Sunderland,Chelsea,1.0,0.0,1.0,0.0,Ended
+4742004,7,2026-11-08T16:30:00Z,2026,Round,105,109,Manchester United,Aston Villa,4.0,4.0,4.0,4.0,Ended
+4741994,7,2026-11-21T12:30:00Z,2026,Round,110,120,Manchester City,Fulham,1.0,1.0,1.0,1.0,Ended
+4741991,7,2026-11-21T15:00:00Z,2026,Round,114,9,Tottenham,Ipswich,2.0,0.0,2.0,0.0,Ended
+4741997,7,2026-11-21T15:00:00Z,2026,Round,24,10,Coventry,Crystal Palace,3.0,2.0,3.0,2.0,Ended
+4741998,7,2026-11-21T15:00:00Z,2026,Round,106,36,Chelsea,Leeds United,1.0,4.0,1.0,4.0,Ended
+4742000,7,2026-11-21T15:00:00Z,2026,Round,109,117,Aston Villa,Sunderland,0.0,0.0,0.0,0.0,Ended
+4742001,7,2026-11-21T15:00:00Z,2026,Round,50,29,Bournemouth,Nottingham Forest,2.0,0.0,2.0,0.0,Ended
+4741993,7,2026-11-21T17:30:00Z,2026,Round,116,104,Newcastle United,Arsenal,2.0,2.0,2.0,2.0,Ended
+4741996,7,2026-11-22T14:00:00Z,2026,Round,11,38,Hull City,Brighton,2.0,0.0,2.0,0.0,Ended
+4741995,7,2026-11-22T16:30:00Z,2026,Round,108,105,Liverpool,Manchester United,4.0,0.0,4.0,0.0,Ended
+4741999,7,2026-11-23T20:00:00Z,2026,Round,63,107,Brentford,Everton,4.0,0.0,4.0,0.0,Ended
+4741983,7,2026-11-27T20:00:00Z,2026,Round,29,106,Nottingham Forest,Chelsea,3.0,2.0,3.0,2.0,Ended
+4741984,7,2026-11-28T15:00:00Z,2026,Round,105,63,Manchester United,Brentford,0.0,4.0,0.0,4.0,Ended
+4741985,7,2026-11-28T15:00:00Z,2026,Round,36,24,Leeds United,Coventry,3.0,0.0,3.0,0.0,Ended
+4741986,7,2026-11-28T17:30:00Z,2026,Round,9,109,Ipswich,Aston Villa,2.0,2.0,2.0,2.0,Ended
+4741988,7,2026-11-29T12:00:00Z,2026,Round,107,108,Everton,Liverpool,1.0,1.0,1.0,1.0,Ended
+4741982,7,2026-11-29T14:05:00Z,2026,Round,117,114,Sunderland,Tottenham,0.0,2.0,0.0,2.0,Ended
+4741987,7,2026-11-29T14:05:00Z,2026,Round,120,50,Fulham,Bournemouth,1.0,2.0,1.0,2.0,Ended
+4741989,7,2026-11-29T14:05:00Z,2026,Round,10,11,Crystal Palace,Hull City,2.0,3.0,2.0,3.0,Ended
+4741990,7,2026-11-29T14:05:00Z,2026,Round,38,116,Brighton,Newcastle United,0.0,1.0,0.0,1.0,Ended
+4741992,7,2026-11-29T16:30:00Z,2026,Round,104,110,Arsenal,Manchester City,2.0,2.0,2.0,2.0,Ended
+4741977,7,2026-12-01T20:00:00Z,2026,Round,24,9,Coventry,Ipswich,2.0,0.0,2.0,0.0,Ended
+4741974,7,2026-12-02T19:30:00Z,2026,Round,110,36,Manchester City,Leeds United,2.0,0.0,2.0,0.0,Ended
+4741975,7,2026-12-02T19:30:00Z,2026,Round,108,117,Liverpool,Sunderland,2.0,1.0,2.0,1.0,Ended
+4741976,7,2026-12-02T19:30:00Z,2026,Round,11,29,Hull City,Nottingham Forest,1.0,1.0,1.0,1.0,Ended
+4741978,7,2026-12-02T19:30:00Z,2026,Round,106,10,Chelsea,Crystal Palace,2.0,1.0,2.0,1.0,Ended
+4741973,7,2026-12-02T20:15:00Z,2026,Round,116,105,Newcastle United,Manchester United,2.0,1.0,2.0,1.0,Ended
+4741979,7,2026-12-02T20:15:00Z,2026,Round,63,104,Brentford,Arsenal,1.0,1.0,1.0,1.0,Ended
+4741980,7,2026-12-02T20:15:00Z,2026,Round,109,107,Aston Villa,Everton,2.0,1.0,2.0,1.0,Ended
+4741981,7,2026-12-02T20:15:00Z,2026,Round,50,38,Bournemouth,Brighton,0.0,0.0,0.0,0.0,Ended
+4741972,7,2026-12-03T20:00:00Z,2026,Round,114,120,Tottenham,Fulham,1.0,1.0,1.0,1.0,Ended
+4741968,7,2026-12-05T12:30:00Z,2026,Round,106,108,Chelsea,Liverpool,3.0,0.0,3.0,0.0,Ended
+4741966,7,2026-12-05T15:00:00Z,2026,Round,36,9,Leeds United,Ipswich,2.0,1.0,2.0,1.0,Ended
+4741970,7,2026-12-05T15:00:00Z,2026,Round,109,10,Aston Villa,Crystal Palace,3.0,3.0,3.0,3.0,Ended
+4741971,7,2026-12-05T15:00:00Z,2026,Round,50,11,Bournemouth,Hull City,0.0,2.0,0.0,2.0,Ended
+4741965,7,2026-12-05T16:35:00Z,2026,Round,105,24,Manchester United,Coventry,3.0,1.0,3.0,1.0,Ended
+4741963,7,2026-12-05T17:30:00Z,2026,Round,29,38,Nottingham Forest,Brighton,0.0,0.0,0.0,0.0,Ended
+4741969,7,2026-12-05T20:00:00Z,2026,Round,63,110,Brentford,Manchester City,1.0,1.0,1.0,1.0,Ended
+4741964,7,2026-12-06T14:00:00Z,2026,Round,116,117,Newcastle United,Sunderland,0.0,1.0,0.0,1.0,Ended
+4741967,7,2026-12-06T14:00:00Z,2026,Round,107,120,Everton,Fulham,2.0,2.0,2.0,2.0,Ended
+4741962,7,2026-12-06T16:30:00Z,2026,Round,114,104,Tottenham,Arsenal,1.0,1.0,1.0,1.0,Ended
+4741955,7,2026-12-12T15:00:00Z,2026,Round,9,116,Ipswich,Newcastle United,0.0,3.0,0.0,3.0,Ended
+4741954,7,2026-12-12T15:00:00Z,2026,Round,108,36,Liverpool,Leeds United,0.0,0.0,0.0,0.0,Ended
+4741957,7,2026-12-12T15:00:00Z,2026,Round,120,63,Fulham,Brentford,0.0,2.0,0.0,2.0,Ended
+4741953,7,2026-12-12T17:30:00Z,2026,Round,110,106,Manchester City,Chelsea,3.0,3.0,3.0,3.0,Ended
+4741960,7,2026-12-13T14:00:00Z,2026,Round,38,107,Brighton,Everton,2.0,1.0,2.0,1.0,Ended
+4741961,7,2026-12-13T14:00:00Z,2026,Round,104,50,Arsenal,Bournemouth,4.0,1.0,4.0,1.0,Ended
+4741952,7,2026-12-13T14:00:00Z,2026,Round,117,29,Sunderland,Nottingham Forest,2.0,2.0,2.0,2.0,Ended
+4741959,7,2026-12-13T16:30:00Z,2026,Round,24,109,Coventry,Aston Villa,0.0,6.0,0.0,6.0,Ended
+4741958,7,2026-12-13T19:00:00Z,2026,Round,10,105,Crystal Palace,Manchester United,2.0,1.0,2.0,1.0,Ended
+4741956,7,2026-12-14T20:00:00Z,2026,Round,11,114,Hull City,Tottenham,2.0,0.0,2.0,0.0,Ended

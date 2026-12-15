@@ -39,6 +39,9 @@ COMPETITION_IDS = {
     "PL": 7, "PD": 11, "SA": 17, "BL1": 25, "FL1": 35,
     "CL": 572, "EL": 573, "ECL": 7685, "NT": 7016, "COL": 620, "CBP": 616,
 }
+# Copas nacionales (dic-2026, src/domestic_cups.py + src/cup_model.py): solo
+# para Tips. Van aparte para no sumarlas a la captura en vivo ni a Avanzada.
+CUP_COMPETITION_IDS = {"CDR": 13, "FAC": 8, "EFL": 9, "CIT": 20, "DFB": 28, "CDF": 37}
 
 # Tipos de línea de /bets/lines/ y el orden ("num") de sus opciones.
 LINE_1X2, LINE_GOALS, LINE_BTTS, LINE_DOUBLE_CHANCE = 1, 3, 12, 14
@@ -88,7 +91,7 @@ def _score(competitor: dict | None) -> int | None:
 
 def games(code: str, date_from_utc: str, date_to_utc: str) -> list[dict]:
     """Partidos de la competición cuyo inicio cae en [desde, hasta) UTC."""
-    comp = COMPETITION_IDS.get(code)
+    comp = COMPETITION_IDS.get(code) or CUP_COMPETITION_IDS.get(code)
     if comp is None:
         return []
     desde = datetime.strptime(date_from_utc, "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=timezone.utc)
