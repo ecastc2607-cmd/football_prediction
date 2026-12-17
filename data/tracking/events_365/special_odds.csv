@@ -86106,3 +86106,189 @@ game_id,line_type_id,market,line,option,odds,opening_odds,won
 4828850,145,Away Team - Clean Sheet,,No,1.01,1.02,True
 4828850,13,Both Teams To Score 2nd Half,,Yes,4.1,5.0,False
 4828850,13,Both Teams To Score 2nd Half,,No,1.2,1.14,True
+4828839,1,Full Time Result,,1,1.82,1.85,True
+4828839,1,Full Time Result,,X,3.6,3.5,False
+4828839,1,Full Time Result,,2,3.6,3.7,False
+4828839,14,Double Chance,,1X,1.25,1.25,True
+4828839,14,Double Chance,,12,1.22,1.27,True
+4828839,14,Double Chance,,X2,1.8,1.87,False
+4828839,3,Total Goals In Match,3.5,Under,1.55,1.35,True
+4828839,3,Total Goals In Match,3.5,Over,2.3,2.9,False
+4828839,3,Total Goals In Match,4.5,Under,1.22,1.13,True
+4828839,3,Total Goals In Match,4.5,Over,3.9,5.5,False
+4828839,3,Total Goals In Match,2.5,Under,2.35,1.93,True
+4828839,3,Total Goals In Match,2.5,Over,1.53,1.77,False
+4828839,12,Both Teams To Score,,Yes,1.5,1.7,False
+4828839,12,Both Teams To Score,,No,2.4,2.0,True
+4828839,7,First To Score,,Home,1.62,1.58,True
+4828839,7,First To Score,,No Goal,17.0,15.0,False
+4828839,7,First To Score,,Away,2.26,2.51,False
+4828839,11,Asian Handicap,-0.5,Home,1.84,1.82,True
+4828839,11,Asian Handicap,-0.5,Away,1.94,1.87,False
+4828839,11,Asian Handicap,-0.25,Home,1.63,1.51,True
+4828839,11,Asian Handicap,-0.25,Away,2.26,2.51,False
+4828839,11,Asian Handicap,-0.75,Home,2.08,1.88,True
+4828839,11,Asian Handicap,-0.75,Away,1.73,1.93,False
+4828839,15,Draw No Bet,,Home,1.39,1.39,True
+4828839,15,Draw No Bet,,Away,2.73,2.75,False
+4828839,5,1st Half Result,,1,2.25,2.3,True
+4828839,5,1st Half Result,,X,2.45,2.3,False
+4828839,5,1st Half Result,,2,3.7,3.9,False
+4828839,6,2nd Half Result,,1,2.09,2.2,True
+4828839,6,2nd Half Result,,X,2.73,2.5,False
+4828839,6,2nd Half Result,,2,3.48,3.7,False
+4828839,9,1st Half Goals,1.5,Under,1.61,1.53,True
+4828839,9,1st Half Goals,1.5,Over,2.2,2.37,False
+4828839,9,1st Half Goals,2.5,Under,1.14,1.12,True
+4828839,9,1st Half Goals,2.5,Over,5.48,6.0,False
+4828839,9,1st Half Goals,0.5,Under,3.5,3.4,False
+4828839,9,1st Half Goals,0.5,Over,1.28,1.3,True
+4828839,137,Total Corners,10.5,Under,1.74,1.74,False
+4828839,137,Total Corners,10.5,Over,2.02,2.02,True
+4828839,144,Home Team - Clean Sheet,,Yes,3.41,3.01,True
+4828839,144,Home Team - Clean Sheet,,No,1.3,1.37,False
+4828839,145,Away Team - Clean Sheet,,Yes,6.0,6.5,False
+4828839,145,Away Team - Clean Sheet,,No,1.13,1.12,True
+4828839,13,Both Teams To Score 2nd Half,,Yes,2.55,3.0,False
+4828839,13,Both Teams To Score 2nd Half,,No,1.44,1.33,True
+4828841,1,Full Time Result,,1,15.0,9.5,False
+4828841,1,Full Time Result,,X,7.5,6.0,False
+4828841,1,Full Time Result,,2,1.17,1.23,True
+4828841,14,Double Chance,,1X,4.75,3.9,False
+4828841,14,Double Chance,,12,1.1,1.11,True
+4828841,14,Double Chance,,X2,1.02,1.05,True
+4828841,3,Total Goals In Match,2.5,Under,2.15,2.3,False
+4828841,3,Total Goals In Match,2.5,Over,1.6,1.53,True
+4828841,3,Total Goals In Match,1.5,Under,4.33,4.75,False
+4828841,3,Total Goals In Match,1.5,Over,1.18,1.16,True
+4828841,3,Total Goals In Match,3.5,Under,1.46,1.51,True
+4828841,3,Total Goals In Match,3.5,Over,2.5,2.37,False
+4828841,12,Both Teams To Score,,Yes,2.65,2.15,False
+4828841,12,Both Teams To Score,,No,1.42,1.62,True
+4828841,7,First To Score,,Home,4.76,3.5,False
+4828841,7,First To Score,,No Goal,15.0,19.0,False
+4828841,7,First To Score,,Away,1.2,1.3,True
+4828841,11,Asian Handicap,2,Home,1.95,1.62,False
+4828841,11,Asian Handicap,2,Away,1.85,2.25,True
+4828841,11,Asian Handicap,2.25,Home,1.69,1.49,False
+4828841,11,Asian Handicap,2.25,Away,2.08,2.48,True
+4828841,11,Asian Handicap,1.75,Home,2.19,1.81,False
+4828841,11,Asian Handicap,1.75,Away,1.64,1.96,True
+4828841,15,Draw No Bet,,Home,11.5,8.0,False
+4828841,15,Draw No Bet,,Away,1.03,1.07,True
+4828841,5,1st Half Result,,1,10.0,7.5,False
+4828841,5,1st Half Result,,X,2.9,3.0,False
+4828841,5,1st Half Result,,2,1.49,1.55,True
+4828841,6,2nd Half Result,,1,10.0,7.5,False
+4828841,6,2nd Half Result,,X,3.3,3.2,False
+4828841,6,2nd Half Result,,2,1.4,1.5,True
+4828841,9,1st Half Goals,1.5,Under,1.58,1.68,False
+4828841,9,1st Half Goals,1.5,Over,2.27,2.12,True
+4828841,9,1st Half Goals,0.5,Under,3.48,3.73,False
+4828841,9,1st Half Goals,0.5,Over,1.28,1.24,True
+4828841,9,1st Half Goals,2.5,Under,1.14,1.16,True
+4828841,9,1st Half Goals,2.5,Over,5.49,4.99,False
+4828841,137,Total Corners,8.5,Under,1.98,1.98,True
+4828841,137,Total Corners,8.5,Over,1.71,1.71,False
+4828841,144,Home Team - Clean Sheet,,Yes,11.0,10.0,False
+4828841,144,Home Team - Clean Sheet,,No,1.05,1.06,True
+4828841,145,Away Team - Clean Sheet,,Yes,1.5,1.91,True
+4828841,145,Away Team - Clean Sheet,,No,2.51,1.8,False
+4828841,13,Both Teams To Score 2nd Half,,Yes,4.8,3.9,False
+4828841,13,Both Teams To Score 2nd Half,,No,1.16,1.21,True
+4828842,1,Full Time Result,,1,1.32,1.44,True
+4828842,1,Full Time Result,,X,5.0,4.5,False
+4828842,1,Full Time Result,,2,7.75,5.5,False
+4828842,14,Double Chance,,1X,1.08,1.13,True
+4828842,14,Double Chance,,12,1.16,1.18,True
+4828842,14,Double Chance,,X2,3.2,2.6,False
+4828842,3,Total Goals In Match,2.5,Under,2.1,2.3,True
+4828842,3,Total Goals In Match,2.5,Over,1.63,1.55,False
+4828842,3,Total Goals In Match,1.5,Under,4.2,4.75,True
+4828842,3,Total Goals In Match,1.5,Over,1.19,1.16,False
+4828842,3,Total Goals In Match,3.5,Under,1.43,1.51,True
+4828842,3,Total Goals In Match,3.5,Over,2.6,2.37,False
+4828842,12,Both Teams To Score,,Yes,2.0,1.7,False
+4828842,12,Both Teams To Score,,No,1.71,2.0,True
+4828842,7,First To Score,,Home,1.34,1.37,True
+4828842,7,First To Score,,No Goal,13.0,13.0,False
+4828842,7,First To Score,,Away,3.52,3.27,False
+4828842,11,Asian Handicap,-1.5,Home,1.94,2.15,False
+4828842,11,Asian Handicap,-1.5,Away,1.84,1.61,True
+4828842,11,Asian Handicap,-1.75,Home,2.22,2.37,False
+4828842,11,Asian Handicap,-1.75,Away,1.67,1.59,True
+4828842,11,Asian Handicap,-1.25,Home,1.68,1.78,False
+4828842,11,Asian Handicap,-1.25,Away,2.08,1.98,True
+4828842,15,Draw No Bet,,Home,1.1,1.18,True
+4828842,15,Draw No Bet,,Away,6.25,4.5,False
+4828842,5,1st Half Result,,1,1.72,1.85,False
+4828842,5,1st Half Result,,X,2.6,2.65,True
+4828842,5,1st Half Result,,2,6.5,5.0,False
+4828842,6,2nd Half Result,,1,1.58,1.73,True
+4828842,6,2nd Half Result,,X,3.0,2.9,False
+4828842,6,2nd Half Result,,2,6.5,5.0,False
+4828842,9,1st Half Goals,1.5,Under,1.51,1.51,True
+4828842,9,1st Half Goals,1.5,Over,2.52,2.52,False
+4828842,9,1st Half Goals,0.5,Under,3.37,3.37,True
+4828842,9,1st Half Goals,0.5,Over,1.29,1.29,False
+4828842,9,1st Half Goals,2.5,Under,1.14,1.14,True
+4828842,9,1st Half Goals,2.5,Over,6.0,6.0,False
+4828842,137,Total Corners,9.5,Under,1.72,1.72,False
+4828842,137,Total Corners,9.5,Over,1.99,1.99,True
+4828842,137,Total Corners,8.5,Under,2.12,2.12,False
+4828842,137,Total Corners,8.5,Over,1.68,1.68,True
+4828842,144,Home Team - Clean Sheet,,Yes,1.84,1.92,True
+4828842,144,Home Team - Clean Sheet,,No,1.84,1.81,False
+4828842,145,Away Team - Clean Sheet,,Yes,8.0,7.0,False
+4828842,145,Away Team - Clean Sheet,,No,1.08,1.1,True
+4828842,13,Both Teams To Score 2nd Half,,Yes,3.6,3.0,False
+4828842,13,Both Teams To Score 2nd Half,,No,1.25,1.33,True
+4828851,1,Full Time Result,,1,1.43,1.63,False
+4828851,1,Full Time Result,,X,4.4,3.8,False
+4828851,1,Full Time Result,,2,6.0,4.6,True
+4828851,14,Double Chance,,1X,1.12,1.18,False
+4828851,14,Double Chance,,12,1.19,1.24,True
+4828851,14,Double Chance,,X2,2.65,2.15,True
+4828851,3,Total Goals In Match,3.5,Under,1.61,1.46,True
+4828851,3,Total Goals In Match,3.5,Over,2.15,2.5,False
+4828851,3,Total Goals In Match,2.5,Under,2.5,2.15,False
+4828851,3,Total Goals In Match,2.5,Over,1.47,1.61,True
+4828851,3,Total Goals In Match,4.5,Under,1.25,1.18,True
+4828851,3,Total Goals In Match,4.5,Over,3.6,4.4,False
+4828851,12,Both Teams To Score,,Yes,1.65,1.63,True
+4828851,12,Both Teams To Score,,No,2.1,2.1,False
+4828851,7,First To Score,,Home,1.39,1.52,True
+4828851,7,First To Score,,No Goal,19.0,15.0,False
+4828851,7,First To Score,,Away,2.74,2.49,False
+4828851,11,Asian Handicap,-1.25,Home,1.91,2.4,False
+4828851,11,Asian Handicap,-1.25,Away,1.86,1.51,True
+4828851,11,Asian Handicap,-1,Home,1.68,2.15,False
+4828851,11,Asian Handicap,-1,Away,2.15,1.68,True
+4828851,11,Asian Handicap,-1.5,Home,2.09,2.73,False
+4828851,11,Asian Handicap,-1.5,Away,1.69,1.42,True
+4828851,15,Draw No Bet,,Home,1.16,1.26,False
+4828851,15,Draw No Bet,,Away,4.8,3.5,True
+4828851,5,1st Half Result,,1,1.82,2.05,True
+4828851,5,1st Half Result,,X,2.65,2.4,False
+4828851,5,1st Half Result,,2,5.25,4.4,False
+4828851,6,2nd Half Result,,1,1.68,1.93,False
+4828851,6,2nd Half Result,,X,3.0,2.7,False
+4828851,6,2nd Half Result,,2,5.25,4.33,True
+4828851,9,1st Half Goals,1.5,Under,1.61,1.5,True
+4828851,9,1st Half Goals,1.5,Over,2.19,2.49,False
+4828851,9,1st Half Goals,2.5,Under,1.18,1.13,True
+4828851,9,1st Half Goals,2.5,Over,4.51,6.0,False
+4828851,9,1st Half Goals,0.5,Under,4.01,3.41,False
+4828851,9,1st Half Goals,0.5,Over,1.23,1.3,True
+4828851,137,Total Corners,9.5,Under,1.89,1.71,True
+4828851,137,Total Corners,9.5,Over,1.78,1.98,False
+4828851,144,Home Team - Clean Sheet,,Yes,2.51,2.39,False
+4828851,144,Home Team - Clean Sheet,,No,1.51,1.54,True
+4828851,145,Away Team - Clean Sheet,,Yes,9.0,6.0,False
+4828851,145,Away Team - Clean Sheet,,No,1.08,1.13,True
+4828851,141,Total Cards,5.5,Under,1.72,1.9,False
+4828851,141,Total Cards,5.5,Over,1.99,1.79,True
+4828851,141,Total Cards,4.5,Under,2.1,1.91,False
+4828851,141,Total Cards,4.5,Over,1.67,1.8,True
+4828851,13,Both Teams To Score 2nd Half,,Yes,2.9,2.9,False
+4828851,13,Both Teams To Score 2nd Half,,No,1.36,1.36,True
