@@ -1281,12 +1281,13 @@ with tab_jornada:
         show["Más faltas"] = show.apply(_mas_faltas, axis=1)
         show["Fueras de juego"] = show.apply(lambda r: _stat_celda(r, "off"), axis=1)
         show["Tiros al arco"] = show.apply(lambda r: _stat_celda(r, "sot"), axis=1)
+        show["Disparos totales"] = show.apply(lambda r: _stat_celda(r, "sho"), axis=1)
         show["Especial (Avanzada)"] = [
             "-" if not pk else pk["mercado"] + (f" · {cortos.get(pk['equipo'], pk['equipo'])}" if pk["equipo"] else "")
             + f" ({pk['prob']:.0%})" for pk in especiales]
         show["_especial_mercado"] = [pk["mercado"] if pk else None for pk in especiales]
         columnas_tabla += ["Más tarjetas", "Más corners", "Más tiros al arco", "Más fueras de juego", "Más faltas",
-                           "Fueras de juego", "Tiros al arco",
+                           "Fueras de juego", "Tiros al arco", "Disparos totales",
                            "Especial (Avanzada)"]
 
         # --- Estadísticas de 365scores (últimos partidos de cada equipo, todas las competiciones) ---
