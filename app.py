@@ -1031,9 +1031,10 @@ def _jornada_strength(show: pd.DataFrame, comp: str) -> pd.DataFrame:
             salida[col] = [reports.match_strength(liga, equipo, comp, r.home_team, r.away_team, merc)[0]
                            for r in show.itertuples()]
     # Fueras de juego / tiros al arco: picks del modelo (el lado más probable) en esa liga.
-    for nombre in ("Fueras de juego", "Tiros al arco"):
+    for nombre in ("Fueras de juego", "Tiros al arco", "Disparos totales"):
         if nombre in show.columns:
-            v = _special_strength(bt, comp, lambda d, n=nombre: d["mercado"].str.startswith(n + ":") & (d["prob"] >= 0.5))
+            pref = "Remates totales" if nombre == "Disparos totales" else nombre
+            v = _special_strength(bt, comp, lambda d, n=pref: d["mercado"].str.startswith(n + ":") & (d["prob"] >= 0.5))
             salida[nombre] = [v if show.at[i, nombre] != "Sin datos" else None for i in show.index]
     if "_especial_mercado" in show.columns:
         salida["Especial (Avanzada)"] = [
