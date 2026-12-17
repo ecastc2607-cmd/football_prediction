@@ -7679,3 +7679,31 @@ PD,2026,16.0,2026-12-14T20:00:00Z,RCD Espanyol de Barcelona,RC Celta de Vigo,RCD
 PD,2026,16.0,2026-12-14T20:00:00Z,RCD Espanyol de Barcelona,RC Celta de Vigo,RC Celta de Vigo,False,7.0,13.0,3.0,1.0,47.0,4.0,13.0,2.0,5.0
 CBP,2026,10.0,2026-12-16T00:30:00Z,America de Cali,Once Caldas,America de Cali,True,3.0,,1.0,0.0,51.0,11.0,15.0,0.0,
 CBP,2026,10.0,2026-12-16T00:30:00Z,America de Cali,Once Caldas,Once Caldas,False,2.0,,3.0,0.0,49.0,4.0,8.0,1.0,
+ECL,2026,6.0,2026-12-17T20:00:00Z,Panathinaikos,Brighton & Hove Albion,Panathinaikos,True,6.0,11.0,2.0,0.0,44.0,4.0,19.0,2.0,3.0
+ECL,2026,6.0,2026-12-17T20:00:00Z,Panathinaikos,Brighton & Hove Albion,Brighton & Hove Albion,False,6.0,21.0,2.0,0.0,56.0,4.0,19.0,2.0,3.0
+ECL,2026,6.0,2026-12-17T20:00:00Z,Sporting Braga,Egnatia Rrogozhinë,Sporting Braga,True,7.0,10.0,3.0,0.0,51.0,9.0,23.0,1.0,2.0
+ECL,2026,6.0,2026-12-17T20:00:00Z,Sporting Braga,Egnatia Rrogozhinë,Egnatia Rrogozhinë,False,4.0,10.0,1.0,0.0,49.0,4.0,10.0,3.0,5.0
+ECL,2026,6.0,2026-12-17T20:00:00Z,Pafos,Hearts,Pafos,True,4.0,15.0,3.0,0.0,60.0,2.0,16.0,3.0,8.0
+ECL,2026,6.0,2026-12-17T20:00:00Z,Pafos,Hearts,Hearts,False,5.0,18.0,3.0,0.0,40.0,9.0,23.0,2.0,2.0
+ECL,2026,6.0,2026-12-17T20:00:00Z,Universitatea Craiova,København,Universitatea Craiova,True,3.0,14.0,3.0,0.0,52.0,0.0,12.0,1.0,2.0
+ECL,2026,6.0,2026-12-17T20:00:00Z,Universitatea Craiova,København,København,False,3.0,13.0,2.0,0.0,48.0,5.0,10.0,3.0,0.0
+ECL,2026,6.0,2026-12-17T20:00:00Z,CSKA Sofia,Thun,CSKA Sofia,True,5.0,5.0,1.0,0.0,57.0,10.0,15.0,3.0,1.0
+ECL,2026,6.0,2026-12-17T20:00:00Z,CSKA Sofia,Thun,Thun,False,4.0,16.0,2.0,0.0,43.0,2.0,11.0,3.0,6.0
+ECL,2026,6.0,2026-12-17T20:00:00Z,Inter Club d'Escaldes,AGF,Inter Club d'Escaldes,True,1.0,8.0,0.0,0.0,44.0,5.0,10.0,0.0,5.0
+ECL,2026,6.0,2026-12-17T20:00:00Z,Inter Club d'Escaldes,AGF,AGF,False,6.0,11.0,2.0,0.0,56.0,5.0,17.0,0.0,5.0
+ECL,2026,6.0,2026-12-17T20:00:00Z,Crvena zvezda,Trabzonspor,Crvena zvezda,True,4.0,10.0,1.0,0.0,65.0,6.0,20.0,7.0,1.0
+ECL,2026,6.0,2026-12-17T20:00:00Z,Crvena zvezda,Trabzonspor,Trabzonspor,False,2.0,12.0,1.0,0.0,35.0,2.0,10.0,1.0,4.0
+ECL,2026,6.0,2026-12-17T20:00:00Z,Twente,Kairat,Twente,True,4.0,15.0,3.0,0.0,68.0,6.0,17.0,3.0,2.0
+ECL,2026,6.0,2026-12-17T20:00:00Z,Twente,Kairat,Kairat,False,3.0,10.0,4.0,0.0,32.0,2.0,8.0,2.0,5.0
+ECL,2026,6.0,2026-12-17T20:00:00Z,Nordsjælland,KuPS,Nordsjælland,True,9.0,9.0,1.0,0.0,60.0,12.0,19.0,0.0,2.0
+ECL,2026,6.0,2026-12-17T20:00:00Z,Nordsjælland,KuPS,KuPS,False,1.0,8.0,1.0,0.0,40.0,3.0,11.0,1.0,7.0
+ECL,2026,6.0,2026-12-17T20:00:00Z,Borac Banja Luka,Riga,Borac Banja Luka,True,2.0,18.0,2.0,0.0,44.0,5.0,9.0,2.0,4.0
+ECL,2026,6.0,2026-12-17T20:00:00Z,Borac Banja Luka,Riga,Riga,False,8.0,24.0,2.0,0.0,56.0,10.0,18.0,2.0,4.0
+ECL,2026,6.0,2026-12-17T20:00:00Z,Midtjylland,Hajduk Split,Midtjylland,True,7.0,17.0,2.0,0.0,47.0,2.0,14.0,1.0,1.0
+ECL,2026,6.0,2026-12-17T20:00:00Z,Midtjylland,Hajduk Split,Hajduk Split,False,2.0,8.0,2.0,0.0,53.0,1.0,11.0,2.0,2.0
+ECL,2026,6.0,2026-12-17T20:00:00Z,Lugano,Sint-Truiden,Lugano,True,8.0,11.0,6.0,0.0,45.0,7.0,16.0,4.0,4.0
+ECL,2026,6.0,2026-12-17T20:00:00Z,Lugano,Sint-Truiden,Sint-Truiden,False,4.0,15.0,3.0,0.0,55.0,4.0,13.0,0.0,5.0
+ECL,2026,6.0,2026-12-17T20:00:00Z,Atalanta,Mjällby,Atalanta,True,8.0,11.0,1.0,0.0,72.0,10.0,25.0,2.0,1.0
+ECL,2026,6.0,2026-12-17T20:00:00Z,Atalanta,Mjällby,Mjällby,False,3.0,6.0,1.0,0.0,28.0,1.0,4.0,1.0,5.0
+ECL,2026,6.0,2026-12-17T20:00:00Z,Monaco,Lincoln Red Imps,Monaco,True,12.0,5.0,1.0,0.0,65.0,15.0,33.0,2.0,1.0
+ECL,2026,6.0,2026-12-17T20:00:00Z,Monaco,Lincoln Red Imps,Lincoln Red Imps,False,2.0,11.0,3.0,0.0,35.0,1.0,5.0,1.0,9.0

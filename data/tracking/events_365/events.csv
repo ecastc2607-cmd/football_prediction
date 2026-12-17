@@ -42704,3 +42704,122 @@ game_id,side,minute,added_time,half,type,subtype,player
 4911869,home,125.0,0,,Penalty Miss,,Fabian Sambueza
 4911869,away,126.0,0,,Goal,Field Goal,Helibelton Palacios
 4911869,home,126.0,0,,Penalty Miss,,Felix Charrupí
+4828834,away,32.0,0,1,Goal,Field Goal,Charalampos Kostoulas
+4828834,home,55.0,0,2,Yellow Card,,Imran Louza
+4828834,home,62.0,0,2,Goal,Field Goal,Facundo Pellistri
+4828834,away,66.0,0,2,Yellow Card,,Luka Vušković
+4828834,home,72.0,0,2,Yellow Card,,Georgios Kyriakopoulos
+4828834,away,77.0,0,2,Yellow Card,,Chema Andrés
+4828834,away,85.0,0,2,Goal Disallowed,Var,Goal Disallowed
+4828835,home,9.0,0,1,Goal,Field Goal,Pau Victor
+4828835,home,27.0,0,1,Yellow Card,,Gabri Martinez
+4828835,home,32.0,0,1,Goal,Field Goal,Diogo Travassos
+4828835,away,35.0,0,1,Goal,Field Goal,Daniel Adjessa
+4828835,away,41.0,0,1,Goal,Field Goal,Ildi Gruda
+4828835,home,42.0,0,1,Yellow Card,,Diogo Travassos
+4828835,home,54.0,0,2,Goal,Field Goal,Gabriel Silva
+4828835,away,64.0,0,2,Yellow Card,,Fernando Medeiros
+4828835,home,68.0,0,2,Goal,Field Goal,Ricardo Horta
+4828835,home,89.0,0,2,Yellow Card,,Flinto Costa
+4828836,home,6.0,0,1,Yellow Card,,Ken Sema
+4828836,away,7.0,0,1,Goal,Penalty,Cláudio Braga
+4828836,away,9.0,0,1,Yellow Card,,Tómas Magnússon
+4828836,away,26.0,0,1,Yellow Card,,Christian Borchgrevink
+4828836,away,45.0,0,1,Woodwork,,Cláudio Braga
+4828836,away,49.0,0,2,Woodwork,,Jamie McCart
+4828836,home,53.0,0,2,Yellow Card,,João Correia
+4828836,home,85.0,0,2,Yellow Card,,David Luiz
+4828836,away,86.0,0,2,Goal,Field Goal,Rogers Mato
+4828836,away,89.0,0,2,Yellow Card,,Oisin McEntee
+4828836,away,90.0,0,2,Yellow Card,,Jordi Altena
+4828837,away,26.0,0,1,Goal,Field Goal,Thapelo Maseko
+4828837,away,34.0,0,1,Yellow Card,,Mohamed Elyounoussi
+4828837,home,45.0,0,1,Yellow Card,,Carlos Mora
+4828837,away,50.0,0,2,Goal,Field Goal,Robert
+4828837,away,58.0,0,2,Yellow Card,,Thapelo Maseko
+4828837,home,66.0,0,2,Yellow Card,,Adrian Rus
+4828837,away,71.0,0,2,Goal,Field Goal,Mohamed Elyounoussi
+4828837,home,78.0,0,2,Yellow Card,,Tudor Băluță
+4828838,home,5.0,0,1,Yellow Card,,Stefano Sensi
+4828838,home,29.0,0,1,Goal,Field Goal,Dinis Almeida
+4828838,home,54.0,0,2,Goal,Field Goal,Ioannis Pittas
+4828838,home,62.0,0,2,Goal,Field Goal,Tamimou Ouorou
+4828838,away,70.0,0,2,Woodwork,,Nils Reichmuth
+4828838,away,72.0,0,2,Yellow Card,,Nicolas Bürgy
+4828838,away,74.0,0,2,Yellow Card,,Nassim Zoukit
+4828838,away,76.0,0,2,Goal,Field Goal,Dorian Derbaci
+4828838,home,86.0,0,2,Goal,Field Goal,Joël Zwarts
+4828840,home,35.0,0,1,Goal Disallowed,Var,Rafinha
+4828840,away,74.0,0,2,Yellow Card,,Magnus Knudsen
+4828840,away,80.0,0,2,Yellow Card,,Kristian Arnstad
+4828843,away,26.0,0,1,Yellow Card,,Wagner Pina
+4828843,away,43.0,0,1,Goal,Field Goal,Tim Jabol-Folcarelli
+4828843,home,50.0,0,2,Yellow Card,,Vladimir Lučić
+4828843,home,64.0,0,2,Goal,Field Goal,Bamba Dieng
+4828843,away,78.0,0,2,Goal Disallowed,Var,Goal Disallowed
+4828843,away,83.0,0,2,Woodwork,,Aral Simsir
+4828843,home,85.0,0,2,Goal,Field Goal,Tomás Händel
+4828843,away,90.0,1,2,Yellow Card,,Thomas Reis
+4828843,away,90.0,1,2,Red Card,,Thomas Reis
+4828844,home,12.0,0,1,Goal,Field Goal,Krzysztof Kurowski
+4828844,away,29.0,0,1,Yellow Card,,Azamat Tuyakbaev
+4828844,home,33.0,0,1,Yellow Card,,Krzysztof Kurowski
+4828844,away,39.0,0,1,Yellow Card,,Aleksandr Mrynskiy
+4828844,away,60.0,0,2,Yellow Card,,Ismail Bekbolat
+4828844,home,87.0,0,2,Yellow Card,,Younes Taha
+4828844,home,89.0,0,2,Yellow Card,,Robin Pröpper
+4828844,away,90.0,0,2,Yellow Card,,Edmilson
+4828845,home,9.0,0,1,Yellow Card,,Ibrahim Adel
+4828845,away,32.0,0,1,Yellow Card,,Kasim Nuhu Adams
+4828845,home,37.0,0,1,Goal,Field Goal,Ibrahim Adel
+4828845,home,44.0,0,1,Goal,Field Goal,Ibrahim Adel
+4828845,home,55.0,0,2,Goal,Field Goal,Prince Amoako
+4828845,home,72.0,0,2,Goal,Field Goal,Hjalte Rasmussen
+4828845,home,76.0,0,2,Goal,Penalty,Ibrahim Adel
+4828845,away,90.0,2,2,Goal,Field Goal,Joslyn Luyeye-Lutumba
+4828846,away,4.0,0,1,Yellow Card,,Andres Salazar
+4828846,away,5.0,0,1,Goal,Field Goal,Orlando Galo
+4828846,home,10.0,0,1,Yellow Card,,Branimir Cipetić
+4828846,home,16.0,0,1,Yellow Card,,Erik Ridjan
+4828846,away,38.0,0,1,Yellow Card,,Samuel Pedro
+4828846,away,49.0,0,2,Goal,Penalty,Muhammed Badamosi
+4828846,away,53.0,0,2,Goal,Field Goal,Caio Ferreira
+4828846,away,60.0,0,2,Goal,Field Goal,Samuel Pedro
+4828846,away,71.0,0,2,Goal,Field Goal,Meïssa Diop
+4828846,away,81.0,0,2,Goal,Field Goal,Ahmed Ankrah
+4828847,home,11.0,0,1,Yellow Card,,Friday Etim
+4828847,away,12.0,0,1,Yellow Card,,Dario Maresic
+4828847,away,17.0,0,1,Woodwork,,Adrion Pajaziti
+4828847,away,29.0,0,1,Yellow Card,,Alberto del Moral
+4828847,home,41.0,0,1,Yellow Card,,Mike Tullberg
+4828847,home,78.0,0,2,Yellow Card,,Rasmus Kristensen
+4828848,home,23.0,0,1,Goal,Field Goal,Antonios Papadopoulos
+4828848,home,28.0,0,1,Goal,Own Goal,Leo Kokubo
+4828848,away,50.0,0,2,Yellow Card,,Robert-Jan Vanwesemael
+4828848,home,51.0,0,2,Yellow Card,,Mattia Zanotti
+4828848,home,74.0,0,2,Yellow Card,,Uran Bislimi
+4828848,home,75.0,0,2,Yellow Card,,Lukas Mai
+4828848,away,80.0,0,2,Yellow Card,,Nelson Ishiwatari
+4828848,home,81.0,0,2,Yellow Card,,Martim Marques
+4828848,home,82.0,0,2,Yellow Card,,Renato Steffen
+4828848,home,90.0,3,2,Yellow Card,,David von Ballmoos
+4828848,away,90.0,3,2,Yellow Card,,Joedrick Pupe
+4828849,home,7.0,0,1,Goal,Field Goal,Gianluca Scamacca
+4828849,home,20.0,0,1,Woodwork,,Éderson
+4828849,home,24.0,0,1,Goal,Field Goal,Lazar Samardzic
+4828849,home,35.0,0,1,Yellow Card,,Jonathan Rowe
+4828849,home,43.0,0,1,Goal,Penalty,Éderson
+4828849,away,69.0,0,2,Yellow Card,,Jesper Gustavsson
+4828849,away,77.0,0,2,Goal Disallowed,Var,Jacob Bergström
+4828849,home,87.0,0,2,Goal,Field Goal,Gianluca Scamacca
+4828850,home,10.0,0,1,Goal,Field Goal,Edan Diop
+4828850,home,27.0,0,1,Goal,Field Goal,Folarin Balogun
+4828850,home,35.0,0,1,Goal,Field Goal,Matthis Abline
+4828850,home,41.0,0,1,Goal,Field Goal,Mathys Detourbet
+4828850,home,45.0,0,1,Woodwork,,Lamine Camara
+4828850,home,45.0,2,1,Goal,Field Goal,Jordan Teze
+4828850,away,53.0,0,2,Yellow Card,,Joe
+4828850,away,61.0,0,2,Yellow Card,,Mandi
+4828850,home,61.0,0,2,Yellow Card,,Mathys Detourbet
+4828850,away,66.0,0,2,Yellow Card,,Christian Rutjens
+4828850,home,86.0,0,2,Goal,Field Goal,Stanis Idumbo
