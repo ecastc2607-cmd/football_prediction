@@ -8975,3 +8975,37 @@ fetched_at,competition,game_id,utc_date,home_team,away_team,side,stat_id,group,n
 2026-12-18T16:30:33Z,BL1,4755309,2026-12-18T19:30:00Z,Bayern Munich,Werder Bremen,away,171,2,Saques de Esquina,4.2,Últimos 15 partidos
 2026-12-18T16:30:33Z,BL1,4755309,2026-12-18T19:30:00Z,Bayern Munich,Werder Bremen,away,174,2,Tarjetas,1.93,Últimos 15 partidos
 2026-12-18T16:30:33Z,BL1,4755309,2026-12-18T19:30:00Z,Bayern Munich,Werder Bremen,away,175,2,Penales convertidos/penales ejecutados,5/5,Últimos 15 partidos
+2026-12-18T16:45:29Z,SA,4732586,2026-12-18T19:45:00Z,Lecce,Inter Milan,home,141,1,Partidos ganados,4 (25%),Últimos 16 partidos
+2026-12-18T16:45:29Z,SA,4732586,2026-12-18T19:45:00Z,Lecce,Inter Milan,home,142,1,Ambos equipos marcaron,6 (38%),Últimos 16 partidos
+2026-12-18T16:45:29Z,SA,4732586,2026-12-18T19:45:00Z,Lecce,Inter Milan,home,143,1,Más de 2.5 goles,9 (56%),Últimos 16 partidos
+2026-12-18T16:45:29Z,SA,4732586,2026-12-18T19:45:00Z,Lecce,Inter Milan,home,144,1,Marcó primero,4 (25%),Últimos 16 partidos
+2026-12-18T16:45:29Z,SA,4732586,2026-12-18T19:45:00Z,Lecce,Inter Milan,home,146,1,Recibió gol primero,12 (75%),Últimos 16 partidos
+2026-12-18T16:45:29Z,SA,4732586,2026-12-18T19:45:00Z,Lecce,Inter Milan,home,148,1,Empató o Ganó,5 (31%),Últimos 16 partidos
+2026-12-18T16:45:29Z,SA,4732586,2026-12-18T19:45:00Z,Lecce,Inter Milan,home,149,1,Vencedor al entretiempo,3 (19%),Últimos 16 partidos
+2026-12-18T16:45:29Z,SA,4732586,2026-12-18T19:45:00Z,Lecce,Inter Milan,home,150,1,Valla invicta,3 (19%),Últimos 16 partidos
+2026-12-18T16:45:29Z,SA,4732586,2026-12-18T19:45:00Z,Lecce,Inter Milan,home,153,2,Goles convertidos,0.88,Últimos 16 partidos
+2026-12-18T16:45:29Z,SA,4732586,2026-12-18T19:45:00Z,Lecce,Inter Milan,home,156,2,Goles recibidos,1.88,Últimos 16 partidos
+2026-12-18T16:45:29Z,SA,4732586,2026-12-18T19:45:00Z,Lecce,Inter Milan,home,159,2,Goles esperados,1.25,Últimos 16 partidos
+2026-12-18T16:45:29Z,SA,4732586,2026-12-18T19:45:00Z,Lecce,Inter Milan,home,162,2,Goles esperados recibidos,1.75,Últimos 16 partidos
+2026-12-18T16:45:29Z,SA,4732586,2026-12-18T19:45:00Z,Lecce,Inter Milan,home,165,2,Remates,12.5,Últimos 16 partidos
+2026-12-18T16:45:29Z,SA,4732586,2026-12-18T19:45:00Z,Lecce,Inter Milan,home,168,2,Remates al arco,4.5,Últimos 16 partidos
+2026-12-18T16:45:29Z,SA,4732586,2026-12-18T19:45:00Z,Lecce,Inter Milan,home,171,2,Saques de Esquina,4.94,Últimos 16 partidos
+2026-12-18T16:45:29Z,SA,4732586,2026-12-18T19:45:00Z,Lecce,Inter Milan,home,174,2,Tarjetas,2,Últimos 16 partidos
+2026-12-18T16:45:29Z,SA,4732586,2026-12-18T19:45:00Z,Lecce,Inter Milan,home,175,2,Penales convertidos/penales ejecutados,0/0,Últimos 16 partidos
+2026-12-18T16:45:29Z,SA,4732586,2026-12-18T19:45:00Z,Lecce,Inter Milan,away,141,1,Partidos ganados,14 (67%),Últimos 21 partidos
+2026-12-18T16:45:29Z,SA,4732586,2026-12-18T19:45:00Z,Lecce,Inter Milan,away,142,1,Ambos equipos marcaron,12 (57%),Últimos 21 partidos
+2026-12-18T16:45:29Z,SA,4732586,2026-12-18T19:45:00Z,Lecce,Inter Milan,away,143,1,Más de 2.5 goles,15 (71%),Últimos 21 partidos
+2026-12-18T16:45:29Z,SA,4732586,2026-12-18T19:45:00Z,Lecce,Inter Milan,away,144,1,Marcó primero,12 (57%),Últimos 21 partidos
+2026-12-18T16:45:29Z,SA,4732586,2026-12-18T19:45:00Z,Lecce,Inter Milan,away,146,1,Recibió gol primero,9 (43%),Últimos 21 partidos
+2026-12-18T16:45:29Z,SA,4732586,2026-12-18T19:45:00Z,Lecce,Inter Milan,away,148,1,Empató o Ganó,18 (86%),Últimos 21 partidos
+2026-12-18T16:45:29Z,SA,4732586,2026-12-18T19:45:00Z,Lecce,Inter Milan,away,149,1,Vencedor al entretiempo,8 (38%),Últimos 21 partidos
+2026-12-18T16:45:29Z,SA,4732586,2026-12-18T19:45:00Z,Lecce,Inter Milan,away,150,1,Valla invicta,9 (43%),Últimos 21 partidos
+2026-12-18T16:45:29Z,SA,4732586,2026-12-18T19:45:00Z,Lecce,Inter Milan,away,153,2,Goles convertidos,2.57,Últimos 21 partidos
+2026-12-18T16:45:29Z,SA,4732586,2026-12-18T19:45:00Z,Lecce,Inter Milan,away,156,2,Goles recibidos,1.43,Últimos 21 partidos
+2026-12-18T16:45:29Z,SA,4732586,2026-12-18T19:45:00Z,Lecce,Inter Milan,away,159,2,Goles esperados,2.42,Últimos 21 partidos
+2026-12-18T16:45:29Z,SA,4732586,2026-12-18T19:45:00Z,Lecce,Inter Milan,away,162,2,Goles esperados recibidos,1.3,Últimos 21 partidos
+2026-12-18T16:45:29Z,SA,4732586,2026-12-18T19:45:00Z,Lecce,Inter Milan,away,165,2,Remates,19.71,Últimos 21 partidos
+2026-12-18T16:45:29Z,SA,4732586,2026-12-18T19:45:00Z,Lecce,Inter Milan,away,168,2,Remates al arco,6.57,Últimos 21 partidos
+2026-12-18T16:45:29Z,SA,4732586,2026-12-18T19:45:00Z,Lecce,Inter Milan,away,171,2,Saques de Esquina,6,Últimos 21 partidos
+2026-12-18T16:45:29Z,SA,4732586,2026-12-18T19:45:00Z,Lecce,Inter Milan,away,174,2,Tarjetas,1.62,Últimos 21 partidos
+2026-12-18T16:45:29Z,SA,4732586,2026-12-18T19:45:00Z,Lecce,Inter Milan,away,175,2,Penales convertidos/penales ejecutados,5/5,Últimos 21 partidos
