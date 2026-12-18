@@ -42875,3 +42875,6 @@ game_id,side,minute,added_time,half,type,subtype,player
 4732588,away,64.0,0,2,Goal,Field Goal,Davide Frattesi
 4732588,home,82.0,0,2,Goal,Penalty,Antonio Raimondo
 4732588,home,86.0,0,2,Goal,Field Goal,Romano Schmid
+4755309,home,12.0,0,1,Woodwork,,Lennart Karl
+4755309,home,13.0,0,1,Goal,Field Goal,Luis Diaz
+4755309,home,66.0,0,2,Goal,Field Goal,Dayot Upamecano
