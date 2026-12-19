@@ -42992,3 +42992,21 @@ game_id,side,minute,added_time,half,type,subtype,player
 4732585,home,40.0,0,1,Goal,Field Goal,Christian Pulisic
 4732585,away,62.0,0,2,Goal,Field Goal,Nico Paz
 4732585,home,90.0,1,2,Woodwork,,Diego Moreira
+4741945,home,35.0,0,1,Yellow Card,,Milos Kerkez
+4741945,home,37.0,0,1,Goal,Field Goal,Cody Gakpo
+4741945,home,48.0,0,2,Yellow Card,,Jérémy Jacquet
+4741945,away,55.0,0,2,Goal,Field Goal,James Maddison
+4741945,away,59.0,0,2,Yellow Card,,Mohammed Kudus
+4741945,away,61.0,0,2,Yellow Card,,Mateus Fernandes
+4741945,away,70.0,0,2,Yellow Card,,Mathys Tel
+4741945,home,76.0,0,2,Yellow Card,,Alisson
+4741945,home,77.0,0,2,Yellow Card,,Ronald Araujo
+4741945,home,81.0,0,2,Woodwork,,Jeremie Frimpong
+4741945,home,83.0,0,2,Goal,Field Goal,Cody Gakpo
+4755307,home,10.0,0,1,Goal,Field Goal,Christopher Nkunku
+4755307,away,36.0,0,1,Red Card,,Waldemar Anton
+4755307,home,43.0,0,1,Yellow Card,,Ezechiel Banzuzi
+4755307,away,65.0,0,2,Yellow Card,,Julian Ryerson
+4755307,home,67.0,0,2,Yellow Card,,David Raum
+4755307,away,79.0,0,2,Red Card,Second Yellow Card,Julian Ryerson
+4755307,home,81.0,0,2,Goal,Field Goal,Christopher Nkunku
