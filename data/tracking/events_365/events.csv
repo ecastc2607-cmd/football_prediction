@@ -42957,3 +42957,7 @@ game_id,side,minute,added_time,half,type,subtype,player
 4755306,home,88.0,0,2,Goal,Field Goal,Afonso Moreira
 4755306,away,90.0,0,2,Goal,Field Goal,Malik Pimpong
 4755306,home,90.0,2,2,Goal,Field Goal,Nathan Tella
+4741951,away,27.0,0,1,Yellow Card,,Caleb Yirenkyi
+4741951,home,45.0,1,1,Goal,Field Goal,Antonio Silva
+4741951,away,89.0,0,2,Goal,Field Goal,Tatsuhiro Sakamoto
+4741951,home,90.0,1,2,Yellow Card,,Lewis Cook
