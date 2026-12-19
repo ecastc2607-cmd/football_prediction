@@ -43010,3 +43010,19 @@ game_id,side,minute,added_time,half,type,subtype,player
 4755307,home,67.0,0,2,Yellow Card,,David Raum
 4755307,away,79.0,0,2,Red Card,Second Yellow Card,Julian Ryerson
 4755307,home,81.0,0,2,Goal,Field Goal,Christopher Nkunku
+4750745,home,5.0,0,1,Goal,Field Goal,Aimar Oroz
+4750745,away,8.0,0,1,Goal,Field Goal,Carlos Romero
+4750745,home,18.0,0,1,Yellow Card,,Ante Budimir
+4750745,away,20.0,0,1,Yellow Card,,Santi Comesaña
+4750745,away,30.0,0,1,Yellow Card,,Logan Costa
+4750745,away,31.0,0,1,Goal,Field Goal,Georges Mikautadze
+4750745,away,35.0,0,1,Goal,Field Goal,Georges Mikautadze
+4750745,home,45.0,0,1,Yellow Card,,Aimar Oroz
+4750745,home,45.0,2,1,Goal Disallowed,Var,Jon Moncayola
+4750745,home,45.0,5,1,Yellow Card,,Jagoba Arrasate
+4750745,home,45.0,5,1,Red Card,,Enzo Boyomo
+4750745,home,45.0,8,1,Yellow Card,,Jon Moncayola
+4750745,away,45.0,8,1,Yellow Card,,Nicolas Pépé
+4750745,away,69.0,0,2,Yellow Card,,Alex Freeman
+4750745,home,69.0,0,2,Yellow Card,,Diego Rico
+4750745,away,90.0,2,2,Woodwork,,Gerard Moreno
