@@ -42886,3 +42886,15 @@ game_id,side,minute,added_time,half,type,subtype,player
 4732586,away,64.0,0,2,Goal,Field Goal,Marcus Thuram
 4732586,away,83.0,0,2,Goal,Field Goal,Ange-Yoan Bonny
 4732586,away,88.0,0,2,Yellow Card,,Cristian Chivu
+4741949,home,4.0,0,1,Goal,Field Goal,Dango Ouattara
+4741949,home,31.0,0,1,Red Card,,Caoimhin Kelleher
+4741949,away,34.0,0,1,Goal,Field Goal,Harvey Barnes
+4741949,home,40.0,0,1,Woodwork,,Igor Thiago
+4741949,away,42.0,0,1,Yellow Card,,Joelinton
+4741949,away,47.0,0,2,Goal,Field Goal,Joelinton
+4741949,away,47.0,0,2,Yellow Card,,Jacob Ramsey
+4741949,away,51.0,0,2,Goal,Field Goal,Harvey Barnes
+4741949,away,57.0,0,2,Goal,Field Goal,Matias Fernandez-Pardo
+4741949,away,62.0,0,2,Yellow Card,,Nico González
+4741949,away,85.0,0,2,Yellow Card,,Yoane Wissa
+4741949,away,85.0,0,2,Goal Disallowed,Var,Yoane Wissa

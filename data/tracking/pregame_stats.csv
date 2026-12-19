@@ -9417,3 +9417,105 @@ fetched_at,competition,game_id,utc_date,home_team,away_team,side,stat_id,group,n
 2026-12-19T14:00:40Z,SA,4732585,2026-12-19T17:00:00Z,AC Milan,Como,away,171,2,Saques de Esquina,5.85,Últimos 21 partidos
 2026-12-19T14:00:40Z,SA,4732585,2026-12-19T17:00:00Z,AC Milan,Como,away,174,2,Tarjetas,1.2,Últimos 21 partidos
 2026-12-19T14:00:40Z,SA,4732585,2026-12-19T17:00:00Z,AC Milan,Como,away,175,2,Penales convertidos/penales ejecutados,1/2,Últimos 21 partidos
+2026-12-19T14:30:31Z,PL,4741945,2026-12-19T17:30:00Z,Liverpool,Tottenham,home,141,1,Partidos ganados,12 (52%),Últimos 23 partidos
+2026-12-19T14:30:31Z,PL,4741945,2026-12-19T17:30:00Z,Liverpool,Tottenham,home,142,1,Ambos equipos marcaron,13 (57%),Últimos 23 partidos
+2026-12-19T14:30:31Z,PL,4741945,2026-12-19T17:30:00Z,Liverpool,Tottenham,home,143,1,Más de 2.5 goles,15 (65%),Últimos 23 partidos
+2026-12-19T14:30:31Z,PL,4741945,2026-12-19T17:30:00Z,Liverpool,Tottenham,home,144,1,Marcó primero,13/22 (59%),Últimos 23 partidos
+2026-12-19T14:30:31Z,PL,4741945,2026-12-19T17:30:00Z,Liverpool,Tottenham,home,146,1,Recibió gol primero,7/22 (32%),Últimos 23 partidos
+2026-12-19T14:30:31Z,PL,4741945,2026-12-19T17:30:00Z,Liverpool,Tottenham,home,148,1,Empató o Ganó,18 (78%),Últimos 23 partidos
+2026-12-19T14:30:31Z,PL,4741945,2026-12-19T17:30:00Z,Liverpool,Tottenham,home,149,1,Vencedor al entretiempo,8 (35%),Últimos 23 partidos
+2026-12-19T14:30:31Z,PL,4741945,2026-12-19T17:30:00Z,Liverpool,Tottenham,home,150,1,Valla invicta,7 (30%),Últimos 23 partidos
+2026-12-19T14:30:31Z,PL,4741945,2026-12-19T17:30:00Z,Liverpool,Tottenham,home,153,2,Goles convertidos,2.04,Últimos 23 partidos
+2026-12-19T14:30:31Z,PL,4741945,2026-12-19T17:30:00Z,Liverpool,Tottenham,home,156,2,Goles recibidos,1.35,Últimos 23 partidos
+2026-12-19T14:30:31Z,PL,4741945,2026-12-19T17:30:00Z,Liverpool,Tottenham,home,159,2,Goles esperados,1.84,Últimos 23 partidos
+2026-12-19T14:30:31Z,PL,4741945,2026-12-19T17:30:00Z,Liverpool,Tottenham,home,162,2,Goles esperados recibidos,1.43,Últimos 23 partidos
+2026-12-19T14:30:31Z,PL,4741945,2026-12-19T17:30:00Z,Liverpool,Tottenham,home,165,2,Remates,17.39,Últimos 23 partidos
+2026-12-19T14:30:31Z,PL,4741945,2026-12-19T17:30:00Z,Liverpool,Tottenham,home,168,2,Remates al arco,5.48,Últimos 23 partidos
+2026-12-19T14:30:31Z,PL,4741945,2026-12-19T17:30:00Z,Liverpool,Tottenham,home,171,2,Saques de Esquina,6.48,Últimos 23 partidos
+2026-12-19T14:30:31Z,PL,4741945,2026-12-19T17:30:00Z,Liverpool,Tottenham,home,174,2,Tarjetas,1.91,Últimos 23 partidos
+2026-12-19T14:30:31Z,PL,4741945,2026-12-19T17:30:00Z,Liverpool,Tottenham,home,175,2,Penales convertidos/penales ejecutados,2/2,Últimos 23 partidos
+2026-12-19T14:30:31Z,PL,4741945,2026-12-19T17:30:00Z,Liverpool,Tottenham,away,141,1,Partidos ganados,6 (35%),Últimos 17 partidos
+2026-12-19T14:30:31Z,PL,4741945,2026-12-19T17:30:00Z,Liverpool,Tottenham,away,142,1,Ambos equipos marcaron,7 (41%),Últimos 17 partidos
+2026-12-19T14:30:31Z,PL,4741945,2026-12-19T17:30:00Z,Liverpool,Tottenham,away,143,1,Más de 2.5 goles,5 (29%),Últimos 17 partidos
+2026-12-19T14:30:31Z,PL,4741945,2026-12-19T17:30:00Z,Liverpool,Tottenham,away,144,1,Marcó primero,7/17 (41%),Últimos 17 partidos
+2026-12-19T14:30:31Z,PL,4741945,2026-12-19T17:30:00Z,Liverpool,Tottenham,away,146,1,Recibió gol primero,8/17 (47%),Últimos 17 partidos
+2026-12-19T14:30:31Z,PL,4741945,2026-12-19T17:30:00Z,Liverpool,Tottenham,away,148,1,Empató o Ganó,11 (65%),Últimos 17 partidos
+2026-12-19T14:30:31Z,PL,4741945,2026-12-19T17:30:00Z,Liverpool,Tottenham,away,149,1,Vencedor al entretiempo,6 (35%),Últimos 17 partidos
+2026-12-19T14:30:31Z,PL,4741945,2026-12-19T17:30:00Z,Liverpool,Tottenham,away,150,1,Valla invicta,6 (35%),Últimos 17 partidos
+2026-12-19T14:30:31Z,PL,4741945,2026-12-19T17:30:00Z,Liverpool,Tottenham,away,153,2,Goles convertidos,1.29,Últimos 17 partidos
+2026-12-19T14:30:31Z,PL,4741945,2026-12-19T17:30:00Z,Liverpool,Tottenham,away,156,2,Goles recibidos,1.12,Últimos 17 partidos
+2026-12-19T14:30:31Z,PL,4741945,2026-12-19T17:30:00Z,Liverpool,Tottenham,away,159,2,Goles esperados,1.35,Últimos 17 partidos
+2026-12-19T14:30:31Z,PL,4741945,2026-12-19T17:30:00Z,Liverpool,Tottenham,away,162,2,Goles esperados recibidos,1.04,Últimos 17 partidos
+2026-12-19T14:30:31Z,PL,4741945,2026-12-19T17:30:00Z,Liverpool,Tottenham,away,165,2,Remates,15.71,Últimos 17 partidos
+2026-12-19T14:30:31Z,PL,4741945,2026-12-19T17:30:00Z,Liverpool,Tottenham,away,168,2,Remates al arco,5,Últimos 17 partidos
+2026-12-19T14:30:31Z,PL,4741945,2026-12-19T17:30:00Z,Liverpool,Tottenham,away,171,2,Saques de Esquina,7.47,Últimos 17 partidos
+2026-12-19T14:30:31Z,PL,4741945,2026-12-19T17:30:00Z,Liverpool,Tottenham,away,174,2,Tarjetas,1.88,Últimos 17 partidos
+2026-12-19T14:30:31Z,PL,4741945,2026-12-19T17:30:00Z,Liverpool,Tottenham,away,175,2,Penales convertidos/penales ejecutados,0/0,Últimos 17 partidos
+2026-12-19T14:30:31Z,PD,4750745,2026-12-19T17:30:00Z,Osasuna,Villarreal,home,141,1,Partidos ganados,8 (40%),Últimos 20 partidos
+2026-12-19T14:30:31Z,PD,4750745,2026-12-19T17:30:00Z,Osasuna,Villarreal,home,142,1,Ambos equipos marcaron,8 (40%),Últimos 20 partidos
+2026-12-19T14:30:31Z,PD,4750745,2026-12-19T17:30:00Z,Osasuna,Villarreal,home,143,1,Más de 2.5 goles,9 (45%),Últimos 20 partidos
+2026-12-19T14:30:31Z,PD,4750745,2026-12-19T17:30:00Z,Osasuna,Villarreal,home,144,1,Marcó primero,10 (50%),Últimos 20 partidos
+2026-12-19T14:30:31Z,PD,4750745,2026-12-19T17:30:00Z,Osasuna,Villarreal,home,146,1,Recibió gol primero,9 (45%),Últimos 20 partidos
+2026-12-19T14:30:31Z,PD,4750745,2026-12-19T17:30:00Z,Osasuna,Villarreal,home,148,1,Empató o Ganó,12 (60%),Últimos 20 partidos
+2026-12-19T14:30:31Z,PD,4750745,2026-12-19T17:30:00Z,Osasuna,Villarreal,home,149,1,Vencedor al entretiempo,8/19 (42%),Últimos 20 partidos
+2026-12-19T14:30:31Z,PD,4750745,2026-12-19T17:30:00Z,Osasuna,Villarreal,home,150,1,Valla invicta,8 (40%),Últimos 20 partidos
+2026-12-19T14:30:31Z,PD,4750745,2026-12-19T17:30:00Z,Osasuna,Villarreal,home,153,2,Goles convertidos,1.35,Últimos 20 partidos
+2026-12-19T14:30:31Z,PD,4750745,2026-12-19T17:30:00Z,Osasuna,Villarreal,home,156,2,Goles recibidos,1.55,Últimos 20 partidos
+2026-12-19T14:30:31Z,PD,4750745,2026-12-19T17:30:00Z,Osasuna,Villarreal,home,159,2,Goles esperados,1.46,Últimos 20 partidos
+2026-12-19T14:30:31Z,PD,4750745,2026-12-19T17:30:00Z,Osasuna,Villarreal,home,162,2,Goles esperados recibidos,1.38,Últimos 20 partidos
+2026-12-19T14:30:31Z,PD,4750745,2026-12-19T17:30:00Z,Osasuna,Villarreal,home,165,2,Remates,12.74,Últimos 20 partidos
+2026-12-19T14:30:31Z,PD,4750745,2026-12-19T17:30:00Z,Osasuna,Villarreal,home,168,2,Remates al arco,4.21,Últimos 20 partidos
+2026-12-19T14:30:31Z,PD,4750745,2026-12-19T17:30:00Z,Osasuna,Villarreal,home,171,2,Saques de Esquina,3.68,Últimos 20 partidos
+2026-12-19T14:30:31Z,PD,4750745,2026-12-19T17:30:00Z,Osasuna,Villarreal,home,174,2,Tarjetas,2.42,Últimos 20 partidos
+2026-12-19T14:30:31Z,PD,4750745,2026-12-19T17:30:00Z,Osasuna,Villarreal,home,175,2,Penales convertidos/penales ejecutados,6/6,Últimos 20 partidos
+2026-12-19T14:30:31Z,PD,4750745,2026-12-19T17:30:00Z,Osasuna,Villarreal,away,141,1,Partidos ganados,13 (52%),Últimos 25 partidos
+2026-12-19T14:30:31Z,PD,4750745,2026-12-19T17:30:00Z,Osasuna,Villarreal,away,142,1,Ambos equipos marcaron,15 (60%),Últimos 25 partidos
+2026-12-19T14:30:31Z,PD,4750745,2026-12-19T17:30:00Z,Osasuna,Villarreal,away,143,1,Más de 2.5 goles,17 (68%),Últimos 25 partidos
+2026-12-19T14:30:31Z,PD,4750745,2026-12-19T17:30:00Z,Osasuna,Villarreal,away,144,1,Marcó primero,15 (60%),Últimos 25 partidos
+2026-12-19T14:30:31Z,PD,4750745,2026-12-19T17:30:00Z,Osasuna,Villarreal,away,146,1,Recibió gol primero,9 (36%),Últimos 25 partidos
+2026-12-19T14:30:31Z,PD,4750745,2026-12-19T17:30:00Z,Osasuna,Villarreal,away,148,1,Empató o Ganó,17 (68%),Últimos 25 partidos
+2026-12-19T14:30:31Z,PD,4750745,2026-12-19T17:30:00Z,Osasuna,Villarreal,away,149,1,Vencedor al entretiempo,8/24 (33%),Últimos 25 partidos
+2026-12-19T14:30:31Z,PD,4750745,2026-12-19T17:30:00Z,Osasuna,Villarreal,away,150,1,Valla invicta,6 (24%),Últimos 25 partidos
+2026-12-19T14:30:31Z,PD,4750745,2026-12-19T17:30:00Z,Osasuna,Villarreal,away,153,2,Goles convertidos,1.92,Últimos 25 partidos
+2026-12-19T14:30:31Z,PD,4750745,2026-12-19T17:30:00Z,Osasuna,Villarreal,away,156,2,Goles recibidos,1.4,Últimos 25 partidos
+2026-12-19T14:30:31Z,PD,4750745,2026-12-19T17:30:00Z,Osasuna,Villarreal,away,159,2,Goles esperados,1.77,Últimos 25 partidos
+2026-12-19T14:30:31Z,PD,4750745,2026-12-19T17:30:00Z,Osasuna,Villarreal,away,162,2,Goles esperados recibidos,1.25,Últimos 25 partidos
+2026-12-19T14:30:31Z,PD,4750745,2026-12-19T17:30:00Z,Osasuna,Villarreal,away,165,2,Remates,15.46,Últimos 25 partidos
+2026-12-19T14:30:31Z,PD,4750745,2026-12-19T17:30:00Z,Osasuna,Villarreal,away,168,2,Remates al arco,5.62,Últimos 25 partidos
+2026-12-19T14:30:31Z,PD,4750745,2026-12-19T17:30:00Z,Osasuna,Villarreal,away,171,2,Saques de Esquina,5.79,Últimos 25 partidos
+2026-12-19T14:30:31Z,PD,4750745,2026-12-19T17:30:00Z,Osasuna,Villarreal,away,174,2,Tarjetas,2.71,Últimos 25 partidos
+2026-12-19T14:30:31Z,PD,4750745,2026-12-19T17:30:00Z,Osasuna,Villarreal,away,175,2,Penales convertidos/penales ejecutados,4/5,Últimos 25 partidos
+2026-12-19T14:30:31Z,BL1,4755307,2026-12-19T17:30:00Z,RB Leipzig,Borussia Dortmund,home,141,1,Partidos ganados,11 (50%),Últimos 22 partidos
+2026-12-19T14:30:31Z,BL1,4755307,2026-12-19T17:30:00Z,RB Leipzig,Borussia Dortmund,home,142,1,Ambos equipos marcaron,14 (64%),Últimos 22 partidos
+2026-12-19T14:30:31Z,BL1,4755307,2026-12-19T17:30:00Z,RB Leipzig,Borussia Dortmund,home,143,1,Más de 2.5 goles,18 (82%),Últimos 22 partidos
+2026-12-19T14:30:31Z,BL1,4755307,2026-12-19T17:30:00Z,RB Leipzig,Borussia Dortmund,home,144,1,Marcó primero,9 (41%),Últimos 22 partidos
+2026-12-19T14:30:31Z,BL1,4755307,2026-12-19T17:30:00Z,RB Leipzig,Borussia Dortmund,home,146,1,Recibió gol primero,13 (59%),Últimos 22 partidos
+2026-12-19T14:30:31Z,BL1,4755307,2026-12-19T17:30:00Z,RB Leipzig,Borussia Dortmund,home,148,1,Empató o Ganó,14 (64%),Últimos 22 partidos
+2026-12-19T14:30:31Z,BL1,4755307,2026-12-19T17:30:00Z,RB Leipzig,Borussia Dortmund,home,149,1,Vencedor al entretiempo,8 (36%),Últimos 22 partidos
+2026-12-19T14:30:31Z,BL1,4755307,2026-12-19T17:30:00Z,RB Leipzig,Borussia Dortmund,home,150,1,Valla invicta,7 (32%),Últimos 22 partidos
+2026-12-19T14:30:31Z,BL1,4755307,2026-12-19T17:30:00Z,RB Leipzig,Borussia Dortmund,home,153,2,Goles convertidos,2.55,Últimos 22 partidos
+2026-12-19T14:30:31Z,BL1,4755307,2026-12-19T17:30:00Z,RB Leipzig,Borussia Dortmund,home,156,2,Goles recibidos,1.82,Últimos 22 partidos
+2026-12-19T14:30:31Z,BL1,4755307,2026-12-19T17:30:00Z,RB Leipzig,Borussia Dortmund,home,159,2,Goles esperados,2.18,Últimos 22 partidos
+2026-12-19T14:30:31Z,BL1,4755307,2026-12-19T17:30:00Z,RB Leipzig,Borussia Dortmund,home,162,2,Goles esperados recibidos,1.61,Últimos 22 partidos
+2026-12-19T14:30:31Z,BL1,4755307,2026-12-19T17:30:00Z,RB Leipzig,Borussia Dortmund,home,165,2,Remates,18.18,Últimos 22 partidos
+2026-12-19T14:30:31Z,BL1,4755307,2026-12-19T17:30:00Z,RB Leipzig,Borussia Dortmund,home,168,2,Remates al arco,6.55,Últimos 22 partidos
+2026-12-19T14:30:31Z,BL1,4755307,2026-12-19T17:30:00Z,RB Leipzig,Borussia Dortmund,home,171,2,Saques de Esquina,6.05,Últimos 22 partidos
+2026-12-19T14:30:31Z,BL1,4755307,2026-12-19T17:30:00Z,RB Leipzig,Borussia Dortmund,home,174,2,Tarjetas,1.59,Últimos 22 partidos
+2026-12-19T14:30:31Z,BL1,4755307,2026-12-19T17:30:00Z,RB Leipzig,Borussia Dortmund,home,175,2,Penales convertidos/penales ejecutados,3/3,Últimos 22 partidos
+2026-12-19T14:30:31Z,BL1,4755307,2026-12-19T17:30:00Z,RB Leipzig,Borussia Dortmund,away,141,1,Partidos ganados,15 (68%),Últimos 22 partidos
+2026-12-19T14:30:31Z,BL1,4755307,2026-12-19T17:30:00Z,RB Leipzig,Borussia Dortmund,away,142,1,Ambos equipos marcaron,14 (64%),Últimos 22 partidos
+2026-12-19T14:30:31Z,BL1,4755307,2026-12-19T17:30:00Z,RB Leipzig,Borussia Dortmund,away,143,1,Más de 2.5 goles,15 (68%),Últimos 22 partidos
+2026-12-19T14:30:31Z,BL1,4755307,2026-12-19T17:30:00Z,RB Leipzig,Borussia Dortmund,away,144,1,Marcó primero,15 (68%),Últimos 22 partidos
+2026-12-19T14:30:31Z,BL1,4755307,2026-12-19T17:30:00Z,RB Leipzig,Borussia Dortmund,away,146,1,Recibió gol primero,6 (27%),Últimos 22 partidos
+2026-12-19T14:30:31Z,BL1,4755307,2026-12-19T17:30:00Z,RB Leipzig,Borussia Dortmund,away,148,1,Empató o Ganó,19 (86%),Últimos 22 partidos
+2026-12-19T14:30:31Z,BL1,4755307,2026-12-19T17:30:00Z,RB Leipzig,Borussia Dortmund,away,149,1,Vencedor al entretiempo,8 (36%),Últimos 22 partidos
+2026-12-19T14:30:31Z,BL1,4755307,2026-12-19T17:30:00Z,RB Leipzig,Borussia Dortmund,away,150,1,Valla invicta,8 (36%),Últimos 22 partidos
+2026-12-19T14:30:31Z,BL1,4755307,2026-12-19T17:30:00Z,RB Leipzig,Borussia Dortmund,away,153,2,Goles convertidos,2,Últimos 22 partidos
+2026-12-19T14:30:31Z,BL1,4755307,2026-12-19T17:30:00Z,RB Leipzig,Borussia Dortmund,away,156,2,Goles recibidos,1.18,Últimos 22 partidos
+2026-12-19T14:30:31Z,BL1,4755307,2026-12-19T17:30:00Z,RB Leipzig,Borussia Dortmund,away,159,2,Goles esperados,1.67,Últimos 22 partidos
+2026-12-19T14:30:31Z,BL1,4755307,2026-12-19T17:30:00Z,RB Leipzig,Borussia Dortmund,away,162,2,Goles esperados recibidos,1.45,Últimos 22 partidos
+2026-12-19T14:30:31Z,BL1,4755307,2026-12-19T17:30:00Z,RB Leipzig,Borussia Dortmund,away,165,2,Remates,15.18,Últimos 22 partidos
+2026-12-19T14:30:31Z,BL1,4755307,2026-12-19T17:30:00Z,RB Leipzig,Borussia Dortmund,away,168,2,Remates al arco,5.41,Últimos 22 partidos
+2026-12-19T14:30:31Z,BL1,4755307,2026-12-19T17:30:00Z,RB Leipzig,Borussia Dortmund,away,171,2,Saques de Esquina,5.95,Últimos 22 partidos
+2026-12-19T14:30:31Z,BL1,4755307,2026-12-19T17:30:00Z,RB Leipzig,Borussia Dortmund,away,174,2,Tarjetas,1.59,Últimos 22 partidos
+2026-12-19T14:30:31Z,BL1,4755307,2026-12-19T17:30:00Z,RB Leipzig,Borussia Dortmund,away,175,2,Penales convertidos/penales ejecutados,1/1,Últimos 22 partidos
