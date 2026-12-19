@@ -42921,3 +42921,29 @@ game_id,side,minute,added_time,half,type,subtype,player
 4732583,home,89.0,0,2,Goal,Field Goal,Kristian Thorstvedt
 4732583,home,90.0,1,2,Goal,Own Goal,Emanuele Valeri
 4732583,home,90.0,6,2,Goal,Field Goal,Benja Domínguez
+4755300,away,40.0,0,1,Yellow Card,,Alexander Røssing-Lelesiit
+4755300,away,49.0,0,2,Goal,Field Goal,Albert Grönbaek
+4755300,home,52.0,0,2,Goal,Field Goal,Francis Onyeka
+4755300,away,58.0,0,2,Yellow Card,,David Moller Wolfe
+4755300,home,72.0,0,2,Yellow Card,,Maximilian Rohr
+4755300,away,87.0,0,2,Yellow Card,,Mario Vuskovic
+4755300,away,90.0,2,2,Yellow Card,,Otto Stange
+4755300,away,90.0,4,2,Yellow Card,,Zakaria El Ouahdi
+4755303,home,4.0,0,1,Goal,Field Goal,Phillip Tietz
+4755303,home,11.0,0,1,Goal,Field Goal,Stefan Posch
+4755303,away,21.0,0,1,Goal,Field Goal,Said El Mala
+4755303,home,37.0,0,1,Yellow Card,,Fabio Gruber
+4755303,away,65.0,0,2,Goal,Field Goal,Sebastian Sebulonsen
+4755303,away,68.0,0,2,Yellow Card,,Sebastian Sebulonsen
+4755303,away,80.0,0,2,Yellow Card,,Jan Thielmann
+4755303,away,90.0,2,2,Yellow Card,,René Wagner
+4755304,away,20.0,0,1,Goal,Field Goal,Steffen Tigges
+4755304,home,44.0,0,1,Woodwork,,Michael Gregoritsch
+4755304,away,51.0,0,2,Yellow Card,,Stefano Marino
+4755304,home,52.0,0,2,Yellow Card,,Han-Noah Massengo
+4755304,home,62.0,0,2,Goal,Field Goal,Michael Gregoritsch
+4755304,home,71.0,0,2,Goal,Own Goal,Jano ter Horst
+4755304,home,75.0,0,2,Goal,Field Goal,Alexis Claude Maurice
+4755304,away,82.0,0,2,Goal,Field Goal,Marvin Pieringer
+4755304,home,85.0,0,2,Yellow Card,,Hennes Behrens
+4755304,away,86.0,0,2,Red Card,Second Yellow Card,Stefano Marino

@@ -5219,3 +5219,6 @@ game_id,competition,start_utc,home_team,away_team,home_goals,away_goals,ht_home_
 4741949,PL,2026-12-19T12:30:00Z,Brentford,Newcastle United,1,4,1.0,1.0,True,2026-12-19T14:30:31Z
 4750743,PD,2026-12-19T13:00:00Z,Sevilla,Racing Santander,4,0,2.0,0.0,True,2026-12-19T14:55:33Z
 4732583,SA,2026-12-19T14:00:00Z,Sassuolo,Parma,4,1,0.0,1.0,True,2026-12-19T15:55:33Z
+4755300,BL1,2026-12-19T14:30:00Z,SV 07 Elversberg,Hamburger SV,1,1,0.0,0.0,True,2026-12-19T16:25:35Z
+4755303,BL1,2026-12-19T14:30:00Z,Mainz 05,1. FC Köln,2,2,2.0,1.0,True,2026-12-19T16:25:35Z
+4755304,BL1,2026-12-19T14:30:00Z,FC Augsburg,SC Paderborn 07,3,2,0.0,1.0,True,2026-12-19T16:25:35Z
