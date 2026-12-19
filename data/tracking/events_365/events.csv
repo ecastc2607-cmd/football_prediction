@@ -42947,3 +42947,13 @@ game_id,side,minute,added_time,half,type,subtype,player
 4755304,away,82.0,0,2,Goal,Field Goal,Marvin Pieringer
 4755304,home,85.0,0,2,Yellow Card,,Hennes Behrens
 4755304,away,86.0,0,2,Red Card,Second Yellow Card,Stefano Marino
+4755306,home,11.0,0,1,Goal,Field Goal,Afonso Moreira
+4755306,home,45.0,2,1,Yellow Card,,Ezequiel Fernández
+4755306,away,56.0,0,2,Yellow Card,,Ritsu Doan
+4755306,home,62.0,0,2,Woodwork,,Ibrahim Maza
+4755306,away,63.0,0,2,Red Card,,Elias Baum
+4755306,away,81.0,0,2,Yellow Card,,Raphael Onyedika
+4755306,home,83.0,0,2,Goal,Penalty,Patrik Schick
+4755306,home,88.0,0,2,Goal,Field Goal,Afonso Moreira
+4755306,away,90.0,0,2,Goal,Field Goal,Malik Pimpong
+4755306,home,90.0,2,2,Goal,Field Goal,Nathan Tella
