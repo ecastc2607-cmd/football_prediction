@@ -42989,3 +42989,6 @@ game_id,side,minute,added_time,half,type,subtype,player
 4750742,away,47.0,0,2,Yellow Card,,Vanja Drkusic
 4750742,home,52.0,0,2,Yellow Card,,Javi Guerra
 4750742,home,66.0,0,2,Yellow Card,,Arnau Martinez
+4732585,home,40.0,0,1,Goal,Field Goal,Christian Pulisic
+4732585,away,62.0,0,2,Goal,Field Goal,Nico Paz
+4732585,home,90.0,1,2,Woodwork,,Diego Moreira
