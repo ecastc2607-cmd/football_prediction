@@ -43056,3 +43056,16 @@ game_id,side,minute,added_time,half,type,subtype,player
 4895436,home,124.0,0,,Goal,Penalty,Pipe Gomez
 4895436,away,125.0,0,,Goal,Penalty,Daniel Valencia
 4895436,home,125.0,0,,Goal,Penalty,Juan Patiño
+4732589,home,12.0,0,1,Goal,Field Goal,Mateo Pellegrino
+4732589,home,19.0,0,1,Yellow Card,,Radu Dragusin
+4732589,home,29.0,0,1,Woodwork,,Arthur Atta
+4732589,away,34.0,0,1,Yellow Card,,Oussama El Azzouzi
+4732589,home,37.0,0,1,Yellow Card,,Viery
+4732589,away,41.0,0,1,Yellow Card,,Nadir Zortea
+4732589,home,45.0,1,1,Yellow Card,,Christ Inao Oulaï
+4732589,away,51.0,0,2,Goal,Field Goal,Matteo Darmian
+4732589,home,54.0,0,2,Red Card,Second Yellow Card,Christ Inao Oulaï
+4732589,away,59.0,0,2,Yellow Card,,Matteo Darmian
+4732589,away,66.0,0,2,Goal,Penalty,Roberto Piccoli
+4732589,away,79.0,0,2,Yellow Card,,Juan Miranda
+4732589,away,87.0,0,2,Goal,Field Goal,Jens Odgaard
