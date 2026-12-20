@@ -9859,3 +9859,37 @@ fetched_at,competition,game_id,utc_date,home_team,away_team,side,stat_id,group,n
 2026-12-20T11:00:36Z,SA,4732582,2026-12-20T14:00:00Z,Torino,Cagliari,away,171,2,Saques de Esquina,3.82,Últimos 17 partidos
 2026-12-20T11:00:36Z,SA,4732582,2026-12-20T14:00:00Z,Torino,Cagliari,away,174,2,Tarjetas,1.71,Últimos 17 partidos
 2026-12-20T11:00:36Z,SA,4732582,2026-12-20T14:00:00Z,Torino,Cagliari,away,175,2,Penales convertidos/penales ejecutados,3/3,Últimos 17 partidos
+2026-12-20T11:30:30Z,BL1,4755305,2026-12-20T14:30:00Z,Freiburg,Stuttgart,home,141,1,Partidos ganados,18 (78%),Últimos 23 partidos
+2026-12-20T11:30:30Z,BL1,4755305,2026-12-20T14:30:00Z,Freiburg,Stuttgart,home,142,1,Ambos equipos marcaron,16 (70%),Últimos 23 partidos
+2026-12-20T11:30:30Z,BL1,4755305,2026-12-20T14:30:00Z,Freiburg,Stuttgart,home,143,1,Más de 2.5 goles,18 (78%),Últimos 23 partidos
+2026-12-20T11:30:30Z,BL1,4755305,2026-12-20T14:30:00Z,Freiburg,Stuttgart,home,144,1,Marcó primero,16 (70%),Últimos 23 partidos
+2026-12-20T11:30:30Z,BL1,4755305,2026-12-20T14:30:00Z,Freiburg,Stuttgart,home,146,1,Recibió gol primero,7 (30%),Últimos 23 partidos
+2026-12-20T11:30:30Z,BL1,4755305,2026-12-20T14:30:00Z,Freiburg,Stuttgart,home,148,1,Empató o Ganó,21 (91%),Últimos 23 partidos
+2026-12-20T11:30:30Z,BL1,4755305,2026-12-20T14:30:00Z,Freiburg,Stuttgart,home,149,1,Vencedor al entretiempo,10 (43%),Últimos 23 partidos
+2026-12-20T11:30:30Z,BL1,4755305,2026-12-20T14:30:00Z,Freiburg,Stuttgart,home,150,1,Valla invicta,6 (26%),Últimos 23 partidos
+2026-12-20T11:30:30Z,BL1,4755305,2026-12-20T14:30:00Z,Freiburg,Stuttgart,home,153,2,Goles convertidos,2.39,Últimos 23 partidos
+2026-12-20T11:30:30Z,BL1,4755305,2026-12-20T14:30:00Z,Freiburg,Stuttgart,home,156,2,Goles recibidos,1.09,Últimos 23 partidos
+2026-12-20T11:30:30Z,BL1,4755305,2026-12-20T14:30:00Z,Freiburg,Stuttgart,home,159,2,Goles esperados,1.8,Últimos 23 partidos
+2026-12-20T11:30:30Z,BL1,4755305,2026-12-20T14:30:00Z,Freiburg,Stuttgart,home,162,2,Goles esperados recibidos,0.94,Últimos 23 partidos
+2026-12-20T11:30:30Z,BL1,4755305,2026-12-20T14:30:00Z,Freiburg,Stuttgart,home,165,2,Remates,15.96,Últimos 23 partidos
+2026-12-20T11:30:30Z,BL1,4755305,2026-12-20T14:30:00Z,Freiburg,Stuttgart,home,168,2,Remates al arco,5.61,Últimos 23 partidos
+2026-12-20T11:30:30Z,BL1,4755305,2026-12-20T14:30:00Z,Freiburg,Stuttgart,home,171,2,Saques de Esquina,5.09,Últimos 23 partidos
+2026-12-20T11:30:30Z,BL1,4755305,2026-12-20T14:30:00Z,Freiburg,Stuttgart,home,174,2,Tarjetas,1.87,Últimos 23 partidos
+2026-12-20T11:30:30Z,BL1,4755305,2026-12-20T14:30:00Z,Freiburg,Stuttgart,home,175,2,Penales convertidos/penales ejecutados,2/4,Últimos 23 partidos
+2026-12-20T11:30:30Z,BL1,4755305,2026-12-20T14:30:00Z,Freiburg,Stuttgart,away,141,1,Partidos ganados,9 (45%),Últimos 20 partidos
+2026-12-20T11:30:30Z,BL1,4755305,2026-12-20T14:30:00Z,Freiburg,Stuttgart,away,142,1,Ambos equipos marcaron,10 (50%),Últimos 20 partidos
+2026-12-20T11:30:30Z,BL1,4755305,2026-12-20T14:30:00Z,Freiburg,Stuttgart,away,143,1,Más de 2.5 goles,11 (55%),Últimos 20 partidos
+2026-12-20T11:30:30Z,BL1,4755305,2026-12-20T14:30:00Z,Freiburg,Stuttgart,away,144,1,Marcó primero,12 (60%),Últimos 20 partidos
+2026-12-20T11:30:30Z,BL1,4755305,2026-12-20T14:30:00Z,Freiburg,Stuttgart,away,146,1,Recibió gol primero,7 (35%),Últimos 20 partidos
+2026-12-20T11:30:30Z,BL1,4755305,2026-12-20T14:30:00Z,Freiburg,Stuttgart,away,148,1,Empató o Ganó,12 (60%),Últimos 20 partidos
+2026-12-20T11:30:30Z,BL1,4755305,2026-12-20T14:30:00Z,Freiburg,Stuttgart,away,149,1,Vencedor al entretiempo,8 (40%),Últimos 20 partidos
+2026-12-20T11:30:30Z,BL1,4755305,2026-12-20T14:30:00Z,Freiburg,Stuttgart,away,150,1,Valla invicta,6 (30%),Últimos 20 partidos
+2026-12-20T11:30:30Z,BL1,4755305,2026-12-20T14:30:00Z,Freiburg,Stuttgart,away,153,2,Goles convertidos,1.6,Últimos 20 partidos
+2026-12-20T11:30:30Z,BL1,4755305,2026-12-20T14:30:00Z,Freiburg,Stuttgart,away,156,2,Goles recibidos,1.45,Últimos 20 partidos
+2026-12-20T11:30:30Z,BL1,4755305,2026-12-20T14:30:00Z,Freiburg,Stuttgart,away,159,2,Goles esperados,1.86,Últimos 20 partidos
+2026-12-20T11:30:30Z,BL1,4755305,2026-12-20T14:30:00Z,Freiburg,Stuttgart,away,162,2,Goles esperados recibidos,1.69,Últimos 20 partidos
+2026-12-20T11:30:30Z,BL1,4755305,2026-12-20T14:30:00Z,Freiburg,Stuttgart,away,165,2,Remates,16.85,Últimos 20 partidos
+2026-12-20T11:30:30Z,BL1,4755305,2026-12-20T14:30:00Z,Freiburg,Stuttgart,away,168,2,Remates al arco,5.45,Últimos 20 partidos
+2026-12-20T11:30:30Z,BL1,4755305,2026-12-20T14:30:00Z,Freiburg,Stuttgart,away,171,2,Saques de Esquina,6.4,Últimos 20 partidos
+2026-12-20T11:30:30Z,BL1,4755305,2026-12-20T14:30:00Z,Freiburg,Stuttgart,away,174,2,Tarjetas,1.85,Últimos 20 partidos
+2026-12-20T11:30:30Z,BL1,4755305,2026-12-20T14:30:00Z,Freiburg,Stuttgart,away,175,2,Penales convertidos/penales ejecutados,0/0,Últimos 20 partidos
