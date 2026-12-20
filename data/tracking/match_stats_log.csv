@@ -7781,3 +7781,7 @@ BL1,2026,14.0,2026-12-20T16:30:00Z,1. FC Union Berlin,TSG 1899 Hoffenheim,1. FC 
 BL1,2026,14.0,2026-12-20T16:30:00Z,1. FC Union Berlin,TSG 1899 Hoffenheim,TSG 1899 Hoffenheim,False,4.0,6.0,2.0,0.0,63.0,12.0,19.0,2.0,2.0
 SA,2026,16.0,2026-12-20T17:00:00Z,Genoa CFC,Udinese Calcio,Genoa CFC,True,2.0,15.0,1.0,0.0,57.0,2.0,9.0,3.0,6.0
 SA,2026,16.0,2026-12-20T17:00:00Z,Genoa CFC,Udinese Calcio,Udinese Calcio,False,4.0,12.0,2.0,0.0,43.0,8.0,13.0,2.0,2.0
+PD,2026,17.0,2026-12-20T17:30:00Z,Getafe CF,Levante UD,Getafe CF,True,4.0,15.0,4.0,0.0,48.0,2.0,16.0,2.0,2.0
+PD,2026,17.0,2026-12-20T17:30:00Z,Getafe CF,Levante UD,Levante UD,False,2.0,13.0,3.0,1.0,52.0,2.0,5.0,3.0,1.0
+PD,2026,17.0,2026-12-20T17:30:00Z,Deportivo Alavés,Elche CF,Deportivo Alavés,True,6.0,17.0,4.0,0.0,42.0,7.0,18.0,4.0,2.0
+PD,2026,17.0,2026-12-20T17:30:00Z,Deportivo Alavés,Elche CF,Elche CF,False,1.0,13.0,1.0,0.0,58.0,2.0,7.0,0.0,5.0
