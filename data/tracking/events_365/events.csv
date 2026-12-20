@@ -43192,3 +43192,9 @@ game_id,side,minute,added_time,half,type,subtype,player
 4755301,away,56.0,0,2,Yellow Card,,Zento Uno
 4755301,home,90.0,2,2,Yellow Card,,Mertcan Ayhan
 4755301,home,90.0,4,2,Goal,Field Goal,Mertcan Ayhan
+4732590,away,15.0,0,1,Goal,Field Goal,Rasmus Höjlund
+4732590,home,40.0,0,1,Goal,Penalty,Franck Kessié
+4732590,away,45.0,1,1,Goal,Field Goal,Scott McTominay
+4732590,away,49.0,0,2,Woodwork,,Scott McTominay
+4732590,home,55.0,0,2,Yellow Card,,Franck Kessié
+4732590,home,65.0,0,2,Goal,Field Goal,Nikola Krstovic
