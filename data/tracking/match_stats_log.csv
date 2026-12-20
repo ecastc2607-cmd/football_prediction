@@ -7775,3 +7775,7 @@ BL1,2026,14.0,2026-12-20T14:30:00Z,SC Freiburg,VfB Stuttgart,SC Freiburg,True,5.
 BL1,2026,14.0,2026-12-20T14:30:00Z,SC Freiburg,VfB Stuttgart,VfB Stuttgart,False,9.0,5.0,1.0,1.0,52.0,5.0,14.0,0.0,6.0
 PD,2026,17.0,2026-12-20T15:15:00Z,RC Celta de Vigo,Club Atlético de Madrid,RC Celta de Vigo,True,6.0,19.0,2.0,0.0,41.0,3.0,13.0,2.0,4.0
 PD,2026,17.0,2026-12-20T15:15:00Z,RC Celta de Vigo,Club Atlético de Madrid,Club Atlético de Madrid,False,8.0,9.0,3.0,0.0,59.0,6.0,17.0,0.0,3.0
+PL,2026,16.0,2026-12-20T16:30:00Z,Arsenal FC,Manchester United FC,Arsenal FC,True,4.0,11.0,2.0,0.0,49.0,6.0,11.0,1.0,4.0
+PL,2026,16.0,2026-12-20T16:30:00Z,Arsenal FC,Manchester United FC,Manchester United FC,False,6.0,12.0,4.0,0.0,51.0,6.0,16.0,2.0,3.0
+BL1,2026,14.0,2026-12-20T16:30:00Z,1. FC Union Berlin,TSG 1899 Hoffenheim,1. FC Union Berlin,True,5.0,17.0,3.0,0.0,37.0,4.0,13.0,2.0,7.0
+BL1,2026,14.0,2026-12-20T16:30:00Z,1. FC Union Berlin,TSG 1899 Hoffenheim,TSG 1899 Hoffenheim,False,4.0,6.0,2.0,0.0,63.0,12.0,19.0,2.0,2.0

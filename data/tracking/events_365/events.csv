@@ -43137,3 +43137,28 @@ game_id,side,minute,added_time,half,type,subtype,player
 4750749,away,84.0,0,2,Goal,Field Goal,David Hancko
 4750749,away,90.0,1,2,Yellow Card,,Johnny Cardoso
 4750749,home,90.0,1,2,Yellow Card,,Sergio Carreira
+4741950,home,7.0,0,1,Goal,Field Goal,Christos Tzolis
+4741950,home,29.0,0,1,Woodwork,,Piero Hincapie
+4741950,home,32.0,0,1,Goal,Field Goal,Piero Hincapie
+4741950,away,35.0,0,1,Yellow Card,,Mason Mount
+4741950,home,45.0,1,1,Yellow Card,,Christos Tzolis
+4741950,home,45.0,2,1,Yellow Card,,Gabriel Magalhaes
+4741950,away,45.0,4,1,Goal,Penalty,Bruno Fernandes
+4741950,home,49.0,0,2,Goal,Field Goal,Kai Havertz
+4741950,away,52.0,0,2,Goal,Field Goal,Bruno Fernandes
+4741950,away,64.0,0,2,Yellow Card,,Andrey Santos
+4741950,away,74.0,0,2,Yellow Card,,Marcus Rashford
+4741950,away,76.0,0,2,Woodwork,,Diogo Dalot
+4741950,away,83.0,0,2,Yellow Card,,Noussair Mazraoui
+4755302,away,6.0,0,1,Woodwork,,Adam Hložek
+4755302,away,6.0,0,1,Goal,Field Goal,Adam Daghim
+4755302,away,14.0,0,1,Goal,Field Goal,Adam Hložek
+4755302,away,43.0,0,1,Goal,Field Goal,Adam Daghim
+4755302,away,47.0,0,2,Yellow Card,,Bambasé Conté
+4755302,home,52.0,0,2,Yellow Card,,Zeno Van Den Bosch
+4755302,home,63.0,0,2,Yellow Card,,Andras Schafer
+4755302,away,64.0,0,2,Goal,Field Goal,Vladimir Coufal
+4755302,home,69.0,0,2,Yellow Card,,Christopher Trimmel
+4755302,away,74.0,0,2,Yellow Card,,Koki Machida
+4755302,home,79.0,0,2,Goal,Field Goal,Leopold Querfeld
+4755302,away,90.0,0,2,Goal,Field Goal,Valentin Lässig
