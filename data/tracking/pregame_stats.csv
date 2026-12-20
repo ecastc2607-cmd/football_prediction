@@ -10165,3 +10165,37 @@ fetched_at,competition,game_id,utc_date,home_team,away_team,side,stat_id,group,n
 2026-12-20T16:45:33Z,SA,4732590,2026-12-20T19:45:00Z,Atalanta,Napoli,away,171,2,Saques de Esquina,5.9,Últimos 21 partidos
 2026-12-20T16:45:33Z,SA,4732590,2026-12-20T19:45:00Z,Atalanta,Napoli,away,174,2,Tarjetas,1.55,Últimos 21 partidos
 2026-12-20T16:45:33Z,SA,4732590,2026-12-20T19:45:00Z,Atalanta,Napoli,away,175,2,Penales convertidos/penales ejecutados,2/4,Últimos 21 partidos
+2026-12-20T17:00:40Z,PD,4750748,2026-12-20T20:00:00Z,Deportivo A Coruña,Real Madrid,home,141,1,Partidos ganados,7 (37%),Últimos 19 partidos
+2026-12-20T17:00:40Z,PD,4750748,2026-12-20T20:00:00Z,Deportivo A Coruña,Real Madrid,home,142,1,Ambos equipos marcaron,15 (79%),Últimos 19 partidos
+2026-12-20T17:00:40Z,PD,4750748,2026-12-20T20:00:00Z,Deportivo A Coruña,Real Madrid,home,143,1,Más de 2.5 goles,10 (53%),Últimos 19 partidos
+2026-12-20T17:00:40Z,PD,4750748,2026-12-20T20:00:00Z,Deportivo A Coruña,Real Madrid,home,144,1,Marcó primero,7 (37%),Últimos 19 partidos
+2026-12-20T17:00:40Z,PD,4750748,2026-12-20T20:00:00Z,Deportivo A Coruña,Real Madrid,home,146,1,Recibió gol primero,11 (58%),Últimos 19 partidos
+2026-12-20T17:00:40Z,PD,4750748,2026-12-20T20:00:00Z,Deportivo A Coruña,Real Madrid,home,148,1,Empató o Ganó,14 (74%),Últimos 19 partidos
+2026-12-20T17:00:40Z,PD,4750748,2026-12-20T20:00:00Z,Deportivo A Coruña,Real Madrid,home,149,1,Vencedor al entretiempo,5 (26%),Últimos 19 partidos
+2026-12-20T17:00:40Z,PD,4750748,2026-12-20T20:00:00Z,Deportivo A Coruña,Real Madrid,home,150,1,Valla invicta,2 (11%),Últimos 19 partidos
+2026-12-20T17:00:40Z,PD,4750748,2026-12-20T20:00:00Z,Deportivo A Coruña,Real Madrid,home,153,2,Goles convertidos,1.47,Últimos 19 partidos
+2026-12-20T17:00:40Z,PD,4750748,2026-12-20T20:00:00Z,Deportivo A Coruña,Real Madrid,home,156,2,Goles recibidos,1.42,Últimos 19 partidos
+2026-12-20T17:00:40Z,PD,4750748,2026-12-20T20:00:00Z,Deportivo A Coruña,Real Madrid,home,159,2,Goles esperados,1.31,Últimos 19 partidos
+2026-12-20T17:00:40Z,PD,4750748,2026-12-20T20:00:00Z,Deportivo A Coruña,Real Madrid,home,162,2,Goles esperados recibidos,1.34,Últimos 19 partidos
+2026-12-20T17:00:40Z,PD,4750748,2026-12-20T20:00:00Z,Deportivo A Coruña,Real Madrid,home,165,2,Remates,12,Últimos 19 partidos
+2026-12-20T17:00:40Z,PD,4750748,2026-12-20T20:00:00Z,Deportivo A Coruña,Real Madrid,home,168,2,Remates al arco,4.37,Últimos 19 partidos
+2026-12-20T17:00:40Z,PD,4750748,2026-12-20T20:00:00Z,Deportivo A Coruña,Real Madrid,home,171,2,Saques de Esquina,5.42,Últimos 19 partidos
+2026-12-20T17:00:40Z,PD,4750748,2026-12-20T20:00:00Z,Deportivo A Coruña,Real Madrid,home,174,2,Tarjetas,2,Últimos 19 partidos
+2026-12-20T17:00:40Z,PD,4750748,2026-12-20T20:00:00Z,Deportivo A Coruña,Real Madrid,home,175,2,Penales convertidos/penales ejecutados,2/2,Últimos 19 partidos
+2026-12-20T17:00:40Z,PD,4750748,2026-12-20T20:00:00Z,Deportivo A Coruña,Real Madrid,away,141,1,Partidos ganados,18 (82%),Últimos 22 partidos
+2026-12-20T17:00:40Z,PD,4750748,2026-12-20T20:00:00Z,Deportivo A Coruña,Real Madrid,away,142,1,Ambos equipos marcaron,15 (68%),Últimos 22 partidos
+2026-12-20T17:00:40Z,PD,4750748,2026-12-20T20:00:00Z,Deportivo A Coruña,Real Madrid,away,143,1,Más de 2.5 goles,19 (86%),Últimos 22 partidos
+2026-12-20T17:00:40Z,PD,4750748,2026-12-20T20:00:00Z,Deportivo A Coruña,Real Madrid,away,144,1,Marcó primero,15 (68%),Últimos 22 partidos
+2026-12-20T17:00:40Z,PD,4750748,2026-12-20T20:00:00Z,Deportivo A Coruña,Real Madrid,away,146,1,Recibió gol primero,7 (32%),Últimos 22 partidos
+2026-12-20T17:00:40Z,PD,4750748,2026-12-20T20:00:00Z,Deportivo A Coruña,Real Madrid,away,148,1,Empató o Ganó,19 (86%),Últimos 22 partidos
+2026-12-20T17:00:40Z,PD,4750748,2026-12-20T20:00:00Z,Deportivo A Coruña,Real Madrid,away,149,1,Vencedor al entretiempo,11 (50%),Últimos 22 partidos
+2026-12-20T17:00:40Z,PD,4750748,2026-12-20T20:00:00Z,Deportivo A Coruña,Real Madrid,away,150,1,Valla invicta,6 (27%),Últimos 22 partidos
+2026-12-20T17:00:40Z,PD,4750748,2026-12-20T20:00:00Z,Deportivo A Coruña,Real Madrid,away,153,2,Goles convertidos,2.86,Últimos 22 partidos
+2026-12-20T17:00:40Z,PD,4750748,2026-12-20T20:00:00Z,Deportivo A Coruña,Real Madrid,away,156,2,Goles recibidos,0.95,Últimos 22 partidos
+2026-12-20T17:00:40Z,PD,4750748,2026-12-20T20:00:00Z,Deportivo A Coruña,Real Madrid,away,159,2,Goles esperados,2.57,Últimos 22 partidos
+2026-12-20T17:00:40Z,PD,4750748,2026-12-20T20:00:00Z,Deportivo A Coruña,Real Madrid,away,162,2,Goles esperados recibidos,1.02,Últimos 22 partidos
+2026-12-20T17:00:40Z,PD,4750748,2026-12-20T20:00:00Z,Deportivo A Coruña,Real Madrid,away,165,2,Remates,18.73,Últimos 22 partidos
+2026-12-20T17:00:40Z,PD,4750748,2026-12-20T20:00:00Z,Deportivo A Coruña,Real Madrid,away,168,2,Remates al arco,7.55,Últimos 22 partidos
+2026-12-20T17:00:40Z,PD,4750748,2026-12-20T20:00:00Z,Deportivo A Coruña,Real Madrid,away,171,2,Saques de Esquina,7.05,Últimos 22 partidos
+2026-12-20T17:00:40Z,PD,4750748,2026-12-20T20:00:00Z,Deportivo A Coruña,Real Madrid,away,174,2,Tarjetas,1.86,Últimos 22 partidos
+2026-12-20T17:00:40Z,PD,4750748,2026-12-20T20:00:00Z,Deportivo A Coruña,Real Madrid,away,175,2,Penales convertidos/penales ejecutados,4/6,Últimos 22 partidos
