@@ -1078,8 +1078,9 @@ FORMA_TIPS_AYUDA = (
     "partidos el rival no perdió por 2 o más. '–' = sin historial suficiente o mercado que no se mide así "
     "(1er tiempo, primer gol).")
 
-tab_jornada, tab_vivo, tab_amistosos, tab_tips, tab_reportes, tab_cuotas, tab_avanzada = st.tabs(
-    ["📅 Jornada", "🔴 En vivo", "🌍 Amistosos", "💡 Tips", "📊 Reportes", "📈 Cuotas", "🧪 Avanzada"]
+tab_jornada, tab_vivo, tab_amistosos, tab_tips, tab_reportes, tab_cuotas, tab_analizador, tab_avanzada = st.tabs(
+    ["📅 Jornada", "🔴 En vivo", "🌍 Amistosos", "💡 Tips", "📊 Reportes", "📈 Cuotas", "🧮 Analizador de cuotas",
+     "🧪 Avanzada"]
 )
 
 # ============================== PESTAÑA: JORNADA ==============================
@@ -3733,6 +3734,216 @@ def render_odds_tab() -> None:
 
 with tab_cuotas:
     render_odds_tab()
+
+
+# ======================= PESTAÑA: ANALIZADOR DE CUOTAS =======================
+# Dic-2026 (pedido del usuario): una apuesta principal + contraofertas del mismo
+# partido y la probabilidad de cada escenario (src/bet_analyzer.py).
+
+@st.cache_data(ttl=300, show_spinner="Buscando los partidos del día...")
+def load_analyzer_matches(fecha_iso: str) -> list[dict]:
+    from src import bet_analyzer
+    return bet_analyzer.matches_of_day(fecha_iso)
+
+
+@st.cache_data(ttl=120, show_spinner="Trayendo las cuotas de BWIN...")
+def load_analyzer_lines(game_id: int) -> tuple:
+    """(cuotas de BWIN, (matriz, goles local, goles visitante) | None)."""
+    from src import bet_analyzer
+    lineas = bet_analyzer.lines(game_id)
+    return lineas, bet_analyzer.implied_matrix(lineas)
+
+
+def _pesos(v: float) -> str:
+    """-6000 -> '-$6,000'."""
+    return f"{'-' if round(v) < 0 else ''}${abs(round(v)):,.0f}"
+
+
+_MODOS_PAGO = {"Cuota": "Cuota", "Pago total": "Pago total (COP)", "Ganancia": "Ganancia (COP)"}
+
+
+def _fila_apuesta(nombre: str, clave: str, ba, cat: dict, matriz, lineas: pd.DataFrame, modo: str,
+                  por_defecto: list[str], monto_defecto: int):
+    """Casillas de una apuesta (mercados, monto, cuota o pago). Devuelve Bet o None."""
+    c1, c2, c3 = st.columns([3, 1, 1.2])
+    elegidos = c1.multiselect(nombre, list(cat), default=[m for m in por_defecto if m in cat], key=f"{clave}_m",
+                              help="Si eliges varios mercados, la apuesta gana solo cuando se cumplen TODOS.",
+                              placeholder="Elige uno o varios mercados")
+    monto = c2.number_input("Apuestas (COP)", min_value=100, value=monto_defecto, step=500, key=f"{clave}_s")
+    if not elegidos:
+        c3.empty()
+        return None
+    mascara = ba.combined_mask(cat, elegidos)
+    prob = float(matriz[mascara].sum())
+    if prob <= 0:
+        st.warning(f"{nombre}: esos mercados no se pueden cumplir a la vez en ningún marcador.")
+        return None
+    cuota_ini, origen = ba.suggested_odds(cat, elegidos, matriz, lineas)
+    # La clave lleva los mercados: al cambiarlos, la casilla vuelve a la cuota de esa selección.
+    clave_q = f"{clave}_q_{modo}_{'|'.join(elegidos)}"
+    if modo == "Cuota":
+        cuota = c3.number_input(_MODOS_PAGO[modo], min_value=1.01, value=float(cuota_ini), step=0.05, key=clave_q)
+        original = cuota_ini
+    else:
+        devuelve = 0 if modo == "Pago total" else 1  # la ganancia no incluye lo apostado
+        ini = max(int(round(monto * (cuota_ini - devuelve))), 1)
+        plata = c3.number_input(_MODOS_PAGO[modo], min_value=1, value=ini, step=500, key=f"{clave_q}_{monto}")
+        cuota, original = plata / monto + devuelve, ini / monto + devuelve
+    if cuota <= 1:
+        st.warning(f"{nombre}: el pago total tiene que ser mayor que lo apostado.")
+        return None
+    valor = prob * cuota - 1
+    nota = ""
+    if abs(cuota - original) < 1e-6:
+        nota = " · cuota de BWIN" if origen == "BWIN" else " · ⚠ cuota **estimada**: escribe la de tu casa"
+    st.caption(f"Probabilidad **{prob:.1%}** · cuota justa **{1 / prob:.2f}** · tu cuota **{cuota:.2f}**{nota} · en "
+               f"promedio {'ganas' if valor >= 0 else 'pierdes'} \\${abs(valor) * 100:.0f} por cada \\$100")
+    return ba.Bet(nombre, mascara, float(cuota), float(monto))
+
+
+def _mapa_marcadores(matriz, esc: pd.DataFrame, home: str, away: str, hasta: int = 6):
+    """Cuadrícula local x visitante: probabilidad y si ese marcador deja plata."""
+    e = esc[(esc["local"] <= hasta) & (esc["visita"] <= hasta)]
+    tope = e["prob"].max()
+    texto, css = {}, {}
+    for r in e.itertuples(index=False):
+        if r.neto > 0:
+            icono, color = "✓", COLOR_FUERTE
+        elif r.ganadas == 0:
+            icono, color = "✗", COLOR_DEBIL
+        else:
+            icono, color = "~", COLOR_NEUTRO
+        fondo = _hex_mix("#2a2a2a", color, 0.3 + 0.7 * (r.prob / tope) ** 0.5)
+        texto.setdefault(r.visita, {})[r.local] = f"{icono} {r.prob:.1%}"
+        css.setdefault(r.visita, {})[r.local] = f"background-color: {fondo}; color: #ffffff; text-align: center"
+    orden = range(hasta + 1)
+    nombres = ([f"{home} {i}" for i in orden], [f"{away} {j}" for j in orden])
+    t = pd.DataFrame(texto).reindex(index=orden, columns=orden)
+    s = pd.DataFrame(css).reindex(index=orden, columns=orden)
+    t.index, t.columns = nombres
+    s.index, s.columns = nombres
+    return t.style.apply(lambda _: s, axis=None)
+
+
+@st.fragment  # cambiar una casilla de acá no vuelve a ejecutar las otras pestañas
+def render_bet_analyzer_tab() -> None:
+    from src import bet_analyzer as ba
+
+    st.title("🧮 Analizador de cuotas")
+    ayuda(titulo="ℹ️ Cómo leer esto · analizador de cuotas", texto=(
+        "Elige un partido, arma tu **apuesta principal** y una o varias **contraofertas** del mismo partido. La "
+        "ventana calcula la probabilidad de cada marcador y te dice en cuáles ganas, en cuáles no, y cuánta plata "
+        "queda.\n\n"
+        "- **De dónde sale la probabilidad:** de los goles esperados que explican las cuotas de BWIN (1X2, goles y "
+        "ambos marcan), quitando el margen de la casa. En 690 partidos ya jugados fue más precisa que el modelo "
+        "propio y que leer directo las cuotas de marcador exacto.\n"
+        "- **Cuota justa:** la que no le daría ventaja a nadie. Si la tuya es menor, en promedio pierdes.\n"
+        "- **Varios mercados en una apuesta:** gana solo si se cumplen todos. BWIN no publica esa cuota combinada: "
+        "aparece una estimada y hay que escribir la de tu casa.\n"
+        "- **El marcador exacto es caro:** en esos 690 partidos, apostar siempre al 1-1 devolvió −26%. Una "
+        "contraoferta baja la probabilidad de perderlo todo, pero casi siempre empeora el resultado promedio.\n"
+        "- Todo se liquida con el marcador de los **90 minutos**."))
+
+    c_dia, c_partido = st.columns([1, 3])
+    dia = c_dia.date_input("Día", value=datetime.now(BOGOTA_TZ).date(), key="an_fecha")
+    partidos = load_analyzer_matches(dia.isoformat())
+    if not partidos:
+        st.info("No hay partidos por jugar ese día en las ligas y copas del proyecto.")
+        return
+    por_id = {p["game_id"]: p for p in partidos}
+    gid = c_partido.selectbox(
+        "Partido", list(por_id), key=f"an_partido_{dia.isoformat()}",
+        format_func=lambda i: f"{por_id[i]['home']} vs {por_id[i]['away']} · "
+                              f"{config.competition_name(por_id[i]['competition'])} · "
+                              f"{format_bogota(por_id[i]['utc_date'])}")
+    p = por_id[gid]
+    lineas, implicita = load_analyzer_lines(gid)
+    if implicita is None:
+        st.info("BWIN todavía no publica las cuotas de resultado y goles de este partido: sin ellas no se puede "
+                "calcular la probabilidad de cada marcador.")
+        return
+    matriz, hx, ax = implicita
+    cat = ba.markets(p["home"], p["away"])
+    st.caption(f"Goles esperados según las cuotas: {p['home']} **{hx:.2f}** · {p['away']} **{ax:.2f}**")
+
+    c_modo, c_n = st.columns([3, 1])
+    modo = c_modo.radio("Escribir", list(_MODOS_PAGO), horizontal=True, key="an_modo",
+                        help="Pago total = todo lo que recibes si gana (incluye lo apostado). "
+                             "Ganancia = lo que recibes menos lo apostado.")
+    n_contra = c_n.number_input("Contraofertas", min_value=0, max_value=5, value=1, key="an_n")
+    apuestas = [_fila_apuesta("Principal", f"an_{gid}_0", ba, cat, matriz, lineas, modo,
+                              ["Ambos marcan: no", "Más de 2.5 goles"], 5000)]
+    for i in range(1, int(n_contra) + 1):
+        apuestas.append(_fila_apuesta("Contraoferta" if n_contra == 1 else f"Contraoferta {i}", f"an_{gid}_{i}", ba,
+                                      cat, matriz, lineas, modo,
+                                      [ba.score_label(1, 1)] if i == 1 else [], 1000))
+    if apuestas[0] is None:
+        st.info("Elige los mercados de la apuesta principal para ver los escenarios.")
+        return
+    bets = [b for b in apuestas if b is not None]
+    esc = ba.scenarios(matriz, bets)
+    r = ba.summary(esc)
+    total = sum(b.stake for b in bets)
+
+    st.subheader("Qué puede pasar")
+    m1, m2, m3, m4 = st.columns(4)
+    m1.metric("Pierdes todo", f"{r['pierde_todo']:.1%}", help="Probabilidad de que no gane ninguna de tus apuestas.")
+    m2.metric("Terminas ganando plata", f"{r['gana_plata']:.1%}")
+    m3.metric("Total apostado", _pesos(total))
+    m4.metric("Resultado promedio", _pesos(r["promedio"]),
+              help="Lo que quedaría en promedio por cada vez que haces este mismo juego de apuestas.")
+    t = ba.by_outcome(esc)
+    st.dataframe(pd.DataFrame({
+        "Qué apuesta gana": t["ganan"], "Probabilidad": t["prob"].map("{:.1%}".format),
+        "Te queda (neto)": t["neto"].map(_pesos)}), hide_index=True, width="stretch")
+    if r["gana_alguna_pero_pierde"] > 0:
+        st.caption(f"⚠ En {r['gana_alguna_pero_pierde']:.1%} de los casos ganas una apuesta pero igual pierdes plata: "
+                   "lo que paga no cubre el total apostado.")
+
+    if len(bets) > 1:
+        solo = ba.summary(ba.scenarios(matriz, bets[:1]))
+        st.markdown("**¿Sirve la contraoferta?**")
+        st.dataframe(pd.DataFrame([
+            {"Jugada": nombre, "Pierdes todo": f"{x['pierde_todo']:.1%}", "Si pierdes todo": _pesos(-s),
+             "Terminas ganando": f"{x['gana_plata']:.1%}", "Resultado promedio": _pesos(x["promedio"])}
+            for nombre, x, s in (("Solo la principal", solo, bets[0].stake),
+                                 ("Con contraoferta" if len(bets) == 2 else "Con contraofertas", r, total))]),
+            hide_index=True, width="stretch")
+
+    st.subheader("Marcadores donde pierdes todo")
+    pierde = esc[esc["ganadas"] == 0]
+    if pierde.empty:
+        st.success("Con estas apuestas siempre gana al menos una.")
+    else:
+        ver, resto = pierde.head(12), pierde.iloc[12:]
+        filas = [{"Marcador": f"{p['home']} {x.local} - {x.visita} {p['away']}", "Probabilidad": f"{x.prob:.1%}",
+                  "Sale 1 de cada": f"{1 / x.prob:.0f}", "Pierdes": _pesos(x.neto)} for x in ver.itertuples()]
+        if not resto.empty and resto["prob"].sum() >= 0.0005:
+            filas.append({"Marcador": f"Otros {len(resto)} marcadores", "Probabilidad": f"{resto['prob'].sum():.1%}",
+                          "Sale 1 de cada": f"{1 / resto['prob'].sum():.0f}", "Pierdes": _pesos(resto["neto"].iloc[0])})
+        st.dataframe(pd.DataFrame(filas), hide_index=True, width="stretch")
+
+    st.markdown("**Mapa de marcadores**")
+    st.dataframe(_mapa_marcadores(matriz, esc, p["home"], p["away"]), width="stretch")
+    fuera = float(esc.loc[(esc["local"] > 6) | (esc["visita"] > 6), "prob"].sum())
+    st.caption("✓ ganas plata · ✗ pierdes todo · ~ gana una apuesta pero no cubre el total. Más intenso = más probable."
+               + (f" Marcadores con 7+ goles de un equipo: {fuera:.1%}." if fuera >= 0.0005 else ""))
+
+    cubrir = ba.cover_options(matriz, bets, cat, lineas)
+    if not cubrir.empty:
+        st.subheader("¿Qué otro marcador cubrir?")
+        st.dataframe(pd.DataFrame({
+            "Marcador": cubrir["marcador"], "Probabilidad": cubrir["prob"].map("{:.1%}".format),
+            "Cuota BWIN": cubrir["cuota"].map("{:.2f}".format), "Cuota justa": cubrir["cuota_justa"].map("{:.2f}".format),
+            "Apostar para quedar en cero": cubrir["monto"].map(_pesos),
+            "Pierdes todo bajaría a": cubrir["pierde_todo"].map("{:.1%}".format),
+            "Efecto en el promedio": cubrir["costo"].map(_pesos)}), hide_index=True, width="stretch")
+        st.caption("Cada fila es una contraoferta más, por separado: cuánto apostarle para no perder plata si sale ese "
+                   "marcador, y cuánto cambia tu resultado promedio por agregarla.")
+
+
+with tab_analizador:
+    render_bet_analyzer_tab()
 
 
 with tab_avanzada:
