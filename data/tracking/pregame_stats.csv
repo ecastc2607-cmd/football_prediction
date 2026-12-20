@@ -9689,3 +9689,173 @@ fetched_at,competition,game_id,utc_date,home_team,away_team,side,stat_id,group,n
 2026-12-20T10:00:32Z,PD,4750744,2026-12-20T13:00:00Z,Rayo Vallecano,Malaga,away,171,2,Saques de Esquina,4.79,Últimos 19 partidos
 2026-12-20T10:00:32Z,PD,4750744,2026-12-20T13:00:00Z,Rayo Vallecano,Malaga,away,174,2,Tarjetas,2.21,Últimos 19 partidos
 2026-12-20T10:00:32Z,PD,4750744,2026-12-20T13:00:00Z,Rayo Vallecano,Malaga,away,175,2,Penales convertidos/penales ejecutados,2/3,Últimos 19 partidos
+2026-12-20T11:00:36Z,PL,4741942,2026-12-20T14:00:00Z,Sunderland,Crystal Palace,home,141,1,Partidos ganados,8 (32%),Últimos 25 partidos
+2026-12-20T11:00:36Z,PL,4741942,2026-12-20T14:00:00Z,Sunderland,Crystal Palace,home,142,1,Ambos equipos marcaron,11 (44%),Últimos 25 partidos
+2026-12-20T11:00:36Z,PL,4741942,2026-12-20T14:00:00Z,Sunderland,Crystal Palace,home,143,1,Más de 2.5 goles,9 (36%),Últimos 25 partidos
+2026-12-20T11:00:36Z,PL,4741942,2026-12-20T14:00:00Z,Sunderland,Crystal Palace,home,144,1,Marcó primero,10/24 (42%),Últimos 25 partidos
+2026-12-20T11:00:36Z,PL,4741942,2026-12-20T14:00:00Z,Sunderland,Crystal Palace,home,146,1,Recibió gol primero,12/24 (50%),Últimos 25 partidos
+2026-12-20T11:00:36Z,PL,4741942,2026-12-20T14:00:00Z,Sunderland,Crystal Palace,home,148,1,Empató o Ganó,14 (56%),Últimos 25 partidos
+2026-12-20T11:00:36Z,PL,4741942,2026-12-20T14:00:00Z,Sunderland,Crystal Palace,home,149,1,Vencedor al entretiempo,5 (20%),Últimos 25 partidos
+2026-12-20T11:00:36Z,PL,4741942,2026-12-20T14:00:00Z,Sunderland,Crystal Palace,home,150,1,Valla invicta,8 (32%),Últimos 25 partidos
+2026-12-20T11:00:36Z,PL,4741942,2026-12-20T14:00:00Z,Sunderland,Crystal Palace,home,153,2,Goles convertidos,1,Últimos 25 partidos
+2026-12-20T11:00:36Z,PL,4741942,2026-12-20T14:00:00Z,Sunderland,Crystal Palace,home,156,2,Goles recibidos,1.44,Últimos 25 partidos
+2026-12-20T11:00:36Z,PL,4741942,2026-12-20T14:00:00Z,Sunderland,Crystal Palace,home,159,2,Goles esperados,1.56,Últimos 25 partidos
+2026-12-20T11:00:36Z,PL,4741942,2026-12-20T14:00:00Z,Sunderland,Crystal Palace,home,162,2,Goles esperados recibidos,1.49,Últimos 25 partidos
+2026-12-20T11:00:36Z,PL,4741942,2026-12-20T14:00:00Z,Sunderland,Crystal Palace,home,165,2,Remates,12.92,Últimos 25 partidos
+2026-12-20T11:00:36Z,PL,4741942,2026-12-20T14:00:00Z,Sunderland,Crystal Palace,home,168,2,Remates al arco,4.28,Últimos 25 partidos
+2026-12-20T11:00:36Z,PL,4741942,2026-12-20T14:00:00Z,Sunderland,Crystal Palace,home,171,2,Saques de Esquina,4.28,Últimos 25 partidos
+2026-12-20T11:00:36Z,PL,4741942,2026-12-20T14:00:00Z,Sunderland,Crystal Palace,home,174,2,Tarjetas,1.88,Últimos 25 partidos
+2026-12-20T11:00:36Z,PL,4741942,2026-12-20T14:00:00Z,Sunderland,Crystal Palace,home,175,2,Penales convertidos/penales ejecutados,5/6,Últimos 25 partidos
+2026-12-20T11:00:36Z,PL,4741942,2026-12-20T14:00:00Z,Sunderland,Crystal Palace,away,141,1,Partidos ganados,8 (35%),Últimos 23 partidos
+2026-12-20T11:00:36Z,PL,4741942,2026-12-20T14:00:00Z,Sunderland,Crystal Palace,away,142,1,Ambos equipos marcaron,15 (65%),Últimos 23 partidos
+2026-12-20T11:00:36Z,PL,4741942,2026-12-20T14:00:00Z,Sunderland,Crystal Palace,away,143,1,Más de 2.5 goles,16 (70%),Últimos 23 partidos
+2026-12-20T11:00:36Z,PL,4741942,2026-12-20T14:00:00Z,Sunderland,Crystal Palace,away,144,1,Marcó primero,9/23 (39%),Últimos 23 partidos
+2026-12-20T11:00:36Z,PL,4741942,2026-12-20T14:00:00Z,Sunderland,Crystal Palace,away,146,1,Recibió gol primero,13/23 (57%),Últimos 23 partidos
+2026-12-20T11:00:36Z,PL,4741942,2026-12-20T14:00:00Z,Sunderland,Crystal Palace,away,148,1,Empató o Ganó,13 (57%),Últimos 23 partidos
+2026-12-20T11:00:36Z,PL,4741942,2026-12-20T14:00:00Z,Sunderland,Crystal Palace,away,149,1,Vencedor al entretiempo,7 (30%),Últimos 23 partidos
+2026-12-20T11:00:36Z,PL,4741942,2026-12-20T14:00:00Z,Sunderland,Crystal Palace,away,150,1,Valla invicta,5 (22%),Últimos 23 partidos
+2026-12-20T11:00:36Z,PL,4741942,2026-12-20T14:00:00Z,Sunderland,Crystal Palace,away,153,2,Goles convertidos,1.65,Últimos 23 partidos
+2026-12-20T11:00:36Z,PL,4741942,2026-12-20T14:00:00Z,Sunderland,Crystal Palace,away,156,2,Goles recibidos,1.74,Últimos 23 partidos
+2026-12-20T11:00:36Z,PL,4741942,2026-12-20T14:00:00Z,Sunderland,Crystal Palace,away,159,2,Goles esperados,1.3,Últimos 23 partidos
+2026-12-20T11:00:36Z,PL,4741942,2026-12-20T14:00:00Z,Sunderland,Crystal Palace,away,162,2,Goles esperados recibidos,1.71,Últimos 23 partidos
+2026-12-20T11:00:36Z,PL,4741942,2026-12-20T14:00:00Z,Sunderland,Crystal Palace,away,165,2,Remates,10.52,Últimos 23 partidos
+2026-12-20T11:00:36Z,PL,4741942,2026-12-20T14:00:00Z,Sunderland,Crystal Palace,away,168,2,Remates al arco,4.09,Últimos 23 partidos
+2026-12-20T11:00:36Z,PL,4741942,2026-12-20T14:00:00Z,Sunderland,Crystal Palace,away,171,2,Saques de Esquina,3,Últimos 23 partidos
+2026-12-20T11:00:36Z,PL,4741942,2026-12-20T14:00:00Z,Sunderland,Crystal Palace,away,174,2,Tarjetas,2.13,Últimos 23 partidos
+2026-12-20T11:00:36Z,PL,4741942,2026-12-20T14:00:00Z,Sunderland,Crystal Palace,away,175,2,Penales convertidos/penales ejecutados,3/4,Últimos 23 partidos
+2026-12-20T11:00:36Z,PL,4741943,2026-12-20T14:00:00Z,Nottingham Forest,Everton,home,141,1,Partidos ganados,3 (19%),Últimos 16 partidos
+2026-12-20T11:00:36Z,PL,4741943,2026-12-20T14:00:00Z,Nottingham Forest,Everton,home,142,1,Ambos equipos marcaron,8 (50%),Últimos 16 partidos
+2026-12-20T11:00:36Z,PL,4741943,2026-12-20T14:00:00Z,Nottingham Forest,Everton,home,143,1,Más de 2.5 goles,6 (38%),Últimos 16 partidos
+2026-12-20T11:00:36Z,PL,4741943,2026-12-20T14:00:00Z,Nottingham Forest,Everton,home,144,1,Marcó primero,7 (44%),Últimos 16 partidos
+2026-12-20T11:00:36Z,PL,4741943,2026-12-20T14:00:00Z,Nottingham Forest,Everton,home,146,1,Recibió gol primero,7 (44%),Últimos 16 partidos
+2026-12-20T11:00:36Z,PL,4741943,2026-12-20T14:00:00Z,Nottingham Forest,Everton,home,148,1,Empató o Ganó,9 (56%),Últimos 16 partidos
+2026-12-20T11:00:36Z,PL,4741943,2026-12-20T14:00:00Z,Nottingham Forest,Everton,home,149,1,Vencedor al entretiempo,3 (19%),Últimos 16 partidos
+2026-12-20T11:00:36Z,PL,4741943,2026-12-20T14:00:00Z,Nottingham Forest,Everton,home,150,1,Valla invicta,2 (12%),Últimos 16 partidos
+2026-12-20T11:00:36Z,PL,4741943,2026-12-20T14:00:00Z,Nottingham Forest,Everton,home,153,2,Goles convertidos,0.94,Últimos 16 partidos
+2026-12-20T11:00:36Z,PL,4741943,2026-12-20T14:00:00Z,Nottingham Forest,Everton,home,156,2,Goles recibidos,1.38,Últimos 16 partidos
+2026-12-20T11:00:36Z,PL,4741943,2026-12-20T14:00:00Z,Nottingham Forest,Everton,home,159,2,Goles esperados,1.46,Últimos 16 partidos
+2026-12-20T11:00:36Z,PL,4741943,2026-12-20T14:00:00Z,Nottingham Forest,Everton,home,162,2,Goles esperados recibidos,1.41,Últimos 16 partidos
+2026-12-20T11:00:36Z,PL,4741943,2026-12-20T14:00:00Z,Nottingham Forest,Everton,home,165,2,Remates,14.94,Últimos 16 partidos
+2026-12-20T11:00:36Z,PL,4741943,2026-12-20T14:00:00Z,Nottingham Forest,Everton,home,168,2,Remates al arco,3.62,Últimos 16 partidos
+2026-12-20T11:00:36Z,PL,4741943,2026-12-20T14:00:00Z,Nottingham Forest,Everton,home,171,2,Saques de Esquina,3.81,Últimos 16 partidos
+2026-12-20T11:00:36Z,PL,4741943,2026-12-20T14:00:00Z,Nottingham Forest,Everton,home,174,2,Tarjetas,2.38,Últimos 16 partidos
+2026-12-20T11:00:36Z,PL,4741943,2026-12-20T14:00:00Z,Nottingham Forest,Everton,home,175,2,Penales convertidos/penales ejecutados,2/2,Últimos 16 partidos
+2026-12-20T11:00:36Z,PL,4741943,2026-12-20T14:00:00Z,Nottingham Forest,Everton,away,141,1,Partidos ganados,8 (42%),Últimos 19 partidos
+2026-12-20T11:00:36Z,PL,4741943,2026-12-20T14:00:00Z,Nottingham Forest,Everton,away,142,1,Ambos equipos marcaron,9 (47%),Últimos 19 partidos
+2026-12-20T11:00:36Z,PL,4741943,2026-12-20T14:00:00Z,Nottingham Forest,Everton,away,143,1,Más de 2.5 goles,10 (53%),Últimos 19 partidos
+2026-12-20T11:00:36Z,PL,4741943,2026-12-20T14:00:00Z,Nottingham Forest,Everton,away,144,1,Marcó primero,9 (47%),Últimos 19 partidos
+2026-12-20T11:00:36Z,PL,4741943,2026-12-20T14:00:00Z,Nottingham Forest,Everton,away,146,1,Recibió gol primero,9 (47%),Últimos 19 partidos
+2026-12-20T11:00:36Z,PL,4741943,2026-12-20T14:00:00Z,Nottingham Forest,Everton,away,148,1,Empató o Ganó,14 (74%),Últimos 19 partidos
+2026-12-20T11:00:36Z,PL,4741943,2026-12-20T14:00:00Z,Nottingham Forest,Everton,away,149,1,Vencedor al entretiempo,6 (32%),Últimos 19 partidos
+2026-12-20T11:00:36Z,PL,4741943,2026-12-20T14:00:00Z,Nottingham Forest,Everton,away,150,1,Valla invicta,7 (37%),Últimos 19 partidos
+2026-12-20T11:00:36Z,PL,4741943,2026-12-20T14:00:00Z,Nottingham Forest,Everton,away,153,2,Goles convertidos,1.53,Últimos 19 partidos
+2026-12-20T11:00:36Z,PL,4741943,2026-12-20T14:00:00Z,Nottingham Forest,Everton,away,156,2,Goles recibidos,1.16,Últimos 19 partidos
+2026-12-20T11:00:36Z,PL,4741943,2026-12-20T14:00:00Z,Nottingham Forest,Everton,away,159,2,Goles esperados,1.62,Últimos 19 partidos
+2026-12-20T11:00:36Z,PL,4741943,2026-12-20T14:00:00Z,Nottingham Forest,Everton,away,162,2,Goles esperados recibidos,1.4,Últimos 19 partidos
+2026-12-20T11:00:36Z,PL,4741943,2026-12-20T14:00:00Z,Nottingham Forest,Everton,away,165,2,Remates,14.74,Últimos 19 partidos
+2026-12-20T11:00:36Z,PL,4741943,2026-12-20T14:00:00Z,Nottingham Forest,Everton,away,168,2,Remates al arco,5,Últimos 19 partidos
+2026-12-20T11:00:36Z,PL,4741943,2026-12-20T14:00:00Z,Nottingham Forest,Everton,away,171,2,Saques de Esquina,5.11,Últimos 19 partidos
+2026-12-20T11:00:36Z,PL,4741943,2026-12-20T14:00:00Z,Nottingham Forest,Everton,away,174,2,Tarjetas,1.84,Últimos 19 partidos
+2026-12-20T11:00:36Z,PL,4741943,2026-12-20T14:00:00Z,Nottingham Forest,Everton,away,175,2,Penales convertidos/penales ejecutados,0/0,Últimos 19 partidos
+2026-12-20T11:00:36Z,PL,4741948,2026-12-20T14:00:00Z,Brighton,Ipswich,home,141,1,Partidos ganados,11 (48%),Últimos 23 partidos
+2026-12-20T11:00:36Z,PL,4741948,2026-12-20T14:00:00Z,Brighton,Ipswich,home,142,1,Ambos equipos marcaron,7 (30%),Últimos 23 partidos
+2026-12-20T11:00:36Z,PL,4741948,2026-12-20T14:00:00Z,Brighton,Ipswich,home,143,1,Más de 2.5 goles,10 (43%),Últimos 23 partidos
+2026-12-20T11:00:36Z,PL,4741948,2026-12-20T14:00:00Z,Brighton,Ipswich,home,144,1,Marcó primero,13 (57%),Últimos 23 partidos
+2026-12-20T11:00:36Z,PL,4741948,2026-12-20T14:00:00Z,Brighton,Ipswich,home,146,1,Recibió gol primero,6 (26%),Últimos 23 partidos
+2026-12-20T11:00:36Z,PL,4741948,2026-12-20T14:00:00Z,Brighton,Ipswich,home,148,1,Empató o Ganó,19 (83%),Últimos 23 partidos
+2026-12-20T11:00:36Z,PL,4741948,2026-12-20T14:00:00Z,Brighton,Ipswich,home,149,1,Vencedor al entretiempo,10 (43%),Últimos 23 partidos
+2026-12-20T11:00:36Z,PL,4741948,2026-12-20T14:00:00Z,Brighton,Ipswich,home,150,1,Valla invicta,13 (57%),Últimos 23 partidos
+2026-12-20T11:00:36Z,PL,4741948,2026-12-20T14:00:00Z,Brighton,Ipswich,home,153,2,Goles convertidos,1.83,Últimos 23 partidos
+2026-12-20T11:00:36Z,PL,4741948,2026-12-20T14:00:00Z,Brighton,Ipswich,home,156,2,Goles recibidos,0.78,Últimos 23 partidos
+2026-12-20T11:00:36Z,PL,4741948,2026-12-20T14:00:00Z,Brighton,Ipswich,home,159,2,Goles esperados,1.88,Últimos 23 partidos
+2026-12-20T11:00:36Z,PL,4741948,2026-12-20T14:00:00Z,Brighton,Ipswich,home,162,2,Goles esperados recibidos,1.08,Últimos 23 partidos
+2026-12-20T11:00:36Z,PL,4741948,2026-12-20T14:00:00Z,Brighton,Ipswich,home,165,2,Remates,18.22,Últimos 23 partidos
+2026-12-20T11:00:36Z,PL,4741948,2026-12-20T14:00:00Z,Brighton,Ipswich,home,168,2,Remates al arco,5.35,Últimos 23 partidos
+2026-12-20T11:00:36Z,PL,4741948,2026-12-20T14:00:00Z,Brighton,Ipswich,home,171,2,Saques de Esquina,5.39,Últimos 23 partidos
+2026-12-20T11:00:36Z,PL,4741948,2026-12-20T14:00:00Z,Brighton,Ipswich,home,174,2,Tarjetas,2.35,Últimos 23 partidos
+2026-12-20T11:00:36Z,PL,4741948,2026-12-20T14:00:00Z,Brighton,Ipswich,home,175,2,Penales convertidos/penales ejecutados,2/2,Últimos 23 partidos
+2026-12-20T11:00:36Z,PL,4741948,2026-12-20T14:00:00Z,Brighton,Ipswich,away,141,1,Partidos ganados,4 (24%),Últimos 17 partidos
+2026-12-20T11:00:36Z,PL,4741948,2026-12-20T14:00:00Z,Brighton,Ipswich,away,142,1,Ambos equipos marcaron,12 (71%),Últimos 17 partidos
+2026-12-20T11:00:36Z,PL,4741948,2026-12-20T14:00:00Z,Brighton,Ipswich,away,143,1,Más de 2.5 goles,12 (71%),Últimos 17 partidos
+2026-12-20T11:00:36Z,PL,4741948,2026-12-20T14:00:00Z,Brighton,Ipswich,away,144,1,Marcó primero,4 (24%),Últimos 17 partidos
+2026-12-20T11:00:36Z,PL,4741948,2026-12-20T14:00:00Z,Brighton,Ipswich,away,146,1,Recibió gol primero,13 (76%),Últimos 17 partidos
+2026-12-20T11:00:36Z,PL,4741948,2026-12-20T14:00:00Z,Brighton,Ipswich,away,148,1,Empató o Ganó,7 (41%),Últimos 17 partidos
+2026-12-20T11:00:36Z,PL,4741948,2026-12-20T14:00:00Z,Brighton,Ipswich,away,149,1,Vencedor al entretiempo,2 (12%),Últimos 17 partidos
+2026-12-20T11:00:36Z,PL,4741948,2026-12-20T14:00:00Z,Brighton,Ipswich,away,150,1,Valla invicta,0 (0%),Últimos 17 partidos
+2026-12-20T11:00:36Z,PL,4741948,2026-12-20T14:00:00Z,Brighton,Ipswich,away,153,2,Goles convertidos,1.35,Últimos 17 partidos
+2026-12-20T11:00:36Z,PL,4741948,2026-12-20T14:00:00Z,Brighton,Ipswich,away,156,2,Goles recibidos,2.12,Últimos 17 partidos
+2026-12-20T11:00:36Z,PL,4741948,2026-12-20T14:00:00Z,Brighton,Ipswich,away,159,2,Goles esperados,1.1,Últimos 17 partidos
+2026-12-20T11:00:36Z,PL,4741948,2026-12-20T14:00:00Z,Brighton,Ipswich,away,162,2,Goles esperados recibidos,1.83,Últimos 17 partidos
+2026-12-20T11:00:36Z,PL,4741948,2026-12-20T14:00:00Z,Brighton,Ipswich,away,165,2,Remates,11.06,Últimos 17 partidos
+2026-12-20T11:00:36Z,PL,4741948,2026-12-20T14:00:00Z,Brighton,Ipswich,away,168,2,Remates al arco,3.76,Últimos 17 partidos
+2026-12-20T11:00:36Z,PL,4741948,2026-12-20T14:00:00Z,Brighton,Ipswich,away,171,2,Saques de Esquina,3.53,Últimos 17 partidos
+2026-12-20T11:00:36Z,PL,4741948,2026-12-20T14:00:00Z,Brighton,Ipswich,away,174,2,Tarjetas,2.12,Últimos 17 partidos
+2026-12-20T11:00:36Z,PL,4741948,2026-12-20T14:00:00Z,Brighton,Ipswich,away,175,2,Penales convertidos/penales ejecutados,2/2,Últimos 17 partidos
+2026-12-20T11:00:36Z,SA,4732581,2026-12-20T14:00:00Z,Venezia,Monza,home,141,1,Partidos ganados,4 (24%),Últimos 17 partidos
+2026-12-20T11:00:36Z,SA,4732581,2026-12-20T14:00:00Z,Venezia,Monza,home,142,1,Ambos equipos marcaron,7 (41%),Últimos 17 partidos
+2026-12-20T11:00:36Z,SA,4732581,2026-12-20T14:00:00Z,Venezia,Monza,home,143,1,Más de 2.5 goles,8 (47%),Últimos 17 partidos
+2026-12-20T11:00:36Z,SA,4732581,2026-12-20T14:00:00Z,Venezia,Monza,home,144,1,Marcó primero,4 (24%),Últimos 17 partidos
+2026-12-20T11:00:36Z,SA,4732581,2026-12-20T14:00:00Z,Venezia,Monza,home,146,1,Recibió gol primero,11 (65%),Últimos 17 partidos
+2026-12-20T11:00:36Z,SA,4732581,2026-12-20T14:00:00Z,Venezia,Monza,home,148,1,Empató o Ganó,6 (35%),Últimos 17 partidos
+2026-12-20T11:00:36Z,SA,4732581,2026-12-20T14:00:00Z,Venezia,Monza,home,149,1,Vencedor al entretiempo,0 (0%),Últimos 17 partidos
+2026-12-20T11:00:36Z,SA,4732581,2026-12-20T14:00:00Z,Venezia,Monza,home,150,1,Valla invicta,3 (18%),Últimos 17 partidos
+2026-12-20T11:00:36Z,SA,4732581,2026-12-20T14:00:00Z,Venezia,Monza,home,153,2,Goles convertidos,0.82,Últimos 17 partidos
+2026-12-20T11:00:36Z,SA,4732581,2026-12-20T14:00:00Z,Venezia,Monza,home,156,2,Goles recibidos,1.76,Últimos 17 partidos
+2026-12-20T11:00:36Z,SA,4732581,2026-12-20T14:00:00Z,Venezia,Monza,home,159,2,Goles esperados,1.49,Últimos 17 partidos
+2026-12-20T11:00:36Z,SA,4732581,2026-12-20T14:00:00Z,Venezia,Monza,home,162,2,Goles esperados recibidos,1.62,Últimos 17 partidos
+2026-12-20T11:00:36Z,SA,4732581,2026-12-20T14:00:00Z,Venezia,Monza,home,165,2,Remates,14.94,Últimos 17 partidos
+2026-12-20T11:00:36Z,SA,4732581,2026-12-20T14:00:00Z,Venezia,Monza,home,168,2,Remates al arco,4.24,Últimos 17 partidos
+2026-12-20T11:00:36Z,SA,4732581,2026-12-20T14:00:00Z,Venezia,Monza,home,171,2,Saques de Esquina,4.29,Últimos 17 partidos
+2026-12-20T11:00:36Z,SA,4732581,2026-12-20T14:00:00Z,Venezia,Monza,home,174,2,Tarjetas,2,Últimos 17 partidos
+2026-12-20T11:00:36Z,SA,4732581,2026-12-20T14:00:00Z,Venezia,Monza,home,175,2,Penales convertidos/penales ejecutados,0/1,Últimos 17 partidos
+2026-12-20T11:00:36Z,SA,4732581,2026-12-20T14:00:00Z,Venezia,Monza,away,141,1,Partidos ganados,7 (41%),Últimos 17 partidos
+2026-12-20T11:00:36Z,SA,4732581,2026-12-20T14:00:00Z,Venezia,Monza,away,142,1,Ambos equipos marcaron,10 (59%),Últimos 17 partidos
+2026-12-20T11:00:36Z,SA,4732581,2026-12-20T14:00:00Z,Venezia,Monza,away,143,1,Más de 2.5 goles,13 (76%),Últimos 17 partidos
+2026-12-20T11:00:36Z,SA,4732581,2026-12-20T14:00:00Z,Venezia,Monza,away,144,1,Marcó primero,8 (47%),Últimos 17 partidos
+2026-12-20T11:00:36Z,SA,4732581,2026-12-20T14:00:00Z,Venezia,Monza,away,146,1,Recibió gol primero,9 (53%),Últimos 17 partidos
+2026-12-20T11:00:36Z,SA,4732581,2026-12-20T14:00:00Z,Venezia,Monza,away,148,1,Empató o Ganó,8 (47%),Últimos 17 partidos
+2026-12-20T11:00:36Z,SA,4732581,2026-12-20T14:00:00Z,Venezia,Monza,away,149,1,Vencedor al entretiempo,6 (35%),Últimos 17 partidos
+2026-12-20T11:00:36Z,SA,4732581,2026-12-20T14:00:00Z,Venezia,Monza,away,150,1,Valla invicta,5 (29%),Últimos 17 partidos
+2026-12-20T11:00:36Z,SA,4732581,2026-12-20T14:00:00Z,Venezia,Monza,away,153,2,Goles convertidos,1.65,Últimos 17 partidos
+2026-12-20T11:00:36Z,SA,4732581,2026-12-20T14:00:00Z,Venezia,Monza,away,156,2,Goles recibidos,1.76,Últimos 17 partidos
+2026-12-20T11:00:36Z,SA,4732581,2026-12-20T14:00:00Z,Venezia,Monza,away,159,2,Goles esperados,1.5,Últimos 17 partidos
+2026-12-20T11:00:36Z,SA,4732581,2026-12-20T14:00:00Z,Venezia,Monza,away,162,2,Goles esperados recibidos,1.34,Últimos 17 partidos
+2026-12-20T11:00:36Z,SA,4732581,2026-12-20T14:00:00Z,Venezia,Monza,away,165,2,Remates,13.53,Últimos 17 partidos
+2026-12-20T11:00:36Z,SA,4732581,2026-12-20T14:00:00Z,Venezia,Monza,away,168,2,Remates al arco,5.18,Últimos 17 partidos
+2026-12-20T11:00:36Z,SA,4732581,2026-12-20T14:00:00Z,Venezia,Monza,away,171,2,Saques de Esquina,4,Últimos 17 partidos
+2026-12-20T11:00:36Z,SA,4732581,2026-12-20T14:00:00Z,Venezia,Monza,away,174,2,Tarjetas,1.59,Últimos 17 partidos
+2026-12-20T11:00:36Z,SA,4732581,2026-12-20T14:00:00Z,Venezia,Monza,away,175,2,Penales convertidos/penales ejecutados,3/4,Últimos 17 partidos
+2026-12-20T11:00:36Z,SA,4732582,2026-12-20T14:00:00Z,Torino,Cagliari,home,141,1,Partidos ganados,5 (29%),Últimos 17 partidos
+2026-12-20T11:00:36Z,SA,4732582,2026-12-20T14:00:00Z,Torino,Cagliari,home,142,1,Ambos equipos marcaron,11 (65%),Últimos 17 partidos
+2026-12-20T11:00:36Z,SA,4732582,2026-12-20T14:00:00Z,Torino,Cagliari,home,143,1,Más de 2.5 goles,10 (59%),Últimos 17 partidos
+2026-12-20T11:00:36Z,SA,4732582,2026-12-20T14:00:00Z,Torino,Cagliari,home,144,1,Marcó primero,8 (47%),Últimos 17 partidos
+2026-12-20T11:00:36Z,SA,4732582,2026-12-20T14:00:00Z,Torino,Cagliari,home,146,1,Recibió gol primero,9 (53%),Últimos 17 partidos
+2026-12-20T11:00:36Z,SA,4732582,2026-12-20T14:00:00Z,Torino,Cagliari,home,148,1,Empató o Ganó,9 (53%),Últimos 17 partidos
+2026-12-20T11:00:36Z,SA,4732582,2026-12-20T14:00:00Z,Torino,Cagliari,home,149,1,Vencedor al entretiempo,5 (29%),Últimos 17 partidos
+2026-12-20T11:00:36Z,SA,4732582,2026-12-20T14:00:00Z,Torino,Cagliari,home,150,1,Valla invicta,2 (12%),Últimos 17 partidos
+2026-12-20T11:00:36Z,SA,4732582,2026-12-20T14:00:00Z,Torino,Cagliari,home,153,2,Goles convertidos,1.29,Últimos 17 partidos
+2026-12-20T11:00:36Z,SA,4732582,2026-12-20T14:00:00Z,Torino,Cagliari,home,156,2,Goles recibidos,1.53,Últimos 17 partidos
+2026-12-20T11:00:36Z,SA,4732582,2026-12-20T14:00:00Z,Torino,Cagliari,home,159,2,Goles esperados,1.09,Últimos 17 partidos
+2026-12-20T11:00:36Z,SA,4732582,2026-12-20T14:00:00Z,Torino,Cagliari,home,162,2,Goles esperados recibidos,1.36,Últimos 17 partidos
+2026-12-20T11:00:36Z,SA,4732582,2026-12-20T14:00:00Z,Torino,Cagliari,home,165,2,Remates,11.41,Últimos 17 partidos
+2026-12-20T11:00:36Z,SA,4732582,2026-12-20T14:00:00Z,Torino,Cagliari,home,168,2,Remates al arco,3.47,Últimos 17 partidos
+2026-12-20T11:00:36Z,SA,4732582,2026-12-20T14:00:00Z,Torino,Cagliari,home,171,2,Saques de Esquina,4.06,Últimos 17 partidos
+2026-12-20T11:00:36Z,SA,4732582,2026-12-20T14:00:00Z,Torino,Cagliari,home,174,2,Tarjetas,1.18,Últimos 17 partidos
+2026-12-20T11:00:36Z,SA,4732582,2026-12-20T14:00:00Z,Torino,Cagliari,home,175,2,Penales convertidos/penales ejecutados,0/0,Últimos 17 partidos
+2026-12-20T11:00:36Z,SA,4732582,2026-12-20T14:00:00Z,Torino,Cagliari,away,141,1,Partidos ganados,6 (35%),Últimos 17 partidos
+2026-12-20T11:00:36Z,SA,4732582,2026-12-20T14:00:00Z,Torino,Cagliari,away,142,1,Ambos equipos marcaron,6 (35%),Últimos 17 partidos
+2026-12-20T11:00:36Z,SA,4732582,2026-12-20T14:00:00Z,Torino,Cagliari,away,143,1,Más de 2.5 goles,6 (35%),Últimos 17 partidos
+2026-12-20T11:00:36Z,SA,4732582,2026-12-20T14:00:00Z,Torino,Cagliari,away,144,1,Marcó primero,10 (59%),Últimos 17 partidos
+2026-12-20T11:00:36Z,SA,4732582,2026-12-20T14:00:00Z,Torino,Cagliari,away,146,1,Recibió gol primero,6 (35%),Últimos 17 partidos
+2026-12-20T11:00:36Z,SA,4732582,2026-12-20T14:00:00Z,Torino,Cagliari,away,148,1,Empató o Ganó,8 (47%),Últimos 17 partidos
+2026-12-20T11:00:36Z,SA,4732582,2026-12-20T14:00:00Z,Torino,Cagliari,away,149,1,Vencedor al entretiempo,4 (24%),Últimos 17 partidos
+2026-12-20T11:00:36Z,SA,4732582,2026-12-20T14:00:00Z,Torino,Cagliari,away,150,1,Valla invicta,6 (35%),Últimos 17 partidos
+2026-12-20T11:00:36Z,SA,4732582,2026-12-20T14:00:00Z,Torino,Cagliari,away,153,2,Goles convertidos,0.76,Últimos 17 partidos
+2026-12-20T11:00:36Z,SA,4732582,2026-12-20T14:00:00Z,Torino,Cagliari,away,156,2,Goles recibidos,1.35,Últimos 17 partidos
+2026-12-20T11:00:36Z,SA,4732582,2026-12-20T14:00:00Z,Torino,Cagliari,away,159,2,Goles esperados,0.99,Últimos 17 partidos
+2026-12-20T11:00:36Z,SA,4732582,2026-12-20T14:00:00Z,Torino,Cagliari,away,162,2,Goles esperados recibidos,1.57,Últimos 17 partidos
+2026-12-20T11:00:36Z,SA,4732582,2026-12-20T14:00:00Z,Torino,Cagliari,away,165,2,Remates,11.12,Últimos 17 partidos
+2026-12-20T11:00:36Z,SA,4732582,2026-12-20T14:00:00Z,Torino,Cagliari,away,168,2,Remates al arco,3.65,Últimos 17 partidos
+2026-12-20T11:00:36Z,SA,4732582,2026-12-20T14:00:00Z,Torino,Cagliari,away,171,2,Saques de Esquina,3.82,Últimos 17 partidos
+2026-12-20T11:00:36Z,SA,4732582,2026-12-20T14:00:00Z,Torino,Cagliari,away,174,2,Tarjetas,1.71,Últimos 17 partidos
+2026-12-20T11:00:36Z,SA,4732582,2026-12-20T14:00:00Z,Torino,Cagliari,away,175,2,Penales convertidos/penales ejecutados,3/3,Últimos 17 partidos
