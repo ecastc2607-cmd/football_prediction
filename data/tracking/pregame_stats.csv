@@ -9995,3 +9995,37 @@ fetched_at,competition,game_id,utc_date,home_team,away_team,side,stat_id,group,n
 2026-12-20T13:30:39Z,BL1,4755302,2026-12-20T16:30:00Z,Union Berlin,Hoffenheim,away,171,2,Saques de Esquina,6.9,Últimos 20 partidos
 2026-12-20T13:30:39Z,BL1,4755302,2026-12-20T16:30:00Z,Union Berlin,Hoffenheim,away,174,2,Tarjetas,2.05,Últimos 20 partidos
 2026-12-20T13:30:39Z,BL1,4755302,2026-12-20T16:30:00Z,Union Berlin,Hoffenheim,away,175,2,Penales convertidos/penales ejecutados,2/5,Últimos 20 partidos
+2026-12-20T14:00:31Z,SA,4732587,2026-12-20T17:00:00Z,Genoa,Udinese,home,141,1,Partidos ganados,6 (35%),Últimos 17 partidos
+2026-12-20T14:00:31Z,SA,4732587,2026-12-20T17:00:00Z,Genoa,Udinese,home,142,1,Ambos equipos marcaron,8 (47%),Últimos 17 partidos
+2026-12-20T14:00:31Z,SA,4732587,2026-12-20T17:00:00Z,Genoa,Udinese,home,143,1,Más de 2.5 goles,9 (53%),Últimos 17 partidos
+2026-12-20T14:00:31Z,SA,4732587,2026-12-20T17:00:00Z,Genoa,Udinese,home,144,1,Marcó primero,6 (35%),Últimos 17 partidos
+2026-12-20T14:00:31Z,SA,4732587,2026-12-20T17:00:00Z,Genoa,Udinese,home,146,1,Recibió gol primero,11 (65%),Últimos 17 partidos
+2026-12-20T14:00:31Z,SA,4732587,2026-12-20T17:00:00Z,Genoa,Udinese,home,148,1,Empató o Ganó,8 (47%),Últimos 17 partidos
+2026-12-20T14:00:31Z,SA,4732587,2026-12-20T17:00:00Z,Genoa,Udinese,home,149,1,Vencedor al entretiempo,6 (35%),Últimos 17 partidos
+2026-12-20T14:00:31Z,SA,4732587,2026-12-20T17:00:00Z,Genoa,Udinese,home,150,1,Valla invicta,3 (18%),Últimos 17 partidos
+2026-12-20T14:00:31Z,SA,4732587,2026-12-20T17:00:00Z,Genoa,Udinese,home,153,2,Goles convertidos,1.12,Últimos 17 partidos
+2026-12-20T14:00:31Z,SA,4732587,2026-12-20T17:00:00Z,Genoa,Udinese,home,156,2,Goles recibidos,1.59,Últimos 17 partidos
+2026-12-20T14:00:31Z,SA,4732587,2026-12-20T17:00:00Z,Genoa,Udinese,home,159,2,Goles esperados,1.06,Últimos 17 partidos
+2026-12-20T14:00:31Z,SA,4732587,2026-12-20T17:00:00Z,Genoa,Udinese,home,162,2,Goles esperados recibidos,1.35,Últimos 17 partidos
+2026-12-20T14:00:31Z,SA,4732587,2026-12-20T17:00:00Z,Genoa,Udinese,home,165,2,Remates,12.24,Últimos 17 partidos
+2026-12-20T14:00:31Z,SA,4732587,2026-12-20T17:00:00Z,Genoa,Udinese,home,168,2,Remates al arco,3.59,Últimos 17 partidos
+2026-12-20T14:00:31Z,SA,4732587,2026-12-20T17:00:00Z,Genoa,Udinese,home,171,2,Saques de Esquina,4.41,Últimos 17 partidos
+2026-12-20T14:00:31Z,SA,4732587,2026-12-20T17:00:00Z,Genoa,Udinese,home,174,2,Tarjetas,1.59,Últimos 17 partidos
+2026-12-20T14:00:31Z,SA,4732587,2026-12-20T17:00:00Z,Genoa,Udinese,home,175,2,Penales convertidos/penales ejecutados,0/2,Últimos 17 partidos
+2026-12-20T14:00:31Z,SA,4732587,2026-12-20T17:00:00Z,Genoa,Udinese,away,141,1,Partidos ganados,4 (24%),Últimos 17 partidos
+2026-12-20T14:00:31Z,SA,4732587,2026-12-20T17:00:00Z,Genoa,Udinese,away,142,1,Ambos equipos marcaron,10 (59%),Últimos 17 partidos
+2026-12-20T14:00:31Z,SA,4732587,2026-12-20T17:00:00Z,Genoa,Udinese,away,143,1,Más de 2.5 goles,10 (59%),Últimos 17 partidos
+2026-12-20T14:00:31Z,SA,4732587,2026-12-20T17:00:00Z,Genoa,Udinese,away,144,1,Marcó primero,6 (35%),Últimos 17 partidos
+2026-12-20T14:00:31Z,SA,4732587,2026-12-20T17:00:00Z,Genoa,Udinese,away,146,1,Recibió gol primero,10 (59%),Últimos 17 partidos
+2026-12-20T14:00:31Z,SA,4732587,2026-12-20T17:00:00Z,Genoa,Udinese,away,148,1,Empató o Ganó,7 (41%),Últimos 17 partidos
+2026-12-20T14:00:31Z,SA,4732587,2026-12-20T17:00:00Z,Genoa,Udinese,away,149,1,Vencedor al entretiempo,4 (24%),Últimos 17 partidos
+2026-12-20T14:00:31Z,SA,4732587,2026-12-20T17:00:00Z,Genoa,Udinese,away,150,1,Valla invicta,3 (18%),Últimos 17 partidos
+2026-12-20T14:00:31Z,SA,4732587,2026-12-20T17:00:00Z,Genoa,Udinese,away,153,2,Goles convertidos,1.12,Últimos 17 partidos
+2026-12-20T14:00:31Z,SA,4732587,2026-12-20T17:00:00Z,Genoa,Udinese,away,156,2,Goles recibidos,2,Últimos 17 partidos
+2026-12-20T14:00:31Z,SA,4732587,2026-12-20T17:00:00Z,Genoa,Udinese,away,159,2,Goles esperados,1.06,Últimos 17 partidos
+2026-12-20T14:00:31Z,SA,4732587,2026-12-20T17:00:00Z,Genoa,Udinese,away,162,2,Goles esperados recibidos,1.79,Últimos 17 partidos
+2026-12-20T14:00:31Z,SA,4732587,2026-12-20T17:00:00Z,Genoa,Udinese,away,165,2,Remates,13.65,Últimos 17 partidos
+2026-12-20T14:00:31Z,SA,4732587,2026-12-20T17:00:00Z,Genoa,Udinese,away,168,2,Remates al arco,4.18,Últimos 17 partidos
+2026-12-20T14:00:31Z,SA,4732587,2026-12-20T17:00:00Z,Genoa,Udinese,away,171,2,Saques de Esquina,4.35,Últimos 17 partidos
+2026-12-20T14:00:31Z,SA,4732587,2026-12-20T17:00:00Z,Genoa,Udinese,away,174,2,Tarjetas,1.71,Últimos 17 partidos
+2026-12-20T14:00:31Z,SA,4732587,2026-12-20T17:00:00Z,Genoa,Udinese,away,175,2,Penales convertidos/penales ejecutados,0/0,Últimos 17 partidos
