@@ -3766,10 +3766,13 @@ def _fila_apuesta(nombre: str, clave: str, ba, cat: dict, matriz, lineas: pd.Dat
                   por_defecto: list[str], monto_defecto: int):
     """Casillas de una apuesta (mercados, monto, cuota o pago). Devuelve Bet o None."""
     c1, c2, c3 = st.columns([3, 1, 1.2])
-    elegidos = c1.multiselect(nombre, list(cat), default=[m for m in por_defecto if m in cat], key=f"{clave}_m",
+    # Valores iniciales por session_state (no default=/value=): "Cargar esta jugada" los cambia.
+    st.session_state.setdefault(f"{clave}_m", [m for m in por_defecto if m in cat])
+    st.session_state.setdefault(f"{clave}_s", monto_defecto)
+    elegidos = c1.multiselect(nombre, list(cat), key=f"{clave}_m",
                               help="Si eliges varios mercados, la apuesta gana solo cuando se cumplen TODOS.",
                               placeholder="Elige uno o varios mercados")
-    monto = c2.number_input("Apuestas (COP)", min_value=100, value=monto_defecto, step=500, key=f"{clave}_s")
+    monto = c2.number_input("Apuestas (COP)", min_value=100, step=500, key=f"{clave}_s")
     if not elegidos:
         c3.empty()
         return None
@@ -3799,6 +3802,116 @@ def _fila_apuesta(nombre: str, clave: str, ba, cat: dict, matriz, lineas: pd.Dat
     st.caption(f"Probabilidad **{prob:.1%}** · cuota justa **{1 / prob:.2f}** · tu cuota **{cuota:.2f}**{nota} · en "
                f"promedio {'ganas' if valor >= 0 else 'pierdes'} \\${abs(valor) * 100:.0f} por cada \\$100")
     return ba.Bet(nombre, mascara, float(cuota), float(monto))
+
+
+GANANCIAS_MIN = [10, 20, 30, 50, 75, 100, 150, 200]  # % de lo apostado
+
+
+@st.cache_data(ttl=600, show_spinner=False)
+def load_recommended_play(game_id: int, home: str, away: str, total: int, ganancia: int, n: int):
+    """Jugada con menos riesgo del partido (bet_analyzer.Play) o None."""
+    from src import bet_analyzer as ba
+    lineas, implicita = load_analyzer_lines(game_id)
+    if implicita is None:
+        return None
+    return ba.recommend(implicita[0], ba.markets(home, away), lineas, total, ganancia / 100, n)
+
+
+@st.cache_data(ttl=600, show_spinner=False)
+def load_day_lines(ids: tuple) -> dict:
+    """{game_id: (cuotas, matriz implícita | None)} de todos los partidos del día."""
+    from src import bet_analyzer as ba
+    return {g: (l, ba.implied_matrix(l)) for g, l in ba.lines_many(list(ids)).items()}
+
+
+@st.cache_data(ttl=600, show_spinner="Analizando los partidos del día...")
+def load_day_plays(partidos: tuple, total: int, ganancia: int, n: int) -> list:
+    """[(game_id, Play | None)] con la jugada de menos riesgo de cada partido."""
+    from src import bet_analyzer as ba
+    datos, salida = load_day_lines(tuple(p[0] for p in partidos)), []
+    for gid, home, away in partidos:
+        lineas, implicita = datos[gid]
+        salida.append((gid, ba.recommend(implicita[0], ba.markets(home, away), lineas, total, ganancia / 100, n)
+                       if implicita else None))
+    return salida
+
+
+def _usar_jugada(gid: int, etiquetas: list[str], montos: list[float]) -> None:
+    """Carga la jugada recomendada en las casillas (corre antes de redibujarlas)."""
+    st.session_state["an_n"] = len(etiquetas) - 1
+    for i, (etiqueta, monto) in enumerate(zip(etiquetas, montos)):
+        st.session_state[f"an_{gid}_{i}_m"] = [etiqueta]
+        st.session_state[f"an_{gid}_{i}_s"] = int(monto)
+
+
+def _jugada_recomendada(p: dict, gid: int, partidos: list[dict]) -> None:
+    """La oferta + contraoferta de menos riesgo del partido y los mejores del día."""
+    st.subheader("🎯 Jugada recomendada")
+    c1, c2, c3 = st.columns([1, 2, 1])
+    plata = c1.number_input("Plata a repartir (COP)", min_value=1000, value=6000, step=1000, key="an_plata")
+    gmin = c2.select_slider("Ganancia mínima si aciertas", GANANCIAS_MIN, value=30, format_func=lambda v: f"{v}%",
+                            key="an_gmin", help="Sobre lo apostado: 30% de $6,000 = ganar al menos $1,800. Mientras "
+                                                "más bajo, menos marcadores en rojo... y menos plata por acierto.")
+    n_contra = c3.selectbox("Contraofertas", [1, 2, 3], key="an_nrec",
+                            help="Hasta cuántas usar. En la simulación, pasar de una a dos casi no subió la "
+                                 "probabilidad de ganar.")
+    n = int(n_contra) + 1
+    jugada = load_recommended_play(gid, p["home"], p["away"], int(plata), int(gmin), n)
+    if jugada is None:
+        st.info("Con las cuotas actuales de BWIN ninguna jugada de este partido deja esa ganancia mínima.")
+    else:
+        st.dataframe(pd.DataFrame({
+            "": ["Principal"] + ["Contraoferta"] * (len(jugada.labels) - 1), "Apuesta": jugada.labels,
+            "Cuota BWIN": [f"{q:.2f}" for q in jugada.odds], "Apostar": [_pesos(s) for s in jugada.stakes]}),
+            hide_index=True, width="stretch")
+        if len(jugada.labels) == 1:
+            st.caption("Aquí conviene ponerlo todo en la principal: ninguna contraoferta deja menos marcadores en rojo "
+                       "sin bajar demasiado la probabilidad de ganar.")
+        m1, m2, m3, m4 = st.columns(4)
+        m1.metric("Terminas ganando", f"{jugada.win_prob:.1%}")
+        m2.metric("Ganas al menos", _pesos(jugada.net))
+        m3.metric("Marcadores en rojo", f"{jugada.red_scores} de 49",
+                  help=f"De los 49 del mapa (0 a 6 goles por equipo). Entre todos suman "
+                       f"{1 - jugada.win_prob:.1%} de probabilidad.")
+        m4.metric("Resultado promedio", _pesos(jugada.average))
+        st.button("⬇️ Cargar esta jugada abajo", key=f"an_usar_{gid}", on_click=_usar_jugada,
+                  args=(gid, jugada.labels, jugada.stakes), help="La pone en las casillas para ver su mapa de marcadores.")
+
+    with st.expander("⚖️ Menos riesgo o más ganancia: la mejor jugada de este partido para cada nivel"):
+        filas = []
+        for g in GANANCIAS_MIN:
+            j = load_recommended_play(gid, p["home"], p["away"], int(plata), g, n)
+            if j:
+                filas.append({"Ganancia mínima": f"{g}%", "Terminas ganando": f"{j.win_prob:.1%}",
+                              "Ganas al menos": _pesos(j.net), "En rojo": f"{j.red_scores} de 49",
+                              "Resultado promedio": _pesos(j.average), "Jugada": " + ".join(j.labels)})
+        st.dataframe(pd.DataFrame(filas), hide_index=True, width="stretch")
+
+    st.markdown("**🏆 Partidos del día con más probabilidad de ganar con este método**")
+    dia = format_bogota(p["utc_date"]).split(" · ")[0]
+    if not st.session_state.get(f"an_dia_{dia}"):
+        if not st.button(f"Buscar en los {len(partidos)} partidos del {dia}", key=f"an_buscar_{dia}"):
+            return
+        st.session_state[f"an_dia_{dia}"] = True
+    jugadas = load_day_plays(tuple((q["game_id"], q["home"], q["away"]) for q in partidos), int(plata), int(gmin), n)
+    por_id, filas = {q["game_id"]: q for q in partidos}, []
+    for g, j in jugadas:
+        if j is None:
+            continue
+        q = por_id[g]
+        textos = [f"{e} @{c:.2f} · {_pesos(s)}" for e, c, s in zip(j.labels, j.odds, j.stakes)]
+        filas.append({"_p": j.win_prob, "Partido": f"{q['home']} vs {q['away']}",
+                      "Hora": format_bogota(q["utc_date"]).split(" · ")[-1], "Terminas ganando": f"{j.win_prob:.1%}",
+                      "En rojo": f"{j.red_scores} de 49", "Principal": textos[0], "Contraoferta": " | ".join(textos[1:]) or "Sin contraoferta",
+                      "Ganas al menos": _pesos(j.net), "Promedio": _pesos(j.average)})
+    sin = len(partidos) - len(filas)
+    if filas:
+        t = pd.DataFrame(filas).sort_values("_p", ascending=False).drop(columns="_p")
+        st.dataframe(t, hide_index=True, width="stretch")
+        st.caption("Ordenados por probabilidad de terminar ganando. La diferencia entre partidos suele ser chica: a igual "
+                   "probabilidad, prefiere el de mejor promedio (última columna, desliza a la derecha).")
+    if sin:
+        st.caption(f"{sin} partido(s) sin cuotas suficientes en BWIN o sin ninguna jugada que deje esa ganancia.")
 
 
 def _mapa_marcadores(matriz, esc: pd.DataFrame, home: str, away: str, hasta: int = 6):
@@ -3842,6 +3955,12 @@ def render_bet_analyzer_tab() -> None:
         "aparece una estimada y hay que escribir la de tu casa.\n"
         "- **El marcador exacto es caro:** en esos 690 partidos, apostar siempre al 1-1 devolvió −26%. Una "
         "contraoferta baja la probabilidad de perderlo todo, pero casi siempre empeora el resultado promedio.\n"
+        "- **Jugada recomendada:** entre todos los mercados con cuota de BWIN, busca la principal y la contraoferta que "
+        "dejan menos marcadores en rojo, cediendo como mucho 3 puntos de probabilidad frente a la más segura, y reparte "
+        "la plata para ganar parecido salga la que salga. Simulada en 690 partidos ya jugados (una contraoferta, "
+        "ganancia mínima 30%): prometía ganar el 71% de las veces y ganó el 72%, con 9 marcadores en rojo de 49 en "
+        "promedio. Aun así devolvió −4%: se acierta seguido, pero cada fallo se lleva todo lo apostado. **Baja el riesgo de cada "
+        "jugada, no le gana a la casa.**\n"
         "- Todo se liquida con el marcador de los **90 minutos**."))
 
     c_dia, c_partido = st.columns([1, 3])
@@ -3866,11 +3985,15 @@ def render_bet_analyzer_tab() -> None:
     cat = ba.markets(p["home"], p["away"])
     st.caption(f"Goles esperados según las cuotas: {p['home']} **{hx:.2f}** · {p['away']} **{ax:.2f}**")
 
+    _jugada_recomendada(p, gid, partidos)
+
+    st.subheader("Arma tu jugada")
     c_modo, c_n = st.columns([3, 1])
     modo = c_modo.radio("Escribir", list(_MODOS_PAGO), horizontal=True, key="an_modo",
                         help="Pago total = todo lo que recibes si gana (incluye lo apostado). "
                              "Ganancia = lo que recibes menos lo apostado.")
-    n_contra = c_n.number_input("Contraofertas", min_value=0, max_value=5, value=1, key="an_n")
+    st.session_state.setdefault("an_n", 1)
+    n_contra = c_n.number_input("Contraofertas", min_value=0, max_value=5, step=1, key="an_n")
     apuestas = [_fila_apuesta("Principal", f"an_{gid}_0", ba, cat, matriz, lineas, modo,
                               ["Ambos marcan: no", "Más de 2.5 goles"], 5000)]
     for i in range(1, int(n_contra) + 1):

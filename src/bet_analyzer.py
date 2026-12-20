@@ -21,6 +21,7 @@ puntos de margen) y apostar siempre al 1-1 devolvió -26%.
 """
 from __future__ import annotations
 
+from concurrent.futures import ThreadPoolExecutor
 from dataclasses import dataclass
 from datetime import datetime, timedelta, timezone
 
@@ -32,6 +33,7 @@ from . import scores365
 from .special_markets import score_matrix
 
 LINE_1X2, LINE_GOALS, LINE_BTTS, LINE_DC, LINE_SCORE = 1, 3, 12, 14, 126
+LINE_AH, LINE_HOME_CS, LINE_AWAY_CS = 11, 144, 145  # hándicap (línea del local) y valla invicta
 N = score_matrix(1.0, 1.0).shape[0]  # goles 0..N-1 por equipo
 H, A = np.indices((N, N))
 # Margen supuesto de la casa al estimar la cuota de una combinación del mismo
@@ -63,6 +65,18 @@ def matches_of_day(fecha_iso: str) -> list[dict]:
                        "home": (g.get("homeCompetitor") or {}).get("name") or "Local",
                        "away": (g.get("awayCompetitor") or {}).get("name") or "Visitante"})
     return sorted(salida, key=lambda p: (p["utc_date"], p["home"]))
+
+
+def lines_many(game_ids: list[int]) -> dict[int, pd.DataFrame]:
+    """Cuotas de varios partidos a la vez; un partido que falle queda vacío."""
+    def una(g):
+        try:
+            return lines(g)
+        except Exception:
+            return pd.DataFrame()
+
+    with ThreadPoolExecutor(max_workers=5) as ex:
+        return dict(zip(game_ids, ex.map(una, game_ids)))
 
 
 def lines(game_id: int) -> pd.DataFrame:
@@ -142,12 +156,16 @@ def markets(home: str, away: str) -> dict[str, Market]:
     for l in (0.5, 1.5, 2.5, 3.5, 4.5, 5.5):
         out.append(Market(f"Más de {l:g} goles", H + A > l, (LINE_GOALS, "Over", l)))
         out.append(Market(f"Menos de {l:g} goles", H + A < l, (LINE_GOALS, "Under", l)))
-    for equipo, goles, rival in ((home, H, A), (away, A, H)):
+    # "Menos de 0.5 goles" de un equipo = valla invicta del otro en BWIN. En el
+    # hándicap, la línea de 365 siempre es la del LOCAL (comprobado contra los
+    # resultados de 858 partidos).
+    for equipo, goles, rival, valla, lado, signo in ((home, H, A, LINE_AWAY_CS, "Home", 1),
+                                                     (away, A, H, LINE_HOME_CS, "Away", -1)):
         for l in (0.5, 1.5, 2.5):
-            out.append(Market(f"{equipo}: más de {l:g} goles", goles > l))
-            out.append(Market(f"{equipo}: menos de {l:g} goles", goles < l))
-        out.append(Market(f"{equipo} gana por 2 o más", goles - rival >= 2))
-        out.append(Market(f"{equipo} no pierde por 2 o más", goles - rival >= -1))
+            out.append(Market(f"{equipo}: más de {l:g} goles", goles > l, (valla, "No", None) if l == 0.5 else None))
+            out.append(Market(f"{equipo}: menos de {l:g} goles", goles < l, (valla, "Yes", None) if l == 0.5 else None))
+        out.append(Market(f"{equipo} gana por 2 o más", goles - rival >= 2, (LINE_AH, lado, -1.5 * signo)))
+        out.append(Market(f"{equipo} no pierde por 2 o más", goles - rival >= -1, (LINE_AH, lado, 1.5 * signo)))
     for total in range(2 * MAX_SCORE_CHOICE + 1):
         for i in range(MAX_SCORE_CHOICE, -1, -1):
             j = total - i
@@ -168,17 +186,22 @@ def combined_mask(cat: dict[str, Market], etiquetas: list[str]) -> np.ndarray:
     return m
 
 
+def _price_table(lineas: pd.DataFrame) -> dict[tuple, float]:
+    """{(tipo de línea, opción, línea): cuota}; la línea es número, '1-1' o None."""
+    tabla: dict[tuple, float] = {}
+    if lineas.empty:
+        return tabla
+    for tipo, opcion, linea, cuota in zip(lineas["line_type_id"], lineas["option"], lineas["line"], lineas["odds"]):
+        if linea is None or linea != linea:
+            linea = None
+        elif "-" not in str(linea)[1:]:  # '-1.5' es un hándicap; '1-1', un marcador
+            linea = float(linea)
+        tabla.setdefault((int(tipo), opcion, linea), float(cuota))
+    return tabla
+
+
 def bwin_price(market: Market, lineas: pd.DataFrame) -> float | None:
-    if market.bwin is None or lineas.empty:
-        return None
-    tipo, opcion, linea = market.bwin
-    d = _options(lineas, tipo)
-    d = d[d["option"] == opcion]
-    if isinstance(linea, float):
-        d = d[pd.to_numeric(d["line"], errors="coerce") == linea]
-    elif linea is not None:
-        d = d[d["line"].astype(str) == linea]
-    return float(d["odds"].iloc[0]) if not d.empty else None
+    return _price_table(lineas).get(market.bwin) if market.bwin else None
 
 
 def suggested_odds(cat: dict[str, Market], etiquetas: list[str], matriz: np.ndarray,
@@ -236,10 +259,10 @@ def cover_options(matriz: np.ndarray, bets: list[Bet], cat: dict[str, Market], l
     probabilidad de perderlo todo y cuánto cuesta en promedio."""
     esc = scenarios(matriz, bets)
     pierde, total = summary(esc)["pierde_todo"], sum(b.stake for b in bets)
-    filas = []
+    filas, precios = [], _price_table(lineas)
     for r in esc[esc.ganadas == 0].itertuples(index=False):
         m = cat.get(score_label(r.local, r.visita))
-        q = bwin_price(m, lineas) if m else None
+        q = precios.get(m.bwin) if m else None
         if not q:
             continue
         monto = total / (q - 1)
@@ -248,3 +271,129 @@ def cover_options(matriz: np.ndarray, bets: list[Bet], cat: dict[str, Market], l
         if len(filas) >= top:
             break
     return pd.DataFrame(filas)
+
+
+# --- Jugada recomendada ---------------------------------------------------------------
+# Pedido del usuario (dic-2026): la oferta y contraoferta con menos riesgo. Se
+# reparte la plata para que gane lo mismo salga la que salga y, entre los grupos de
+# apuestas a menos de RED_TOL del más probable, se elige el que deja MENOS
+# marcadores en rojo (y a igual número, los menos probables). Sin una ganancia mínima la respuesta sería siempre cubrirlo
+# todo a cuotas que pierden plata aunque se acierte; por eso es un dato de entrada.
+# Solo entran mercados con cuota de BWIN: nada de cuotas estimadas.
+# Simulación en 690 partidos terminados (dic-2026), principal + 1 contraoferta:
+#   ganancia mínima   promete   acertó   rojos de 49   retorno
+#        10%           85.0%     84.5%       6.0         -5.5%
+#        30%           71.3%     72.0%       9.1         -4.4%
+#        50%           60.9%     60.0%      10.2         -8.1%
+#       100%           45.0%     45.1%      18.3         -8.4%
+# La probabilidad está bien calibrada, pero no hay ventaja contra la casa. RED_TOL
+# sale de ahí: a 30%, ceder hasta 3 puntos baja los rojos de 17.5 a 9.1 y cuesta
+# 1 punto de probabilidad en promedio (72.3% -> 71.3%).
+
+VISIBLE = 6           # el mapa de la app muestra 0-6 goles por equipo
+RED_TOL = 0.03        # probabilidad que se cede, como mucho, por dejar menos marcadores en rojo
+MIN_ADD = 0.005       # una contraoferta que suma menos de medio punto solo le deja margen a la casa
+BEAM = 1500
+
+
+@dataclass
+class Play:
+    labels: list[str]
+    odds: list[float]
+    stakes: list[float]
+    win_prob: float     # probabilidad de terminar ganando plata
+    net: float          # ganancia si acierta una (la menor)
+    red_scores: int     # marcadores en rojo del mapa (de 49)
+    average: float      # resultado promedio
+
+    @property
+    def total(self) -> float:
+        return sum(self.stakes)
+
+
+def _split(total: float, odds: list[float], min_net: float) -> list[float]:
+    """Reparte `total` para cobrar lo más parecido posible salga la que salga.
+    En múltiplos de $100; si así alguna queda por debajo de `min_net` de
+    ganancia (pasa con montos chicos a cuota alta), de $50 o de $10."""
+    q = np.array(odds)
+    for paso in (100, 50, 10):
+        fichas = int(total // paso)
+        base = np.maximum(np.floor(total / q / (1 / q).sum() / paso), 1)
+        while base.sum() > fichas and base.max() > 1:
+            base[np.argmax(base)] -= 1
+        while base.sum() < fichas:  # cada ficha que sobra, a la que menos paga
+            base[np.argmin(base * q)] += 1
+        if (base * q * paso).min() - total >= 0.98 * min_net:
+            break
+    montos = base * paso
+    montos[np.argmax(montos)] += total - montos.sum()  # lo que no es múltiplo del paso
+    return [float(m) for m in montos]
+
+
+def _candidates(matriz: np.ndarray, cat: dict[str, Market], lineas: pd.DataFrame) -> list[tuple[str, float, np.ndarray]]:
+    """(mercado, cuota de BWIN, marcadores) sin repetir el mismo conjunto de marcadores."""
+    mejores: dict[bytes, tuple[str, float, np.ndarray]] = {}
+    precios = _price_table(lineas)
+    for m in cat.values():
+        q = precios.get(m.bwin) if m.bwin else None
+        if q and matriz[m.mask].sum() > 0:
+            clave = m.mask.tobytes()
+            if clave not in mejores or q > mejores[clave][1]:
+                mejores[clave] = (m.label, q, m.mask)
+    return list(mejores.values())
+
+
+def recommend(matriz: np.ndarray, cat: dict[str, Market], lineas: pd.DataFrame, total: float,
+              min_gain: float, n_bets: int = 2) -> Play | None:
+    """La jugada de hasta `n_bets` apuestas con menos probabilidad en rojo que
+    deja al menos `min_gain` (0.3 = 30% de lo apostado) si acierta; None si con
+    las cuotas actuales no existe."""
+    cand = _candidates(matriz, cat, lineas)
+    if not cand:
+        return None
+    M = np.array([c[2].ravel() for c in cand])
+    inv = np.array([1 / c[1] for c in cand])
+    prob = matriz.ravel()
+    cabe = 1 / (1 + min_gain) + 1e-9  # repartiendo parejo: ganancia = 1 / suma(1/cuota) - 1
+    visibles = ((H <= VISIBLE) & (A <= VISIBLE)).ravel()
+
+    grupos = np.flatnonzero(inv <= cabe)[:, None]  # un renglón por grupo: índices de sus apuestas
+    mejor = []  # (probabilidad, marcadores en rojo, 1/cuota sumado, índices)
+    for tam in range(1, n_bets + 1):
+        if not len(grupos):
+            break
+        cub = M[grupos].any(axis=1)
+        gasto, p = inv[grupos].sum(axis=1), cub @ prob
+        cerca = np.flatnonzero(p >= p.max() - RED_TOL)
+        if tam > 1:  # fuera los grupos con alguna apuesta que casi no aporta
+            de_cada = M[grupos[cerca]]
+            solo_ella = de_cada & (de_cada.sum(axis=1, keepdims=True) == 1)
+            cerca = cerca[((solo_ella @ prob) >= MIN_ADD).all(axis=1)]
+        rojos = (~cub[cerca] & visibles).sum(axis=1)
+        mejor += [(float(p[k]), int(r), float(gasto[k]), tuple(grupos[k])) for k, r in zip(cerca, rojos)]
+        if tam == n_bets:
+            break
+        if len(grupos) > BEAM:  # se amplían los que más cubren, y los que más cubren por lo que gastan
+            partes = [np.argpartition(-(p - w * gasto), BEAM // 4)[:BEAM // 4] for w in (0.0, 0.5, 0.8, 1.0)]
+            k = np.unique(np.concatenate(partes))
+            grupos, cub, gasto = grupos[k], cub[k], gasto[k]
+        nuevo = (~cub * prob) @ M.T  # lo que agrega cada apuesta a cada grupo
+        g, j = np.nonzero((gasto[:, None] + inv[None, :] <= cabe) & (nuevo > 1e-12))
+        grupos = np.unique(np.sort(np.column_stack([grupos[g], j]), axis=1), axis=0) if len(g) else grupos[:0]
+    if not mejor:
+        return None
+    tope = max(m[0] for m in mejor)
+    # Entre las casi igual de probables: menos marcadores en rojo, luego los rojos
+    # menos probables, luego más ganancia.
+    _, _, _, ids = min((m for m in mejor if m[0] >= tope - RED_TOL),
+                       key=lambda m: (m[1], -round(m[0], 3), round(m[2], 4), len(m[3])))
+    ids = sorted(ids, key=lambda i: -float(M[i] @ prob))  # la principal: la más probable
+    odds = [cand[i][1] for i in ids]
+    montos = _split(total, odds, min_gain * total)
+    esc = scenarios(matriz, [Bet(cand[i][0], cand[i][2], q, s) for i, q, s in zip(ids, odds, montos)])
+    r, gana = summary(esc), esc[esc.neto > 0]
+    if gana.empty:
+        return None
+    rojos = esc[(esc.neto <= 0) & (esc["local"] <= VISIBLE) & (esc["visita"] <= VISIBLE)]
+    return Play([cand[i][0] for i in ids], odds, montos, r["gana_plata"], float(gana.neto.min()), len(rojos),
+                r["promedio"])
