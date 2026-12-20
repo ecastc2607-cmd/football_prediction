@@ -58,12 +58,12 @@ _G = np.arange(9)
 _H, _A = np.meshgrid(_G, _G, indexing="ij")
 
 
-def score_matrix(home_xg: float, away_xg: float) -> np.ndarray:
+def score_matrix(home_xg: float, away_xg: float, rho: float = RHO) -> np.ndarray:
     m = np.outer(poisson.pmf(_G, home_xg), poisson.pmf(_G, away_xg))
-    m[0, 0] *= max(1 - home_xg * away_xg * RHO, 0)
-    m[0, 1] *= max(1 + home_xg * RHO, 0)
-    m[1, 0] *= max(1 + away_xg * RHO, 0)
-    m[1, 1] *= max(1 - RHO, 0)
+    m[0, 0] *= max(1 - home_xg * away_xg * rho, 0)
+    m[0, 1] *= max(1 + home_xg * rho, 0)
+    m[1, 0] *= max(1 + away_xg * rho, 0)
+    m[1, 1] *= max(1 - rho, 0)
     return m / m.sum()
 
 

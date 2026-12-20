@@ -21,6 +21,7 @@ puntos de margen) y apostar siempre al 1-1 devolvió -26%.
 """
 from __future__ import annotations
 
+import json
 from concurrent.futures import ThreadPoolExecutor
 from dataclasses import dataclass
 from datetime import datetime, timedelta, timezone
@@ -29,8 +30,8 @@ import numpy as np
 import pandas as pd
 from scipy.optimize import brentq, minimize
 
-from . import scores365
-from .special_markets import score_matrix
+from . import config, scores365
+from .special_markets import RHO, score_matrix
 
 LINE_1X2, LINE_GOALS, LINE_BTTS, LINE_DC, LINE_SCORE = 1, 3, 12, 14, 126
 LINE_AH, LINE_HOME_CS, LINE_AWAY_CS = 11, 144, 145  # hándicap (línea del local) y valla invicta
@@ -40,6 +41,31 @@ H, A = np.indices((N, N))
 # partido (BWIN/365 no la publica): solo es el valor inicial de la casilla.
 COMBO_MARGIN = 0.12
 MAX_SCORE_CHOICE = 5  # marcadores exactos que se ofrecen: hasta 5-5
+
+# Parámetros que recalcula cada lunes src/odds_calibration.py (ahí está qué es
+# cada uno). Estos son los valores base: se usan si el archivo falta o está mal.
+PARAMS_PATH = config.ROOT_DIR / "data" / "tracking" / "odds_calibration.json"
+DEFAULTS = {"rho": RHO, "goles": 1.0, "ventaja": 1.0, "red_tol": 0.03}
+
+
+def calibration() -> dict:
+    """Última calibración semanal completa ({} si no hay)."""
+    try:
+        r = json.loads(PARAMS_PATH.read_text(encoding="utf-8"))
+        return r if isinstance(r, dict) else {}
+    except (OSError, ValueError):
+        return {}
+
+
+def params() -> dict[str, float]:
+    guardados = calibration().get("params") or {}
+    return {k: float(guardados.get(k, v)) for k, v in DEFAULTS.items()}
+
+
+def adjust_goals(hx, ax, p: dict):
+    """Goles que dan las cuotas, corregidos por la calibración (número o arreglo)."""
+    medio, razon = p["goles"] * np.sqrt(hx * ax), (hx / ax) ** (p["ventaja"] / 2)
+    return medio * razon, medio / razon
 
 
 # --- Partidos del día ------------------------------------------------------------
@@ -99,9 +125,9 @@ def _power_devig(inv: list[float]) -> np.ndarray:
     return p ** brentq(lambda k: (p ** k).sum() - 1, 0.3, 5)
 
 
-def implied_matrix(lineas: pd.DataFrame) -> tuple[np.ndarray, float, float] | None:
-    """(matriz de marcadores, goles esperados local, visitante) que mejor explica
-    las cuotas 1X2 + goles + ambos marcan; None si falta el 1X2 o los goles."""
+def odds_targets(lineas: pd.DataFrame) -> tuple | None:
+    """Lo que dicen las cuotas sin margen: ((p1, px, p2), [(línea, p de más)],
+    p de ambos marcan | None); None si falta el 1X2 o los goles."""
     if lineas.empty:
         return None
     x12 = _options(lineas, LINE_1X2).drop_duplicates("option").set_index("option")["odds"]
@@ -118,18 +144,30 @@ def implied_matrix(lineas: pd.DataFrame) -> tuple[np.ndarray, float, float] | No
         return None
     b = _options(lineas, LINE_BTTS).drop_duplicates("option").set_index("option")["odds"]
     btts = b["No"] / (b["Yes"] + b["No"]) if {"Yes", "No"} <= set(b.index) else None
+    return (p1, px, p2), goles, btts
+
+
+def implied_matrix(lineas: pd.DataFrame, p: dict | None = None) -> tuple[np.ndarray, float, float] | None:
+    """(matriz de marcadores, goles esperados local, visitante) que mejor explica
+    las cuotas 1X2 + goles + ambos marcan, con los parámetros de la calibración
+    semanal; None si falta el 1X2 o los goles."""
+    objetivos = odds_targets(lineas)
+    if objetivos is None:
+        return None
+    (p1, px, p2), goles, btts = objetivos
+    cal = p or params()
 
     def error(v):
-        m = score_matrix(*np.exp(v))
+        m = score_matrix(*np.exp(v), cal["rho"])
         e = [np.tril(m, -1).sum() - p1, np.trace(m) - px, np.triu(m, 1).sum() - p2]
-        e += [m[H + A > l].sum() - p for l, p in goles]
+        e += [m[H + A > l].sum() - q for l, q in goles]
         if btts is not None:
             e.append(m[1:, 1:].sum() - btts)
         return float(np.square(e).sum())
 
     r = minimize(error, np.log([1.4, 1.1]), method="Nelder-Mead", options={"xatol": 1e-4, "fatol": 1e-9})
-    hx, ax = (float(v) for v in np.exp(r.x))
-    return score_matrix(hx, ax), hx, ax
+    hx, ax = (float(v) for v in adjust_goals(*np.exp(r.x), cal))
+    return score_matrix(hx, ax, cal["rho"]), hx, ax
 
 
 # --- Mercados: cada uno es el conjunto de marcadores donde gana --------------------
@@ -280,7 +318,8 @@ def cover_options(matriz: np.ndarray, bets: list[Bet], cat: dict[str, Market], l
 # marcadores en rojo (y a igual número, los menos probables). Sin una ganancia mínima la respuesta sería siempre cubrirlo
 # todo a cuotas que pierden plata aunque se acierte; por eso es un dato de entrada.
 # Solo entran mercados con cuota de BWIN: nada de cuotas estimadas.
-# Simulación en 690 partidos terminados (dic-2026), principal + 1 contraoferta:
+# El margen RED_TOL y las cifras de la simulación los actualiza cada lunes
+# odds_calibration. Punto de partida (dic-2026), 690 partidos, 1 contraoferta:
 #   ganancia mínima   promete   acertó   rojos de 49   retorno
 #        10%           85.0%     84.5%       6.0         -5.5%
 #        30%           71.3%     72.0%       9.1         -4.4%
@@ -291,7 +330,6 @@ def cover_options(matriz: np.ndarray, bets: list[Bet], cat: dict[str, Market], l
 # 1 punto de probabilidad en promedio (72.3% -> 71.3%).
 
 VISIBLE = 6           # el mapa de la app muestra 0-6 goles por equipo
-RED_TOL = 0.03        # probabilidad que se cede, como mucho, por dejar menos marcadores en rojo
 MIN_ADD = 0.005       # una contraoferta que suma menos de medio punto solo le deja margen a la casa
 BEAM = 1500
 
@@ -344,13 +382,15 @@ def _candidates(matriz: np.ndarray, cat: dict[str, Market], lineas: pd.DataFrame
 
 
 def recommend(matriz: np.ndarray, cat: dict[str, Market], lineas: pd.DataFrame, total: float,
-              min_gain: float, n_bets: int = 2) -> Play | None:
+              min_gain: float, n_bets: int = 2, red_tol: float | None = None) -> Play | None:
     """La jugada de hasta `n_bets` apuestas con menos probabilidad en rojo que
     deja al menos `min_gain` (0.3 = 30% de lo apostado) si acierta; None si con
     las cuotas actuales no existe."""
     cand = _candidates(matriz, cat, lineas)
     if not cand:
         return None
+    if red_tol is None:
+        red_tol = params()["red_tol"]
     M = np.array([c[2].ravel() for c in cand])
     inv = np.array([1 / c[1] for c in cand])
     prob = matriz.ravel()
@@ -364,7 +404,7 @@ def recommend(matriz: np.ndarray, cat: dict[str, Market], lineas: pd.DataFrame, 
             break
         cub = M[grupos].any(axis=1)
         gasto, p = inv[grupos].sum(axis=1), cub @ prob
-        cerca = np.flatnonzero(p >= p.max() - RED_TOL)
+        cerca = np.flatnonzero(p >= p.max() - red_tol)
         if tam > 1:  # fuera los grupos con alguna apuesta que casi no aporta
             de_cada = M[grupos[cerca]]
             solo_ella = de_cada & (de_cada.sum(axis=1, keepdims=True) == 1)
@@ -385,7 +425,7 @@ def recommend(matriz: np.ndarray, cat: dict[str, Market], lineas: pd.DataFrame, 
     tope = max(m[0] for m in mejor)
     # Entre las casi igual de probables: menos marcadores en rojo, luego los rojos
     # menos probables, luego más ganancia.
-    _, _, _, ids = min((m for m in mejor if m[0] >= tope - RED_TOL),
+    _, _, _, ids = min((m for m in mejor if m[0] >= tope - red_tol),
                        key=lambda m: (m[1], -round(m[0], 3), round(m[2], 4), len(m[3])))
     ids = sorted(ids, key=lambda i: -float(M[i] @ prob))  # la principal: la más probable
     odds = [cand[i][1] for i in ids]

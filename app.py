@@ -3938,9 +3938,57 @@ def _mapa_marcadores(matriz, esc: pd.DataFrame, home: str, away: str, hasta: int
     return t.style.apply(lambda _: s, axis=None)
 
 
+def _texto_simulacion(cal: dict) -> str:
+    """Cifras de la última calibración semanal para la ayuda del analizador."""
+    sim = cal.get("simulacion") or {}
+    j, uno = (sim.get("jugada") or {}).get("30%"), sim.get("exacto_1_1")
+    texto = ""
+    if uno:
+        texto += (f"- **El marcador exacto es caro:** en {uno['partidos']} partidos, apostar siempre al 1-1 devolvió "
+                  f"{uno['retorno']:+.0%}. Una contraoferta baja la probabilidad de perderlo todo, pero casi siempre "
+                  "empeora el resultado promedio.\n")
+    if j:
+        texto += (f"- **Simulación de la jugada recomendada** en {j['partidos']} partidos ya jugados (una contraoferta, "
+                  f"ganancia mínima 30%): prometía ganar el {j['promete']:.0%} de las veces y ganó el {j['acerto']:.0%}, "
+                  f"con {j['rojos']:.0f} marcadores en rojo de 49 en promedio. Retorno: {j['retorno']:+.0%}. Cada fallo "
+                  "se lleva todo lo apostado: **baja el riesgo de cada jugada, no le gana a la casa.**\n")
+    return texto
+
+
+def _estado_calibracion(cal: dict) -> None:
+    """Parámetros vigentes del analizador, de dónde salen y si siguen acertando."""
+    if not cal:
+        st.caption("Sin calibración semanal guardada: se usan los valores base.")
+        return
+    prob, sim, p = cal.get("probabilidad") or {}, cal.get("simulacion") or {}, cal["params"]
+    with st.expander(f"⚙️ Calibración semanal · {format_bogota(cal['generado']).split(' · ')[0]}"):
+        st.caption(f"Se recalcula cada lunes con {prob.get('partidos', 0):,} partidos terminados (cuotas históricas de la "
+                   "vista Cuotas y cuotas de BWIN). Los ajustes de probabilidad solo reemplazan a los valores base si "
+                   f"mejoran en partidos que no se usaron para calcularlos. Esta semana: **{prob.get('motivo', '-')}**.")
+        st.dataframe(pd.DataFrame([
+            {"Parámetro": "Goles esperados", "Vigente": f"{p['goles'] - 1:+.1%}", "Base": "+0.0%",
+             "Qué cambia": "Sube o baja los goles que dan las cuotas"},
+            {"Parámetro": "Distancia favorito - rival", "Vigente": f"{p['ventaja'] - 1:+.1%}", "Base": "+0.0%",
+             "Qué cambia": "Negativo: el favorito rinde menos de lo que se deduce de su cuota"},
+            {"Parámetro": "Marcadores bajos (rho)", "Vigente": f"{p['rho']:.3f}", "Base": "-0.100",
+             "Qué cambia": "Más negativo: más 0-0 y 1-1, menos 1-0 y 0-1"},
+            {"Parámetro": "Probabilidad que se cede por menos rojos", "Vigente": f"{100 * p['red_tol']:g} puntos",
+             "Base": "3 puntos", "Qué cambia": "Cuánto pesa dejar menos marcadores en rojo"},
+        ]), hide_index=True, width="stretch")
+        filas = [{"Ganancia mínima": g, "Partidos": j["partidos"], "Promete": f"{j['promete']:.1%}",
+                  "Acertó": f"{j['acerto']:.1%}", "En rojo (de 49)": j["rojos"], "Retorno": f"{j['retorno']:+.1%}",
+                  "Estado": "✓ dentro de lo normal" if abs(j["acerto"] - j["promete"]) <= 2 * j["error_estandar"]
+                  else "⚠ se desvía"} for g, j in (sim.get("jugada") or {}).items()]
+        if filas:
+            st.markdown("**Lo que prometió y lo que acertó la jugada recomendada**")
+            st.dataframe(pd.DataFrame(filas), hide_index=True, width="stretch")
+
+
 @st.fragment  # cambiar una casilla de acá no vuelve a ejecutar las otras pestañas
 def render_bet_analyzer_tab() -> None:
     from src import bet_analyzer as ba
+
+    cal = ba.calibration()
 
     st.title("🧮 Analizador de cuotas")
     ayuda(titulo="ℹ️ Cómo leer esto · analizador de cuotas", texto=(
@@ -3948,20 +3996,16 @@ def render_bet_analyzer_tab() -> None:
         "ventana calcula la probabilidad de cada marcador y te dice en cuáles ganas, en cuáles no, y cuánta plata "
         "queda.\n\n"
         "- **De dónde sale la probabilidad:** de los goles esperados que explican las cuotas de BWIN (1X2, goles y "
-        "ambos marcan), quitando el margen de la casa. En 690 partidos ya jugados fue más precisa que el modelo "
-        "propio y que leer directo las cuotas de marcador exacto.\n"
+        "ambos marcan), quitando el margen de la casa y con los ajustes de la calibración de cada lunes.\n"
         "- **Cuota justa:** la que no le daría ventaja a nadie. Si la tuya es menor, en promedio pierdes.\n"
         "- **Varios mercados en una apuesta:** gana solo si se cumplen todos. BWIN no publica esa cuota combinada: "
         "aparece una estimada y hay que escribir la de tu casa.\n"
-        "- **El marcador exacto es caro:** en esos 690 partidos, apostar siempre al 1-1 devolvió −26%. Una "
-        "contraoferta baja la probabilidad de perderlo todo, pero casi siempre empeora el resultado promedio.\n"
         "- **Jugada recomendada:** entre todos los mercados con cuota de BWIN, busca la principal y la contraoferta que "
-        "dejan menos marcadores en rojo, cediendo como mucho 3 puntos de probabilidad frente a la más segura, y reparte "
-        "la plata para ganar parecido salga la que salga. Simulada en 690 partidos ya jugados (una contraoferta, "
-        "ganancia mínima 30%): prometía ganar el 71% de las veces y ganó el 72%, con 9 marcadores en rojo de 49 en "
-        "promedio. Aun así devolvió −4%: se acierta seguido, pero cada fallo se lleva todo lo apostado. **Baja el riesgo de cada "
-        "jugada, no le gana a la casa.**\n"
+        f"dejan menos marcadores en rojo, cediendo como mucho {100 * ba.params()['red_tol']:g} puntos de probabilidad "
+        "frente a la más segura, y reparte la plata para ganar parecido salga la que salga.\n"
+        + _texto_simulacion(cal) +
         "- Todo se liquida con el marcador de los **90 minutos**."))
+    _estado_calibracion(cal)
 
     c_dia, c_partido = st.columns([1, 3])
     dia = c_dia.date_input("Día", value=datetime.now(BOGOTA_TZ).date(), key="an_fecha")

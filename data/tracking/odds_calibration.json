@@ -1,0 +1,93 @@
+{
+  "generado": "2026-12-20T15:18:32Z",
+  "ultimo_partido": "2026-12-20",
+  "params": {
+    "rho": -0.0482,
+    "goles": 1.0079,
+    "ventaja": 0.9439,
+    "red_tol": 0.03
+  },
+  "probabilidad": {
+    "adoptado": true,
+    "motivo": "mejora comprobada en partidos nuevos",
+    "candidato": {
+      "rho": -0.053,
+      "goles": 1.0079,
+      "ventaja": 0.9515
+    },
+    "partidos": 10070,
+    "prueba": {
+      "desde": "2025-05-11",
+      "partidos": 3021,
+      "mejora": 0.00217,
+      "error_estandar": 0.00086,
+      "partidos_bwin": 859,
+      "mejora_bwin": 0.0025
+    }
+  },
+  "simulacion": {
+    "red_tol": 0.03,
+    "jugada": {
+      "10%": {
+        "partidos": 691,
+        "promete": 0.8437,
+        "acerto": 0.8466,
+        "rojos": 5.0,
+        "retorno": -0.0533,
+        "error_estandar": 0.0138
+      },
+      "30%": {
+        "partidos": 691,
+        "promete": 0.7131,
+        "acerto": 0.7178,
+        "rojos": 7.6,
+        "retorno": -0.0487,
+        "error_estandar": 0.0172
+      },
+      "50%": {
+        "partidos": 691,
+        "promete": 0.6091,
+        "acerto": 0.6093,
+        "rojos": 8.7,
+        "retorno": -0.0688,
+        "error_estandar": 0.0185
+      },
+      "100%": {
+        "partidos": 691,
+        "promete": 0.4485,
+        "acerto": 0.4501,
+        "rojos": 16.3,
+        "retorno": -0.0858,
+        "error_estandar": 0.0189
+      }
+    },
+    "partidos": 691,
+    "margenes_probados": {
+      "0.005": {
+        "promete": 0.7213,
+        "rojos": 14.5
+      },
+      "0.01": {
+        "promete": 0.7204,
+        "rojos": 12.7
+      },
+      "0.02": {
+        "promete": 0.717,
+        "rojos": 9.4
+      },
+      "0.03": {
+        "promete": 0.7131,
+        "rojos": 7.6
+      },
+      "0.05": {
+        "promete": 0.7052,
+        "rojos": 5.4
+      }
+    },
+    "exacto_1_1": {
+      "partidos": 690,
+      "retorno": -0.2609
+    },
+    "margen_exacto": 0.4508
+  }
+}
