@@ -43080,3 +43080,27 @@ game_id,side,minute,added_time,half,type,subtype,player
 4750744,home,52.0,0,2,Goal,Field Goal,Jorge De Frutos
 4750744,away,82.0,0,2,Goal,Field Goal,Adrián Niño
 4750744,home,90.0,3,2,Yellow Card,,Pathé Ciss
+4741948,away,7.0,0,1,Yellow Card,,Jacob Greaves
+4741948,home,36.0,0,1,Goal,Field Goal,Diego Gomez
+4741948,home,49.0,0,2,Yellow Card,,Jack Hinshelwood
+4741948,home,59.0,0,2,Goal,Field Goal,Diego Gomez
+4741948,home,68.0,0,2,Goal,Field Goal,Pascal Gross
+4741948,home,82.0,0,2,Goal,Field Goal,Yankuba Minteh
+4741948,away,86.0,0,2,Yellow Card,,Christian Walton
+4732581,home,21.0,0,1,Goal,Field Goal,Akor Adams
+4732581,home,27.0,0,1,Yellow Card,,Antoine Hainaut
+4732581,away,28.0,0,1,Goal,Field Goal,Ebenezer Akinsanmiro
+4732581,away,35.0,0,1,Yellow Card,,Leonardo Colombo
+4732581,home,45.0,0,1,Yellow Card,,Akor Adams
+4732581,away,63.0,0,2,Goal,Field Goal,Gustavo Varela
+4732581,away,63.0,0,2,Yellow Card,,Gustavo Varela
+4732581,home,64.0,0,2,Yellow Card,,Filip Stankovic
+4732581,home,81.0,0,2,Yellow Card,,Juan Jesus
+4732582,home,11.0,0,1,Yellow Card,,Nathan Patterson
+4732582,away,30.0,0,1,Yellow Card,,Yerry Mina
+4732582,home,31.0,0,1,Goal,Penalty,Rolando Mandragora
+4732582,home,57.0,0,2,Goal Disallowed,Var,Giovanni Simeone
+4732582,home,83.0,0,2,Yellow Card,,Cesare Casadei
+4732582,home,86.0,0,2,Yellow Card,,Ignazio Abate
+4732582,home,88.0,0,2,Yellow Card,,Zakaria Aboukhlal
+4732582,home,90.0,1,2,Yellow Card,,Lucas Perri
