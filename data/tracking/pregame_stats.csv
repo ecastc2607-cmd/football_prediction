@@ -10029,3 +10029,71 @@ fetched_at,competition,game_id,utc_date,home_team,away_team,side,stat_id,group,n
 2026-12-20T14:00:31Z,SA,4732587,2026-12-20T17:00:00Z,Genoa,Udinese,away,171,2,Saques de Esquina,4.35,Últimos 17 partidos
 2026-12-20T14:00:31Z,SA,4732587,2026-12-20T17:00:00Z,Genoa,Udinese,away,174,2,Tarjetas,1.71,Últimos 17 partidos
 2026-12-20T14:00:31Z,SA,4732587,2026-12-20T17:00:00Z,Genoa,Udinese,away,175,2,Penales convertidos/penales ejecutados,0/0,Últimos 17 partidos
+2026-12-20T14:30:38Z,PD,4750746,2026-12-20T17:30:00Z,Getafe,Levante,home,141,1,Partidos ganados,7 (27%),Últimos 26 partidos
+2026-12-20T14:30:38Z,PD,4750746,2026-12-20T17:30:00Z,Getafe,Levante,home,142,1,Ambos equipos marcaron,11 (42%),Últimos 26 partidos
+2026-12-20T14:30:38Z,PD,4750746,2026-12-20T17:30:00Z,Getafe,Levante,home,143,1,Más de 2.5 goles,12 (46%),Últimos 26 partidos
+2026-12-20T14:30:38Z,PD,4750746,2026-12-20T17:30:00Z,Getafe,Levante,home,144,1,Marcó primero,6 (23%),Últimos 26 partidos
+2026-12-20T14:30:38Z,PD,4750746,2026-12-20T17:30:00Z,Getafe,Levante,home,146,1,Recibió gol primero,19 (73%),Últimos 26 partidos
+2026-12-20T14:30:38Z,PD,4750746,2026-12-20T17:30:00Z,Getafe,Levante,home,148,1,Empató o Ganó,12 (46%),Últimos 26 partidos
+2026-12-20T14:30:38Z,PD,4750746,2026-12-20T17:30:00Z,Getafe,Levante,home,149,1,Vencedor al entretiempo,1 (4%),Últimos 26 partidos
+2026-12-20T14:30:38Z,PD,4750746,2026-12-20T17:30:00Z,Getafe,Levante,home,150,1,Valla invicta,3 (12%),Últimos 26 partidos
+2026-12-20T14:30:38Z,PD,4750746,2026-12-20T17:30:00Z,Getafe,Levante,home,153,2,Goles convertidos,0.92,Últimos 26 partidos
+2026-12-20T14:30:38Z,PD,4750746,2026-12-20T17:30:00Z,Getafe,Levante,home,156,2,Goles recibidos,1.62,Últimos 26 partidos
+2026-12-20T14:30:38Z,PD,4750746,2026-12-20T17:30:00Z,Getafe,Levante,home,159,2,Goles esperados,1.14,Últimos 26 partidos
+2026-12-20T14:30:38Z,PD,4750746,2026-12-20T17:30:00Z,Getafe,Levante,home,162,2,Goles esperados recibidos,1.37,Últimos 26 partidos
+2026-12-20T14:30:38Z,PD,4750746,2026-12-20T17:30:00Z,Getafe,Levante,home,165,2,Remates,13.65,Últimos 26 partidos
+2026-12-20T14:30:38Z,PD,4750746,2026-12-20T17:30:00Z,Getafe,Levante,home,168,2,Remates al arco,4.27,Últimos 26 partidos
+2026-12-20T14:30:38Z,PD,4750746,2026-12-20T17:30:00Z,Getafe,Levante,home,171,2,Saques de Esquina,5,Últimos 26 partidos
+2026-12-20T14:30:38Z,PD,4750746,2026-12-20T17:30:00Z,Getafe,Levante,home,174,2,Tarjetas,3.31,Últimos 26 partidos
+2026-12-20T14:30:38Z,PD,4750746,2026-12-20T17:30:00Z,Getafe,Levante,home,175,2,Penales convertidos/penales ejecutados,0/0,Últimos 26 partidos
+2026-12-20T14:30:38Z,PD,4750746,2026-12-20T17:30:00Z,Getafe,Levante,away,141,1,Partidos ganados,2 (11%),Últimos 18 partidos
+2026-12-20T14:30:38Z,PD,4750746,2026-12-20T17:30:00Z,Getafe,Levante,away,142,1,Ambos equipos marcaron,12 (67%),Últimos 18 partidos
+2026-12-20T14:30:38Z,PD,4750746,2026-12-20T17:30:00Z,Getafe,Levante,away,143,1,Más de 2.5 goles,10 (56%),Últimos 18 partidos
+2026-12-20T14:30:38Z,PD,4750746,2026-12-20T17:30:00Z,Getafe,Levante,away,144,1,Marcó primero,4 (22%),Últimos 18 partidos
+2026-12-20T14:30:38Z,PD,4750746,2026-12-20T17:30:00Z,Getafe,Levante,away,146,1,Recibió gol primero,11 (61%),Últimos 18 partidos
+2026-12-20T14:30:38Z,PD,4750746,2026-12-20T17:30:00Z,Getafe,Levante,away,148,1,Empató o Ganó,10 (56%),Últimos 18 partidos
+2026-12-20T14:30:38Z,PD,4750746,2026-12-20T17:30:00Z,Getafe,Levante,away,149,1,Vencedor al entretiempo,3 (17%),Últimos 18 partidos
+2026-12-20T14:30:38Z,PD,4750746,2026-12-20T17:30:00Z,Getafe,Levante,away,150,1,Valla invicta,3 (17%),Últimos 18 partidos
+2026-12-20T14:30:38Z,PD,4750746,2026-12-20T17:30:00Z,Getafe,Levante,away,153,2,Goles convertidos,1.28,Últimos 18 partidos
+2026-12-20T14:30:38Z,PD,4750746,2026-12-20T17:30:00Z,Getafe,Levante,away,156,2,Goles recibidos,1.83,Últimos 18 partidos
+2026-12-20T14:30:38Z,PD,4750746,2026-12-20T17:30:00Z,Getafe,Levante,away,159,2,Goles esperados,1.23,Últimos 18 partidos
+2026-12-20T14:30:38Z,PD,4750746,2026-12-20T17:30:00Z,Getafe,Levante,away,162,2,Goles esperados recibidos,1.76,Últimos 18 partidos
+2026-12-20T14:30:38Z,PD,4750746,2026-12-20T17:30:00Z,Getafe,Levante,away,165,2,Remates,12.83,Últimos 18 partidos
+2026-12-20T14:30:38Z,PD,4750746,2026-12-20T17:30:00Z,Getafe,Levante,away,168,2,Remates al arco,3.67,Últimos 18 partidos
+2026-12-20T14:30:38Z,PD,4750746,2026-12-20T17:30:00Z,Getafe,Levante,away,171,2,Saques de Esquina,4.06,Últimos 18 partidos
+2026-12-20T14:30:38Z,PD,4750746,2026-12-20T17:30:00Z,Getafe,Levante,away,174,2,Tarjetas,1.67,Últimos 18 partidos
+2026-12-20T14:30:38Z,PD,4750746,2026-12-20T17:30:00Z,Getafe,Levante,away,175,2,Penales convertidos/penales ejecutados,0/0,Últimos 18 partidos
+2026-12-20T14:30:38Z,PD,4750752,2026-12-20T17:30:00Z,Alaves,Elche,home,141,1,Partidos ganados,8 (42%),Últimos 19 partidos
+2026-12-20T14:30:38Z,PD,4750752,2026-12-20T17:30:00Z,Alaves,Elche,home,142,1,Ambos equipos marcaron,12 (63%),Últimos 19 partidos
+2026-12-20T14:30:38Z,PD,4750752,2026-12-20T17:30:00Z,Alaves,Elche,home,143,1,Más de 2.5 goles,12 (63%),Últimos 19 partidos
+2026-12-20T14:30:38Z,PD,4750752,2026-12-20T17:30:00Z,Alaves,Elche,home,144,1,Marcó primero,10 (53%),Últimos 19 partidos
+2026-12-20T14:30:38Z,PD,4750752,2026-12-20T17:30:00Z,Alaves,Elche,home,146,1,Recibió gol primero,7 (37%),Últimos 19 partidos
+2026-12-20T14:30:38Z,PD,4750752,2026-12-20T17:30:00Z,Alaves,Elche,home,148,1,Empató o Ganó,14 (74%),Últimos 19 partidos
+2026-12-20T14:30:38Z,PD,4750752,2026-12-20T17:30:00Z,Alaves,Elche,home,149,1,Vencedor al entretiempo,6 (32%),Últimos 19 partidos
+2026-12-20T14:30:38Z,PD,4750752,2026-12-20T17:30:00Z,Alaves,Elche,home,150,1,Valla invicta,6 (32%),Últimos 19 partidos
+2026-12-20T14:30:38Z,PD,4750752,2026-12-20T17:30:00Z,Alaves,Elche,home,153,2,Goles convertidos,1.89,Últimos 19 partidos
+2026-12-20T14:30:38Z,PD,4750752,2026-12-20T17:30:00Z,Alaves,Elche,home,156,2,Goles recibidos,1.32,Últimos 19 partidos
+2026-12-20T14:30:38Z,PD,4750752,2026-12-20T17:30:00Z,Alaves,Elche,home,159,2,Goles esperados,1.54,Últimos 19 partidos
+2026-12-20T14:30:38Z,PD,4750752,2026-12-20T17:30:00Z,Alaves,Elche,home,162,2,Goles esperados recibidos,1.21,Últimos 19 partidos
+2026-12-20T14:30:38Z,PD,4750752,2026-12-20T17:30:00Z,Alaves,Elche,home,165,2,Remates,13.84,Últimos 19 partidos
+2026-12-20T14:30:38Z,PD,4750752,2026-12-20T17:30:00Z,Alaves,Elche,home,168,2,Remates al arco,5,Últimos 19 partidos
+2026-12-20T14:30:38Z,PD,4750752,2026-12-20T17:30:00Z,Alaves,Elche,home,171,2,Saques de Esquina,4,Últimos 19 partidos
+2026-12-20T14:30:38Z,PD,4750752,2026-12-20T17:30:00Z,Alaves,Elche,home,174,2,Tarjetas,2.11,Últimos 19 partidos
+2026-12-20T14:30:38Z,PD,4750752,2026-12-20T17:30:00Z,Alaves,Elche,home,175,2,Penales convertidos/penales ejecutados,5/6,Últimos 19 partidos
+2026-12-20T14:30:38Z,PD,4750752,2026-12-20T17:30:00Z,Alaves,Elche,away,141,1,Partidos ganados,3 (16%),Últimos 19 partidos
+2026-12-20T14:30:38Z,PD,4750752,2026-12-20T17:30:00Z,Alaves,Elche,away,142,1,Ambos equipos marcaron,11 (58%),Últimos 19 partidos
+2026-12-20T14:30:38Z,PD,4750752,2026-12-20T17:30:00Z,Alaves,Elche,away,143,1,Más de 2.5 goles,9 (47%),Últimos 19 partidos
+2026-12-20T14:30:38Z,PD,4750752,2026-12-20T17:30:00Z,Alaves,Elche,away,144,1,Marcó primero,5 (26%),Últimos 19 partidos
+2026-12-20T14:30:38Z,PD,4750752,2026-12-20T17:30:00Z,Alaves,Elche,away,146,1,Recibió gol primero,11 (58%),Últimos 19 partidos
+2026-12-20T14:30:38Z,PD,4750752,2026-12-20T17:30:00Z,Alaves,Elche,away,148,1,Empató o Ganó,10 (53%),Últimos 19 partidos
+2026-12-20T14:30:38Z,PD,4750752,2026-12-20T17:30:00Z,Alaves,Elche,away,149,1,Vencedor al entretiempo,3 (16%),Últimos 19 partidos
+2026-12-20T14:30:38Z,PD,4750752,2026-12-20T17:30:00Z,Alaves,Elche,away,150,1,Valla invicta,4 (21%),Últimos 19 partidos
+2026-12-20T14:30:38Z,PD,4750752,2026-12-20T17:30:00Z,Alaves,Elche,away,153,2,Goles convertidos,1.26,Últimos 19 partidos
+2026-12-20T14:30:38Z,PD,4750752,2026-12-20T17:30:00Z,Alaves,Elche,away,156,2,Goles recibidos,1.68,Últimos 19 partidos
+2026-12-20T14:30:38Z,PD,4750752,2026-12-20T17:30:00Z,Alaves,Elche,away,159,2,Goles esperados,1.33,Últimos 19 partidos
+2026-12-20T14:30:38Z,PD,4750752,2026-12-20T17:30:00Z,Alaves,Elche,away,162,2,Goles esperados recibidos,1.53,Últimos 19 partidos
+2026-12-20T14:30:38Z,PD,4750752,2026-12-20T17:30:00Z,Alaves,Elche,away,165,2,Remates,13.06,Últimos 19 partidos
+2026-12-20T14:30:38Z,PD,4750752,2026-12-20T17:30:00Z,Alaves,Elche,away,168,2,Remates al arco,4.56,Últimos 19 partidos
+2026-12-20T14:30:38Z,PD,4750752,2026-12-20T17:30:00Z,Alaves,Elche,away,171,2,Saques de Esquina,5.56,Últimos 19 partidos
+2026-12-20T14:30:38Z,PD,4750752,2026-12-20T17:30:00Z,Alaves,Elche,away,174,2,Tarjetas,2.63,Últimos 19 partidos
+2026-12-20T14:30:38Z,PD,4750752,2026-12-20T17:30:00Z,Alaves,Elche,away,175,2,Penales convertidos/penales ejecutados,4/4,Últimos 19 partidos
