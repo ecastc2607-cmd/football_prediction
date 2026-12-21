@@ -8,8 +8,8 @@ id,start_utc,status_group,status_text,home_team,away_team,home_id,away_id,home_g
 4432333,2025-05-31T00:00:00Z,4,Ended,Deportivo Cali,Boca Juniors Cali,8639,10346,2.0,1.0,,1.0,Round
 4432334,2025-05-31T23:00:00Z,4,Ended,Águilas Doradas,Barranquilla FC,20841,13912,1.0,0.0,,1.0,Round
 4432895,2025-06-01T20:00:00Z,4,Ended,Atlético FC,Real Santander,10362,9834,3.0,2.0,,2.0,Round
-4432893,2025-06-02T23:00:00Z,4,Ended,Atlético Bucaramanga,Deportivo Cali,10224,8639,3.0,1.0,,2.0,Round
 4432889,2025-06-02T23:00:00Z,4,Ended,Deportivo Pasto,Llaneros FC,9048,10378,3.0,0.0,,2.0,Round
+4432893,2025-06-02T23:00:00Z,4,Ended,Atlético Bucaramanga,Deportivo Cali,10224,8639,3.0,1.0,,2.0,Round
 4432890,2025-06-03T01:15:00Z,4,Ended,Deportivo Pereira,Fortaleza FC,8638,9844,0.0,0.0,,2.0,Round
 4432894,2025-06-03T19:00:00Z,4,Ended,Boca Juniors Cali,Deportes Quindio,10346,8636,2.0,0.0,,2.0,Round
 4432891,2025-06-03T21:00:00Z,4,Ended,Bogotá FC,Leones,10226,9829,0.0,0.0,,2.0,Round
@@ -28,8 +28,8 @@ id,start_utc,status_group,status_text,home_team,away_team,home_id,away_id,home_g
 4445105,2025-06-10T22:00:00Z,4,Ended,Atlético Bucaramanga,Boyaca Chico,10224,8641,3.0,2.0,,4.0,Round
 4445104,2025-06-11T21:00:00Z,4,Ended,Alianza FC,Envigado FC,10209,8642,3.0,3.0,,4.0,Round
 4445103,2025-06-11T23:00:00Z,4,Ended,Águilas Doradas,Orsomarso,20841,28953,2.0,1.0,,4.0,Round
-4445101,2025-06-12T00:00:00Z,4,Ended,Deportivo Pasto,Union Magdalena,9048,9832,3.0,1.0,,4.0,Round
 4445102,2025-06-12T00:00:00Z,4,Ended,Deportivo Pereira,Internacional de Bogota,8638,8542,2.0,0.0,,4.0,Round
+4445101,2025-06-12T00:00:00Z,4,Ended,Deportivo Pasto,Union Magdalena,9048,9832,3.0,1.0,,4.0,Round
 4445100,2025-06-12T20:00:00Z,4,Ended,Fortaleza FC,Leones,9844,9829,1.0,1.0,,4.0,Round
 4445099,2025-06-14T01:00:00Z,4,Ended,Boca Juniors Cali,Atlético Bucaramanga,10346,10224,0.0,1.0,,5.0,Round
 4445810,2025-06-14T20:00:00Z,4,Ended,Boyaca Chico,Deportivo Cali,8641,8639,1.0,0.0,,5.0,Round
@@ -118,8 +118,8 @@ id,start_utc,status_group,status_text,home_team,away_team,home_id,away_id,home_g
 4711481,2026-05-23T20:00:00Z,4,Ended,Millonarios,Boyaca Chico,8637,8641,2.0,2.0,,4.0,Round
 4711467,2026-05-24T20:30:00Z,4,Ended,Alianza FC,Atlético Bucaramanga,10209,10224,2.0,1.0,,5.0,Round
 4711469,2026-05-24T20:30:00Z,4,Ended,Real Santander,Deportivo Cali,9834,8639,1.0,2.0,,5.0,Round
-4711470,2026-05-26T20:30:00Z,4,Ended,Deportivo Pereira,Jaguares de Córdoba,8638,10377,1.0,0.0,,5.0,Round
 4711468,2026-05-26T20:30:00Z,4,Ended,Real Cundinamarca,Águilas Doradas,9835,20841,2.0,2.0,,5.0,Round
+4711470,2026-05-26T20:30:00Z,4,Ended,Deportivo Pereira,Jaguares de Córdoba,8638,10377,1.0,0.0,,5.0,Round
 4727656,2026-05-27T21:00:00Z,4,Ended,Boyaca Chico,Llaneros FC,8641,10378,0.0,1.0,,5.0,Round
 4711475,2026-05-29T21:00:00Z,4,Ended,Cucuta Deportivo,Fortaleza FC,8634,9844,0.0,0.0,,5.0,Round
 4711474,2026-05-29T23:00:00Z,4,Ended,Leones,Independiente Medellin,9829,8643,1.0,1.0,,5.0,Round
@@ -128,8 +128,8 @@ id,start_utc,status_group,status_text,home_team,away_team,home_id,away_id,home_g
 4713987,2026-07-21T21:00:00Z,4,Ended,Atletico Nacional,Tigres,8640,10361,2.0,0.0,Phase 1B,,Round
 4713991,2026-07-21T22:00:00Z,4,Ended,Internacional de Bogota,Internacional FC,8542,9836,1.0,0.0,Phase 1B,,Round
 4713990,2026-07-21T23:00:00Z,4,Ended,Deportes Tolima,Deportes Quindio,7635,8636,2.0,1.0,Phase 1B,,Round
-4713984,2026-07-22T00:00:00Z,4,Ended,Once Caldas,Envigado FC,7289,8642,3.0,0.0,Phase 1B,,Round
 4711472,2026-07-22T00:00:00Z,4,Ended,Deportivo Pasto,Bogotá FC,9048,10226,0.0,1.0,Phase 1B,,Round
+4713984,2026-07-22T00:00:00Z,4,Ended,Once Caldas,Envigado FC,7289,8642,3.0,0.0,Phase 1B,,Round
 4713989,2026-07-22T00:30:00Z,4,Ended,America de Cali,Real Cartagena,8645,8635,2.0,1.0,Phase 1B,,Round
 4713988,2026-07-23T00:30:00Z,4,Ended,Junior FC,Barranquilla FC,7204,13912,2.0,2.0,Phase 1B,,Round
 4713983,2026-07-28T23:15:00Z,4,After Penalties,Deportes Quindio,Deportes Tolima,8636,7635,2.0,1.0,Phase 1B,,Round

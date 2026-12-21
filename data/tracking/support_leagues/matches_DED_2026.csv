@@ -130,7 +130,6 @@ match_id,competition,season_start_year,matchday,utc_date,status,home_team,away_t
 558817,DED,2026,15,2026-12-05T17:45:00Z,FINISHED,Sparta Rotterdam,NEC,Sparta,NEC,0.0,3.0,0.0,3.0,AWAY_TEAM
 558814,DED,2026,15,2026-12-05T19:00:00Z,FINISHED,AZ,PSV,AZ,PSV,1.0,2.0,0.0,1.0,AWAY_TEAM
 558813,DED,2026,15,2026-12-05T20:00:00Z,FINISHED,Fortuna Sittard,PEC Zwolle,Sittard,Zwolle,0.0,0.0,0.0,0.0,DRAW
-558810,DED,2026,15,2026-12-06T00:00:00Z,POSTPONED,ADO Den Haag,SBV Excelsior,Den Haag,Excelsior,,,,,
 558815,DED,2026,15,2026-12-06T11:15:00Z,FINISHED,SC Heerenveen,SC Cambuur-Leeuwarden,Heerenveen,Cambuur,2.0,1.0,0.0,0.0,HOME_TEAM
 558811,DED,2026,15,2026-12-06T13:30:00Z,FINISHED,AFC Ajax,FC Utrecht,Ajax,Utrecht,4.0,0.0,2.0,0.0,HOME_TEAM
 558818,DED,2026,15,2026-12-06T13:30:00Z,FINISHED,Go Ahead Eagles,FC Twente '65,Go Ahead,Twente,3.0,2.0,1.0,0.0,HOME_TEAM
@@ -142,15 +141,15 @@ match_id,competition,season_start_year,matchday,utc_date,status,home_team,away_t
 558806,DED,2026,16,2026-12-13T13:30:00Z,FINISHED,Willem II Tilburg,ADO Den Haag,Willem II,Den Haag,0.0,0.0,0.0,0.0,DRAW
 558807,DED,2026,16,2026-12-13T15:45:00Z,FINISHED,AZ,NEC,AZ,NEC,0.0,1.0,0.0,1.0,AWAY_TEAM
 558801,DED,2026,16,2026-12-13T19:00:00Z,FINISHED,AFC Ajax,SC Cambuur-Leeuwarden,Ajax,Cambuur,2.0,1.0,1.0,0.0,HOME_TEAM
-558794,DED,2026,17,2026-12-18T19:00:00Z,TIMED,Telstar 1963,Willem II Tilburg,Telstar,Willem II,,,,,
-558800,DED,2026,17,2026-12-19T15:30:00Z,TIMED,SBV Excelsior,AZ,Excelsior,AZ,,,,,
-558793,DED,2026,17,2026-12-19T17:45:00Z,TIMED,Fortuna Sittard,Sparta Rotterdam,Sittard,Sparta,,,,,
-558799,DED,2026,17,2026-12-19T20:00:00Z,TIMED,FC Utrecht,SC Heerenveen,Utrecht,Heerenveen,,,,,
-558798,DED,2026,17,2026-12-20T11:15:00Z,TIMED,NEC,ADO Den Haag,NEC,Den Haag,,,,,
-558792,DED,2026,17,2026-12-20T13:30:00Z,TIMED,SC Cambuur-Leeuwarden,FC Groningen,Cambuur,Groningen,,,,,
-558797,DED,2026,17,2026-12-20T13:30:00Z,TIMED,Feyenoord Rotterdam,FC Twente '65,Feyenoord,Twente,,,,,
-558796,DED,2026,17,2026-12-20T15:45:00Z,TIMED,Go Ahead Eagles,AFC Ajax,Go Ahead,Ajax,,,,,
-558795,DED,2026,17,2026-12-20T19:00:00Z,TIMED,PSV,PEC Zwolle,PSV,Zwolle,,,,,
+558794,DED,2026,17,2026-12-18T19:00:00Z,FINISHED,Telstar 1963,Willem II Tilburg,Telstar,Willem II,2.0,0.0,2.0,0.0,HOME_TEAM
+558800,DED,2026,17,2026-12-19T15:30:00Z,FINISHED,SBV Excelsior,AZ,Excelsior,AZ,1.0,3.0,1.0,1.0,AWAY_TEAM
+558793,DED,2026,17,2026-12-19T17:45:00Z,FINISHED,Fortuna Sittard,Sparta Rotterdam,Sittard,Sparta,1.0,2.0,1.0,0.0,AWAY_TEAM
+558799,DED,2026,17,2026-12-19T20:00:00Z,FINISHED,FC Utrecht,SC Heerenveen,Utrecht,Heerenveen,0.0,0.0,0.0,0.0,DRAW
+558798,DED,2026,17,2026-12-20T11:15:00Z,FINISHED,NEC,ADO Den Haag,NEC,Den Haag,3.0,0.0,1.0,0.0,HOME_TEAM
+558792,DED,2026,17,2026-12-20T13:30:00Z,FINISHED,SC Cambuur-Leeuwarden,FC Groningen,Cambuur,Groningen,1.0,2.0,0.0,0.0,AWAY_TEAM
+558797,DED,2026,17,2026-12-20T13:30:00Z,FINISHED,Feyenoord Rotterdam,FC Twente '65,Feyenoord,Twente,1.0,4.0,1.0,0.0,AWAY_TEAM
+558796,DED,2026,17,2026-12-20T15:45:00Z,FINISHED,Go Ahead Eagles,AFC Ajax,Go Ahead,Ajax,0.0,0.0,0.0,0.0,DRAW
+558795,DED,2026,17,2026-12-20T19:00:00Z,FINISHED,PSV,PEC Zwolle,PSV,Zwolle,1.0,0.0,0.0,0.0,HOME_TEAM
 558791,DED,2026,18,2027-01-08T19:00:00Z,TIMED,FC Twente '65,Fortuna Sittard,Twente,Sittard,,,,,
 558787,DED,2026,18,2027-01-09T15:30:00Z,TIMED,Sparta Rotterdam,SBV Excelsior,Sparta,Excelsior,,,,,
 558790,DED,2026,18,2027-01-09T17:45:00Z,TIMED,PEC Zwolle,FC Utrecht,Zwolle,Utrecht,,,,,
@@ -160,9 +159,9 @@ match_id,competition,season_start_year,matchday,utc_date,status,home_team,away_t
 558783,DED,2026,18,2027-01-10T13:30:00Z,TIMED,Feyenoord Rotterdam,PSV,Feyenoord,PSV,,,,,
 558784,DED,2026,18,2027-01-10T13:30:00Z,TIMED,ADO Den Haag,Telstar 1963,Den Haag,Telstar,,,,,
 558786,DED,2026,18,2027-01-10T15:45:00Z,TIMED,FC Groningen,Go Ahead Eagles,Groningen,Go Ahead,,,,,
-558778,DED,2026,19,2027-01-15T19:00:00Z,TIMED,SC Heerenveen,Sparta Rotterdam,Heerenveen,Sparta,,,,,
 558776,DED,2026,19,2027-01-16T15:30:00Z,TIMED,Telstar 1963,NEC,Telstar,NEC,,,,,
 558777,DED,2026,19,2027-01-16T17:45:00Z,TIMED,SBV Excelsior,Feyenoord Rotterdam,Excelsior,Feyenoord,,,,,
+558778,DED,2026,19,2027-01-16T19:00:00Z,TIMED,SC Heerenveen,Sparta Rotterdam,Heerenveen,Sparta,,,,,
 558780,DED,2026,19,2027-01-16T19:00:00Z,TIMED,ADO Den Haag,PEC Zwolle,Den Haag,Zwolle,,,,,
 558779,DED,2026,19,2027-01-16T20:00:00Z,TIMED,Fortuna Sittard,PSV,Sittard,PSV,,,,,
 558782,DED,2026,19,2027-01-17T11:15:00Z,TIMED,FC Utrecht,FC Twente '65,Utrecht,Twente,,,,,
@@ -187,6 +186,7 @@ match_id,competition,season_start_year,matchday,utc_date,status,home_team,away_t
 558759,DED,2026,21,2027-01-31T13:30:00Z,TIMED,FC Twente '65,SC Cambuur-Leeuwarden,Twente,Cambuur,,,,,
 558760,DED,2026,21,2027-01-31T13:30:00Z,TIMED,AZ,Feyenoord Rotterdam,AZ,Feyenoord,,,,,
 558764,DED,2026,21,2027-01-31T15:45:00Z,TIMED,FC Groningen,NEC,Groningen,NEC,,,,,
+558810,DED,2026,15,2027-02-05T20:00:00Z,TIMED,ADO Den Haag,SBV Excelsior,Den Haag,Excelsior,,,,,
 558808,DED,2026,16,2027-02-06T00:00:00Z,SCHEDULED,FC Twente '65,Sparta Rotterdam,Twente,Sparta,,,,,
 558747,DED,2026,22,2027-02-13T00:00:00Z,SCHEDULED,Telstar 1963,SC Heerenveen,Telstar,Heerenveen,,,,,
 558748,DED,2026,22,2027-02-13T00:00:00Z,SCHEDULED,Fortuna Sittard,ADO Den Haag,Sittard,Den Haag,,,,,
