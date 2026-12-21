@@ -1,0 +1,4 @@
+game_id,comp_id,fecha,temporada,ronda,home_id,away_id,home,away,hg,ag,hg90,ag90,estado
+4139819,40,2025-01-05T16:30:00Z,2024,Round,480,471,PSG,Monaco,1.0,0.0,1.0,0.0,Ended
+4617462,40,2026-01-08T18:00:00Z,2025,Round,480,469,PSG,Olympique de Marseille,2.0,2.0,2.0,2.0,After Penalties
+4730705,40,2026-08-16T18:45:00Z,2026,Round,481,480,Lens,PSG,1.0,0.0,1.0,0.0,Ended

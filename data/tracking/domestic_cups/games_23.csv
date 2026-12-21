@@ -1,0 +1,7 @@
+game_id,comp_id,fecha,temporada,ronda,home_id,away_id,home,away,hg,ag,hg90,ag90,estado
+4284085,23,2025-01-02T19:00:00Z,2024,Round,224,232,Inter Milan,Atalanta,2.0,0.0,2.0,0.0,Ended
+4284084,23,2025-01-03T19:00:00Z,2024,Round,226,227,Juventus,AC Milan,1.0,2.0,1.0,2.0,Ended
+4328229,23,2025-01-06T19:00:00Z,2024,Round,224,227,Inter Milan,AC Milan,2.0,3.0,2.0,3.0,Ended
+4477086,23,2025-12-18T19:00:00Z,2025,Round,234,227,Napoli,AC Milan,2.0,0.0,2.0,0.0,Ended
+4477087,23,2025-12-19T19:00:00Z,2025,Round,245,224,Bologna,Inter Milan,1.0,1.0,1.0,1.0,After Penalties
+4636668,23,2025-12-22T19:00:00Z,2025,Round,234,245,Napoli,Bologna,2.0,0.0,2.0,0.0,Ended

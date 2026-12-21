@@ -41,7 +41,8 @@ COMPETITION_IDS = {
 }
 # Copas nacionales (dic-2026, src/domestic_cups.py + src/cup_model.py): solo
 # para Tips. Van aparte para no sumarlas a la captura en vivo ni a Avanzada.
-CUP_COMPETITION_IDS = {"CDR": 13, "FAC": 8, "EFL": 9, "CIT": 20, "DFB": 28, "CDF": 37}
+CUP_COMPETITION_IDS = {"CDR": 13, "FAC": 8, "EFL": 9, "CIT": 20, "DFB": 28, "CDF": 37,
+                       "SCE": 15, "CSH": 10, "SCI": 23, "DFS": 32, "TDC": 40}  # supercopas (dic-2026)
 
 # Tipos de línea de /bets/lines/ y el orden ("num") de sus opciones.
 LINE_1X2, LINE_GOALS, LINE_BTTS, LINE_DOUBLE_CHANCE = 1, 3, 12, 14

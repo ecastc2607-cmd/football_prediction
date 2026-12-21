@@ -44,7 +44,7 @@ from . import domestic_cups as dc
 PRIOR_GAMES = 15
 MIN_PROB = 0.65
 PARAMS_PATH = dc.DATA_DIR / "cup_stats_params.json"
-CUP_CODES = list(dc.CUPS)
+CUP_CODES = [c for c in dc.CUPS if c not in dc.SUPERCUP_OF]  # las supercopas usan la copa de su país
 
 # clave -> (nombre en Tips, columnas de 365 que se suman, líneas del total, líneas por equipo)
 STATS = {
@@ -115,6 +115,8 @@ def cup_base() -> pd.DataFrame:
     nivel = cm.tiers()
     filas = []
     for code, (cid, nombre, liga) in dc.CUPS.items():
+        if code in dc.SUPERCUP_OF:
+            continue
         d = _games_stats(cid)
         d = d[d.estado.astype(str).isin(["Ended", "FT"])].copy()
         for key in STATS:
@@ -139,8 +141,9 @@ def cup_base() -> pd.DataFrame:
 def _design(d: pd.DataFrame, lado: str):
     """Variables de un lado ('h' = local, 'a' = visitante)."""
     otro = "a" if lado == "h" else "h"
-    copa = np.array([CUP_CODES.index(c) for c in d.copa])
-    return (copa, float(lado == "h"), np.log(d[f"prod_{lado}"].values), np.log(d[f"conc_{otro}"].values),
+    copa = np.array([CUP_CODES.index(dc.SUPERCUP_OF.get(c, c)) for c in d.copa])
+    local = float(lado == "h") * (1 - (d["neutral"].values if "neutral" in d else 0))
+    return (copa, local, np.log(d[f"prod_{lado}"].values), np.log(d[f"conc_{otro}"].values),
             d[f"cat_{lado}"].values, d[f"cat_{otro}"].values)
 
 
@@ -274,7 +277,8 @@ def match_picks(row: dict | pd.Series, min_prob: float = MIN_PROB) -> list[tuple
     mes = pd.Timestamp(row["utc_date"]).strftime("%Y-%m")
     base = pd.DataFrame([{"copa": row["competition"], "mes": mes, "cat_h": int(row["cat_h"]),
                           "cat_a": int(row["cat_a"]), "id_h": int(row["home_id"]), "id_a": int(row["away_id"]),
-                          "liga_h": row.get("liga_h"), "liga_a": row.get("liga_a")}])
+                          "liga_h": row.get("liga_h"), "liga_a": row.get("liga_a"),
+                          "neutral": int(row.get("neutral", 0) or 0)}])
     salida = []
     for key, model in datos.get("modelos", {}).items():
         d = _with_factors(base, key)

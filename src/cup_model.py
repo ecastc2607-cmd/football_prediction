@@ -109,7 +109,7 @@ def cup_frame() -> pd.DataFrame:
         for r in d.itertuples(index=False):
             mes = r.fecha.strftime("%Y-%m")
             fila = {"copa": code, "fecha": r.fecha, "temporada": int(r.temporada), "home": r.home, "away": r.away,
-                    "hg": r.hg90, "ag": r.ag90}
+                    "hg": r.hg90, "ag": r.ag90, "neutral": int(code in dc.NEUTRAL)}
             for lado, team in (("h", r.home_id), ("a", r.away_id)):
                 t = nivel.get((int(team), int(r.temporada)), 3)
                 at = de = 0.0
@@ -130,7 +130,8 @@ def _rates(p, d: pd.DataFrame):
     D = {1: 0.0, 2: d2, 3: d3}
     Ah, Aa = d.cat_h.map(A).values, d.cat_a.map(A).values
     Dh, Da = d.cat_h.map(D).values, d.cat_a.map(D).values
-    lh = c + h + k * (d.at_h.values - d.de_a.values) + Ah - Da
+    local = 1 - (d["neutral"].values if "neutral" in d else 0)  # cancha neutral: sin ventaja de local
+    lh = c + h * local + k * (d.at_h.values - d.de_a.values) + Ah - Da
     la = c + k * (d.at_a.values - d.de_h.values) + Aa - Dh
     return np.exp(lh), np.exp(la)
 
@@ -253,7 +254,8 @@ def day_predictions(fecha_iso: str) -> pd.DataFrame:
             fila = {"competition": code, "competition_name": nombre, "utc_date": scores365._utc(g.get("startTime")),
                     "home_team": h.get("name"), "away_team": a.get("name"), "home_team_short": h.get("name"),
                     "away_team_short": a.get("name"), "status": "SCHEDULED", "low_confidence": False,
-                    "matchday": None, "ronda": g.get("roundName") or g.get("stageName")}
+                    "matchday": None, "ronda": g.get("roundName") or g.get("stageName"),
+                    "neutral": int(code in dc.NEUTRAL)}
             temporada = dc.season_of(ini.date())
             for lado, eq in (("h", h), ("a", a)):
                 t, comp = _tier_now(int(eq.get("id") or 0), temporada, liga)

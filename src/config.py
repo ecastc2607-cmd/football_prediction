@@ -50,6 +50,11 @@ DOMESTIC_CUPS = {
     "CIT": "Coppa Italia",
     "DFB": "DFB-Pokal",
     "CDF": "Coupe de France",
+    "SCE": "Supercopa de España",
+    "CSH": "Community Shield",
+    "SCI": "Supercoppa Italiana",
+    "DFS": "DFL-Supercup",
+    "TDC": "Trophée des Champions",
 }
 
 

@@ -1,0 +1,7 @@
+game_id,comp_id,fecha,temporada,ronda,home_id,away_id,home,away,hg,ag,hg90,ag90,estado
+4178310,15,2025-01-08T19:00:00Z,2024,Round,144,132,Athletic Bilbao,FC Barcelona,0.0,2.0,0.0,2.0,Ended
+4182739,15,2025-01-09T19:00:00Z,2024,Round,131,142,Real Madrid,Mallorca,3.0,0.0,3.0,0.0,Ended
+4340087,15,2025-01-12T19:00:00Z,2024,Round,131,132,Real Madrid,FC Barcelona,2.0,5.0,2.0,5.0,Ended
+4468942,15,2026-01-07T19:00:00Z,2025,Round,132,144,FC Barcelona,Athletic Bilbao,5.0,0.0,5.0,0.0,Ended
+4469235,15,2026-01-08T19:00:00Z,2025,Round,134,131,Atletico Madrid,Real Madrid,1.0,2.0,1.0,2.0,Ended
+4649373,15,2026-01-11T19:00:00Z,2025,Round,132,131,FC Barcelona,Real Madrid,3.0,2.0,3.0,2.0,Ended

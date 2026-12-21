@@ -1,0 +1,3 @@
+game_id,comp_id,fecha,temporada,ronda,home_id,away_id,home,away,hg,ag,hg90,ag90,estado
+4444769,32,2025-08-16T18:30:00Z,2025,Round,338,331,Stuttgart,Bayern Munich,1.0,2.0,1.0,2.0,Ended
+4727521,32,2026-08-22T18:30:00Z,2026,Round,341,331,Borussia Dortmund,Bayern Munich,1.0,2.0,1.0,2.0,Ended

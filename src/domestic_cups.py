@@ -40,7 +40,20 @@ CUPS = {
     "CIT": (20, "Coppa Italia", "SA"),
     "DFB": (28, "DFB-Pokal", "BL1"),
     "CDF": (37, "Coupe de France", "FL1"),
+    # Supercopas (dic-2026, pedido del usuario): un partido o un minitorneo al año
+    # entre equipos de primera. Mismo modelo que las copas.
+    "SCE": (15, "Supercopa de España", "PD"),
+    "CSH": (10, "Community Shield", "PL"),
+    "SCI": (23, "Supercoppa Italiana", "SA"),
+    "DFS": (32, "DFL-Supercup", "BL1"),
+    "TDC": (40, "Trophée des Champions", "FL1"),
 }
+# Supercopa -> copa de su país: con tan pocos partidos no tienen ajuste propio de
+# estadísticas (cup_stats), usan el de esa copa.
+SUPERCUP_OF = {"SCE": "CDR", "CSH": "FAC", "SCI": "CIT", "DFS": "DFB", "TDC": "CDF"}
+# Se juegan en sede fija o en el extranjero (Riad, Wembley...): sin ventaja de
+# local. La DFL-Supercup se juega en la cancha del campeón: esa sí la tiene.
+NEUTRAL = {"SCE", "CSH", "SCI", "TDC"}
 # Liga del proyecto -> (id 365 de primera, id 365 de segunda)
 LEAGUE_TIERS = {"PL": (7, 1), "PD": (11, 12), "SA": (17, 18), "BL1": (25, 26), "FL1": (35, 36)}
 
