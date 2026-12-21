@@ -10233,3 +10233,71 @@ fetched_at,competition,game_id,utc_date,home_team,away_team,side,stat_id,group,n
 2026-12-21T15:45:36Z,PPL,4757238,2026-12-21T18:45:00Z,Rio Ave,Benfica,away,171,2,Saques de Esquina,6.93,Últimos 28 partidos
 2026-12-21T15:45:36Z,PPL,4757238,2026-12-21T18:45:00Z,Rio Ave,Benfica,away,174,2,Tarjetas,1.93,Últimos 28 partidos
 2026-12-21T15:45:36Z,PPL,4757238,2026-12-21T18:45:00Z,Rio Ave,Benfica,away,175,2,Penales convertidos/penales ejecutados,9/10,Últimos 28 partidos
+2026-12-21T17:00:49Z,PL,4741947,2026-12-21T20:00:00Z,Chelsea,Aston Villa,home,141,1,Partidos ganados,9 (50%),Últimos 18 partidos
+2026-12-21T17:00:49Z,PL,4741947,2026-12-21T20:00:00Z,Chelsea,Aston Villa,home,142,1,Ambos equipos marcaron,11 (61%),Últimos 18 partidos
+2026-12-21T17:00:49Z,PL,4741947,2026-12-21T20:00:00Z,Chelsea,Aston Villa,home,143,1,Más de 2.5 goles,12 (67%),Últimos 18 partidos
+2026-12-21T17:00:49Z,PL,4741947,2026-12-21T20:00:00Z,Chelsea,Aston Villa,home,144,1,Marcó primero,12 (67%),Últimos 18 partidos
+2026-12-21T17:00:49Z,PL,4741947,2026-12-21T20:00:00Z,Chelsea,Aston Villa,home,146,1,Recibió gol primero,6 (33%),Últimos 18 partidos
+2026-12-21T17:00:49Z,PL,4741947,2026-12-21T20:00:00Z,Chelsea,Aston Villa,home,148,1,Empató o Ganó,12 (67%),Últimos 18 partidos
+2026-12-21T17:00:49Z,PL,4741947,2026-12-21T20:00:00Z,Chelsea,Aston Villa,home,149,1,Vencedor al entretiempo,5 (28%),Últimos 18 partidos
+2026-12-21T17:00:49Z,PL,4741947,2026-12-21T20:00:00Z,Chelsea,Aston Villa,home,150,1,Valla invicta,4 (22%),Últimos 18 partidos
+2026-12-21T17:00:49Z,PL,4741947,2026-12-21T20:00:00Z,Chelsea,Aston Villa,home,153,2,Goles convertidos,2.17,Últimos 18 partidos
+2026-12-21T17:00:49Z,PL,4741947,2026-12-21T20:00:00Z,Chelsea,Aston Villa,home,156,2,Goles recibidos,1.72,Últimos 18 partidos
+2026-12-21T17:00:49Z,PL,4741947,2026-12-21T20:00:00Z,Chelsea,Aston Villa,home,159,2,Goles esperados,1.51,Últimos 18 partidos
+2026-12-21T17:00:49Z,PL,4741947,2026-12-21T20:00:00Z,Chelsea,Aston Villa,home,162,2,Goles esperados recibidos,1.6,Últimos 18 partidos
+2026-12-21T17:00:49Z,PL,4741947,2026-12-21T20:00:00Z,Chelsea,Aston Villa,home,165,2,Remates,14.67,Últimos 18 partidos
+2026-12-21T17:00:49Z,PL,4741947,2026-12-21T20:00:00Z,Chelsea,Aston Villa,home,168,2,Remates al arco,5.78,Últimos 18 partidos
+2026-12-21T17:00:49Z,PL,4741947,2026-12-21T20:00:00Z,Chelsea,Aston Villa,home,171,2,Saques de Esquina,5.61,Últimos 18 partidos
+2026-12-21T17:00:49Z,PL,4741947,2026-12-21T20:00:00Z,Chelsea,Aston Villa,home,174,2,Tarjetas,2.11,Últimos 18 partidos
+2026-12-21T17:00:49Z,PL,4741947,2026-12-21T20:00:00Z,Chelsea,Aston Villa,home,175,2,Penales convertidos/penales ejecutados,3/3,Últimos 18 partidos
+2026-12-21T17:00:49Z,PL,4741947,2026-12-21T20:00:00Z,Chelsea,Aston Villa,away,141,1,Partidos ganados,7 (32%),Últimos 22 partidos
+2026-12-21T17:00:49Z,PL,4741947,2026-12-21T20:00:00Z,Chelsea,Aston Villa,away,142,1,Ambos equipos marcaron,13 (59%),Últimos 22 partidos
+2026-12-21T17:00:49Z,PL,4741947,2026-12-21T20:00:00Z,Chelsea,Aston Villa,away,143,1,Más de 2.5 goles,16 (73%),Últimos 22 partidos
+2026-12-21T17:00:49Z,PL,4741947,2026-12-21T20:00:00Z,Chelsea,Aston Villa,away,144,1,Marcó primero,10 (45%),Últimos 22 partidos
+2026-12-21T17:00:49Z,PL,4741947,2026-12-21T20:00:00Z,Chelsea,Aston Villa,away,146,1,Recibió gol primero,10 (45%),Últimos 22 partidos
+2026-12-21T17:00:49Z,PL,4741947,2026-12-21T20:00:00Z,Chelsea,Aston Villa,away,148,1,Empató o Ganó,15 (68%),Últimos 22 partidos
+2026-12-21T17:00:49Z,PL,4741947,2026-12-21T20:00:00Z,Chelsea,Aston Villa,away,149,1,Vencedor al entretiempo,9 (41%),Últimos 22 partidos
+2026-12-21T17:00:49Z,PL,4741947,2026-12-21T20:00:00Z,Chelsea,Aston Villa,away,150,1,Valla invicta,4 (18%),Últimos 22 partidos
+2026-12-21T17:00:49Z,PL,4741947,2026-12-21T20:00:00Z,Chelsea,Aston Villa,away,153,2,Goles convertidos,1.82,Últimos 22 partidos
+2026-12-21T17:00:49Z,PL,4741947,2026-12-21T20:00:00Z,Chelsea,Aston Villa,away,156,2,Goles recibidos,1.59,Últimos 22 partidos
+2026-12-21T17:00:49Z,PL,4741947,2026-12-21T20:00:00Z,Chelsea,Aston Villa,away,159,2,Goles esperados,1.65,Últimos 22 partidos
+2026-12-21T17:00:49Z,PL,4741947,2026-12-21T20:00:00Z,Chelsea,Aston Villa,away,162,2,Goles esperados recibidos,1.46,Últimos 22 partidos
+2026-12-21T17:00:49Z,PL,4741947,2026-12-21T20:00:00Z,Chelsea,Aston Villa,away,165,2,Remates,14.45,Últimos 22 partidos
+2026-12-21T17:00:49Z,PL,4741947,2026-12-21T20:00:00Z,Chelsea,Aston Villa,away,168,2,Remates al arco,5.05,Últimos 22 partidos
+2026-12-21T17:00:49Z,PL,4741947,2026-12-21T20:00:00Z,Chelsea,Aston Villa,away,171,2,Saques de Esquina,5.14,Últimos 22 partidos
+2026-12-21T17:00:49Z,PL,4741947,2026-12-21T20:00:00Z,Chelsea,Aston Villa,away,174,2,Tarjetas,2.27,Últimos 22 partidos
+2026-12-21T17:00:49Z,PL,4741947,2026-12-21T20:00:00Z,Chelsea,Aston Villa,away,175,2,Penales convertidos/penales ejecutados,3/4,Últimos 22 partidos
+2026-12-21T17:00:49Z,PD,4750750,2026-12-21T20:00:00Z,Athletic Bilbao,Real Betis,home,141,1,Partidos ganados,9 (45%),Últimos 20 partidos
+2026-12-21T17:00:49Z,PD,4750750,2026-12-21T20:00:00Z,Athletic Bilbao,Real Betis,home,142,1,Ambos equipos marcaron,9 (45%),Últimos 20 partidos
+2026-12-21T17:00:49Z,PD,4750750,2026-12-21T20:00:00Z,Athletic Bilbao,Real Betis,home,143,1,Más de 2.5 goles,9 (45%),Últimos 20 partidos
+2026-12-21T17:00:49Z,PD,4750750,2026-12-21T20:00:00Z,Athletic Bilbao,Real Betis,home,144,1,Marcó primero,11 (55%),Últimos 20 partidos
+2026-12-21T17:00:49Z,PD,4750750,2026-12-21T20:00:00Z,Athletic Bilbao,Real Betis,home,146,1,Recibió gol primero,6 (30%),Últimos 20 partidos
+2026-12-21T17:00:49Z,PD,4750750,2026-12-21T20:00:00Z,Athletic Bilbao,Real Betis,home,148,1,Empató o Ganó,16 (80%),Últimos 20 partidos
+2026-12-21T17:00:49Z,PD,4750750,2026-12-21T20:00:00Z,Athletic Bilbao,Real Betis,home,149,1,Vencedor al entretiempo,8/19 (42%),Últimos 20 partidos
+2026-12-21T17:00:49Z,PD,4750750,2026-12-21T20:00:00Z,Athletic Bilbao,Real Betis,home,150,1,Valla invicta,9 (45%),Últimos 20 partidos
+2026-12-21T17:00:49Z,PD,4750750,2026-12-21T20:00:00Z,Athletic Bilbao,Real Betis,home,153,2,Goles convertidos,2,Últimos 20 partidos
+2026-12-21T17:00:49Z,PD,4750750,2026-12-21T20:00:00Z,Athletic Bilbao,Real Betis,home,156,2,Goles recibidos,0.9,Últimos 20 partidos
+2026-12-21T17:00:49Z,PD,4750750,2026-12-21T20:00:00Z,Athletic Bilbao,Real Betis,home,159,2,Goles esperados,1.8,Últimos 20 partidos
+2026-12-21T17:00:49Z,PD,4750750,2026-12-21T20:00:00Z,Athletic Bilbao,Real Betis,home,162,2,Goles esperados recibidos,0.86,Últimos 20 partidos
+2026-12-21T17:00:49Z,PD,4750750,2026-12-21T20:00:00Z,Athletic Bilbao,Real Betis,home,165,2,Remates,15.5,Últimos 20 partidos
+2026-12-21T17:00:49Z,PD,4750750,2026-12-21T20:00:00Z,Athletic Bilbao,Real Betis,home,168,2,Remates al arco,5.25,Últimos 20 partidos
+2026-12-21T17:00:49Z,PD,4750750,2026-12-21T20:00:00Z,Athletic Bilbao,Real Betis,home,171,2,Saques de Esquina,5.65,Últimos 20 partidos
+2026-12-21T17:00:49Z,PD,4750750,2026-12-21T20:00:00Z,Athletic Bilbao,Real Betis,home,174,2,Tarjetas,1.95,Últimos 20 partidos
+2026-12-21T17:00:49Z,PD,4750750,2026-12-21T20:00:00Z,Athletic Bilbao,Real Betis,home,175,2,Penales convertidos/penales ejecutados,2/3,Últimos 20 partidos
+2026-12-21T17:00:49Z,PD,4750750,2026-12-21T20:00:00Z,Athletic Bilbao,Real Betis,away,141,1,Partidos ganados,14 (61%),Últimos 23 partidos
+2026-12-21T17:00:49Z,PD,4750750,2026-12-21T20:00:00Z,Athletic Bilbao,Real Betis,away,142,1,Ambos equipos marcaron,12 (52%),Últimos 23 partidos
+2026-12-21T17:00:49Z,PD,4750750,2026-12-21T20:00:00Z,Athletic Bilbao,Real Betis,away,143,1,Más de 2.5 goles,10 (43%),Últimos 23 partidos
+2026-12-21T17:00:49Z,PD,4750750,2026-12-21T20:00:00Z,Athletic Bilbao,Real Betis,away,144,1,Marcó primero,15 (65%),Últimos 23 partidos
+2026-12-21T17:00:49Z,PD,4750750,2026-12-21T20:00:00Z,Athletic Bilbao,Real Betis,away,146,1,Recibió gol primero,6 (26%),Últimos 23 partidos
+2026-12-21T17:00:49Z,PD,4750750,2026-12-21T20:00:00Z,Athletic Bilbao,Real Betis,away,148,1,Empató o Ganó,20 (87%),Últimos 23 partidos
+2026-12-21T17:00:49Z,PD,4750750,2026-12-21T20:00:00Z,Athletic Bilbao,Real Betis,away,149,1,Vencedor al entretiempo,8/23 (35%),Últimos 23 partidos
+2026-12-21T17:00:49Z,PD,4750750,2026-12-21T20:00:00Z,Athletic Bilbao,Real Betis,away,150,1,Valla invicta,10 (43%),Últimos 23 partidos
+2026-12-21T17:00:49Z,PD,4750750,2026-12-21T20:00:00Z,Athletic Bilbao,Real Betis,away,153,2,Goles convertidos,1.78,Últimos 23 partidos
+2026-12-21T17:00:49Z,PD,4750750,2026-12-21T20:00:00Z,Athletic Bilbao,Real Betis,away,156,2,Goles recibidos,1.09,Últimos 23 partidos
+2026-12-21T17:00:49Z,PD,4750750,2026-12-21T20:00:00Z,Athletic Bilbao,Real Betis,away,159,2,Goles esperados,1.6,Últimos 23 partidos
+2026-12-21T17:00:49Z,PD,4750750,2026-12-21T20:00:00Z,Athletic Bilbao,Real Betis,away,162,2,Goles esperados recibidos,1.5,Últimos 23 partidos
+2026-12-21T17:00:49Z,PD,4750750,2026-12-21T20:00:00Z,Athletic Bilbao,Real Betis,away,165,2,Remates,16.87,Últimos 23 partidos
+2026-12-21T17:00:49Z,PD,4750750,2026-12-21T20:00:00Z,Athletic Bilbao,Real Betis,away,168,2,Remates al arco,6,Últimos 23 partidos
+2026-12-21T17:00:49Z,PD,4750750,2026-12-21T20:00:00Z,Athletic Bilbao,Real Betis,away,171,2,Saques de Esquina,5.26,Últimos 23 partidos
+2026-12-21T17:00:49Z,PD,4750750,2026-12-21T20:00:00Z,Athletic Bilbao,Real Betis,away,174,2,Tarjetas,1.83,Últimos 23 partidos
+2026-12-21T17:00:49Z,PD,4750750,2026-12-21T20:00:00Z,Athletic Bilbao,Real Betis,away,175,2,Penales convertidos/penales ejecutados,3/3,Últimos 23 partidos
