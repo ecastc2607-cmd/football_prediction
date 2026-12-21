@@ -33,6 +33,7 @@ COMPETITIONS = {
     "SA": "Serie A",
     "BL1": "Bundesliga",
     "FL1": "Ligue 1",
+    "PPL": "Primeira Liga (Portugal)",  # dic-2026: antes solo liga de apoyo
     "CL": "Champions League",
     "EL": "Europa League",
     "ECL": "Conference League",
@@ -110,7 +111,8 @@ def goal_api_module(code: str):
 # plan gratis de football-data.org. Se guardan versionadas en git (no en
 # data/processed/, que no se versiona y se pierde en cada reinicio de
 # Streamlit Cloud) — ver support_leagues.py.
-SUPPORT_LEAGUES = {"DED": "Eredivisie", "PPL": "Primeira Liga"}
+# La Primeira Liga (PPL) salió de acá en dic-2026: ahora es liga completa.
+SUPPORT_LEAGUES = {"DED": "Eredivisie"}
 SUPPORT_LEAGUES_DIR = ROOT_DIR / "data" / "tracking" / "support_leagues"
 # Temporadas ya cerradas, versionadas: no se vuelven a pedir nunca (season_store.py).
 CLOSED_SEASONS_DIR = ROOT_DIR / "data" / "tracking" / "closed_seasons"

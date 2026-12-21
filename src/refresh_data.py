@@ -22,7 +22,7 @@ from datetime import datetime, timezone
 from . import config, season_store
 from .fetch_football_data import FootballDataClient, fetch_competition
 
-FOOTBALL_DATA = ["PL", "PD", "SA", "BL1", "FL1", "CL"]
+FOOTBALL_DATA = ["PL", "PD", "SA", "BL1", "FL1", "PPL", "CL"]
 
 
 def european_season(now: datetime) -> int:

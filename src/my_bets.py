@@ -679,7 +679,7 @@ PLAN_AH_LINES = {1.0: "No favorito +1", 1.5: "No favorito +1.5"}
 PLAN_MIN_STAT_STRENGTH = 5.0  # puntos (fuerza de Reportes, encogida) para aceptar corners/tarjetas
 MODEL_MARKETS = {"1X2", "Empate no válido", "Doble oportunidad", "Ambos marcan", "Goles", "Hándicap asiático"}
 STAT_MARKETS_REPORT = {"Corners": "Corners", "Tarjetas": "Tarjetas"}
-LIGA_A_CODIGO = [("Bundesliga", "BL1"), ("Premier", "PL"), ("LaLiga", "PD"), ("Serie A", "SA"), ("Ligue 1", "FL1"),
+LIGA_A_CODIGO = [("Bundesliga", "BL1"), ("Premier", "PL"), ("LaLiga", "PD"), ("Serie A", "SA"), ("Ligue 1", "FL1"), ("Portugal", "PPL"),
                  ("Champions", "CL"), ("Europa League", "EL"), ("Conference", "ECL"), ("BetPlay", "COL"),
                  ("Nations League", "NT")]
 

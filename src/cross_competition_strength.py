@@ -46,7 +46,7 @@ FUZZY_THRESHOLD = 0.85
 # ya nos trae completas). No incluye "CL"/"EL": mezclar copa-con-copa no tiene el
 # mismo sustento (la razón de ser de esto es aprovechar datos de LIGA que sí
 # existen para casi cualquier equipo top).
-DOMESTIC_LEAGUES = ["PL", "PD", "SA", "BL1", "FL1", *config.SUPPORT_LEAGUES]
+DOMESTIC_LEAGUES = ["PL", "PD", "SA", "BL1", "FL1", "PPL", *config.SUPPORT_LEAGUES]
 
 
 def _domestic_teams_by_normalized_name(seasons: list[int]) -> dict[str, tuple[str, str]]:

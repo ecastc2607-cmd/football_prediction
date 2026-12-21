@@ -52,6 +52,7 @@ SPORT_KEYS = {
     "SA": "soccer_italy_serie_a",
     "BL1": "soccer_germany_bundesliga",
     "FL1": "soccer_france_ligue_one",
+    "PPL": "soccer_portugal_primeira_liga",
     "CL": "soccer_uefa_champs_league",
     "EL": "soccer_uefa_europa_league",
     "ECL": "soccer_uefa_europa_conference_league",

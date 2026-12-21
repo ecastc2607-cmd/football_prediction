@@ -23,7 +23,7 @@ import pandas as pd
 from .poisson_model import predict_match
 from .team_strength import build_team_strength, load_finished_matches
 
-LEAGUES = ["PL", "PD", "SA", "BL1", "FL1"]
+LEAGUES = ["PL", "PD", "SA", "BL1", "FL1", "PPL"]
 EPS = 1e-12
 
 

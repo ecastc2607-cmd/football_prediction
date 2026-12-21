@@ -32,7 +32,7 @@ from .team_strength import build_team_strength, confidence_note, load_finished_m
 
 BACKTEST_PATH = config.ROOT_DIR / "data" / "tracking" / "half_markets_backtest.csv"
 SOURCE = "half_walkforward_v1"
-COMPETITIONS = ["PL", "PD", "SA", "BL1", "FL1", "CL", "EL", "ECL", "NT"]
+COMPETITIONS = ["PL", "PD", "SA", "BL1", "FL1", "PPL", "CL", "EL", "ECL", "NT"]
 
 
 def _rows_for(code: str, season: int) -> list[dict]:
