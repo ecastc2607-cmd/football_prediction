@@ -10199,3 +10199,37 @@ fetched_at,competition,game_id,utc_date,home_team,away_team,side,stat_id,group,n
 2026-12-20T17:00:40Z,PD,4750748,2026-12-20T20:00:00Z,Deportivo A Coruña,Real Madrid,away,171,2,Saques de Esquina,7.05,Últimos 22 partidos
 2026-12-20T17:00:40Z,PD,4750748,2026-12-20T20:00:00Z,Deportivo A Coruña,Real Madrid,away,174,2,Tarjetas,1.86,Últimos 22 partidos
 2026-12-20T17:00:40Z,PD,4750748,2026-12-20T20:00:00Z,Deportivo A Coruña,Real Madrid,away,175,2,Penales convertidos/penales ejecutados,4/6,Últimos 22 partidos
+2026-12-21T15:45:36Z,PPL,4757238,2026-12-21T18:45:00Z,Rio Ave,Benfica,home,141,1,Partidos ganados,4 (25%),Últimos 16 partidos
+2026-12-21T15:45:36Z,PPL,4757238,2026-12-21T18:45:00Z,Rio Ave,Benfica,home,142,1,Ambos equipos marcaron,5 (31%),Últimos 16 partidos
+2026-12-21T15:45:36Z,PPL,4757238,2026-12-21T18:45:00Z,Rio Ave,Benfica,home,143,1,Más de 2.5 goles,8 (50%),Últimos 16 partidos
+2026-12-21T15:45:36Z,PPL,4757238,2026-12-21T18:45:00Z,Rio Ave,Benfica,home,144,1,Marcó primero,4 (25%),Últimos 16 partidos
+2026-12-21T15:45:36Z,PPL,4757238,2026-12-21T18:45:00Z,Rio Ave,Benfica,home,146,1,Recibió gol primero,11 (69%),Últimos 16 partidos
+2026-12-21T15:45:36Z,PPL,4757238,2026-12-21T18:45:00Z,Rio Ave,Benfica,home,148,1,Empató o Ganó,7 (44%),Últimos 16 partidos
+2026-12-21T15:45:36Z,PPL,4757238,2026-12-21T18:45:00Z,Rio Ave,Benfica,home,149,1,Vencedor al entretiempo,4 (25%),Últimos 16 partidos
+2026-12-21T15:45:36Z,PPL,4757238,2026-12-21T18:45:00Z,Rio Ave,Benfica,home,150,1,Valla invicta,3 (19%),Últimos 16 partidos
+2026-12-21T15:45:36Z,PPL,4757238,2026-12-21T18:45:00Z,Rio Ave,Benfica,home,153,2,Goles convertidos,0.88,Últimos 16 partidos
+2026-12-21T15:45:36Z,PPL,4757238,2026-12-21T18:45:00Z,Rio Ave,Benfica,home,156,2,Goles recibidos,1.75,Últimos 16 partidos
+2026-12-21T15:45:36Z,PPL,4757238,2026-12-21T18:45:00Z,Rio Ave,Benfica,home,159,2,Goles esperados,0.73,Últimos 16 partidos
+2026-12-21T15:45:36Z,PPL,4757238,2026-12-21T18:45:00Z,Rio Ave,Benfica,home,162,2,Goles esperados recibidos,1.56,Últimos 16 partidos
+2026-12-21T15:45:36Z,PPL,4757238,2026-12-21T18:45:00Z,Rio Ave,Benfica,home,165,2,Remates,7.5,Últimos 16 partidos
+2026-12-21T15:45:36Z,PPL,4757238,2026-12-21T18:45:00Z,Rio Ave,Benfica,home,168,2,Remates al arco,3,Últimos 16 partidos
+2026-12-21T15:45:36Z,PPL,4757238,2026-12-21T18:45:00Z,Rio Ave,Benfica,home,171,2,Saques de Esquina,3.38,Últimos 16 partidos
+2026-12-21T15:45:36Z,PPL,4757238,2026-12-21T18:45:00Z,Rio Ave,Benfica,home,174,2,Tarjetas,2.19,Últimos 16 partidos
+2026-12-21T15:45:36Z,PPL,4757238,2026-12-21T18:45:00Z,Rio Ave,Benfica,home,175,2,Penales convertidos/penales ejecutados,2/2,Últimos 16 partidos
+2026-12-21T15:45:36Z,PPL,4757238,2026-12-21T18:45:00Z,Rio Ave,Benfica,away,141,1,Partidos ganados,24 (86%),Últimos 28 partidos
+2026-12-21T15:45:36Z,PPL,4757238,2026-12-21T18:45:00Z,Rio Ave,Benfica,away,142,1,Ambos equipos marcaron,18 (64%),Últimos 28 partidos
+2026-12-21T15:45:36Z,PPL,4757238,2026-12-21T18:45:00Z,Rio Ave,Benfica,away,143,1,Más de 2.5 goles,25 (89%),Últimos 28 partidos
+2026-12-21T15:45:36Z,PPL,4757238,2026-12-21T18:45:00Z,Rio Ave,Benfica,away,144,1,Marcó primero,22 (79%),Últimos 28 partidos
+2026-12-21T15:45:36Z,PPL,4757238,2026-12-21T18:45:00Z,Rio Ave,Benfica,away,146,1,Recibió gol primero,6 (21%),Últimos 28 partidos
+2026-12-21T15:45:36Z,PPL,4757238,2026-12-21T18:45:00Z,Rio Ave,Benfica,away,148,1,Empató o Ganó,25 (89%),Últimos 28 partidos
+2026-12-21T15:45:36Z,PPL,4757238,2026-12-21T18:45:00Z,Rio Ave,Benfica,away,149,1,Vencedor al entretiempo,20 (71%),Últimos 28 partidos
+2026-12-21T15:45:36Z,PPL,4757238,2026-12-21T18:45:00Z,Rio Ave,Benfica,away,150,1,Valla invicta,9 (32%),Últimos 28 partidos
+2026-12-21T15:45:36Z,PPL,4757238,2026-12-21T18:45:00Z,Rio Ave,Benfica,away,153,2,Goles convertidos,3.14,Últimos 28 partidos
+2026-12-21T15:45:36Z,PPL,4757238,2026-12-21T18:45:00Z,Rio Ave,Benfica,away,156,2,Goles recibidos,1,Últimos 28 partidos
+2026-12-21T15:45:36Z,PPL,4757238,2026-12-21T18:45:00Z,Rio Ave,Benfica,away,159,2,Goles esperados,2.41,Últimos 28 partidos
+2026-12-21T15:45:36Z,PPL,4757238,2026-12-21T18:45:00Z,Rio Ave,Benfica,away,162,2,Goles esperados recibidos,0.79,Últimos 28 partidos
+2026-12-21T15:45:36Z,PPL,4757238,2026-12-21T18:45:00Z,Rio Ave,Benfica,away,165,2,Remates,20.39,Últimos 28 partidos
+2026-12-21T15:45:36Z,PPL,4757238,2026-12-21T18:45:00Z,Rio Ave,Benfica,away,168,2,Remates al arco,7.57,Últimos 28 partidos
+2026-12-21T15:45:36Z,PPL,4757238,2026-12-21T18:45:00Z,Rio Ave,Benfica,away,171,2,Saques de Esquina,6.93,Últimos 28 partidos
+2026-12-21T15:45:36Z,PPL,4757238,2026-12-21T18:45:00Z,Rio Ave,Benfica,away,174,2,Tarjetas,1.93,Últimos 28 partidos
+2026-12-21T15:45:36Z,PPL,4757238,2026-12-21T18:45:00Z,Rio Ave,Benfica,away,175,2,Penales convertidos/penales ejecutados,9/10,Últimos 28 partidos
