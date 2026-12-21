@@ -18,8 +18,8 @@ import altair as alt
 import pandas as pd
 import streamlit as st
 
-from src import (config, half_backtest, my_bets, special_markets, national_teams, odds_api, reports, same_day, scores365, season_store,
-                 tips_log)
+from src import (config, half_backtest, my_bets, special_markets, national_teams, odds_api, odds_movement, reports,
+                 same_day, scores365, season_store, tips_log)
 from src.live_odds import record as record_live_odds
 from src.competition_status import resolve_current_season_and_matchday
 from src.fetch_football_data import FootballDataClient, fetch_competition
@@ -1013,6 +1013,86 @@ def _special_strength(bt: pd.DataFrame, comp: str, filtro) -> float | None:
     return 100 * (d["gano"].mean() - d["prob"].mean()) * len(d) / (len(d) + reports.STRENGTH_PRIOR)
 
 
+@st.cache_data(ttl=120, show_spinner=False)
+def load_odds_movement_table(code: str, desde_utc: str, hasta_utc: str, fresca: bool) -> list:
+    """Cuotas BWIN (365scores) de la ventana, con su apertura. Cerca del inicio
+    (`fresca`) se piden de nuevo cada pocos minutos: revisión de 30 min antes."""
+    eventos, _, _ = odds_api.get_odds_table(
+        code, desde_utc, hasta_utc, paid_fallback=False,
+        max_age_minutes=odds_movement.FRESCA_MAX_AGE_MIN if fresca else None)
+    return eventos or []
+
+
+def _alertas_cuotas(df: pd.DataFrame, comp: str) -> None:
+    """Alerta de la Jornada: cambio significativo de la cuota BWIN entre su
+    apertura y ahora, con la revisión de 30 min antes del inicio para actuar
+    antes del cierre del mercado (umbrales y lectura en src/odds_movement.py)."""
+    if comp not in scores365.COMPETITION_IDS or df.empty:
+        return
+    pend = df[df["utc_date"].map(lambda k: (odds_movement.minutes_to_kickoff(k) or -1) > 0)]
+    if pend.empty:
+        return
+
+    def _render():
+        fresca = odds_movement.needs_fresh(pend["utc_date"])
+        desde, hasta = odds_window(pend)
+        try:
+            eventos = load_odds_movement_table(comp, desde, hasta, fresca)
+        except Exception:
+            eventos = []
+        st.subheader("🚨 Movimiento de cuotas BWIN · apertura → ahora")
+        if not eventos:
+            st.caption("BWIN todavía no tiene cuotas para estos partidos.")
+            return
+        filas, hora_cuota = [], None
+        for pred in pend.to_dict("records"):
+            ev = odds_api.find_event(eventos, pred["home_team"], pred["away_team"], pred["utc_date"],
+                                     pred.get("home_team_short") or "", pred.get("away_team_short") or "")
+            if not ev:
+                continue
+            hora_cuota = max(hora_cuota or "", str(ev.get("fetched_at") or ""))
+            partido = f"{pred['home_team_short']} vs {pred['away_team_short']}"
+            faltan = odds_movement.minutes_to_kickoff(pred["utc_date"])
+            for m in odds_movement.significant(ev, pred["home_team_short"], pred["away_team_short"]):
+                modelo = odds_movement.MODEL_PROB[m["clave"]](pred)
+                accion = odds_movement.action(m["delta"], modelo, m["p_ahora"])
+                emoji = "🔴" if m["nivel"] == "alerta" else "🟡"
+                filas.append({
+                    "Partido": partido, "Revisión": odds_movement.review_label(pred["utc_date"]),
+                    "Opción": m["opcion"], "Apertura": f"{m['apertura']:.2f}", "Ahora": f"{m['ahora']:.2f}",
+                    "Prob. apertura": f"{m['p_apertura']:.0f}%", "Prob. ahora": f"{m['p_ahora']:.0f}%",
+                    "Cambio": f"{emoji} {m['delta']:+.1f} pts",
+                    "Modelo": f"{modelo:.0f}%" if modelo is not None else "-", "Qué hacer": accion,
+                })
+                if m["nivel"] != "alerta":
+                    continue
+                texto = (f"**{partido}** · {m['opcion']}: {m['apertura']:.2f} → {m['ahora']:.2f} "
+                         f"({m['p_apertura']:.0f}% → {m['p_ahora']:.0f}%, {m['delta']:+.1f} pts). {accion}")
+                if faltan is not None and faltan <= odds_movement.REVISION_MIN:
+                    st.error(f"⏰ Revisión de 30 min · empieza en {faltan:.0f} min — {texto}")
+                else:
+                    st.warning(f"{odds_movement.review_label(pred['utc_date'])} — {texto}")
+        if filas:
+            st.dataframe(pd.DataFrame(filas), hide_index=True, use_container_width=True)
+        else:
+            st.success(f"Sin cambios de {odds_movement.VIGILAR_PTS:.0f} pts o más entre la apertura y ahora.")
+        if hora_cuota:
+            st.caption(f"Cuotas BWIN de {format_bogota(hora_cuota)} (hora Colombia).")
+        st.caption(
+            "Cambio = probabilidad sin margen de BWIN entre su cuota de apertura y la de ahora. "
+            f"🔴 {odds_movement.ALERTA_PTS:.0f} pts o más (~1 de cada 4 partidos), "
+            f"🟡 entre {odds_movement.VIGILAR_PTS:.0f} y {odds_movement.ALERTA_PTS:.0f}. En 688 partidos de BWIN la cuota "
+            "de cierre acertó mejor que la de apertura: el lado que se reforzó 8 pts o más ganó 56% (la apertura "
+            "le daba 46%) y el que se debilitó ganó 37% (le daba 51%), con ROI de −16% incluso a la cuota de "
+            "cierre. "
+            f"Desde {odds_movement.FRESCA_DESDE_MIN} min antes del inicio la cuota se pide fresca cada pocos minutos "
+            "y esta sección se actualiza sola; a los 30 min ya pasó el 82% del movimiento de BWIN, así que es el "
+            "momento de actuar antes del cierre.")
+
+    cerca = odds_movement.needs_fresh(pend["utc_date"])
+    st.fragment(_render, run_every=120 if cerca else None)()
+
+
 def _jornada_strength(show: pd.DataFrame, comp: str) -> pd.DataFrame:
     """Fuerza por celda de la tabla Jornada: una columna por mercado mostrado."""
     comp = config.strength_code(comp)  # Copa BetPlay: la fuerza de la Liga BetPlay
@@ -1106,6 +1186,11 @@ with tab_jornada:
         c2.metric("Over 2.5 promedio", f"{df['over_2_5'].mean():.0f}%")
         c3.metric("BTTS promedio", f"{df['btts'].mean():.0f}%")
         c4.metric("Con baja confianza", int(df["low_confidence"].sum()))
+
+        try:
+            _alertas_cuotas(df, comp_code)
+        except Exception as e:  # la alerta nunca debe tumbar la Jornada
+            st.caption(f"No se pudo revisar el movimiento de cuotas: {e}")
 
         st.divider()
 
@@ -3759,6 +3844,11 @@ def _pesos(v: float) -> str:
     return f"{'-' if round(v) < 0 else ''}${abs(round(v)):,.0f}"
 
 
+def _md(texto: str) -> str:
+    """Escapa el $ para st.markdown/st.success: dos $ seguidos se leen como fórmula."""
+    return texto.replace("$", "\\$")
+
+
 _MODOS_PAGO = {"Cuota": "Cuota", "Pago total": "Pago total (COP)", "Ganancia": "Ganancia (COP)"}
 
 
@@ -3985,12 +4075,252 @@ def _estado_calibracion(cal: dict) -> None:
 
 
 @st.fragment  # cambiar una casilla de acá no vuelve a ejecutar las otras pestañas
+@st.cache_data(ttl=30, show_spinner=False)
+def load_hedge_matches(fecha_iso: str) -> list:
+    from src import hedge_calculator as hc
+    return hc.matches_now(fecha_iso)
+
+
+@st.cache_data(ttl=30, show_spinner=False)
+def load_hedge_lines(game_id: int) -> pd.DataFrame:
+    from src import bet_analyzer as ba
+    return ba.lines(game_id)
+
+
+@st.cache_data(ttl=6 * 3600, show_spinner="Comparando con los partidos capturados en vivo...")
+def load_hedge_proposals(cuotas: tuple, meta: float) -> pd.DataFrame:
+    from src import hedge_calculator as hc
+    return hc.proposals(dict(cuotas), meta)
+
+
+@st.cache_data(ttl=6 * 3600, show_spinner="Simulando tu oferta en partidos parecidos...")
+def load_hedge_selection(claves: tuple, cuotas: tuple, montos: tuple, meta: float) -> dict | None:
+    from src import hedge_calculator as hc
+    return hc.selection_stats(list(claves), list(cuotas), list(montos), meta)
+
+
+# Mercados que se ofrecen para la contraoferta y para escribir la cuota de otra casa
+# (lista fija: así lo escrito no se pierde cuando BWIN cambia lo que publica).
+def _hedge_cover_labels(home: str, away: str) -> list[str]:
+    base = [f"Gana {home}", "Empate", f"Gana {away}", f"{home} o empate (1X)", f"{away} o empate (X2)",
+            "Cualquiera gana (12)", "Ambos marcan: sí", "Ambos marcan: no"]
+    for l in (0.5, 1.5, 2.5, 3.5, 4.5):
+        base += [f"Más de {l:g} goles", f"Menos de {l:g} goles"]
+    return base
+
+
+def render_hedge_calculator() -> None:
+    from src import bet_analyzer as ba
+    from src import hedge_calculator as hc
+
+    ayuda(titulo="ℹ️ Cómo leer esto · calculadora de cobertura", texto=(
+        "1. Elige el partido (por jugar o **en vivo**).\n"
+        "2. **Opciones propuestas:** cada mercado del partido con lo que pasó en los partidos capturados en vivo "
+        "cuya cuota al inicio se parecía a la de ahora, con la regla *cubrir apenas la contraoferta asegure la meta; "
+        "si nunca pasa, dejarla correr*.\n"
+        "3. Elige una o varias opciones (tu **oferta**), escribe la cuota que tomaste y el monto.\n"
+        "4. **Contraoferta ahora:** cuánto poner en cada mercado para que, salga lo que salga, la peor salida deje "
+        "la mayor ganancia posible. En vivo se actualiza sola cada minuto.\n\n"
+        "- **Cuota de otra casa:** si Rushbet, BetPlay u otra paga más por un mercado, escríbela: la contraoferta "
+        "usa la mejor. Así es como la contraoferta puede tener valor.\n"
+        "- **Honestidad del backtest (641 partidos, BWIN):** ninguna regla gana plata en total con una sola casa. "
+        "Las que más aciertan terminan en ganancia 80-90% de las veces, pero el resto se pierde completo y el "
+        "resultado total queda entre -3% y -10%. Cubrir sirve para asegurar cuando el partido va a tu favor, no "
+        "es ganancia gratis.\n"
+        "- Todo se liquida con el marcador de los **90 minutos**."))
+
+    c_dia, c_partido = st.columns([1, 3])
+    hoy = datetime.now(BOGOTA_TZ).date()
+    # Si hoy ya no queda nada por jugar ni en vivo, abre en mañana.
+    defecto = hoy if load_hedge_matches(hoy.isoformat()) else (pd.Timestamp(hoy) + pd.Timedelta(days=1)).date()
+    dia = c_dia.date_input("Día", value=defecto, key="hc_fecha")
+    partidos = load_hedge_matches(dia.isoformat())
+    if not partidos:
+        st.info("No hay partidos por jugar ni en vivo ese día en las ligas y copas del proyecto.")
+        return
+    por_id = {p["game_id"]: p for p in partidos}
+
+    def _nombre(i):
+        p = por_id[i]
+        estado = (f"🔴 {p['minute']:.0f}' {p['home_score']}-{p['away_score']}" if p["live"] and p.get("minute")
+                  else "🔴 En vivo" if p["live"] else format_bogota(p["utc_date"]))
+        return f"{p['home']} vs {p['away']} · {config.competition_name(p['competition'])} · {estado}"
+
+    gid = c_partido.selectbox("Partido", list(por_id), key=f"hc_partido_{dia.isoformat()}", format_func=_nombre)
+    p = por_id[gid]
+    home, away = p["home"], p["away"]
+    lineas = load_hedge_lines(gid)
+    cat = ba.markets(home, away)
+    precios = ba._price_table(lineas)
+    ahora = {k: (precios.get(cat[hc.label(k, home, away)].bwin) if cat[hc.label(k, home, away)].bwin else None)
+             for k, _ in hc.OPCIONES}
+    if not any(ahora.values()):
+        st.info("BWIN todavía no publica cuotas de este partido.")
+        return
+    meta = st.number_input("Cubrir cuando la contraoferta asegure al menos (% de lo apostado en la oferta)",
+                           min_value=0.0, max_value=50.0, value=2.0, step=0.5, key="hc_meta") / 100
+
+    # 1) Propuestas
+    st.markdown("#### Opciones propuestas para este partido")
+    if p["live"]:
+        st.caption("El partido ya empezó: estas cifras son para una oferta hecha al inicio, con las cuotas de BWIN "
+                   "de ahora como referencia. Si ya apostaste, elige abajo lo que tienes y escribe la cuota que tomaste.")
+    pr = load_hedge_proposals(tuple(sorted((k, float(v)) for k, v in ahora.items() if v)), meta)
+    if pr.empty:
+        st.info("Todavía no hay partidos capturados en vivo para comparar.")
+        return
+    st.dataframe(pd.DataFrame({
+        "Opción": pr["clave"].map(lambda k: hc.label(k, home, away)),
+        "Cuota BWIN": pr["cuota"].map("{:.2f}".format),
+        "Termina en ganancia": pr["pct_ganancia"].map("{:.0f}%".format),
+        "Resultado total": pr["roi"].map("{:+.1f}%".format),
+        "Se pudo cubrir": pr["pct_cubierta"].map("{:.0f}%".format),
+        "Minuto típico": pr["minuto"].map(lambda v: f"{v:.0f}'" if v == v and v is not None else "-"),
+        "Ganancia asegurada típica": pr["asegurado"].map(lambda v: f"{v:.0f}%" if v == v and v is not None else "-"),
+        "La contraoferta debe pagar": pr["cuota_min"].map(lambda v: f"≥ {v:.2f}" if v == v and v is not None else "-"),
+    }), hide_index=True, use_container_width=True)
+    st.caption(f"Cada fila: los {int(pr['n'].iloc[0])} partidos capturados en vivo con la cuota de inicio más parecida. "
+               "**Termina en ganancia** = cubrió con ganancia o, sin cubrir, la oferta ganó. **Resultado total** = "
+               "ganancia o pérdida sobre todo lo apostado (negativo = la casa gana a la larga). **La contraoferta "
+               "debe pagar** = cuota que necesita la apuesta contraria (o 1/Σ si son dos) para asegurar la meta.")
+
+    # 2) Selección
+    etiquetas = {hc.label(k, home, away): k for k, _ in hc.OPCIONES if ahora.get(k)}
+    defecto = [hc.label(pr["clave"].iloc[0], home, away)]
+    sel = st.multiselect("Tu oferta: una o varias opciones (se combinan sobre el mismo partido)", list(etiquetas),
+                         default=[d for d in defecto if d in etiquetas], key=f"hc_sel_{gid}")
+    if not sel:
+        st.info("Elige al menos una opción para empezar el análisis.")
+        return
+    base = pd.DataFrame({"Opción": sel, "Cuota tomada": [float(ahora[etiquetas[s]]) for s in sel],
+                         "Monto": [float(round(100000 / len(sel), -3))] * len(sel)})
+    ed = st.data_editor(base, hide_index=True, disabled=["Opción"], key=f"hc_ed_{gid}_{'|'.join(sel)}",
+                        column_config={"Cuota tomada": st.column_config.NumberColumn(min_value=1.01, format="%.2f"),
+                                       "Monto": st.column_config.NumberColumn(min_value=0.0, step=1000.0, format="$%.0f")})
+    ed = ed.dropna()
+    ed = ed[(ed["Cuota tomada"] > 1) & (ed["Monto"] > 0)]
+    if ed.empty:
+        st.info("Escribe una cuota mayor que 1 y un monto para cada opción.")
+        return
+    claves = [etiquetas[o] for o in ed["Opción"]]
+    cuotas, montos = [float(x) for x in ed["Cuota tomada"]], [float(x) for x in ed["Monto"]]
+    total = sum(montos)
+
+    # 3) Análisis: historial de la selección
+    st.markdown("#### Cómo le fue a esta oferta en partidos parecidos")
+    s = load_hedge_selection(tuple(claves), tuple(round(c, 2) for c in cuotas), tuple(round(m, -2) for m in montos), meta)
+    if s:
+        m1, m2, m3, m4 = st.columns(4)
+        m1.metric("Termina en ganancia", f"{s['pct_ganancia']:.0f}%")
+        m2.metric("Resultado total", f"{s['roi']:+.1f}%", help="Ganancia o pérdida sobre todo lo apostado (oferta + contraoferta).")
+        m3.metric("Se pudo cubrir", f"{s['pct_cubierta']:.0f}%")
+        m4.metric("Minuto típico de la cobertura", f"{s['minuto']:.0f}'" if s["minuto"] is not None else "-")
+        st.caption(f"Simulado en los {s['n']} partidos con las cuotas de inicio más parecidas, con la contraoferta "
+                   f"óptima en cada foto de 5 minutos y la meta de {meta:.1%}. Cuando no se pudo cubrir y la oferta "
+                   "perdió, se perdió todo lo apostado.")
+
+    # 4) Contraoferta ahora (en vivo se refresca sola)
+    labels_cub = _hedge_cover_labels(home, away)
+    with st.expander("✍️ Cuotas de otra casa para la contraoferta (opcional)"):
+        st.caption("Escribe la cuota de Rushbet, BetPlay u otra casa donde pague más que BWIN. Se usa la mejor de las dos.")
+        otras = st.data_editor(pd.DataFrame({"Mercado": labels_cub, "Otra casa": [float("nan")] * len(labels_cub)}),
+                               hide_index=True, disabled=["Mercado"], key=f"hc_otras_{gid}",
+                               column_config={"Otra casa": st.column_config.NumberColumn(min_value=1.01, format="%.2f")})
+    otra = {m: float(q) for m, q in zip(otras["Mercado"], pd.to_numeric(otras["Otra casa"], errors="coerce"))
+            if q == q and q > 1}
+    entradas = [(cat[o].mask, q, m) for o, q, m in zip(ed["Opción"], cuotas, montos)]
+
+    def _contraoferta():
+        partido = next((x for x in load_hedge_matches(dia.isoformat()) if x["game_id"] == gid), p)
+        h0, a0 = (int(partido["home_score"]), int(partido["away_score"])) if partido["live"] else (0, 0)
+        lin = load_hedge_lines(gid)
+        pt = ba._price_table(lin)
+        opciones, origen = [], {}
+        for etq in labels_cub:
+            mk = cat.get(etq)
+            if mk is None:
+                continue
+            qb = pt.get(mk.bwin) if mk.bwin else None
+            qo = otra.get(etq)
+            mejor = max([x for x in (qb, qo) if x] or [0])
+            if mejor > 1:
+                opciones.append((etq, mk.mask, mejor))
+                origen[etq] = ("Otra casa" if qo and (not qb or qo > qb) else "BWIN", qb)
+        st.markdown("#### Contraoferta ahora" + (f" · 🔴 {partido['minute']:.0f}' {h0}-{a0}"
+                                                 if partido["live"] and partido.get("minute") else ""))
+        sb = hc.sure_bet(opciones, h0, a0)
+        if sb:
+            st.success(f"💰 Hay una apuesta segura sin necesidad de oferta: las cuotas se cruzan y dejan "
+                       f"{sb['ganancia']:.1%} de lo apostado. Reparto: " + ", ".join(
+                           f"{k} {v:.0%} ({origen[k][0]})" for k, v in sb["montos"].items()))
+        r = hc.best_cover(entradas, opciones, h0, a0)
+        if r["montos"] and r["garantia"] >= meta * total:
+            st.success(f"✅ **Cubre ahora:** salga lo que salga ganas al menos {_md(_pesos(r['garantia']))} "
+                       f"({r['garantia'] / total:.1%} de la oferta).")
+        elif r["montos"]:
+            st.warning(f"⏳ **Todavía no:** con la mejor contraoferta de ahora, el peor caso queda en "
+                       f"{_md(_pesos(r['garantia']))} (sin cubrir: {_md(_pesos(r['sin_cubrir']))}). La regla espera a que asegure "
+                       f"{meta:.1%}.")
+        else:
+            st.info(f"Ninguna contraoferta mejora el peor caso ahora (sin cubrir: {_md(_pesos(r['sin_cubrir']))}).")
+        if r["montos"]:
+            st.dataframe(pd.DataFrame({
+                "Mercado": list(r["montos"]),
+                "Cuota": [f"{dict((o[0], o[2]) for o in opciones)[k]:.2f}" for k in r["montos"]],
+                "Casa": [origen[k][0] for k in r["montos"]],
+                "Apostar": [_pesos(round(v, -3)) for v in r["montos"].values()],
+            }), hide_index=True, use_container_width=True)
+        if len(claves) == 1 and hc.min_cover_odds(claves[0], cuotas[0], meta):
+            st.caption(f"Con una sola oferta, la contraria tiene que pagar **≥ {hc.min_cover_odds(claves[0], cuotas[0], meta):.2f}** "
+                       f"(o 1/Σ si son dos apuestas) para asegurar {meta:.1%}.")
+        # Escenarios: probabilidad de cada marcador final todavía posible
+        matriz = hc.live_matrix(lin, h0, a0) if (h0, a0) != (0, 0) or partido["live"] else None
+        if matriz is None:
+            imp = ba.implied_matrix(lin) if not lin.empty else None
+            matriz = imp[0] if imp else None
+        cub = [(dict((o[0], o[1]) for o in opciones)[k], dict((o[0], o[2]) for o in opciones)[k], v)
+               for k, v in r["montos"].items()]
+        nombres = list(ed["Opción"]) + list(r["montos"])
+        todas = entradas + cub
+        grupos = {}
+        for h in range(ba.N):
+            for a in range(ba.N):
+                if h < h0 or a < a0:
+                    continue
+                pr_ = float(matriz[h, a]) if matriz is not None else None
+                ganan = " + ".join(n for n, (mk, _, _) in zip(nombres, todas) if mk[h, a]) or "Ninguna"
+                g = grupos.setdefault(ganan, {"prob": 0.0, "sin": hc.outcome_net(entradas, [], h, a),
+                                              "con": hc.outcome_net(entradas, cub, h, a)})
+                g["prob"] += pr_ or 0.0
+        esc = pd.DataFrame([{"Ganan": k, **v} for k, v in grupos.items()]).sort_values("prob", ascending=False)
+        esc = esc[esc["prob"] > 0.001] if matriz is not None else esc
+        st.dataframe(pd.DataFrame({
+            "Ganan": esc["Ganan"],
+            "Probabilidad": esc["prob"].map("{:.1%}".format) if matriz is not None else "-",
+            "Sin contraoferta": esc["sin"].map(_pesos),
+            "Con la contraoferta": esc["con"].map(_pesos),
+        }), hide_index=True, use_container_width=True)
+        st.caption("Probabilidad de cada salida según las cuotas de BWIN de este momento (en vivo, con los goles que "
+                   "faltan desde el marcador actual). Montos redondeados a $1.000: la ganancia real puede variar unos pesos.")
+
+    st.fragment(_contraoferta, run_every=60 if p["live"] else None)()
+
+
 def render_bet_analyzer_tab() -> None:
+    st.title("🧮 Analizador de cuotas")
+    vista = st.segmented_control("Vista", ["🎯 Oferta y contraoferta", "🛡️ Calculadora de cobertura"],
+                                 default="🎯 Oferta y contraoferta", key="an_vista", label_visibility="collapsed")
+    if vista == "🛡️ Calculadora de cobertura":
+        render_hedge_calculator()
+    else:
+        _render_analyzer_main()
+
+
+def _render_analyzer_main() -> None:
     from src import bet_analyzer as ba
 
     cal = ba.calibration()
 
-    st.title("🧮 Analizador de cuotas")
     ayuda(titulo="ℹ️ Cómo leer esto · analizador de cuotas", texto=(
         "Elige un partido, arma tu **apuesta principal** y una o varias **contraofertas** del mismo partido. La "
         "ventana calcula la probabilidad de cada marcador y te dice en cuáles ganas, en cuáles no, y cuánta plata "

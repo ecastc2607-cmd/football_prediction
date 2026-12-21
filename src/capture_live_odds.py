@@ -351,6 +351,8 @@ def capture_prematch(games: list[dict]) -> int:
     limite = ahora + timedelta(hours=PREMATCH_HOURS)
     ids = {v: k for k, v in scores365.COMPETITION_IDS.items()}
     por_comp: dict[str, set[str]] = {}
+    from .odds_movement import FRESCA_DESDE_MIN, FRESCA_MAX_AGE_MIN
+    frescas: set[tuple[str, str]] = set()  # (competición, día) con un partido por empezar pronto
     for g in games:
         inicio = scores365._utc(g.get("startTime"))
         code = ids.get(g.get("competitionId"))
@@ -359,12 +361,19 @@ def capture_prematch(games: list[dict]) -> int:
         t = datetime.strptime(inicio, "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=timezone.utc)
         if ahora < t <= limite:
             por_comp.setdefault(code, set()).add(t.strftime("%Y-%m-%d"))
+            if t - ahora <= timedelta(minutes=FRESCA_DESDE_MIN):
+                frescas.add((code, t.strftime("%Y-%m-%d")))
     total = 0
     for code, dias in por_comp.items():
         for dia in dias:
             desde = f"{dia}T00:00:00Z"
             hasta = (datetime.strptime(dia, "%Y-%m-%d") + timedelta(days=1)).strftime("%Y-%m-%dT00:00:00Z")
-            filas, _, _ = odds_api.get_odds_table(code, desde, hasta, paid_fallback=False)
+            # En los últimos FRESCA_DESDE_MIN min antes del inicio, cuota fresca en
+            # cada corrida: deja foto en la marca de los 30 min (revisión previa
+            # al cierre, alerta de la Jornada) y en el cierre real.
+            filas, _, _ = odds_api.get_odds_table(
+                code, desde, hasta, paid_fallback=False,
+                max_age_minutes=FRESCA_MAX_AGE_MIN if (code, dia) in frescas else None)
             total += len(filas)
     return total
 

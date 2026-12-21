@@ -253,11 +253,14 @@ def _event_row(event: dict, meta: dict) -> dict:
 
 
 def get_odds_table(competition_code: str, date_from_utc: str, date_to_utc: str,
-                   api_key: str = "", paid_fallback: bool = True) -> tuple[list[dict], int | None, str | None]:
+                   api_key: str = "", paid_fallback: bool = True,
+                   max_age_minutes: float | None = None) -> tuple[list[dict], int | None, str | None]:
     """(eventos, créditos_restantes, error). Cada evento es un dict con
     home_team/away_team/commence_time (lo que usa find_event) y las mejores
     cuotas. Si la misma ventana se consultó hace menos de SNAPSHOT_MAX_AGE_HOURS,
-    sale del historial sin gastar créditos."""
+    sale del historial sin gastar créditos. `max_age_minutes` cambia cuánto
+    vale una foto reciente de 365scores (por defecto SCORES365_MAX_AGE_MINUTES;
+    más corto cerca del inicio, para la revisión de 30 min antes)."""
     import pandas as pd  # local: el resto del módulo no depende de pandas
 
     ahora = pd.Timestamp.now(tz="UTC")
@@ -270,7 +273,7 @@ def get_odds_table(competition_code: str, date_from_utc: str, date_to_utc: str,
         propias = hist[(hist["competition"] == competition_code) & (hist["window_from"] == date_from_utc)
                        & (hist["window_to"] == date_to_utc) & (hist["source"] == scores365.SOURCE)]
         if not propias.empty and ahora - pd.Timestamp(propias["fetched_at"].max()) < pd.Timedelta(
-                minutes=SCORES365_MAX_AGE_MINUTES):
+                minutes=SCORES365_MAX_AGE_MINUTES if max_age_minutes is None else max_age_minutes):
             # Solo se guardan las cuotas que cambiaron: la vigente de cada
             # partido es su última fila.
             vigentes = propias.sort_values("fetched_at").drop_duplicates("event_id", keep="last")
