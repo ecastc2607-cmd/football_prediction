@@ -10301,3 +10301,37 @@ fetched_at,competition,game_id,utc_date,home_team,away_team,side,stat_id,group,n
 2026-12-21T17:00:49Z,PD,4750750,2026-12-21T20:00:00Z,Athletic Bilbao,Real Betis,away,171,2,Saques de Esquina,5.26,Últimos 23 partidos
 2026-12-21T17:00:49Z,PD,4750750,2026-12-21T20:00:00Z,Athletic Bilbao,Real Betis,away,174,2,Tarjetas,1.83,Últimos 23 partidos
 2026-12-21T17:00:49Z,PD,4750750,2026-12-21T20:00:00Z,Athletic Bilbao,Real Betis,away,175,2,Penales convertidos/penales ejecutados,3/3,Últimos 23 partidos
+2026-12-21T17:45:37Z,PPL,4757235,2026-12-21T20:45:00Z,Famalicão,FC Porto,home,141,1,Partidos ganados,4 (25%),Últimos 16 partidos
+2026-12-21T17:45:37Z,PPL,4757235,2026-12-21T20:45:00Z,Famalicão,FC Porto,home,142,1,Ambos equipos marcaron,8 (50%),Últimos 16 partidos
+2026-12-21T17:45:37Z,PPL,4757235,2026-12-21T20:45:00Z,Famalicão,FC Porto,home,143,1,Más de 2.5 goles,10 (62%),Últimos 16 partidos
+2026-12-21T17:45:37Z,PPL,4757235,2026-12-21T20:45:00Z,Famalicão,FC Porto,home,144,1,Marcó primero,8 (50%),Últimos 16 partidos
+2026-12-21T17:45:37Z,PPL,4757235,2026-12-21T20:45:00Z,Famalicão,FC Porto,home,146,1,Recibió gol primero,7 (44%),Últimos 16 partidos
+2026-12-21T17:45:37Z,PPL,4757235,2026-12-21T20:45:00Z,Famalicão,FC Porto,home,148,1,Empató o Ganó,10 (62%),Últimos 16 partidos
+2026-12-21T17:45:37Z,PPL,4757235,2026-12-21T20:45:00Z,Famalicão,FC Porto,home,149,1,Vencedor al entretiempo,5 (31%),Últimos 16 partidos
+2026-12-21T17:45:37Z,PPL,4757235,2026-12-21T20:45:00Z,Famalicão,FC Porto,home,150,1,Valla invicta,4 (25%),Últimos 16 partidos
+2026-12-21T17:45:37Z,PPL,4757235,2026-12-21T20:45:00Z,Famalicão,FC Porto,home,153,2,Goles convertidos,1.38,Últimos 16 partidos
+2026-12-21T17:45:37Z,PPL,4757235,2026-12-21T20:45:00Z,Famalicão,FC Porto,home,156,2,Goles recibidos,1.5,Últimos 16 partidos
+2026-12-21T17:45:37Z,PPL,4757235,2026-12-21T20:45:00Z,Famalicão,FC Porto,home,159,2,Goles esperados,0.88,Últimos 16 partidos
+2026-12-21T17:45:37Z,PPL,4757235,2026-12-21T20:45:00Z,Famalicão,FC Porto,home,162,2,Goles esperados recibidos,1.4,Últimos 16 partidos
+2026-12-21T17:45:37Z,PPL,4757235,2026-12-21T20:45:00Z,Famalicão,FC Porto,home,165,2,Remates,9.75,Últimos 16 partidos
+2026-12-21T17:45:37Z,PPL,4757235,2026-12-21T20:45:00Z,Famalicão,FC Porto,home,168,2,Remates al arco,3.56,Últimos 16 partidos
+2026-12-21T17:45:37Z,PPL,4757235,2026-12-21T20:45:00Z,Famalicão,FC Porto,home,171,2,Saques de Esquina,4.56,Últimos 16 partidos
+2026-12-21T17:45:37Z,PPL,4757235,2026-12-21T20:45:00Z,Famalicão,FC Porto,home,174,2,Tarjetas,2.25,Últimos 16 partidos
+2026-12-21T17:45:37Z,PPL,4757235,2026-12-21T20:45:00Z,Famalicão,FC Porto,home,175,2,Penales convertidos/penales ejecutados,4/4,Últimos 16 partidos
+2026-12-21T17:45:37Z,PPL,4757235,2026-12-21T20:45:00Z,Famalicão,FC Porto,away,141,1,Partidos ganados,19 (83%),Últimos 23 partidos
+2026-12-21T17:45:37Z,PPL,4757235,2026-12-21T20:45:00Z,Famalicão,FC Porto,away,142,1,Ambos equipos marcaron,11 (48%),Últimos 23 partidos
+2026-12-21T17:45:37Z,PPL,4757235,2026-12-21T20:45:00Z,Famalicão,FC Porto,away,143,1,Más de 2.5 goles,13 (57%),Últimos 23 partidos
+2026-12-21T17:45:37Z,PPL,4757235,2026-12-21T20:45:00Z,Famalicão,FC Porto,away,144,1,Marcó primero,16 (70%),Últimos 23 partidos
+2026-12-21T17:45:37Z,PPL,4757235,2026-12-21T20:45:00Z,Famalicão,FC Porto,away,146,1,Recibió gol primero,7 (30%),Últimos 23 partidos
+2026-12-21T17:45:37Z,PPL,4757235,2026-12-21T20:45:00Z,Famalicão,FC Porto,away,148,1,Empató o Ganó,21 (91%),Últimos 23 partidos
+2026-12-21T17:45:37Z,PPL,4757235,2026-12-21T20:45:00Z,Famalicão,FC Porto,away,149,1,Vencedor al entretiempo,11 (48%),Últimos 23 partidos
+2026-12-21T17:45:37Z,PPL,4757235,2026-12-21T20:45:00Z,Famalicão,FC Porto,away,150,1,Valla invicta,11 (48%),Últimos 23 partidos
+2026-12-21T17:45:37Z,PPL,4757235,2026-12-21T20:45:00Z,Famalicão,FC Porto,away,153,2,Goles convertidos,2.09,Últimos 23 partidos
+2026-12-21T17:45:37Z,PPL,4757235,2026-12-21T20:45:00Z,Famalicão,FC Porto,away,156,2,Goles recibidos,0.7,Últimos 23 partidos
+2026-12-21T17:45:37Z,PPL,4757235,2026-12-21T20:45:00Z,Famalicão,FC Porto,away,159,2,Goles esperados,1.92,Últimos 23 partidos
+2026-12-21T17:45:37Z,PPL,4757235,2026-12-21T20:45:00Z,Famalicão,FC Porto,away,162,2,Goles esperados recibidos,0.97,Últimos 23 partidos
+2026-12-21T17:45:37Z,PPL,4757235,2026-12-21T20:45:00Z,Famalicão,FC Porto,away,165,2,Remates,15.55,Últimos 23 partidos
+2026-12-21T17:45:37Z,PPL,4757235,2026-12-21T20:45:00Z,Famalicão,FC Porto,away,168,2,Remates al arco,5.73,Últimos 23 partidos
+2026-12-21T17:45:37Z,PPL,4757235,2026-12-21T20:45:00Z,Famalicão,FC Porto,away,171,2,Saques de Esquina,5.73,Últimos 23 partidos
+2026-12-21T17:45:37Z,PPL,4757235,2026-12-21T20:45:00Z,Famalicão,FC Porto,away,174,2,Tarjetas,1.91,Últimos 23 partidos
+2026-12-21T17:45:37Z,PPL,4757235,2026-12-21T20:45:00Z,Famalicão,FC Porto,away,175,2,Penales convertidos/penales ejecutados,5/5,Últimos 23 partidos
