@@ -43236,3 +43236,14 @@ game_id,side,minute,added_time,half,type,subtype,player
 4757238,away,65.0,0,2,Goal,Field Goal,Claudio Echeverri
 4757238,home,84.0,0,2,Goal,Field Goal,Malik Sellouki
 4757238,away,86.0,0,2,Goal,Field Goal,Georgiy Sudakov
+4741947,away,9.0,0,1,Goal,Field Goal,Alysson
+4741947,away,21.0,0,1,Yellow Card,,John McGinn
+4741947,home,36.0,0,1,Yellow Card,,Levi Colwill
+4741947,away,36.0,0,1,Yellow Card,,Zion Suzuki
+4741947,away,37.0,0,1,Goal,Field Goal,Alysson
+4741947,away,42.0,0,1,Yellow Card,,João Gomes
+4741947,home,50.0,0,2,Goal Disallowed,Var,Danny Welbeck
+4741947,away,55.0,0,2,Red Card,Second Yellow Card,João Gomes
+4741947,away,68.0,0,2,Yellow Card,,Alysson
+4741947,home,75.0,0,2,Goal Disallowed,Var,João Pedro
+4741947,home,90.0,7,2,Yellow Card,,Valentin Barco
