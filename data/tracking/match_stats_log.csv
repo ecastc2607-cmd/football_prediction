@@ -7791,3 +7791,875 @@ SA,2026,16.0,2026-12-20T19:45:00Z,Atalanta BC,SSC Napoli,Atalanta BC,True,1.0,7.
 SA,2026,16.0,2026-12-20T19:45:00Z,Atalanta BC,SSC Napoli,SSC Napoli,False,7.0,9.0,0.0,0.0,46.0,5.0,18.0,1.0,2.0
 PD,2026,17.0,2026-12-20T20:00:00Z,RC Deportivo La Coruña,Real Madrid CF,RC Deportivo La Coruña,True,4.0,17.0,3.0,0.0,44.0,7.0,14.0,1.0,3.0
 PD,2026,17.0,2026-12-20T20:00:00Z,RC Deportivo La Coruña,Real Madrid CF,Real Madrid CF,False,6.0,10.0,2.0,0.0,56.0,6.0,14.0,2.0,7.0
+PPL,2025,1.0,2025-08-08T19:15:00Z,Casa Pia AC,Sporting Clube de Portugal,Casa Pia AC,True,2.0,14.0,4.0,0.0,33.0,2.0,7.0,1.0,8.0
+PPL,2025,1.0,2025-08-08T19:15:00Z,Casa Pia AC,Sporting Clube de Portugal,Sporting Clube de Portugal,False,9.0,11.0,1.0,0.0,67.0,12.0,27.0,1.0,2.0
+PPL,2025,1.0,2025-08-09T14:30:00Z,CD Nacional,Gil Vicente FC,CD Nacional,True,14.0,21.0,3.0,0.0,60.0,3.0,14.0,4.0,0.0
+PPL,2025,1.0,2025-08-09T14:30:00Z,CD Nacional,Gil Vicente FC,Gil Vicente FC,False,6.0,16.0,6.0,0.0,40.0,2.0,12.0,1.0,3.0
+PPL,2025,1.0,2025-08-09T19:30:00Z,FC Arouca,AVS,FC Arouca,True,4.0,13.0,2.0,0.0,53.0,4.0,9.0,0.0,1.0
+PPL,2025,1.0,2025-08-09T19:30:00Z,FC Arouca,AVS,AVS,False,5.0,17.0,0.0,0.0,47.0,2.0,15.0,1.0,1.0
+PPL,2025,1.0,2025-08-10T16:00:00Z,FC Famalicão,CD Santa Clara,FC Famalicão,True,2.0,20.0,4.0,0.0,46.0,3.0,6.0,0.0,2.0
+PPL,2025,1.0,2025-08-10T16:00:00Z,FC Famalicão,CD Santa Clara,CD Santa Clara,False,3.0,15.0,2.0,0.0,54.0,2.0,7.0,0.0,0.0
+PPL,2025,1.0,2025-08-10T19:30:00Z,Sporting Clube de Braga,CD Tondela,Sporting Clube de Braga,True,5.0,10.0,1.0,0.0,68.0,6.0,8.0,3.0,3.0
+PPL,2025,1.0,2025-08-10T19:30:00Z,Sporting Clube de Braga,CD Tondela,CD Tondela,False,3.0,9.0,3.0,0.0,32.0,3.0,7.0,6.0,3.0
+PPL,2025,1.0,2025-08-10T19:30:00Z,Moreirense FC,FC Alverca,Moreirense FC,True,6.0,15.0,3.0,0.0,58.0,3.0,10.0,1.0,1.0
+PPL,2025,1.0,2025-08-10T19:30:00Z,Moreirense FC,FC Alverca,FC Alverca,False,2.0,5.0,1.0,0.0,42.0,2.0,7.0,0.0,1.0
+PPL,2025,1.0,2025-08-11T17:45:00Z,GD Estoril Praia,CF Estrela da Amadora,GD Estoril Praia,True,4.0,13.0,4.0,0.0,65.0,3.0,8.0,1.0,4.0
+PPL,2025,1.0,2025-08-11T17:45:00Z,GD Estoril Praia,CF Estrela da Amadora,CF Estrela da Amadora,False,4.0,16.0,1.0,0.0,35.0,5.0,9.0,3.0,3.0
+PPL,2025,1.0,2025-08-11T19:45:00Z,FC Porto,Vitória SC,FC Porto,True,7.0,18.0,1.0,0.0,50.0,9.0,17.0,2.0,2.0
+PPL,2025,1.0,2025-08-11T19:45:00Z,FC Porto,Vitória SC,Vitória SC,False,4.0,9.0,3.0,0.0,50.0,2.0,10.0,2.0,6.0
+PPL,2025,2.0,2025-08-15T14:45:00Z,AVS,Casa Pia AC,AVS,True,1.0,20.0,4.0,0.0,51.0,3.0,10.0,2.0,3.0
+PPL,2025,2.0,2025-08-15T14:45:00Z,AVS,Casa Pia AC,Casa Pia AC,False,3.0,20.0,5.0,0.0,49.0,5.0,10.0,0.0,3.0
+PPL,2025,2.0,2025-08-16T14:30:00Z,CD Tondela,FC Famalicão,CD Tondela,True,2.0,17.0,0.0,0.0,49.0,4.0,15.0,2.0,3.0
+PPL,2025,2.0,2025-08-16T14:30:00Z,CD Tondela,FC Famalicão,FC Famalicão,False,7.0,19.0,1.0,0.0,51.0,5.0,14.0,1.0,4.0
+PPL,2025,2.0,2025-08-16T17:00:00Z,Vitória SC,GD Estoril Praia,Vitória SC,True,4.0,18.0,4.0,0.0,55.0,4.0,16.0,4.0,4.0
+PPL,2025,2.0,2025-08-16T17:00:00Z,Vitória SC,GD Estoril Praia,GD Estoril Praia,False,2.0,17.0,3.0,0.0,45.0,5.0,11.0,3.0,1.0
+PPL,2025,2.0,2025-08-16T19:30:00Z,CF Estrela da Amadora,Sport Lisboa e Benfica,CF Estrela da Amadora,True,5.0,14.0,3.0,0.0,43.0,2.0,15.0,1.0,2.0
+PPL,2025,2.0,2025-08-16T19:30:00Z,CF Estrela da Amadora,Sport Lisboa e Benfica,Sport Lisboa e Benfica,False,4.0,23.0,3.0,0.0,57.0,3.0,14.0,1.0,2.0
+PPL,2025,2.0,2025-08-17T14:30:00Z,Rio Ave FC,CD Nacional,Rio Ave FC,True,6.0,16.0,2.0,0.0,62.0,9.0,20.0,0.0,5.0
+PPL,2025,2.0,2025-08-17T14:30:00Z,Rio Ave FC,CD Nacional,CD Nacional,False,6.0,18.0,3.0,1.0,38.0,6.0,13.0,0.0,8.0
+PPL,2025,2.0,2025-08-17T17:00:00Z,FC Alverca,Sporting Clube de Braga,FC Alverca,True,1.0,15.0,2.0,0.0,33.0,3.0,12.0,2.0,3.0
+PPL,2025,2.0,2025-08-17T17:00:00Z,FC Alverca,Sporting Clube de Braga,Sporting Clube de Braga,False,5.0,6.0,1.0,0.0,67.0,6.0,12.0,0.0,2.0
+PPL,2025,2.0,2025-08-17T17:00:00Z,CD Santa Clara,Moreirense FC,CD Santa Clara,True,3.0,20.0,4.0,0.0,58.0,3.0,12.0,2.0,1.0
+PPL,2025,2.0,2025-08-17T17:00:00Z,CD Santa Clara,Moreirense FC,Moreirense FC,False,0.0,18.0,5.0,0.0,42.0,2.0,5.0,2.0,3.0
+PPL,2025,2.0,2025-08-17T19:30:00Z,Sporting Clube de Portugal,FC Arouca,Sporting Clube de Portugal,True,6.0,7.0,1.0,0.0,57.0,10.0,19.0,2.0,1.0
+PPL,2025,2.0,2025-08-17T19:30:00Z,Sporting Clube de Portugal,FC Arouca,FC Arouca,False,1.0,7.0,0.0,1.0,43.0,1.0,7.0,1.0,4.0
+PPL,2025,2.0,2025-08-18T19:15:00Z,Gil Vicente FC,FC Porto,Gil Vicente FC,True,1.0,9.0,2.0,0.0,41.0,2.0,14.0,0.0,2.0
+PPL,2025,2.0,2025-08-18T19:15:00Z,Gil Vicente FC,FC Porto,FC Porto,False,5.0,20.0,4.0,0.0,59.0,4.0,15.0,1.0,1.0
+PPL,2025,3.0,2025-08-23T15:00:00Z,Moreirense FC,Vitória SC,Moreirense FC,True,3.0,17.0,5.0,0.0,48.0,4.0,10.0,0.0,4.0
+PPL,2025,3.0,2025-08-23T15:00:00Z,Moreirense FC,Vitória SC,Vitória SC,False,7.0,17.0,2.0,0.0,52.0,4.0,11.0,2.0,2.0
+PPL,2025,3.0,2025-08-23T17:00:00Z,CD Nacional,Sporting Clube de Portugal,CD Nacional,True,3.0,18.0,2.0,1.0,26.0,2.0,3.0,1.0,2.0
+PPL,2025,3.0,2025-08-23T17:00:00Z,CD Nacional,Sporting Clube de Portugal,Sporting Clube de Portugal,False,13.0,7.0,2.0,0.0,74.0,7.0,27.0,1.0,0.0
+PPL,2025,3.0,2025-08-23T19:30:00Z,FC Arouca,Rio Ave FC,FC Arouca,True,4.0,13.0,3.0,0.0,56.0,6.0,14.0,0.0,3.0
+PPL,2025,3.0,2025-08-23T19:30:00Z,FC Arouca,Rio Ave FC,Rio Ave FC,False,2.0,17.0,2.0,0.0,44.0,7.0,15.0,0.0,3.0
+PPL,2025,3.0,2025-08-23T19:30:00Z,Sport Lisboa e Benfica,CD Tondela,Sport Lisboa e Benfica,True,13.0,10.0,2.0,0.0,66.0,12.0,21.0,1.0,4.0
+PPL,2025,3.0,2025-08-23T19:30:00Z,Sport Lisboa e Benfica,CD Tondela,CD Tondela,False,2.0,12.0,2.0,0.0,34.0,4.0,9.0,1.0,7.0
+PPL,2025,3.0,2025-08-24T14:30:00Z,FC Famalicão,Gil Vicente FC,FC Famalicão,True,2.0,17.0,3.0,0.0,45.0,3.0,11.0,2.0,8.0
+PPL,2025,3.0,2025-08-24T14:30:00Z,FC Famalicão,Gil Vicente FC,Gil Vicente FC,False,9.0,18.0,1.0,0.0,55.0,8.0,20.0,3.0,3.0
+PPL,2025,3.0,2025-08-24T17:00:00Z,FC Porto,Casa Pia AC,FC Porto,True,7.0,11.0,3.0,0.0,65.0,7.0,20.0,3.0,0.0
+PPL,2025,3.0,2025-08-24T17:00:00Z,FC Porto,Casa Pia AC,Casa Pia AC,False,2.0,8.0,1.0,0.0,35.0,0.0,7.0,0.0,3.0
+PPL,2025,3.0,2025-08-24T19:30:00Z,Sporting Clube de Braga,AVS,Sporting Clube de Braga,True,11.0,9.0,2.0,0.0,76.0,5.0,21.0,2.0,0.0
+PPL,2025,3.0,2025-08-24T19:30:00Z,Sporting Clube de Braga,AVS,AVS,False,3.0,12.0,3.0,0.0,24.0,2.0,4.0,0.0,3.0
+PPL,2025,3.0,2025-08-25T19:15:00Z,CF Estrela da Amadora,FC Alverca,CF Estrela da Amadora,True,6.0,18.0,4.0,1.0,56.0,6.0,19.0,0.0,0.0
+PPL,2025,3.0,2025-08-25T19:15:00Z,CF Estrela da Amadora,FC Alverca,FC Alverca,False,2.0,24.0,4.0,1.0,44.0,2.0,6.0,1.0,4.0
+PPL,2025,4.0,2025-08-29T19:15:00Z,Gil Vicente FC,Moreirense FC,Gil Vicente FC,True,4.0,18.0,1.0,0.0,46.0,4.0,12.0,0.0,0.0
+PPL,2025,4.0,2025-08-29T19:15:00Z,Gil Vicente FC,Moreirense FC,Moreirense FC,False,3.0,12.0,2.0,0.0,54.0,0.0,10.0,1.0,2.0
+PPL,2025,4.0,2025-08-30T14:30:00Z,Casa Pia AC,CD Nacional,Casa Pia AC,True,2.0,13.0,2.0,0.0,62.0,3.0,9.0,0.0,0.0
+PPL,2025,4.0,2025-08-30T14:30:00Z,Casa Pia AC,CD Nacional,CD Nacional,False,3.0,22.0,3.0,0.0,38.0,2.0,9.0,1.0,3.0
+PPL,2025,4.0,2025-08-30T17:00:00Z,AVS,FC Famalicão,AVS,True,5.0,16.0,1.0,0.0,45.0,3.0,13.0,2.0,2.0
+PPL,2025,4.0,2025-08-30T17:00:00Z,AVS,FC Famalicão,FC Famalicão,False,9.0,18.0,4.0,1.0,55.0,3.0,11.0,0.0,3.0
+PPL,2025,4.0,2025-08-30T17:00:00Z,Vitória SC,FC Arouca,Vitória SC,True,2.0,15.0,4.0,0.0,54.0,3.0,12.0,4.0,2.0
+PPL,2025,4.0,2025-08-30T17:00:00Z,Vitória SC,FC Arouca,FC Arouca,False,2.0,17.0,4.0,0.0,46.0,3.0,9.0,0.0,2.0
+PPL,2025,4.0,2025-08-30T19:30:00Z,Sporting Clube de Portugal,FC Porto,Sporting Clube de Portugal,True,5.0,8.0,3.0,0.0,59.0,3.0,20.0,2.0,5.0
+PPL,2025,4.0,2025-08-30T19:30:00Z,Sporting Clube de Portugal,FC Porto,FC Porto,False,3.0,15.0,5.0,0.0,41.0,7.0,14.0,1.0,3.0
+PPL,2025,4.0,2025-08-31T14:30:00Z,CD Tondela,GD Estoril Praia,CD Tondela,True,3.0,8.0,1.0,0.0,51.0,4.0,14.0,9.0,3.0
+PPL,2025,4.0,2025-08-31T14:30:00Z,CD Tondela,GD Estoril Praia,GD Estoril Praia,False,4.0,11.0,3.0,0.0,49.0,5.0,21.0,1.0,2.0
+PPL,2025,4.0,2025-08-31T17:00:00Z,FC Alverca,Sport Lisboa e Benfica,FC Alverca,True,5.0,12.0,4.0,0.0,47.0,7.0,11.0,0.0,0.0
+PPL,2025,4.0,2025-08-31T17:00:00Z,FC Alverca,Sport Lisboa e Benfica,Sport Lisboa e Benfica,False,2.0,18.0,5.0,1.0,53.0,2.0,6.0,0.0,6.0
+PPL,2025,4.0,2025-08-31T19:30:00Z,CD Santa Clara,CF Estrela da Amadora,CD Santa Clara,True,8.0,13.0,2.0,0.0,55.0,3.0,13.0,2.0,0.0
+PPL,2025,4.0,2025-08-31T19:30:00Z,CD Santa Clara,CF Estrela da Amadora,CF Estrela da Amadora,False,0.0,11.0,2.0,0.0,45.0,0.0,3.0,0.0,3.0
+PPL,2025,4.0,2025-08-31T19:30:00Z,Rio Ave FC,Sporting Clube de Braga,Rio Ave FC,True,1.0,13.0,3.0,0.0,28.0,3.0,5.0,3.0,6.0
+PPL,2025,4.0,2025-08-31T19:30:00Z,Rio Ave FC,Sporting Clube de Braga,Sporting Clube de Braga,False,7.0,12.0,2.0,0.0,72.0,9.0,20.0,1.0,1.0
+PPL,2025,3.0,2025-09-06T19:30:00Z,GD Estoril Praia,CD Santa Clara,GD Estoril Praia,True,5.0,16.0,4.0,0.0,60.0,4.0,15.0,0.0,3.0
+PPL,2025,3.0,2025-09-06T19:30:00Z,GD Estoril Praia,CD Santa Clara,CD Santa Clara,False,7.0,11.0,1.0,0.0,40.0,4.0,16.0,4.0,4.0
+PPL,2025,5.0,2025-09-12T19:15:00Z,FC Alverca,CD Tondela,FC Alverca,True,5.0,13.0,1.0,0.0,49.0,4.0,12.0,0.0,7.0
+PPL,2025,5.0,2025-09-12T19:15:00Z,FC Alverca,CD Tondela,CD Tondela,False,6.0,15.0,2.0,0.0,51.0,6.0,14.0,2.0,3.0
+PPL,2025,5.0,2025-09-12T19:15:00Z,Sport Lisboa e Benfica,CD Santa Clara,Sport Lisboa e Benfica,True,4.0,8.0,1.0,0.0,78.0,7.0,19.0,2.0,5.0
+PPL,2025,5.0,2025-09-12T19:15:00Z,Sport Lisboa e Benfica,CD Santa Clara,CD Santa Clara,False,5.0,11.0,1.0,1.0,22.0,5.0,9.0,0.0,6.0
+PPL,2025,5.0,2025-09-13T14:30:00Z,Moreirense FC,Rio Ave FC,Moreirense FC,True,7.0,12.0,1.0,0.0,54.0,8.0,15.0,3.0,4.0
+PPL,2025,5.0,2025-09-13T14:30:00Z,Moreirense FC,Rio Ave FC,Rio Ave FC,False,3.0,13.0,0.0,0.0,46.0,4.0,15.0,3.0,5.0
+PPL,2025,5.0,2025-09-13T14:30:00Z,GD Estoril Praia,AVS,GD Estoril Praia,True,1.0,11.0,5.0,0.0,50.0,5.0,15.0,2.0,3.0
+PPL,2025,5.0,2025-09-13T14:30:00Z,GD Estoril Praia,AVS,AVS,False,5.0,11.0,2.0,0.0,50.0,4.0,12.0,6.0,2.0
+PPL,2025,5.0,2025-09-13T17:00:00Z,FC Porto,CD Nacional,FC Porto,True,5.0,6.0,2.0,0.0,69.0,5.0,11.0,3.0,1.0
+PPL,2025,5.0,2025-09-13T17:00:00Z,FC Porto,CD Nacional,CD Nacional,False,5.0,14.0,4.0,0.0,31.0,1.0,6.0,1.0,4.0
+PPL,2025,5.0,2025-09-13T19:30:00Z,FC Famalicão,Sporting Clube de Portugal,FC Famalicão,True,5.0,22.0,4.0,0.0,43.0,3.0,9.0,2.0,2.0
+PPL,2025,5.0,2025-09-13T19:30:00Z,FC Famalicão,Sporting Clube de Portugal,Sporting Clube de Portugal,False,4.0,17.0,3.0,0.0,57.0,4.0,9.0,6.0,2.0
+PPL,2025,5.0,2025-09-14T14:30:00Z,CF Estrela da Amadora,Vitória SC,CF Estrela da Amadora,True,3.0,10.0,2.0,0.0,60.0,1.0,10.0,0.0,4.0
+PPL,2025,5.0,2025-09-14T14:30:00Z,CF Estrela da Amadora,Vitória SC,Vitória SC,False,2.0,11.0,0.0,0.0,40.0,6.0,14.0,0.0,1.0
+PPL,2025,5.0,2025-09-14T17:00:00Z,FC Arouca,Casa Pia AC,FC Arouca,True,7.0,18.0,2.0,0.0,66.0,3.0,9.0,2.0,2.0
+PPL,2025,5.0,2025-09-14T17:00:00Z,FC Arouca,Casa Pia AC,Casa Pia AC,False,6.0,21.0,7.0,0.0,34.0,4.0,9.0,4.0,3.0
+PPL,2025,5.0,2025-09-14T19:30:00Z,Sporting Clube de Braga,Gil Vicente FC,Sporting Clube de Braga,True,5.0,7.0,2.0,0.0,64.0,6.0,11.0,1.0,4.0
+PPL,2025,5.0,2025-09-14T19:30:00Z,Sporting Clube de Braga,Gil Vicente FC,Gil Vicente FC,False,7.0,12.0,3.0,0.0,36.0,5.0,12.0,2.0,6.0
+PPL,2025,6.0,2025-09-19T19:15:00Z,Rio Ave FC,FC Porto,Rio Ave FC,True,2.0,11.0,2.0,0.0,48.0,2.0,7.0,2.0,4.0
+PPL,2025,6.0,2025-09-19T19:15:00Z,Rio Ave FC,FC Porto,FC Porto,False,10.0,18.0,1.0,0.0,52.0,7.0,19.0,0.0,2.0
+PPL,2025,6.0,2025-09-20T14:30:00Z,CD Santa Clara,FC Alverca,CD Santa Clara,True,7.0,16.0,6.0,0.0,55.0,6.0,14.0,4.0,2.0
+PPL,2025,6.0,2025-09-20T14:30:00Z,CD Santa Clara,FC Alverca,FC Alverca,False,0.0,21.0,4.0,0.0,45.0,3.0,3.0,2.0,4.0
+PPL,2025,6.0,2025-09-20T14:30:00Z,CD Nacional,FC Arouca,CD Nacional,True,3.0,10.0,2.0,1.0,58.0,6.0,15.0,7.0,1.0
+PPL,2025,6.0,2025-09-20T14:30:00Z,CD Nacional,FC Arouca,FC Arouca,False,5.0,18.0,1.0,1.0,42.0,3.0,10.0,0.0,5.0
+PPL,2025,6.0,2025-09-20T17:00:00Z,AVS,Sport Lisboa e Benfica,AVS,True,2.0,17.0,1.0,0.0,37.0,1.0,8.0,0.0,2.0
+PPL,2025,6.0,2025-09-20T17:00:00Z,AVS,Sport Lisboa e Benfica,Sport Lisboa e Benfica,False,1.0,11.0,1.0,0.0,63.0,6.0,19.0,3.0,1.0
+PPL,2025,6.0,2025-09-20T19:30:00Z,Vitória SC,Sporting Clube de Braga,Vitória SC,True,3.0,14.0,2.0,0.0,38.0,3.0,11.0,0.0,4.0
+PPL,2025,6.0,2025-09-20T19:30:00Z,Vitória SC,Sporting Clube de Braga,Sporting Clube de Braga,False,5.0,15.0,3.0,0.0,62.0,5.0,17.0,0.0,2.0
+PPL,2025,6.0,2025-09-21T14:30:00Z,CD Tondela,CF Estrela da Amadora,CD Tondela,True,5.0,16.0,4.0,1.0,54.0,8.0,17.0,5.0,3.0
+PPL,2025,6.0,2025-09-21T14:30:00Z,CD Tondela,CF Estrela da Amadora,CF Estrela da Amadora,False,2.0,13.0,3.0,0.0,46.0,3.0,8.0,3.0,8.0
+PPL,2025,6.0,2025-09-21T17:00:00Z,Gil Vicente FC,GD Estoril Praia,Gil Vicente FC,True,4.0,16.0,2.0,0.0,51.0,3.0,16.0,1.0,3.0
+PPL,2025,6.0,2025-09-21T17:00:00Z,Gil Vicente FC,GD Estoril Praia,GD Estoril Praia,False,0.0,13.0,2.0,0.0,49.0,3.0,7.0,1.0,1.0
+PPL,2025,6.0,2025-09-21T19:30:00Z,Casa Pia AC,FC Famalicão,Casa Pia AC,True,5.0,18.0,1.0,0.0,53.0,3.0,10.0,1.0,1.0
+PPL,2025,6.0,2025-09-21T19:30:00Z,Casa Pia AC,FC Famalicão,FC Famalicão,False,3.0,21.0,2.0,0.0,47.0,2.0,11.0,2.0,2.0
+PPL,2025,6.0,2025-09-22T19:15:00Z,Sporting Clube de Portugal,Moreirense FC,Sporting Clube de Portugal,True,6.0,16.0,1.0,0.0,61.0,14.0,25.0,0.0,1.0
+PPL,2025,6.0,2025-09-22T19:15:00Z,Sporting Clube de Portugal,Moreirense FC,Moreirense FC,False,4.0,18.0,1.0,0.0,39.0,1.0,4.0,0.0,10.0
+PPL,2025,1.0,2025-09-23T19:15:00Z,Sport Lisboa e Benfica,Rio Ave FC,Sport Lisboa e Benfica,True,11.0,16.0,3.0,0.0,69.0,7.0,19.0,2.0,1.0
+PPL,2025,1.0,2025-09-23T19:15:00Z,Sport Lisboa e Benfica,Rio Ave FC,Rio Ave FC,False,2.0,17.0,3.0,0.0,31.0,2.0,4.0,0.0,6.0
+PPL,2025,7.0,2025-09-26T19:15:00Z,Sport Lisboa e Benfica,Gil Vicente FC,Sport Lisboa e Benfica,True,0.0,14.0,3.0,0.0,47.0,4.0,10.0,0.0,6.0
+PPL,2025,7.0,2025-09-26T19:15:00Z,Sport Lisboa e Benfica,Gil Vicente FC,Gil Vicente FC,False,7.0,20.0,3.0,1.0,53.0,7.0,16.0,2.0,2.0
+PPL,2025,7.0,2025-09-27T14:30:00Z,Moreirense FC,Casa Pia AC,Moreirense FC,True,6.0,13.0,5.0,0.0,54.0,4.0,12.0,4.0,3.0
+PPL,2025,7.0,2025-09-27T14:30:00Z,Moreirense FC,Casa Pia AC,Casa Pia AC,False,8.0,15.0,5.0,0.0,46.0,4.0,20.0,3.0,2.0
+PPL,2025,7.0,2025-09-27T15:30:00Z,CD Santa Clara,CD Tondela,CD Santa Clara,True,3.0,13.0,2.0,0.0,53.0,5.0,11.0,1.0,3.0
+PPL,2025,7.0,2025-09-27T15:30:00Z,CD Santa Clara,CD Tondela,CD Tondela,False,4.0,25.0,7.0,0.0,47.0,5.0,12.0,0.0,5.0
+PPL,2025,7.0,2025-09-27T17:00:00Z,CF Estrela da Amadora,AVS,CF Estrela da Amadora,True,6.0,11.0,2.0,1.0,55.0,6.0,11.0,3.0,2.0
+PPL,2025,7.0,2025-09-27T17:00:00Z,CF Estrela da Amadora,AVS,AVS,False,6.0,20.0,2.0,1.0,45.0,2.0,11.0,0.0,3.0
+PPL,2025,7.0,2025-09-27T19:30:00Z,GD Estoril Praia,Sporting Clube de Portugal,GD Estoril Praia,True,3.0,13.0,4.0,0.0,38.0,2.0,7.0,1.0,1.0
+PPL,2025,7.0,2025-09-27T19:30:00Z,GD Estoril Praia,Sporting Clube de Portugal,Sporting Clube de Portugal,False,9.0,12.0,2.0,0.0,62.0,2.0,9.0,3.0,2.0
+PPL,2025,7.0,2025-09-28T14:30:00Z,FC Alverca,Vitória SC,FC Alverca,True,1.0,15.0,2.0,1.0,43.0,4.0,11.0,1.0,3.0
+PPL,2025,7.0,2025-09-28T14:30:00Z,FC Alverca,Vitória SC,Vitória SC,False,5.0,17.0,0.0,0.0,57.0,3.0,19.0,1.0,2.0
+PPL,2025,7.0,2025-09-28T17:00:00Z,Sporting Clube de Braga,CD Nacional,Sporting Clube de Braga,True,6.0,4.0,0.0,0.0,60.0,1.0,9.0,0.0,4.0
+PPL,2025,7.0,2025-09-28T17:00:00Z,Sporting Clube de Braga,CD Nacional,CD Nacional,False,3.0,7.0,3.0,0.0,40.0,5.0,13.0,3.0,1.0
+PPL,2025,7.0,2025-09-28T19:30:00Z,FC Famalicão,Rio Ave FC,FC Famalicão,True,11.0,19.0,4.0,0.0,58.0,5.0,28.0,2.0,3.0
+PPL,2025,7.0,2025-09-28T19:30:00Z,FC Famalicão,Rio Ave FC,Rio Ave FC,False,6.0,15.0,5.0,0.0,42.0,3.0,5.0,0.0,5.0
+PPL,2025,7.0,2025-09-29T19:00:00Z,FC Arouca,FC Porto,FC Arouca,True,5.0,13.0,5.0,0.0,47.0,3.0,13.0,0.0,2.0
+PPL,2025,7.0,2025-09-29T19:00:00Z,FC Arouca,FC Porto,FC Porto,False,8.0,8.0,2.0,1.0,53.0,5.0,16.0,2.0,3.0
+PPL,2025,8.0,2025-10-03T19:15:00Z,Casa Pia AC,GD Estoril Praia,Casa Pia AC,True,6.0,14.0,3.0,0.0,51.0,5.0,11.0,3.0,1.0
+PPL,2025,8.0,2025-10-03T19:15:00Z,Casa Pia AC,GD Estoril Praia,GD Estoril Praia,False,7.0,12.0,3.0,0.0,49.0,3.0,10.0,1.0,3.0
+PPL,2025,8.0,2025-10-04T14:30:00Z,Gil Vicente FC,CF Estrela da Amadora,Gil Vicente FC,True,5.0,13.0,2.0,1.0,43.0,7.0,15.0,2.0,5.0
+PPL,2025,8.0,2025-10-04T14:30:00Z,Gil Vicente FC,CF Estrela da Amadora,CF Estrela da Amadora,False,7.0,15.0,3.0,0.0,57.0,5.0,14.0,2.0,5.0
+PPL,2025,8.0,2025-10-04T14:30:00Z,CD Nacional,Moreirense FC,CD Nacional,True,2.0,12.0,1.0,0.0,58.0,7.0,17.0,1.0,1.0
+PPL,2025,8.0,2025-10-04T14:30:00Z,CD Nacional,Moreirense FC,Moreirense FC,False,4.0,16.0,3.0,1.0,42.0,4.0,10.0,1.0,3.0
+PPL,2025,8.0,2025-10-04T17:00:00Z,AVS,FC Alverca,AVS,True,0.0,16.0,3.0,0.0,49.0,2.0,5.0,0.0,3.0
+PPL,2025,8.0,2025-10-04T17:00:00Z,AVS,FC Alverca,FC Alverca,False,5.0,6.0,2.0,0.0,51.0,6.0,12.0,2.0,1.0
+PPL,2025,8.0,2025-10-04T19:30:00Z,Vitória SC,CD Santa Clara,Vitória SC,True,9.0,17.0,4.0,0.0,51.0,7.0,14.0,1.0,3.0
+PPL,2025,8.0,2025-10-04T19:30:00Z,Vitória SC,CD Santa Clara,CD Santa Clara,False,3.0,11.0,5.0,0.0,49.0,5.0,13.0,1.0,6.0
+PPL,2025,8.0,2025-10-05T14:30:00Z,FC Arouca,FC Famalicão,FC Arouca,True,4.0,22.0,4.0,1.0,46.0,3.0,7.0,2.0,3.0
+PPL,2025,8.0,2025-10-05T14:30:00Z,FC Arouca,FC Famalicão,FC Famalicão,False,11.0,12.0,1.0,0.0,54.0,5.0,14.0,4.0,2.0
+PPL,2025,8.0,2025-10-05T16:30:00Z,Rio Ave FC,CD Tondela,Rio Ave FC,True,6.0,15.0,6.0,1.0,47.0,7.0,13.0,0.0,3.0
+PPL,2025,8.0,2025-10-05T16:30:00Z,Rio Ave FC,CD Tondela,CD Tondela,False,7.0,15.0,3.0,1.0,53.0,3.0,13.0,3.0,4.0
+PPL,2025,8.0,2025-10-05T18:15:00Z,Sporting Clube de Portugal,Sporting Clube de Braga,Sporting Clube de Portugal,True,1.0,19.0,4.0,0.0,44.0,3.0,13.0,2.0,4.0
+PPL,2025,8.0,2025-10-05T18:15:00Z,Sporting Clube de Portugal,Sporting Clube de Braga,Sporting Clube de Braga,False,5.0,13.0,5.0,0.0,56.0,5.0,11.0,3.0,2.0
+PPL,2025,8.0,2025-10-05T20:15:00Z,FC Porto,Sport Lisboa e Benfica,FC Porto,True,3.0,15.0,6.0,0.0,51.0,2.0,8.0,0.0,1.0
+PPL,2025,8.0,2025-10-05T20:15:00Z,FC Porto,Sport Lisboa e Benfica,Sport Lisboa e Benfica,False,3.0,6.0,2.0,0.0,49.0,1.0,4.0,0.0,2.0
+PPL,2025,9.0,2025-10-24T19:15:00Z,FC Alverca,Gil Vicente FC,FC Alverca,True,1.0,12.0,3.0,0.0,56.0,2.0,6.0,2.0,1.0
+PPL,2025,9.0,2025-10-24T19:15:00Z,FC Alverca,Gil Vicente FC,Gil Vicente FC,False,4.0,18.0,4.0,1.0,44.0,5.0,12.0,0.0,2.0
+PPL,2025,9.0,2025-10-25T17:00:00Z,CD Santa Clara,AVS,CD Santa Clara,True,8.0,10.0,1.0,0.0,60.0,5.0,20.0,2.0,2.0
+PPL,2025,9.0,2025-10-25T17:00:00Z,CD Santa Clara,AVS,AVS,False,4.0,15.0,1.0,0.0,40.0,2.0,7.0,0.0,3.0
+PPL,2025,9.0,2025-10-25T19:30:00Z,CF Estrela da Amadora,Rio Ave FC,CF Estrela da Amadora,True,4.0,16.0,3.0,0.0,57.0,2.0,16.0,3.0,0.0
+PPL,2025,9.0,2025-10-25T19:30:00Z,CF Estrela da Amadora,Rio Ave FC,Rio Ave FC,False,5.0,20.0,6.0,0.0,43.0,2.0,8.0,2.0,1.0
+PPL,2025,9.0,2025-10-25T19:30:00Z,Sport Lisboa e Benfica,FC Arouca,Sport Lisboa e Benfica,True,9.0,13.0,2.0,0.0,53.0,8.0,17.0,4.0,0.0
+PPL,2025,9.0,2025-10-25T19:30:00Z,Sport Lisboa e Benfica,FC Arouca,FC Arouca,False,1.0,18.0,2.0,0.0,47.0,0.0,5.0,1.0,3.0
+PPL,2025,9.0,2025-10-26T15:30:00Z,GD Estoril Praia,CD Nacional,GD Estoril Praia,True,6.0,13.0,3.0,0.0,59.0,4.0,13.0,2.0,3.0
+PPL,2025,9.0,2025-10-26T15:30:00Z,GD Estoril Praia,CD Nacional,CD Nacional,False,5.0,15.0,3.0,0.0,41.0,4.0,9.0,3.0,3.0
+PPL,2025,9.0,2025-10-26T15:30:00Z,FC Famalicão,Vitória SC,FC Famalicão,True,5.0,20.0,1.0,0.0,50.0,10.0,15.0,2.0,3.0
+PPL,2025,9.0,2025-10-26T15:30:00Z,FC Famalicão,Vitória SC,Vitória SC,False,4.0,14.0,2.0,0.0,50.0,3.0,13.0,6.0,8.0
+PPL,2025,9.0,2025-10-26T18:00:00Z,CD Tondela,Sporting Clube de Portugal,CD Tondela,True,2.0,12.0,3.0,0.0,34.0,2.0,9.0,2.0,12.0
+PPL,2025,9.0,2025-10-26T18:00:00Z,CD Tondela,Sporting Clube de Portugal,Sporting Clube de Portugal,False,9.0,12.0,1.0,0.0,66.0,15.0,29.0,0.0,2.0
+PPL,2025,9.0,2025-10-26T20:30:00Z,Sporting Clube de Braga,Casa Pia AC,Sporting Clube de Braga,True,4.0,16.0,1.0,0.0,61.0,8.0,15.0,4.0,1.0
+PPL,2025,9.0,2025-10-26T20:30:00Z,Sporting Clube de Braga,Casa Pia AC,Casa Pia AC,False,2.0,16.0,3.0,0.0,39.0,1.0,3.0,1.0,4.0
+PPL,2025,9.0,2025-10-27T20:15:00Z,Moreirense FC,FC Porto,Moreirense FC,True,2.0,15.0,3.0,0.0,39.0,1.0,8.0,0.0,5.0
+PPL,2025,9.0,2025-10-27T20:15:00Z,Moreirense FC,FC Porto,FC Porto,False,7.0,13.0,2.0,0.0,61.0,7.0,16.0,5.0,0.0
+PPL,2025,10.0,2025-10-31T20:15:00Z,Sporting Clube de Portugal,FC Alverca,Sporting Clube de Portugal,True,10.0,9.0,1.0,0.0,67.0,8.0,27.0,1.0,0.0
+PPL,2025,10.0,2025-10-31T20:15:00Z,Sporting Clube de Portugal,FC Alverca,FC Alverca,False,0.0,10.0,1.0,0.0,33.0,0.0,8.0,0.0,5.0
+PPL,2025,10.0,2025-11-01T15:30:00Z,CD Nacional,FC Famalicão,CD Nacional,True,3.0,15.0,3.0,1.0,44.0,3.0,8.0,2.0,3.0
+PPL,2025,10.0,2025-11-01T15:30:00Z,CD Nacional,FC Famalicão,FC Famalicão,False,10.0,18.0,6.0,0.0,56.0,4.0,20.0,1.0,3.0
+PPL,2025,10.0,2025-11-01T18:00:00Z,Casa Pia AC,CF Estrela da Amadora,Casa Pia AC,True,5.0,20.0,2.0,0.0,56.0,4.0,10.0,0.0,1.0
+PPL,2025,10.0,2025-11-01T18:00:00Z,Casa Pia AC,CF Estrela da Amadora,CF Estrela da Amadora,False,2.0,21.0,3.0,0.0,44.0,6.0,12.0,1.0,1.0
+PPL,2025,10.0,2025-11-01T18:00:00Z,Rio Ave FC,GD Estoril Praia,Rio Ave FC,True,0.0,10.0,2.0,1.0,41.0,0.0,2.0,1.0,2.0
+PPL,2025,10.0,2025-11-01T18:00:00Z,Rio Ave FC,GD Estoril Praia,GD Estoril Praia,False,6.0,14.0,1.0,0.0,59.0,6.0,24.0,3.0,0.0
+PPL,2025,10.0,2025-11-01T20:30:00Z,Vitória SC,Sport Lisboa e Benfica,Vitória SC,True,3.0,12.0,3.0,1.0,34.0,3.0,10.0,1.0,7.0
+PPL,2025,10.0,2025-11-01T20:30:00Z,Vitória SC,Sport Lisboa e Benfica,Sport Lisboa e Benfica,False,6.0,11.0,4.0,0.0,66.0,10.0,24.0,0.0,3.0
+PPL,2025,10.0,2025-11-02T15:30:00Z,AVS,CD Tondela,AVS,True,5.0,18.0,4.0,0.0,55.0,5.0,15.0,0.0,1.0
+PPL,2025,10.0,2025-11-02T15:30:00Z,AVS,CD Tondela,CD Tondela,False,3.0,17.0,4.0,0.0,45.0,3.0,10.0,0.0,3.0
+PPL,2025,10.0,2025-11-02T18:00:00Z,FC Arouca,Moreirense FC,FC Arouca,True,5.0,11.0,3.0,0.0,59.0,2.0,11.0,0.0,3.0
+PPL,2025,10.0,2025-11-02T18:00:00Z,FC Arouca,Moreirense FC,Moreirense FC,False,2.0,11.0,2.0,0.0,41.0,5.0,7.0,2.0,2.0
+PPL,2025,10.0,2025-11-02T20:30:00Z,FC Porto,Sporting Clube de Braga,FC Porto,True,2.0,15.0,3.0,0.0,31.0,4.0,9.0,2.0,2.0
+PPL,2025,10.0,2025-11-02T20:30:00Z,FC Porto,Sporting Clube de Braga,Sporting Clube de Braga,False,3.0,13.0,3.0,0.0,69.0,3.0,10.0,2.0,2.0
+PPL,2025,10.0,2025-11-03T20:45:00Z,Gil Vicente FC,CD Santa Clara,Gil Vicente FC,True,2.0,16.0,2.0,0.0,37.0,3.0,9.0,0.0,4.0
+PPL,2025,10.0,2025-11-03T20:45:00Z,Gil Vicente FC,CD Santa Clara,CD Santa Clara,False,0.0,14.0,3.0,0.0,63.0,4.0,15.0,1.0,2.0
+PPL,2025,11.0,2025-11-07T20:15:00Z,GD Estoril Praia,FC Arouca,GD Estoril Praia,True,10.0,9.0,3.0,0.0,46.0,7.0,19.0,1.0,1.0
+PPL,2025,11.0,2025-11-07T20:15:00Z,GD Estoril Praia,FC Arouca,FC Arouca,False,2.0,13.0,1.0,0.0,54.0,4.0,10.0,3.0,4.0
+PPL,2025,11.0,2025-11-08T15:30:00Z,FC Alverca,Rio Ave FC,FC Alverca,True,9.0,15.0,2.0,0.0,57.0,5.0,15.0,2.0,3.0
+PPL,2025,11.0,2025-11-08T15:30:00Z,FC Alverca,Rio Ave FC,Rio Ave FC,False,3.0,16.0,0.0,0.0,43.0,4.0,11.0,1.0,4.0
+PPL,2025,11.0,2025-11-08T18:00:00Z,CD Tondela,Vitória SC,CD Tondela,True,4.0,14.0,2.0,0.0,50.0,4.0,15.0,1.0,1.0
+PPL,2025,11.0,2025-11-08T18:00:00Z,CD Tondela,Vitória SC,Vitória SC,False,3.0,11.0,1.0,0.0,50.0,2.0,11.0,2.0,4.0
+PPL,2025,11.0,2025-11-08T20:30:00Z,CD Santa Clara,Sporting Clube de Portugal,CD Santa Clara,True,2.0,11.0,7.0,2.0,26.0,2.0,5.0,0.0,4.0
+PPL,2025,11.0,2025-11-08T20:30:00Z,CD Santa Clara,Sporting Clube de Portugal,Sporting Clube de Portugal,False,12.0,12.0,4.0,1.0,74.0,7.0,21.0,0.0,1.0
+PPL,2025,11.0,2025-11-09T15:30:00Z,AVS,Gil Vicente FC,AVS,True,1.0,12.0,1.0,0.0,45.0,8.0,16.0,0.0,4.0
+PPL,2025,11.0,2025-11-09T15:30:00Z,AVS,Gil Vicente FC,Gil Vicente FC,False,4.0,19.0,5.0,0.0,55.0,5.0,12.0,1.0,7.0
+PPL,2025,11.0,2025-11-09T15:30:00Z,CF Estrela da Amadora,CD Nacional,CF Estrela da Amadora,True,2.0,12.0,3.0,0.0,62.0,4.0,14.0,1.0,3.0
+PPL,2025,11.0,2025-11-09T15:30:00Z,CF Estrela da Amadora,CD Nacional,CD Nacional,False,6.0,15.0,4.0,0.0,38.0,4.0,17.0,0.0,3.0
+PPL,2025,11.0,2025-11-09T18:00:00Z,FC Famalicão,FC Porto,FC Famalicão,True,2.0,24.0,5.0,0.0,46.0,0.0,8.0,0.0,4.0
+PPL,2025,11.0,2025-11-09T18:00:00Z,FC Famalicão,FC Porto,FC Porto,False,4.0,13.0,2.0,0.0,54.0,6.0,19.0,3.0,0.0
+PPL,2025,11.0,2025-11-09T20:30:00Z,Sporting Clube de Braga,Moreirense FC,Sporting Clube de Braga,True,5.0,13.0,3.0,0.0,53.0,3.0,11.0,0.0,0.0
+PPL,2025,11.0,2025-11-09T20:30:00Z,Sporting Clube de Braga,Moreirense FC,Moreirense FC,False,3.0,15.0,2.0,0.0,47.0,1.0,11.0,1.0,1.0
+PPL,2025,11.0,2025-11-09T20:30:00Z,Sport Lisboa e Benfica,Casa Pia AC,Sport Lisboa e Benfica,True,6.0,8.0,3.0,0.0,66.0,6.0,19.0,5.0,3.0
+PPL,2025,11.0,2025-11-09T20:30:00Z,Sport Lisboa e Benfica,Casa Pia AC,Casa Pia AC,False,2.0,8.0,2.0,0.0,34.0,4.0,7.0,1.0,4.0
+PPL,2025,12.0,2025-11-28T20:15:00Z,Vitória SC,AVS,Vitória SC,True,7.0,11.0,0.0,0.0,46.0,4.0,11.0,3.0,1.0
+PPL,2025,12.0,2025-11-28T20:15:00Z,Vitória SC,AVS,AVS,False,3.0,14.0,1.0,0.0,54.0,1.0,9.0,1.0,0.0
+PPL,2025,12.0,2025-11-29T15:30:00Z,Casa Pia AC,FC Alverca,Casa Pia AC,True,6.0,9.0,4.0,1.0,52.0,0.0,5.0,0.0,3.0
+PPL,2025,12.0,2025-11-29T15:30:00Z,Casa Pia AC,FC Alverca,FC Alverca,False,4.0,17.0,4.0,0.0,48.0,5.0,10.0,4.0,0.0
+PPL,2025,12.0,2025-11-29T15:30:00Z,Moreirense FC,FC Famalicão,Moreirense FC,True,5.0,17.0,3.0,1.0,48.0,6.0,11.0,1.0,6.0
+PPL,2025,12.0,2025-11-29T15:30:00Z,Moreirense FC,FC Famalicão,FC Famalicão,False,4.0,22.0,5.0,0.0,52.0,8.0,17.0,0.0,4.0
+PPL,2025,12.0,2025-11-29T18:00:00Z,CD Nacional,Sport Lisboa e Benfica,CD Nacional,True,2.0,10.0,4.0,0.0,30.0,2.0,6.0,0.0,6.0
+PPL,2025,12.0,2025-11-29T18:00:00Z,CD Nacional,Sport Lisboa e Benfica,Sport Lisboa e Benfica,False,11.0,8.0,2.0,0.0,70.0,8.0,30.0,1.0,1.0
+PPL,2025,12.0,2025-11-29T20:30:00Z,Gil Vicente FC,CD Tondela,Gil Vicente FC,True,12.0,10.0,2.0,0.0,65.0,2.0,15.0,0.0,1.0
+PPL,2025,12.0,2025-11-29T20:30:00Z,Gil Vicente FC,CD Tondela,CD Tondela,False,3.0,20.0,0.0,0.0,35.0,2.0,5.0,3.0,2.0
+PPL,2025,12.0,2025-11-30T15:30:00Z,Rio Ave FC,CD Santa Clara,Rio Ave FC,True,1.0,10.0,2.0,0.0,58.0,4.0,9.0,1.0,2.0
+PPL,2025,12.0,2025-11-30T15:30:00Z,Rio Ave FC,CD Santa Clara,CD Santa Clara,False,5.0,15.0,3.0,0.0,42.0,3.0,9.0,4.0,3.0
+PPL,2025,12.0,2025-11-30T18:00:00Z,Sporting Clube de Portugal,CF Estrela da Amadora,Sporting Clube de Portugal,True,5.0,12.0,1.0,0.0,63.0,6.0,19.0,1.0,3.0
+PPL,2025,12.0,2025-11-30T18:00:00Z,Sporting Clube de Portugal,CF Estrela da Amadora,CF Estrela da Amadora,False,1.0,12.0,0.0,0.0,37.0,3.0,5.0,1.0,2.0
+PPL,2025,12.0,2025-11-30T20:30:00Z,FC Porto,GD Estoril Praia,FC Porto,True,5.0,14.0,1.0,0.0,48.0,6.0,12.0,3.0,2.0
+PPL,2025,12.0,2025-11-30T20:30:00Z,FC Porto,GD Estoril Praia,GD Estoril Praia,False,4.0,11.0,3.0,0.0,52.0,2.0,11.0,1.0,5.0
+PPL,2025,12.0,2025-12-01T20:15:00Z,FC Arouca,Sporting Clube de Braga,FC Arouca,True,0.0,11.0,3.0,1.0,16.0,1.0,3.0,0.0,4.0
+PPL,2025,12.0,2025-12-01T20:15:00Z,FC Arouca,Sporting Clube de Braga,Sporting Clube de Braga,False,6.0,9.0,0.0,0.0,84.0,6.0,18.0,1.0,1.0
+PPL,2025,13.0,2025-12-05T20:15:00Z,Sport Lisboa e Benfica,Sporting Clube de Portugal,Sport Lisboa e Benfica,True,3.0,15.0,2.0,1.0,41.0,4.0,10.0,2.0,1.0
+PPL,2025,13.0,2025-12-05T20:15:00Z,Sport Lisboa e Benfica,Sporting Clube de Portugal,Sporting Clube de Portugal,False,2.0,20.0,5.0,0.0,59.0,2.0,5.0,1.0,3.0
+PPL,2025,13.0,2025-12-06T15:30:00Z,CD Santa Clara,Casa Pia AC,CD Santa Clara,True,7.0,23.0,5.0,0.0,43.0,3.0,11.0,1.0,2.0
+PPL,2025,13.0,2025-12-06T15:30:00Z,CD Santa Clara,Casa Pia AC,Casa Pia AC,False,7.0,12.0,4.0,0.0,57.0,2.0,5.0,0.0,2.0
+PPL,2025,13.0,2025-12-06T18:00:00Z,AVS,Rio Ave FC,AVS,True,3.0,16.0,5.0,1.0,35.0,5.0,9.0,1.0,6.0
+PPL,2025,13.0,2025-12-06T18:00:00Z,AVS,Rio Ave FC,Rio Ave FC,False,11.0,16.0,6.0,0.0,65.0,8.0,17.0,6.0,4.0
+PPL,2025,13.0,2025-12-06T20:30:00Z,FC Famalicão,Sporting Clube de Braga,FC Famalicão,True,3.0,10.0,1.0,0.0,43.0,4.0,7.0,1.0,5.0
+PPL,2025,13.0,2025-12-06T20:30:00Z,FC Famalicão,Sporting Clube de Braga,Sporting Clube de Braga,False,9.0,19.0,3.0,0.0,57.0,6.0,22.0,0.0,3.0
+PPL,2025,13.0,2025-12-07T15:30:00Z,GD Estoril Praia,Moreirense FC,GD Estoril Praia,True,1.0,16.0,2.0,0.0,44.0,5.0,9.0,2.0,2.0
+PPL,2025,13.0,2025-12-07T15:30:00Z,GD Estoril Praia,Moreirense FC,Moreirense FC,False,5.0,14.0,3.0,0.0,56.0,5.0,8.0,3.0,2.0
+PPL,2025,13.0,2025-12-07T18:00:00Z,FC Alverca,CD Nacional,FC Alverca,True,2.0,10.0,1.0,0.0,50.0,4.0,10.0,3.0,3.0
+PPL,2025,13.0,2025-12-07T18:00:00Z,FC Alverca,CD Nacional,CD Nacional,False,2.0,19.0,1.0,0.0,50.0,3.0,17.0,2.0,3.0
+PPL,2025,13.0,2025-12-07T18:00:00Z,CF Estrela da Amadora,FC Arouca,CF Estrela da Amadora,True,5.0,12.0,1.0,0.0,63.0,9.0,24.0,2.0,1.0
+PPL,2025,13.0,2025-12-07T18:00:00Z,CF Estrela da Amadora,FC Arouca,FC Arouca,False,3.0,14.0,5.0,2.0,37.0,2.0,9.0,1.0,6.0
+PPL,2025,13.0,2025-12-07T20:30:00Z,CD Tondela,FC Porto,CD Tondela,True,2.0,9.0,2.0,0.0,26.0,2.0,11.0,2.0,5.0
+PPL,2025,13.0,2025-12-07T20:30:00Z,CD Tondela,FC Porto,FC Porto,False,4.0,10.0,1.0,0.0,74.0,6.0,11.0,2.0,2.0
+PPL,2025,13.0,2025-12-08T20:30:00Z,Vitória SC,Gil Vicente FC,Vitória SC,True,8.0,15.0,4.0,0.0,52.0,3.0,10.0,1.0,1.0
+PPL,2025,13.0,2025-12-08T20:30:00Z,Vitória SC,Gil Vicente FC,Gil Vicente FC,False,4.0,17.0,5.0,0.0,48.0,1.0,6.0,1.0,3.0
+PPL,2025,14.0,2025-12-13T15:30:00Z,Casa Pia AC,Gil Vicente FC,Casa Pia AC,True,1.0,19.0,3.0,0.0,33.0,1.0,3.0,2.0,1.0
+PPL,2025,14.0,2025-12-13T15:30:00Z,Casa Pia AC,Gil Vicente FC,Gil Vicente FC,False,8.0,8.0,1.0,0.0,67.0,2.0,11.0,1.0,0.0
+PPL,2025,14.0,2025-12-13T18:00:00Z,Rio Ave FC,Vitória SC,Rio Ave FC,True,6.0,15.0,3.0,1.0,43.0,2.0,8.0,0.0,2.0
+PPL,2025,14.0,2025-12-13T18:00:00Z,Rio Ave FC,Vitória SC,Vitória SC,False,6.0,15.0,4.0,0.0,57.0,3.0,16.0,1.0,2.0
+PPL,2025,14.0,2025-12-13T20:30:00Z,Sporting Clube de Portugal,AVS,Sporting Clube de Portugal,True,8.0,11.0,1.0,0.0,67.0,14.0,24.0,0.0,3.0
+PPL,2025,14.0,2025-12-13T20:30:00Z,Sporting Clube de Portugal,AVS,AVS,False,1.0,9.0,2.0,0.0,33.0,3.0,7.0,1.0,9.0
+PPL,2025,14.0,2025-12-14T15:30:00Z,FC Famalicão,GD Estoril Praia,FC Famalicão,True,4.0,10.0,3.0,0.0,54.0,12.0,20.0,1.0,4.0
+PPL,2025,14.0,2025-12-14T15:30:00Z,FC Famalicão,GD Estoril Praia,GD Estoril Praia,False,9.0,19.0,1.0,0.0,46.0,4.0,10.0,1.0,8.0
+PPL,2025,14.0,2025-12-14T18:00:00Z,Moreirense FC,Sport Lisboa e Benfica,Moreirense FC,True,4.0,19.0,2.0,0.0,53.0,2.0,10.0,0.0,1.0
+PPL,2025,14.0,2025-12-14T18:00:00Z,Moreirense FC,Sport Lisboa e Benfica,Sport Lisboa e Benfica,False,4.0,15.0,0.0,0.0,47.0,5.0,10.0,1.0,2.0
+PPL,2025,14.0,2025-12-14T20:30:00Z,FC Arouca,FC Alverca,FC Arouca,True,8.0,15.0,1.0,0.0,69.0,4.0,18.0,0.0,1.0
+PPL,2025,14.0,2025-12-14T20:30:00Z,FC Arouca,FC Alverca,FC Alverca,False,5.0,11.0,4.0,1.0,31.0,1.0,5.0,2.0,3.0
+PPL,2025,14.0,2025-12-15T17:30:00Z,CD Nacional,CD Tondela,CD Nacional,True,3.0,11.0,5.0,1.0,44.0,4.0,8.0,1.0,4.0
+PPL,2025,14.0,2025-12-15T17:30:00Z,CD Nacional,CD Tondela,CD Tondela,False,10.0,17.0,6.0,1.0,56.0,5.0,21.0,3.0,0.0
+PPL,2025,14.0,2025-12-15T18:45:00Z,Sporting Clube de Braga,CD Santa Clara,Sporting Clube de Braga,True,5.0,10.0,1.0,0.0,67.0,3.0,6.0,1.0,2.0
+PPL,2025,14.0,2025-12-15T18:45:00Z,Sporting Clube de Braga,CD Santa Clara,CD Santa Clara,False,1.0,15.0,3.0,0.0,33.0,2.0,5.0,2.0,2.0
+PPL,2025,14.0,2025-12-15T20:45:00Z,FC Porto,CF Estrela da Amadora,FC Porto,True,4.0,13.0,1.0,0.0,66.0,7.0,21.0,1.0,0.0
+PPL,2025,14.0,2025-12-15T20:45:00Z,FC Porto,CF Estrela da Amadora,CF Estrela da Amadora,False,0.0,17.0,5.0,0.0,34.0,1.0,6.0,0.0,4.0
+PPL,2025,15.0,2025-12-19T20:15:00Z,GD Estoril Praia,Sporting Clube de Braga,GD Estoril Praia,True,9.0,12.0,5.0,0.0,32.0,7.0,13.0,1.0,4.0
+PPL,2025,15.0,2025-12-19T20:15:00Z,GD Estoril Praia,Sporting Clube de Braga,Sporting Clube de Braga,False,5.0,8.0,2.0,0.0,68.0,5.0,12.0,3.0,6.0
+PPL,2025,15.0,2025-12-20T18:00:00Z,Gil Vicente FC,Rio Ave FC,Gil Vicente FC,True,10.0,16.0,3.0,0.0,54.0,5.0,23.0,1.0,1.0
+PPL,2025,15.0,2025-12-20T18:00:00Z,Gil Vicente FC,Rio Ave FC,Rio Ave FC,False,1.0,16.0,4.0,1.0,46.0,2.0,3.0,2.0,3.0
+PPL,2025,15.0,2025-12-20T20:30:00Z,CF Estrela da Amadora,Moreirense FC,CF Estrela da Amadora,True,3.0,15.0,2.0,0.0,49.0,3.0,13.0,4.0,7.0
+PPL,2025,15.0,2025-12-20T20:30:00Z,CF Estrela da Amadora,Moreirense FC,Moreirense FC,False,7.0,19.0,1.0,0.0,51.0,7.0,16.0,1.0,3.0
+PPL,2025,15.0,2025-12-21T15:30:00Z,AVS,CD Nacional,AVS,True,9.0,10.0,1.0,1.0,36.0,3.0,16.0,1.0,4.0
+PPL,2025,15.0,2025-12-21T15:30:00Z,AVS,CD Nacional,CD Nacional,False,2.0,11.0,0.0,0.0,64.0,6.0,19.0,2.0,1.0
+PPL,2025,15.0,2025-12-21T18:00:00Z,CD Tondela,Casa Pia AC,CD Tondela,True,6.0,10.0,2.0,0.0,46.0,4.0,11.0,2.0,3.0
+PPL,2025,15.0,2025-12-21T18:00:00Z,CD Tondela,Casa Pia AC,Casa Pia AC,False,4.0,16.0,3.0,0.0,54.0,5.0,12.0,0.0,3.0
+PPL,2025,15.0,2025-12-21T20:30:00Z,CD Santa Clara,FC Arouca,CD Santa Clara,True,2.0,15.0,2.0,0.0,52.0,5.0,9.0,3.0,2.0
+PPL,2025,15.0,2025-12-21T20:30:00Z,CD Santa Clara,FC Arouca,FC Arouca,False,4.0,14.0,2.0,0.0,48.0,2.0,8.0,3.0,5.0
+PPL,2025,15.0,2025-12-22T18:45:00Z,FC Alverca,FC Porto,FC Alverca,True,4.0,8.0,1.0,0.0,40.0,5.0,8.0,0.0,3.0
+PPL,2025,15.0,2025-12-22T18:45:00Z,FC Alverca,FC Porto,FC Porto,False,1.0,12.0,1.0,0.0,60.0,6.0,14.0,3.0,5.0
+PPL,2025,15.0,2025-12-22T20:45:00Z,Sport Lisboa e Benfica,FC Famalicão,Sport Lisboa e Benfica,True,5.0,11.0,0.0,0.0,55.0,6.0,10.0,1.0,2.0
+PPL,2025,15.0,2025-12-22T20:45:00Z,Sport Lisboa e Benfica,FC Famalicão,FC Famalicão,False,2.0,20.0,1.0,0.0,45.0,2.0,4.0,0.0,5.0
+PPL,2025,15.0,2025-12-23T20:45:00Z,Vitória SC,Sporting Clube de Portugal,Vitória SC,True,2.0,21.0,3.0,1.0,44.0,5.0,17.0,1.0,3.0
+PPL,2025,15.0,2025-12-23T20:45:00Z,Vitória SC,Sporting Clube de Portugal,Sporting Clube de Portugal,False,5.0,14.0,5.0,0.0,56.0,7.0,16.0,1.0,4.0
+PPL,2025,16.0,2025-12-27T18:00:00Z,FC Famalicão,CF Estrela da Amadora,FC Famalicão,True,9.0,18.0,3.0,0.0,61.0,5.0,22.0,0.0,1.0
+PPL,2025,16.0,2025-12-27T18:00:00Z,FC Famalicão,CF Estrela da Amadora,CF Estrela da Amadora,False,4.0,16.0,5.0,0.0,39.0,4.0,6.0,3.0,4.0
+PPL,2025,16.0,2025-12-27T20:30:00Z,GD Estoril Praia,FC Alverca,GD Estoril Praia,True,3.0,12.0,2.0,0.0,64.0,4.0,9.0,2.0,6.0
+PPL,2025,16.0,2025-12-27T20:30:00Z,GD Estoril Praia,FC Alverca,FC Alverca,False,7.0,11.0,3.0,0.0,36.0,7.0,11.0,0.0,2.0
+PPL,2025,16.0,2025-12-28T15:30:00Z,Casa Pia AC,Vitória SC,Casa Pia AC,True,2.0,23.0,4.0,0.0,44.0,2.0,5.0,0.0,2.0
+PPL,2025,16.0,2025-12-28T15:30:00Z,Casa Pia AC,Vitória SC,Vitória SC,False,3.0,11.0,2.0,0.0,56.0,2.0,13.0,2.0,2.0
+PPL,2025,16.0,2025-12-28T15:30:00Z,FC Arouca,Gil Vicente FC,FC Arouca,True,4.0,13.0,5.0,0.0,46.0,5.0,9.0,2.0,3.0
+PPL,2025,16.0,2025-12-28T15:30:00Z,FC Arouca,Gil Vicente FC,Gil Vicente FC,False,8.0,5.0,2.0,0.0,54.0,5.0,17.0,6.0,3.0
+PPL,2025,16.0,2025-12-28T18:00:00Z,Sporting Clube de Braga,Sport Lisboa e Benfica,Sporting Clube de Braga,True,1.0,14.0,3.0,1.0,49.0,3.0,11.0,1.0,4.0
+PPL,2025,16.0,2025-12-28T18:00:00Z,Sporting Clube de Braga,Sport Lisboa e Benfica,Sport Lisboa e Benfica,False,5.0,9.0,2.0,0.0,51.0,6.0,14.0,1.0,1.0
+PPL,2025,16.0,2025-12-28T20:30:00Z,Sporting Clube de Portugal,Rio Ave FC,Sporting Clube de Portugal,True,8.0,13.0,1.0,0.0,59.0,12.0,23.0,0.0,0.0
+PPL,2025,16.0,2025-12-28T20:30:00Z,Sporting Clube de Portugal,Rio Ave FC,Rio Ave FC,False,1.0,6.0,1.0,0.0,41.0,0.0,5.0,0.0,8.0
+PPL,2025,16.0,2025-12-29T20:15:00Z,FC Porto,AVS,FC Porto,True,7.0,8.0,1.0,0.0,70.0,4.0,18.0,1.0,1.0
+PPL,2025,16.0,2025-12-29T20:15:00Z,FC Porto,AVS,AVS,False,0.0,7.0,1.0,0.0,30.0,1.0,7.0,1.0,2.0
+PPL,2025,17.0,2026-01-02T18:45:00Z,Gil Vicente FC,Sporting Clube de Portugal,Gil Vicente FC,True,8.0,17.0,4.0,0.0,36.0,9.0,19.0,1.0,3.0
+PPL,2025,17.0,2026-01-02T18:45:00Z,Gil Vicente FC,Sporting Clube de Portugal,Sporting Clube de Portugal,False,7.0,14.0,4.0,1.0,64.0,4.0,14.0,0.0,8.0
+PPL,2025,17.0,2026-01-02T20:45:00Z,Vitória SC,CD Nacional,Vitória SC,True,2.0,20.0,1.0,0.0,56.0,4.0,9.0,3.0,3.0
+PPL,2025,17.0,2026-01-02T20:45:00Z,Vitória SC,CD Nacional,CD Nacional,False,3.0,18.0,3.0,0.0,44.0,4.0,15.0,2.0,2.0
+PPL,2025,17.0,2026-01-03T15:30:00Z,CD Tondela,FC Arouca,CD Tondela,True,2.0,12.0,3.0,0.0,29.0,3.0,5.0,5.0,3.0
+PPL,2025,17.0,2026-01-03T15:30:00Z,CD Tondela,FC Arouca,FC Arouca,False,9.0,7.0,1.0,0.0,71.0,4.0,11.0,0.0,0.0
+PPL,2025,17.0,2026-01-03T18:00:00Z,Sport Lisboa e Benfica,GD Estoril Praia,Sport Lisboa e Benfica,True,7.0,12.0,0.0,0.0,51.0,3.0,20.0,2.0,3.0
+PPL,2025,17.0,2026-01-03T18:00:00Z,Sport Lisboa e Benfica,GD Estoril Praia,GD Estoril Praia,False,3.0,15.0,2.0,0.0,49.0,4.0,9.0,0.0,0.0
+PPL,2025,17.0,2026-01-03T18:00:00Z,CF Estrela da Amadora,Sporting Clube de Braga,CF Estrela da Amadora,True,5.0,14.0,2.0,0.0,42.0,4.0,11.0,1.0,3.0
+PPL,2025,17.0,2026-01-03T18:00:00Z,CF Estrela da Amadora,Sporting Clube de Braga,Sporting Clube de Braga,False,7.0,8.0,1.0,0.0,58.0,6.0,10.0,0.0,1.0
+PPL,2025,17.0,2026-01-03T20:30:00Z,AVS,Moreirense FC,AVS,True,2.0,23.0,5.0,0.0,40.0,4.0,9.0,2.0,3.0
+PPL,2025,17.0,2026-01-03T20:30:00Z,AVS,Moreirense FC,Moreirense FC,False,4.0,11.0,3.0,0.0,60.0,5.0,12.0,2.0,4.0
+PPL,2025,17.0,2026-01-04T15:30:00Z,Rio Ave FC,Casa Pia AC,Rio Ave FC,True,9.0,10.0,0.0,0.0,51.0,8.0,12.0,3.0,3.0
+PPL,2025,17.0,2026-01-04T15:30:00Z,Rio Ave FC,Casa Pia AC,Casa Pia AC,False,4.0,23.0,1.0,0.0,49.0,5.0,15.0,2.0,3.0
+PPL,2025,17.0,2026-01-04T18:00:00Z,CD Santa Clara,FC Porto,CD Santa Clara,True,2.0,20.0,2.0,0.0,43.0,0.0,12.0,0.0,4.0
+PPL,2025,17.0,2026-01-04T18:00:00Z,CD Santa Clara,FC Porto,FC Porto,False,7.0,22.0,4.0,0.0,57.0,5.0,8.0,2.0,0.0
+PPL,2025,17.0,2026-01-04T20:30:00Z,FC Alverca,FC Famalicão,FC Alverca,True,3.0,14.0,2.0,0.0,44.0,4.0,10.0,2.0,2.0
+PPL,2025,17.0,2026-01-04T20:30:00Z,FC Alverca,FC Famalicão,FC Famalicão,False,4.0,22.0,2.0,0.0,56.0,2.0,14.0,0.0,3.0
+PPL,2025,16.0,2026-01-11T15:30:00Z,CD Nacional,CD Santa Clara,CD Nacional,True,2.0,14.0,4.0,0.0,46.0,5.0,12.0,1.0,3.0
+PPL,2025,16.0,2026-01-11T15:30:00Z,CD Nacional,CD Santa Clara,CD Santa Clara,False,8.0,11.0,4.0,0.0,54.0,6.0,22.0,1.0,2.0
+PPL,2025,16.0,2026-01-11T18:00:00Z,Moreirense FC,CD Tondela,Moreirense FC,True,4.0,7.0,1.0,0.0,58.0,2.0,7.0,1.0,2.0
+PPL,2025,16.0,2026-01-11T18:00:00Z,Moreirense FC,CD Tondela,CD Tondela,False,2.0,13.0,1.0,0.0,42.0,2.0,8.0,4.0,1.0
+PPL,2025,18.0,2026-01-16T20:15:00Z,Sporting Clube de Portugal,Casa Pia AC,Sporting Clube de Portugal,True,4.0,12.0,0.0,0.0,61.0,4.0,16.0,2.0,1.0
+PPL,2025,18.0,2026-01-16T20:15:00Z,Sporting Clube de Portugal,Casa Pia AC,Casa Pia AC,False,6.0,12.0,2.0,1.0,39.0,1.0,6.0,3.0,1.0
+PPL,2025,18.0,2026-01-17T15:30:00Z,Gil Vicente FC,CD Nacional,Gil Vicente FC,True,7.0,7.0,1.0,0.0,54.0,4.0,16.0,2.0,3.0
+PPL,2025,18.0,2026-01-17T15:30:00Z,Gil Vicente FC,CD Nacional,CD Nacional,False,5.0,18.0,2.0,0.0,46.0,4.0,13.0,2.0,2.0
+PPL,2025,18.0,2026-01-17T18:00:00Z,AVS,FC Arouca,AVS,True,2.0,11.0,3.0,1.0,37.0,3.0,12.0,3.0,2.0
+PPL,2025,18.0,2026-01-17T18:00:00Z,AVS,FC Arouca,FC Arouca,False,3.0,12.0,6.0,0.0,63.0,3.0,18.0,4.0,2.0
+PPL,2025,18.0,2026-01-17T18:00:00Z,FC Alverca,Moreirense FC,FC Alverca,True,4.0,16.0,3.0,0.0,41.0,3.0,15.0,0.0,3.0
+PPL,2025,18.0,2026-01-17T18:00:00Z,FC Alverca,Moreirense FC,Moreirense FC,False,0.0,6.0,1.0,0.0,59.0,4.0,10.0,2.0,1.0
+PPL,2025,18.0,2026-01-17T20:30:00Z,Rio Ave FC,Sport Lisboa e Benfica,Rio Ave FC,True,3.0,12.0,1.0,0.0,37.0,1.0,7.0,2.0,5.0
+PPL,2025,18.0,2026-01-17T20:30:00Z,Rio Ave FC,Sport Lisboa e Benfica,Sport Lisboa e Benfica,False,11.0,8.0,2.0,0.0,63.0,8.0,24.0,0.0,1.0
+PPL,2025,18.0,2026-01-18T15:30:00Z,CD Santa Clara,FC Famalicão,CD Santa Clara,True,9.0,17.0,1.0,0.0,51.0,1.0,15.0,3.0,2.0
+PPL,2025,18.0,2026-01-18T15:30:00Z,CD Santa Clara,FC Famalicão,FC Famalicão,False,2.0,18.0,1.0,0.0,49.0,3.0,7.0,1.0,1.0
+PPL,2025,18.0,2026-01-18T18:00:00Z,CD Tondela,Sporting Clube de Braga,CD Tondela,True,1.0,19.0,2.0,0.0,34.0,2.0,7.0,3.0,3.0
+PPL,2025,18.0,2026-01-18T18:00:00Z,CD Tondela,Sporting Clube de Braga,Sporting Clube de Braga,False,5.0,14.0,3.0,1.0,66.0,4.0,11.0,0.0,2.0
+PPL,2025,18.0,2026-01-18T20:30:00Z,Vitória SC,FC Porto,Vitória SC,True,6.0,19.0,3.0,1.0,50.0,3.0,20.0,0.0,2.0
+PPL,2025,18.0,2026-01-18T20:30:00Z,Vitória SC,FC Porto,FC Porto,False,1.0,15.0,2.0,0.0,50.0,3.0,12.0,2.0,3.0
+PPL,2025,18.0,2026-01-19T20:15:00Z,CF Estrela da Amadora,GD Estoril Praia,CF Estrela da Amadora,True,1.0,16.0,2.0,1.0,40.0,2.0,6.0,1.0,1.0
+PPL,2025,18.0,2026-01-19T20:15:00Z,CF Estrela da Amadora,GD Estoril Praia,GD Estoril Praia,False,4.0,12.0,2.0,0.0,60.0,6.0,11.0,1.0,2.0
+PPL,2025,19.0,2026-01-23T20:15:00Z,Casa Pia AC,AVS,Casa Pia AC,True,2.0,15.0,3.0,0.0,43.0,4.0,9.0,2.0,4.0
+PPL,2025,19.0,2026-01-23T20:15:00Z,Casa Pia AC,AVS,AVS,False,11.0,13.0,5.0,0.0,57.0,7.0,28.0,0.0,1.0
+PPL,2025,19.0,2026-01-24T15:30:00Z,Moreirense FC,CD Santa Clara,Moreirense FC,True,5.0,13.0,2.0,0.0,49.0,1.0,3.0,1.0,
+PPL,2025,19.0,2026-01-24T15:30:00Z,Moreirense FC,CD Santa Clara,CD Santa Clara,False,5.0,22.0,2.0,0.0,51.0,0.0,8.0,5.0,
+PPL,2025,19.0,2026-01-24T18:00:00Z,FC Arouca,Sporting Clube de Portugal,FC Arouca,True,4.0,11.0,3.0,1.0,35.0,5.0,11.0,2.0,2.0
+PPL,2025,19.0,2026-01-24T18:00:00Z,FC Arouca,Sporting Clube de Portugal,Sporting Clube de Portugal,False,7.0,12.0,3.0,1.0,65.0,4.0,16.0,1.0,4.0
+PPL,2025,19.0,2026-01-24T20:30:00Z,GD Estoril Praia,Vitória SC,GD Estoril Praia,True,4.0,9.0,2.0,0.0,55.0,6.0,16.0,0.0,2.0
+PPL,2025,19.0,2026-01-24T20:30:00Z,GD Estoril Praia,Vitória SC,Vitória SC,False,2.0,19.0,3.0,0.0,45.0,4.0,13.0,1.0,1.0
+PPL,2025,19.0,2026-01-25T15:30:00Z,CD Nacional,Rio Ave FC,CD Nacional,True,5.0,18.0,3.0,0.0,46.0,5.0,14.0,0.0,6.0
+PPL,2025,19.0,2026-01-25T15:30:00Z,CD Nacional,Rio Ave FC,Rio Ave FC,False,5.0,6.0,0.0,0.0,54.0,6.0,11.0,6.0,1.0
+PPL,2025,19.0,2026-01-25T18:00:00Z,FC Famalicão,CD Tondela,FC Famalicão,True,3.0,9.0,0.0,0.0,61.0,4.0,9.0,1.0,0.0
+PPL,2025,19.0,2026-01-25T18:00:00Z,FC Famalicão,CD Tondela,CD Tondela,False,4.0,20.0,1.0,0.0,39.0,0.0,2.0,0.0,1.0
+PPL,2025,19.0,2026-01-25T18:00:00Z,Sport Lisboa e Benfica,CF Estrela da Amadora,Sport Lisboa e Benfica,True,6.0,10.0,3.0,0.0,66.0,8.0,15.0,1.0,0.0
+PPL,2025,19.0,2026-01-25T18:00:00Z,Sport Lisboa e Benfica,CF Estrela da Amadora,CF Estrela da Amadora,False,1.0,24.0,4.0,0.0,34.0,1.0,3.0,1.0,4.0
+PPL,2025,19.0,2026-01-25T20:30:00Z,Sporting Clube de Braga,FC Alverca,Sporting Clube de Braga,True,7.0,9.0,2.0,0.0,68.0,7.0,17.0,0.0,0.0
+PPL,2025,19.0,2026-01-25T20:30:00Z,Sporting Clube de Braga,FC Alverca,FC Alverca,False,0.0,11.0,2.0,0.0,32.0,0.0,4.0,0.0,2.0
+PPL,2025,19.0,2026-01-26T20:15:00Z,FC Porto,Gil Vicente FC,FC Porto,True,11.0,13.0,2.0,0.0,58.0,6.0,14.0,3.0,5.0
+PPL,2025,19.0,2026-01-26T20:15:00Z,FC Porto,Gil Vicente FC,Gil Vicente FC,False,3.0,8.0,2.0,1.0,42.0,5.0,11.0,0.0,3.0
+PPL,2025,20.0,2026-01-30T20:45:00Z,Vitória SC,Moreirense FC,Vitória SC,True,5.0,19.0,2.0,0.0,43.0,2.0,14.0,2.0,5.0
+PPL,2025,20.0,2026-01-30T20:45:00Z,Vitória SC,Moreirense FC,Moreirense FC,False,5.0,12.0,5.0,0.0,57.0,5.0,10.0,3.0,1.0
+PPL,2025,20.0,2026-01-31T15:30:00Z,CD Santa Clara,GD Estoril Praia,CD Santa Clara,True,6.0,16.0,7.0,0.0,54.0,4.0,14.0,3.0,2.0
+PPL,2025,20.0,2026-01-31T15:30:00Z,CD Santa Clara,GD Estoril Praia,GD Estoril Praia,False,5.0,11.0,3.0,0.0,46.0,6.0,11.0,2.0,2.0
+PPL,2025,20.0,2026-01-31T18:00:00Z,Rio Ave FC,FC Arouca,Rio Ave FC,True,5.0,11.0,2.0,0.0,51.0,0.0,8.0,2.0,4.0
+PPL,2025,20.0,2026-01-31T18:00:00Z,Rio Ave FC,FC Arouca,FC Arouca,False,5.0,15.0,1.0,0.0,49.0,7.0,18.0,3.0,0.0
+PPL,2025,20.0,2026-01-31T20:30:00Z,FC Alverca,CF Estrela da Amadora,FC Alverca,True,9.0,17.0,1.0,0.0,58.0,4.0,8.0,0.0,1.0
+PPL,2025,20.0,2026-01-31T20:30:00Z,FC Alverca,CF Estrela da Amadora,CF Estrela da Amadora,False,2.0,17.0,2.0,0.0,42.0,2.0,5.0,1.0,3.0
+PPL,2025,20.0,2026-02-01T15:30:00Z,Gil Vicente FC,FC Famalicão,Gil Vicente FC,True,3.0,19.0,1.0,0.0,56.0,9.0,17.0,3.0,0.0
+PPL,2025,20.0,2026-02-01T15:30:00Z,Gil Vicente FC,FC Famalicão,FC Famalicão,False,1.0,10.0,1.0,1.0,44.0,0.0,4.0,0.0,4.0
+PPL,2025,20.0,2026-02-01T18:00:00Z,Sporting Clube de Portugal,CD Nacional,Sporting Clube de Portugal,True,11.0,12.0,0.0,0.0,62.0,7.0,16.0,3.0,2.0
+PPL,2025,20.0,2026-02-01T18:00:00Z,Sporting Clube de Portugal,CD Nacional,CD Nacional,False,0.0,15.0,3.0,0.0,38.0,4.0,5.0,2.0,5.0
+PPL,2025,20.0,2026-02-01T20:30:00Z,CD Tondela,Sport Lisboa e Benfica,CD Tondela,True,1.0,19.0,5.0,0.0,23.0,1.0,6.0,0.0,9.0
+PPL,2025,20.0,2026-02-01T20:30:00Z,CD Tondela,Sport Lisboa e Benfica,Sport Lisboa e Benfica,False,13.0,5.0,0.0,0.0,77.0,8.0,24.0,0.0,1.0
+PPL,2025,20.0,2026-02-02T18:45:00Z,AVS,Sporting Clube de Braga,AVS,True,1.0,3.0,0.0,0.0,33.0,3.0,8.0,4.0,4.0
+PPL,2025,20.0,2026-02-02T18:45:00Z,AVS,Sporting Clube de Braga,Sporting Clube de Braga,False,4.0,6.0,1.0,0.0,67.0,8.0,10.0,5.0,3.0
+PPL,2025,20.0,2026-02-02T20:45:00Z,Casa Pia AC,FC Porto,Casa Pia AC,True,0.0,14.0,3.0,0.0,32.0,2.0,5.0,1.0,5.0
+PPL,2025,20.0,2026-02-02T20:45:00Z,Casa Pia AC,FC Porto,FC Porto,False,10.0,14.0,2.0,1.0,68.0,6.0,15.0,3.0,1.0
+PPL,2025,21.0,2026-02-07T15:30:00Z,Moreirense FC,Gil Vicente FC,Moreirense FC,True,3.0,18.0,3.0,1.0,42.0,1.0,3.0,1.0,2.0
+PPL,2025,21.0,2026-02-07T15:30:00Z,Moreirense FC,Gil Vicente FC,Gil Vicente FC,False,6.0,15.0,1.0,0.0,58.0,4.0,15.0,4.0,0.0
+PPL,2025,21.0,2026-02-07T15:30:00Z,CF Estrela da Amadora,CD Santa Clara,CF Estrela da Amadora,True,3.0,15.0,4.0,0.0,44.0,4.0,12.0,2.0,4.0
+PPL,2025,21.0,2026-02-07T15:30:00Z,CF Estrela da Amadora,CD Santa Clara,CD Santa Clara,False,6.0,9.0,1.0,0.0,56.0,5.0,17.0,1.0,3.0
+PPL,2025,21.0,2026-02-07T18:00:00Z,GD Estoril Praia,CD Tondela,GD Estoril Praia,True,5.0,8.0,1.0,0.0,68.0,6.0,15.0,1.0,3.0
+PPL,2025,21.0,2026-02-07T18:00:00Z,GD Estoril Praia,CD Tondela,CD Tondela,False,4.0,8.0,0.0,0.0,32.0,5.0,6.0,3.0,4.0
+PPL,2025,21.0,2026-02-07T20:30:00Z,FC Arouca,Vitória SC,FC Arouca,True,1.0,19.0,1.0,0.0,51.0,6.0,10.0,1.0,4.0
+PPL,2025,21.0,2026-02-07T20:30:00Z,FC Arouca,Vitória SC,Vitória SC,False,6.0,15.0,4.0,0.0,49.0,6.0,14.0,1.0,3.0
+PPL,2025,21.0,2026-02-08T15:30:00Z,CD Nacional,Casa Pia AC,CD Nacional,True,12.0,15.0,2.0,0.0,68.0,4.0,21.0,0.0,3.0
+PPL,2025,21.0,2026-02-08T15:30:00Z,CD Nacional,Casa Pia AC,Casa Pia AC,False,1.0,11.0,3.0,0.0,32.0,3.0,9.0,7.0,4.0
+PPL,2025,21.0,2026-02-08T18:00:00Z,Sporting Clube de Braga,Rio Ave FC,Sporting Clube de Braga,True,9.0,14.0,1.0,0.0,64.0,7.0,15.0,1.0,2.0
+PPL,2025,21.0,2026-02-08T18:00:00Z,Sporting Clube de Braga,Rio Ave FC,Rio Ave FC,False,1.0,8.0,1.0,0.0,36.0,2.0,7.0,0.0,4.0
+PPL,2025,21.0,2026-02-08T20:30:00Z,Sport Lisboa e Benfica,FC Alverca,Sport Lisboa e Benfica,True,9.0,11.0,3.0,0.0,63.0,10.0,29.0,2.0,1.0
+PPL,2025,21.0,2026-02-08T20:30:00Z,Sport Lisboa e Benfica,FC Alverca,FC Alverca,False,1.0,18.0,2.0,0.0,37.0,2.0,6.0,0.0,8.0
+PPL,2025,21.0,2026-02-09T18:45:00Z,FC Famalicão,AVS,FC Famalicão,True,7.0,9.0,3.0,0.0,66.0,6.0,14.0,2.0,0.0
+PPL,2025,21.0,2026-02-09T18:45:00Z,FC Famalicão,AVS,AVS,False,2.0,14.0,2.0,0.0,34.0,1.0,7.0,1.0,3.0
+PPL,2025,21.0,2026-02-09T20:45:00Z,FC Porto,Sporting Clube de Portugal,FC Porto,True,1.0,14.0,3.0,0.0,45.0,1.0,8.0,1.0,2.0
+PPL,2025,21.0,2026-02-09T20:45:00Z,FC Porto,Sporting Clube de Portugal,Sporting Clube de Portugal,False,8.0,12.0,5.0,0.0,55.0,3.0,11.0,0.0,0.0
+PPL,2025,22.0,2026-02-13T18:30:00Z,CD Santa Clara,Sport Lisboa e Benfica,CD Santa Clara,True,1.0,23.0,5.0,1.0,53.0,2.0,9.0,0.0,2.0
+PPL,2025,22.0,2026-02-13T18:30:00Z,CD Santa Clara,Sport Lisboa e Benfica,Sport Lisboa e Benfica,False,7.0,5.0,2.0,0.0,47.0,3.0,10.0,1.0,1.0
+PPL,2025,22.0,2026-02-13T20:45:00Z,CD Tondela,FC Alverca,CD Tondela,True,11.0,14.0,5.0,0.0,60.0,4.0,18.0,1.0,3.0
+PPL,2025,22.0,2026-02-13T20:45:00Z,CD Tondela,FC Alverca,FC Alverca,False,5.0,10.0,4.0,1.0,40.0,4.0,10.0,0.0,3.0
+PPL,2025,22.0,2026-02-14T15:30:00Z,Casa Pia AC,FC Arouca,Casa Pia AC,True,2.0,21.0,5.0,0.0,31.0,4.0,11.0,0.0,3.0
+PPL,2025,22.0,2026-02-14T15:30:00Z,Casa Pia AC,FC Arouca,FC Arouca,False,3.0,8.0,2.0,0.0,69.0,4.0,8.0,1.0,1.0
+PPL,2025,22.0,2026-02-14T18:00:00Z,Vitória SC,CF Estrela da Amadora,Vitória SC,True,9.0,13.0,3.0,0.0,54.0,6.0,20.0,0.0,3.0
+PPL,2025,22.0,2026-02-14T18:00:00Z,Vitória SC,CF Estrela da Amadora,CF Estrela da Amadora,False,2.0,18.0,2.0,0.0,46.0,4.0,6.0,2.0,4.0
+PPL,2025,22.0,2026-02-14T20:30:00Z,Gil Vicente FC,Sporting Clube de Braga,Gil Vicente FC,True,5.0,7.0,2.0,0.0,50.0,5.0,15.0,3.0,1.0
+PPL,2025,22.0,2026-02-14T20:30:00Z,Gil Vicente FC,Sporting Clube de Braga,Sporting Clube de Braga,False,6.0,18.0,1.0,0.0,50.0,2.0,11.0,0.0,3.0
+PPL,2025,22.0,2026-02-15T15:30:00Z,CD Nacional,FC Porto,CD Nacional,True,5.0,13.0,4.0,0.0,47.0,2.0,9.0,0.0,4.0
+PPL,2025,22.0,2026-02-15T15:30:00Z,CD Nacional,FC Porto,FC Porto,False,8.0,11.0,0.0,0.0,53.0,5.0,8.0,5.0,2.0
+PPL,2025,22.0,2026-02-15T18:00:00Z,AVS,GD Estoril Praia,AVS,True,9.0,9.0,2.0,0.0,29.0,3.0,15.0,3.0,2.0
+PPL,2025,22.0,2026-02-15T18:00:00Z,AVS,GD Estoril Praia,GD Estoril Praia,False,9.0,10.0,2.0,0.0,71.0,2.0,12.0,2.0,0.0
+PPL,2025,22.0,2026-02-15T20:30:00Z,Sporting Clube de Portugal,FC Famalicão,Sporting Clube de Portugal,True,14.0,17.0,3.0,0.0,70.0,5.0,22.0,4.0,1.0
+PPL,2025,22.0,2026-02-15T20:30:00Z,Sporting Clube de Portugal,FC Famalicão,FC Famalicão,False,1.0,19.0,2.0,0.0,30.0,1.0,2.0,1.0,4.0
+PPL,2025,22.0,2026-02-16T20:15:00Z,Rio Ave FC,Moreirense FC,Rio Ave FC,True,7.0,17.0,1.0,0.0,60.0,6.0,18.0,0.0,1.0
+PPL,2025,22.0,2026-02-16T20:15:00Z,Rio Ave FC,Moreirense FC,Moreirense FC,False,1.0,24.0,3.0,0.0,40.0,3.0,6.0,2.0,5.0
+PPL,2025,23.0,2026-02-20T20:45:00Z,CF Estrela da Amadora,CD Tondela,CF Estrela da Amadora,True,5.0,12.0,2.0,1.0,66.0,3.0,14.0,2.0,3.0
+PPL,2025,23.0,2026-02-20T20:45:00Z,CF Estrela da Amadora,CD Tondela,CD Tondela,False,3.0,17.0,4.0,0.0,34.0,5.0,11.0,0.0,3.0
+PPL,2025,23.0,2026-02-21T15:30:00Z,FC Alverca,CD Santa Clara,FC Alverca,True,5.0,16.0,2.0,0.0,45.0,1.0,7.0,0.0,2.0
+PPL,2025,23.0,2026-02-21T15:30:00Z,FC Alverca,CD Santa Clara,CD Santa Clara,False,2.0,14.0,2.0,0.0,55.0,3.0,16.0,1.0,0.0
+PPL,2025,23.0,2026-02-21T15:30:00Z,FC Arouca,CD Nacional,FC Arouca,True,4.0,13.0,4.0,1.0,61.0,7.0,10.0,6.0,5.0
+PPL,2025,23.0,2026-02-21T15:30:00Z,FC Arouca,CD Nacional,CD Nacional,False,1.0,13.0,2.0,1.0,39.0,5.0,15.0,0.0,4.0
+PPL,2025,23.0,2026-02-21T18:00:00Z,Sport Lisboa e Benfica,AVS,Sport Lisboa e Benfica,True,10.0,7.0,0.0,0.0,65.0,9.0,22.0,4.0,0.0
+PPL,2025,23.0,2026-02-21T18:00:00Z,Sport Lisboa e Benfica,AVS,AVS,False,1.0,14.0,0.0,0.0,35.0,0.0,3.0,0.0,6.0
+PPL,2025,23.0,2026-02-21T18:00:00Z,Moreirense FC,Sporting Clube de Portugal,Moreirense FC,True,1.0,12.0,1.0,0.0,38.0,2.0,6.0,1.0,5.0
+PPL,2025,23.0,2026-02-21T18:00:00Z,Moreirense FC,Sporting Clube de Portugal,Sporting Clube de Portugal,False,8.0,14.0,1.0,0.0,62.0,8.0,15.0,0.0,2.0
+PPL,2025,23.0,2026-02-21T20:30:00Z,Sporting Clube de Braga,Vitória SC,Sporting Clube de Braga,True,0.0,17.0,2.0,0.0,46.0,7.0,7.0,1.0,3.0
+PPL,2025,23.0,2026-02-21T20:30:00Z,Sporting Clube de Braga,Vitória SC,Vitória SC,False,2.0,10.0,3.0,0.0,54.0,4.0,9.0,2.0,4.0
+PPL,2025,23.0,2026-02-22T18:00:00Z,GD Estoril Praia,Gil Vicente FC,GD Estoril Praia,True,1.0,13.0,0.0,0.0,48.0,7.0,10.0,0.0,3.0
+PPL,2025,23.0,2026-02-22T18:00:00Z,GD Estoril Praia,Gil Vicente FC,Gil Vicente FC,False,4.0,8.0,0.0,0.0,52.0,4.0,12.0,1.0,4.0
+PPL,2025,23.0,2026-02-22T20:30:00Z,FC Porto,Rio Ave FC,FC Porto,True,10.0,14.0,2.0,0.0,55.0,3.0,16.0,2.0,1.0
+PPL,2025,23.0,2026-02-22T20:30:00Z,FC Porto,Rio Ave FC,Rio Ave FC,False,1.0,16.0,3.0,0.0,45.0,1.0,6.0,0.0,2.0
+PPL,2025,23.0,2026-02-23T20:15:00Z,FC Famalicão,Casa Pia AC,FC Famalicão,True,7.0,17.0,3.0,0.0,62.0,7.0,24.0,1.0,2.0
+PPL,2025,23.0,2026-02-23T20:15:00Z,FC Famalicão,Casa Pia AC,Casa Pia AC,False,7.0,17.0,2.0,0.0,38.0,1.0,7.0,2.0,5.0
+PPL,2025,24.0,2026-02-27T18:45:00Z,FC Porto,FC Arouca,FC Porto,True,5.0,11.0,0.0,0.0,56.0,7.0,20.0,2.0,0.0
+PPL,2025,24.0,2026-02-27T18:45:00Z,FC Porto,FC Arouca,FC Arouca,False,1.0,14.0,2.0,0.0,44.0,1.0,7.0,0.0,4.0
+PPL,2025,24.0,2026-02-27T20:45:00Z,Sporting Clube de Portugal,GD Estoril Praia,Sporting Clube de Portugal,True,4.0,9.0,2.0,0.0,53.0,7.0,14.0,1.0,3.0
+PPL,2025,24.0,2026-02-27T20:45:00Z,Sporting Clube de Portugal,GD Estoril Praia,GD Estoril Praia,False,1.0,16.0,3.0,0.0,47.0,3.0,7.0,3.0,4.0
+PPL,2025,24.0,2026-02-28T15:30:00Z,AVS,CF Estrela da Amadora,AVS,True,7.0,17.0,3.0,0.0,40.0,3.0,11.0,4.0,6.0
+PPL,2025,24.0,2026-02-28T15:30:00Z,AVS,CF Estrela da Amadora,CF Estrela da Amadora,False,9.0,9.0,1.0,0.0,60.0,6.0,16.0,3.0,3.0
+PPL,2025,24.0,2026-02-28T18:00:00Z,CD Nacional,Sporting Clube de Braga,CD Nacional,True,3.0,15.0,2.0,0.0,37.0,5.0,14.0,0.0,6.0
+PPL,2025,24.0,2026-02-28T18:00:00Z,CD Nacional,Sporting Clube de Braga,Sporting Clube de Braga,False,6.0,15.0,3.0,0.0,63.0,8.0,20.0,1.0,4.0
+PPL,2025,24.0,2026-02-28T20:30:00Z,Vitória SC,FC Alverca,Vitória SC,True,0.0,16.0,1.0,0.0,53.0,6.0,15.0,4.0,4.0
+PPL,2025,24.0,2026-02-28T20:30:00Z,Vitória SC,FC Alverca,FC Alverca,False,11.0,5.0,2.0,0.0,47.0,5.0,11.0,1.0,5.0
+PPL,2025,24.0,2026-03-01T15:30:00Z,CD Tondela,CD Santa Clara,CD Tondela,True,4.0,15.0,3.0,0.0,42.0,4.0,11.0,0.0,1.0
+PPL,2025,24.0,2026-03-01T15:30:00Z,CD Tondela,CD Santa Clara,CD Santa Clara,False,7.0,15.0,2.0,0.0,58.0,3.0,17.0,1.0,2.0
+PPL,2025,24.0,2026-03-01T18:00:00Z,Casa Pia AC,Moreirense FC,Casa Pia AC,True,1.0,22.0,2.0,0.0,37.0,2.0,7.0,0.0,5.0
+PPL,2025,24.0,2026-03-01T18:00:00Z,Casa Pia AC,Moreirense FC,Moreirense FC,False,7.0,12.0,3.0,0.0,63.0,6.0,12.0,1.0,1.0
+PPL,2025,24.0,2026-03-01T20:30:00Z,Rio Ave FC,FC Famalicão,Rio Ave FC,True,5.0,19.0,4.0,0.0,46.0,4.0,16.0,1.0,3.0
+PPL,2025,24.0,2026-03-01T20:30:00Z,Rio Ave FC,FC Famalicão,FC Famalicão,False,5.0,15.0,2.0,0.0,54.0,4.0,10.0,0.0,4.0
+PPL,2025,24.0,2026-03-02T20:15:00Z,Gil Vicente FC,Sport Lisboa e Benfica,Gil Vicente FC,True,5.0,16.0,2.0,0.0,49.0,5.0,13.0,2.0,1.0
+PPL,2025,24.0,2026-03-02T20:15:00Z,Gil Vicente FC,Sport Lisboa e Benfica,Sport Lisboa e Benfica,False,3.0,12.0,3.0,0.0,51.0,3.0,10.0,0.0,4.0
+PPL,2025,25.0,2026-03-06T20:15:00Z,FC Famalicão,FC Arouca,FC Famalicão,True,5.0,12.0,1.0,0.0,55.0,6.0,12.0,5.0,4.0
+PPL,2025,25.0,2026-03-06T20:15:00Z,FC Famalicão,FC Arouca,FC Arouca,False,1.0,16.0,1.0,0.0,45.0,4.0,10.0,2.0,5.0
+PPL,2025,25.0,2026-03-07T15:30:00Z,FC Alverca,AVS,FC Alverca,True,8.0,7.0,1.0,0.0,69.0,2.0,17.0,0.0,2.0
+PPL,2025,25.0,2026-03-07T15:30:00Z,FC Alverca,AVS,AVS,False,0.0,13.0,3.0,0.0,31.0,2.0,12.0,2.0,3.0
+PPL,2025,25.0,2026-03-07T15:30:00Z,Moreirense FC,CD Nacional,Moreirense FC,True,4.0,13.0,4.0,0.0,46.0,2.0,7.0,0.0,6.0
+PPL,2025,25.0,2026-03-07T15:30:00Z,Moreirense FC,CD Nacional,CD Nacional,False,7.0,13.0,2.0,0.0,54.0,7.0,20.0,2.0,1.0
+PPL,2025,25.0,2026-03-07T18:00:00Z,Sporting Clube de Braga,Sporting Clube de Portugal,Sporting Clube de Braga,True,6.0,17.0,3.0,0.0,66.0,3.0,10.0,1.0,3.0
+PPL,2025,25.0,2026-03-07T18:00:00Z,Sporting Clube de Braga,Sporting Clube de Portugal,Sporting Clube de Portugal,False,5.0,13.0,3.0,0.0,34.0,5.0,14.0,1.0,1.0
+PPL,2025,25.0,2026-03-07T20:30:00Z,GD Estoril Praia,Casa Pia AC,GD Estoril Praia,True,4.0,10.0,2.0,0.0,64.0,1.0,9.0,1.0,2.0
+PPL,2025,25.0,2026-03-07T20:30:00Z,GD Estoril Praia,Casa Pia AC,Casa Pia AC,False,5.0,12.0,2.0,0.0,36.0,2.0,9.0,2.0,1.0
+PPL,2025,25.0,2026-03-08T15:30:00Z,CF Estrela da Amadora,Gil Vicente FC,CF Estrela da Amadora,True,0.0,16.0,1.0,0.0,47.0,5.0,9.0,7.0,4.0
+PPL,2025,25.0,2026-03-08T15:30:00Z,CF Estrela da Amadora,Gil Vicente FC,Gil Vicente FC,False,8.0,17.0,2.0,0.0,53.0,6.0,19.0,0.0,3.0
+PPL,2025,25.0,2026-03-08T18:00:00Z,Sport Lisboa e Benfica,FC Porto,Sport Lisboa e Benfica,True,8.0,11.0,3.0,1.0,60.0,6.0,20.0,0.0,4.0
+PPL,2025,25.0,2026-03-08T18:00:00Z,Sport Lisboa e Benfica,FC Porto,FC Porto,False,2.0,17.0,7.0,0.0,40.0,6.0,14.0,1.0,5.0
+PPL,2025,25.0,2026-03-08T20:30:00Z,CD Santa Clara,Vitória SC,CD Santa Clara,True,2.0,26.0,3.0,0.0,39.0,4.0,6.0,0.0,5.0
+PPL,2025,25.0,2026-03-08T20:30:00Z,CD Santa Clara,Vitória SC,Vitória SC,False,4.0,15.0,2.0,0.0,61.0,6.0,14.0,4.0,2.0
+PPL,2025,25.0,2026-03-09T20:15:00Z,CD Tondela,Rio Ave FC,CD Tondela,True,3.0,15.0,0.0,0.0,47.0,2.0,6.0,0.0,1.0
+PPL,2025,25.0,2026-03-09T20:15:00Z,CD Tondela,Rio Ave FC,Rio Ave FC,False,2.0,14.0,5.0,0.0,53.0,2.0,9.0,1.0,2.0
+PPL,2025,26.0,2026-03-14T15:30:00Z,Vitória SC,FC Famalicão,Vitória SC,True,3.0,22.0,1.0,0.0,44.0,6.0,12.0,0.0,1.0
+PPL,2025,26.0,2026-03-14T15:30:00Z,Vitória SC,FC Famalicão,FC Famalicão,False,11.0,13.0,1.0,0.0,56.0,3.0,13.0,2.0,5.0
+PPL,2025,26.0,2026-03-14T18:00:00Z,Gil Vicente FC,FC Alverca,Gil Vicente FC,True,3.0,15.0,3.0,0.0,51.0,6.0,10.0,2.0,4.0
+PPL,2025,26.0,2026-03-14T18:00:00Z,Gil Vicente FC,FC Alverca,FC Alverca,False,7.0,8.0,1.0,0.0,49.0,6.0,17.0,2.0,4.0
+PPL,2025,26.0,2026-03-14T20:30:00Z,FC Arouca,Sport Lisboa e Benfica,FC Arouca,True,2.0,17.0,5.0,1.0,39.0,6.0,12.0,0.0,3.0
+PPL,2025,26.0,2026-03-14T20:30:00Z,FC Arouca,Sport Lisboa e Benfica,Sport Lisboa e Benfica,False,15.0,11.0,6.0,1.0,61.0,5.0,22.0,5.0,5.0
+PPL,2025,26.0,2026-03-15T15:30:00Z,CD Nacional,GD Estoril Praia,CD Nacional,True,5.0,16.0,5.0,0.0,55.0,4.0,16.0,3.0,1.0
+PPL,2025,26.0,2026-03-15T15:30:00Z,CD Nacional,GD Estoril Praia,GD Estoril Praia,False,4.0,13.0,3.0,0.0,45.0,2.0,11.0,1.0,4.0
+PPL,2025,26.0,2026-03-15T15:30:00Z,AVS,CD Santa Clara,AVS,True,4.0,16.0,1.0,1.0,45.0,2.0,10.0,0.0,2.0
+PPL,2025,26.0,2026-03-15T15:30:00Z,AVS,CD Santa Clara,CD Santa Clara,False,6.0,10.0,1.0,0.0,55.0,3.0,12.0,3.0,2.0
+PPL,2025,26.0,2026-03-15T18:00:00Z,Rio Ave FC,CF Estrela da Amadora,Rio Ave FC,True,10.0,16.0,4.0,0.0,44.0,6.0,18.0,0.0,2.0
+PPL,2025,26.0,2026-03-15T18:00:00Z,Rio Ave FC,CF Estrela da Amadora,CF Estrela da Amadora,False,4.0,12.0,2.0,0.0,56.0,3.0,11.0,1.0,4.0
+PPL,2025,26.0,2026-03-15T20:30:00Z,FC Porto,Moreirense FC,FC Porto,True,4.0,14.0,1.0,0.0,58.0,9.0,17.0,2.0,2.0
+PPL,2025,26.0,2026-03-15T20:30:00Z,FC Porto,Moreirense FC,Moreirense FC,False,1.0,15.0,1.0,0.0,42.0,2.0,3.0,1.0,6.0
+PPL,2025,27.0,2026-03-20T20:15:00Z,CF Estrela da Amadora,Casa Pia AC,CF Estrela da Amadora,True,6.0,18.0,3.0,0.0,53.0,8.0,23.0,3.0,2.0
+PPL,2025,27.0,2026-03-20T20:15:00Z,CF Estrela da Amadora,Casa Pia AC,Casa Pia AC,False,1.0,20.0,2.0,0.0,47.0,2.0,8.0,1.0,4.0
+PPL,2025,27.0,2026-03-21T15:30:00Z,Moreirense FC,FC Arouca,Moreirense FC,True,3.0,11.0,1.0,0.0,49.0,2.0,7.0,0.0,1.0
+PPL,2025,27.0,2026-03-21T15:30:00Z,Moreirense FC,FC Arouca,FC Arouca,False,7.0,12.0,2.0,0.0,51.0,2.0,14.0,3.0,2.0
+PPL,2025,27.0,2026-03-21T15:30:00Z,FC Famalicão,CD Nacional,FC Famalicão,True,7.0,13.0,3.0,0.0,54.0,4.0,14.0,1.0,6.0
+PPL,2025,27.0,2026-03-21T15:30:00Z,FC Famalicão,CD Nacional,CD Nacional,False,6.0,18.0,3.0,0.0,46.0,6.0,9.0,1.0,3.0
+PPL,2025,27.0,2026-03-21T18:00:00Z,CD Santa Clara,Gil Vicente FC,CD Santa Clara,True,6.0,15.0,1.0,0.0,54.0,3.0,8.0,1.0,0.0
+PPL,2025,27.0,2026-03-21T18:00:00Z,CD Santa Clara,Gil Vicente FC,Gil Vicente FC,False,6.0,17.0,2.0,0.0,46.0,0.0,8.0,1.0,2.0
+PPL,2025,27.0,2026-03-21T18:00:00Z,Sport Lisboa e Benfica,Vitória SC,Sport Lisboa e Benfica,True,4.0,15.0,0.0,0.0,49.0,4.0,12.0,0.0,2.0
+PPL,2025,27.0,2026-03-21T18:00:00Z,Sport Lisboa e Benfica,Vitória SC,Vitória SC,False,8.0,15.0,1.0,0.0,51.0,2.0,16.0,1.0,2.0
+PPL,2025,27.0,2026-03-21T20:30:00Z,CD Tondela,AVS,CD Tondela,True,7.0,12.0,0.0,0.0,60.0,3.0,14.0,2.0,2.0
+PPL,2025,27.0,2026-03-21T20:30:00Z,CD Tondela,AVS,AVS,False,6.0,15.0,2.0,0.0,40.0,2.0,10.0,1.0,3.0
+PPL,2025,27.0,2026-03-22T15:30:00Z,GD Estoril Praia,Rio Ave FC,GD Estoril Praia,True,11.0,16.0,3.0,0.0,55.0,4.0,13.0,1.0,5.0
+PPL,2025,27.0,2026-03-22T15:30:00Z,GD Estoril Praia,Rio Ave FC,Rio Ave FC,False,7.0,11.0,3.0,0.0,45.0,8.0,13.0,3.0,3.0
+PPL,2025,27.0,2026-03-22T18:00:00Z,FC Alverca,Sporting Clube de Portugal,FC Alverca,True,3.0,13.0,1.0,0.0,31.0,4.0,12.0,0.0,4.0
+PPL,2025,27.0,2026-03-22T18:00:00Z,FC Alverca,Sporting Clube de Portugal,Sporting Clube de Portugal,False,1.0,9.0,2.0,0.0,69.0,9.0,15.0,3.0,3.0
+PPL,2025,27.0,2026-03-22T20:30:00Z,Sporting Clube de Braga,FC Porto,Sporting Clube de Braga,True,3.0,12.0,4.0,0.0,62.0,1.0,6.0,0.0,1.0
+PPL,2025,27.0,2026-03-22T20:30:00Z,Sporting Clube de Braga,FC Porto,FC Porto,False,5.0,15.0,5.0,0.0,38.0,3.0,12.0,2.0,0.0
+PPL,2025,28.0,2026-04-03T14:30:00Z,Gil Vicente FC,AVS,Gil Vicente FC,True,3.0,8.0,2.0,0.0,59.0,6.0,16.0,1.0,3.0
+PPL,2025,28.0,2026-04-03T14:30:00Z,Gil Vicente FC,AVS,AVS,False,1.0,15.0,1.0,0.0,41.0,3.0,11.0,1.0,3.0
+PPL,2025,28.0,2026-04-03T17:00:00Z,Vitória SC,CD Tondela,Vitória SC,True,3.0,14.0,1.0,0.0,52.0,5.0,12.0,1.0,1.0
+PPL,2025,28.0,2026-04-03T17:00:00Z,Vitória SC,CD Tondela,CD Tondela,False,1.0,17.0,1.0,0.0,48.0,1.0,3.0,3.0,1.0
+PPL,2025,28.0,2026-04-03T19:30:00Z,Sporting Clube de Portugal,CD Santa Clara,Sporting Clube de Portugal,True,9.0,12.0,4.0,0.0,71.0,8.0,22.0,0.0,2.0
+PPL,2025,28.0,2026-04-03T19:30:00Z,Sporting Clube de Portugal,CD Santa Clara,CD Santa Clara,False,5.0,22.0,4.0,0.0,29.0,4.0,7.0,1.0,4.0
+PPL,2025,28.0,2026-04-04T14:30:00Z,CD Nacional,CF Estrela da Amadora,CD Nacional,True,5.0,14.0,4.0,0.0,49.0,4.0,16.0,1.0,2.0
+PPL,2025,28.0,2026-04-04T14:30:00Z,CD Nacional,CF Estrela da Amadora,CF Estrela da Amadora,False,6.0,8.0,3.0,0.0,51.0,2.0,11.0,5.0,2.0
+PPL,2025,28.0,2026-04-04T17:00:00Z,Rio Ave FC,FC Alverca,Rio Ave FC,True,8.0,7.0,2.0,0.0,52.0,5.0,18.0,0.0,4.0
+PPL,2025,28.0,2026-04-04T17:00:00Z,Rio Ave FC,FC Alverca,FC Alverca,False,4.0,6.0,1.0,0.0,48.0,6.0,14.0,3.0,4.0
+PPL,2025,28.0,2026-04-04T17:00:00Z,Moreirense FC,Sporting Clube de Braga,Moreirense FC,True,4.0,9.0,0.0,0.0,40.0,2.0,12.0,0.0,6.0
+PPL,2025,28.0,2026-04-04T17:00:00Z,Moreirense FC,Sporting Clube de Braga,Sporting Clube de Braga,False,9.0,14.0,3.0,0.0,60.0,7.0,10.0,2.0,2.0
+PPL,2025,28.0,2026-04-04T19:30:00Z,FC Porto,FC Famalicão,FC Porto,True,4.0,20.0,5.0,0.0,51.0,3.0,8.0,2.0,4.0
+PPL,2025,28.0,2026-04-04T19:30:00Z,FC Porto,FC Famalicão,FC Famalicão,False,3.0,14.0,4.0,0.0,49.0,6.0,11.0,0.0,1.0
+PPL,2025,28.0,2026-04-06T17:45:00Z,FC Arouca,GD Estoril Praia,FC Arouca,True,3.0,13.0,3.0,0.0,46.0,4.0,12.0,2.0,1.0
+PPL,2025,28.0,2026-04-06T17:45:00Z,FC Arouca,GD Estoril Praia,GD Estoril Praia,False,3.0,18.0,2.0,0.0,54.0,3.0,12.0,0.0,1.0
+PPL,2025,28.0,2026-04-06T19:45:00Z,Casa Pia AC,Sport Lisboa e Benfica,Casa Pia AC,True,3.0,19.0,1.0,0.0,21.0,2.0,8.0,0.0,2.0
+PPL,2025,28.0,2026-04-06T19:45:00Z,Casa Pia AC,Sport Lisboa e Benfica,Sport Lisboa e Benfica,False,12.0,10.0,0.0,0.0,79.0,3.0,18.0,2.0,1.0
+PPL,2025,29.0,2026-04-10T19:45:00Z,FC Famalicão,Moreirense FC,FC Famalicão,True,13.0,15.0,5.0,0.0,63.0,7.0,18.0,1.0,0.0
+PPL,2025,29.0,2026-04-10T19:45:00Z,FC Famalicão,Moreirense FC,Moreirense FC,False,0.0,15.0,6.0,0.0,37.0,1.0,2.0,2.0,5.0
+PPL,2025,29.0,2026-04-11T14:30:00Z,AVS,Vitória SC,AVS,True,5.0,16.0,5.0,0.0,40.0,4.0,17.0,3.0,5.0
+PPL,2025,29.0,2026-04-11T14:30:00Z,AVS,Vitória SC,Vitória SC,False,4.0,9.0,1.0,0.0,60.0,6.0,14.0,2.0,3.0
+PPL,2025,29.0,2026-04-11T17:00:00Z,CD Santa Clara,Rio Ave FC,CD Santa Clara,True,3.0,18.0,2.0,0.0,54.0,4.0,13.0,2.0,2.0
+PPL,2025,29.0,2026-04-11T17:00:00Z,CD Santa Clara,Rio Ave FC,Rio Ave FC,False,3.0,12.0,3.0,0.0,46.0,3.0,4.0,0.0,4.0
+PPL,2025,29.0,2026-04-11T19:30:00Z,CF Estrela da Amadora,Sporting Clube de Portugal,CF Estrela da Amadora,True,4.0,14.0,3.0,0.0,33.0,3.0,9.0,1.0,1.0
+PPL,2025,29.0,2026-04-11T19:30:00Z,CF Estrela da Amadora,Sporting Clube de Portugal,Sporting Clube de Portugal,False,13.0,16.0,1.0,0.0,67.0,2.0,10.0,0.0,3.0
+PPL,2025,29.0,2026-04-12T14:30:00Z,FC Alverca,Casa Pia AC,FC Alverca,True,9.0,10.0,0.0,0.0,60.0,5.0,11.0,0.0,4.0
+PPL,2025,29.0,2026-04-12T14:30:00Z,FC Alverca,Casa Pia AC,Casa Pia AC,False,11.0,15.0,0.0,0.0,40.0,5.0,15.0,1.0,3.0
+PPL,2025,29.0,2026-04-12T17:00:00Z,Sporting Clube de Braga,FC Arouca,Sporting Clube de Braga,True,6.0,9.0,1.0,1.0,62.0,2.0,6.0,5.0,1.0
+PPL,2025,29.0,2026-04-12T17:00:00Z,Sporting Clube de Braga,FC Arouca,FC Arouca,False,5.0,12.0,2.0,0.0,38.0,1.0,9.0,1.0,1.0
+PPL,2025,29.0,2026-04-12T17:00:00Z,Sport Lisboa e Benfica,CD Nacional,Sport Lisboa e Benfica,True,15.0,13.0,1.0,0.0,58.0,8.0,24.0,3.0,4.0
+PPL,2025,29.0,2026-04-12T17:00:00Z,Sport Lisboa e Benfica,CD Nacional,CD Nacional,False,1.0,18.0,5.0,0.0,42.0,4.0,7.0,2.0,6.0
+PPL,2025,29.0,2026-04-12T19:30:00Z,GD Estoril Praia,FC Porto,GD Estoril Praia,True,1.0,13.0,3.0,0.0,55.0,3.0,9.0,0.0,3.0
+PPL,2025,29.0,2026-04-12T19:30:00Z,GD Estoril Praia,FC Porto,FC Porto,False,8.0,15.0,1.0,0.0,45.0,5.0,20.0,2.0,2.0
+PPL,2025,29.0,2026-04-13T19:15:00Z,CD Tondela,Gil Vicente FC,CD Tondela,True,5.0,15.0,5.0,0.0,52.0,5.0,10.0,0.0,4.0
+PPL,2025,29.0,2026-04-13T19:15:00Z,CD Tondela,Gil Vicente FC,Gil Vicente FC,False,5.0,11.0,2.0,0.0,48.0,6.0,14.0,2.0,3.0
+PPL,2025,30.0,2026-04-17T19:45:00Z,Rio Ave FC,AVS,Rio Ave FC,True,4.0,9.0,1.0,0.0,66.0,8.0,20.0,3.0,5.0
+PPL,2025,30.0,2026-04-17T19:45:00Z,Rio Ave FC,AVS,AVS,False,9.0,12.0,2.0,0.0,34.0,7.0,13.0,2.0,7.0
+PPL,2025,30.0,2026-04-18T14:30:00Z,CD Nacional,FC Alverca,CD Nacional,True,4.0,15.0,2.0,0.0,50.0,6.0,10.0,0.0,3.0
+PPL,2025,30.0,2026-04-18T14:30:00Z,CD Nacional,FC Alverca,FC Alverca,False,8.0,15.0,1.0,0.0,50.0,3.0,7.0,1.0,5.0
+PPL,2025,30.0,2026-04-18T17:00:00Z,Casa Pia AC,CD Santa Clara,Casa Pia AC,True,4.0,20.0,3.0,0.0,33.0,3.0,10.0,2.0,2.0
+PPL,2025,30.0,2026-04-18T17:00:00Z,Casa Pia AC,CD Santa Clara,CD Santa Clara,False,6.0,12.0,2.0,0.0,67.0,2.0,5.0,1.0,3.0
+PPL,2025,30.0,2026-04-18T19:30:00Z,Gil Vicente FC,Vitória SC,Gil Vicente FC,True,10.0,11.0,2.0,0.0,52.0,6.0,12.0,1.0,2.0
+PPL,2025,30.0,2026-04-18T19:30:00Z,Gil Vicente FC,Vitória SC,Vitória SC,False,3.0,16.0,2.0,0.0,48.0,3.0,11.0,2.0,6.0
+PPL,2025,30.0,2026-04-19T14:30:00Z,FC Arouca,CF Estrela da Amadora,FC Arouca,True,4.0,15.0,5.0,0.0,50.0,4.0,11.0,1.0,3.0
+PPL,2025,30.0,2026-04-19T14:30:00Z,FC Arouca,CF Estrela da Amadora,CF Estrela da Amadora,False,3.0,11.0,1.0,0.0,50.0,3.0,15.0,2.0,2.0
+PPL,2025,30.0,2026-04-19T17:15:00Z,Sporting Clube de Portugal,Sport Lisboa e Benfica,Sporting Clube de Portugal,True,3.0,13.0,2.0,0.0,61.0,6.0,19.0,1.0,3.0
+PPL,2025,30.0,2026-04-19T17:15:00Z,Sporting Clube de Portugal,Sport Lisboa e Benfica,Sport Lisboa e Benfica,False,8.0,8.0,1.0,0.0,39.0,5.0,14.0,1.0,5.0
+PPL,2025,30.0,2026-04-19T19:30:00Z,FC Porto,CD Tondela,FC Porto,True,8.0,12.0,4.0,0.0,60.0,8.0,22.0,4.0,3.0
+PPL,2025,30.0,2026-04-19T19:30:00Z,FC Porto,CD Tondela,CD Tondela,False,3.0,11.0,6.0,0.0,40.0,3.0,5.0,0.0,6.0
+PPL,2025,30.0,2026-04-19T19:30:00Z,Sporting Clube de Braga,FC Famalicão,Sporting Clube de Braga,True,5.0,10.0,2.0,0.0,69.0,4.0,10.0,0.0,1.0
+PPL,2025,30.0,2026-04-19T19:30:00Z,Sporting Clube de Braga,FC Famalicão,FC Famalicão,False,2.0,11.0,5.0,0.0,31.0,3.0,6.0,1.0,2.0
+PPL,2025,30.0,2026-04-20T19:15:00Z,Moreirense FC,GD Estoril Praia,Moreirense FC,True,5.0,14.0,0.0,0.0,43.0,4.0,11.0,1.0,1.0
+PPL,2025,30.0,2026-04-20T19:15:00Z,Moreirense FC,GD Estoril Praia,GD Estoril Praia,False,1.0,12.0,2.0,0.0,57.0,1.0,4.0,3.0,3.0
+PPL,2025,26.0,2026-04-23T18:00:00Z,Casa Pia AC,Sporting Clube de Braga,Casa Pia AC,True,4.0,9.0,2.0,0.0,31.0,1.0,7.0,3.0,1.0
+PPL,2025,26.0,2026-04-23T18:00:00Z,Casa Pia AC,Sporting Clube de Braga,Sporting Clube de Braga,False,5.0,9.0,3.0,0.0,69.0,2.0,8.0,2.0,1.0
+PPL,2025,31.0,2026-04-24T19:15:00Z,FC Alverca,FC Arouca,FC Alverca,True,6.0,8.0,0.0,0.0,35.0,3.0,7.0,4.0,1.0
+PPL,2025,31.0,2026-04-24T19:15:00Z,FC Alverca,FC Arouca,FC Arouca,False,3.0,12.0,6.0,0.0,65.0,3.0,14.0,2.0,1.0
+PPL,2025,31.0,2026-04-25T14:30:00Z,CD Tondela,CD Nacional,CD Tondela,True,8.0,16.0,2.0,0.0,62.0,5.0,22.0,1.0,5.0
+PPL,2025,31.0,2026-04-25T14:30:00Z,CD Tondela,CD Nacional,CD Nacional,False,7.0,15.0,1.0,0.0,38.0,6.0,17.0,1.0,5.0
+PPL,2025,31.0,2026-04-25T17:00:00Z,Sport Lisboa e Benfica,Moreirense FC,Sport Lisboa e Benfica,True,9.0,13.0,2.0,0.0,58.0,8.0,17.0,2.0,3.0
+PPL,2025,31.0,2026-04-25T17:00:00Z,Sport Lisboa e Benfica,Moreirense FC,Moreirense FC,False,2.0,14.0,2.0,0.0,42.0,4.0,8.0,0.0,4.0
+PPL,2025,31.0,2026-04-25T19:30:00Z,Vitória SC,Rio Ave FC,Vitória SC,True,3.0,7.0,4.0,0.0,56.0,3.0,11.0,1.0,4.0
+PPL,2025,31.0,2026-04-25T19:30:00Z,Vitória SC,Rio Ave FC,Rio Ave FC,False,5.0,13.0,4.0,0.0,44.0,4.0,5.0,2.0,1.0
+PPL,2025,31.0,2026-04-26T14:30:00Z,GD Estoril Praia,FC Famalicão,GD Estoril Praia,True,9.0,19.0,0.0,0.0,54.0,2.0,9.0,2.0,4.0
+PPL,2025,31.0,2026-04-26T14:30:00Z,GD Estoril Praia,FC Famalicão,FC Famalicão,False,4.0,11.0,2.0,0.0,46.0,6.0,6.0,0.0,2.0
+PPL,2025,31.0,2026-04-26T17:00:00Z,CD Santa Clara,Sporting Clube de Braga,CD Santa Clara,True,4.0,15.0,4.0,0.0,37.0,3.0,14.0,2.0,1.0
+PPL,2025,31.0,2026-04-26T17:00:00Z,CD Santa Clara,Sporting Clube de Braga,Sporting Clube de Braga,False,1.0,11.0,4.0,0.0,63.0,2.0,3.0,0.0,1.0
+PPL,2025,31.0,2026-04-26T17:00:00Z,CF Estrela da Amadora,FC Porto,CF Estrela da Amadora,True,0.0,15.0,3.0,0.0,47.0,3.0,11.0,0.0,2.0
+PPL,2025,31.0,2026-04-26T17:00:00Z,CF Estrela da Amadora,FC Porto,FC Porto,False,6.0,15.0,3.0,0.0,53.0,4.0,11.0,3.0,2.0
+PPL,2025,31.0,2026-04-26T19:30:00Z,AVS,Sporting Clube de Portugal,AVS,True,0.0,15.0,3.0,0.0,25.0,4.0,11.0,0.0,7.0
+PPL,2025,31.0,2026-04-26T19:30:00Z,AVS,Sporting Clube de Portugal,Sporting Clube de Portugal,False,9.0,8.0,1.0,0.0,75.0,8.0,20.0,2.0,3.0
+PPL,2025,31.0,2026-04-27T19:15:00Z,Gil Vicente FC,Casa Pia AC,Gil Vicente FC,True,4.0,15.0,5.0,0.0,55.0,4.0,12.0,1.0,1.0
+PPL,2025,31.0,2026-04-27T19:15:00Z,Gil Vicente FC,Casa Pia AC,Casa Pia AC,False,3.0,18.0,3.0,0.0,45.0,2.0,7.0,3.0,2.0
+PPL,2025,26.0,2026-04-29T19:15:00Z,Sporting Clube de Portugal,CD Tondela,Sporting Clube de Portugal,True,5.0,16.0,2.0,0.0,64.0,5.0,16.0,4.0,1.0
+PPL,2025,26.0,2026-04-29T19:15:00Z,Sporting Clube de Portugal,CD Tondela,CD Tondela,False,5.0,8.0,3.0,0.0,36.0,2.0,9.0,2.0,4.0
+PPL,2025,32.0,2026-05-02T14:30:00Z,CD Nacional,AVS,CD Nacional,True,8.0,8.0,3.0,1.0,68.0,6.0,25.0,0.0,1.0
+PPL,2025,32.0,2026-05-02T14:30:00Z,CD Nacional,AVS,AVS,False,6.0,14.0,2.0,0.0,32.0,3.0,19.0,1.0,4.0
+PPL,2025,32.0,2026-05-02T14:30:00Z,Moreirense FC,CF Estrela da Amadora,Moreirense FC,True,1.0,18.0,4.0,0.0,66.0,5.0,14.0,1.0,1.0
+PPL,2025,32.0,2026-05-02T14:30:00Z,Moreirense FC,CF Estrela da Amadora,CF Estrela da Amadora,False,4.0,18.0,4.0,0.0,34.0,3.0,10.0,0.0,2.0
+PPL,2025,32.0,2026-05-02T14:30:00Z,FC Arouca,CD Santa Clara,FC Arouca,True,5.0,15.0,2.0,1.0,51.0,5.0,9.0,1.0,1.0
+PPL,2025,32.0,2026-05-02T14:30:00Z,FC Arouca,CD Santa Clara,CD Santa Clara,False,6.0,8.0,3.0,0.0,49.0,4.0,11.0,3.0,3.0
+PPL,2025,32.0,2026-05-02T17:00:00Z,FC Famalicão,Sport Lisboa e Benfica,FC Famalicão,True,6.0,20.0,2.0,0.0,57.0,5.0,15.0,0.0,0.0
+PPL,2025,32.0,2026-05-02T17:00:00Z,FC Famalicão,Sport Lisboa e Benfica,Sport Lisboa e Benfica,False,4.0,14.0,2.0,1.0,43.0,3.0,8.0,1.0,3.0
+PPL,2025,32.0,2026-05-02T19:30:00Z,FC Porto,FC Alverca,FC Porto,True,5.0,21.0,1.0,0.0,56.0,4.0,13.0,1.0,4.0
+PPL,2025,32.0,2026-05-02T19:30:00Z,FC Porto,FC Alverca,FC Alverca,False,4.0,19.0,4.0,0.0,44.0,5.0,10.0,0.0,3.0
+PPL,2025,32.0,2026-05-03T14:30:00Z,Casa Pia AC,CD Tondela,Casa Pia AC,True,7.0,22.0,7.0,2.0,48.0,3.0,4.0,1.0,5.0
+PPL,2025,32.0,2026-05-03T14:30:00Z,Casa Pia AC,CD Tondela,CD Tondela,False,2.0,19.0,3.0,0.0,52.0,5.0,9.0,2.0,3.0
+PPL,2025,32.0,2026-05-03T17:00:00Z,Sporting Clube de Braga,GD Estoril Praia,Sporting Clube de Braga,True,5.0,15.0,3.0,0.0,50.0,3.0,10.0,0.0,3.0
+PPL,2025,32.0,2026-05-03T17:00:00Z,Sporting Clube de Braga,GD Estoril Praia,GD Estoril Praia,False,4.0,10.0,3.0,0.0,50.0,4.0,10.0,2.0,2.0
+PPL,2025,32.0,2026-05-03T19:30:00Z,Rio Ave FC,Gil Vicente FC,Rio Ave FC,True,9.0,9.0,1.0,0.0,44.0,2.0,18.0,3.0,2.0
+PPL,2025,32.0,2026-05-03T19:30:00Z,Rio Ave FC,Gil Vicente FC,Gil Vicente FC,False,7.0,12.0,2.0,0.0,56.0,2.0,13.0,1.0,2.0
+PPL,2025,32.0,2026-05-04T19:15:00Z,Sporting Clube de Portugal,Vitória SC,Sporting Clube de Portugal,True,1.0,7.0,0.0,0.0,52.0,10.0,14.0,3.0,6.0
+PPL,2025,32.0,2026-05-04T19:15:00Z,Sporting Clube de Portugal,Vitória SC,Vitória SC,False,7.0,13.0,2.0,0.0,48.0,5.0,13.0,2.0,5.0
+PPL,2025,33.0,2026-05-10T17:00:00Z,AVS,FC Porto,AVS,True,3.0,7.0,2.0,0.0,31.0,5.0,9.0,1.0,4.0
+PPL,2025,33.0,2026-05-10T17:00:00Z,AVS,FC Porto,FC Porto,False,7.0,9.0,1.0,1.0,69.0,4.0,20.0,1.0,2.0
+PPL,2025,33.0,2026-05-10T19:30:00Z,FC Alverca,GD Estoril Praia,FC Alverca,True,4.0,20.0,3.0,0.0,42.0,1.0,8.0,3.0,2.0
+PPL,2025,33.0,2026-05-10T19:30:00Z,FC Alverca,GD Estoril Praia,GD Estoril Praia,False,4.0,15.0,2.0,0.0,58.0,3.0,11.0,0.0,0.0
+PPL,2025,33.0,2026-05-11T19:15:00Z,Vitória SC,Casa Pia AC,Vitória SC,True,6.0,11.0,2.0,0.0,71.0,2.0,15.0,3.0,4.0
+PPL,2025,33.0,2026-05-11T19:15:00Z,Vitória SC,Casa Pia AC,Casa Pia AC,False,4.0,16.0,1.0,0.0,29.0,5.0,11.0,1.0,3.0
+PPL,2025,33.0,2026-05-11T19:15:00Z,Gil Vicente FC,FC Arouca,Gil Vicente FC,True,6.0,13.0,2.0,0.0,45.0,5.0,15.0,2.0,4.0
+PPL,2025,33.0,2026-05-11T19:15:00Z,Gil Vicente FC,FC Arouca,FC Arouca,False,2.0,17.0,1.0,0.0,55.0,6.0,13.0,2.0,4.0
+PPL,2025,33.0,2026-05-11T19:15:00Z,CD Tondela,Moreirense FC,CD Tondela,True,1.0,14.0,1.0,0.0,40.0,3.0,14.0,1.0,2.0
+PPL,2025,33.0,2026-05-11T19:15:00Z,CD Tondela,Moreirense FC,Moreirense FC,False,8.0,9.0,3.0,1.0,60.0,2.0,10.0,1.0,1.0
+PPL,2025,33.0,2026-05-11T19:15:00Z,CF Estrela da Amadora,FC Famalicão,CF Estrela da Amadora,True,3.0,16.0,3.0,0.0,39.0,1.0,4.0,0.0,4.0
+PPL,2025,33.0,2026-05-11T19:15:00Z,CF Estrela da Amadora,FC Famalicão,FC Famalicão,False,10.0,9.0,1.0,0.0,61.0,4.0,15.0,1.0,1.0
+PPL,2025,33.0,2026-05-11T19:15:00Z,Rio Ave FC,Sporting Clube de Portugal,Rio Ave FC,True,5.0,9.0,3.0,2.0,36.0,3.0,12.0,0.0,2.0
+PPL,2025,33.0,2026-05-11T19:15:00Z,Rio Ave FC,Sporting Clube de Portugal,Sporting Clube de Portugal,False,6.0,7.0,2.0,0.0,64.0,5.0,16.0,0.0,2.0
+PPL,2025,33.0,2026-05-11T19:15:00Z,CD Santa Clara,CD Nacional,CD Santa Clara,True,4.0,10.0,1.0,0.0,41.0,1.0,12.0,1.0,1.0
+PPL,2025,33.0,2026-05-11T19:15:00Z,CD Santa Clara,CD Nacional,CD Nacional,False,6.0,16.0,2.0,0.0,59.0,1.0,12.0,0.0,0.0
+PPL,2025,33.0,2026-05-11T19:15:00Z,Sport Lisboa e Benfica,Sporting Clube de Braga,Sport Lisboa e Benfica,True,8.0,6.0,1.0,0.0,52.0,8.0,24.0,2.0,0.0
+PPL,2025,33.0,2026-05-11T19:15:00Z,Sport Lisboa e Benfica,Sporting Clube de Braga,Sporting Clube de Braga,False,2.0,11.0,4.0,0.0,48.0,2.0,5.0,1.0,6.0
+PPL,2025,34.0,2026-05-16T14:30:00Z,Moreirense FC,AVS,Moreirense FC,True,5.0,10.0,2.0,0.0,65.0,4.0,13.0,1.0,0.0
+PPL,2025,34.0,2026-05-16T14:30:00Z,Moreirense FC,AVS,AVS,False,3.0,12.0,3.0,0.0,35.0,0.0,8.0,6.0,4.0
+PPL,2025,34.0,2026-05-16T14:30:00Z,FC Porto,CD Santa Clara,FC Porto,True,8.0,11.0,0.0,0.0,53.0,6.0,14.0,2.0,0.0
+PPL,2025,34.0,2026-05-16T14:30:00Z,FC Porto,CD Santa Clara,CD Santa Clara,False,5.0,9.0,0.0,0.0,47.0,0.0,11.0,1.0,6.0
+PPL,2025,34.0,2026-05-16T17:00:00Z,CD Nacional,Vitória SC,CD Nacional,True,2.0,17.0,4.0,0.0,34.0,3.0,5.0,1.0,5.0
+PPL,2025,34.0,2026-05-16T17:00:00Z,CD Nacional,Vitória SC,Vitória SC,False,6.0,13.0,3.0,0.0,66.0,4.0,13.0,2.0,1.0
+PPL,2025,34.0,2026-05-16T17:00:00Z,Casa Pia AC,Rio Ave FC,Casa Pia AC,True,9.0,17.0,1.0,0.0,41.0,5.0,20.0,3.0,2.0
+PPL,2025,34.0,2026-05-16T17:00:00Z,Casa Pia AC,Rio Ave FC,Rio Ave FC,False,0.0,14.0,0.0,0.0,59.0,3.0,6.0,0.0,4.0
+PPL,2025,34.0,2026-05-16T17:00:00Z,FC Arouca,CD Tondela,FC Arouca,True,5.0,12.0,3.0,0.0,53.0,4.0,16.0,3.0,1.0
+PPL,2025,34.0,2026-05-16T17:00:00Z,FC Arouca,CD Tondela,CD Tondela,False,6.0,12.0,1.0,0.0,47.0,2.0,11.0,1.0,1.0
+PPL,2025,34.0,2026-05-16T17:00:00Z,Sporting Clube de Braga,CF Estrela da Amadora,Sporting Clube de Braga,True,7.0,13.0,1.0,0.0,74.0,4.0,14.0,1.0,2.0
+PPL,2025,34.0,2026-05-16T17:00:00Z,Sporting Clube de Braga,CF Estrela da Amadora,CF Estrela da Amadora,False,1.0,9.0,4.0,1.0,26.0,4.0,6.0,1.0,2.0
+PPL,2025,34.0,2026-05-16T19:30:00Z,FC Famalicão,FC Alverca,FC Famalicão,True,6.0,9.0,1.0,0.0,50.0,2.0,11.0,3.0,1.0
+PPL,2025,34.0,2026-05-16T19:30:00Z,FC Famalicão,FC Alverca,FC Alverca,False,5.0,8.0,2.0,0.0,50.0,1.0,7.0,2.0,1.0
+PPL,2025,34.0,2026-05-16T19:30:00Z,Sporting Clube de Portugal,Gil Vicente FC,Sporting Clube de Portugal,True,6.0,13.0,0.0,0.0,62.0,5.0,15.0,1.0,1.0
+PPL,2025,34.0,2026-05-16T19:30:00Z,Sporting Clube de Portugal,Gil Vicente FC,Gil Vicente FC,False,1.0,14.0,1.0,0.0,38.0,1.0,10.0,1.0,2.0
+PPL,2025,34.0,2026-05-16T19:30:00Z,GD Estoril Praia,Sport Lisboa e Benfica,GD Estoril Praia,True,2.0,9.0,3.0,0.0,48.0,6.0,16.0,1.0,4.0
+PPL,2025,34.0,2026-05-16T19:30:00Z,GD Estoril Praia,Sport Lisboa e Benfica,Sport Lisboa e Benfica,False,9.0,12.0,2.0,0.0,52.0,8.0,19.0,2.0,5.0
+PPL,2026,1.0,2026-08-07T19:15:00Z,GD Estoril Praia,FC Famalicão,GD Estoril Praia,True,7.0,12.0,1.0,0.0,50.0,3.0,14.0,3.0,0.0
+PPL,2026,1.0,2026-08-07T19:15:00Z,GD Estoril Praia,FC Famalicão,FC Famalicão,False,6.0,13.0,2.0,0.0,50.0,3.0,6.0,1.0,2.0
+PPL,2026,1.0,2026-08-08T14:30:00Z,CS Marítimo,Casa Pia AC,CS Marítimo,True,2.0,17.0,2.0,0.0,39.0,4.0,16.0,0.0,4.0
+PPL,2026,1.0,2026-08-08T14:30:00Z,CS Marítimo,Casa Pia AC,Casa Pia AC,False,6.0,13.0,2.0,0.0,61.0,4.0,9.0,1.0,3.0
+PPL,2026,1.0,2026-08-08T17:00:00Z,Vitória SC,FC Arouca,Vitória SC,True,5.0,9.0,2.0,0.0,58.0,3.0,24.0,1.0,1.0
+PPL,2026,1.0,2026-08-08T17:00:00Z,Vitória SC,FC Arouca,FC Arouca,False,2.0,7.0,4.0,1.0,42.0,2.0,4.0,3.0,3.0
+PPL,2026,1.0,2026-08-08T19:30:00Z,CF Estrela da Amadora,Sporting Clube de Portugal,CF Estrela da Amadora,True,5.0,13.0,2.0,0.0,44.0,3.0,8.0,1.0,6.0
+PPL,2026,1.0,2026-08-08T19:30:00Z,CF Estrela da Amadora,Sporting Clube de Portugal,Sporting Clube de Portugal,False,4.0,14.0,2.0,0.0,56.0,8.0,15.0,2.0,2.0
+PPL,2026,1.0,2026-08-09T17:00:00Z,FC Porto,FC Alverca,FC Porto,True,7.0,13.0,0.0,0.0,54.0,3.0,9.0,0.0,5.0
+PPL,2026,1.0,2026-08-09T17:00:00Z,FC Porto,FC Alverca,FC Alverca,False,9.0,11.0,4.0,0.0,46.0,5.0,14.0,0.0,1.0
+PPL,2026,1.0,2026-08-09T19:30:00Z,Moreirense FC,Sporting Clube de Braga,Moreirense FC,True,4.0,15.0,4.0,0.0,36.0,3.0,7.0,0.0,2.0
+PPL,2026,1.0,2026-08-09T19:30:00Z,Moreirense FC,Sporting Clube de Braga,Sporting Clube de Braga,False,2.0,20.0,2.0,0.0,64.0,4.0,13.0,3.0,1.0
+PPL,2026,1.0,2026-08-09T19:30:00Z,Gil Vicente FC,Rio Ave FC,Gil Vicente FC,True,5.0,14.0,2.0,0.0,63.0,5.0,13.0,2.0,2.0
+PPL,2026,1.0,2026-08-09T19:30:00Z,Gil Vicente FC,Rio Ave FC,Rio Ave FC,False,2.0,9.0,3.0,1.0,37.0,2.0,6.0,0.0,4.0
+PPL,2026,1.0,2026-08-09T19:30:00Z,Sport Lisboa e Benfica,Académico de Viseu FC,Sport Lisboa e Benfica,True,10.0,14.0,2.0,0.0,62.0,11.0,28.0,1.0,2.0
+PPL,2026,1.0,2026-08-09T19:30:00Z,Sport Lisboa e Benfica,Académico de Viseu FC,Académico de Viseu FC,False,2.0,13.0,4.0,0.0,38.0,4.0,8.0,2.0,8.0
+PPL,2026,1.0,2026-08-10T19:15:00Z,CD Santa Clara,CD Nacional,CD Santa Clara,True,4.0,15.0,2.0,0.0,52.0,7.0,19.0,0.0,2.0
+PPL,2026,1.0,2026-08-10T19:15:00Z,CD Santa Clara,CD Nacional,CD Nacional,False,4.0,14.0,2.0,0.0,48.0,4.0,10.0,1.0,4.0
+PPL,2026,2.0,2026-08-14T19:15:00Z,Sporting Clube de Portugal,Vitória SC,Sporting Clube de Portugal,True,5.0,12.0,4.0,0.0,56.0,3.0,5.0,2.0,1.0
+PPL,2026,2.0,2026-08-14T19:15:00Z,Sporting Clube de Portugal,Vitória SC,Vitória SC,False,1.0,21.0,4.0,0.0,44.0,3.0,12.0,0.0,0.0
+PPL,2026,2.0,2026-08-15T14:30:00Z,FC Alverca,CF Estrela da Amadora,FC Alverca,True,2.0,10.0,2.0,1.0,46.0,4.0,14.0,2.0,5.0
+PPL,2026,2.0,2026-08-15T14:30:00Z,FC Alverca,CF Estrela da Amadora,CF Estrela da Amadora,False,0.0,12.0,4.0,0.0,54.0,7.0,10.0,1.0,2.0
+PPL,2026,2.0,2026-08-15T17:00:00Z,Académico de Viseu FC,CD Santa Clara,Académico de Viseu FC,True,4.0,11.0,1.0,0.0,60.0,1.0,10.0,1.0,1.0
+PPL,2026,2.0,2026-08-15T17:00:00Z,Académico de Viseu FC,CD Santa Clara,CD Santa Clara,False,2.0,16.0,3.0,0.0,40.0,2.0,8.0,1.0,1.0
+PPL,2026,2.0,2026-08-15T19:30:00Z,Rio Ave FC,FC Porto,Rio Ave FC,True,6.0,1.0,0.0,0.0,48.0,1.0,13.0,1.0,4.0
+PPL,2026,2.0,2026-08-15T19:30:00Z,Rio Ave FC,FC Porto,FC Porto,False,6.0,10.0,0.0,0.0,52.0,6.0,14.0,3.0,1.0
+PPL,2026,2.0,2026-08-16T14:30:00Z,CD Nacional,GD Estoril Praia,CD Nacional,True,7.0,13.0,2.0,0.0,59.0,3.0,20.0,1.0,5.0
+PPL,2026,2.0,2026-08-16T14:30:00Z,CD Nacional,GD Estoril Praia,GD Estoril Praia,False,4.0,13.0,3.0,1.0,41.0,5.0,9.0,0.0,1.0
+PPL,2026,2.0,2026-08-16T17:00:00Z,FC Arouca,Moreirense FC,FC Arouca,True,5.0,10.0,3.0,0.0,50.0,6.0,15.0,1.0,1.0
+PPL,2026,2.0,2026-08-16T17:00:00Z,FC Arouca,Moreirense FC,Moreirense FC,False,3.0,9.0,4.0,0.0,50.0,1.0,5.0,0.0,2.0
+PPL,2026,2.0,2026-08-16T19:30:00Z,FC Famalicão,CS Marítimo,FC Famalicão,True,5.0,11.0,1.0,0.0,67.0,4.0,14.0,2.0,2.0
+PPL,2026,2.0,2026-08-16T19:30:00Z,FC Famalicão,CS Marítimo,CS Marítimo,False,1.0,16.0,2.0,0.0,33.0,4.0,9.0,1.0,3.0
+PPL,2026,2.0,2026-08-17T19:15:00Z,Casa Pia AC,Sport Lisboa e Benfica,Casa Pia AC,True,1.0,11.0,2.0,1.0,36.0,0.0,3.0,1.0,2.0
+PPL,2026,2.0,2026-08-17T19:15:00Z,Casa Pia AC,Sport Lisboa e Benfica,Sport Lisboa e Benfica,False,3.0,13.0,0.0,0.0,64.0,8.0,20.0,4.0,0.0
+PPL,2026,3.0,2026-08-22T14:30:00Z,CS Marítimo,Académico de Viseu FC,CS Marítimo,True,4.0,15.0,2.0,0.0,53.0,4.0,10.0,0.0,4.0
+PPL,2026,3.0,2026-08-22T14:30:00Z,CS Marítimo,Académico de Viseu FC,Académico de Viseu FC,False,5.0,16.0,6.0,0.0,47.0,6.0,12.0,1.0,2.0
+PPL,2026,3.0,2026-08-22T17:00:00Z,GD Estoril Praia,Rio Ave FC,GD Estoril Praia,True,6.0,11.0,1.0,0.0,55.0,6.0,18.0,0.0,1.0
+PPL,2026,3.0,2026-08-22T17:00:00Z,GD Estoril Praia,Rio Ave FC,Rio Ave FC,False,3.0,14.0,1.0,0.0,45.0,3.0,3.0,2.0,6.0
+PPL,2026,3.0,2026-08-22T19:30:00Z,Sporting Clube de Portugal,FC Alverca,Sporting Clube de Portugal,True,3.0,13.0,1.0,0.0,59.0,7.0,15.0,2.0,2.0
+PPL,2026,3.0,2026-08-22T19:30:00Z,Sporting Clube de Portugal,FC Alverca,FC Alverca,False,4.0,17.0,3.0,0.0,41.0,3.0,10.0,0.0,5.0
+PPL,2026,3.0,2026-08-23T14:30:00Z,Vitória SC,CD Nacional,Vitória SC,True,4.0,18.0,2.0,0.0,48.0,5.0,23.0,2.0,0.0
+PPL,2026,3.0,2026-08-23T14:30:00Z,Vitória SC,CD Nacional,CD Nacional,False,3.0,8.0,1.0,0.0,52.0,0.0,7.0,1.0,3.0
+PPL,2026,3.0,2026-08-23T17:00:00Z,CD Santa Clara,FC Famalicão,CD Santa Clara,True,1.0,16.0,1.0,0.0,32.0,2.0,12.0,2.0,3.0
+PPL,2026,3.0,2026-08-23T17:00:00Z,CD Santa Clara,FC Famalicão,FC Famalicão,False,9.0,16.0,3.0,0.0,68.0,3.0,9.0,1.0,1.0
+PPL,2026,3.0,2026-08-23T19:30:00Z,FC Porto,FC Arouca,FC Porto,True,12.0,16.0,1.0,0.0,53.0,10.0,23.0,5.0,1.0
+PPL,2026,3.0,2026-08-23T19:30:00Z,FC Porto,FC Arouca,FC Arouca,False,2.0,8.0,0.0,0.0,47.0,1.0,4.0,1.0,8.0
+PPL,2026,3.0,2026-08-24T19:15:00Z,Gil Vicente FC,Casa Pia AC,Gil Vicente FC,True,3.0,11.0,1.0,0.0,56.0,4.0,8.0,1.0,2.0
+PPL,2026,3.0,2026-08-24T19:15:00Z,Gil Vicente FC,Casa Pia AC,Casa Pia AC,False,4.0,12.0,1.0,0.0,44.0,2.0,13.0,1.0,2.0
+PPL,2026,4.0,2026-08-28T19:15:00Z,Rio Ave FC,Sporting Clube de Portugal,Rio Ave FC,True,2.0,7.0,1.0,0.0,39.0,0.0,6.0,1.0,3.0
+PPL,2026,4.0,2026-08-28T19:15:00Z,Rio Ave FC,Sporting Clube de Portugal,Sporting Clube de Portugal,False,3.0,14.0,1.0,0.0,61.0,7.0,14.0,0.0,0.0
+PPL,2026,4.0,2026-08-29T14:30:00Z,FC Alverca,CD Santa Clara,FC Alverca,True,10.0,14.0,1.0,0.0,50.0,1.0,5.0,3.0,2.0
+PPL,2026,4.0,2026-08-29T14:30:00Z,FC Alverca,CD Santa Clara,CD Santa Clara,False,4.0,9.0,2.0,0.0,50.0,3.0,15.0,0.0,0.0
+PPL,2026,4.0,2026-08-29T14:30:00Z,FC Arouca,CS Marítimo,FC Arouca,True,2.0,8.0,2.0,0.0,52.0,7.0,17.0,0.0,3.0
+PPL,2026,4.0,2026-08-29T14:30:00Z,FC Arouca,CS Marítimo,CS Marítimo,False,3.0,10.0,1.0,0.0,48.0,4.0,12.0,0.0,5.0
+PPL,2026,4.0,2026-08-29T17:00:00Z,Académico de Viseu FC,FC Porto,Académico de Viseu FC,True,1.0,13.0,0.0,0.0,57.0,1.0,9.0,0.0,1.0
+PPL,2026,4.0,2026-08-29T17:00:00Z,Académico de Viseu FC,FC Porto,FC Porto,False,1.0,19.0,0.0,0.0,43.0,4.0,5.0,2.0,1.0
+PPL,2026,4.0,2026-08-30T14:30:00Z,CD Nacional,CF Estrela da Amadora,CD Nacional,True,4.0,12.0,2.0,0.0,52.0,5.0,10.0,1.0,1.0
+PPL,2026,4.0,2026-08-30T14:30:00Z,CD Nacional,CF Estrela da Amadora,CF Estrela da Amadora,False,3.0,9.0,1.0,0.0,48.0,4.0,15.0,1.0,3.0
+PPL,2026,4.0,2026-08-30T17:00:00Z,Casa Pia AC,Moreirense FC,Casa Pia AC,True,5.0,14.0,1.0,0.0,63.0,2.0,14.0,3.0,4.0
+PPL,2026,4.0,2026-08-30T17:00:00Z,Casa Pia AC,Moreirense FC,Moreirense FC,False,1.0,18.0,3.0,0.0,37.0,5.0,6.0,0.0,2.0
+PPL,2026,4.0,2026-08-30T19:30:00Z,FC Famalicão,Gil Vicente FC,FC Famalicão,True,6.0,10.0,2.0,0.0,56.0,1.0,7.0,0.0,1.0
+PPL,2026,4.0,2026-08-30T19:30:00Z,FC Famalicão,Gil Vicente FC,Gil Vicente FC,False,3.0,19.0,4.0,0.0,44.0,1.0,7.0,1.0,1.0
+PPL,2026,4.0,2026-08-31T19:15:00Z,Sport Lisboa e Benfica,GD Estoril Praia,Sport Lisboa e Benfica,True,9.0,14.0,0.0,0.0,66.0,8.0,25.0,2.0,1.0
+PPL,2026,4.0,2026-08-31T19:15:00Z,Sport Lisboa e Benfica,GD Estoril Praia,GD Estoril Praia,False,0.0,12.0,1.0,0.0,34.0,2.0,4.0,0.0,6.0
+PPL,2026,4.0,2026-08-31T19:15:00Z,Sporting Clube de Braga,Vitória SC,Sporting Clube de Braga,True,2.0,11.0,2.0,0.0,54.0,4.0,9.0,5.0,2.0
+PPL,2026,4.0,2026-08-31T19:15:00Z,Sporting Clube de Braga,Vitória SC,Vitória SC,False,2.0,18.0,3.0,0.0,46.0,2.0,8.0,1.0,3.0
+PPL,2026,5.0,2026-09-04T19:15:00Z,FC Porto,Moreirense FC,FC Porto,True,9.0,11.0,1.0,0.0,70.0,9.0,23.0,4.0,1.0
+PPL,2026,5.0,2026-09-04T19:15:00Z,FC Porto,Moreirense FC,Moreirense FC,False,1.0,12.0,2.0,1.0,30.0,2.0,7.0,1.0,7.0
+PPL,2026,5.0,2026-09-05T14:30:00Z,CF Estrela da Amadora,FC Famalicão,CF Estrela da Amadora,True,5.0,11.0,3.0,0.0,40.0,4.0,14.0,0.0,2.0
+PPL,2026,5.0,2026-09-05T14:30:00Z,CF Estrela da Amadora,FC Famalicão,FC Famalicão,False,5.0,9.0,2.0,0.0,60.0,4.0,14.0,0.0,2.0
+PPL,2026,5.0,2026-09-05T17:00:00Z,FC Alverca,Sporting Clube de Braga,FC Alverca,True,2.0,11.0,2.0,0.0,32.0,2.0,6.0,2.0,4.0
+PPL,2026,5.0,2026-09-05T17:00:00Z,FC Alverca,Sporting Clube de Braga,Sporting Clube de Braga,False,2.0,15.0,4.0,0.0,68.0,6.0,16.0,3.0,1.0
+PPL,2026,5.0,2026-09-05T17:00:00Z,CS Marítimo,Sport Lisboa e Benfica,CS Marítimo,True,3.0,22.0,2.0,0.0,40.0,1.0,7.0,1.0,3.0
+PPL,2026,5.0,2026-09-05T17:00:00Z,CS Marítimo,Sport Lisboa e Benfica,Sport Lisboa e Benfica,False,5.0,14.0,3.0,0.0,60.0,6.0,11.0,2.0,1.0
+PPL,2026,5.0,2026-09-05T19:30:00Z,Sporting Clube de Portugal,CD Nacional,Sporting Clube de Portugal,True,12.0,10.0,2.0,0.0,68.0,8.0,19.0,1.0,2.0
+PPL,2026,5.0,2026-09-05T19:30:00Z,Sporting Clube de Portugal,CD Nacional,CD Nacional,False,0.0,7.0,1.0,0.0,32.0,2.0,3.0,2.0,6.0
+PPL,2026,5.0,2026-09-06T14:30:00Z,CD Santa Clara,Rio Ave FC,CD Santa Clara,True,8.0,12.0,1.0,0.0,59.0,6.0,16.0,0.0,3.0
+PPL,2026,5.0,2026-09-06T14:30:00Z,CD Santa Clara,Rio Ave FC,Rio Ave FC,False,2.0,9.0,1.0,0.0,41.0,3.0,5.0,0.0,2.0
+PPL,2026,5.0,2026-09-06T17:00:00Z,Vitória SC,Casa Pia AC,Vitória SC,True,17.0,16.0,2.0,0.0,74.0,8.0,29.0,2.0,3.0
+PPL,2026,5.0,2026-09-06T17:00:00Z,Vitória SC,Casa Pia AC,Casa Pia AC,False,4.0,6.0,2.0,0.0,26.0,3.0,7.0,0.0,7.0
+PPL,2026,5.0,2026-09-06T19:30:00Z,Gil Vicente FC,Académico de Viseu FC,Gil Vicente FC,True,7.0,11.0,0.0,0.0,61.0,7.0,33.0,2.0,0.0
+PPL,2026,5.0,2026-09-06T19:30:00Z,Gil Vicente FC,Académico de Viseu FC,Académico de Viseu FC,False,1.0,13.0,2.0,0.0,39.0,1.0,6.0,1.0,7.0
+PPL,2026,5.0,2026-09-07T19:15:00Z,GD Estoril Praia,FC Arouca,GD Estoril Praia,True,8.0,12.0,4.0,0.0,47.0,8.0,18.0,0.0,2.0
+PPL,2026,5.0,2026-09-07T19:15:00Z,GD Estoril Praia,FC Arouca,FC Arouca,False,2.0,9.0,1.0,0.0,53.0,2.0,12.0,2.0,8.0
+PPL,2026,3.0,2026-09-09T19:45:00Z,Moreirense FC,Sport Lisboa e Benfica,Moreirense FC,True,3.0,17.0,4.0,0.0,26.0,1.0,8.0,0.0,5.0
+PPL,2026,3.0,2026-09-09T19:45:00Z,Moreirense FC,Sport Lisboa e Benfica,Sport Lisboa e Benfica,False,7.0,10.0,2.0,0.0,74.0,9.0,21.0,3.0,1.0
+PPL,2026,3.0,2026-09-10T19:15:00Z,CF Estrela da Amadora,Sporting Clube de Braga,CF Estrela da Amadora,True,5.0,12.0,2.0,0.0,37.0,5.0,9.0,0.0,3.0
+PPL,2026,3.0,2026-09-10T19:15:00Z,CF Estrela da Amadora,Sporting Clube de Braga,Sporting Clube de Braga,False,9.0,14.0,1.0,0.0,63.0,4.0,9.0,1.0,3.0
+PPL,2026,6.0,2026-09-12T14:30:00Z,CD Nacional,FC Alverca,CD Nacional,True,2.0,7.0,0.0,0.0,57.0,3.0,13.0,0.0,4.0
+PPL,2026,6.0,2026-09-12T14:30:00Z,CD Nacional,FC Alverca,FC Alverca,False,0.0,16.0,3.0,0.0,43.0,7.0,10.0,1.0,3.0
+PPL,2026,6.0,2026-09-12T17:00:00Z,Casa Pia AC,FC Porto,Casa Pia AC,True,5.0,13.0,4.0,0.0,36.0,5.0,15.0,0.0,0.0
+PPL,2026,6.0,2026-09-12T17:00:00Z,Casa Pia AC,FC Porto,FC Porto,False,10.0,10.0,1.0,0.0,64.0,4.0,17.0,1.0,4.0
+PPL,2026,6.0,2026-09-12T19:30:00Z,Académico de Viseu FC,Vitória SC,Académico de Viseu FC,True,4.0,14.0,4.0,0.0,46.0,4.0,10.0,3.0,6.0
+PPL,2026,6.0,2026-09-12T19:30:00Z,Académico de Viseu FC,Vitória SC,Vitória SC,False,8.0,11.0,3.0,1.0,54.0,7.0,22.0,1.0,2.0
+PPL,2026,6.0,2026-09-13T17:00:00Z,Sport Lisboa e Benfica,Gil Vicente FC,Sport Lisboa e Benfica,True,14.0,11.0,2.0,0.0,64.0,5.0,17.0,0.0,1.0
+PPL,2026,6.0,2026-09-13T17:00:00Z,Sport Lisboa e Benfica,Gil Vicente FC,Gil Vicente FC,False,0.0,18.0,3.0,0.0,36.0,2.0,4.0,0.0,2.0
+PPL,2026,6.0,2026-09-13T17:00:00Z,FC Arouca,CD Santa Clara,FC Arouca,True,5.0,14.0,3.0,0.0,64.0,4.0,10.0,2.0,3.0
+PPL,2026,6.0,2026-09-13T17:00:00Z,FC Arouca,CD Santa Clara,CD Santa Clara,False,2.0,12.0,4.0,1.0,36.0,5.0,12.0,2.0,3.0
+PPL,2026,6.0,2026-09-13T19:30:00Z,FC Famalicão,Sporting Clube de Portugal,FC Famalicão,True,4.0,14.0,2.0,1.0,32.0,2.0,5.0,0.0,4.0
+PPL,2026,6.0,2026-09-13T19:30:00Z,FC Famalicão,Sporting Clube de Portugal,Sporting Clube de Portugal,False,4.0,11.0,4.0,0.0,68.0,5.0,16.0,1.0,2.0
+PPL,2026,6.0,2026-09-14T17:45:00Z,Rio Ave FC,CF Estrela da Amadora,Rio Ave FC,True,4.0,16.0,2.0,0.0,38.0,6.0,11.0,0.0,2.0
+PPL,2026,6.0,2026-09-14T17:45:00Z,Rio Ave FC,CF Estrela da Amadora,CF Estrela da Amadora,False,5.0,12.0,3.0,0.0,62.0,6.0,20.0,2.0,3.0
+PPL,2026,6.0,2026-09-14T19:15:00Z,Moreirense FC,CS Marítimo,Moreirense FC,True,3.0,14.0,1.0,0.0,38.0,5.0,11.0,1.0,1.0
+PPL,2026,6.0,2026-09-14T19:15:00Z,Moreirense FC,CS Marítimo,CS Marítimo,False,5.0,16.0,3.0,0.0,62.0,2.0,9.0,1.0,1.0
+PPL,2026,6.0,2026-09-14T19:45:00Z,Sporting Clube de Braga,GD Estoril Praia,Sporting Clube de Braga,True,4.0,9.0,0.0,0.0,58.0,7.0,20.0,3.0,1.0
+PPL,2026,6.0,2026-09-14T19:45:00Z,Sporting Clube de Braga,GD Estoril Praia,GD Estoril Praia,False,2.0,12.0,3.0,1.0,42.0,1.0,12.0,0.0,5.0
+PPL,2026,7.0,2026-09-19T14:30:00Z,CD Nacional,FC Famalicão,CD Nacional,True,7.0,11.0,2.0,1.0,55.0,3.0,13.0,0.0,3.0
+PPL,2026,7.0,2026-09-19T14:30:00Z,CD Nacional,FC Famalicão,FC Famalicão,False,3.0,10.0,3.0,0.0,45.0,7.0,12.0,1.0,3.0
+PPL,2026,7.0,2026-09-19T14:30:00Z,Gil Vicente FC,CS Marítimo,Gil Vicente FC,True,4.0,9.0,1.0,0.0,60.0,4.0,19.0,3.0,2.0
+PPL,2026,7.0,2026-09-19T14:30:00Z,Gil Vicente FC,CS Marítimo,CS Marítimo,False,3.0,13.0,1.0,0.0,40.0,3.0,10.0,0.0,3.0
+PPL,2026,7.0,2026-09-19T17:00:00Z,FC Alverca,Rio Ave FC,FC Alverca,True,8.0,12.0,2.0,0.0,47.0,6.0,23.0,2.0,3.0
+PPL,2026,7.0,2026-09-19T17:00:00Z,FC Alverca,Rio Ave FC,Rio Ave FC,False,3.0,8.0,2.0,0.0,53.0,3.0,6.0,1.0,5.0
+PPL,2026,7.0,2026-09-19T19:30:00Z,Sporting Clube de Portugal,FC Arouca,Sporting Clube de Portugal,True,4.0,9.0,4.0,1.0,54.0,3.0,10.0,2.0,4.0
+PPL,2026,7.0,2026-09-19T19:30:00Z,Sporting Clube de Portugal,FC Arouca,FC Arouca,False,2.0,17.0,5.0,0.0,46.0,5.0,15.0,0.0,1.0
+PPL,2026,7.0,2026-09-20T14:30:00Z,Vitória SC,Moreirense FC,Vitória SC,True,3.0,10.0,0.0,0.0,66.0,5.0,16.0,1.0,2.0
+PPL,2026,7.0,2026-09-20T14:30:00Z,Vitória SC,Moreirense FC,Moreirense FC,False,0.0,13.0,0.0,0.0,34.0,3.0,7.0,0.0,2.0
+PPL,2026,7.0,2026-09-20T14:30:00Z,CF Estrela da Amadora,Académico de Viseu FC,CF Estrela da Amadora,True,5.0,10.0,2.0,0.0,60.0,2.0,16.0,0.0,2.0
+PPL,2026,7.0,2026-09-20T14:30:00Z,CF Estrela da Amadora,Académico de Viseu FC,Académico de Viseu FC,False,2.0,11.0,3.0,0.0,40.0,4.0,8.0,0.0,2.0
+PPL,2026,7.0,2026-09-20T17:00:00Z,CD Santa Clara,Sporting Clube de Braga,CD Santa Clara,True,5.0,13.0,4.0,0.0,48.0,1.0,10.0,2.0,1.0
+PPL,2026,7.0,2026-09-20T17:00:00Z,CD Santa Clara,Sporting Clube de Braga,Sporting Clube de Braga,False,5.0,13.0,3.0,0.0,52.0,1.0,8.0,2.0,1.0
+PPL,2026,7.0,2026-09-20T17:00:00Z,GD Estoril Praia,Casa Pia AC,GD Estoril Praia,True,7.0,7.0,3.0,0.0,53.0,6.0,14.0,0.0,0.0
+PPL,2026,7.0,2026-09-20T17:00:00Z,GD Estoril Praia,Casa Pia AC,Casa Pia AC,False,4.0,11.0,2.0,0.0,47.0,3.0,11.0,3.0,5.0
+PPL,2026,7.0,2026-09-20T19:30:00Z,FC Porto,Sport Lisboa e Benfica,FC Porto,True,3.0,17.0,3.0,0.0,45.0,7.0,20.0,2.0,1.0
+PPL,2026,7.0,2026-09-20T19:30:00Z,FC Porto,Sport Lisboa e Benfica,Sport Lisboa e Benfica,False,3.0,12.0,4.0,1.0,55.0,3.0,12.0,0.0,4.0
+PPL,2026,8.0,2026-10-09T17:45:00Z,Moreirense FC,Gil Vicente FC,Moreirense FC,True,4.0,12.0,3.0,0.0,38.0,2.0,12.0,0.0,2.0
+PPL,2026,8.0,2026-10-09T17:45:00Z,Moreirense FC,Gil Vicente FC,Gil Vicente FC,False,3.0,14.0,4.0,0.0,62.0,3.0,13.0,2.0,2.0
+PPL,2026,8.0,2026-10-09T19:15:00Z,Sporting Clube de Braga,Sporting Clube de Portugal,Sporting Clube de Braga,True,5.0,11.0,1.0,0.0,49.0,4.0,16.0,0.0,1.0
+PPL,2026,8.0,2026-10-09T19:15:00Z,Sporting Clube de Braga,Sporting Clube de Portugal,Sporting Clube de Portugal,False,2.0,10.0,1.0,0.0,51.0,3.0,9.0,2.0,3.0
+PPL,2026,8.0,2026-10-10T17:00:00Z,CS Marítimo,FC Porto,CS Marítimo,True,2.0,15.0,1.0,0.0,42.0,4.0,7.0,0.0,7.0
+PPL,2026,8.0,2026-10-10T17:00:00Z,CS Marítimo,FC Porto,FC Porto,False,6.0,15.0,2.0,0.0,58.0,8.0,19.0,2.0,3.0
+PPL,2026,8.0,2026-10-10T19:30:00Z,Casa Pia AC,CD Santa Clara,Casa Pia AC,True,3.0,17.0,3.0,1.0,38.0,2.0,5.0,2.0,1.0
+PPL,2026,8.0,2026-10-10T19:30:00Z,Casa Pia AC,CD Santa Clara,CD Santa Clara,False,7.0,13.0,5.0,0.0,62.0,2.0,14.0,2.0,2.0
+PPL,2026,8.0,2026-10-10T19:30:00Z,Académico de Viseu FC,GD Estoril Praia,Académico de Viseu FC,True,2.0,24.0,3.0,0.0,51.0,6.0,15.0,1.0,8.0
+PPL,2026,8.0,2026-10-10T19:30:00Z,Académico de Viseu FC,GD Estoril Praia,GD Estoril Praia,False,5.0,9.0,1.0,0.0,49.0,9.0,15.0,1.0,3.0
+PPL,2026,8.0,2026-10-11T14:30:00Z,Rio Ave FC,CD Nacional,Rio Ave FC,True,8.0,7.0,3.0,1.0,57.0,7.0,11.0,0.0,3.0
+PPL,2026,8.0,2026-10-11T14:30:00Z,Rio Ave FC,CD Nacional,CD Nacional,False,8.0,17.0,0.0,0.0,43.0,5.0,12.0,3.0,3.0
+PPL,2026,8.0,2026-10-11T17:00:00Z,Sport Lisboa e Benfica,Vitória SC,Sport Lisboa e Benfica,True,11.0,9.0,2.0,0.0,62.0,5.0,23.0,0.0,0.0
+PPL,2026,8.0,2026-10-11T17:00:00Z,Sport Lisboa e Benfica,Vitória SC,Vitória SC,False,6.0,23.0,5.0,0.0,38.0,0.0,8.0,2.0,3.0
+PPL,2026,8.0,2026-10-11T19:30:00Z,FC Arouca,CF Estrela da Amadora,FC Arouca,True,5.0,10.0,5.0,0.0,37.0,3.0,7.0,2.0,2.0
+PPL,2026,8.0,2026-10-11T19:30:00Z,FC Arouca,CF Estrela da Amadora,CF Estrela da Amadora,False,6.0,7.0,2.0,0.0,63.0,2.0,11.0,3.0,2.0
+PPL,2026,8.0,2026-10-12T19:15:00Z,FC Famalicão,FC Alverca,FC Famalicão,True,8.0,11.0,3.0,0.0,64.0,2.0,13.0,2.0,1.0
+PPL,2026,8.0,2026-10-12T19:15:00Z,FC Famalicão,FC Alverca,FC Alverca,False,3.0,27.0,2.0,0.0,36.0,5.0,14.0,0.0,1.0
+PPL,2026,2.0,2026-10-19T19:15:00Z,Sporting Clube de Braga,Gil Vicente FC,Sporting Clube de Braga,True,4.0,13.0,3.0,0.0,60.0,6.0,18.0,2.0,3.0
+PPL,2026,2.0,2026-10-19T19:15:00Z,Sporting Clube de Braga,Gil Vicente FC,Gil Vicente FC,False,1.0,9.0,3.0,0.0,40.0,4.0,10.0,1.0,5.0
+PPL,2026,9.0,2026-10-23T19:45:00Z,Vitória SC,CS Marítimo,Vitória SC,True,6.0,15.0,4.0,0.0,57.0,8.0,17.0,1.0,2.0
+PPL,2026,9.0,2026-10-23T19:45:00Z,Vitória SC,CS Marítimo,CS Marítimo,False,5.0,11.0,3.0,0.0,43.0,2.0,10.0,6.0,3.0
+PPL,2026,9.0,2026-10-24T14:30:00Z,CF Estrela da Amadora,Casa Pia AC,CF Estrela da Amadora,True,7.0,13.0,1.0,0.0,63.0,6.0,18.0,0.0,2.0
+PPL,2026,9.0,2026-10-24T14:30:00Z,CF Estrela da Amadora,Casa Pia AC,Casa Pia AC,False,5.0,13.0,2.0,0.0,37.0,4.0,11.0,0.0,6.0
+PPL,2026,9.0,2026-10-24T17:00:00Z,FC Alverca,FC Arouca,FC Alverca,True,3.0,9.0,2.0,2.0,29.0,1.0,10.0,1.0,3.0
+PPL,2026,9.0,2026-10-24T17:00:00Z,FC Alverca,FC Arouca,FC Arouca,False,3.0,14.0,2.0,1.0,71.0,4.0,17.0,0.0,1.0
+PPL,2026,9.0,2026-10-24T19:30:00Z,Gil Vicente FC,FC Porto,Gil Vicente FC,True,3.0,17.0,0.0,1.0,42.0,2.0,10.0,2.0,3.0
+PPL,2026,9.0,2026-10-24T19:30:00Z,Gil Vicente FC,FC Porto,FC Porto,False,8.0,17.0,1.0,0.0,58.0,4.0,12.0,2.0,2.0
+PPL,2026,9.0,2026-10-25T15:30:00Z,GD Estoril Praia,Moreirense FC,GD Estoril Praia,True,6.0,17.0,3.0,0.0,57.0,6.0,25.0,0.0,1.0
+PPL,2026,9.0,2026-10-25T15:30:00Z,GD Estoril Praia,Moreirense FC,Moreirense FC,False,3.0,13.0,1.0,0.0,43.0,4.0,13.0,2.0,5.0
+PPL,2026,9.0,2026-10-25T18:00:00Z,Rio Ave FC,FC Famalicão,Rio Ave FC,True,4.0,21.0,3.0,0.0,58.0,2.0,7.0,0.0,1.0
+PPL,2026,9.0,2026-10-25T18:00:00Z,Rio Ave FC,FC Famalicão,FC Famalicão,False,2.0,15.0,0.0,0.0,42.0,5.0,12.0,0.0,2.0
+PPL,2026,9.0,2026-10-25T18:00:00Z,CD Nacional,Sporting Clube de Braga,CD Nacional,True,4.0,18.0,2.0,0.0,29.0,4.0,8.0,2.0,2.0
+PPL,2026,9.0,2026-10-25T18:00:00Z,CD Nacional,Sporting Clube de Braga,Sporting Clube de Braga,False,6.0,12.0,2.0,0.0,71.0,2.0,20.0,3.0,3.0
+PPL,2026,9.0,2026-10-25T20:30:00Z,Sporting Clube de Portugal,Académico de Viseu FC,Sporting Clube de Portugal,True,10.0,14.0,2.0,0.0,71.0,4.0,28.0,2.0,0.0
+PPL,2026,9.0,2026-10-25T20:30:00Z,Sporting Clube de Portugal,Académico de Viseu FC,Académico de Viseu FC,False,0.0,9.0,4.0,0.0,29.0,3.0,9.0,2.0,3.0
+PPL,2026,9.0,2026-10-26T18:45:00Z,CD Santa Clara,Sport Lisboa e Benfica,CD Santa Clara,True,2.0,17.0,4.0,1.0,39.0,6.0,13.0,0.0,2.0
+PPL,2026,9.0,2026-10-26T18:45:00Z,CD Santa Clara,Sport Lisboa e Benfica,Sport Lisboa e Benfica,False,3.0,13.0,5.0,1.0,61.0,3.0,16.0,3.0,5.0
+PPL,2026,10.0,2026-10-30T20:15:00Z,Casa Pia AC,Sporting Clube de Portugal,Casa Pia AC,True,3.0,11.0,2.0,0.0,45.0,2.0,12.0,0.0,9.0
+PPL,2026,10.0,2026-10-30T20:15:00Z,Casa Pia AC,Sporting Clube de Portugal,Sporting Clube de Portugal,False,4.0,15.0,2.0,0.0,55.0,11.0,23.0,2.0,2.0
+PPL,2026,10.0,2026-10-31T15:30:00Z,Moreirense FC,CF Estrela da Amadora,Moreirense FC,True,3.0,10.0,0.0,0.0,53.0,4.0,11.0,4.0,0.0
+PPL,2026,10.0,2026-10-31T15:30:00Z,Moreirense FC,CF Estrela da Amadora,CF Estrela da Amadora,False,3.0,15.0,1.0,0.0,47.0,1.0,11.0,3.0,2.0
+PPL,2026,10.0,2026-10-31T20:30:00Z,FC Porto,GD Estoril Praia,FC Porto,True,8.0,13.0,1.0,0.0,66.0,11.0,24.0,2.0,0.0
+PPL,2026,10.0,2026-10-31T20:30:00Z,FC Porto,GD Estoril Praia,GD Estoril Praia,False,0.0,7.0,0.0,0.0,34.0,0.0,7.0,1.0,7.0
+PPL,2026,10.0,2026-11-01T15:30:00Z,FC Arouca,CD Nacional,FC Arouca,True,8.0,6.0,2.0,0.0,62.0,4.0,13.0,0.0,1.0
+PPL,2026,10.0,2026-11-01T15:30:00Z,FC Arouca,CD Nacional,CD Nacional,False,2.0,10.0,2.0,0.0,38.0,1.0,5.0,1.0,4.0
+PPL,2026,10.0,2026-11-01T18:00:00Z,CS Marítimo,CD Santa Clara,CS Marítimo,True,5.0,17.0,3.0,0.0,53.0,6.0,17.0,0.0,3.0
+PPL,2026,10.0,2026-11-01T18:00:00Z,CS Marítimo,CD Santa Clara,CD Santa Clara,False,2.0,18.0,3.0,0.0,47.0,5.0,11.0,4.0,6.0
+PPL,2026,10.0,2026-11-01T18:00:00Z,Académico de Viseu FC,Rio Ave FC,Académico de Viseu FC,True,5.0,8.0,1.0,0.0,45.0,5.0,13.0,1.0,3.0
+PPL,2026,10.0,2026-11-01T18:00:00Z,Académico de Viseu FC,Rio Ave FC,Rio Ave FC,False,6.0,12.0,2.0,1.0,55.0,5.0,12.0,3.0,3.0
+PPL,2026,10.0,2026-11-01T20:30:00Z,Sporting Clube de Braga,FC Famalicão,Sporting Clube de Braga,True,7.0,24.0,5.0,0.0,59.0,4.0,16.0,1.0,1.0
+PPL,2026,10.0,2026-11-01T20:30:00Z,Sporting Clube de Braga,FC Famalicão,FC Famalicão,False,1.0,9.0,4.0,1.0,41.0,1.0,4.0,1.0,2.0
+PPL,2026,10.0,2026-11-02T20:15:00Z,Sport Lisboa e Benfica,FC Alverca,Sport Lisboa e Benfica,True,8.0,11.0,1.0,0.0,65.0,4.0,13.0,2.0,4.0
+PPL,2026,10.0,2026-11-02T20:15:00Z,Sport Lisboa e Benfica,FC Alverca,FC Alverca,False,5.0,15.0,3.0,0.0,35.0,4.0,8.0,2.0,3.0
+PPL,2026,10.0,2026-11-02T20:15:00Z,Gil Vicente FC,Vitória SC,Gil Vicente FC,True,2.0,17.0,2.0,0.0,48.0,1.0,10.0,2.0,2.0
+PPL,2026,10.0,2026-11-02T20:15:00Z,Gil Vicente FC,Vitória SC,Vitória SC,False,3.0,21.0,1.0,0.0,52.0,2.0,11.0,0.0,1.0
+PPL,2026,11.0,2026-11-06T20:45:00Z,FC Famalicão,FC Arouca,FC Famalicão,True,9.0,8.0,2.0,0.0,53.0,5.0,14.0,3.0,3.0
+PPL,2026,11.0,2026-11-06T20:45:00Z,FC Famalicão,FC Arouca,FC Arouca,False,2.0,15.0,3.0,0.0,47.0,3.0,7.0,1.0,4.0
+PPL,2026,11.0,2026-11-07T18:00:00Z,FC Alverca,Casa Pia AC,FC Alverca,True,9.0,16.0,3.0,0.0,56.0,5.0,15.0,1.0,3.0
+PPL,2026,11.0,2026-11-07T18:00:00Z,FC Alverca,Casa Pia AC,Casa Pia AC,False,2.0,13.0,1.0,0.0,44.0,4.0,12.0,0.0,4.0
+PPL,2026,11.0,2026-11-07T20:30:00Z,Sporting Clube de Portugal,Moreirense FC,Sporting Clube de Portugal,True,8.0,10.0,0.0,0.0,71.0,5.0,19.0,2.0,2.0
+PPL,2026,11.0,2026-11-07T20:30:00Z,Sporting Clube de Portugal,Moreirense FC,Moreirense FC,False,4.0,8.0,0.0,0.0,29.0,2.0,9.0,3.0,3.0
+PPL,2026,11.0,2026-11-08T15:30:00Z,CD Santa Clara,Gil Vicente FC,CD Santa Clara,True,1.0,13.0,4.0,1.0,54.0,0.0,9.0,0.0,2.0
+PPL,2026,11.0,2026-11-08T15:30:00Z,CD Santa Clara,Gil Vicente FC,Gil Vicente FC,False,9.0,14.0,2.0,0.0,46.0,4.0,20.0,2.0,0.0
+PPL,2026,11.0,2026-11-08T15:30:00Z,CD Nacional,Académico de Viseu FC,CD Nacional,True,6.0,8.0,3.0,0.0,51.0,6.0,19.0,1.0,6.0
+PPL,2026,11.0,2026-11-08T15:30:00Z,CD Nacional,Académico de Viseu FC,Académico de Viseu FC,False,5.0,9.0,4.0,0.0,49.0,6.0,11.0,3.0,5.0
+PPL,2026,11.0,2026-11-08T18:00:00Z,Vitória SC,FC Porto,Vitória SC,True,4.0,13.0,2.0,0.0,46.0,6.0,16.0,3.0,2.0
+PPL,2026,11.0,2026-11-08T18:00:00Z,Vitória SC,FC Porto,FC Porto,False,5.0,11.0,4.0,0.0,54.0,4.0,12.0,7.0,5.0
+PPL,2026,11.0,2026-11-08T20:30:00Z,Rio Ave FC,Sporting Clube de Braga,Rio Ave FC,True,0.0,12.0,2.0,0.0,53.0,3.0,4.0,2.0,1.0
+PPL,2026,11.0,2026-11-08T20:30:00Z,Rio Ave FC,Sporting Clube de Braga,Sporting Clube de Braga,False,8.0,22.0,1.0,0.0,47.0,2.0,13.0,3.0,3.0
+PPL,2026,11.0,2026-11-08T20:30:00Z,CF Estrela da Amadora,Sport Lisboa e Benfica,CF Estrela da Amadora,True,1.0,15.0,2.0,0.0,38.0,2.0,7.0,0.0,3.0
+PPL,2026,11.0,2026-11-08T20:30:00Z,CF Estrela da Amadora,Sport Lisboa e Benfica,Sport Lisboa e Benfica,False,10.0,12.0,0.0,0.0,62.0,5.0,15.0,2.0,0.0
+PPL,2026,12.0,2026-11-27T20:15:00Z,CS Marítimo,CD Nacional,CS Marítimo,True,9.0,18.0,4.0,2.0,59.0,4.0,14.0,1.0,2.0
+PPL,2026,12.0,2026-11-27T20:15:00Z,CS Marítimo,CD Nacional,CD Nacional,False,1.0,11.0,5.0,0.0,41.0,4.0,8.0,0.0,3.0
+PPL,2026,12.0,2026-11-28T15:30:00Z,Moreirense FC,CD Santa Clara,Moreirense FC,True,5.0,9.0,3.0,0.0,67.0,3.0,16.0,1.0,2.0
+PPL,2026,12.0,2026-11-28T15:30:00Z,Moreirense FC,CD Santa Clara,CD Santa Clara,False,6.0,26.0,3.0,0.0,33.0,3.0,10.0,4.0,3.0
+PPL,2026,12.0,2026-11-28T15:30:00Z,FC Arouca,Rio Ave FC,FC Arouca,True,5.0,11.0,3.0,0.0,45.0,3.0,14.0,3.0,3.0
+PPL,2026,12.0,2026-11-28T15:30:00Z,FC Arouca,Rio Ave FC,Rio Ave FC,False,4.0,13.0,4.0,0.0,55.0,3.0,11.0,0.0,3.0
+PPL,2026,12.0,2026-11-28T18:00:00Z,Académico de Viseu FC,FC Alverca,Académico de Viseu FC,True,11.0,11.0,2.0,0.0,56.0,5.0,20.0,2.0,2.0
+PPL,2026,12.0,2026-11-28T18:00:00Z,Académico de Viseu FC,FC Alverca,FC Alverca,False,3.0,14.0,2.0,0.0,44.0,3.0,16.0,1.0,4.0
+PPL,2026,12.0,2026-11-28T20:30:00Z,Vitória SC,CF Estrela da Amadora,Vitória SC,True,8.0,16.0,6.0,0.0,67.0,6.0,16.0,5.0,2.0
+PPL,2026,12.0,2026-11-28T20:30:00Z,Vitória SC,CF Estrela da Amadora,CF Estrela da Amadora,False,3.0,15.0,4.0,1.0,33.0,3.0,7.0,2.0,5.0
+PPL,2026,12.0,2026-11-29T18:00:00Z,Gil Vicente FC,GD Estoril Praia,Gil Vicente FC,True,3.0,15.0,3.0,0.0,51.0,7.0,14.0,1.0,3.0
+PPL,2026,12.0,2026-11-29T18:00:00Z,Gil Vicente FC,GD Estoril Praia,GD Estoril Praia,False,6.0,13.0,1.0,0.0,49.0,4.0,11.0,1.0,3.0
+PPL,2026,12.0,2026-11-29T20:30:00Z,FC Porto,Sporting Clube de Portugal,FC Porto,True,2.0,16.0,2.0,0.0,27.0,7.0,16.0,5.0,3.0
+PPL,2026,12.0,2026-11-29T20:30:00Z,FC Porto,Sporting Clube de Portugal,Sporting Clube de Portugal,False,4.0,12.0,1.0,0.0,73.0,3.0,8.0,0.0,5.0
+PPL,2026,12.0,2026-11-30T20:15:00Z,Casa Pia AC,Sporting Clube de Braga,Casa Pia AC,True,2.0,9.0,2.0,1.0,38.0,4.0,10.0,1.0,3.0
+PPL,2026,12.0,2026-11-30T20:15:00Z,Casa Pia AC,Sporting Clube de Braga,Sporting Clube de Braga,False,12.0,14.0,1.0,1.0,62.0,4.0,22.0,0.0,3.0
+PPL,2026,12.0,2026-11-30T20:15:00Z,Sport Lisboa e Benfica,FC Famalicão,Sport Lisboa e Benfica,True,9.0,9.0,0.0,0.0,60.0,8.0,24.0,3.0,1.0
+PPL,2026,12.0,2026-11-30T20:15:00Z,Sport Lisboa e Benfica,FC Famalicão,FC Famalicão,False,3.0,12.0,2.0,0.0,40.0,1.0,6.0,0.0,4.0
+PPL,2026,13.0,2026-12-04T20:15:00Z,Sporting Clube de Portugal,CS Marítimo,Sporting Clube de Portugal,True,6.0,8.0,1.0,1.0,67.0,7.0,23.0,4.0,1.0
+PPL,2026,13.0,2026-12-04T20:15:00Z,Sporting Clube de Portugal,CS Marítimo,CS Marítimo,False,5.0,15.0,6.0,0.0,33.0,2.0,12.0,1.0,4.0
+PPL,2026,13.0,2026-12-05T15:30:00Z,CD Nacional,Sport Lisboa e Benfica,CD Nacional,True,2.0,12.0,4.0,0.0,37.0,3.0,9.0,1.0,4.0
+PPL,2026,13.0,2026-12-05T15:30:00Z,CD Nacional,Sport Lisboa e Benfica,Sport Lisboa e Benfica,False,4.0,9.0,3.0,0.0,63.0,8.0,16.0,4.0,3.0
+PPL,2026,13.0,2026-12-05T18:00:00Z,CD Santa Clara,FC Porto,CD Santa Clara,True,5.0,15.0,4.0,0.0,45.0,3.0,13.0,1.0,2.0
+PPL,2026,13.0,2026-12-05T18:00:00Z,CD Santa Clara,FC Porto,FC Porto,False,12.0,17.0,3.0,0.0,55.0,4.0,16.0,6.0,1.0
+PPL,2026,13.0,2026-12-05T20:30:00Z,Sporting Clube de Braga,FC Arouca,Sporting Clube de Braga,True,7.0,10.0,1.0,1.0,51.0,6.0,17.0,1.0,1.0
+PPL,2026,13.0,2026-12-05T20:30:00Z,Sporting Clube de Braga,FC Arouca,FC Arouca,False,3.0,12.0,3.0,0.0,49.0,3.0,15.0,3.0,3.0
+PPL,2026,13.0,2026-12-06T15:30:00Z,CF Estrela da Amadora,Gil Vicente FC,CF Estrela da Amadora,True,1.0,17.0,3.0,0.0,34.0,2.0,8.0,0.0,4.0
+PPL,2026,13.0,2026-12-06T15:30:00Z,CF Estrela da Amadora,Gil Vicente FC,Gil Vicente FC,False,7.0,13.0,2.0,0.0,66.0,4.0,21.0,4.0,1.0
+PPL,2026,13.0,2026-12-06T15:30:00Z,Rio Ave FC,Casa Pia AC,Rio Ave FC,True,0.0,21.0,3.0,1.0,56.0,5.0,9.0,0.0,2.0
+PPL,2026,13.0,2026-12-06T15:30:00Z,Rio Ave FC,Casa Pia AC,Casa Pia AC,False,4.0,17.0,2.0,0.0,44.0,4.0,14.0,0.0,4.0
+PPL,2026,13.0,2026-12-06T18:00:00Z,GD Estoril Praia,Vitória SC,GD Estoril Praia,True,5.0,11.0,2.0,1.0,40.0,2.0,9.0,3.0,0.0
+PPL,2026,13.0,2026-12-06T18:00:00Z,GD Estoril Praia,Vitória SC,Vitória SC,False,7.0,22.0,3.0,0.0,60.0,0.0,15.0,2.0,2.0
+PPL,2026,13.0,2026-12-06T20:30:00Z,FC Famalicão,Académico de Viseu FC,FC Famalicão,True,4.0,12.0,1.0,0.0,49.0,7.0,14.0,2.0,2.0
+PPL,2026,13.0,2026-12-06T20:30:00Z,FC Famalicão,Académico de Viseu FC,Académico de Viseu FC,False,2.0,14.0,3.0,0.0,51.0,3.0,13.0,1.0,4.0
+PPL,2026,13.0,2026-12-07T20:15:00Z,FC Alverca,Moreirense FC,FC Alverca,True,0.0,15.0,3.0,0.0,53.0,6.0,12.0,3.0,2.0
+PPL,2026,13.0,2026-12-07T20:15:00Z,FC Alverca,Moreirense FC,Moreirense FC,False,4.0,20.0,3.0,0.0,47.0,4.0,12.0,1.0,2.0
+PPL,2026,14.0,2026-12-11T20:15:00Z,Académico de Viseu FC,FC Arouca,Académico de Viseu FC,True,11.0,10.0,3.0,0.0,53.0,4.0,19.0,0.0,2.0
+PPL,2026,14.0,2026-12-11T20:15:00Z,Académico de Viseu FC,FC Arouca,FC Arouca,False,3.0,12.0,1.0,0.0,47.0,3.0,5.0,2.0,3.0
+PPL,2026,14.0,2026-12-12T15:30:00Z,GD Estoril Praia,CD Santa Clara,GD Estoril Praia,True,7.0,13.0,1.0,0.0,38.0,4.0,11.0,1.0,5.0
+PPL,2026,14.0,2026-12-12T15:30:00Z,GD Estoril Praia,CD Santa Clara,CD Santa Clara,False,10.0,16.0,1.0,1.0,62.0,5.0,23.0,3.0,2.0
+PPL,2026,14.0,2026-12-12T18:00:00Z,CS Marítimo,Rio Ave FC,CS Marítimo,True,10.0,21.0,5.0,0.0,50.0,4.0,16.0,3.0,1.0
+PPL,2026,14.0,2026-12-12T18:00:00Z,CS Marítimo,Rio Ave FC,Rio Ave FC,False,2.0,16.0,2.0,0.0,50.0,3.0,7.0,5.0,3.0
+PPL,2026,14.0,2026-12-12T20:30:00Z,Gil Vicente FC,Sporting Clube de Portugal,Gil Vicente FC,True,1.0,16.0,1.0,0.0,34.0,2.0,8.0,0.0,7.0
+PPL,2026,14.0,2026-12-12T20:30:00Z,Gil Vicente FC,Sporting Clube de Portugal,Sporting Clube de Portugal,False,6.0,13.0,3.0,0.0,66.0,11.0,15.0,0.0,2.0
+PPL,2026,14.0,2026-12-13T15:30:00Z,Casa Pia AC,CD Nacional,Casa Pia AC,True,6.0,13.0,2.0,0.0,59.0,2.0,11.0,4.0,1.0
+PPL,2026,14.0,2026-12-13T15:30:00Z,Casa Pia AC,CD Nacional,CD Nacional,False,5.0,21.0,4.0,0.0,41.0,2.0,6.0,1.0,4.0
+PPL,2026,14.0,2026-12-13T15:30:00Z,Moreirense FC,FC Famalicão,Moreirense FC,True,5.0,15.0,5.0,0.0,45.0,2.0,6.0,1.0,1.0
+PPL,2026,14.0,2026-12-13T15:30:00Z,Moreirense FC,FC Famalicão,FC Famalicão,False,6.0,11.0,2.0,0.0,55.0,3.0,9.0,0.0,0.0
+PPL,2026,14.0,2026-12-13T18:00:00Z,Vitória SC,FC Alverca,Vitória SC,True,5.0,18.0,3.0,1.0,44.0,4.0,9.0,2.0,3.0
+PPL,2026,14.0,2026-12-13T18:00:00Z,Vitória SC,FC Alverca,FC Alverca,False,3.0,17.0,2.0,0.0,56.0,4.0,12.0,2.0,2.0
+PPL,2026,14.0,2026-12-13T20:30:00Z,FC Porto,CF Estrela da Amadora,FC Porto,True,7.0,14.0,4.0,0.0,65.0,7.0,20.0,3.0,1.0
+PPL,2026,14.0,2026-12-13T20:30:00Z,FC Porto,CF Estrela da Amadora,CF Estrela da Amadora,False,2.0,13.0,3.0,0.0,35.0,3.0,9.0,0.0,4.0
+PPL,2026,14.0,2026-12-14T20:15:00Z,Sport Lisboa e Benfica,Sporting Clube de Braga,Sport Lisboa e Benfica,True,8.0,9.0,2.0,0.0,61.0,10.0,27.0,1.0,3.0
+PPL,2026,14.0,2026-12-14T20:15:00Z,Sport Lisboa e Benfica,Sporting Clube de Braga,Sporting Clube de Braga,False,4.0,12.0,4.0,0.0,39.0,5.0,12.0,0.0,7.0
+PPL,2026,15.0,2026-12-19T18:00:00Z,FC Alverca,Gil Vicente FC,FC Alverca,True,5.0,17.0,2.0,0.0,44.0,3.0,15.0,3.0,3.0
+PPL,2026,15.0,2026-12-19T18:00:00Z,FC Alverca,Gil Vicente FC,Gil Vicente FC,False,6.0,14.0,1.0,0.0,56.0,4.0,10.0,4.0,3.0
+PPL,2026,15.0,2026-12-19T20:30:00Z,FC Arouca,Casa Pia AC,FC Arouca,True,9.0,17.0,0.0,0.0,70.0,4.0,23.0,2.0,4.0
+PPL,2026,15.0,2026-12-19T20:30:00Z,FC Arouca,Casa Pia AC,Casa Pia AC,False,3.0,11.0,3.0,0.0,30.0,5.0,13.0,3.0,3.0
+PPL,2026,15.0,2026-12-20T15:30:00Z,CD Nacional,Moreirense FC,CD Nacional,True,6.0,17.0,2.0,0.0,67.0,3.0,19.0,1.0,3.0
+PPL,2026,15.0,2026-12-20T15:30:00Z,CD Nacional,Moreirense FC,Moreirense FC,False,2.0,12.0,3.0,0.0,33.0,4.0,10.0,1.0,2.0
+PPL,2026,15.0,2026-12-20T18:00:00Z,CF Estrela da Amadora,CS Marítimo,CF Estrela da Amadora,True,6.0,17.0,1.0,0.0,44.0,5.0,11.0,2.0,4.0
+PPL,2026,15.0,2026-12-20T18:00:00Z,CF Estrela da Amadora,CS Marítimo,CS Marítimo,False,1.0,10.0,2.0,0.0,56.0,5.0,13.0,1.0,4.0
+PPL,2026,15.0,2026-12-20T20:30:00Z,CD Santa Clara,Vitória SC,CD Santa Clara,True,10.0,14.0,2.0,0.0,56.0,5.0,15.0,1.0,3.0
+PPL,2026,15.0,2026-12-20T20:30:00Z,CD Santa Clara,Vitória SC,Vitória SC,False,7.0,20.0,3.0,0.0,44.0,3.0,18.0,4.0,4.0

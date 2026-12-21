@@ -118,6 +118,66 @@ def main(campo_clave: str = "remates_a_puerta") -> None:
           f"({len(nuevas) // 2} partidos).")
 
 
+def backfill_league(code: str, seasons: list[int]) -> int:
+    """Historial de una liga recién agregada (dic-2026: Primeira Liga): para
+    cada partido terminado de football-data.org en `seasons`, busca el mismo en
+    365scores (hora de inicio + nombres, como las cuotas) y guarda sus
+    estadísticas finales. Solo agrega partidos que no están en el log. Lo que
+    se juegue después lo guarda la captura automática, como en las demás ligas."""
+    from datetime import date
+
+    from . import domestic_cups, odds_api
+
+    comp_id = scores365.COMPETITION_IDS[code]
+    log = load_log()
+    ya = set() if log.empty else {(c, str(u)[:16], h) for c, u, h in
+                                  zip(log["competition"], log["utc_date"], log["home_team"])}
+    partidos = []
+    for season in seasons:
+        ruta = config.matches_path(code, season)
+        if not ruta.exists():
+            continue
+        d = pd.read_csv(ruta)
+        d = d[d["status"].eq("FINISHED")]
+        partidos += [(season, r) for r in d.itertuples(index=False)
+                     if (code, str(r.utc_date)[:16], r.home_team) not in ya]
+    if not partidos:
+        print("Nada que completar.")
+        return 0
+    fechas = [pd.Timestamp(r.utc_date).date() for _, r in partidos]
+    meses = list(domestic_cups._months(min(fechas), max(fechas)))
+    with ThreadPoolExecutor(max_workers=3) as pool:
+        juegos = [g for mes in pool.map(lambda m: domestic_cups._fetch_month(comp_id, *m), meses) for g in mes]
+    eventos = [{"commence_time": g["fecha"], "home_team": g["home"], "away_team": g["away"], "game_id": g["game_id"]}
+               for g in juegos]
+    pares = []
+    for season, r in partidos:
+        e = odds_api.find_event(eventos, r.home_team, r.away_team, r.utc_date,
+                                getattr(r, "home_team_short", "") or "", getattr(r, "away_team_short", "") or "")
+        if e:
+            pares.append((season, r, int(e["game_id"])))
+    print(f"{len(partidos)} partidos sin estadísticas, {len(pares)} encontrados en 365scores", flush=True)
+    with ThreadPoolExecutor(max_workers=4) as pool:
+        stats = list(pool.map(lambda x: _stats(x[2]), pares))
+    nuevas = []
+    for (season, r, _), s in zip(pares, stats):
+        if not s:
+            continue
+        for lado, equipo in (("home", r.home_team), ("away", r.away_team)):
+            fila = {"competition": code, "season": int(season), "matchday": int(r.matchday),
+                    "utc_date": r.utc_date, "home_team": r.home_team, "away_team": r.away_team,
+                    "team": equipo, "is_home": lado == "home"}
+            fila.update({c: s[lado].get(c) for c in CAMPOS})
+            nuevas.append(fila)
+    from .match_stats_log import append_rows
+    append_rows(nuevas)
+    print(f"Listo: {len(nuevas) // 2} partidos con estadísticas agregados.")
+    return len(nuevas) // 2
+
+
 if __name__ == "__main__":
     import sys
-    main(sys.argv[1] if len(sys.argv) > 1 else "remates_a_puerta")
+    if len(sys.argv) > 2 and sys.argv[1] == "--liga":  # python -m src.stats365_backfill --liga PPL 2025 2026
+        backfill_league(sys.argv[2], [int(s) for s in sys.argv[3:]])
+    else:
+        main(sys.argv[1] if len(sys.argv) > 1 else "remates_a_puerta")
