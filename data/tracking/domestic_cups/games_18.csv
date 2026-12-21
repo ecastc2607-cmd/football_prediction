@@ -8,9 +8,9 @@ game_id,comp_id,fecha,temporada,ronda,home_id,away_id,home,away,hg,ag,hg90,ag90,
 4173219,18,2024-12-21T14:00:00Z,2024,Round,251,254,Mantova,Frosinone,3.0,1.0,3.0,1.0,Ended
 4173223,18,2024-12-21T14:00:00Z,2024,Round,266,233,Sassuolo,Palermo,2.0,1.0,2.0,1.0,Ended
 4180732,18,2024-12-21T14:00:00Z,2024,Round,8553,6148,Carrarese,Cosenza,1.0,0.0,1.0,0.0,Ended
-4173216,18,2024-12-21T16:15:00Z,2024,Round,267,8408,Cittadella,Reggiana,3.0,1.0,3.0,1.0,Ended
-4173220,18,2024-12-21T16:15:00Z,2024,Round,255,248,Modena,Pisa,1.0,0.0,1.0,0.0,Ended
 4173215,18,2024-12-21T16:15:00Z,2024,Round,9947,263,Catanzaro,Spezia,0.0,1.0,0.0,1.0,Ended
+4173220,18,2024-12-21T16:15:00Z,2024,Round,255,248,Modena,Pisa,1.0,0.0,1.0,0.0,Ended
+4173216,18,2024-12-21T16:15:00Z,2024,Round,267,8408,Cittadella,Reggiana,3.0,1.0,3.0,1.0,Ended
 4173218,18,2024-12-22T14:00:00Z,2024,Round,326,264,Juve Stabia,Cesena,1.0,0.0,1.0,0.0,Ended
 4173217,18,2024-12-22T16:15:00Z,2024,Round,290,230,Cremonese,Sampdoria,1.0,1.0,1.0,1.0,Ended
 4173228,18,2024-12-26T11:30:00Z,2024,Round,248,266,Pisa,Sassuolo,3.0,1.0,3.0,1.0,Ended
@@ -44,10 +44,10 @@ game_id,comp_id,fecha,temporada,ronda,home_id,away_id,home,away,hg,ag,hg90,ag90,
 4173241,18,2025-01-12T18:30:00Z,2024,Round,249,230,Brescia,Sampdoria,1.0,1.0,1.0,1.0,Ended
 4180750,18,2025-01-13T19:30:00Z,2024,Round,248,8553,Pisa,Carrarese,2.0,1.0,2.0,1.0,Ended
 4173257,18,2025-01-17T19:30:00Z,2024,Round,230,264,Sampdoria,Cesena,1.0,2.0,1.0,2.0,Ended
-4173254,18,2025-01-18T14:00:00Z,2024,Round,255,254,Modena,Frosinone,1.0,1.0,1.0,1.0,Ended
-4173252,18,2025-01-18T14:00:00Z,2024,Round,267,251,Cittadella,Mantova,1.0,2.0,1.0,2.0,Ended
-4173253,18,2025-01-18T14:00:00Z,2024,Round,290,6148,Cremonese,Cosenza,3.0,1.0,3.0,1.0,Ended
 4173256,18,2025-01-18T14:00:00Z,2024,Round,268,8408,Salernitana,Reggiana,2.0,1.0,2.0,1.0,Ended
+4173253,18,2025-01-18T14:00:00Z,2024,Round,290,6148,Cremonese,Cosenza,3.0,1.0,3.0,1.0,Ended
+4173252,18,2025-01-18T14:00:00Z,2024,Round,267,251,Cittadella,Mantova,1.0,2.0,1.0,2.0,Ended
+4173254,18,2025-01-18T14:00:00Z,2024,Round,255,254,Modena,Frosinone,1.0,1.0,1.0,1.0,Ended
 4173250,18,2025-01-18T16:15:00Z,2024,Round,256,249,Bari,Brescia,2.0,2.0,2.0,2.0,Ended
 4173251,18,2025-01-19T14:00:00Z,2024,Round,9947,248,Catanzaro,Pisa,0.0,0.0,0.0,0.0,Ended
 4173255,18,2025-01-19T14:00:00Z,2024,Round,233,326,Palermo,Juve Stabia,1.0,0.0,1.0,0.0,Ended
@@ -69,9 +69,9 @@ game_id,comp_id,fecha,temporada,ronda,home_id,away_id,home,away,hg,ag,hg90,ag90,
 4173274,18,2025-02-01T14:00:00Z,2024,Round,230,6148,Sampdoria,Cosenza,1.0,0.0,1.0,0.0,Ended
 4173275,18,2025-02-01T14:00:00Z,2024,Round,266,326,Sassuolo,Juve Stabia,2.0,0.0,2.0,0.0,Ended
 4173271,18,2025-02-01T16:15:00Z,2024,Round,255,251,Modena,Mantova,3.0,1.0,3.0,1.0,Ended
-4173273,18,2025-02-02T14:00:00Z,2024,Round,268,290,Salernitana,Cremonese,1.0,0.0,1.0,0.0,Ended
-4173276,18,2025-02-02T14:00:00Z,2024,Round,7576,8408,Sudtirol,Reggiana,2.0,0.0,2.0,0.0,Ended
 4180328,18,2025-02-02T14:00:00Z,2024,Round,8553,249,Carrarese,Brescia,1.0,2.0,1.0,2.0,Ended
+4173276,18,2025-02-02T14:00:00Z,2024,Round,7576,8408,Sudtirol,Reggiana,2.0,0.0,2.0,0.0,Ended
+4173273,18,2025-02-02T14:00:00Z,2024,Round,268,290,Salernitana,Cremonese,1.0,0.0,1.0,0.0,Ended
 4173268,18,2025-02-02T16:15:00Z,2024,Round,256,254,Bari,Frosinone,2.0,1.0,2.0,1.0,Ended
 4173277,18,2025-02-07T19:30:00Z,2024,Round,249,268,Brescia,Salernitana,0.0,0.0,0.0,0.0,Ended
 4173278,18,2025-02-08T14:00:00Z,2024,Round,254,9947,Frosinone,Catanzaro,1.0,1.0,1.0,1.0,Ended
@@ -94,10 +94,10 @@ game_id,comp_id,fecha,temporada,ronda,home_id,away_id,home,away,hg,ag,hg90,ag90,
 4173292,18,2025-02-16T14:00:00Z,2024,Round,233,251,Palermo,Mantova,2.0,2.0,2.0,2.0,Ended
 4173287,18,2025-02-16T16:15:00Z,2024,Round,264,248,Cesena,Pisa,1.0,1.0,1.0,1.0,Ended
 4173303,18,2025-02-21T19:30:00Z,2024,Round,230,266,Sampdoria,Sassuolo,0.0,0.0,0.0,0.0,Ended
-4173296,18,2025-02-22T14:00:00Z,2024,Round,267,255,Cittadella,Modena,0.0,2.0,0.0,2.0,Ended
-4173298,18,2025-02-22T14:00:00Z,2024,Round,248,326,Pisa,Juve Stabia,3.0,1.0,3.0,1.0,Ended
 4173300,18,2025-02-22T14:00:00Z,2024,Round,251,256,Mantova,Bari,0.0,1.0,0.0,1.0,Ended
 4180662,18,2025-02-22T14:00:00Z,2024,Round,8408,8553,Reggiana,Carrarese,2.0,2.0,2.0,2.0,Ended
+4173296,18,2025-02-22T14:00:00Z,2024,Round,267,255,Cittadella,Modena,0.0,2.0,0.0,2.0,Ended
+4173298,18,2025-02-22T14:00:00Z,2024,Round,248,326,Pisa,Juve Stabia,3.0,1.0,3.0,1.0,Ended
 4173299,18,2025-02-22T16:15:00Z,2024,Round,290,264,Cremonese,Cesena,1.0,2.0,1.0,2.0,Ended
 4173294,18,2025-02-23T14:00:00Z,2024,Round,249,7576,Brescia,Sudtirol,0.0,0.0,0.0,0.0,Ended
 4173297,18,2025-02-23T14:00:00Z,2024,Round,6148,233,Cosenza,Palermo,0.0,3.0,0.0,3.0,Ended
@@ -120,8 +120,8 @@ game_id,comp_id,fecha,temporada,ronda,home_id,away_id,home,away,hg,ag,hg90,ag90,
 4181352,18,2025-03-08T14:00:00Z,2024,Round,8553,254,Carrarese,Frosinone,0.0,1.0,0.0,1.0,Ended
 4173319,18,2025-03-08T16:15:00Z,2024,Round,230,233,Sampdoria,Palermo,1.0,1.0,1.0,1.0,Ended
 4173314,18,2025-03-08T18:30:00Z,2024,Round,249,264,Brescia,Cesena,1.0,1.0,1.0,1.0,Ended
-4173320,18,2025-03-09T14:00:00Z,2024,Round,266,256,Sassuolo,Bari,1.0,1.0,1.0,1.0,Ended
 4173321,18,2025-03-09T14:00:00Z,2024,Round,263,248,Spezia,Pisa,3.0,2.0,3.0,2.0,Ended
+4173320,18,2025-03-09T14:00:00Z,2024,Round,266,256,Sassuolo,Bari,1.0,1.0,1.0,1.0,Ended
 4173315,18,2025-03-09T16:15:00Z,2024,Round,267,7576,Cittadella,Sudtirol,1.0,5.0,1.0,5.0,Ended
 4173328,18,2025-03-14T19:30:00Z,2024,Round,233,290,Palermo,Cremonese,2.0,3.0,2.0,3.0,Ended
 4173324,18,2025-03-15T14:00:00Z,2024,Round,264,263,Cesena,Spezia,0.0,0.0,0.0,0.0,Ended
@@ -144,10 +144,10 @@ game_id,comp_id,fecha,temporada,ronda,home_id,away_id,home,away,hg,ag,hg90,ag90,
 4181353,18,2025-03-30T13:00:00Z,2024,Round,8553,256,Carrarese,Bari,2.0,1.0,2.0,1.0,Ended
 4173337,18,2025-03-30T15:15:00Z,2024,Round,268,233,Salernitana,Palermo,1.0,2.0,1.0,2.0,Ended
 4173346,18,2025-04-04T18:30:00Z,2024,Round,8408,290,Reggiana,Cremonese,1.0,2.0,1.0,2.0,Ended
+4181358,18,2025-04-05T13:00:00Z,2024,Round,267,8553,Cittadella,Carrarese,0.0,0.0,0.0,0.0,Ended
+4173348,18,2025-04-05T13:00:00Z,2024,Round,7576,264,Sudtirol,Cesena,1.0,1.0,1.0,1.0,Ended
 4173340,18,2025-04-05T13:00:00Z,2024,Round,249,251,Brescia,Mantova,1.0,2.0,1.0,2.0,Ended
 4173342,18,2025-04-05T13:00:00Z,2024,Round,254,6148,Frosinone,Cosenza,2.0,2.0,2.0,2.0,Ended
-4173348,18,2025-04-05T13:00:00Z,2024,Round,7576,264,Sudtirol,Cesena,1.0,1.0,1.0,1.0,Ended
-4181358,18,2025-04-05T13:00:00Z,2024,Round,267,8553,Cittadella,Carrarese,0.0,0.0,0.0,0.0,Ended
 4173345,18,2025-04-05T15:15:00Z,2024,Round,248,255,Pisa,Modena,1.0,2.0,1.0,2.0,Ended
 4173343,18,2025-04-05T17:30:00Z,2024,Round,326,268,Juve Stabia,Salernitana,1.0,0.0,1.0,0.0,Ended
 4173341,18,2025-04-06T13:00:00Z,2024,Round,9947,256,Catanzaro,Bari,3.0,3.0,3.0,3.0,Ended
@@ -171,8 +171,8 @@ game_id,comp_id,fecha,temporada,ronda,home_id,away_id,home,away,hg,ag,hg90,ag90,
 4180343,18,2025-04-25T13:00:00Z,2024,Round,8553,230,Carrarese,Sampdoria,1.0,0.0,1.0,0.0,Ended
 4173371,18,2025-04-25T16:00:00Z,2024,Round,290,251,Cremonese,Mantova,4.0,2.0,4.0,2.0,Ended
 4173372,18,2025-04-25T18:30:00Z,2024,Round,264,266,Cesena,Sassuolo,0.0,2.0,0.0,2.0,Ended
-4173369,18,2025-04-27T13:00:00Z,2024,Round,9947,233,Catanzaro,Palermo,1.0,3.0,1.0,3.0,Ended
 4173375,18,2025-04-27T13:00:00Z,2024,Round,7576,326,Sudtirol,Juve Stabia,2.0,0.0,2.0,0.0,Ended
+4173369,18,2025-04-27T13:00:00Z,2024,Round,9947,233,Catanzaro,Palermo,1.0,3.0,1.0,3.0,Ended
 4173378,18,2025-05-01T10:30:00Z,2024,Round,326,9947,Juve Stabia,Catanzaro,2.0,0.0,2.0,0.0,Ended
 4173376,18,2025-05-01T13:00:00Z,2024,Round,6148,256,Cosenza,Bari,1.0,0.0,1.0,0.0,Ended
 4173379,18,2025-05-01T13:00:00Z,2024,Round,251,264,Mantova,Cesena,3.0,0.0,3.0,0.0,Ended
@@ -183,36 +183,36 @@ game_id,comp_id,fecha,temporada,ronda,home_id,away_id,home,away,hg,ag,hg90,ag90,
 4173384,18,2025-05-01T13:00:00Z,2024,Round,263,268,Spezia,Salernitana,2.0,0.0,2.0,0.0,Ended
 4173377,18,2025-05-01T15:15:00Z,2024,Round,267,249,Cittadella,Brescia,0.0,1.0,0.0,1.0,Ended
 4180355,18,2025-05-01T17:30:00Z,2024,Round,266,8553,Sassuolo,Carrarese,2.0,0.0,2.0,0.0,Ended
-4180357,18,2025-05-04T13:00:00Z,2024,Round,8553,255,Carrarese,Modena,2.0,1.0,2.0,1.0,Ended
-4173393,18,2025-05-04T13:00:00Z,2024,Round,7576,6148,Sudtirol,Cosenza,2.0,1.0,2.0,1.0,Ended
-4173392,18,2025-05-04T13:00:00Z,2024,Round,268,251,Salernitana,Mantova,2.0,0.0,2.0,0.0,Ended
-4173391,18,2025-05-04T13:00:00Z,2024,Round,8408,263,Reggiana,Spezia,2.0,1.0,2.0,1.0,Ended
-4173387,18,2025-05-04T13:00:00Z,2024,Round,9947,230,Catanzaro,Sampdoria,2.0,2.0,2.0,2.0,Ended
-4173388,18,2025-05-04T13:00:00Z,2024,Round,264,233,Cesena,Palermo,2.0,1.0,2.0,1.0,Ended
-4173386,18,2025-05-04T13:00:00Z,2024,Round,249,326,Brescia,Juve Stabia,0.0,0.0,0.0,0.0,Ended
-4173385,18,2025-05-04T13:00:00Z,2024,Round,256,248,Bari,Pisa,1.0,0.0,1.0,0.0,Ended
 4173390,18,2025-05-04T13:00:00Z,2024,Round,254,267,Frosinone,Cittadella,1.0,1.0,1.0,1.0,Ended
+4173385,18,2025-05-04T13:00:00Z,2024,Round,256,248,Bari,Pisa,1.0,0.0,1.0,0.0,Ended
+4173386,18,2025-05-04T13:00:00Z,2024,Round,249,326,Brescia,Juve Stabia,0.0,0.0,0.0,0.0,Ended
+4173388,18,2025-05-04T13:00:00Z,2024,Round,264,233,Cesena,Palermo,2.0,1.0,2.0,1.0,Ended
+4173393,18,2025-05-04T13:00:00Z,2024,Round,7576,6148,Sudtirol,Cosenza,2.0,1.0,2.0,1.0,Ended
+4173391,18,2025-05-04T13:00:00Z,2024,Round,8408,263,Reggiana,Spezia,2.0,1.0,2.0,1.0,Ended
+4173392,18,2025-05-04T13:00:00Z,2024,Round,268,251,Salernitana,Mantova,2.0,0.0,2.0,0.0,Ended
+4180357,18,2025-05-04T13:00:00Z,2024,Round,8553,255,Carrarese,Modena,2.0,1.0,2.0,1.0,Ended
+4173387,18,2025-05-04T13:00:00Z,2024,Round,9947,230,Catanzaro,Sampdoria,2.0,2.0,2.0,2.0,Ended
 4173389,18,2025-05-04T17:30:00Z,2024,Round,290,266,Cremonese,Sassuolo,1.0,1.0,1.0,1.0,Ended
-4173400,18,2025-05-09T18:30:00Z,2024,Round,230,268,Sampdoria,Salernitana,1.0,0.0,1.0,0.0,Ended
-4180359,18,2025-05-09T18:30:00Z,2024,Round,251,8553,Mantova,Carrarese,2.0,1.0,2.0,1.0,Ended
-4173402,18,2025-05-09T18:30:00Z,2024,Round,263,290,Spezia,Cremonese,2.0,3.0,2.0,3.0,Ended
-4173401,18,2025-05-09T18:30:00Z,2024,Round,266,9947,Sassuolo,Catanzaro,0.0,2.0,0.0,2.0,Ended
-4173399,18,2025-05-09T18:30:00Z,2024,Round,248,7576,Pisa,Sudtirol,3.0,3.0,3.0,3.0,Ended
-4173395,18,2025-05-09T18:30:00Z,2024,Round,6148,264,Cosenza,Cesena,0.0,1.0,0.0,1.0,Ended
-4173397,18,2025-05-09T18:30:00Z,2024,Round,255,249,Modena,Brescia,2.0,2.0,2.0,2.0,Ended
 4173396,18,2025-05-09T18:30:00Z,2024,Round,326,8408,Juve Stabia,Reggiana,1.0,2.0,1.0,2.0,Ended
-4173398,18,2025-05-09T18:30:00Z,2024,Round,233,254,Palermo,Frosinone,2.0,0.0,2.0,0.0,Ended
 4173394,18,2025-05-09T18:30:00Z,2024,Round,267,256,Cittadella,Bari,3.0,1.0,3.0,1.0,Ended
-4180342,18,2025-05-13T18:30:00Z,2024,Round,233,8553,Palermo,Carrarese,1.0,1.0,1.0,1.0,Ended
-4173366,18,2025-05-13T18:30:00Z,2024,Round,7576,256,Sudtirol,Bari,0.0,0.0,0.0,0.0,Ended
-4173365,18,2025-05-13T18:30:00Z,2024,Round,263,6148,Spezia,Cosenza,3.0,1.0,3.0,1.0,Ended
-4173363,18,2025-05-13T18:30:00Z,2024,Round,248,290,Pisa,Cremonese,2.0,1.0,2.0,1.0,Ended
-4173364,18,2025-05-13T18:30:00Z,2024,Round,266,254,Sassuolo,Frosinone,0.0,1.0,0.0,1.0,Ended
+4173398,18,2025-05-09T18:30:00Z,2024,Round,233,254,Palermo,Frosinone,2.0,0.0,2.0,0.0,Ended
+4173397,18,2025-05-09T18:30:00Z,2024,Round,255,249,Modena,Brescia,2.0,2.0,2.0,2.0,Ended
+4173395,18,2025-05-09T18:30:00Z,2024,Round,6148,264,Cosenza,Cesena,0.0,1.0,0.0,1.0,Ended
+4173399,18,2025-05-09T18:30:00Z,2024,Round,248,7576,Pisa,Sudtirol,3.0,3.0,3.0,3.0,Ended
+4173401,18,2025-05-09T18:30:00Z,2024,Round,266,9947,Sassuolo,Catanzaro,0.0,2.0,0.0,2.0,Ended
+4173402,18,2025-05-09T18:30:00Z,2024,Round,263,290,Spezia,Cremonese,2.0,3.0,2.0,3.0,Ended
+4180359,18,2025-05-09T18:30:00Z,2024,Round,251,8553,Mantova,Carrarese,2.0,1.0,2.0,1.0,Ended
+4173400,18,2025-05-09T18:30:00Z,2024,Round,230,268,Sampdoria,Salernitana,1.0,0.0,1.0,0.0,Ended
+4173362,18,2025-05-13T18:30:00Z,2024,Round,255,264,Modena,Cesena,0.0,1.0,0.0,1.0,Ended
+4173358,18,2025-05-13T18:30:00Z,2024,Round,249,8408,Brescia,Reggiana,2.0,1.0,2.0,1.0,Ended
+4173359,18,2025-05-13T18:30:00Z,2024,Round,267,268,Cittadella,Salernitana,0.0,2.0,0.0,2.0,Ended
 4173361,18,2025-05-13T18:30:00Z,2024,Round,251,9947,Mantova,Catanzaro,0.0,0.0,0.0,0.0,Ended
 4173360,18,2025-05-13T18:30:00Z,2024,Round,326,230,Juve Stabia,Sampdoria,0.0,0.0,0.0,0.0,Ended
-4173359,18,2025-05-13T18:30:00Z,2024,Round,267,268,Cittadella,Salernitana,0.0,2.0,0.0,2.0,Ended
-4173358,18,2025-05-13T18:30:00Z,2024,Round,249,8408,Brescia,Reggiana,2.0,1.0,2.0,1.0,Ended
-4173362,18,2025-05-13T18:30:00Z,2024,Round,255,264,Modena,Cesena,0.0,1.0,0.0,1.0,Ended
+4173363,18,2025-05-13T18:30:00Z,2024,Round,248,290,Pisa,Cremonese,2.0,1.0,2.0,1.0,Ended
+4173365,18,2025-05-13T18:30:00Z,2024,Round,263,6148,Spezia,Cosenza,3.0,1.0,3.0,1.0,Ended
+4173366,18,2025-05-13T18:30:00Z,2024,Round,7576,256,Sudtirol,Bari,0.0,0.0,0.0,0.0,Ended
+4180342,18,2025-05-13T18:30:00Z,2024,Round,233,8553,Palermo,Carrarese,1.0,1.0,1.0,1.0,Ended
+4173364,18,2025-05-13T18:30:00Z,2024,Round,266,254,Sassuolo,Frosinone,0.0,1.0,0.0,1.0,Ended
 4427129,18,2025-05-17T15:15:00Z,2024,Round,9947,264,Catanzaro,Cesena,1.0,0.0,1.0,0.0,Ended
 4427130,18,2025-05-17T17:30:00Z,2024,Round,326,233,Juve Stabia,Palermo,1.0,0.0,1.0,0.0,Ended
 4428697,18,2025-05-21T18:30:00Z,2024,Round,9947,263,Catanzaro,Spezia,0.0,2.0,0.0,2.0,Ended
@@ -244,10 +244,10 @@ game_id,comp_id,fecha,temporada,ronda,home_id,away_id,home,away,hg,ag,hg90,ag90,
 4511038,18,2025-08-31T19:00:00Z,2025,Round,256,293,Bari,Monza,1.0,1.0,1.0,1.0,Ended
 4511041,18,2025-08-31T19:00:00Z,2025,Round,255,262,Modena,Avellino,1.0,1.0,1.0,1.0,Ended
 4511340,18,2025-09-12T18:30:00Z,2025,Round,262,293,Avellino,Monza,2.0,1.0,2.0,1.0,Ended
-4511338,18,2025-09-13T13:00:00Z,2025,Round,299,308,Pescara,Venezia,2.0,2.0,2.0,2.0,Ended
-4513398,18,2025-09-13T13:00:00Z,2025,Round,292,254,Padova,Frosinone,0.0,1.0,0.0,1.0,Ended
-4510641,18,2025-09-13T13:00:00Z,2025,Round,326,8408,Juve Stabia,Reggiana,0.0,0.0,0.0,0.0,Ended
 4510642,18,2025-09-13T13:00:00Z,2025,Round,255,256,Modena,Bari,3.0,0.0,3.0,0.0,Ended
+4510641,18,2025-09-13T13:00:00Z,2025,Round,326,8408,Juve Stabia,Reggiana,0.0,0.0,0.0,0.0,Ended
+4513398,18,2025-09-13T13:00:00Z,2025,Round,292,254,Padova,Frosinone,0.0,1.0,0.0,1.0,Ended
+4511338,18,2025-09-13T13:00:00Z,2025,Round,299,308,Pescara,Venezia,2.0,2.0,2.0,2.0,Ended
 4510643,18,2025-09-13T15:15:00Z,2025,Round,9947,8553,Catanzaro,Carrarese,1.0,1.0,1.0,1.0,Ended
 4510640,18,2025-09-13T17:30:00Z,2025,Round,230,264,Sampdoria,Cesena,1.0,2.0,1.0,2.0,Ended
 4513397,18,2025-09-14T13:00:00Z,2025,Round,9799,251,Virtus Entella,Mantova,1.0,0.0,1.0,0.0,Ended
@@ -255,20 +255,20 @@ game_id,comp_id,fecha,temporada,ronda,home_id,away_id,home,away,hg,ag,hg90,ag90,
 4511339,18,2025-09-14T17:30:00Z,2025,Round,237,263,Empoli,Spezia,1.0,1.0,1.0,1.0,Ended
 4510638,18,2025-09-19T17:00:00Z,2025,Round,254,7576,Frosinone,Sudtirol,2.0,2.0,2.0,2.0,Ended
 4510636,18,2025-09-19T19:00:00Z,2025,Round,233,256,Palermo,Bari,2.0,0.0,2.0,0.0,Ended
-4510635,18,2025-09-20T13:00:00Z,2025,Round,8408,9947,Reggiana,Catanzaro,2.0,2.0,2.0,2.0,Ended
 4511334,18,2025-09-20T13:00:00Z,2025,Round,308,264,Venezia,Cesena,1.0,2.0,1.0,2.0,Ended
 4510634,18,2025-09-20T13:00:00Z,2025,Round,263,326,Spezia,Juve Stabia,1.0,3.0,1.0,3.0,Ended
+4510635,18,2025-09-20T13:00:00Z,2025,Round,8408,9947,Reggiana,Catanzaro,2.0,2.0,2.0,2.0,Ended
 4511336,18,2025-09-20T15:15:00Z,2025,Round,293,230,Monza,Sampdoria,1.0,0.0,1.0,0.0,Ended
 4510637,18,2025-09-20T17:30:00Z,2025,Round,251,255,Mantova,Modena,1.0,3.0,1.0,3.0,Ended
 4511337,18,2025-09-21T13:00:00Z,2025,Round,8553,262,Carrarese,Avellino,3.0,4.0,3.0,4.0,Ended
 4511335,18,2025-09-21T15:15:00Z,2025,Round,299,237,Pescara,Empoli,4.0,0.0,4.0,0.0,Ended
 4513396,18,2025-09-21T17:30:00Z,2025,Round,292,9799,Padova,Virtus Entella,2.0,1.0,2.0,1.0,Ended
 4510632,18,2025-09-26T18:30:00Z,2025,Round,9947,326,Catanzaro,Juve Stabia,2.0,2.0,2.0,2.0,Ended
+4511331,18,2025-09-27T13:00:00Z,2025,Round,308,263,Venezia,Spezia,2.0,0.0,2.0,0.0,Ended
 4513395,18,2025-09-27T13:00:00Z,2025,Round,262,9799,Avellino,Virtus Entella,2.0,0.0,2.0,0.0,Ended
 4510629,18,2025-09-27T13:00:00Z,2025,Round,7576,8408,Sudtirol,Reggiana,3.0,1.0,3.0,1.0,Ended
 4510630,18,2025-09-27T13:00:00Z,2025,Round,251,254,Mantova,Frosinone,1.0,5.0,1.0,5.0,Ended
 4510631,18,2025-09-27T13:00:00Z,2025,Round,264,233,Cesena,Palermo,1.0,1.0,1.0,1.0,Ended
-4511331,18,2025-09-27T13:00:00Z,2025,Round,308,263,Venezia,Spezia,2.0,0.0,2.0,0.0,Ended
 4513394,18,2025-09-27T15:15:00Z,2025,Round,293,292,Monza,Padova,0.0,1.0,0.0,1.0,Ended
 4510633,18,2025-09-27T17:30:00Z,2025,Round,256,230,Bari,Sampdoria,1.0,1.0,1.0,1.0,Ended
 4511332,18,2025-09-28T15:15:00Z,2025,Round,255,299,Modena,Pescara,2.0,1.0,2.0,1.0,Ended
@@ -279,10 +279,10 @@ game_id,comp_id,fecha,temporada,ronda,home_id,away_id,home,away,hg,ag,hg90,ag90,
 4511329,18,2025-09-30T18:30:00Z,2025,Round,233,308,Palermo,Venezia,0.0,0.0,0.0,0.0,Ended
 4513392,18,2025-09-30T18:30:00Z,2025,Round,9799,256,Virtus Entella,Bari,2.0,2.0,2.0,2.0,Ended
 4513393,18,2025-09-30T18:30:00Z,2025,Round,292,262,Padova,Avellino,2.0,2.0,2.0,2.0,Ended
+4511330,18,2025-10-01T18:30:00Z,2025,Round,237,293,Empoli,Monza,1.0,1.0,1.0,1.0,Ended
+4511328,18,2025-10-01T18:30:00Z,2025,Round,299,7576,Pescara,Sudtirol,1.0,1.0,1.0,1.0,Ended
 4510624,18,2025-10-01T18:30:00Z,2025,Round,230,9947,Sampdoria,Catanzaro,0.0,0.0,0.0,0.0,Ended
 4510628,18,2025-10-01T18:30:00Z,2025,Round,8553,255,Carrarese,Modena,0.0,0.0,0.0,0.0,Ended
-4511328,18,2025-10-01T18:30:00Z,2025,Round,299,7576,Pescara,Sudtirol,1.0,1.0,1.0,1.0,Ended
-4511330,18,2025-10-01T18:30:00Z,2025,Round,237,293,Empoli,Monza,1.0,1.0,1.0,1.0,Ended
 4513391,18,2025-10-04T13:00:00Z,2025,Round,256,292,Bari,Padova,2.0,1.0,2.0,1.0,Ended
 4511327,18,2025-10-04T13:00:00Z,2025,Round,262,251,Avellino,Mantova,0.0,0.0,0.0,0.0,Ended
 4511323,18,2025-10-04T13:00:00Z,2025,Round,308,254,Venezia,Frosinone,3.0,0.0,3.0,0.0,Ended
@@ -294,34 +294,34 @@ game_id,comp_id,fecha,temporada,ronda,home_id,away_id,home,away,hg,ag,hg90,ag90,
 4511325,18,2025-10-05T15:15:00Z,2025,Round,230,299,Sampdoria,Pescara,4.0,1.0,4.0,1.0,Ended
 4513390,18,2025-10-05T17:30:00Z,2025,Round,255,9799,Modena,Virtus Entella,2.0,0.0,2.0,0.0,Ended
 4513388,18,2025-10-17T18:30:00Z,2025,Round,9799,230,Virtus Entella,Sampdoria,3.0,1.0,3.0,1.0,Ended
-4511321,18,2025-10-18T13:00:00Z,2025,Round,254,293,Frosinone,Monza,0.0,1.0,0.0,1.0,Ended
-4511319,18,2025-10-18T13:00:00Z,2025,Round,299,8553,Pescara,Carrarese,2.0,2.0,2.0,2.0,Ended
-4510618,18,2025-10-18T13:00:00Z,2025,Round,8408,256,Reggiana,Bari,3.0,1.0,3.0,1.0,Ended
 4510620,18,2025-10-18T13:00:00Z,2025,Round,251,7576,Mantova,Sudtirol,1.0,1.0,1.0,1.0,Ended
+4510618,18,2025-10-18T13:00:00Z,2025,Round,8408,256,Reggiana,Bari,3.0,1.0,3.0,1.0,Ended
+4511319,18,2025-10-18T13:00:00Z,2025,Round,299,8553,Pescara,Carrarese,2.0,2.0,2.0,2.0,Ended
+4511321,18,2025-10-18T13:00:00Z,2025,Round,254,293,Frosinone,Monza,0.0,1.0,0.0,1.0,Ended
 4511320,18,2025-10-18T15:15:00Z,2025,Round,326,262,Juve Stabia,Avellino,2.0,0.0,2.0,0.0,Ended
 4510617,18,2025-10-18T17:30:00Z,2025,Round,263,264,Spezia,Cesena,1.0,2.0,1.0,2.0,Ended
 4510619,18,2025-10-19T13:00:00Z,2025,Round,233,255,Palermo,Modena,1.0,1.0,1.0,1.0,Ended
 4511322,18,2025-10-19T15:15:00Z,2025,Round,237,308,Empoli,Venezia,1.0,1.0,1.0,1.0,Ended
 4513389,18,2025-10-19T17:30:00Z,2025,Round,9947,292,Catanzaro,Padova,0.0,1.0,0.0,1.0,Ended
 4511316,18,2025-10-24T18:30:00Z,2025,Round,255,237,Modena,Empoli,2.0,1.0,2.0,1.0,Ended
-4511318,18,2025-10-25T13:00:00Z,2025,Round,262,263,Avellino,Spezia,0.0,4.0,0.0,4.0,Ended
-4511315,18,2025-10-25T13:00:00Z,2025,Round,293,8408,Monza,Reggiana,3.0,1.0,3.0,1.0,Ended
+4510614,18,2025-10-25T13:00:00Z,2025,Round,230,254,Sampdoria,Frosinone,1.0,1.0,1.0,1.0,Ended
 4513386,18,2025-10-25T13:00:00Z,2025,Round,9799,299,Virtus Entella,Pescara,1.0,1.0,1.0,1.0,Ended
 4510613,18,2025-10-25T13:00:00Z,2025,Round,7576,264,Sudtirol,Cesena,0.0,1.0,0.0,1.0,Ended
-4510614,18,2025-10-25T13:00:00Z,2025,Round,230,254,Sampdoria,Frosinone,1.0,1.0,1.0,1.0,Ended
+4511318,18,2025-10-25T13:00:00Z,2025,Round,262,263,Avellino,Spezia,0.0,4.0,0.0,4.0,Ended
+4511315,18,2025-10-25T13:00:00Z,2025,Round,293,8408,Monza,Reggiana,3.0,1.0,3.0,1.0,Ended
 4511317,18,2025-10-25T15:15:00Z,2025,Round,8553,308,Carrarese,Venezia,3.0,2.0,3.0,2.0,Ended
 4510615,18,2025-10-25T17:30:00Z,2025,Round,9947,233,Catanzaro,Palermo,1.0,0.0,1.0,0.0,Ended
 4513387,18,2025-10-26T14:00:00Z,2025,Round,292,326,Padova,Juve Stabia,2.0,2.0,2.0,2.0,Ended
 4510616,18,2025-10-26T16:15:00Z,2025,Round,256,251,Bari,Mantova,1.0,0.0,1.0,0.0,Ended
+4511314,18,2025-10-28T19:30:00Z,2025,Round,237,230,Empoli,Sampdoria,1.0,1.0,1.0,1.0,Ended
 4513385,18,2025-10-28T19:30:00Z,2025,Round,254,9799,Frosinone,Virtus Entella,4.0,0.0,4.0,0.0,Ended
 4510609,18,2025-10-28T19:30:00Z,2025,Round,8408,255,Reggiana,Modena,1.0,0.0,1.0,0.0,Ended
 4510612,18,2025-10-28T19:30:00Z,2025,Round,264,8553,Cesena,Carrarese,2.0,1.0,2.0,1.0,Ended
 4511312,18,2025-10-28T19:30:00Z,2025,Round,299,262,Pescara,Avellino,1.0,1.0,1.0,1.0,Ended
 4511313,18,2025-10-28T19:30:00Z,2025,Round,233,293,Palermo,Monza,0.0,3.0,0.0,3.0,Ended
-4511314,18,2025-10-28T19:30:00Z,2025,Round,237,230,Empoli,Sampdoria,1.0,1.0,1.0,1.0,Ended
+4510610,18,2025-10-29T19:30:00Z,2025,Round,251,9947,Mantova,Catanzaro,1.0,3.0,1.0,3.0,Ended
 4513384,18,2025-10-29T19:30:00Z,2025,Round,263,292,Spezia,Padova,1.0,1.0,1.0,1.0,Ended
 4511311,18,2025-10-29T19:30:00Z,2025,Round,308,7576,Venezia,Sudtirol,3.0,0.0,3.0,0.0,Ended
-4510610,18,2025-10-29T19:30:00Z,2025,Round,251,9947,Mantova,Catanzaro,1.0,3.0,1.0,3.0,Ended
 4511310,18,2025-11-01T11:30:00Z,2025,Round,262,8408,Avellino,Reggiana,4.0,3.0,4.0,3.0,Ended
 4510607,18,2025-11-01T14:00:00Z,2025,Round,8553,254,Carrarese,Frosinone,0.0,2.0,0.0,2.0,Ended
 4513383,18,2025-11-01T14:00:00Z,2025,Round,292,7576,Padova,Sudtirol,1.0,1.0,1.0,1.0,Ended
@@ -343,9 +343,9 @@ game_id,comp_id,fecha,temporada,ronda,home_id,away_id,home,away,hg,ag,hg90,ag90,
 4511306,18,2025-11-09T14:00:00Z,2025,Round,264,262,Cesena,Avellino,3.0,0.0,3.0,0.0,Ended
 4511304,18,2025-11-09T16:15:00Z,2025,Round,299,293,Pescara,Monza,0.0,2.0,0.0,2.0,Ended
 4511301,18,2025-11-21T19:30:00Z,2025,Round,9947,299,Catanzaro,Pescara,3.0,3.0,3.0,3.0,Ended
-4513378,18,2025-11-22T14:00:00Z,2025,Round,9799,233,Virtus Entella,Palermo,1.0,1.0,1.0,1.0,Ended
-4510599,18,2025-11-22T14:00:00Z,2025,Round,8553,8408,Carrarese,Reggiana,0.0,0.0,0.0,0.0,Ended
 4511302,18,2025-11-22T14:00:00Z,2025,Round,262,237,Avellino,Empoli,0.0,3.0,0.0,3.0,Ended
+4510599,18,2025-11-22T14:00:00Z,2025,Round,8553,8408,Carrarese,Reggiana,0.0,0.0,0.0,0.0,Ended
+4513378,18,2025-11-22T14:00:00Z,2025,Round,9799,233,Virtus Entella,Palermo,1.0,1.0,1.0,1.0,Ended
 4513379,18,2025-11-22T16:15:00Z,2025,Round,292,308,Padova,Venezia,0.0,2.0,0.0,2.0,Ended
 4510600,18,2025-11-22T18:30:00Z,2025,Round,256,254,Bari,Frosinone,2.0,3.0,2.0,3.0,Ended
 4510597,18,2025-11-23T14:00:00Z,2025,Round,255,7576,Modena,Sudtirol,0.0,0.0,0.0,0.0,Ended
@@ -353,10 +353,10 @@ game_id,comp_id,fecha,temporada,ronda,home_id,away_id,home,away,hg,ag,hg90,ag90,
 4511300,18,2025-11-23T16:15:00Z,2025,Round,293,264,Monza,Cesena,1.0,0.0,1.0,0.0,Ended
 4510596,18,2025-11-24T19:30:00Z,2025,Round,230,326,Sampdoria,Juve Stabia,1.0,0.0,1.0,0.0,Ended
 4510595,18,2025-11-28T19:30:00Z,2025,Round,264,255,Cesena,Modena,1.0,0.0,1.0,0.0,Ended
-4513376,18,2025-11-29T14:00:00Z,2025,Round,299,292,Pescara,Padova,0.0,1.0,0.0,1.0,Ended
-4511299,18,2025-11-29T14:00:00Z,2025,Round,237,256,Empoli,Bari,5.0,0.0,5.0,0.0,Ended
 4511296,18,2025-11-29T14:00:00Z,2025,Round,308,251,Venezia,Mantova,3.0,0.0,3.0,0.0,Ended
 4510593,18,2025-11-29T14:00:00Z,2025,Round,8408,254,Reggiana,Frosinone,0.0,1.0,0.0,1.0,Ended
+4513376,18,2025-11-29T14:00:00Z,2025,Round,299,292,Pescara,Padova,0.0,1.0,0.0,1.0,Ended
+4511299,18,2025-11-29T14:00:00Z,2025,Round,237,256,Empoli,Bari,5.0,0.0,5.0,0.0,Ended
 4511297,18,2025-11-29T14:30:00Z,2025,Round,7576,262,Sudtirol,Avellino,0.0,1.0,0.0,1.0,Ended
 4513377,18,2025-11-29T16:15:00Z,2025,Round,9947,9799,Catanzaro,Virtus Entella,3.0,2.0,3.0,2.0,Ended
 4510594,18,2025-11-29T18:30:00Z,2025,Round,233,8553,Palermo,Carrarese,5.0,0.0,5.0,0.0,Ended
@@ -366,11 +366,11 @@ game_id,comp_id,fecha,temporada,ronda,home_id,away_id,home,away,hg,ag,hg90,ag90,
 4511293,18,2025-12-07T16:15:00Z,2025,Round,237,233,Empoli,Palermo,1.0,3.0,1.0,3.0,Ended
 4510588,18,2025-12-07T18:30:00Z,2025,Round,230,8553,Sampdoria,Carrarese,3.0,2.0,3.0,2.0,Ended
 4510589,18,2025-12-08T11:30:00Z,2025,Round,255,9947,Modena,Catanzaro,1.0,2.0,1.0,2.0,Ended
-4513375,18,2025-12-08T14:00:00Z,2025,Round,292,264,Padova,Cesena,1.0,1.0,1.0,1.0,Ended
-4511295,18,2025-12-08T14:00:00Z,2025,Round,262,308,Avellino,Venezia,1.0,1.0,1.0,1.0,Ended
-4510590,18,2025-12-08T14:00:00Z,2025,Round,251,8408,Mantova,Reggiana,0.0,1.0,0.0,1.0,Ended
-4510591,18,2025-12-08T14:00:00Z,2025,Round,254,326,Frosinone,Juve Stabia,3.0,0.0,3.0,0.0,Ended
 4511292,18,2025-12-08T14:00:00Z,2025,Round,293,7576,Monza,Sudtirol,1.0,1.0,1.0,1.0,Ended
+4510591,18,2025-12-08T14:00:00Z,2025,Round,254,326,Frosinone,Juve Stabia,3.0,0.0,3.0,0.0,Ended
+4510590,18,2025-12-08T14:00:00Z,2025,Round,251,8408,Mantova,Reggiana,0.0,1.0,0.0,1.0,Ended
+4511295,18,2025-12-08T14:00:00Z,2025,Round,262,308,Avellino,Venezia,1.0,1.0,1.0,1.0,Ended
+4513375,18,2025-12-08T14:00:00Z,2025,Round,292,264,Padova,Cesena,1.0,1.0,1.0,1.0,Ended
 4511294,18,2025-12-08T16:15:00Z,2025,Round,256,299,Bari,Pescara,1.0,1.0,1.0,1.0,Ended
 4513374,18,2025-12-08T18:30:00Z,2025,Round,9799,263,Virtus Entella,Spezia,0.0,1.0,0.0,1.0,Ended
 4510586,18,2025-12-12T19:30:00Z,2025,Round,233,230,Palermo,Sampdoria,1.0,0.0,1.0,0.0,Ended
@@ -395,12 +395,12 @@ game_id,comp_id,fecha,temporada,ronda,home_id,away_id,home,away,hg,ag,hg90,ag90,
 4511286,18,2025-12-21T16:15:00Z,2025,Round,251,237,Mantova,Empoli,0.0,1.0,0.0,1.0,Ended
 4511280,18,2025-12-26T16:15:00Z,2025,Round,255,293,Modena,Monza,1.0,2.0,1.0,2.0,Ended
 4511279,18,2025-12-27T11:30:00Z,2025,Round,263,299,Spezia,Pescara,2.0,1.0,2.0,1.0,Ended
-4510577,18,2025-12-27T14:00:00Z,2025,Round,230,8408,Sampdoria,Reggiana,2.0,1.0,2.0,1.0,Ended
-4510578,18,2025-12-27T14:00:00Z,2025,Round,326,7576,Juve Stabia,Sudtirol,1.0,0.0,1.0,0.0,Ended
-4510579,18,2025-12-27T14:00:00Z,2025,Round,9947,264,Catanzaro,Cesena,2.0,0.0,2.0,0.0,Ended
-4510580,18,2025-12-27T14:00:00Z,2025,Round,8553,251,Carrarese,Mantova,0.0,0.0,0.0,0.0,Ended
 4511281,18,2025-12-27T14:00:00Z,2025,Round,237,254,Empoli,Frosinone,1.0,1.0,1.0,1.0,Ended
 4513368,18,2025-12-27T14:00:00Z,2025,Round,308,9799,Venezia,Virtus Entella,1.0,0.0,1.0,0.0,Ended
+4510580,18,2025-12-27T14:00:00Z,2025,Round,8553,251,Carrarese,Mantova,0.0,0.0,0.0,0.0,Ended
+4510578,18,2025-12-27T14:00:00Z,2025,Round,326,7576,Juve Stabia,Sudtirol,1.0,0.0,1.0,0.0,Ended
+4510579,18,2025-12-27T14:00:00Z,2025,Round,9947,264,Catanzaro,Cesena,2.0,0.0,2.0,0.0,Ended
+4510577,18,2025-12-27T14:00:00Z,2025,Round,230,8408,Sampdoria,Reggiana,2.0,1.0,2.0,1.0,Ended
 4513369,18,2025-12-27T16:15:00Z,2025,Round,233,292,Palermo,Padova,1.0,0.0,1.0,0.0,Ended
 4511282,18,2025-12-27T18:30:00Z,2025,Round,256,262,Bari,Avellino,1.0,1.0,1.0,1.0,Ended
 4513366,18,2026-01-10T14:00:00Z,2025,Round,9799,293,Virtus Entella,Monza,1.0,0.0,1.0,0.0,Ended
@@ -444,12 +444,12 @@ game_id,comp_id,fecha,temporada,ronda,home_id,away_id,home,away,hg,ag,hg90,ag90,
 4510564,18,2026-02-01T14:00:00Z,2025,Round,8408,326,Reggiana,Juve Stabia,1.0,1.0,1.0,1.0,Ended
 4513361,18,2026-02-01T16:15:00Z,2025,Round,292,293,Padova,Monza,1.0,2.0,1.0,2.0,Ended
 4511261,18,2026-02-06T19:30:00Z,2025,Round,264,299,Cesena,Pescara,2.0,0.0,2.0,0.0,Ended
-4510558,18,2026-02-07T14:00:00Z,2025,Round,255,230,Modena,Sampdoria,1.0,2.0,1.0,2.0,Ended
-4510559,18,2026-02-07T14:00:00Z,2025,Round,251,256,Mantova,Bari,2.0,1.0,2.0,1.0,Ended
-4510560,18,2026-02-07T14:00:00Z,2025,Round,9947,8408,Catanzaro,Reggiana,2.0,0.0,2.0,0.0,Ended
-4510561,18,2026-02-07T14:00:00Z,2025,Round,8553,7576,Carrarese,Sudtirol,0.0,0.0,0.0,0.0,Ended
 4511260,18,2026-02-07T14:00:00Z,2025,Round,254,308,Frosinone,Venezia,1.0,2.0,1.0,2.0,Ended
 4513359,18,2026-02-07T14:00:00Z,2025,Round,326,292,Juve Stabia,Padova,3.0,3.0,3.0,3.0,Ended
+4510561,18,2026-02-07T14:00:00Z,2025,Round,8553,7576,Carrarese,Sudtirol,0.0,0.0,0.0,0.0,Ended
+4510560,18,2026-02-07T14:00:00Z,2025,Round,9947,8408,Catanzaro,Reggiana,2.0,0.0,2.0,0.0,Ended
+4510559,18,2026-02-07T14:00:00Z,2025,Round,251,256,Mantova,Bari,2.0,1.0,2.0,1.0,Ended
+4510558,18,2026-02-07T14:00:00Z,2025,Round,255,230,Modena,Sampdoria,1.0,2.0,1.0,2.0,Ended
 4511258,18,2026-02-07T16:15:00Z,2025,Round,233,237,Palermo,Empoli,3.0,2.0,3.0,2.0,Ended
 4513358,18,2026-02-07T18:30:00Z,2025,Round,263,9799,Spezia,Virtus Entella,1.0,1.0,1.0,1.0,Ended
 4511259,18,2026-02-08T14:00:00Z,2025,Round,293,262,Monza,Avellino,2.0,1.0,2.0,1.0,Ended
@@ -494,9 +494,9 @@ game_id,comp_id,fecha,temporada,ronda,home_id,away_id,home,away,hg,ag,hg90,ag90,
 4511242,18,2026-03-01T14:00:00Z,2025,Round,299,233,Pescara,Palermo,2.0,1.0,2.0,1.0,Ended
 4510545,18,2026-03-01T16:15:00Z,2025,Round,251,8553,Mantova,Carrarese,1.0,1.0,1.0,1.0,Ended
 4513349,18,2026-03-03T18:00:00Z,2025,Round,292,263,Padova,Spezia,2.0,2.0,2.0,2.0,Ended
-4510539,18,2026-03-03T19:00:00Z,2025,Round,8408,7576,Reggiana,Sudtirol,0.0,4.0,0.0,4.0,Ended
 4511237,18,2026-03-03T19:00:00Z,2025,Round,308,262,Venezia,Avellino,4.0,0.0,4.0,0.0,Ended
 4511239,18,2026-03-03T19:00:00Z,2025,Round,264,293,Cesena,Monza,1.0,3.0,1.0,3.0,Ended
+4510539,18,2026-03-03T19:00:00Z,2025,Round,8408,7576,Reggiana,Sudtirol,0.0,4.0,0.0,4.0,Ended
 4513348,18,2026-03-03T19:00:00Z,2025,Round,9799,255,Virtus Entella,Modena,2.0,1.0,2.0,1.0,Ended
 4510542,18,2026-03-04T18:00:00Z,2025,Round,8553,9947,Carrarese,Catanzaro,3.0,3.0,3.0,3.0,Ended
 4511241,18,2026-03-04T19:00:00Z,2025,Round,256,237,Bari,Empoli,2.0,1.0,2.0,1.0,Ended
@@ -508,9 +508,9 @@ game_id,comp_id,fecha,temporada,ronda,home_id,away_id,home,away,hg,ag,hg90,ag90,
 4513347,18,2026-03-07T14:00:00Z,2025,Round,262,292,Avellino,Padova,1.0,0.0,1.0,0.0,Ended
 4511233,18,2026-03-07T16:15:00Z,2025,Round,308,8408,Venezia,Reggiana,2.0,0.0,2.0,0.0,Ended
 4510535,18,2026-03-07T18:30:00Z,2025,Round,255,264,Modena,Cesena,0.0,0.0,0.0,0.0,Ended
-4510536,18,2026-03-08T14:00:00Z,2025,Round,251,326,Mantova,Juve Stabia,2.0,0.0,2.0,0.0,Ended
 4510538,18,2026-03-08T14:00:00Z,2025,Round,254,230,Frosinone,Sampdoria,3.0,0.0,3.0,0.0,Ended
 4511236,18,2026-03-08T14:00:00Z,2025,Round,9947,237,Catanzaro,Empoli,3.0,2.0,3.0,2.0,Ended
+4510536,18,2026-03-08T14:00:00Z,2025,Round,251,326,Mantova,Juve Stabia,2.0,0.0,2.0,0.0,Ended
 4510537,18,2026-03-08T16:15:00Z,2025,Round,8553,233,Carrarese,Palermo,0.0,1.0,0.0,1.0,Ended
 4511235,18,2026-03-08T18:30:00Z,2025,Round,299,256,Pescara,Bari,4.0,0.0,4.0,0.0,Ended
 4510531,18,2026-03-13T19:30:00Z,2025,Round,255,263,Modena,Spezia,3.0,0.0,3.0,0.0,Ended
@@ -532,9 +532,9 @@ game_id,comp_id,fecha,temporada,ronda,home_id,away_id,home,away,hg,ag,hg90,ag90,
 4510530,18,2026-03-18T19:00:00Z,2025,Round,8553,230,Carrarese,Sampdoria,2.0,0.0,2.0,0.0,Ended
 4511228,18,2026-03-18T19:00:00Z,2025,Round,262,7576,Avellino,Sudtirol,3.0,2.0,3.0,2.0,Ended
 4513343,18,2026-03-18T19:00:00Z,2025,Round,299,9799,Pescara,Virtus Entella,3.0,0.0,3.0,0.0,Ended
-4510523,18,2026-03-21T14:00:00Z,2025,Round,326,263,Juve Stabia,Spezia,3.0,1.0,3.0,1.0,Ended
 4510524,18,2026-03-21T14:00:00Z,2025,Round,264,9947,Cesena,Catanzaro,3.0,1.0,3.0,1.0,Ended
 4513341,18,2026-03-21T14:00:00Z,2025,Round,292,233,Padova,Palermo,0.0,1.0,0.0,1.0,Ended
+4510523,18,2026-03-21T14:00:00Z,2025,Round,326,263,Juve Stabia,Spezia,3.0,1.0,3.0,1.0,Ended
 4511224,18,2026-03-21T16:15:00Z,2025,Round,293,308,Monza,Venezia,1.0,1.0,1.0,1.0,Ended
 4510522,18,2026-03-21T18:30:00Z,2025,Round,255,251,Modena,Mantova,2.0,1.0,2.0,1.0,Ended
 4511225,18,2026-03-22T14:00:00Z,2025,Round,237,299,Empoli,Pescara,4.0,2.0,4.0,2.0,Ended
@@ -545,18 +545,18 @@ game_id,comp_id,fecha,temporada,ronda,home_id,away_id,home,away,hg,ag,hg90,ag90,
 4513339,18,2026-04-05T15:15:00Z,2025,Round,254,292,Frosinone,Padova,2.0,0.0,2.0,0.0,Ended
 4511221,18,2026-04-05T17:30:00Z,2025,Round,233,262,Palermo,Avellino,2.0,0.0,2.0,0.0,Ended
 4510518,18,2026-04-06T10:30:00Z,2025,Round,264,7576,Cesena,Sudtirol,1.0,1.0,1.0,1.0,Ended
-4510520,18,2026-04-06T13:00:00Z,2025,Round,256,255,Bari,Modena,3.0,1.0,3.0,1.0,Ended
-4511218,18,2026-04-06T13:00:00Z,2025,Round,308,326,Venezia,Juve Stabia,3.0,1.0,3.0,1.0,Ended
-4511220,18,2026-04-06T13:00:00Z,2025,Round,8408,299,Reggiana,Pescara,1.0,3.0,1.0,3.0,Ended
-4511222,18,2026-04-06T13:00:00Z,2025,Round,9947,293,Catanzaro,Monza,1.0,1.0,1.0,1.0,Ended
 4513338,18,2026-04-06T13:00:00Z,2025,Round,251,9799,Mantova,Virtus Entella,1.0,0.0,1.0,0.0,Ended
+4511222,18,2026-04-06T13:00:00Z,2025,Round,9947,293,Catanzaro,Monza,1.0,1.0,1.0,1.0,Ended
+4511218,18,2026-04-06T13:00:00Z,2025,Round,308,326,Venezia,Juve Stabia,3.0,1.0,3.0,1.0,Ended
+4510520,18,2026-04-06T13:00:00Z,2025,Round,256,255,Bari,Modena,3.0,1.0,3.0,1.0,Ended
+4511220,18,2026-04-06T13:00:00Z,2025,Round,8408,299,Reggiana,Pescara,1.0,3.0,1.0,3.0,Ended
 4511219,18,2026-04-06T15:15:00Z,2025,Round,230,237,Sampdoria,Empoli,1.0,0.0,1.0,0.0,Ended
 4510519,18,2026-04-06T17:30:00Z,2025,Round,8553,263,Carrarese,Spezia,3.0,1.0,3.0,1.0,Ended
 4510517,18,2026-04-10T18:30:00Z,2025,Round,254,233,Frosinone,Palermo,1.0,1.0,1.0,1.0,Ended
+4513336,18,2026-04-11T13:00:00Z,2025,Round,9799,308,Virtus Entella,Venezia,1.0,1.0,1.0,1.0,Ended
 4510513,18,2026-04-11T13:00:00Z,2025,Round,7576,255,Sudtirol,Modena,1.0,1.0,1.0,1.0,Ended
 4510516,18,2026-04-11T13:00:00Z,2025,Round,326,264,Juve Stabia,Cesena,2.0,0.0,2.0,0.0,Ended
 4511215,18,2026-04-11T13:00:00Z,2025,Round,299,230,Pescara,Sampdoria,1.0,2.0,1.0,2.0,Ended
-4513336,18,2026-04-11T13:00:00Z,2025,Round,9799,308,Virtus Entella,Venezia,1.0,1.0,1.0,1.0,Ended
 4511217,18,2026-04-11T15:15:00Z,2025,Round,262,9947,Avellino,Catanzaro,1.0,1.0,1.0,1.0,Ended
 4511216,18,2026-04-11T17:30:00Z,2025,Round,293,256,Monza,Bari,2.0,0.0,2.0,0.0,Ended
 4513337,18,2026-04-12T13:00:00Z,2025,Round,292,237,Padova,Empoli,1.0,0.0,1.0,0.0,Ended
@@ -564,10 +564,10 @@ game_id,comp_id,fecha,temporada,ronda,home_id,away_id,home,away,hg,ag,hg90,ag90,
 4510515,18,2026-04-12T17:30:00Z,2025,Round,8408,8553,Reggiana,Carrarese,2.0,0.0,2.0,0.0,Ended
 4510529,18,2026-04-14T17:00:00Z,2025,Round,9947,255,Catanzaro,Modena,2.0,2.0,2.0,2.0,Ended
 4511211,18,2026-04-17T18:30:00Z,2025,Round,230,293,Sampdoria,Monza,0.0,3.0,0.0,3.0,Ended
-4510509,18,2026-04-18T13:00:00Z,2025,Round,263,7576,Spezia,Sudtirol,6.0,1.0,6.0,1.0,Ended
-4510511,18,2026-04-18T13:00:00Z,2025,Round,255,254,Modena,Frosinone,1.0,2.0,1.0,2.0,Ended
 4511212,18,2026-04-18T13:00:00Z,2025,Round,251,262,Mantova,Avellino,0.0,2.0,0.0,2.0,Ended
 4511214,18,2026-04-18T13:00:00Z,2025,Round,256,308,Bari,Venezia,0.0,3.0,0.0,3.0,Ended
+4510509,18,2026-04-18T13:00:00Z,2025,Round,263,7576,Spezia,Sudtirol,6.0,1.0,6.0,1.0,Ended
+4510511,18,2026-04-18T13:00:00Z,2025,Round,255,254,Modena,Frosinone,1.0,2.0,1.0,2.0,Ended
 4510510,18,2026-04-18T15:15:00Z,2025,Round,233,264,Palermo,Cesena,2.0,0.0,2.0,0.0,Ended
 4510512,18,2026-04-18T17:30:00Z,2025,Round,326,9947,Juve Stabia,Catanzaro,1.0,1.0,1.0,1.0,Ended
 4511213,18,2026-04-19T13:00:00Z,2025,Round,8553,299,Carrarese,Pescara,2.0,2.0,2.0,2.0,Ended
@@ -583,26 +583,26 @@ game_id,comp_id,fecha,temporada,ronda,home_id,away_id,home,away,hg,ag,hg90,ag90,
 4513332,18,2026-04-25T13:00:00Z,2025,Round,9799,292,Virtus Entella,Padova,1.0,0.0,1.0,0.0,Ended
 4511207,18,2026-04-25T15:15:00Z,2025,Round,308,237,Venezia,Empoli,2.0,0.0,2.0,0.0,Ended
 4510507,18,2026-04-25T17:30:00Z,2025,Round,264,230,Cesena,Sampdoria,0.0,0.0,0.0,0.0,Ended
-4513333,18,2026-05-01T13:00:00Z,2025,Round,256,9799,Bari,Virtus Entella,2.0,0.0,2.0,0.0,Ended
-4513331,18,2026-05-01T13:00:00Z,2025,Round,292,299,Padova,Pescara,1.0,0.0,1.0,0.0,Ended
-4511206,18,2026-05-01T13:00:00Z,2025,Round,237,262,Empoli,Avellino,1.0,0.0,1.0,0.0,Ended
-4511205,18,2026-05-01T13:00:00Z,2025,Round,251,293,Mantova,Monza,3.0,2.0,3.0,2.0,Ended
-4511204,18,2026-05-01T13:00:00Z,2025,Round,263,308,Spezia,Venezia,2.0,2.0,2.0,2.0,Ended
-4510503,18,2026-05-01T13:00:00Z,2025,Round,8553,264,Carrarese,Cesena,0.0,0.0,0.0,0.0,Ended
-4510502,18,2026-05-01T13:00:00Z,2025,Round,326,254,Juve Stabia,Frosinone,0.0,1.0,0.0,1.0,Ended
-4510501,18,2026-05-01T13:00:00Z,2025,Round,255,8408,Modena,Reggiana,2.0,1.0,2.0,1.0,Ended
 4510500,18,2026-05-01T13:00:00Z,2025,Round,233,9947,Palermo,Catanzaro,3.0,2.0,3.0,2.0,Ended
+4510501,18,2026-05-01T13:00:00Z,2025,Round,255,8408,Modena,Reggiana,2.0,1.0,2.0,1.0,Ended
+4510502,18,2026-05-01T13:00:00Z,2025,Round,326,254,Juve Stabia,Frosinone,0.0,1.0,0.0,1.0,Ended
+4510503,18,2026-05-01T13:00:00Z,2025,Round,8553,264,Carrarese,Cesena,0.0,0.0,0.0,0.0,Ended
 4510499,18,2026-05-01T13:00:00Z,2025,Round,230,7576,Sampdoria,Sudtirol,1.0,0.0,1.0,0.0,Ended
-4513330,18,2026-05-08T18:30:00Z,2025,Round,264,292,Cesena,Padova,3.0,4.0,3.0,4.0,Ended
-4513329,18,2026-05-08T18:30:00Z,2025,Round,9799,8553,Virtus Entella,Carrarese,2.0,1.0,2.0,1.0,Ended
-4511202,18,2026-05-08T18:30:00Z,2025,Round,308,233,Venezia,Palermo,2.0,0.0,2.0,0.0,Ended
+4511205,18,2026-05-01T13:00:00Z,2025,Round,251,293,Mantova,Monza,3.0,2.0,3.0,2.0,Ended
+4511206,18,2026-05-01T13:00:00Z,2025,Round,237,262,Empoli,Avellino,1.0,0.0,1.0,0.0,Ended
+4513331,18,2026-05-01T13:00:00Z,2025,Round,292,299,Padova,Pescara,1.0,0.0,1.0,0.0,Ended
+4513333,18,2026-05-01T13:00:00Z,2025,Round,256,9799,Bari,Virtus Entella,2.0,0.0,2.0,0.0,Ended
+4511204,18,2026-05-01T13:00:00Z,2025,Round,263,308,Spezia,Venezia,2.0,2.0,2.0,2.0,Ended
+4510496,18,2026-05-08T18:30:00Z,2025,Round,7576,326,Sudtirol,Juve Stabia,1.0,1.0,1.0,1.0,Ended
 4511201,18,2026-05-08T18:30:00Z,2025,Round,293,237,Monza,Empoli,2.0,2.0,2.0,2.0,Ended
+4511200,18,2026-05-08T18:30:00Z,2025,Round,299,263,Pescara,Spezia,1.0,1.0,1.0,1.0,Ended
+4510495,18,2026-05-08T18:30:00Z,2025,Round,8408,230,Reggiana,Sampdoria,1.0,0.0,1.0,0.0,Ended
+4510497,18,2026-05-08T18:30:00Z,2025,Round,254,251,Frosinone,Mantova,5.0,0.0,5.0,0.0,Ended
+4511202,18,2026-05-08T18:30:00Z,2025,Round,308,233,Venezia,Palermo,2.0,0.0,2.0,0.0,Ended
 4511203,18,2026-05-08T18:30:00Z,2025,Round,262,255,Avellino,Modena,1.0,0.0,1.0,0.0,Ended
 4510498,18,2026-05-08T18:30:00Z,2025,Round,9947,256,Catanzaro,Bari,2.0,3.0,2.0,3.0,Ended
-4510497,18,2026-05-08T18:30:00Z,2025,Round,254,251,Frosinone,Mantova,5.0,0.0,5.0,0.0,Ended
-4510496,18,2026-05-08T18:30:00Z,2025,Round,7576,326,Sudtirol,Juve Stabia,1.0,1.0,1.0,1.0,Ended
-4510495,18,2026-05-08T18:30:00Z,2025,Round,8408,230,Reggiana,Sampdoria,1.0,0.0,1.0,0.0,Ended
-4511200,18,2026-05-08T18:30:00Z,2025,Round,299,263,Pescara,Spezia,1.0,1.0,1.0,1.0,Ended
+4513329,18,2026-05-08T18:30:00Z,2025,Round,9799,8553,Virtus Entella,Carrarese,2.0,1.0,2.0,1.0,Ended
+4513330,18,2026-05-08T18:30:00Z,2025,Round,264,292,Cesena,Padova,3.0,4.0,3.0,4.0,Ended
 4712379,18,2026-05-12T16:45:00Z,2025,Round,255,326,Modena,Juve Stabia,0.0,1.0,0.0,1.0,Ended
 4712378,18,2026-05-12T19:00:00Z,2025,Round,9947,262,Catanzaro,Avellino,3.0,0.0,3.0,0.0,Ended
 4712380,18,2026-05-15T18:00:00Z,2025,Round,256,7576,Bari,Sudtirol,0.0,0.0,0.0,0.0,Ended
@@ -647,9 +647,9 @@ game_id,comp_id,fecha,temporada,ronda,home_id,away_id,home,away,hg,ag,hg90,ag90,
 4784389,18,2026-09-11T17:00:00Z,2026,Round,237,321,Empoli,Arezzo,0.0,1.0,0.0,1.0,Ended
 4784385,18,2026-09-11T19:00:00Z,2026,Round,248,9799,Pisa,Virtus Entella,1.0,4.0,1.0,4.0,Ended
 4784392,18,2026-09-11T19:00:00Z,2026,Round,305,316,Benevento,Hellas Verona,3.0,1.0,3.0,1.0,Ended
-4784384,18,2026-09-12T13:00:00Z,2026,Round,7576,255,Sudtirol,Modena,1.0,1.0,1.0,1.0,Ended
-4784386,18,2026-09-12T13:00:00Z,2026,Round,292,253,Padova,Ascoli,1.0,0.0,1.0,0.0,Ended
 4784388,18,2026-09-12T13:00:00Z,2026,Round,261,326,Vicenza,Juve Stabia,1.0,1.0,1.0,1.0,Ended
+4784386,18,2026-09-12T13:00:00Z,2026,Round,292,253,Padova,Ascoli,1.0,0.0,1.0,0.0,Ended
+4784384,18,2026-09-12T13:00:00Z,2026,Round,7576,255,Sudtirol,Modena,1.0,1.0,1.0,1.0,Ended
 4784391,18,2026-09-12T15:15:00Z,2026,Round,9947,8553,Catanzaro,Carrarese,1.0,0.0,1.0,0.0,Ended
 4784390,18,2026-09-12T17:30:00Z,2026,Round,264,290,Cesena,Cremonese,2.0,2.0,2.0,2.0,Ended
 4784387,18,2026-09-13T15:15:00Z,2026,Round,251,230,Mantova,Sampdoria,2.0,0.0,2.0,0.0,Ended
@@ -660,8 +660,8 @@ game_id,comp_id,fecha,temporada,ronda,home_id,away_id,home,away,hg,ag,hg90,ag90,
 4784381,18,2026-09-19T13:00:00Z,2026,Round,8553,305,Carrarese,Benevento,0.0,1.0,0.0,1.0,Ended
 4784374,18,2026-09-19T15:15:00Z,2026,Round,230,9947,Sampdoria,Catanzaro,2.0,1.0,2.0,1.0,Ended
 4784382,18,2026-09-19T17:30:00Z,2026,Round,253,262,Ascoli,Avellino,3.0,1.0,3.0,1.0,Ended
-4784379,18,2026-09-20T13:00:00Z,2026,Round,316,261,Hellas Verona,Vicenza,2.0,1.0,2.0,1.0,Ended
 4784383,18,2026-09-20T13:00:00Z,2026,Round,321,7576,Arezzo,Sudtirol,1.0,4.0,1.0,4.0,Ended
+4784379,18,2026-09-20T13:00:00Z,2026,Round,316,261,Hellas Verona,Vicenza,2.0,1.0,2.0,1.0,Ended
 4784377,18,2026-09-20T15:15:00Z,2026,Round,251,248,Mantova,Pisa,2.0,2.0,2.0,2.0,Ended
 4784376,18,2026-09-20T17:30:00Z,2026,Round,255,237,Modena,Empoli,2.0,1.0,2.0,1.0,Ended
 4784372,18,2026-10-09T18:30:00Z,2026,Round,262,230,Avellino,Sampdoria,4.0,1.0,4.0,1.0,Ended
@@ -687,8 +687,8 @@ game_id,comp_id,fecha,temporada,ronda,home_id,away_id,home,away,hg,ag,hg90,ag90,
 4784349,18,2026-10-23T18:30:00Z,2026,Round,237,261,Empoli,Vicenza,0.0,2.0,0.0,2.0,Ended
 4784352,18,2026-10-24T13:00:00Z,2026,Round,262,292,Avellino,Padova,0.0,1.0,0.0,1.0,Ended
 4784350,18,2026-10-24T13:00:00Z,2026,Round,290,326,Cremonese,Juve Stabia,0.0,1.0,0.0,1.0,Ended
-4784345,18,2026-10-24T13:00:00Z,2026,Round,7576,230,Sudtirol,Sampdoria,1.0,1.0,1.0,1.0,Ended
 4784344,18,2026-10-24T13:00:00Z,2026,Round,9799,251,Virtus Entella,Mantova,0.0,1.0,0.0,1.0,Ended
+4784345,18,2026-10-24T13:00:00Z,2026,Round,7576,230,Sudtirol,Sampdoria,1.0,1.0,1.0,1.0,Ended
 4784347,18,2026-10-24T13:00:00Z,2026,Round,255,264,Modena,Cesena,3.0,0.0,3.0,0.0,Ended
 4784351,18,2026-10-24T15:15:00Z,2026,Round,9947,253,Catanzaro,Ascoli,1.0,6.0,1.0,6.0,Ended
 4784353,18,2026-10-24T17:30:00Z,2026,Round,321,305,Arezzo,Benevento,0.0,3.0,0.0,3.0,Ended
@@ -698,8 +698,8 @@ game_id,comp_id,fecha,temporada,ronda,home_id,away_id,home,away,hg,ag,hg90,ag90,
 4784340,18,2026-10-27T19:00:00Z,2026,Round,264,237,Cesena,Empoli,2.0,1.0,2.0,1.0,Ended
 4784343,18,2026-10-27T19:00:00Z,2026,Round,253,230,Ascoli,Sampdoria,2.0,0.0,2.0,0.0,Ended
 4784338,18,2026-10-27T19:00:00Z,2026,Round,261,255,Vicenza,Modena,1.0,2.0,1.0,2.0,Ended
-4784336,18,2026-10-27T19:00:00Z,2026,Round,292,7576,Padova,Sudtirol,2.0,0.0,2.0,0.0,Ended
 4784334,18,2026-10-27T19:00:00Z,2026,Round,9799,262,Virtus Entella,Avellino,1.0,1.0,1.0,1.0,Ended
+4784336,18,2026-10-27T19:00:00Z,2026,Round,292,7576,Padova,Sudtirol,2.0,0.0,2.0,0.0,Ended
 4784337,18,2026-10-27T19:00:00Z,2026,Round,251,290,Mantova,Cremonese,0.0,2.0,0.0,2.0,Ended
 4784335,18,2026-10-28T18:00:00Z,2026,Round,248,233,Pisa,Palermo,3.0,3.0,3.0,3.0,Ended
 4784339,18,2026-10-28T19:00:00Z,2026,Round,326,316,Juve Stabia,Hellas Verona,0.0,1.0,0.0,1.0,Ended
@@ -709,9 +709,9 @@ game_id,comp_id,fecha,temporada,ronda,home_id,away_id,home,away,hg,ag,hg90,ag90,
 4784330,18,2026-10-31T14:00:00Z,2026,Round,290,305,Cremonese,Benevento,2.0,0.0,2.0,0.0,Ended
 4784331,18,2026-10-31T16:15:00Z,2026,Round,9947,292,Catanzaro,Padova,1.0,1.0,1.0,1.0,Ended
 4784325,18,2026-10-31T18:30:00Z,2026,Round,230,9799,Sampdoria,Virtus Entella,2.0,0.0,2.0,0.0,Ended
+4784333,18,2026-11-01T14:00:00Z,2026,Round,321,253,Arezzo,Ascoli,0.0,0.0,0.0,0.0,Ended
 4784332,18,2026-11-01T14:00:00Z,2026,Round,262,248,Avellino,Pisa,2.0,0.0,2.0,0.0,Ended
 4784329,18,2026-11-01T14:00:00Z,2026,Round,237,326,Empoli,Juve Stabia,2.0,2.0,2.0,2.0,Ended
-4784333,18,2026-11-01T14:00:00Z,2026,Round,321,253,Arezzo,Ascoli,0.0,0.0,0.0,0.0,Ended
 4784328,18,2026-11-01T16:15:00Z,2026,Round,316,8553,Hellas Verona,Carrarese,3.0,0.0,3.0,0.0,Ended
 4784326,18,2026-11-01T18:30:00Z,2026,Round,233,261,Palermo,Vicenza,3.0,1.0,3.0,1.0,Ended
 4784323,18,2026-11-06T19:30:00Z,2026,Round,253,233,Ascoli,Palermo,1.0,1.0,1.0,1.0,Ended
@@ -735,18 +735,18 @@ game_id,comp_id,fecha,temporada,ronda,home_id,away_id,home,away,hg,ag,hg90,ag90,
 4784311,18,2026-11-22T14:00:00Z,2026,Round,262,251,Avellino,Mantova,4.0,1.0,4.0,1.0,Ended
 4784313,18,2026-11-22T16:15:00Z,2026,Round,321,292,Arezzo,Padova,1.0,1.0,1.0,1.0,Ended
 4784300,18,2026-11-24T18:00:00Z,2026,Round,326,9947,Juve Stabia,Catanzaro,1.0,3.0,1.0,3.0,Ended
-4784303,18,2026-11-24T19:00:00Z,2026,Round,305,237,Benevento,Empoli,5.0,0.0,5.0,0.0,Ended
-4784302,18,2026-11-24T19:00:00Z,2026,Round,264,253,Cesena,Ascoli,5.0,1.0,5.0,1.0,Ended
 4784294,18,2026-11-24T19:00:00Z,2026,Round,9799,316,Virtus Entella,Hellas Verona,2.0,1.0,2.0,1.0,Ended
 4784296,18,2026-11-24T19:00:00Z,2026,Round,233,7576,Palermo,Sudtirol,4.0,1.0,4.0,1.0,Ended
 4784299,18,2026-11-24T19:00:00Z,2026,Round,261,8553,Vicenza,Carrarese,0.0,1.0,0.0,1.0,Ended
+4784302,18,2026-11-24T19:00:00Z,2026,Round,264,253,Cesena,Ascoli,5.0,1.0,5.0,1.0,Ended
+4784303,18,2026-11-24T19:00:00Z,2026,Round,305,237,Benevento,Empoli,5.0,0.0,5.0,0.0,Ended
 4784301,18,2026-11-25T18:00:00Z,2026,Round,290,262,Cremonese,Avellino,0.0,1.0,0.0,1.0,Ended
 4784295,18,2026-11-25T19:00:00Z,2026,Round,248,255,Pisa,Modena,1.0,1.0,1.0,1.0,Ended
 4784297,18,2026-11-25T19:00:00Z,2026,Round,292,230,Padova,Sampdoria,1.0,2.0,1.0,2.0,Ended
 4784298,18,2026-11-25T19:00:00Z,2026,Round,251,321,Mantova,Arezzo,3.0,0.0,3.0,0.0,Ended
-4784289,18,2026-11-28T14:00:00Z,2026,Round,237,316,Empoli,Hellas Verona,2.0,2.0,2.0,2.0,Ended
-4784291,18,2026-11-28T14:00:00Z,2026,Round,8553,326,Carrarese,Juve Stabia,3.0,1.0,3.0,1.0,Ended
 4784292,18,2026-11-28T14:00:00Z,2026,Round,253,9799,Ascoli,Virtus Entella,2.0,0.0,2.0,0.0,Ended
+4784291,18,2026-11-28T14:00:00Z,2026,Round,8553,326,Carrarese,Juve Stabia,3.0,1.0,3.0,1.0,Ended
+4784289,18,2026-11-28T14:00:00Z,2026,Round,237,316,Empoli,Hellas Verona,2.0,2.0,2.0,2.0,Ended
 4784288,18,2026-11-28T16:15:00Z,2026,Round,261,264,Vicenza,Cesena,1.0,1.0,1.0,1.0,Ended
 4784286,18,2026-11-28T18:30:00Z,2026,Round,233,305,Palermo,Benevento,3.0,0.0,3.0,0.0,Ended
 4784284,18,2026-11-29T14:00:00Z,2026,Round,7576,251,Sudtirol,Mantova,0.0,2.0,0.0,2.0,Ended
@@ -755,9 +755,9 @@ game_id,comp_id,fecha,temporada,ronda,home_id,away_id,home,away,hg,ag,hg90,ag90,
 4784293,18,2026-11-29T18:30:00Z,2026,Round,321,248,Arezzo,Pisa,1.0,0.0,1.0,0.0,Ended
 4784290,18,2026-11-30T19:30:00Z,2026,Round,9947,262,Catanzaro,Avellino,2.0,1.0,2.0,1.0,Ended
 4784275,18,2026-12-04T19:30:00Z,2026,Round,248,230,Pisa,Sampdoria,2.0,0.0,2.0,0.0,Ended
-4784277,18,2026-12-05T14:00:00Z,2026,Round,255,321,Modena,Arezzo,3.0,0.0,3.0,0.0,Ended
-4784278,18,2026-12-05T14:00:00Z,2026,Round,251,253,Mantova,Ascoli,2.0,2.0,2.0,2.0,Ended
 4784282,18,2026-12-05T14:00:00Z,2026,Round,264,8553,Cesena,Carrarese,0.0,2.0,0.0,2.0,Ended
+4784278,18,2026-12-05T14:00:00Z,2026,Round,251,253,Mantova,Ascoli,2.0,2.0,2.0,2.0,Ended
+4784277,18,2026-12-05T14:00:00Z,2026,Round,255,321,Modena,Arezzo,3.0,0.0,3.0,0.0,Ended
 4784276,18,2026-12-05T16:15:00Z,2026,Round,292,261,Padova,Vicenza,1.0,1.0,1.0,1.0,Ended
 4784279,18,2026-12-05T18:30:00Z,2026,Round,326,305,Juve Stabia,Benevento,2.0,1.0,2.0,1.0,Ended
 4784281,18,2026-12-06T14:00:00Z,2026,Round,290,9947,Cremonese,Catanzaro,1.0,1.0,1.0,1.0,Ended
@@ -770,17 +770,27 @@ game_id,comp_id,fecha,temporada,ronda,home_id,away_id,home,away,hg,ag,hg90,ag90,
 4784272,18,2026-12-08T16:15:00Z,2026,Round,253,326,Ascoli,Juve Stabia,3.0,3.0,3.0,3.0,Ended
 4784264,18,2026-12-08T18:30:00Z,2026,Round,230,255,Sampdoria,Modena,1.0,0.0,1.0,0.0,Ended
 4784267,18,2026-12-09T18:00:00Z,2026,Round,316,262,Hellas Verona,Avellino,1.0,0.0,1.0,0.0,Ended
-4784273,18,2026-12-09T19:00:00Z,2026,Round,321,264,Arezzo,Cesena,2.0,1.0,2.0,1.0,Ended
-4784269,18,2026-12-09T19:00:00Z,2026,Round,9947,9799,Catanzaro,Virtus Entella,3.0,1.0,3.0,1.0,Ended
 4784265,18,2026-12-09T19:00:00Z,2026,Round,233,290,Palermo,Cremonese,2.0,2.0,2.0,2.0,Ended
 4784268,18,2026-12-09T19:00:00Z,2026,Round,237,7576,Empoli,Sudtirol,0.0,2.0,0.0,2.0,Ended
+4784269,18,2026-12-09T19:00:00Z,2026,Round,9947,9799,Catanzaro,Virtus Entella,3.0,1.0,3.0,1.0,Ended
+4784273,18,2026-12-09T19:00:00Z,2026,Round,321,264,Arezzo,Cesena,2.0,1.0,2.0,1.0,Ended
 4784257,18,2026-12-12T14:00:00Z,2026,Round,248,253,Pisa,Ascoli,1.0,1.0,1.0,1.0,Ended
 4784259,18,2026-12-12T14:00:00Z,2026,Round,251,305,Mantova,Benevento,1.0,1.0,1.0,1.0,Ended
 4784260,18,2026-12-12T14:00:00Z,2026,Round,326,292,Juve Stabia,Padova,2.0,1.0,2.0,1.0,Ended
 4784262,18,2026-12-12T16:15:00Z,2026,Round,264,233,Cesena,Palermo,0.0,1.0,0.0,1.0,Ended
 4784256,18,2026-12-12T18:30:00Z,2026,Round,230,261,Sampdoria,Vicenza,2.0,1.0,2.0,1.0,Ended
-4784255,18,2026-12-13T14:00:00Z,2026,Round,7576,316,Sudtirol,Hellas Verona,1.0,0.0,1.0,0.0,Ended
-4784254,18,2026-12-13T14:00:00Z,2026,Round,9799,321,Virtus Entella,Arezzo,0.0,1.0,0.0,1.0,Ended
 4784261,18,2026-12-13T14:00:00Z,2026,Round,290,8553,Cremonese,Carrarese,2.0,2.0,2.0,2.0,Ended
+4784254,18,2026-12-13T14:00:00Z,2026,Round,9799,321,Virtus Entella,Arezzo,0.0,1.0,0.0,1.0,Ended
+4784255,18,2026-12-13T14:00:00Z,2026,Round,7576,316,Sudtirol,Hellas Verona,1.0,0.0,1.0,0.0,Ended
 4784263,18,2026-12-13T16:15:00Z,2026,Round,262,237,Avellino,Empoli,4.0,3.0,4.0,3.0,Ended
 4784258,18,2026-12-13T18:30:00Z,2026,Round,255,9947,Modena,Catanzaro,1.0,0.0,1.0,0.0,Ended
+4784248,18,2026-12-18T19:30:00Z,2026,Round,316,290,Hellas Verona,Cremonese,2.0,2.0,2.0,2.0,Ended
+4784251,18,2026-12-19T14:00:00Z,2026,Round,8553,262,Carrarese,Avellino,1.0,1.0,1.0,1.0,Ended
+4784245,18,2026-12-19T14:00:00Z,2026,Round,292,264,Padova,Cesena,2.0,0.0,2.0,0.0,Ended
+4784246,18,2026-12-19T14:00:00Z,2026,Round,261,7576,Vicenza,Sudtirol,0.0,1.0,0.0,1.0,Ended
+4784247,18,2026-12-19T14:00:00Z,2026,Round,326,251,Juve Stabia,Mantova,1.0,2.0,1.0,2.0,Ended
+4784252,18,2026-12-19T14:00:00Z,2026,Round,305,248,Benevento,Pisa,4.0,1.0,4.0,1.0,Ended
+4784249,18,2026-12-19T16:15:00Z,2026,Round,237,230,Empoli,Sampdoria,2.0,0.0,2.0,0.0,Ended
+4784253,18,2026-12-19T18:30:00Z,2026,Round,253,255,Ascoli,Modena,0.0,2.0,0.0,2.0,Ended
+4784250,18,2026-12-20T14:00:00Z,2026,Round,9947,321,Catanzaro,Arezzo,1.0,1.0,1.0,1.0,Ended
+4784244,18,2026-12-20T16:15:00Z,2026,Round,233,9799,Palermo,Virtus Entella,5.0,0.0,5.0,0.0,Ended

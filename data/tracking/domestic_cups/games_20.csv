@@ -88,4 +88,5 @@ game_id,comp_id,fecha,temporada,ronda,home_id,away_id,home,away,hg,ag,hg90,ag90,
 4856716,20,2026-12-01T20:00:00Z,2026,Round,224,231,Inter Milan,Genoa,1.0,0.0,1.0,0.0,Ended
 4843718,20,2026-12-02T20:00:00Z,2026,Round,6117,290,Como,Cremonese,0.0,2.0,0.0,2.0,Ended
 4844734,20,2026-12-03T20:00:00Z,2026,Round,226,266,Juventus,Sassuolo,2.0,1.0,2.0,1.0,Ended
-4845723,20,2026-12-15T20:00:00Z,2026,Round,245,233,Bologna,Palermo,,,,,Sched.
+4845723,20,2026-12-15T20:00:00Z,2026,Round,245,233,Bologna,Palermo,1.0,1.0,1.0,1.0,After Penalties
+4856829,20,2026-12-16T20:00:00Z,2026,Round,234,228,Napoli,Fiorentina,1.0,1.0,1.0,1.0,After Penalties

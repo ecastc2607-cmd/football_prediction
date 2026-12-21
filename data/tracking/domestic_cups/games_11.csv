@@ -178,8 +178,8 @@ game_id,comp_id,fecha,temporada,ronda,home_id,away_id,home,away,hg,ag,hg90,ag90,
 4147793,11,2025-05-09T19:00:00Z,2024,Round,167,174,Las Palmas,Rayo Vallecano,0.0,1.0,0.0,1.0,Ended
 4147794,11,2025-05-10T12:00:00Z,2024,Round,139,140,Valencia,Getafe,3.0,0.0,3.0,0.0,Ended
 4147790,11,2025-05-10T14:15:00Z,2024,Round,158,135,Celta Vigo,Sevilla,3.0,2.0,3.0,2.0,Ended
-4147791,11,2025-05-10T16:30:00Z,2024,Round,175,133,Girona,Villarreal,0.0,1.0,0.0,1.0,Ended
 4147792,11,2025-05-10T16:30:00Z,2024,Round,142,141,Mallorca,Real Valladolid,2.0,1.0,2.0,1.0,Ended
+4147791,11,2025-05-10T16:30:00Z,2024,Round,175,133,Girona,Villarreal,0.0,1.0,0.0,1.0,Ended
 4147787,11,2025-05-10T19:00:00Z,2024,Round,134,154,Atletico Madrid,Real Sociedad,4.0,0.0,4.0,0.0,Ended
 4152561,11,2025-05-11T12:00:00Z,2024,Round,9242,136,CD Leganés,Espanyol,3.0,2.0,3.0,2.0,Ended
 4147788,11,2025-05-11T14:15:00Z,2024,Round,132,131,FC Barcelona,Real Madrid,4.0,3.0,4.0,3.0,Ended
@@ -195,16 +195,16 @@ game_id,comp_id,fecha,temporada,ronda,home_id,away_id,home,away,hg,ag,hg90,ag90,
 4147799,11,2025-05-15T17:00:00Z,2024,Round,174,146,Rayo Vallecano,Real Betis,2.0,2.0,2.0,2.0,Ended
 4147798,11,2025-05-15T19:30:00Z,2024,Round,140,144,Getafe,Athletic Bilbao,0.0,2.0,0.0,2.0,Ended
 4152562,11,2025-05-15T19:30:00Z,2024,Round,136,132,Espanyol,FC Barcelona,0.0,2.0,0.0,2.0,Ended
-4152563,11,2025-05-18T17:00:00Z,2024,Round,143,136,Osasuna,Espanyol,2.0,0.0,2.0,0.0,Ended
-4147813,11,2025-05-18T17:00:00Z,2024,Round,167,9242,Las Palmas,CD Leganés,0.0,1.0,0.0,1.0,Ended
-4147812,11,2025-05-18T17:00:00Z,2024,Round,141,168,Real Valladolid,Alaves,0.0,1.0,0.0,1.0,Ended
-4147811,11,2025-05-18T17:00:00Z,2024,Round,135,131,Sevilla,Real Madrid,0.0,2.0,0.0,2.0,Ended
-4147810,11,2025-05-18T17:00:00Z,2024,Round,154,175,Real Sociedad,Girona,3.0,2.0,3.0,2.0,Ended
-4147808,11,2025-05-18T17:00:00Z,2024,Round,142,140,Mallorca,Getafe,1.0,2.0,1.0,2.0,Ended
-4147807,11,2025-05-18T17:00:00Z,2024,Round,158,174,Celta Vigo,Rayo Vallecano,1.0,2.0,1.0,2.0,Ended
-4147806,11,2025-05-18T17:00:00Z,2024,Round,132,133,FC Barcelona,Villarreal,2.0,3.0,2.0,3.0,Ended
-4147805,11,2025-05-18T17:00:00Z,2024,Round,134,146,Atletico Madrid,Real Betis,4.0,1.0,4.0,1.0,Ended
 4147809,11,2025-05-18T17:00:00Z,2024,Round,139,144,Valencia,Athletic Bilbao,0.0,1.0,0.0,1.0,Ended
+4147805,11,2025-05-18T17:00:00Z,2024,Round,134,146,Atletico Madrid,Real Betis,4.0,1.0,4.0,1.0,Ended
+4147807,11,2025-05-18T17:00:00Z,2024,Round,158,174,Celta Vigo,Rayo Vallecano,1.0,2.0,1.0,2.0,Ended
+4147808,11,2025-05-18T17:00:00Z,2024,Round,142,140,Mallorca,Getafe,1.0,2.0,1.0,2.0,Ended
+4147806,11,2025-05-18T17:00:00Z,2024,Round,132,133,FC Barcelona,Villarreal,2.0,3.0,2.0,3.0,Ended
+4147811,11,2025-05-18T17:00:00Z,2024,Round,135,131,Sevilla,Real Madrid,0.0,2.0,0.0,2.0,Ended
+4147812,11,2025-05-18T17:00:00Z,2024,Round,141,168,Real Valladolid,Alaves,0.0,1.0,0.0,1.0,Ended
+4147813,11,2025-05-18T17:00:00Z,2024,Round,167,9242,Las Palmas,CD Leganés,0.0,1.0,0.0,1.0,Ended
+4152563,11,2025-05-18T17:00:00Z,2024,Round,143,136,Osasuna,Espanyol,2.0,0.0,2.0,0.0,Ended
+4147810,11,2025-05-18T17:00:00Z,2024,Round,154,175,Real Sociedad,Girona,3.0,2.0,3.0,2.0,Ended
 4147815,11,2025-05-23T19:00:00Z,2024,Round,146,139,Real Betis,Valencia,1.0,1.0,1.0,1.0,Ended
 4147816,11,2025-05-24T14:15:00Z,2024,Round,131,154,Real Madrid,Real Sociedad,2.0,0.0,2.0,0.0,Ended
 4147818,11,2025-05-24T16:30:00Z,2024,Round,9242,141,CD Leganés,Real Valladolid,3.0,0.0,3.0,0.0,Ended
@@ -394,8 +394,8 @@ game_id,comp_id,fecha,temporada,ronda,home_id,away_id,home,away,hg,ag,hg90,ag90,
 4467447,11,2026-01-03T20:00:00Z,2025,Round,136,132,Espanyol,FC Barcelona,0.0,2.0,0.0,2.0,Ended
 4469159,11,2026-01-04T13:00:00Z,2025,Round,135,150,Sevilla,Levante,0.0,3.0,0.0,3.0,Ended
 4467446,11,2026-01-04T15:15:00Z,2025,Round,131,146,Real Madrid,Real Betis,5.0,1.0,5.0,1.0,Ended
-4467444,11,2026-01-04T17:30:00Z,2025,Round,142,175,Mallorca,Girona,1.0,2.0,1.0,2.0,Ended
 4469160,11,2026-01-04T17:30:00Z,2025,Round,168,193,Alaves,Real Oviedo,1.0,1.0,1.0,1.0,Ended
+4467444,11,2026-01-04T17:30:00Z,2025,Round,142,175,Mallorca,Girona,1.0,2.0,1.0,2.0,Ended
 4467448,11,2026-01-04T20:00:00Z,2025,Round,154,134,Real Sociedad,Atletico Madrid,1.0,1.0,1.0,1.0,Ended
 4467437,11,2026-01-09T20:00:00Z,2025,Round,140,154,Getafe,Real Sociedad,1.0,2.0,1.0,2.0,Ended
 4469162,11,2026-01-10T13:00:00Z,2025,Round,193,146,Real Oviedo,Real Betis,1.0,1.0,1.0,1.0,Ended
@@ -526,8 +526,8 @@ game_id,comp_id,fecha,temporada,ronda,home_id,away_id,home,away,hg,ag,hg90,ag90,
 4469198,11,2026-04-12T16:30:00Z,2025,Round,158,193,Celta Vigo,Real Oviedo,0.0,3.0,0.0,3.0,Ended
 4467355,11,2026-04-12T19:00:00Z,2025,Round,144,133,Athletic Bilbao,Villarreal,1.0,2.0,1.0,2.0,Ended
 4469196,11,2026-04-13T19:00:00Z,2025,Round,150,140,Levante,Getafe,1.0,0.0,1.0,0.0,Ended
-4467338,11,2026-04-21T17:00:00Z,2025,Round,142,139,Mallorca,Valencia,1.0,1.0,1.0,1.0,Ended
 4467340,11,2026-04-21T17:00:00Z,2025,Round,144,143,Athletic Bilbao,Osasuna,1.0,0.0,1.0,0.0,Ended
+4467338,11,2026-04-21T17:00:00Z,2025,Round,142,139,Mallorca,Valencia,1.0,1.0,1.0,1.0,Ended
 4467336,11,2026-04-21T19:30:00Z,2025,Round,175,146,Girona,Real Betis,2.0,3.0,2.0,3.0,Ended
 4467337,11,2026-04-21T19:30:00Z,2025,Round,131,168,Real Madrid,Alaves,2.0,1.0,2.0,1.0,Ended
 4469203,11,2026-04-22T17:00:00Z,2025,Round,156,134,Elche,Atletico Madrid,3.0,2.0,3.0,2.0,Ended
@@ -586,15 +586,15 @@ game_id,comp_id,fecha,temporada,ronda,home_id,away_id,home,away,hg,ag,hg90,ag90,
 4467307,11,2026-05-17T17:00:00Z,2025,Round,135,131,Sevilla,Real Madrid,0.0,1.0,0.0,1.0,Ended
 4467312,11,2026-05-17T17:00:00Z,2025,Round,134,175,Atletico Madrid,Girona,1.0,0.0,1.0,0.0,Ended
 4467311,11,2026-05-17T19:15:00Z,2025,Round,132,146,FC Barcelona,Real Betis,3.0,1.0,3.0,1.0,Ended
-4469216,11,2026-05-23T19:00:00Z,2025,Round,146,150,Real Betis,Levante,2.0,1.0,2.0,1.0,Ended
-4469218,11,2026-05-23T19:00:00Z,2025,Round,175,156,Girona,Elche,1.0,1.0,1.0,1.0,Ended
-4469217,11,2026-05-23T19:00:00Z,2025,Round,142,193,Mallorca,Real Oviedo,3.0,0.0,3.0,0.0,Ended
-4467305,11,2026-05-23T19:00:00Z,2025,Round,158,135,Celta Vigo,Sevilla,1.0,0.0,1.0,0.0,Ended
-4467306,11,2026-05-23T19:00:00Z,2025,Round,168,174,Alaves,Rayo Vallecano,1.0,2.0,1.0,2.0,Ended
-4467303,11,2026-05-23T19:00:00Z,2025,Round,140,143,Getafe,Osasuna,1.0,0.0,1.0,0.0,Ended
-4467302,11,2026-05-23T19:00:00Z,2025,Round,131,144,Real Madrid,Athletic Bilbao,4.0,2.0,4.0,2.0,Ended
-4467301,11,2026-05-23T19:00:00Z,2025,Round,139,132,Valencia,FC Barcelona,3.0,1.0,3.0,1.0,Ended
 4467304,11,2026-05-23T19:00:00Z,2025,Round,136,154,Espanyol,Real Sociedad,1.0,1.0,1.0,1.0,Ended
+4467301,11,2026-05-23T19:00:00Z,2025,Round,139,132,Valencia,FC Barcelona,3.0,1.0,3.0,1.0,Ended
+4467302,11,2026-05-23T19:00:00Z,2025,Round,131,144,Real Madrid,Athletic Bilbao,4.0,2.0,4.0,2.0,Ended
+4467303,11,2026-05-23T19:00:00Z,2025,Round,140,143,Getafe,Osasuna,1.0,0.0,1.0,0.0,Ended
+4469218,11,2026-05-23T19:00:00Z,2025,Round,175,156,Girona,Elche,1.0,1.0,1.0,1.0,Ended
+4467305,11,2026-05-23T19:00:00Z,2025,Round,158,135,Celta Vigo,Sevilla,1.0,0.0,1.0,0.0,Ended
+4469217,11,2026-05-23T19:00:00Z,2025,Round,142,193,Mallorca,Real Oviedo,3.0,0.0,3.0,0.0,Ended
+4469216,11,2026-05-23T19:00:00Z,2025,Round,146,150,Real Betis,Levante,2.0,1.0,2.0,1.0,Ended
+4467306,11,2026-05-23T19:00:00Z,2025,Round,168,174,Alaves,Rayo Vallecano,1.0,2.0,1.0,2.0,Ended
 4467300,11,2026-05-24T19:00:00Z,2025,Round,133,134,Villarreal,Atletico Madrid,5.0,1.0,5.0,1.0,Ended
 4750509,11,2026-08-15T17:30:00Z,2026,Round,168,140,Alaves,Getafe,3.0,0.0,3.0,0.0,Ended
 4750522,11,2026-08-15T19:30:00Z,2026,Round,135,174,Sevilla,Rayo Vallecano,2.0,1.0,2.0,1.0,Ended
@@ -758,3 +758,13 @@ game_id,comp_id,fecha,temporada,ronda,home_id,away_id,home,away,hg,ag,hg90,ag90,
 4750753,11,2026-12-13T17:30:00Z,2026,Round,154,140,Real Sociedad,Getafe,2.0,0.0,2.0,0.0,Ended
 4750754,11,2026-12-13T20:00:00Z,2026,Round,131,143,Real Madrid,Osasuna,5.0,0.0,5.0,0.0,Ended
 4750757,11,2026-12-14T20:00:00Z,2026,Round,136,158,Espanyol,Celta Vigo,1.0,1.0,1.0,1.0,Ended
+4750743,11,2026-12-19T13:00:00Z,2026,Round,135,137,Sevilla,Racing Santander,4.0,0.0,4.0,0.0,Ended
+4750742,11,2026-12-19T15:15:00Z,2026,Round,139,136,Valencia,Espanyol,0.0,2.0,0.0,2.0,Ended
+4750745,11,2026-12-19T17:30:00Z,2026,Round,143,133,Osasuna,Villarreal,1.0,3.0,1.0,3.0,Ended
+4750747,11,2026-12-19T20:00:00Z,2026,Round,132,154,FC Barcelona,Real Sociedad,3.0,0.0,3.0,0.0,Ended
+4750744,11,2026-12-20T13:00:00Z,2026,Round,174,152,Rayo Vallecano,Malaga,3.0,2.0,3.0,2.0,Ended
+4750749,11,2026-12-20T15:15:00Z,2026,Round,158,134,Celta Vigo,Atletico Madrid,0.0,2.0,0.0,2.0,Ended
+4750746,11,2026-12-20T17:30:00Z,2026,Round,140,150,Getafe,Levante,1.0,0.0,1.0,0.0,Ended
+4750752,11,2026-12-20T17:30:00Z,2026,Round,168,156,Alaves,Elche,2.0,0.0,2.0,0.0,Ended
+4750748,11,2026-12-20T20:00:00Z,2026,Round,148,131,Deportivo A Coruña,Real Madrid,0.0,3.0,0.0,3.0,Ended
+4750750,11,2026-12-21T20:00:00Z,2026,Round,144,146,Athletic Bilbao,Real Betis,,,,,Sched.

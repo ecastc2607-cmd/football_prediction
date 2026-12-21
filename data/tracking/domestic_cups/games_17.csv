@@ -33,8 +33,8 @@ game_id,comp_id,fecha,temporada,ronda,home_id,away_id,home,away,hg,ag,hg90,ag90,
 4167594,17,2025-01-05T17:00:00Z,2024,Round,235,241,Torino,Parma,0.0,0.0,0.0,0.0,Ended
 4167593,17,2025-01-05T19:45:00Z,2024,Round,225,236,AS Roma,Lazio,2.0,0.0,2.0,0.0,Ended
 4167599,17,2025-01-10T19:45:00Z,2024,Round,236,6117,Lazio,Como,1.0,1.0,1.0,1.0,Ended
-4167597,17,2025-01-11T14:00:00Z,2024,Round,237,246,Empoli,Lecce,1.0,3.0,1.0,3.0,Ended
 4167605,17,2025-01-11T14:00:00Z,2024,Round,229,232,Udinese,Atalanta,0.0,0.0,0.0,0.0,Ended
+4167597,17,2025-01-11T14:00:00Z,2024,Round,237,246,Empoli,Lecce,1.0,3.0,1.0,3.0,Ended
 4167603,17,2025-01-11T17:00:00Z,2024,Round,235,226,Torino,Juventus,1.0,1.0,1.0,1.0,Ended
 4167600,17,2025-01-11T19:45:00Z,2024,Round,227,243,AC Milan,Cagliari,1.0,1.0,1.0,1.0,Ended
 4167598,17,2025-01-12T11:30:00Z,2024,Round,231,241,Genoa,Parma,1.0,0.0,1.0,0.0,Ended
@@ -81,8 +81,8 @@ game_id,comp_id,fecha,temporada,ronda,home_id,away_id,home,away,hg,ag,hg90,ag90,
 4167639,17,2025-02-08T17:00:00Z,2024,Round,237,227,Empoli,AC Milan,0.0,2.0,0.0,2.0,Ended
 4167644,17,2025-02-08T19:45:00Z,2024,Round,235,231,Torino,Genoa,1.0,1.0,1.0,1.0,Ended
 4167646,17,2025-02-09T11:30:00Z,2024,Round,308,225,Venezia,AS Roma,0.0,1.0,0.0,1.0,Ended
-4167636,17,2025-02-09T14:00:00Z,2024,Round,243,241,Cagliari,Parma,2.0,1.0,2.0,1.0,Ended
 4167641,17,2025-02-09T14:00:00Z,2024,Round,236,293,Lazio,Monza,5.0,1.0,5.0,1.0,Ended
+4167636,17,2025-02-09T14:00:00Z,2024,Round,243,241,Cagliari,Parma,2.0,1.0,2.0,1.0,Ended
 4167642,17,2025-02-09T17:00:00Z,2024,Round,246,245,Lecce,Bologna,0.0,0.0,0.0,0.0,Ended
 4167643,17,2025-02-09T19:45:00Z,2024,Round,234,229,Napoli,Udinese,1.0,1.0,1.0,1.0,Ended
 4167640,17,2025-02-10T19:45:00Z,2024,Round,224,228,Inter Milan,Fiorentina,2.0,1.0,2.0,1.0,Ended
@@ -91,8 +91,8 @@ game_id,comp_id,fecha,temporada,ronda,home_id,away_id,home,away,hg,ag,hg90,ag90,
 4167649,17,2025-02-15T17:00:00Z,2024,Round,236,234,Lazio,Napoli,2.0,2.0,2.0,2.0,Ended
 4167652,17,2025-02-15T19:45:00Z,2024,Round,227,316,AC Milan,Hellas Verona,1.0,0.0,1.0,0.0,Ended
 4167648,17,2025-02-16T11:30:00Z,2024,Round,228,6117,Fiorentina,Como,0.0,2.0,0.0,2.0,Ended
-4167655,17,2025-02-16T14:00:00Z,2024,Round,229,237,Udinese,Empoli,3.0,0.0,3.0,0.0,Ended
 4167653,17,2025-02-16T14:00:00Z,2024,Round,293,246,Monza,Lecce,0.0,0.0,0.0,0.0,Ended
+4167655,17,2025-02-16T14:00:00Z,2024,Round,229,237,Udinese,Empoli,3.0,0.0,3.0,0.0,Ended
 4167654,17,2025-02-16T17:00:00Z,2024,Round,241,225,Parma,AS Roma,0.0,1.0,0.0,1.0,Ended
 4167650,17,2025-02-16T19:45:00Z,2024,Round,226,224,Juventus,Inter Milan,1.0,0.0,1.0,0.0,Ended
 4167651,17,2025-02-17T19:45:00Z,2024,Round,231,308,Genoa,Venezia,2.0,0.0,2.0,0.0,Ended
@@ -118,8 +118,8 @@ game_id,comp_id,fecha,temporada,ronda,home_id,away_id,home,away,hg,ag,hg90,ag90,
 4167671,17,2025-03-02T19:45:00Z,2024,Round,227,236,AC Milan,Lazio,1.0,2.0,1.0,2.0,Ended
 4167670,17,2025-03-03T19:45:00Z,2024,Round,226,316,Juventus,Hellas Verona,2.0,0.0,2.0,0.0,Ended
 4167677,17,2025-03-07T19:45:00Z,2024,Round,243,231,Cagliari,Genoa,1.0,1.0,1.0,1.0,Ended
-4167678,17,2025-03-08T14:00:00Z,2024,Round,6117,308,Como,Venezia,1.0,1.0,1.0,1.0,Ended
 4167685,17,2025-03-08T14:00:00Z,2024,Round,241,235,Parma,Torino,2.0,2.0,2.0,2.0,Ended
+4167678,17,2025-03-08T14:00:00Z,2024,Round,6117,308,Como,Venezia,1.0,1.0,1.0,1.0,Ended
 4167682,17,2025-03-08T17:00:00Z,2024,Round,246,227,Lecce,AC Milan,2.0,3.0,2.0,3.0,Ended
 4167680,17,2025-03-08T19:45:00Z,2024,Round,224,293,Inter Milan,Monza,3.0,2.0,3.0,2.0,Ended
 4167679,17,2025-03-09T11:30:00Z,2024,Round,316,245,Hellas Verona,Bologna,1.0,2.0,1.0,2.0,Ended
@@ -177,8 +177,8 @@ game_id,comp_id,fecha,temporada,ronda,home_id,away_id,home,away,hg,ag,hg90,ag90,
 4167733,17,2025-04-23T16:30:00Z,2024,Round,241,226,Parma,Juventus,1.0,0.0,1.0,0.0,Ended
 4167729,17,2025-04-23T16:30:00Z,2024,Round,231,236,Genoa,Lazio,0.0,2.0,0.0,2.0,Ended
 4167727,17,2025-04-23T16:30:00Z,2024,Round,243,228,Cagliari,Fiorentina,1.0,2.0,1.0,2.0,Ended
-4167737,17,2025-04-27T10:30:00Z,2024,Round,6117,231,Como,Genoa,1.0,0.0,1.0,0.0,Ended
 4167745,17,2025-04-27T10:30:00Z,2024,Round,308,227,Venezia,AC Milan,0.0,2.0,0.0,2.0,Ended
+4167737,17,2025-04-27T10:30:00Z,2024,Round,6117,231,Como,Genoa,1.0,0.0,1.0,0.0,Ended
 4167738,17,2025-04-27T13:00:00Z,2024,Round,228,237,Fiorentina,Empoli,2.0,1.0,2.0,1.0,Ended
 4167740,17,2025-04-27T13:00:00Z,2024,Round,224,225,Inter Milan,AS Roma,0.0,1.0,0.0,1.0,Ended
 4167741,17,2025-04-27T16:00:00Z,2024,Round,226,293,Juventus,Monza,2.0,0.0,2.0,0.0,Ended
@@ -208,25 +208,25 @@ game_id,comp_id,fecha,temporada,ronda,home_id,away_id,home,away,hg,ag,hg90,ag90,
 4167764,17,2025-05-12T16:30:00Z,2024,Round,308,228,Venezia,Fiorentina,2.0,1.0,2.0,1.0,Ended
 4167756,17,2025-05-12T18:45:00Z,2024,Round,232,225,Atalanta,AS Roma,2.0,1.0,2.0,1.0,Ended
 4167771,17,2025-05-17T18:45:00Z,2024,Round,231,232,Genoa,Atalanta,2.0,3.0,2.0,3.0,Ended
-4167775,17,2025-05-18T18:45:00Z,2024,Round,225,227,AS Roma,AC Milan,3.0,1.0,3.0,1.0,Ended
-4167774,17,2025-05-18T18:45:00Z,2024,Round,241,234,Parma,Napoli,0.0,0.0,0.0,0.0,Ended
-4167773,17,2025-05-18T18:45:00Z,2024,Round,293,237,Monza,Empoli,1.0,3.0,1.0,3.0,Ended
-4167772,17,2025-05-18T18:45:00Z,2024,Round,246,235,Lecce,Torino,1.0,0.0,1.0,0.0,Ended
-4167768,17,2025-05-18T18:45:00Z,2024,Round,316,6117,Hellas Verona,Como,1.0,1.0,1.0,1.0,Ended
-4167769,17,2025-05-18T18:45:00Z,2024,Round,224,236,Inter Milan,Lazio,2.0,2.0,2.0,2.0,Ended
-4167767,17,2025-05-18T18:45:00Z,2024,Round,228,245,Fiorentina,Bologna,3.0,2.0,3.0,2.0,Ended
-4167766,17,2025-05-18T18:45:00Z,2024,Round,243,308,Cagliari,Venezia,3.0,0.0,3.0,0.0,Ended
 4167770,17,2025-05-18T18:45:00Z,2024,Round,226,229,Juventus,Udinese,2.0,0.0,2.0,0.0,Ended
+4167766,17,2025-05-18T18:45:00Z,2024,Round,243,308,Cagliari,Venezia,3.0,0.0,3.0,0.0,Ended
+4167769,17,2025-05-18T18:45:00Z,2024,Round,224,236,Inter Milan,Lazio,2.0,2.0,2.0,2.0,Ended
+4167768,17,2025-05-18T18:45:00Z,2024,Round,316,6117,Hellas Verona,Como,1.0,1.0,1.0,1.0,Ended
+4167767,17,2025-05-18T18:45:00Z,2024,Round,228,245,Fiorentina,Bologna,3.0,2.0,3.0,2.0,Ended
+4167773,17,2025-05-18T18:45:00Z,2024,Round,293,237,Monza,Empoli,1.0,3.0,1.0,3.0,Ended
+4167774,17,2025-05-18T18:45:00Z,2024,Round,241,234,Parma,Napoli,0.0,0.0,0.0,0.0,Ended
+4167775,17,2025-05-18T18:45:00Z,2024,Round,225,227,AS Roma,AC Milan,3.0,1.0,3.0,1.0,Ended
+4167772,17,2025-05-18T18:45:00Z,2024,Round,246,235,Lecce,Torino,1.0,0.0,1.0,0.0,Ended
 4167778,17,2025-05-23T18:45:00Z,2024,Round,6117,224,Como,Inter Milan,0.0,2.0,0.0,2.0,Ended
 4167783,17,2025-05-23T18:45:00Z,2024,Round,234,243,Napoli,Cagliari,2.0,0.0,2.0,0.0,Ended
 4167779,17,2025-05-24T16:00:00Z,2024,Round,245,231,Bologna,Genoa,1.0,3.0,1.0,3.0,Ended
 4167781,17,2025-05-24T18:45:00Z,2024,Round,227,293,AC Milan,Monza,2.0,0.0,2.0,0.0,Ended
-4167785,17,2025-05-25T18:45:00Z,2024,Round,308,226,Venezia,Juventus,2.0,3.0,2.0,3.0,Ended
-4167784,17,2025-05-25T18:45:00Z,2024,Round,229,228,Udinese,Fiorentina,2.0,3.0,2.0,3.0,Ended
-4167782,17,2025-05-25T18:45:00Z,2024,Round,235,225,Torino,AS Roma,0.0,2.0,0.0,2.0,Ended
+4167780,17,2025-05-25T18:45:00Z,2024,Round,236,246,Lazio,Lecce,0.0,1.0,0.0,1.0,Ended
 4167777,17,2025-05-25T18:45:00Z,2024,Round,237,316,Empoli,Hellas Verona,1.0,2.0,1.0,2.0,Ended
 4167776,17,2025-05-25T18:45:00Z,2024,Round,232,241,Atalanta,Parma,2.0,3.0,2.0,3.0,Ended
-4167780,17,2025-05-25T18:45:00Z,2024,Round,236,246,Lazio,Lecce,0.0,1.0,0.0,1.0,Ended
+4167784,17,2025-05-25T18:45:00Z,2024,Round,229,228,Udinese,Fiorentina,2.0,3.0,2.0,3.0,Ended
+4167785,17,2025-05-25T18:45:00Z,2024,Round,308,226,Venezia,Juventus,2.0,3.0,2.0,3.0,Ended
+4167782,17,2025-05-25T18:45:00Z,2024,Round,235,225,Torino,AS Roma,0.0,2.0,0.0,2.0,Ended
 4444981,17,2025-08-23T16:30:00Z,2025,Round,231,246,Genoa,Lecce,0.0,0.0,0.0,0.0,Ended
 4444986,17,2025-08-23T16:30:00Z,2025,Round,266,234,Sassuolo,Napoli,0.0,2.0,0.0,2.0,Ended
 4444984,17,2025-08-23T18:45:00Z,2025,Round,227,290,AC Milan,Cremonese,1.0,2.0,1.0,2.0,Ended
@@ -262,8 +262,8 @@ game_id,comp_id,fecha,temporada,ronda,home_id,away_id,home,away,hg,ag,hg90,ag90,
 4445384,17,2025-09-20T16:00:00Z,2025,Round,316,226,Hellas Verona,Juventus,1.0,1.0,1.0,1.0,Ended
 4445385,17,2025-09-20T18:45:00Z,2025,Round,229,227,Udinese,AC Milan,0.0,3.0,0.0,3.0,Ended
 4445389,17,2025-09-21T10:30:00Z,2025,Round,236,225,Lazio,AS Roma,0.0,1.0,0.0,1.0,Ended
-4445386,17,2025-09-21T13:00:00Z,2025,Round,235,232,Torino,Atalanta,0.0,3.0,0.0,3.0,Ended
 4445896,17,2025-09-21T13:00:00Z,2025,Round,290,241,Cremonese,Parma,0.0,0.0,0.0,0.0,Ended
+4445386,17,2025-09-21T13:00:00Z,2025,Round,235,232,Torino,Atalanta,0.0,3.0,0.0,3.0,Ended
 4445390,17,2025-09-21T16:00:00Z,2025,Round,228,6117,Fiorentina,Como,1.0,2.0,1.0,2.0,Ended
 4445895,17,2025-09-21T18:45:00Z,2025,Round,224,266,Inter Milan,Sassuolo,2.0,1.0,2.0,1.0,Ended
 4445387,17,2025-09-22T18:45:00Z,2025,Round,234,248,Napoli,Pisa,3.0,2.0,3.0,2.0,Ended
@@ -298,8 +298,8 @@ game_id,comp_id,fecha,temporada,ronda,home_id,away_id,home,away,hg,ag,hg90,ag90,
 4445363,17,2025-10-19T18:45:00Z,2025,Round,227,228,AC Milan,Fiorentina,2.0,1.0,2.0,1.0,Ended
 4445889,17,2025-10-20T18:45:00Z,2025,Round,290,229,Cremonese,Udinese,1.0,1.0,1.0,1.0,Ended
 4445357,17,2025-10-24T18:45:00Z,2025,Round,227,248,AC Milan,Pisa,2.0,2.0,2.0,2.0,Ended
-4445353,17,2025-10-25T13:00:00Z,2025,Round,229,246,Udinese,Lecce,3.0,2.0,3.0,2.0,Ended
 4445355,17,2025-10-25T13:00:00Z,2025,Round,241,6117,Parma,Como,0.0,0.0,0.0,0.0,Ended
+4445353,17,2025-10-25T13:00:00Z,2025,Round,229,246,Udinese,Lecce,3.0,2.0,3.0,2.0,Ended
 4445356,17,2025-10-25T16:00:00Z,2025,Round,234,224,Napoli,Inter Milan,3.0,1.0,3.0,1.0,Ended
 4445888,17,2025-10-25T18:45:00Z,2025,Round,290,232,Cremonese,Atalanta,1.0,1.0,1.0,1.0,Ended
 4445354,17,2025-10-26T11:30:00Z,2025,Round,235,231,Torino,Genoa,2.0,1.0,2.0,1.0,Ended
@@ -309,9 +309,9 @@ game_id,comp_id,fecha,temporada,ronda,home_id,away_id,home,away,hg,ag,hg90,ag90,
 4445358,17,2025-10-26T19:45:00Z,2025,Round,236,226,Lazio,Juventus,1.0,0.0,1.0,0.0,Ended
 4445346,17,2025-10-28T17:30:00Z,2025,Round,246,234,Lecce,Napoli,0.0,1.0,0.0,1.0,Ended
 4445351,17,2025-10-28T19:45:00Z,2025,Round,232,227,Atalanta,AC Milan,1.0,1.0,1.0,1.0,Ended
+4445349,17,2025-10-29T17:30:00Z,2025,Round,6117,316,Como,Hellas Verona,3.0,1.0,3.0,1.0,Ended
 4445344,17,2025-10-29T17:30:00Z,2025,Round,225,241,AS Roma,Parma,2.0,1.0,2.0,1.0,Ended
 4445347,17,2025-10-29T17:30:00Z,2025,Round,226,229,Juventus,Udinese,3.0,1.0,3.0,1.0,Ended
-4445349,17,2025-10-29T17:30:00Z,2025,Round,6117,316,Como,Hellas Verona,3.0,1.0,3.0,1.0,Ended
 4445348,17,2025-10-29T19:45:00Z,2025,Round,224,228,Inter Milan,Fiorentina,3.0,0.0,3.0,0.0,Ended
 4445350,17,2025-10-29T19:45:00Z,2025,Round,245,235,Bologna,Torino,0.0,0.0,0.0,0.0,Ended
 4445885,17,2025-10-29T19:45:00Z,2025,Round,231,290,Genoa,Cremonese,0.0,2.0,0.0,2.0,Ended
@@ -321,8 +321,8 @@ game_id,comp_id,fecha,temporada,ronda,home_id,away_id,home,away,hg,ag,hg90,ag90,
 4445340,17,2025-11-01T17:00:00Z,2025,Round,234,6117,Napoli,Como,0.0,0.0,0.0,0.0,Ended
 4445884,17,2025-11-01T19:45:00Z,2025,Round,290,226,Cremonese,Juventus,1.0,2.0,1.0,2.0,Ended
 4445336,17,2025-11-02T11:30:00Z,2025,Round,316,224,Hellas Verona,Inter Milan,1.0,2.0,1.0,2.0,Ended
-4445338,17,2025-11-02T14:00:00Z,2025,Round,235,248,Torino,Pisa,2.0,2.0,2.0,2.0,Ended
 4445343,17,2025-11-02T14:00:00Z,2025,Round,228,246,Fiorentina,Lecce,0.0,1.0,0.0,1.0,Ended
+4445338,17,2025-11-02T14:00:00Z,2025,Round,235,248,Torino,Pisa,2.0,2.0,2.0,2.0,Ended
 4445339,17,2025-11-02T17:00:00Z,2025,Round,241,245,Parma,Bologna,1.0,3.0,1.0,3.0,Ended
 4445341,17,2025-11-02T19:45:00Z,2025,Round,227,225,AC Milan,AS Roma,1.0,0.0,1.0,0.0,Ended
 4445883,17,2025-11-03T17:30:00Z,2025,Round,266,231,Sassuolo,Genoa,1.0,2.0,1.0,2.0,Ended
@@ -333,8 +333,8 @@ game_id,comp_id,fecha,temporada,ronda,home_id,away_id,home,away,hg,ag,hg90,ag90,
 4445331,17,2025-11-08T17:00:00Z,2025,Round,226,235,Juventus,Torino,0.0,0.0,0.0,0.0,Ended
 4445329,17,2025-11-08T19:45:00Z,2025,Round,241,227,Parma,AC Milan,2.0,2.0,2.0,2.0,Ended
 4445882,17,2025-11-09T11:30:00Z,2025,Round,232,266,Atalanta,Sassuolo,0.0,3.0,0.0,3.0,Ended
-4445333,17,2025-11-09T14:00:00Z,2025,Round,231,228,Genoa,Fiorentina,2.0,2.0,2.0,2.0,Ended
 4445335,17,2025-11-09T14:00:00Z,2025,Round,245,234,Bologna,Napoli,2.0,0.0,2.0,0.0,Ended
+4445333,17,2025-11-09T14:00:00Z,2025,Round,231,228,Genoa,Fiorentina,2.0,2.0,2.0,2.0,Ended
 4445328,17,2025-11-09T17:00:00Z,2025,Round,225,229,AS Roma,Udinese,2.0,0.0,2.0,0.0,Ended
 4445332,17,2025-11-09T19:45:00Z,2025,Round,224,236,Inter Milan,Lazio,2.0,0.0,2.0,0.0,Ended
 4445321,17,2025-11-22T14:00:00Z,2025,Round,229,245,Udinese,Bologna,0.0,3.0,0.0,3.0,Ended
@@ -406,8 +406,8 @@ game_id,comp_id,fecha,temporada,ronda,home_id,away_id,home,away,hg,ag,hg90,ag90,
 4445265,17,2026-01-06T14:00:00Z,2025,Round,248,6117,Pisa,Como,0.0,3.0,0.0,3.0,Ended
 4445269,17,2026-01-06T17:00:00Z,2025,Round,246,225,Lecce,AS Roma,0.0,2.0,0.0,2.0,Ended
 4445865,17,2026-01-06T19:45:00Z,2025,Round,266,226,Sassuolo,Juventus,0.0,3.0,0.0,3.0,Ended
-4445267,17,2026-01-07T17:30:00Z,2025,Round,234,316,Napoli,Hellas Verona,2.0,2.0,2.0,2.0,Ended
 4445271,17,2026-01-07T17:30:00Z,2025,Round,245,232,Bologna,Atalanta,0.0,2.0,0.0,2.0,Ended
+4445267,17,2026-01-07T17:30:00Z,2025,Round,234,316,Napoli,Hellas Verona,2.0,2.0,2.0,2.0,Ended
 4445264,17,2026-01-07T19:45:00Z,2025,Round,235,229,Torino,Udinese,1.0,2.0,1.0,2.0,Ended
 4445266,17,2026-01-07T19:45:00Z,2025,Round,241,224,Parma,Inter Milan,0.0,2.0,0.0,2.0,Ended
 4445270,17,2026-01-07T19:45:00Z,2025,Round,236,228,Lazio,Fiorentina,2.0,2.0,2.0,2.0,Ended
@@ -442,8 +442,8 @@ game_id,comp_id,fecha,temporada,ronda,home_id,away_id,home,away,hg,ag,hg90,ag90,
 4445245,17,2026-01-24T17:00:00Z,2025,Round,228,243,Fiorentina,Cagliari,1.0,2.0,1.0,2.0,Ended
 4445241,17,2026-01-24T19:45:00Z,2025,Round,246,236,Lecce,Lazio,0.0,0.0,0.0,0.0,Ended
 4445860,17,2026-01-25T11:30:00Z,2025,Round,266,290,Sassuolo,Cremonese,1.0,0.0,1.0,0.0,Ended
-4445244,17,2026-01-25T14:00:00Z,2025,Round,231,245,Genoa,Bologna,3.0,2.0,3.0,2.0,Ended
 4445247,17,2026-01-25T14:00:00Z,2025,Round,232,241,Atalanta,Parma,4.0,0.0,4.0,0.0,Ended
+4445244,17,2026-01-25T14:00:00Z,2025,Round,231,245,Genoa,Bologna,3.0,2.0,3.0,2.0,Ended
 4445242,17,2026-01-25T17:00:00Z,2025,Round,226,234,Juventus,Napoli,3.0,0.0,3.0,0.0,Ended
 4445240,17,2026-01-25T19:45:00Z,2025,Round,225,227,AS Roma,AC Milan,1.0,1.0,1.0,1.0,Ended
 4445239,17,2026-01-26T19:45:00Z,2025,Round,316,229,Hellas Verona,Udinese,1.0,3.0,1.0,3.0,Ended
@@ -502,8 +502,8 @@ game_id,comp_id,fecha,temporada,ronda,home_id,away_id,home,away,hg,ag,hg90,ag90,
 4445197,17,2026-03-07T17:00:00Z,2025,Round,232,229,Atalanta,Udinese,2.0,2.0,2.0,2.0,Ended
 4445193,17,2026-03-07T19:45:00Z,2025,Round,226,248,Juventus,Pisa,4.0,0.0,4.0,0.0,Ended
 4445848,17,2026-03-08T11:30:00Z,2025,Round,246,290,Lecce,Cremonese,2.0,1.0,2.0,1.0,Ended
-4445195,17,2026-03-08T14:00:00Z,2025,Round,228,241,Fiorentina,Parma,0.0,0.0,0.0,0.0,Ended
 4445198,17,2026-03-08T14:00:00Z,2025,Round,245,316,Bologna,Hellas Verona,1.0,2.0,1.0,2.0,Ended
+4445195,17,2026-03-08T14:00:00Z,2025,Round,228,241,Fiorentina,Parma,0.0,0.0,0.0,0.0,Ended
 4445194,17,2026-03-08T17:00:00Z,2025,Round,231,225,Genoa,AS Roma,2.0,1.0,2.0,1.0,Ended
 4445192,17,2026-03-08T19:45:00Z,2025,Round,227,224,AC Milan,Inter Milan,1.0,0.0,1.0,0.0,Ended
 4445849,17,2026-03-09T19:45:00Z,2025,Round,236,266,Lazio,Sassuolo,2.0,1.0,2.0,1.0,Ended
@@ -538,8 +538,8 @@ game_id,comp_id,fecha,temporada,ronda,home_id,away_id,home,away,hg,ag,hg90,ag90,
 4445173,17,2026-04-06T16:00:00Z,2025,Round,226,231,Juventus,Genoa,2.0,0.0,2.0,0.0,Ended
 4445170,17,2026-04-06T18:45:00Z,2025,Round,234,227,Napoli,AC Milan,1.0,0.0,1.0,0.0,Ended
 4445160,17,2026-04-10T18:45:00Z,2025,Round,225,248,AS Roma,Pisa,3.0,0.0,3.0,0.0,Ended
-4445159,17,2026-04-11T13:00:00Z,2025,Round,235,316,Torino,Hellas Verona,2.0,1.0,2.0,1.0,Ended
 4445841,17,2026-04-11T13:00:00Z,2025,Round,243,290,Cagliari,Cremonese,1.0,0.0,1.0,0.0,Ended
+4445159,17,2026-04-11T13:00:00Z,2025,Round,235,316,Torino,Hellas Verona,2.0,1.0,2.0,1.0,Ended
 4445162,17,2026-04-11T16:00:00Z,2025,Round,227,229,AC Milan,Udinese,0.0,3.0,0.0,3.0,Ended
 4445166,17,2026-04-11T18:45:00Z,2025,Round,232,226,Atalanta,Juventus,0.0,1.0,0.0,1.0,Ended
 4445840,17,2026-04-12T10:30:00Z,2025,Round,231,266,Genoa,Sassuolo,2.0,1.0,2.0,1.0,Ended
@@ -609,8 +609,8 @@ game_id,comp_id,fecha,temporada,ronda,home_id,away_id,home,away,hg,ag,hg90,ag90,
 4445829,17,2026-05-24T18:45:00Z,2025,Round,290,6117,Cremonese,Como,1.0,4.0,1.0,4.0,Ended
 4732354,17,2026-08-22T16:30:00Z,2026,Round,224,293,Inter Milan,Monza,4.0,1.0,4.0,1.0,Ended
 4732358,17,2026-08-22T16:30:00Z,2026,Round,229,6117,Udinese,Como,1.0,1.0,1.0,1.0,Ended
-4732353,17,2026-08-22T18:45:00Z,2026,Round,231,234,Genoa,Napoli,0.0,2.0,0.0,2.0,Ended
 4732355,17,2026-08-22T18:45:00Z,2026,Round,241,243,Parma,Cagliari,0.0,1.0,0.0,1.0,Ended
+4732353,17,2026-08-22T18:45:00Z,2026,Round,231,234,Genoa,Napoli,0.0,2.0,0.0,2.0,Ended
 4732352,17,2026-08-23T16:30:00Z,2026,Round,254,226,Frosinone,Juventus,0.0,1.0,0.0,1.0,Ended
 4732359,17,2026-08-23T16:30:00Z,2026,Round,308,246,Venezia,Lecce,0.0,2.0,0.0,2.0,Ended
 4732357,17,2026-08-23T18:45:00Z,2026,Round,235,227,Torino,AC Milan,1.0,2.0,1.0,2.0,Ended
@@ -618,9 +618,9 @@ game_id,comp_id,fecha,temporada,ronda,home_id,away_id,home,away,hg,ag,hg90,ag90,
 4732351,17,2026-08-24T16:30:00Z,2026,Round,245,236,Bologna,Lazio,0.0,1.0,0.0,1.0,Ended
 4732356,17,2026-08-24T18:45:00Z,2026,Round,225,228,AS Roma,Fiorentina,4.0,0.0,4.0,0.0,Ended
 4732724,17,2026-08-28T18:45:00Z,2026,Round,227,308,AC Milan,Venezia,2.0,0.0,2.0,0.0,Ended
+4732728,17,2026-08-29T16:30:00Z,2026,Round,228,254,Fiorentina,Frosinone,0.0,3.0,0.0,3.0,Ended
 4732721,17,2026-08-29T16:30:00Z,2026,Round,266,235,Sassuolo,Torino,2.0,1.0,2.0,1.0,Ended
 4732723,17,2026-08-29T16:30:00Z,2026,Round,293,229,Monza,Udinese,2.0,3.0,2.0,3.0,Ended
-4732728,17,2026-08-29T16:30:00Z,2026,Round,228,254,Fiorentina,Frosinone,0.0,3.0,0.0,3.0,Ended
 4732727,17,2026-08-29T18:45:00Z,2026,Round,226,241,Juventus,Parma,2.0,0.0,2.0,0.0,Ended
 4732722,17,2026-08-30T16:30:00Z,2026,Round,234,6117,Napoli,Como,1.0,2.0,1.0,2.0,Ended
 4732726,17,2026-08-30T18:45:00Z,2026,Round,236,231,Lazio,Genoa,1.0,0.0,1.0,0.0,Ended
@@ -661,8 +661,8 @@ game_id,comp_id,fecha,temporada,ronda,home_id,away_id,home,away,hg,ag,hg90,ag90,
 4732686,17,2026-10-10T16:00:00Z,2026,Round,224,241,Inter Milan,Parma,3.0,0.0,3.0,0.0,Ended
 4732683,17,2026-10-10T18:45:00Z,2026,Round,234,254,Napoli,Frosinone,3.0,0.0,3.0,0.0,Ended
 4732688,17,2026-10-11T10:30:00Z,2026,Round,6117,225,Como,AS Roma,0.0,0.0,0.0,0.0,Ended
-4732685,17,2026-10-11T13:00:00Z,2026,Round,236,293,Lazio,Monza,3.0,1.0,3.0,1.0,Ended
 4732684,17,2026-10-11T13:00:00Z,2026,Round,246,245,Lecce,Bologna,1.0,2.0,1.0,2.0,Ended
+4732685,17,2026-10-11T13:00:00Z,2026,Round,236,293,Lazio,Monza,3.0,1.0,3.0,1.0,Ended
 4732682,17,2026-10-11T16:00:00Z,2026,Round,266,227,Sassuolo,AC Milan,1.0,1.0,1.0,1.0,Ended
 4732689,17,2026-10-11T18:45:00Z,2026,Round,243,226,Cagliari,Juventus,1.0,1.0,1.0,1.0,Ended
 4732690,17,2026-10-12T16:30:00Z,2026,Round,232,308,Atalanta,Venezia,3.0,1.0,3.0,1.0,Ended
@@ -693,8 +693,8 @@ game_id,comp_id,fecha,temporada,ronda,home_id,away_id,home,away,hg,ag,hg90,ag90,
 4732651,17,2026-10-28T17:30:00Z,2026,Round,308,224,Venezia,Inter Milan,0.0,2.0,0.0,2.0,Ended
 4732655,17,2026-10-28T17:30:00Z,2026,Round,241,229,Parma,Udinese,0.0,0.0,0.0,0.0,Ended
 4732657,17,2026-10-28T17:30:00Z,2026,Round,227,245,AC Milan,Bologna,2.0,4.0,2.0,4.0,Ended
-4732656,17,2026-10-28T19:45:00Z,2026,Round,293,234,Monza,Napoli,1.0,4.0,1.0,4.0,Ended
 4732658,17,2026-10-28T19:45:00Z,2026,Round,231,226,Genoa,Juventus,2.0,0.0,2.0,0.0,Ended
+4732656,17,2026-10-28T19:45:00Z,2026,Round,293,234,Monza,Napoli,1.0,4.0,1.0,4.0,Ended
 4732659,17,2026-10-29T17:30:00Z,2026,Round,254,246,Frosinone,Lecce,5.0,1.0,5.0,1.0,Ended
 4732660,17,2026-10-29T19:45:00Z,2026,Round,228,232,Fiorentina,Atalanta,2.0,2.0,2.0,2.0,Ended
 4732649,17,2026-10-31T14:00:00Z,2026,Round,245,293,Bologna,Monza,2.0,1.0,2.0,1.0,Ended
@@ -708,8 +708,8 @@ game_id,comp_id,fecha,temporada,ronda,home_id,away_id,home,away,hg,ag,hg90,ag90,
 4732642,17,2026-11-02T17:30:00Z,2026,Round,266,228,Sassuolo,Fiorentina,2.0,4.0,2.0,4.0,Ended
 4732650,17,2026-11-02T19:45:00Z,2026,Round,232,241,Atalanta,Parma,0.0,3.0,0.0,3.0,Ended
 4732631,17,2026-11-06T19:45:00Z,2026,Round,308,229,Venezia,Udinese,2.0,1.0,2.0,1.0,Ended
-4732640,17,2026-11-07T14:00:00Z,2026,Round,243,254,Cagliari,Frosinone,1.0,0.0,1.0,0.0,Ended
 4732632,17,2026-11-07T14:00:00Z,2026,Round,235,246,Torino,Lecce,1.0,1.0,1.0,1.0,Ended
+4732640,17,2026-11-07T14:00:00Z,2026,Round,243,254,Cagliari,Frosinone,1.0,0.0,1.0,0.0,Ended
 4732634,17,2026-11-07T17:00:00Z,2026,Round,241,245,Parma,Bologna,1.0,2.0,1.0,2.0,Ended
 4732633,17,2026-11-07T19:45:00Z,2026,Round,225,266,AS Roma,Sassuolo,3.0,0.0,3.0,0.0,Ended
 4732635,17,2026-11-08T11:30:00Z,2026,Round,234,236,Napoli,Lazio,1.0,1.0,1.0,1.0,Ended
@@ -717,8 +717,8 @@ game_id,comp_id,fecha,temporada,ronda,home_id,away_id,home,away,hg,ag,hg90,ag90,
 4732638,17,2026-11-08T14:00:00Z,2026,Round,231,227,Genoa,AC Milan,1.0,2.0,1.0,2.0,Ended
 4732637,17,2026-11-08T17:00:00Z,2026,Round,224,6117,Inter Milan,Como,2.0,0.0,2.0,0.0,Ended
 4732639,17,2026-11-08T19:45:00Z,2026,Round,228,226,Fiorentina,Juventus,2.0,2.0,2.0,2.0,Ended
-4732626,17,2026-11-21T14:00:00Z,2026,Round,236,246,Lazio,Lecce,3.0,0.0,3.0,0.0,Ended
 4732628,17,2026-11-21T14:00:00Z,2026,Round,6117,243,Como,Cagliari,2.0,0.0,2.0,0.0,Ended
+4732626,17,2026-11-21T14:00:00Z,2026,Round,236,246,Lazio,Lecce,3.0,0.0,3.0,0.0,Ended
 4732622,17,2026-11-21T17:00:00Z,2026,Round,241,225,Parma,AS Roma,1.0,5.0,1.0,5.0,Ended
 4732623,17,2026-11-21T19:45:00Z,2026,Round,234,235,Napoli,Torino,1.0,0.0,1.0,0.0,Ended
 4732627,17,2026-11-22T11:30:00Z,2026,Round,226,308,Juventus,Venezia,4.0,0.0,4.0,0.0,Ended
@@ -757,3 +757,13 @@ game_id,comp_id,fecha,temporada,ronda,home_id,away_id,home,away,hg,ag,hg90,ag90,
 4732593,17,2026-12-13T19:45:00Z,2026,Round,234,227,Napoli,AC Milan,1.0,1.0,1.0,1.0,Ended
 4732600,17,2026-12-14T17:30:00Z,2026,Round,232,231,Atalanta,Genoa,3.0,0.0,3.0,0.0,Ended
 4732596,17,2026-12-14T19:45:00Z,2026,Round,226,293,Juventus,Monza,1.0,2.0,1.0,2.0,Ended
+4732588,17,2026-12-18T17:30:00Z,2026,Round,254,236,Frosinone,Lazio,2.0,6.0,2.0,6.0,Ended
+4732586,17,2026-12-18T19:45:00Z,2026,Round,246,224,Lecce,Inter Milan,1.0,5.0,1.0,5.0,Ended
+4732583,17,2026-12-19T14:00:00Z,2026,Round,266,241,Sassuolo,Parma,4.0,1.0,4.0,1.0,Ended
+4732585,17,2026-12-19T17:00:00Z,2026,Round,227,6117,AC Milan,Como,1.0,1.0,1.0,1.0,Ended
+4732584,17,2026-12-19T19:45:00Z,2026,Round,225,226,AS Roma,Juventus,0.0,3.0,0.0,3.0,Ended
+4732589,17,2026-12-20T11:30:00Z,2026,Round,228,245,Fiorentina,Bologna,1.0,3.0,1.0,3.0,Ended
+4732581,17,2026-12-20T14:00:00Z,2026,Round,308,293,Venezia,Monza,1.0,2.0,1.0,2.0,Ended
+4732582,17,2026-12-20T14:00:00Z,2026,Round,235,243,Torino,Cagliari,1.0,0.0,1.0,0.0,Ended
+4732587,17,2026-12-20T17:00:00Z,2026,Round,231,229,Genoa,Udinese,0.0,2.0,0.0,2.0,Ended
+4732590,17,2026-12-20T19:45:00Z,2026,Round,232,234,Atalanta,Napoli,2.0,2.0,2.0,2.0,Ended

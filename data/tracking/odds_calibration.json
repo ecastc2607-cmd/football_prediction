@@ -1,10 +1,10 @@
 {
-  "generado": "2026-12-20T15:18:32Z",
+  "generado": "2026-12-21T00:08:29Z",
   "ultimo_partido": "2026-12-20",
   "params": {
-    "rho": -0.0482,
-    "goles": 1.0079,
-    "ventaja": 0.9439,
+    "rho": -0.0476,
+    "goles": 1.0081,
+    "ventaja": 0.9443,
     "red_tol": 0.03
   },
   "probabilidad": {
@@ -15,79 +15,79 @@
       "goles": 1.0079,
       "ventaja": 0.9515
     },
-    "partidos": 10070,
+    "partidos": 10090,
     "prueba": {
       "desde": "2025-05-11",
-      "partidos": 3021,
-      "mejora": 0.00217,
+      "partidos": 3041,
+      "mejora": 0.00215,
       "error_estandar": 0.00086,
-      "partidos_bwin": 859,
-      "mejora_bwin": 0.0025
+      "partidos_bwin": 875,
+      "mejora_bwin": 0.0024
     }
   },
   "simulacion": {
     "red_tol": 0.03,
     "jugada": {
       "10%": {
-        "partidos": 691,
-        "promete": 0.8437,
-        "acerto": 0.8466,
+        "partidos": 707,
+        "promete": 0.8435,
+        "acerto": 0.8487,
         "rojos": 5.0,
-        "retorno": -0.0533,
-        "error_estandar": 0.0138
+        "retorno": -0.0508,
+        "error_estandar": 0.0136
       },
       "30%": {
-        "partidos": 691,
-        "promete": 0.7131,
-        "acerto": 0.7178,
-        "rojos": 7.6,
-        "retorno": -0.0487,
-        "error_estandar": 0.0172
+        "partidos": 707,
+        "promete": 0.7132,
+        "acerto": 0.7185,
+        "rojos": 7.5,
+        "retorno": -0.0479,
+        "error_estandar": 0.017
       },
       "50%": {
-        "partidos": 691,
+        "partidos": 707,
         "promete": 0.6091,
-        "acerto": 0.6093,
-        "rojos": 8.7,
-        "retorno": -0.0688,
-        "error_estandar": 0.0185
+        "acerto": 0.6096,
+        "rojos": 8.8,
+        "retorno": -0.0681,
+        "error_estandar": 0.0183
       },
       "100%": {
-        "partidos": 691,
+        "partidos": 707,
         "promete": 0.4485,
-        "acerto": 0.4501,
-        "rojos": 16.3,
-        "retorno": -0.0858,
-        "error_estandar": 0.0189
+        "acerto": 0.4498,
+        "rojos": 16.2,
+        "retorno": -0.0859,
+        "error_estandar": 0.0187
       }
     },
-    "partidos": 691,
+    "partidos": 707,
     "margenes_probados": {
       "0.005": {
-        "promete": 0.7213,
+        "promete": 0.7214,
         "rojos": 14.5
       },
       "0.01": {
-        "promete": 0.7204,
+        "promete": 0.7206,
         "rojos": 12.7
       },
       "0.02": {
-        "promete": 0.717,
+        "promete": 0.7171,
         "rojos": 9.4
       },
       "0.03": {
-        "promete": 0.7131,
-        "rojos": 7.6
+        "promete": 0.7132,
+        "rojos": 7.5
       },
       "0.05": {
-        "promete": 0.7052,
-        "rojos": 5.4
+        "promete": 0.7054,
+        "rojos": 5.5
       }
     },
     "exacto_1_1": {
-      "partidos": 690,
-      "retorno": -0.2609
+      "partidos": 706,
+      "retorno": -0.2776
     },
-    "margen_exacto": 0.4508
+    "margen_exacto": 0.4507
   }
 }

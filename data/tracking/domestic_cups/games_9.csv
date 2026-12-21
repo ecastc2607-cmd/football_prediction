@@ -11,33 +11,33 @@ game_id,comp_id,fecha,temporada,ronda,home_id,away_id,home,away,hg,ag,hg90,ag90,
 4461184,9,2025-07-29T18:30:00Z,2025,Round,69,7196,Barnet,Newport County,2.0,2.0,2.0,2.0,After Penalties
 4461183,9,2025-08-05T18:45:00Z,2025,Round,68,39,Accrington,Oldham,3.0,1.0,3.0,1.0,Ended
 4465603,9,2025-08-12T18:00:00Z,2025,Round,28,91,Swansea,Crawley Town,3.0,1.0,3.0,1.0,Ended
-4509261,9,2025-08-12T18:30:00Z,2025,Round,7196,45,Newport County,Millwall,0.0,1.0,0.0,1.0,Ended
-4465600,9,2025-08-12T18:30:00Z,2025,Round,101,23,Barrow,Preston,0.0,1.0,0.0,1.0,Ended
-4465595,9,2025-08-12T18:30:00Z,2025,Round,55,48,Stockport,Crewe,3.0,1.0,3.0,1.0,Ended
 4465592,9,2025-08-12T18:30:00Z,2025,Round,115,30,Middlesbrough,Doncaster,0.0,4.0,0.0,4.0,Ended
+4465595,9,2025-08-12T18:30:00Z,2025,Round,55,48,Stockport,Crewe,3.0,1.0,3.0,1.0,Ended
+4465600,9,2025-08-12T18:30:00Z,2025,Round,101,23,Barrow,Preston,0.0,1.0,0.0,1.0,Ended
+4509261,9,2025-08-12T18:30:00Z,2025,Round,7196,45,Newport County,Millwall,0.0,1.0,0.0,1.0,Ended
+4465590,9,2025-08-12T18:45:00Z,2025,Round,59,74,Chesterfield,Mansfield,0.0,2.0,0.0,2.0,Ended
+4465598,9,2025-08-12T18:45:00Z,2025,Round,22047,57,Salford City,Rotherham,0.0,0.0,0.0,0.0,After Penalties
+4465597,9,2025-08-12T18:45:00Z,2025,Round,10026,67,Harrogate Town,Lincoln,1.0,3.0,1.0,3.0,Ended
+4465594,9,2025-08-12T18:45:00Z,2025,Round,112,64,Blackburn Rovers,Bradford,1.0,2.0,1.0,2.0,Ended
+4465584,9,2025-08-12T18:45:00Z,2025,Round,75,11,Wrexham,Hull City,3.0,3.0,3.0,3.0,After Penalties
+4465588,9,2025-08-12T18:45:00Z,2025,Round,119,71,Wigan,Notts County,1.0,0.0,1.0,0.0,Ended
+4465587,9,2025-08-12T18:45:00Z,2025,Round,24,49,Coventry,Luton,1.0,0.0,1.0,0.0,Ended
+4465601,9,2025-08-12T18:45:00Z,2025,Round,62,65,Grimsby,Shrewsbury,3.0,1.0,3.0,1.0,Ended
+4465583,9,2025-08-12T18:45:00Z,2025,Round,6,52,Bristol City,MK Dons,2.0,0.0,2.0,0.0,Ended
+4465582,9,2025-08-12T18:45:00Z,2025,Round,7,32,Stoke City,Walsall,0.0,0.0,0.0,0.0,After Penalties
+4465599,9,2025-08-12T18:45:00Z,2025,Round,19,51,Blackpool,Port Vale,0.0,1.0,0.0,1.0,Ended
+4465608,9,2025-08-12T18:45:00Z,2025,Round,14,40,Cardiff,Swindon,2.0,1.0,2.0,1.0,Ended
+4465602,9,2025-08-12T18:45:00Z,2025,Round,111,2,Portsmouth,Reading,1.0,2.0,1.0,2.0,Ended
 4517832,9,2025-08-12T18:45:00Z,2025,Round,68,54,Accrington,Peterborough,2.0,1.0,2.0,1.0,Ended
 4465613,9,2025-08-12T18:45:00Z,2025,Round,42,79,Bristol Rovers,Cambridge United,0.0,2.0,0.0,2.0,Ended
-4465612,9,2025-08-12T18:45:00Z,2025,Round,35,58,Leyton Orient,Wycombe Wanderers,0.0,1.0,0.0,1.0,Ended
+4465593,9,2025-08-12T18:45:00Z,2025,Round,5,3,West Brom,Derby,1.0,1.0,1.0,1.0,After Penalties
 4465611,9,2025-08-12T18:45:00Z,2025,Round,4,16,Watford FC,Norwich,1.0,2.0,1.0,2.0,Ended
 4465610,9,2025-08-12T18:45:00Z,2025,Round,8,80,Charlton,Stevenage,3.0,1.0,3.0,1.0,Ended
-4465609,9,2025-08-12T18:45:00Z,2025,Round,87,27,Oxford United,Colchester,1.0,0.0,1.0,0.0,Ended
-4465608,9,2025-08-12T18:45:00Z,2025,Round,14,40,Cardiff,Swindon,2.0,1.0,2.0,1.0,Ended
+4465612,9,2025-08-12T18:45:00Z,2025,Round,35,58,Leyton Orient,Wycombe Wanderers,0.0,1.0,0.0,1.0,Ended
 4465607,9,2025-08-12T18:45:00Z,2025,Round,47,6054,Gillingham,AFC Wimbledon,1.0,1.0,1.0,1.0,After Penalties
 4465606,9,2025-08-12T18:45:00Z,2025,Round,37,21,Northampton,Southampton,0.0,1.0,0.0,1.0,Ended
 4465604,9,2025-08-12T18:45:00Z,2025,Round,13,18,Plymouth,QPR,3.0,2.0,3.0,2.0,Ended
-4465602,9,2025-08-12T18:45:00Z,2025,Round,111,2,Portsmouth,Reading,1.0,2.0,1.0,2.0,Ended
-4465593,9,2025-08-12T18:45:00Z,2025,Round,5,3,West Brom,Derby,1.0,1.0,1.0,1.0,After Penalties
-4465599,9,2025-08-12T18:45:00Z,2025,Round,19,51,Blackpool,Port Vale,0.0,1.0,0.0,1.0,Ended
-4465582,9,2025-08-12T18:45:00Z,2025,Round,7,32,Stoke City,Walsall,0.0,0.0,0.0,0.0,After Penalties
-4465583,9,2025-08-12T18:45:00Z,2025,Round,6,52,Bristol City,MK Dons,2.0,0.0,2.0,0.0,Ended
-4465601,9,2025-08-12T18:45:00Z,2025,Round,62,65,Grimsby,Shrewsbury,3.0,1.0,3.0,1.0,Ended
-4465587,9,2025-08-12T18:45:00Z,2025,Round,24,49,Coventry,Luton,1.0,0.0,1.0,0.0,Ended
-4465588,9,2025-08-12T18:45:00Z,2025,Round,119,71,Wigan,Notts County,1.0,0.0,1.0,0.0,Ended
-4465584,9,2025-08-12T18:45:00Z,2025,Round,75,11,Wrexham,Hull City,3.0,3.0,3.0,3.0,After Penalties
-4465594,9,2025-08-12T18:45:00Z,2025,Round,112,64,Blackburn Rovers,Bradford,1.0,2.0,1.0,2.0,Ended
-4465597,9,2025-08-12T18:45:00Z,2025,Round,10026,67,Harrogate Town,Lincoln,1.0,3.0,1.0,3.0,Ended
-4465598,9,2025-08-12T18:45:00Z,2025,Round,22047,57,Salford City,Rotherham,0.0,0.0,0.0,0.0,After Penalties
-4465590,9,2025-08-12T18:45:00Z,2025,Round,59,74,Chesterfield,Mansfield,0.0,2.0,0.0,2.0,Ended
+4465609,9,2025-08-12T18:45:00Z,2025,Round,87,27,Oxford United,Colchester,1.0,0.0,1.0,0.0,Ended
 4465614,9,2025-08-12T19:00:00Z,2025,Round,5998,9,Bromley,Ipswich,1.0,1.0,1.0,1.0,After Penalties
 4465585,9,2025-08-13T18:45:00Z,2025,Round,41,22,Huddersfield,Leicester City,2.0,2.0,2.0,2.0,After Penalties
 4465589,9,2025-08-13T18:45:00Z,2025,Round,17,126,Barnsley,Fleetwood Town,2.0,2.0,2.0,2.0,After Penalties
@@ -48,20 +48,20 @@ game_id,comp_id,fecha,temporada,ronda,home_id,away_id,home,away,hg,ag,hg90,ag90,
 4524140,9,2025-08-26T18:00:00Z,2025,Round,2,6054,Reading,AFC Wimbledon,2.0,1.0,2.0,1.0,Ended
 4524136,9,2025-08-26T18:30:00Z,2025,Round,79,8,Cambridge United,Charlton,3.0,1.0,3.0,1.0,Ended
 4524137,9,2025-08-26T18:30:00Z,2025,Round,15,113,Wolves,West Ham United,3.0,2.0,3.0,2.0,Ended
-4530422,9,2025-08-26T18:45:00Z,2025,Round,81,67,Burton Albion,Lincoln,0.0,1.0,0.0,1.0,Ended
-4524155,9,2025-08-26T18:45:00Z,2025,Round,7,64,Stoke City,Bradford,0.0,3.0,0.0,3.0,Ended
-4524154,9,2025-08-26T18:45:00Z,2025,Round,68,30,Accrington,Doncaster,0.0,2.0,0.0,2.0,Ended
-4524153,9,2025-08-26T18:45:00Z,2025,Round,119,55,Wigan,Stockport,1.0,0.0,1.0,0.0,Ended
-4524152,9,2025-08-26T18:45:00Z,2025,Round,12,3,Burnley,Derby,2.0,1.0,2.0,1.0,Ended
-4524150,9,2025-08-26T18:45:00Z,2025,Round,23,75,Preston,Wrexham,2.0,3.0,2.0,3.0,Ended
-4524151,9,2025-08-26T18:45:00Z,2025,Round,117,41,Sunderland,Huddersfield,1.0,1.0,1.0,1.0,After Penalties
-4524148,9,2025-08-26T18:45:00Z,2025,Round,17,57,Barnsley,Rotherham,2.0,1.0,2.0,1.0,Ended
-4524143,9,2025-08-26T18:45:00Z,2025,Round,16,21,Norwich,Southampton,0.0,3.0,0.0,3.0,Ended
-4524139,9,2025-08-26T18:45:00Z,2025,Round,50,63,Bournemouth,Brentford,0.0,2.0,0.0,2.0,Ended
-4524138,9,2025-08-26T18:45:00Z,2025,Round,14,46,Cardiff,Cheltenham,3.0,0.0,3.0,0.0,Ended
-4524135,9,2025-08-26T18:45:00Z,2025,Round,28,13,Swansea,Plymouth,1.0,1.0,1.0,1.0,After Penalties
-4524134,9,2025-08-26T18:45:00Z,2025,Round,5998,58,Bromley,Wycombe Wanderers,1.0,1.0,1.0,1.0,After Penalties
 4524149,9,2025-08-26T18:45:00Z,2025,Round,1,51,Birmingham,Port Vale,0.0,1.0,0.0,1.0,Ended
+4524134,9,2025-08-26T18:45:00Z,2025,Round,5998,58,Bromley,Wycombe Wanderers,1.0,1.0,1.0,1.0,After Penalties
+4524135,9,2025-08-26T18:45:00Z,2025,Round,28,13,Swansea,Plymouth,1.0,1.0,1.0,1.0,After Penalties
+4524138,9,2025-08-26T18:45:00Z,2025,Round,14,46,Cardiff,Cheltenham,3.0,0.0,3.0,0.0,Ended
+4524143,9,2025-08-26T18:45:00Z,2025,Round,16,21,Norwich,Southampton,0.0,3.0,0.0,3.0,Ended
+4524148,9,2025-08-26T18:45:00Z,2025,Round,17,57,Barnsley,Rotherham,2.0,1.0,2.0,1.0,Ended
+4524139,9,2025-08-26T18:45:00Z,2025,Round,50,63,Bournemouth,Brentford,0.0,2.0,0.0,2.0,Ended
+4524150,9,2025-08-26T18:45:00Z,2025,Round,23,75,Preston,Wrexham,2.0,3.0,2.0,3.0,Ended
+4524152,9,2025-08-26T18:45:00Z,2025,Round,12,3,Burnley,Derby,2.0,1.0,2.0,1.0,Ended
+4524153,9,2025-08-26T18:45:00Z,2025,Round,119,55,Wigan,Stockport,1.0,0.0,1.0,0.0,Ended
+4524154,9,2025-08-26T18:45:00Z,2025,Round,68,30,Accrington,Doncaster,0.0,2.0,0.0,2.0,Ended
+4524155,9,2025-08-26T18:45:00Z,2025,Round,7,64,Stoke City,Bradford,0.0,3.0,0.0,3.0,Ended
+4530422,9,2025-08-26T18:45:00Z,2025,Round,81,67,Burton Albion,Lincoln,0.0,1.0,0.0,1.0,Ended
+4524151,9,2025-08-26T18:45:00Z,2025,Round,117,41,Sunderland,Huddersfield,1.0,1.0,1.0,1.0,After Penalties
 4524141,9,2025-08-26T19:00:00Z,2025,Round,45,24,Millwall,Coventry,2.0,1.0,2.0,1.0,Ended
 4524146,9,2025-08-26T19:00:00Z,2025,Round,25,36,Sheffield Wed,Leeds United,1.0,1.0,1.0,1.0,After Penalties
 4524142,9,2025-08-27T18:45:00Z,2025,Round,87,38,Oxford United,Brighton,0.0,6.0,0.0,6.0,Ended
@@ -69,8 +69,8 @@ game_id,comp_id,fecha,temporada,ronda,home_id,away_id,home,away,hg,ag,hg90,ag90,
 4524145,9,2025-08-27T19:00:00Z,2025,Round,62,105,Grimsby,Manchester United,2.0,2.0,2.0,2.0,After Penalties
 4524147,9,2025-08-27T19:00:00Z,2025,Round,107,74,Everton,Mansfield,2.0,0.0,2.0,0.0,Ended
 4535198,9,2025-09-16T18:45:00Z,2025,Round,25,62,Sheffield Wed,Grimsby,0.0,1.0,0.0,1.0,Ended
-4535194,9,2025-09-16T19:00:00Z,2025,Round,63,109,Brentford,Aston Villa,1.0,1.0,1.0,1.0,After Penalties
 4535200,9,2025-09-16T19:00:00Z,2025,Round,10,45,Crystal Palace,Millwall,1.0,1.0,1.0,1.0,After Penalties
+4535194,9,2025-09-16T19:00:00Z,2025,Round,63,109,Brentford,Aston Villa,1.0,1.0,1.0,1.0,After Penalties
 4535191,9,2025-09-17T19:00:00Z,2025,Round,28,29,Swansea,Nottingham Forest,3.0,2.0,3.0,2.0,Ended
 4541095,9,2025-09-23T18:45:00Z,2025,Round,15,107,Wolves,Everton,2.0,0.0,2.0,0.0,Ended
 4541096,9,2025-09-23T18:45:00Z,2025,Round,67,106,Lincoln,Chelsea,1.0,2.0,1.0,2.0,Ended
@@ -80,9 +80,9 @@ game_id,comp_id,fecha,temporada,ronda,home_id,away_id,home,away,hg,ag,hg90,ag90,
 4541100,9,2025-09-23T18:45:00Z,2025,Round,75,2,Wrexham,Reading,2.0,0.0,2.0,0.0,Ended
 4541101,9,2025-09-23T18:45:00Z,2025,Round,12,14,Burnley,Cardiff,1.0,2.0,1.0,2.0,Ended
 4541094,9,2025-09-23T19:00:00Z,2025,Round,108,21,Liverpool,Southampton,2.0,1.0,2.0,1.0,Ended
-4541093,9,2025-09-24T18:45:00Z,2025,Round,114,30,Tottenham,Doncaster,3.0,0.0,3.0,0.0,Ended
-4541090,9,2025-09-24T18:45:00Z,2025,Round,41,110,Huddersfield,Manchester City,0.0,2.0,0.0,2.0,Ended
 4541091,9,2025-09-24T18:45:00Z,2025,Round,116,64,Newcastle United,Bradford,4.0,1.0,4.0,1.0,Ended
+4541090,9,2025-09-24T18:45:00Z,2025,Round,41,110,Huddersfield,Manchester City,0.0,2.0,0.0,2.0,Ended
+4541093,9,2025-09-24T18:45:00Z,2025,Round,114,30,Tottenham,Doncaster,3.0,0.0,3.0,0.0,Ended
 4541092,9,2025-09-24T19:00:00Z,2025,Round,51,104,Port Vale,Arsenal,0.0,2.0,0.0,2.0,Ended
 4560052,9,2025-10-28T19:45:00Z,2025,Round,62,63,Grimsby,Brentford,0.0,5.0,0.0,5.0,Ended
 4560058,9,2025-10-28T19:45:00Z,2025,Round,58,120,Wycombe Wanderers,Fulham,1.0,1.0,1.0,1.0,After Penalties
@@ -109,55 +109,55 @@ game_id,comp_id,fecha,temporada,ronda,home_id,away_id,home,away,hg,ag,hg90,ag90,
 4746318,9,2026-08-07T19:00:00Z,2026,Round,115,75,Middlesbrough,Wrexham,1.0,0.0,1.0,0.0,Ended
 4746314,9,2026-08-08T12:00:00Z,2026,Round,79,69,Cambridge United,Barnet,2.0,1.0,2.0,1.0,Ended
 4746292,9,2026-08-08T13:00:00Z,2026,Round,18,45,QPR,Millwall,1.0,1.0,1.0,1.0,After Penalties
-4803208,9,2026-08-08T14:00:00Z,2026,Round,4,91,Watford FC,Crawley Town,1.0,0.0,1.0,0.0,Ended
-4801806,9,2026-08-08T14:00:00Z,2026,Round,64,60,Bradford,Rochdale,2.0,0.0,2.0,0.0,Ended
-4746317,9,2026-08-08T14:00:00Z,2026,Round,42,54,Bristol Rovers,Peterborough,0.0,1.0,0.0,1.0,Ended
-4746313,9,2026-08-08T14:00:00Z,2026,Round,16,52,Norwich,MK Dons,4.0,1.0,4.0,1.0,Ended
-4746312,9,2026-08-08T14:00:00Z,2026,Round,55,30,Stockport,Doncaster,1.0,1.0,1.0,1.0,After Penalties
-4746310,9,2026-08-08T14:00:00Z,2026,Round,25,118,Sheffield Wed,Bolton,1.0,0.0,1.0,0.0,Ended
-4746309,9,2026-08-08T14:00:00Z,2026,Round,35,87,Leyton Orient,Oxford United,2.0,0.0,2.0,0.0,Ended
-4746308,9,2026-08-08T14:00:00Z,2026,Round,126,59,Fleetwood Town,Chesterfield,1.0,0.0,1.0,0.0,Ended
-4746306,9,2026-08-08T14:00:00Z,2026,Round,48,68,Crewe,Accrington,2.0,1.0,2.0,1.0,Ended
-4746305,9,2026-08-08T14:00:00Z,2026,Round,5998,2,Bromley,Reading,1.0,1.0,1.0,1.0,After Penalties
-4746304,9,2026-08-08T14:00:00Z,2026,Round,7,39,Stoke City,Oldham,2.0,0.0,2.0,0.0,Ended
-4746303,9,2026-08-08T14:00:00Z,2026,Round,28,1,Swansea,Birmingham,0.0,1.0,0.0,1.0,Ended
-4746296,9,2026-08-08T14:00:00Z,2026,Round,22,37,Leicester City,Northampton,1.0,0.0,1.0,0.0,Ended
-4746300,9,2026-08-08T14:00:00Z,2026,Round,113,111,West Ham United,Portsmouth,3.0,1.0,3.0,1.0,Ended
-4746254,9,2026-08-08T14:00:00Z,2026,Round,17,119,Barnsley,Wigan,1.0,1.0,1.0,1.0,After Penalties
-4746260,9,2026-08-08T14:00:00Z,2026,Round,81,112,Burton Albion,Blackburn Rovers,1.0,2.0,1.0,2.0,Ended
-4746301,9,2026-08-08T14:00:00Z,2026,Round,12,71,Burnley,Notts County,1.0,1.0,1.0,1.0,After Penalties
-4746293,9,2026-08-08T14:00:00Z,2026,Round,14,40,Cardiff,Swindon,3.0,2.0,3.0,2.0,Ended
-4746294,9,2026-08-08T14:00:00Z,2026,Round,23,41,Preston,Huddersfield,1.0,1.0,1.0,1.0,After Penalties
-4746291,9,2026-08-08T14:00:00Z,2026,Round,62,19,Grimsby,Blackpool,1.0,3.0,1.0,3.0,Ended
-4746297,9,2026-08-08T14:00:00Z,2026,Round,47,49,Gillingham,Luton,0.0,3.0,0.0,3.0,Ended
-4746298,9,2026-08-08T14:00:00Z,2026,Round,6054,7196,AFC Wimbledon,Newport County,1.0,1.0,1.0,1.0,After Penalties
-4746299,9,2026-08-08T14:00:00Z,2026,Round,3,67,Derby,Lincoln,1.0,2.0,1.0,2.0,Ended
 4746295,9,2026-08-08T14:00:00Z,2026,Round,22047,65,Salford City,Shrewsbury,1.0,1.0,1.0,1.0,After Penalties
+4746299,9,2026-08-08T14:00:00Z,2026,Round,3,67,Derby,Lincoln,1.0,2.0,1.0,2.0,Ended
+4746298,9,2026-08-08T14:00:00Z,2026,Round,6054,7196,AFC Wimbledon,Newport County,1.0,1.0,1.0,1.0,After Penalties
+4746297,9,2026-08-08T14:00:00Z,2026,Round,47,49,Gillingham,Luton,0.0,3.0,0.0,3.0,Ended
+4746291,9,2026-08-08T14:00:00Z,2026,Round,62,19,Grimsby,Blackpool,1.0,3.0,1.0,3.0,Ended
+4746294,9,2026-08-08T14:00:00Z,2026,Round,23,41,Preston,Huddersfield,1.0,1.0,1.0,1.0,After Penalties
+4746293,9,2026-08-08T14:00:00Z,2026,Round,14,40,Cardiff,Swindon,3.0,2.0,3.0,2.0,Ended
+4746301,9,2026-08-08T14:00:00Z,2026,Round,12,71,Burnley,Notts County,1.0,1.0,1.0,1.0,After Penalties
+4746260,9,2026-08-08T14:00:00Z,2026,Round,81,112,Burton Albion,Blackburn Rovers,1.0,2.0,1.0,2.0,Ended
+4746254,9,2026-08-08T14:00:00Z,2026,Round,17,119,Barnsley,Wigan,1.0,1.0,1.0,1.0,After Penalties
+4746300,9,2026-08-08T14:00:00Z,2026,Round,113,111,West Ham United,Portsmouth,3.0,1.0,3.0,1.0,Ended
+4746296,9,2026-08-08T14:00:00Z,2026,Round,22,37,Leicester City,Northampton,1.0,0.0,1.0,0.0,Ended
+4746304,9,2026-08-08T14:00:00Z,2026,Round,7,39,Stoke City,Oldham,2.0,0.0,2.0,0.0,Ended
+4801806,9,2026-08-08T14:00:00Z,2026,Round,64,60,Bradford,Rochdale,2.0,0.0,2.0,0.0,Ended
+4746305,9,2026-08-08T14:00:00Z,2026,Round,5998,2,Bromley,Reading,1.0,1.0,1.0,1.0,After Penalties
+4746306,9,2026-08-08T14:00:00Z,2026,Round,48,68,Crewe,Accrington,2.0,1.0,2.0,1.0,Ended
+4746308,9,2026-08-08T14:00:00Z,2026,Round,126,59,Fleetwood Town,Chesterfield,1.0,0.0,1.0,0.0,Ended
+4746309,9,2026-08-08T14:00:00Z,2026,Round,35,87,Leyton Orient,Oxford United,2.0,0.0,2.0,0.0,Ended
+4746310,9,2026-08-08T14:00:00Z,2026,Round,25,118,Sheffield Wed,Bolton,1.0,0.0,1.0,0.0,Ended
+4746312,9,2026-08-08T14:00:00Z,2026,Round,55,30,Stockport,Doncaster,1.0,1.0,1.0,1.0,After Penalties
+4746313,9,2026-08-08T14:00:00Z,2026,Round,16,52,Norwich,MK Dons,4.0,1.0,4.0,1.0,Ended
+4746317,9,2026-08-08T14:00:00Z,2026,Round,42,54,Bristol Rovers,Peterborough,0.0,1.0,0.0,1.0,Ended
+4803208,9,2026-08-08T14:00:00Z,2026,Round,4,91,Watford FC,Crawley Town,1.0,0.0,1.0,0.0,Ended
+4746303,9,2026-08-08T14:00:00Z,2026,Round,28,1,Swansea,Birmingham,0.0,1.0,0.0,1.0,Ended
+4746316,9,2026-08-08T16:30:00Z,2026,Round,57,5,Rotherham,West Brom,1.0,4.0,1.0,4.0,Ended
 4746290,9,2026-08-08T16:30:00Z,2026,Round,46,8,Cheltenham,Charlton,1.0,3.0,1.0,3.0,Ended
 4746311,9,2026-08-08T16:30:00Z,2026,Round,27,21,Colchester,Southampton,0.0,2.0,0.0,2.0,Ended
-4746316,9,2026-08-08T16:30:00Z,2026,Round,57,5,Rotherham,West Brom,1.0,4.0,1.0,4.0,Ended
 4746315,9,2026-08-09T15:00:00Z,2026,Round,74,20,Mansfield,Sheffield Utd,0.0,3.0,0.0,3.0,Ended
 4746319,9,2026-08-10T19:00:00Z,2026,Round,13,77,Plymouth,Exeter,2.0,0.0,2.0,0.0,Ended
 4808212,9,2026-08-25T18:00:00Z,2026,Round,14,16,Cardiff,Norwich,1.0,2.0,1.0,2.0,Ended
 4808221,9,2026-08-25T18:30:00Z,2026,Round,30,115,Doncaster,Middlesbrough,1.0,3.0,1.0,3.0,Ended
-4808206,9,2026-08-25T18:45:00Z,2026,Round,79,45,Cambridge United,Millwall,0.0,1.0,0.0,1.0,Ended
-4808228,9,2026-08-25T18:45:00Z,2026,Round,13,24,Plymouth,Coventry,2.0,4.0,2.0,4.0,Ended
-4808223,9,2026-08-25T18:45:00Z,2026,Round,112,20,Blackburn Rovers,Sheffield Utd,1.0,2.0,1.0,2.0,Ended
-4808220,9,2026-08-25T18:45:00Z,2026,Round,17,48,Barnsley,Crewe,3.0,2.0,3.0,2.0,Ended
-4808217,9,2026-08-25T18:45:00Z,2026,Round,25,15,Sheffield Wed,Wolves,0.0,2.0,0.0,2.0,Ended
-4808216,9,2026-08-25T18:45:00Z,2026,Round,19,67,Blackpool,Lincoln,1.0,4.0,1.0,4.0,Ended
-4808225,9,2026-08-25T18:45:00Z,2026,Round,7,11,Stoke City,Hull City,1.0,1.0,1.0,1.0,After Penalties
-4808214,9,2026-08-25T18:45:00Z,2026,Round,32,35,Walsall,Leyton Orient,0.0,0.0,0.0,0.0,After Penalties
-4808213,9,2026-08-25T18:45:00Z,2026,Round,9,22,Ipswich,Leicester City,3.0,1.0,3.0,1.0,Ended
 4808211,9,2026-08-25T18:45:00Z,2026,Round,80,2,Stevenage,Reading,0.0,3.0,0.0,3.0,Ended
 4808209,9,2026-08-25T18:45:00Z,2026,Round,4,54,Watford FC,Peterborough,1.0,5.0,1.0,5.0,Ended
-4808208,9,2026-08-25T18:45:00Z,2026,Round,21,113,Southampton,West Ham United,1.0,4.0,1.0,4.0,Ended
+4808213,9,2026-08-25T18:45:00Z,2026,Round,9,22,Ipswich,Leicester City,3.0,1.0,3.0,1.0,Ended
 4808215,9,2026-08-25T18:45:00Z,2026,Round,126,65,Fleetwood Town,Shrewsbury,4.0,0.0,4.0,0.0,Ended
+4808208,9,2026-08-25T18:45:00Z,2026,Round,21,113,Southampton,West Ham United,1.0,4.0,1.0,4.0,Ended
+4808214,9,2026-08-25T18:45:00Z,2026,Round,32,35,Walsall,Leyton Orient,0.0,0.0,0.0,0.0,After Penalties
+4808228,9,2026-08-25T18:45:00Z,2026,Round,13,24,Plymouth,Coventry,2.0,4.0,2.0,4.0,Ended
+4808216,9,2026-08-25T18:45:00Z,2026,Round,19,67,Blackpool,Lincoln,1.0,4.0,1.0,4.0,Ended
+4808217,9,2026-08-25T18:45:00Z,2026,Round,25,15,Sheffield Wed,Wolves,0.0,2.0,0.0,2.0,Ended
+4808220,9,2026-08-25T18:45:00Z,2026,Round,17,48,Barnsley,Crewe,3.0,2.0,3.0,2.0,Ended
+4808223,9,2026-08-25T18:45:00Z,2026,Round,112,20,Blackburn Rovers,Sheffield Utd,1.0,2.0,1.0,2.0,Ended
+4808225,9,2026-08-25T18:45:00Z,2026,Round,7,11,Stoke City,Hull City,1.0,1.0,1.0,1.0,After Penalties
+4808206,9,2026-08-25T18:45:00Z,2026,Round,79,45,Cambridge United,Millwall,0.0,1.0,0.0,1.0,Ended
 4808210,9,2026-08-25T19:00:00Z,2026,Round,1,63,Birmingham,Brentford,1.0,6.0,1.0,6.0,Ended
 4808222,9,2026-08-25T19:00:00Z,2026,Round,29,36,Nottingham Forest,Leeds United,0.0,2.0,0.0,2.0,Ended
-4808219,9,2026-08-26T18:45:00Z,2026,Round,64,12,Bradford,Burnley,0.0,0.0,0.0,0.0,After Penalties
-4808224,9,2026-08-26T18:45:00Z,2026,Round,116,5,Newcastle United,West Brom,3.0,2.0,3.0,2.0,Ended
 4808226,9,2026-08-26T18:45:00Z,2026,Round,114,8,Tottenham,Charlton,5.0,1.0,5.0,1.0,Ended
+4808224,9,2026-08-26T18:45:00Z,2026,Round,116,5,Newcastle United,West Brom,3.0,2.0,3.0,2.0,Ended
+4808219,9,2026-08-26T18:45:00Z,2026,Round,64,12,Bradford,Burnley,0.0,0.0,0.0,0.0,After Penalties
 4808218,9,2026-08-26T19:00:00Z,2026,Round,23,107,Preston,Everton,0.0,4.0,0.0,4.0,Ended
 4808227,9,2026-08-27T18:30:00Z,2026,Round,106,49,Chelsea,Luton,2.0,0.0,2.0,0.0,Ended
 4808207,9,2026-08-27T19:00:00Z,2026,Round,120,6054,Fulham,AFC Wimbledon,3.0,0.0,3.0,0.0,Ended
@@ -185,4 +185,7 @@ game_id,comp_id,fecha,temporada,ronda,home_id,away_id,home,away,hg,ag,hg90,ag90,
 4857316,9,2026-10-28T19:45:00Z,2026,Round,50,109,Bournemouth,Aston Villa,3.0,0.0,3.0,0.0,Ended
 4857313,9,2026-10-28T20:00:00Z,2026,Round,108,106,Liverpool,Chelsea,1.0,1.0,1.0,1.0,After Penalties
 4857311,9,2026-10-29T19:45:00Z,2026,Round,107,116,Everton,Newcastle United,3.0,1.0,3.0,1.0,Ended
-4886862,9,2026-12-15T20:00:00Z,2026,Round,110,64,Manchester City,Bradford,,,,,Sched.
+4886862,9,2026-12-15T20:00:00Z,2026,Round,110,64,Manchester City,Bradford,5.0,0.0,5.0,0.0,Ended
+4886863,9,2026-12-16T19:30:00Z,2026,Round,10,117,Crystal Palace,Sunderland,1.0,0.0,1.0,0.0,Ended
+4886861,9,2026-12-16T20:00:00Z,2026,Round,108,50,Liverpool,Bournemouth,4.0,2.0,4.0,2.0,Ended
+4887227,9,2026-12-17T20:00:00Z,2026,Round,126,107,Fleetwood Town,Everton,0.0,4.0,0.0,4.0,Ended

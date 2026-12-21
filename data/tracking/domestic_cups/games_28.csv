@@ -12,12 +12,12 @@ game_id,comp_id,fecha,temporada,ronda,home_id,away_id,home,away,hg,ag,hg90,ag90,
 4450700,28,2025-08-15T18:45:00Z,2025,Round,345,332,Arminia Bielefeld,Werder Bremen,1.0,0.0,1.0,0.0,Ended
 4453093,28,2025-08-16T11:00:00Z,2025,Round,7598,334,FK Pirmasens,Hamburger SV,1.0,2.0,1.0,1.0,After ET
 4453103,28,2025-08-16T11:00:00Z,2025,Round,8534,343,BFC Dynamo,VfL Bochum,1.0,3.0,1.0,1.0,After ET
-4454549,28,2025-08-16T13:30:00Z,2025,Round,89204,339,SV Hemelingen,Wolfsburg,0.0,9.0,0.0,9.0,Ended
-4453102,28,2025-08-16T13:30:00Z,2025,Round,13170,359,Eintracht Norderstedt,St. Pauli,0.0,0.0,0.0,0.0,After Penalties
-4453098,28,2025-08-16T13:30:00Z,2025,Round,12683,434,Bahlinger SC,FC Heidenheim,0.0,5.0,0.0,5.0,Ended
-4453095,28,2025-08-16T13:30:00Z,2025,Round,11829,346,FV Illertissen,FC Nürnberg,3.0,3.0,3.0,3.0,After Penalties
-4450699,28,2025-08-16T13:30:00Z,2025,Round,344,351,Hansa Rostock,Hoffenheim,0.0,4.0,0.0,4.0,Ended
 4450696,28,2025-08-16T13:30:00Z,2025,Round,411,7171,SV Sandhausen,RB Leipzig,2.0,4.0,2.0,4.0,Ended
+4450699,28,2025-08-16T13:30:00Z,2025,Round,344,351,Hansa Rostock,Hoffenheim,0.0,4.0,0.0,4.0,Ended
+4453095,28,2025-08-16T13:30:00Z,2025,Round,11829,346,FV Illertissen,FC Nürnberg,3.0,3.0,3.0,3.0,After Penalties
+4453098,28,2025-08-16T13:30:00Z,2025,Round,12683,434,Bahlinger SC,FC Heidenheim,0.0,5.0,0.0,5.0,Ended
+4453102,28,2025-08-16T13:30:00Z,2025,Round,13170,359,Eintracht Norderstedt,St. Pauli,0.0,0.0,0.0,0.0,After Penalties
+4454549,28,2025-08-16T13:30:00Z,2025,Round,89204,339,SV Hemelingen,Wolfsburg,0.0,9.0,0.0,9.0,Ended
 4450697,28,2025-08-16T16:00:00Z,2025,Round,9914,340,Energie Cottbus,Hannover,1.0,0.0,1.0,0.0,Ended
 4450703,28,2025-08-16T16:00:00Z,2025,Round,6013,354,Sportfreunde Lotte,Freiburg,0.0,2.0,0.0,2.0,Ended
 4453099,28,2025-08-16T16:00:00Z,2025,Round,406,454,VfB Lübeck,SV Darmstadt 98,1.0,2.0,1.0,2.0,Ended
@@ -29,9 +29,9 @@ game_id,comp_id,fecha,temporada,ronda,home_id,away_id,home,away,hg,ag,hg90,ag90,
 4453097,28,2025-08-17T13:30:00Z,2025,Round,56936,349,Atlas Delmenhorst,Borussia Mönchengladbach,2.0,3.0,2.0,3.0,Ended
 4453100,28,2025-08-17T13:30:00Z,2025,Round,9920,335,Lokomotive Leipzig,Schalke 04,0.0,1.0,0.0,0.0,After ET
 4454276,28,2025-08-17T13:30:00Z,2025,Round,70861,353,Bw Lohne,Greuther Fürth,0.0,2.0,0.0,2.0,Ended
+4450698,28,2025-08-17T16:00:00Z,2025,Round,6145,358,Hallescher FC,FC Augsburg,0.0,2.0,0.0,2.0,Ended
 4453092,28,2025-08-17T16:00:00Z,2025,Round,9921,430,Homburg,Holstein Kiel,0.0,2.0,0.0,2.0,Ended
 4450695,28,2025-08-17T16:00:00Z,2025,Round,461,418,SSV Ulm 1846,SV 07 Elversberg,0.0,1.0,0.0,1.0,Ended
-4450698,28,2025-08-17T16:00:00Z,2025,Round,6145,358,Hallescher FC,FC Augsburg,0.0,2.0,0.0,2.0,Ended
 4450690,28,2025-08-18T16:00:00Z,2025,Round,423,342,Preußen Münster,Hertha Berlin,0.0,0.0,0.0,0.0,After Penalties
 4450701,28,2025-08-18T16:00:00Z,2025,Round,396,352,Dynamo Dresden,Mainz 05,0.0,1.0,0.0,1.0,Ended
 4453090,28,2025-08-18T16:00:00Z,2025,Round,12752,393,1. FC Schweinfurt 05,Fortuna Düsseldorf,2.0,4.0,2.0,4.0,Ended
@@ -42,10 +42,10 @@ game_id,comp_id,fecha,temporada,ronda,home_id,away_id,home,away,hg,ag,hg90,ag90,
 4539847,28,2025-10-28T17:30:00Z,2025,Round,337,341,Eintracht Frankfurt,Borussia Dortmund,1.0,1.0,1.0,1.0,After Penalties
 4539849,28,2025-10-28T17:30:00Z,2025,Round,339,430,Wolfsburg,Holstein Kiel,0.0,1.0,0.0,1.0,Ended
 4539850,28,2025-10-28T17:30:00Z,2025,Round,434,334,FC Heidenheim,Hamburger SV,0.0,1.0,0.0,1.0,Ended
+4539848,28,2025-10-28T19:45:00Z,2025,Round,349,336,Borussia Mönchengladbach,Karlsruher,3.0,1.0,3.0,1.0,Ended
+4539843,28,2025-10-28T19:45:00Z,2025,Round,359,351,St. Pauli,Hoffenheim,2.0,2.0,1.0,1.0,After Penalties
 4539857,28,2025-10-28T19:45:00Z,2025,Round,358,343,FC Augsburg,VfL Bochum,0.0,1.0,0.0,1.0,Ended
 4539855,28,2025-10-28T19:45:00Z,2025,Round,9914,7171,Energie Cottbus,RB Leipzig,1.0,4.0,1.0,4.0,Ended
-4539843,28,2025-10-28T19:45:00Z,2025,Round,359,351,St. Pauli,Hoffenheim,2.0,2.0,1.0,1.0,After Penalties
-4539848,28,2025-10-28T19:45:00Z,2025,Round,349,336,Borussia Mönchengladbach,Karlsruher,3.0,1.0,3.0,1.0,Ended
 4539844,28,2025-10-29T17:00:00Z,2025,Round,353,364,Greuther Fürth,FC Kaiserslautern,0.0,1.0,0.0,1.0,Ended
 4539845,28,2025-10-29T17:00:00Z,2025,Round,11829,400,FV Illertissen,FC Magdeburg,0.0,3.0,0.0,3.0,Ended
 4539853,28,2025-10-29T17:00:00Z,2025,Round,352,338,Mainz 05,Stuttgart,0.0,2.0,0.0,2.0,Ended
@@ -60,8 +60,8 @@ game_id,comp_id,fecha,temporada,ronda,home_id,away_id,home,away,hg,ag,hg90,ag90,
 4609943,28,2025-12-02T20:00:00Z,2025,Round,341,333,Borussia Dortmund,Bayer Leverkusen,0.0,1.0,0.0,1.0,Ended
 4609938,28,2025-12-03T17:00:00Z,2025,Round,343,338,VfL Bochum,Stuttgart,0.0,2.0,0.0,2.0,Ended
 4609941,28,2025-12-03T17:00:00Z,2025,Round,354,454,Freiburg,SV Darmstadt 98,2.0,0.0,2.0,0.0,Ended
-4609945,28,2025-12-03T19:45:00Z,2025,Round,392,331,Union Berlin,Bayern Munich,2.0,3.0,2.0,3.0,Ended
 4609944,28,2025-12-03T19:45:00Z,2025,Round,334,430,Hamburger SV,Holstein Kiel,1.0,1.0,0.0,0.0,After Penalties
+4609945,28,2025-12-03T19:45:00Z,2025,Round,392,331,Union Berlin,Bayern Munich,2.0,3.0,2.0,3.0,Ended
 4628709,28,2026-02-03T19:45:00Z,2025,Round,333,359,Bayer Leverkusen,St. Pauli,3.0,0.0,3.0,0.0,Ended
 4628710,28,2026-02-04T19:45:00Z,2025,Round,430,338,Holstein Kiel,Stuttgart,0.0,3.0,0.0,3.0,Ended
 4628708,28,2026-02-10T19:45:00Z,2025,Round,342,354,Hertha Berlin,Freiburg,1.0,1.0,0.0,0.0,After Penalties
@@ -69,18 +69,18 @@ game_id,comp_id,fecha,temporada,ronda,home_id,away_id,home,away,hg,ag,hg90,ag90,
 4676951,28,2026-04-22T18:45:00Z,2025,Round,333,331,Bayer Leverkusen,Bayern Munich,0.0,2.0,0.0,2.0,Ended
 4676952,28,2026-04-23T18:45:00Z,2025,Round,338,354,Stuttgart,Freiburg,2.0,1.0,1.0,1.0,After ET
 4705473,28,2026-05-23T18:00:00Z,2025,Round,331,338,Bayern Munich,Stuttgart,3.0,0.0,3.0,0.0,Ended
+4733039,28,2026-08-21T16:00:00Z,2026,Round,423,336,Preußen Münster,Karlsruher,1.0,2.0,1.0,2.0,Ended
 4733216,28,2026-08-21T16:00:00Z,2026,Round,95623,337,SC St. Tonis 11/20,Eintracht Frankfurt,0.0,11.0,0.0,11.0,Ended
 4733029,28,2026-08-21T16:00:00Z,2026,Round,9930,364,Waldhof Mannheim,FC Kaiserslautern,0.0,1.0,0.0,0.0,After ET
-4733039,28,2026-08-21T16:00:00Z,2026,Round,423,336,Preußen Münster,Karlsruher,1.0,2.0,1.0,2.0,Ended
 4733044,28,2026-08-21T18:45:00Z,2026,Round,344,338,Hansa Rostock,Stuttgart,0.0,4.0,0.0,4.0,Ended
 4733027,28,2026-08-22T11:00:00Z,2026,Round,9914,358,Energie Cottbus,FC Augsburg,0.0,2.0,0.0,2.0,Ended
 4733032,28,2026-08-22T11:00:00Z,2026,Round,356,333,Wehen,Bayer Leverkusen,0.0,4.0,0.0,4.0,Ended
-4733040,28,2026-08-22T13:30:00Z,2026,Round,363,351,FC Erzgebirge Aue,Hoffenheim,0.0,4.0,0.0,4.0,Ended
-4733048,28,2026-08-22T13:30:00Z,2026,Round,89204,340,SV Hemelingen,Hannover,1.0,9.0,1.0,9.0,Ended
-4733035,28,2026-08-22T13:30:00Z,2026,Round,7551,342,1. FC Saarbrücken,Hertha Berlin,1.0,1.0,1.0,1.0,After Penalties
-4733028,28,2026-08-22T13:30:00Z,2026,Round,347,418,MSV Duisburg,SV 07 Elversberg,1.0,3.0,1.0,3.0,Ended
 4733023,28,2026-08-22T13:30:00Z,2026,Round,440,332,FC Hansa Luneburg,Werder Bremen,0.0,3.0,0.0,3.0,Ended
 4733031,28,2026-08-22T13:30:00Z,2026,Round,9715,346,Viktoria Köln,FC Nürnberg,1.0,1.0,1.0,1.0,After Penalties
+4733028,28,2026-08-22T13:30:00Z,2026,Round,347,418,MSV Duisburg,SV 07 Elversberg,1.0,3.0,1.0,3.0,Ended
+4733048,28,2026-08-22T13:30:00Z,2026,Round,89204,340,SV Hemelingen,Hannover,1.0,9.0,1.0,9.0,Ended
+4733040,28,2026-08-22T13:30:00Z,2026,Round,363,351,FC Erzgebirge Aue,Hoffenheim,0.0,4.0,0.0,4.0,Ended
+4733035,28,2026-08-22T13:30:00Z,2026,Round,7551,342,1. FC Saarbrücken,Hertha Berlin,1.0,1.0,1.0,1.0,After Penalties
 4733033,28,2026-08-22T16:00:00Z,2026,Round,355,430,1860 München,Holstein Kiel,0.0,2.0,0.0,2.0,Ended
 4733034,28,2026-08-22T16:00:00Z,2026,Round,9913,7171,Eintracht Trier,RB Leipzig,0.0,6.0,0.0,6.0,Ended
 4733043,28,2026-08-22T16:00:00Z,2026,Round,9912,345,Sonnenhof Großaspach,Arminia Bielefeld,2.0,2.0,2.0,2.0,After Penalties
@@ -92,9 +92,9 @@ game_id,comp_id,fecha,temporada,ronda,home_id,away_id,home,away,hg,ag,hg90,ag90,
 4733038,28,2026-08-23T13:30:00Z,2026,Round,401,392,Eintracht Braunschweig,Union Berlin,2.0,4.0,2.0,4.0,Ended
 4733041,28,2026-08-23T13:30:00Z,2026,Round,365,454,Carl Zeiss Jena,SV Darmstadt 98,1.0,2.0,1.0,2.0,Ended
 4733215,28,2026-08-23T13:30:00Z,2026,Round,95625,352,VfB 1921 Krieschow,Mainz 05,0.0,9.0,0.0,9.0,Ended
+4733049,28,2026-08-23T16:00:00Z,2026,Round,66877,366,Phönix Lübeck,SC Paderborn 07,2.0,4.0,2.0,4.0,Ended
 4733050,28,2026-08-23T16:00:00Z,2026,Round,393,354,Fortuna Düsseldorf,Freiburg,1.0,5.0,1.0,5.0,Ended
 4733046,28,2026-08-23T16:00:00Z,2026,Round,402,359,Rot-Weiss Essen,St. Pauli,2.0,0.0,2.0,0.0,Ended
-4733049,28,2026-08-23T16:00:00Z,2026,Round,66877,366,Phönix Lübeck,SC Paderborn 07,2.0,4.0,2.0,4.0,Ended
 4733042,28,2026-08-24T16:00:00Z,2026,Round,11828,350,Würzburger Kickers,1. FC Köln,1.0,2.0,1.0,2.0,Ended
 4733045,28,2026-08-24T16:00:00Z,2026,Round,13185,339,VSG Altglienicke,Wolfsburg,3.0,3.0,2.0,2.0,After Penalties
 4733047,28,2026-08-24T16:00:00Z,2026,Round,407,334,SC Verl,Hamburger SV,0.0,3.0,0.0,3.0,Ended

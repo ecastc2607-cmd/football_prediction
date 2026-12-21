@@ -3,19 +3,19 @@ game_id,comp_id,fecha,temporada,ronda,home_id,away_id,home,away,hg,ag,hg90,ag90,
 4167901,25,2024-12-15T16:30:00Z,2024,Round,341,351,Borussia Dortmund,Hoffenheim,1.0,1.0,1.0,1.0,Ended
 4167900,25,2024-12-15T18:30:00Z,2024,Round,7171,337,RB Leipzig,Eintracht Frankfurt,2.0,1.0,2.0,1.0,Ended
 4167911,25,2024-12-20T19:30:00Z,2024,Round,331,7171,Bayern Munich,RB Leipzig,5.0,1.0,5.0,1.0,Ended
+4167914,25,2024-12-21T14:30:00Z,2024,Round,332,392,Werder Bremen,Union Berlin,4.0,1.0,4.0,1.0,Ended
+4167913,25,2024-12-21T14:30:00Z,2024,Round,351,349,Hoffenheim,Borussia Mönchengladbach,1.0,2.0,1.0,2.0,Ended
+4167917,25,2024-12-21T14:30:00Z,2024,Round,430,358,Holstein Kiel,FC Augsburg,5.0,1.0,5.0,1.0,Ended
 4167910,25,2024-12-21T14:30:00Z,2024,Round,338,359,Stuttgart,St. Pauli,0.0,1.0,0.0,1.0,Ended
 4167912,25,2024-12-21T14:30:00Z,2024,Round,337,352,Eintracht Frankfurt,Mainz 05,1.0,3.0,1.0,3.0,Ended
-4167913,25,2024-12-21T14:30:00Z,2024,Round,351,349,Hoffenheim,Borussia Mönchengladbach,1.0,2.0,1.0,2.0,Ended
-4167914,25,2024-12-21T14:30:00Z,2024,Round,332,392,Werder Bremen,Union Berlin,4.0,1.0,4.0,1.0,Ended
-4167917,25,2024-12-21T14:30:00Z,2024,Round,430,358,Holstein Kiel,FC Augsburg,5.0,1.0,5.0,1.0,Ended
 4167909,25,2024-12-21T17:30:00Z,2024,Round,333,354,Bayer Leverkusen,Freiburg,5.0,1.0,5.0,1.0,Ended
 4167916,25,2024-12-22T14:30:00Z,2024,Round,343,434,VfL Bochum,FC Heidenheim,2.0,0.0,2.0,0.0,Ended
 4167915,25,2024-12-22T16:30:00Z,2024,Round,339,341,Wolfsburg,Borussia Dortmund,1.0,3.0,1.0,3.0,Ended
 4167920,25,2025-01-10T19:30:00Z,2024,Round,341,333,Borussia Dortmund,Bayer Leverkusen,2.0,3.0,2.0,3.0,Ended
+4167919,25,2025-01-11T14:30:00Z,2024,Round,351,339,Hoffenheim,Wolfsburg,0.0,1.0,0.0,1.0,Ended
 4167924,25,2025-01-11T14:30:00Z,2024,Round,352,343,Mainz 05,VfL Bochum,2.0,0.0,2.0,0.0,Ended
 4167922,25,2025-01-11T14:30:00Z,2024,Round,354,430,Freiburg,Holstein Kiel,3.0,2.0,3.0,2.0,Ended
 4167926,25,2025-01-11T14:30:00Z,2024,Round,359,337,St. Pauli,Eintracht Frankfurt,0.0,1.0,0.0,1.0,Ended
-4167919,25,2025-01-11T14:30:00Z,2024,Round,351,339,Hoffenheim,Wolfsburg,0.0,1.0,0.0,1.0,Ended
 4167921,25,2025-01-11T14:30:00Z,2024,Round,434,392,FC Heidenheim,Union Berlin,2.0,0.0,2.0,0.0,Ended
 4167925,25,2025-01-11T17:30:00Z,2024,Round,349,331,Borussia Mönchengladbach,Bayern Munich,0.0,1.0,0.0,1.0,Ended
 4167918,25,2025-01-12T14:30:00Z,2024,Round,7171,332,RB Leipzig,Werder Bremen,4.0,2.0,4.0,2.0,Ended
@@ -25,10 +25,10 @@ game_id,comp_id,fecha,temporada,ronda,home_id,away_id,home,away,hg,ag,hg90,ag90,
 4167930,25,2025-01-14T19:30:00Z,2024,Round,337,354,Eintracht Frankfurt,Freiburg,4.0,1.0,4.0,1.0,Ended
 4167932,25,2025-01-14T19:30:00Z,2024,Round,339,349,Wolfsburg,Borussia Mönchengladbach,5.0,1.0,5.0,1.0,Ended
 4167933,25,2025-01-15T17:30:00Z,2024,Round,343,359,VfL Bochum,St. Pauli,1.0,0.0,1.0,0.0,Ended
+4167934,25,2025-01-15T19:30:00Z,2024,Round,392,358,Union Berlin,FC Augsburg,0.0,2.0,0.0,2.0,Ended
+4167931,25,2025-01-15T19:30:00Z,2024,Round,332,434,Werder Bremen,FC Heidenheim,3.0,3.0,3.0,3.0,Ended
 4167928,25,2025-01-15T19:30:00Z,2024,Round,338,7171,Stuttgart,RB Leipzig,2.0,1.0,2.0,1.0,Ended
 4167929,25,2025-01-15T19:30:00Z,2024,Round,331,351,Bayern Munich,Hoffenheim,5.0,0.0,5.0,0.0,Ended
-4167931,25,2025-01-15T19:30:00Z,2024,Round,332,434,Werder Bremen,FC Heidenheim,3.0,3.0,3.0,3.0,Ended
-4167934,25,2025-01-15T19:30:00Z,2024,Round,392,358,Union Berlin,FC Augsburg,0.0,2.0,0.0,2.0,Ended
 4167939,25,2025-01-17T19:30:00Z,2024,Round,337,341,Eintracht Frankfurt,Borussia Dortmund,2.0,0.0,2.0,0.0,Ended
 4167937,25,2025-01-18T14:30:00Z,2024,Round,338,354,Stuttgart,Freiburg,4.0,0.0,4.0,0.0,Ended
 4167938,25,2025-01-18T14:30:00Z,2024,Round,331,339,Bayern Munich,Wolfsburg,3.0,2.0,3.0,2.0,Ended
@@ -48,56 +48,56 @@ game_id,comp_id,fecha,temporada,ronda,home_id,away_id,home,away,hg,ag,hg90,ag90,
 4167947,25,2025-01-26T14:30:00Z,2024,Round,351,337,Hoffenheim,Eintracht Frankfurt,2.0,2.0,2.0,2.0,Ended
 4167953,25,2025-01-26T16:30:00Z,2024,Round,359,392,St. Pauli,Union Berlin,3.0,0.0,3.0,0.0,Ended
 4167959,25,2025-01-31T19:30:00Z,2024,Round,332,352,Werder Bremen,Mainz 05,1.0,0.0,1.0,0.0,Ended
+4167962,25,2025-02-01T14:30:00Z,2024,Round,359,358,St. Pauli,FC Augsburg,1.0,1.0,1.0,1.0,Ended
+4167961,25,2025-02-01T14:30:00Z,2024,Round,343,354,VfL Bochum,Freiburg,0.0,1.0,0.0,1.0,Ended
 4167955,25,2025-02-01T14:30:00Z,2024,Round,338,349,Stuttgart,Borussia Mönchengladbach,1.0,2.0,1.0,2.0,Ended
 4167956,25,2025-02-01T14:30:00Z,2024,Round,331,430,Bayern Munich,Holstein Kiel,4.0,3.0,4.0,3.0,Ended
 4167958,25,2025-02-01T14:30:00Z,2024,Round,434,341,FC Heidenheim,Borussia Dortmund,1.0,2.0,1.0,2.0,Ended
-4167961,25,2025-02-01T14:30:00Z,2024,Round,343,354,VfL Bochum,Freiburg,0.0,1.0,0.0,1.0,Ended
-4167962,25,2025-02-01T14:30:00Z,2024,Round,359,358,St. Pauli,FC Augsburg,1.0,1.0,1.0,1.0,Ended
 4167960,25,2025-02-01T17:30:00Z,2024,Round,392,7171,Union Berlin,RB Leipzig,0.0,0.0,0.0,0.0,Ended
 4167957,25,2025-02-02T14:30:00Z,2024,Round,337,339,Eintracht Frankfurt,Wolfsburg,1.0,1.0,1.0,1.0,Ended
 4167954,25,2025-02-02T16:30:00Z,2024,Round,333,351,Bayer Leverkusen,Hoffenheim,3.0,1.0,3.0,1.0,Ended
 4167963,25,2025-02-07T19:30:00Z,2024,Round,331,332,Bayern Munich,Werder Bremen,3.0,0.0,3.0,0.0,Ended
+4167969,25,2025-02-08T14:30:00Z,2024,Round,339,333,Wolfsburg,Bayer Leverkusen,0.0,0.0,0.0,0.0,Ended
+4167968,25,2025-02-08T14:30:00Z,2024,Round,352,358,Mainz 05,FC Augsburg,0.0,0.0,0.0,0.0,Ended
 4167965,25,2025-02-08T14:30:00Z,2024,Round,341,338,Borussia Dortmund,Stuttgart,1.0,2.0,1.0,2.0,Ended
 4167966,25,2025-02-08T14:30:00Z,2024,Round,351,392,Hoffenheim,Union Berlin,0.0,4.0,0.0,4.0,Ended
 4167967,25,2025-02-08T14:30:00Z,2024,Round,354,434,Freiburg,FC Heidenheim,1.0,0.0,1.0,0.0,Ended
-4167968,25,2025-02-08T14:30:00Z,2024,Round,352,358,Mainz 05,FC Augsburg,0.0,0.0,0.0,0.0,Ended
-4167969,25,2025-02-08T14:30:00Z,2024,Round,339,333,Wolfsburg,Bayer Leverkusen,0.0,0.0,0.0,0.0,Ended
 4167970,25,2025-02-08T17:30:00Z,2024,Round,349,337,Borussia Mönchengladbach,Eintracht Frankfurt,1.0,1.0,1.0,1.0,Ended
 4167971,25,2025-02-09T14:30:00Z,2024,Round,430,343,Holstein Kiel,VfL Bochum,2.0,2.0,2.0,2.0,Ended
 4167964,25,2025-02-09T16:30:00Z,2024,Round,7171,359,RB Leipzig,St. Pauli,2.0,0.0,2.0,0.0,Ended
 4167977,25,2025-02-14T19:30:00Z,2024,Round,358,7171,FC Augsburg,RB Leipzig,0.0,0.0,0.0,0.0,Ended
+4167980,25,2025-02-15T14:30:00Z,2024,Round,343,341,VfL Bochum,Borussia Dortmund,2.0,0.0,2.0,0.0,Ended
+4167979,25,2025-02-15T14:30:00Z,2024,Round,359,354,St. Pauli,Freiburg,0.0,1.0,0.0,1.0,Ended
 4167974,25,2025-02-15T14:30:00Z,2024,Round,338,339,Stuttgart,Wolfsburg,1.0,2.0,1.0,2.0,Ended
 4167978,25,2025-02-15T14:30:00Z,2024,Round,392,349,Union Berlin,Borussia Mönchengladbach,1.0,2.0,1.0,2.0,Ended
-4167979,25,2025-02-15T14:30:00Z,2024,Round,359,354,St. Pauli,Freiburg,0.0,1.0,0.0,1.0,Ended
-4167980,25,2025-02-15T14:30:00Z,2024,Round,343,341,VfL Bochum,Borussia Dortmund,2.0,0.0,2.0,0.0,Ended
 4167972,25,2025-02-15T17:30:00Z,2024,Round,333,331,Bayer Leverkusen,Bayern Munich,0.0,0.0,0.0,0.0,Ended
 4167976,25,2025-02-16T14:30:00Z,2024,Round,332,351,Werder Bremen,Hoffenheim,1.0,3.0,1.0,3.0,Ended
 4167973,25,2025-02-16T16:30:00Z,2024,Round,337,430,Eintracht Frankfurt,Holstein Kiel,3.0,1.0,3.0,1.0,Ended
 4167975,25,2025-02-16T18:30:00Z,2024,Round,434,352,FC Heidenheim,Mainz 05,0.0,2.0,0.0,2.0,Ended
 4167985,25,2025-02-21T19:30:00Z,2024,Round,354,332,Freiburg,Werder Bremen,5.0,0.0,5.0,0.0,Ended
+4167989,25,2025-02-22T14:30:00Z,2024,Round,430,333,Holstein Kiel,Bayer Leverkusen,0.0,2.0,0.0,2.0,Ended
+4167988,25,2025-02-22T14:30:00Z,2024,Round,349,358,Borussia Mönchengladbach,FC Augsburg,0.0,3.0,0.0,3.0,Ended
 4167986,25,2025-02-22T14:30:00Z,2024,Round,339,343,Wolfsburg,VfL Bochum,1.0,1.0,1.0,1.0,Ended
 4167987,25,2025-02-22T14:30:00Z,2024,Round,352,359,Mainz 05,St. Pauli,2.0,0.0,2.0,0.0,Ended
-4167988,25,2025-02-22T14:30:00Z,2024,Round,349,358,Borussia Mönchengladbach,FC Augsburg,0.0,3.0,0.0,3.0,Ended
-4167989,25,2025-02-22T14:30:00Z,2024,Round,430,333,Holstein Kiel,Bayer Leverkusen,0.0,2.0,0.0,2.0,Ended
 4167983,25,2025-02-22T17:30:00Z,2024,Round,341,392,Borussia Dortmund,Union Berlin,6.0,0.0,6.0,0.0,Ended
 4167982,25,2025-02-23T14:30:00Z,2024,Round,7171,434,RB Leipzig,FC Heidenheim,2.0,2.0,2.0,2.0,Ended
 4167981,25,2025-02-23T16:30:00Z,2024,Round,331,337,Bayern Munich,Eintracht Frankfurt,4.0,0.0,4.0,0.0,Ended
 4167984,25,2025-02-23T18:30:00Z,2024,Round,351,338,Hoffenheim,Stuttgart,1.0,1.0,1.0,1.0,Ended
 4167990,25,2025-02-28T19:30:00Z,2024,Round,338,331,Stuttgart,Bayern Munich,1.0,3.0,1.0,3.0,Ended
-4167999,25,2025-03-01T14:30:00Z,2024,Round,359,341,St. Pauli,Borussia Dortmund,0.0,2.0,0.0,2.0,Ended
-4167997,25,2025-03-01T14:30:00Z,2024,Round,343,351,VfL Bochum,Hoffenheim,0.0,1.0,0.0,1.0,Ended
-4167992,25,2025-03-01T14:30:00Z,2024,Round,7171,352,RB Leipzig,Mainz 05,1.0,2.0,1.0,2.0,Ended
-4167993,25,2025-03-01T14:30:00Z,2024,Round,434,349,FC Heidenheim,Borussia Mönchengladbach,0.0,3.0,0.0,3.0,Ended
 4167994,25,2025-03-01T14:30:00Z,2024,Round,332,339,Werder Bremen,Wolfsburg,1.0,2.0,1.0,2.0,Ended
+4167993,25,2025-03-01T14:30:00Z,2024,Round,434,349,FC Heidenheim,Borussia Mönchengladbach,0.0,3.0,0.0,3.0,Ended
+4167992,25,2025-03-01T14:30:00Z,2024,Round,7171,352,RB Leipzig,Mainz 05,1.0,2.0,1.0,2.0,Ended
+4167997,25,2025-03-01T14:30:00Z,2024,Round,343,351,VfL Bochum,Hoffenheim,0.0,1.0,0.0,1.0,Ended
+4167999,25,2025-03-01T14:30:00Z,2024,Round,359,341,St. Pauli,Borussia Dortmund,0.0,2.0,0.0,2.0,Ended
 4167991,25,2025-03-01T17:30:00Z,2024,Round,337,333,Eintracht Frankfurt,Bayer Leverkusen,1.0,4.0,1.0,4.0,Ended
 4167996,25,2025-03-02T14:30:00Z,2024,Round,392,430,Union Berlin,Holstein Kiel,0.0,1.0,0.0,1.0,Ended
 4167995,25,2025-03-02T16:30:00Z,2024,Round,358,354,FC Augsburg,Freiburg,0.0,0.0,0.0,0.0,Ended
 4168006,25,2025-03-07T19:30:00Z,2024,Round,349,352,Borussia Mönchengladbach,Mainz 05,1.0,3.0,1.0,3.0,Ended
-4168007,25,2025-03-08T14:30:00Z,2024,Round,339,359,Wolfsburg,St. Pauli,1.0,1.0,1.0,1.0,Ended
-4168005,25,2025-03-08T14:30:00Z,2024,Round,430,338,Holstein Kiel,Stuttgart,2.0,2.0,2.0,2.0,Ended
-4167998,25,2025-03-08T14:30:00Z,2024,Round,333,332,Bayer Leverkusen,Werder Bremen,0.0,2.0,0.0,2.0,Ended
-4168000,25,2025-03-08T14:30:00Z,2024,Round,331,343,Bayern Munich,VfL Bochum,2.0,3.0,2.0,3.0,Ended
 4168001,25,2025-03-08T14:30:00Z,2024,Round,341,358,Borussia Dortmund,FC Augsburg,0.0,1.0,0.0,1.0,Ended
+4168000,25,2025-03-08T14:30:00Z,2024,Round,331,343,Bayern Munich,VfL Bochum,2.0,3.0,2.0,3.0,Ended
+4167998,25,2025-03-08T14:30:00Z,2024,Round,333,332,Bayer Leverkusen,Werder Bremen,0.0,2.0,0.0,2.0,Ended
+4168005,25,2025-03-08T14:30:00Z,2024,Round,430,338,Holstein Kiel,Stuttgart,2.0,2.0,2.0,2.0,Ended
+4168007,25,2025-03-08T14:30:00Z,2024,Round,339,359,Wolfsburg,St. Pauli,1.0,1.0,1.0,1.0,Ended
 4168004,25,2025-03-08T17:30:00Z,2024,Round,354,7171,Freiburg,RB Leipzig,0.0,0.0,0.0,0.0,Ended
 4168002,25,2025-03-09T14:30:00Z,2024,Round,337,392,Eintracht Frankfurt,Union Berlin,1.0,2.0,1.0,2.0,Ended
 4168003,25,2025-03-09T16:30:00Z,2024,Round,351,434,Hoffenheim,FC Heidenheim,1.0,1.0,1.0,1.0,Ended
@@ -111,47 +111,47 @@ game_id,comp_id,fecha,temporada,ronda,home_id,away_id,home,away,hg,ag,hg90,ag90,
 4168010,25,2025-03-16T16:30:00Z,2024,Round,434,430,FC Heidenheim,Holstein Kiel,3.0,1.0,3.0,1.0,Ended
 4168008,25,2025-03-16T18:30:00Z,2024,Round,338,333,Stuttgart,Bayer Leverkusen,3.0,4.0,3.0,4.0,Ended
 4168017,25,2025-03-28T19:30:00Z,2024,Round,333,343,Bayer Leverkusen,VfL Bochum,3.0,1.0,3.0,1.0,Ended
-4168025,25,2025-03-29T14:30:00Z,2024,Round,349,7171,Borussia Mönchengladbach,RB Leipzig,1.0,0.0,1.0,0.0,Ended
-4168024,25,2025-03-29T14:30:00Z,2024,Round,430,332,Holstein Kiel,Werder Bremen,0.0,3.0,0.0,3.0,Ended
-4168018,25,2025-03-29T14:30:00Z,2024,Round,331,359,Bayern Munich,St. Pauli,3.0,2.0,3.0,2.0,Ended
-4168020,25,2025-03-29T14:30:00Z,2024,Round,351,358,Hoffenheim,FC Augsburg,1.0,1.0,1.0,1.0,Ended
 4168023,25,2025-03-29T14:30:00Z,2024,Round,339,434,Wolfsburg,FC Heidenheim,0.0,1.0,0.0,1.0,Ended
+4168020,25,2025-03-29T14:30:00Z,2024,Round,351,358,Hoffenheim,FC Augsburg,1.0,1.0,1.0,1.0,Ended
+4168018,25,2025-03-29T14:30:00Z,2024,Round,331,359,Bayern Munich,St. Pauli,3.0,2.0,3.0,2.0,Ended
+4168024,25,2025-03-29T14:30:00Z,2024,Round,430,332,Holstein Kiel,Werder Bremen,0.0,3.0,0.0,3.0,Ended
+4168025,25,2025-03-29T14:30:00Z,2024,Round,349,7171,Borussia Mönchengladbach,RB Leipzig,1.0,0.0,1.0,0.0,Ended
 4168021,25,2025-03-29T17:30:00Z,2024,Round,337,338,Eintracht Frankfurt,Stuttgart,1.0,0.0,1.0,0.0,Ended
 4168022,25,2025-03-30T13:30:00Z,2024,Round,354,392,Freiburg,Union Berlin,1.0,2.0,1.0,2.0,Ended
 4168019,25,2025-03-30T15:30:00Z,2024,Round,341,352,Borussia Dortmund,Mainz 05,3.0,1.0,3.0,1.0,Ended
 4168030,25,2025-04-04T18:30:00Z,2024,Round,358,331,FC Augsburg,Bayern Munich,1.0,3.0,1.0,3.0,Ended
-4168026,25,2025-04-05T13:30:00Z,2024,Round,7171,351,RB Leipzig,Hoffenheim,3.0,1.0,3.0,1.0,Ended
-4168028,25,2025-04-05T13:30:00Z,2024,Round,434,333,FC Heidenheim,Bayer Leverkusen,0.0,1.0,0.0,1.0,Ended
-4168031,25,2025-04-05T13:30:00Z,2024,Round,352,430,Mainz 05,Holstein Kiel,1.0,1.0,1.0,1.0,Ended
-4168033,25,2025-04-05T13:30:00Z,2024,Round,343,338,VfL Bochum,Stuttgart,0.0,4.0,0.0,4.0,Ended
 4168029,25,2025-04-05T13:30:00Z,2024,Round,354,341,Freiburg,Borussia Dortmund,1.0,4.0,1.0,4.0,Ended
+4168033,25,2025-04-05T13:30:00Z,2024,Round,343,338,VfL Bochum,Stuttgart,0.0,4.0,0.0,4.0,Ended
+4168031,25,2025-04-05T13:30:00Z,2024,Round,352,430,Mainz 05,Holstein Kiel,1.0,1.0,1.0,1.0,Ended
+4168028,25,2025-04-05T13:30:00Z,2024,Round,434,333,FC Heidenheim,Bayer Leverkusen,0.0,1.0,0.0,1.0,Ended
+4168026,25,2025-04-05T13:30:00Z,2024,Round,7171,351,RB Leipzig,Hoffenheim,3.0,1.0,3.0,1.0,Ended
 4168027,25,2025-04-05T16:30:00Z,2024,Round,332,337,Werder Bremen,Eintracht Frankfurt,2.0,0.0,2.0,0.0,Ended
 4168034,25,2025-04-06T13:30:00Z,2024,Round,359,349,St. Pauli,Borussia Mönchengladbach,1.0,1.0,1.0,1.0,Ended
 4168032,25,2025-04-06T15:30:00Z,2024,Round,392,339,Union Berlin,Wolfsburg,1.0,0.0,1.0,0.0,Ended
 4168041,25,2025-04-11T18:30:00Z,2024,Round,339,7171,Wolfsburg,RB Leipzig,2.0,3.0,2.0,3.0,Ended
-4168042,25,2025-04-12T13:30:00Z,2024,Round,343,358,VfL Bochum,FC Augsburg,1.0,2.0,1.0,2.0,Ended
-4168043,25,2025-04-12T13:30:00Z,2024,Round,430,359,Holstein Kiel,St. Pauli,1.0,2.0,1.0,2.0,Ended
-4168040,25,2025-04-12T13:30:00Z,2024,Round,349,354,Borussia Mönchengladbach,Freiburg,1.0,2.0,1.0,2.0,Ended
-4168035,25,2025-04-12T13:30:00Z,2024,Round,333,392,Bayer Leverkusen,Union Berlin,0.0,0.0,0.0,0.0,Ended
 4168039,25,2025-04-12T13:30:00Z,2024,Round,351,352,Hoffenheim,Mainz 05,2.0,0.0,2.0,0.0,Ended
+4168035,25,2025-04-12T13:30:00Z,2024,Round,333,392,Bayer Leverkusen,Union Berlin,0.0,0.0,0.0,0.0,Ended
+4168040,25,2025-04-12T13:30:00Z,2024,Round,349,354,Borussia Mönchengladbach,Freiburg,1.0,2.0,1.0,2.0,Ended
+4168043,25,2025-04-12T13:30:00Z,2024,Round,430,359,Holstein Kiel,St. Pauli,1.0,2.0,1.0,2.0,Ended
+4168042,25,2025-04-12T13:30:00Z,2024,Round,343,358,VfL Bochum,FC Augsburg,1.0,2.0,1.0,2.0,Ended
 4168037,25,2025-04-12T16:30:00Z,2024,Round,331,341,Bayern Munich,Borussia Dortmund,2.0,2.0,2.0,2.0,Ended
 4168036,25,2025-04-13T13:30:00Z,2024,Round,338,332,Stuttgart,Werder Bremen,1.0,2.0,1.0,2.0,Ended
 4168038,25,2025-04-13T15:30:00Z,2024,Round,337,434,Eintracht Frankfurt,FC Heidenheim,3.0,0.0,3.0,0.0,Ended
-4168050,25,2025-04-19T13:30:00Z,2024,Round,352,339,Mainz 05,Wolfsburg,2.0,2.0,2.0,2.0,Ended
-4168047,25,2025-04-19T13:30:00Z,2024,Round,332,343,Werder Bremen,VfL Bochum,1.0,0.0,1.0,0.0,Ended
+4168046,25,2025-04-19T13:30:00Z,2024,Round,434,331,FC Heidenheim,Bayern Munich,0.0,4.0,0.0,4.0,Ended
 4168048,25,2025-04-19T13:30:00Z,2024,Round,354,351,Freiburg,Hoffenheim,3.0,2.0,3.0,2.0,Ended
 4168044,25,2025-04-19T13:30:00Z,2024,Round,7171,430,RB Leipzig,Holstein Kiel,1.0,1.0,1.0,1.0,Ended
-4168046,25,2025-04-19T13:30:00Z,2024,Round,434,331,FC Heidenheim,Bayern Munich,0.0,4.0,0.0,4.0,Ended
+4168050,25,2025-04-19T13:30:00Z,2024,Round,352,339,Mainz 05,Wolfsburg,2.0,2.0,2.0,2.0,Ended
+4168047,25,2025-04-19T13:30:00Z,2024,Round,332,343,Werder Bremen,VfL Bochum,1.0,0.0,1.0,0.0,Ended
 4168051,25,2025-04-19T16:30:00Z,2024,Round,392,338,Union Berlin,Stuttgart,4.0,4.0,4.0,4.0,Ended
 4168049,25,2025-04-20T13:30:00Z,2024,Round,358,337,FC Augsburg,Eintracht Frankfurt,0.0,0.0,0.0,0.0,Ended
 4168045,25,2025-04-20T15:30:00Z,2024,Round,341,349,Borussia Dortmund,Borussia Mönchengladbach,3.0,2.0,3.0,2.0,Ended
 4168052,25,2025-04-20T17:30:00Z,2024,Round,359,333,St. Pauli,Bayer Leverkusen,1.0,1.0,1.0,1.0,Ended
 4168054,25,2025-04-25T18:30:00Z,2024,Round,338,434,Stuttgart,FC Heidenheim,0.0,1.0,0.0,1.0,Ended
+4168053,25,2025-04-26T13:30:00Z,2024,Round,333,358,Bayer Leverkusen,FC Augsburg,2.0,0.0,2.0,0.0,Ended
+4168061,25,2025-04-26T13:30:00Z,2024,Round,430,349,Holstein Kiel,Borussia Mönchengladbach,4.0,3.0,4.0,3.0,Ended
+4168055,25,2025-04-26T13:30:00Z,2024,Round,331,352,Bayern Munich,Mainz 05,3.0,0.0,3.0,0.0,Ended
 4168060,25,2025-04-26T13:30:00Z,2024,Round,339,354,Wolfsburg,Freiburg,0.0,1.0,0.0,1.0,Ended
 4168057,25,2025-04-26T13:30:00Z,2024,Round,351,341,Hoffenheim,Borussia Dortmund,2.0,3.0,2.0,3.0,Ended
-4168061,25,2025-04-26T13:30:00Z,2024,Round,430,349,Holstein Kiel,Borussia Mönchengladbach,4.0,3.0,4.0,3.0,Ended
-4168053,25,2025-04-26T13:30:00Z,2024,Round,333,358,Bayer Leverkusen,FC Augsburg,2.0,0.0,2.0,0.0,Ended
-4168055,25,2025-04-26T13:30:00Z,2024,Round,331,352,Bayern Munich,Mainz 05,3.0,0.0,3.0,0.0,Ended
 4168056,25,2025-04-26T16:30:00Z,2024,Round,337,7171,Eintracht Frankfurt,RB Leipzig,4.0,0.0,4.0,0.0,Ended
 4168059,25,2025-04-27T13:30:00Z,2024,Round,343,392,VfL Bochum,Union Berlin,1.0,1.0,1.0,1.0,Ended
 4168058,25,2025-04-27T15:30:00Z,2024,Round,332,359,Werder Bremen,St. Pauli,0.0,0.0,0.0,0.0,Ended
@@ -203,108 +203,108 @@ game_id,comp_id,fecha,temporada,ronda,home_id,away_id,home,away,hg,ag,hg90,ag90,
 4464909,25,2025-08-31T15:30:00Z,2025,Round,341,392,Borussia Dortmund,Union Berlin,3.0,0.0,3.0,0.0,Ended
 4464902,25,2025-08-31T17:30:00Z,2025,Round,350,354,1. FC Köln,Freiburg,4.0,1.0,4.0,1.0,Ended
 4464899,25,2025-09-12T18:30:00Z,2025,Round,333,337,Bayer Leverkusen,Eintracht Frankfurt,3.0,1.0,3.0,1.0,Ended
+4464894,25,2025-09-13T13:30:00Z,2025,Round,392,351,Union Berlin,Hoffenheim,2.0,4.0,2.0,4.0,Ended
+4464892,25,2025-09-13T13:30:00Z,2025,Round,434,341,FC Heidenheim,Borussia Dortmund,0.0,2.0,0.0,2.0,Ended
 4464898,25,2025-09-13T13:30:00Z,2025,Round,354,338,Freiburg,Stuttgart,3.0,1.0,3.0,1.0,Ended
 4464895,25,2025-09-13T13:30:00Z,2025,Round,339,350,Wolfsburg,1. FC Köln,3.0,3.0,3.0,3.0,Ended
 4464897,25,2025-09-13T13:30:00Z,2025,Round,352,7171,Mainz 05,RB Leipzig,0.0,1.0,0.0,1.0,Ended
-4464892,25,2025-09-13T13:30:00Z,2025,Round,434,341,FC Heidenheim,Borussia Dortmund,0.0,2.0,0.0,2.0,Ended
-4464894,25,2025-09-13T13:30:00Z,2025,Round,392,351,Union Berlin,Hoffenheim,2.0,4.0,2.0,4.0,Ended
 4464900,25,2025-09-13T16:30:00Z,2025,Round,331,334,Bayern Munich,Hamburger SV,5.0,0.0,5.0,0.0,Ended
 4464893,25,2025-09-14T13:30:00Z,2025,Round,359,358,St. Pauli,FC Augsburg,2.0,1.0,2.0,1.0,Ended
 4464896,25,2025-09-14T15:30:00Z,2025,Round,349,332,Borussia Mönchengladbach,Werder Bremen,0.0,4.0,0.0,4.0,Ended
 4464887,25,2025-09-19T18:30:00Z,2025,Round,338,359,Stuttgart,St. Pauli,2.0,0.0,2.0,0.0,Ended
+4464885,25,2025-09-20T13:30:00Z,2025,Round,358,352,FC Augsburg,Mainz 05,1.0,4.0,1.0,4.0,Ended
+4464884,25,2025-09-20T13:30:00Z,2025,Round,351,331,Hoffenheim,Bayern Munich,1.0,4.0,1.0,4.0,Ended
 4464886,25,2025-09-20T13:30:00Z,2025,Round,332,354,Werder Bremen,Freiburg,0.0,3.0,0.0,3.0,Ended
 4464883,25,2025-09-20T13:30:00Z,2025,Round,334,434,Hamburger SV,FC Heidenheim,2.0,1.0,2.0,1.0,Ended
-4464884,25,2025-09-20T13:30:00Z,2025,Round,351,331,Hoffenheim,Bayern Munich,1.0,4.0,1.0,4.0,Ended
-4464885,25,2025-09-20T13:30:00Z,2025,Round,358,352,FC Augsburg,Mainz 05,1.0,4.0,1.0,4.0,Ended
 4464888,25,2025-09-20T16:30:00Z,2025,Round,7171,350,RB Leipzig,1. FC Köln,3.0,1.0,3.0,1.0,Ended
 4464890,25,2025-09-21T13:30:00Z,2025,Round,337,392,Eintracht Frankfurt,Union Berlin,3.0,4.0,3.0,4.0,Ended
 4464891,25,2025-09-21T15:30:00Z,2025,Round,333,349,Bayer Leverkusen,Borussia Mönchengladbach,1.0,1.0,1.0,1.0,Ended
 4464889,25,2025-09-21T17:30:00Z,2025,Round,341,339,Borussia Dortmund,Wolfsburg,1.0,0.0,1.0,0.0,Ended
 4464882,25,2025-09-26T18:30:00Z,2025,Round,331,332,Bayern Munich,Werder Bremen,4.0,0.0,4.0,0.0,Ended
+4464875,25,2025-09-27T13:30:00Z,2025,Round,434,358,FC Heidenheim,FC Augsburg,2.0,1.0,2.0,1.0,Ended
 4464878,25,2025-09-27T13:30:00Z,2025,Round,339,7171,Wolfsburg,RB Leipzig,0.0,1.0,0.0,1.0,Ended
 4464880,25,2025-09-27T13:30:00Z,2025,Round,352,341,Mainz 05,Borussia Dortmund,0.0,2.0,0.0,2.0,Ended
-4464875,25,2025-09-27T13:30:00Z,2025,Round,434,358,FC Heidenheim,FC Augsburg,2.0,1.0,2.0,1.0,Ended
 4464876,25,2025-09-27T13:30:00Z,2025,Round,359,333,St. Pauli,Bayer Leverkusen,1.0,2.0,1.0,2.0,Ended
 4464879,25,2025-09-27T16:30:00Z,2025,Round,349,337,Borussia Mönchengladbach,Eintracht Frankfurt,4.0,6.0,4.0,6.0,Ended
 4464881,25,2025-09-28T13:30:00Z,2025,Round,354,351,Freiburg,Hoffenheim,1.0,1.0,1.0,1.0,Ended
 4464874,25,2025-09-28T15:30:00Z,2025,Round,350,338,1. FC Köln,Stuttgart,1.0,2.0,1.0,2.0,Ended
 4464877,25,2025-09-28T17:30:00Z,2025,Round,392,334,Union Berlin,Hamburger SV,0.0,0.0,0.0,0.0,Ended
 4464866,25,2025-10-03T18:30:00Z,2025,Round,351,350,Hoffenheim,1. FC Köln,0.0,1.0,0.0,1.0,Ended
+4464873,25,2025-10-04T13:30:00Z,2025,Round,333,392,Bayer Leverkusen,Union Berlin,2.0,0.0,2.0,0.0,Ended
+4464871,25,2025-10-04T13:30:00Z,2025,Round,341,7171,Borussia Dortmund,RB Leipzig,1.0,1.0,1.0,1.0,Ended
 4464867,25,2025-10-04T13:30:00Z,2025,Round,358,339,FC Augsburg,Wolfsburg,3.0,1.0,3.0,1.0,Ended
 4464870,25,2025-10-04T13:30:00Z,2025,Round,332,359,Werder Bremen,St. Pauli,1.0,0.0,1.0,0.0,Ended
-4464871,25,2025-10-04T13:30:00Z,2025,Round,341,7171,Borussia Dortmund,RB Leipzig,1.0,1.0,1.0,1.0,Ended
-4464873,25,2025-10-04T13:30:00Z,2025,Round,333,392,Bayer Leverkusen,Union Berlin,2.0,0.0,2.0,0.0,Ended
 4464872,25,2025-10-04T16:30:00Z,2025,Round,337,331,Eintracht Frankfurt,Bayern Munich,0.0,3.0,0.0,3.0,Ended
 4464869,25,2025-10-05T13:30:00Z,2025,Round,338,434,Stuttgart,FC Heidenheim,1.0,0.0,1.0,0.0,Ended
 4464864,25,2025-10-05T15:30:00Z,2025,Round,334,352,Hamburger SV,Mainz 05,4.0,0.0,4.0,0.0,Ended
 4464868,25,2025-10-05T17:30:00Z,2025,Round,349,354,Borussia Mönchengladbach,Freiburg,0.0,0.0,0.0,0.0,Ended
 4464859,25,2025-10-17T18:30:00Z,2025,Round,392,349,Union Berlin,Borussia Mönchengladbach,3.0,1.0,3.0,1.0,Ended
-4464856,25,2025-10-18T13:30:00Z,2025,Round,350,358,1. FC Köln,FC Augsburg,1.0,1.0,1.0,1.0,Ended
-4464857,25,2025-10-18T13:30:00Z,2025,Round,434,332,FC Heidenheim,Werder Bremen,2.0,2.0,2.0,2.0,Ended
-4464860,25,2025-10-18T13:30:00Z,2025,Round,339,338,Wolfsburg,Stuttgart,0.0,3.0,0.0,3.0,Ended
-4464861,25,2025-10-18T13:30:00Z,2025,Round,7171,334,RB Leipzig,Hamburger SV,2.0,1.0,2.0,1.0,Ended
 4464862,25,2025-10-18T13:30:00Z,2025,Round,352,333,Mainz 05,Bayer Leverkusen,3.0,4.0,3.0,4.0,Ended
+4464861,25,2025-10-18T13:30:00Z,2025,Round,7171,334,RB Leipzig,Hamburger SV,2.0,1.0,2.0,1.0,Ended
+4464860,25,2025-10-18T13:30:00Z,2025,Round,339,338,Wolfsburg,Stuttgart,0.0,3.0,0.0,3.0,Ended
+4464857,25,2025-10-18T13:30:00Z,2025,Round,434,332,FC Heidenheim,Werder Bremen,2.0,2.0,2.0,2.0,Ended
+4464856,25,2025-10-18T13:30:00Z,2025,Round,350,358,1. FC Köln,FC Augsburg,1.0,1.0,1.0,1.0,Ended
 4464865,25,2025-10-18T16:30:00Z,2025,Round,331,341,Bayern Munich,Borussia Dortmund,2.0,1.0,2.0,1.0,Ended
 4464863,25,2025-10-19T13:30:00Z,2025,Round,354,337,Freiburg,Eintracht Frankfurt,2.0,2.0,2.0,2.0,Ended
 4464858,25,2025-10-19T15:30:00Z,2025,Round,359,351,St. Pauli,Hoffenheim,0.0,3.0,0.0,3.0,Ended
 4464852,25,2025-10-24T18:30:00Z,2025,Round,332,392,Werder Bremen,Union Berlin,1.0,0.0,1.0,0.0,Ended
-4464847,25,2025-10-25T13:30:00Z,2025,Round,334,339,Hamburger SV,Wolfsburg,0.0,1.0,0.0,1.0,Ended
-4464848,25,2025-10-25T13:30:00Z,2025,Round,351,434,Hoffenheim,FC Heidenheim,3.0,1.0,3.0,1.0,Ended
+4464854,25,2025-10-25T13:30:00Z,2025,Round,337,359,Eintracht Frankfurt,St. Pauli,2.0,0.0,2.0,0.0,Ended
 4464849,25,2025-10-25T13:30:00Z,2025,Round,358,7171,FC Augsburg,RB Leipzig,0.0,6.0,0.0,6.0,Ended
 4464850,25,2025-10-25T13:30:00Z,2025,Round,349,331,Borussia Mönchengladbach,Bayern Munich,0.0,3.0,0.0,3.0,Ended
-4464854,25,2025-10-25T13:30:00Z,2025,Round,337,359,Eintracht Frankfurt,St. Pauli,2.0,0.0,2.0,0.0,Ended
+4464847,25,2025-10-25T13:30:00Z,2025,Round,334,339,Hamburger SV,Wolfsburg,0.0,1.0,0.0,1.0,Ended
+4464848,25,2025-10-25T13:30:00Z,2025,Round,351,434,Hoffenheim,FC Heidenheim,3.0,1.0,3.0,1.0,Ended
 4464853,25,2025-10-25T16:30:00Z,2025,Round,341,350,Borussia Dortmund,1. FC Köln,1.0,0.0,1.0,0.0,Ended
 4464855,25,2025-10-26T14:30:00Z,2025,Round,333,354,Bayer Leverkusen,Freiburg,2.0,0.0,2.0,0.0,Ended
 4464851,25,2025-10-26T16:30:00Z,2025,Round,338,352,Stuttgart,Mainz 05,2.0,1.0,2.0,1.0,Ended
 4464842,25,2025-10-31T19:30:00Z,2025,Round,358,341,FC Augsburg,Borussia Dortmund,0.0,1.0,0.0,1.0,Ended
+4464844,25,2025-11-01T14:30:00Z,2025,Round,7171,338,RB Leipzig,Stuttgart,3.0,1.0,3.0,1.0,Ended
 4464839,25,2025-11-01T14:30:00Z,2025,Round,434,337,FC Heidenheim,Eintracht Frankfurt,1.0,1.0,1.0,1.0,Ended
 4464840,25,2025-11-01T14:30:00Z,2025,Round,359,349,St. Pauli,Borussia Mönchengladbach,0.0,4.0,0.0,4.0,Ended
 4464841,25,2025-11-01T14:30:00Z,2025,Round,392,354,Union Berlin,Freiburg,0.0,0.0,0.0,0.0,Ended
-4464844,25,2025-11-01T14:30:00Z,2025,Round,7171,338,RB Leipzig,Stuttgart,3.0,1.0,3.0,1.0,Ended
 4464846,25,2025-11-01T14:30:00Z,2025,Round,352,332,Mainz 05,Werder Bremen,1.0,1.0,1.0,1.0,Ended
 4464845,25,2025-11-01T17:30:00Z,2025,Round,331,333,Bayern Munich,Bayer Leverkusen,3.0,0.0,3.0,0.0,Ended
 4464838,25,2025-11-02T14:30:00Z,2025,Round,350,334,1. FC Köln,Hamburger SV,4.0,1.0,4.0,1.0,Ended
 4464843,25,2025-11-02T16:30:00Z,2025,Round,339,351,Wolfsburg,Hoffenheim,2.0,3.0,2.0,3.0,Ended
 4464834,25,2025-11-07T19:30:00Z,2025,Round,332,339,Werder Bremen,Wolfsburg,2.0,1.0,2.0,1.0,Ended
-4464829,25,2025-11-08T14:30:00Z,2025,Round,334,341,Hamburger SV,Borussia Dortmund,1.0,1.0,1.0,1.0,Ended
 4464830,25,2025-11-08T14:30:00Z,2025,Round,351,7171,Hoffenheim,RB Leipzig,3.0,1.0,3.0,1.0,Ended
 4464831,25,2025-11-08T14:30:00Z,2025,Round,392,331,Union Berlin,Bayern Munich,2.0,2.0,2.0,2.0,Ended
+4464829,25,2025-11-08T14:30:00Z,2025,Round,334,341,Hamburger SV,Borussia Dortmund,1.0,1.0,1.0,1.0,Ended
 4464837,25,2025-11-08T14:30:00Z,2025,Round,333,434,Bayer Leverkusen,FC Heidenheim,6.0,0.0,6.0,0.0,Ended
 4464832,25,2025-11-08T17:30:00Z,2025,Round,349,350,Borussia Mönchengladbach,1. FC Köln,3.0,1.0,3.0,1.0,Ended
 4464835,25,2025-11-09T14:30:00Z,2025,Round,354,359,Freiburg,St. Pauli,2.0,1.0,2.0,1.0,Ended
 4464833,25,2025-11-09T16:30:00Z,2025,Round,338,358,Stuttgart,FC Augsburg,3.0,2.0,3.0,2.0,Ended
 4464836,25,2025-11-09T18:30:00Z,2025,Round,337,352,Eintracht Frankfurt,Mainz 05,1.0,0.0,1.0,0.0,Ended
 4464826,25,2025-11-21T19:30:00Z,2025,Round,352,351,Mainz 05,Hoffenheim,1.0,1.0,1.0,1.0,Ended
+4464823,25,2025-11-22T14:30:00Z,2025,Round,358,334,FC Augsburg,Hamburger SV,1.0,0.0,1.0,0.0,Ended
+4464821,25,2025-11-22T14:30:00Z,2025,Round,434,349,FC Heidenheim,Borussia Mönchengladbach,0.0,3.0,0.0,3.0,Ended
+4464824,25,2025-11-22T14:30:00Z,2025,Round,339,333,Wolfsburg,Bayer Leverkusen,1.0,3.0,1.0,3.0,Ended
 4464828,25,2025-11-22T14:30:00Z,2025,Round,331,354,Bayern Munich,Freiburg,6.0,2.0,6.0,2.0,Ended
 4464827,25,2025-11-22T14:30:00Z,2025,Round,341,338,Borussia Dortmund,Stuttgart,3.0,3.0,3.0,3.0,Ended
-4464821,25,2025-11-22T14:30:00Z,2025,Round,434,349,FC Heidenheim,Borussia Mönchengladbach,0.0,3.0,0.0,3.0,Ended
-4464823,25,2025-11-22T14:30:00Z,2025,Round,358,334,FC Augsburg,Hamburger SV,1.0,0.0,1.0,0.0,Ended
-4464824,25,2025-11-22T14:30:00Z,2025,Round,339,333,Wolfsburg,Bayer Leverkusen,1.0,3.0,1.0,3.0,Ended
 4464820,25,2025-11-22T17:30:00Z,2025,Round,350,337,1. FC Köln,Eintracht Frankfurt,3.0,4.0,3.0,4.0,Ended
 4464825,25,2025-11-23T14:30:00Z,2025,Round,7171,332,RB Leipzig,Werder Bremen,2.0,0.0,2.0,0.0,Ended
 4464822,25,2025-11-23T16:30:00Z,2025,Round,359,392,St. Pauli,Union Berlin,0.0,1.0,0.0,1.0,Ended
 4464813,25,2025-11-28T19:30:00Z,2025,Round,349,7171,Borussia Mönchengladbach,RB Leipzig,0.0,0.0,0.0,0.0,Ended
+4464811,25,2025-11-29T14:30:00Z,2025,Round,351,358,Hoffenheim,FC Augsburg,3.0,0.0,3.0,0.0,Ended
 4464819,25,2025-11-29T14:30:00Z,2025,Round,331,359,Bayern Munich,St. Pauli,3.0,1.0,3.0,1.0,Ended
 4464815,25,2025-11-29T14:30:00Z,2025,Round,332,350,Werder Bremen,1. FC Köln,1.0,1.0,1.0,1.0,Ended
-4464811,25,2025-11-29T14:30:00Z,2025,Round,351,358,Hoffenheim,FC Augsburg,3.0,0.0,3.0,0.0,Ended
 4464814,25,2025-11-29T14:30:00Z,2025,Round,392,434,Union Berlin,FC Heidenheim,1.0,2.0,1.0,2.0,Ended
 4464818,25,2025-11-29T17:30:00Z,2025,Round,333,341,Bayer Leverkusen,Borussia Dortmund,1.0,2.0,1.0,2.0,Ended
 4464812,25,2025-11-30T14:30:00Z,2025,Round,334,338,Hamburger SV,Stuttgart,2.0,1.0,2.0,1.0,Ended
 4464817,25,2025-11-30T16:30:00Z,2025,Round,337,339,Eintracht Frankfurt,Wolfsburg,1.0,1.0,1.0,1.0,Ended
 4464816,25,2025-11-30T18:30:00Z,2025,Round,354,352,Freiburg,Mainz 05,4.0,0.0,4.0,0.0,Ended
 4464809,25,2025-12-05T19:30:00Z,2025,Round,352,349,Mainz 05,Borussia Mönchengladbach,0.0,1.0,0.0,1.0,Ended
+4464806,25,2025-12-06T14:30:00Z,2025,Round,339,392,Wolfsburg,Union Berlin,3.0,1.0,3.0,1.0,Ended
+4464804,25,2025-12-06T14:30:00Z,2025,Round,434,354,FC Heidenheim,Freiburg,2.0,1.0,2.0,1.0,Ended
+4464807,25,2025-12-06T14:30:00Z,2025,Round,338,331,Stuttgart,Bayern Munich,0.0,5.0,0.0,5.0,Ended
 4464805,25,2025-12-06T14:30:00Z,2025,Round,358,333,FC Augsburg,Bayer Leverkusen,2.0,0.0,2.0,0.0,Ended
 4464803,25,2025-12-06T14:30:00Z,2025,Round,350,359,1. FC Köln,St. Pauli,1.0,1.0,1.0,1.0,Ended
-4464804,25,2025-12-06T14:30:00Z,2025,Round,434,354,FC Heidenheim,Freiburg,2.0,1.0,2.0,1.0,Ended
-4464806,25,2025-12-06T14:30:00Z,2025,Round,339,392,Wolfsburg,Union Berlin,3.0,1.0,3.0,1.0,Ended
-4464807,25,2025-12-06T14:30:00Z,2025,Round,338,331,Stuttgart,Bayern Munich,0.0,5.0,0.0,5.0,Ended
 4464808,25,2025-12-06T17:30:00Z,2025,Round,7171,337,RB Leipzig,Eintracht Frankfurt,6.0,0.0,6.0,0.0,Ended
 4464802,25,2025-12-07T14:30:00Z,2025,Round,334,332,Hamburger SV,Werder Bremen,3.0,2.0,3.0,2.0,Ended
 4464810,25,2025-12-07T16:30:00Z,2025,Round,341,351,Borussia Dortmund,Hoffenheim,2.0,0.0,2.0,0.0,Ended
 4464794,25,2025-12-12T19:30:00Z,2025,Round,392,7171,Union Berlin,RB Leipzig,3.0,1.0,3.0,1.0,Ended
+4464795,25,2025-12-13T14:30:00Z,2025,Round,349,339,Borussia Mönchengladbach,Wolfsburg,1.0,3.0,1.0,3.0,Ended
 4464799,25,2025-12-13T14:30:00Z,2025,Round,337,358,Eintracht Frankfurt,FC Augsburg,1.0,0.0,1.0,0.0,Ended
 4464796,25,2025-12-13T14:30:00Z,2025,Round,351,334,Hoffenheim,Hamburger SV,4.0,1.0,4.0,1.0,Ended
-4464795,25,2025-12-13T14:30:00Z,2025,Round,349,339,Borussia Mönchengladbach,Wolfsburg,1.0,3.0,1.0,3.0,Ended
 4464793,25,2025-12-13T14:30:00Z,2025,Round,359,434,St. Pauli,FC Heidenheim,2.0,1.0,2.0,1.0,Ended
 4464800,25,2025-12-13T17:30:00Z,2025,Round,333,350,Bayer Leverkusen,1. FC Köln,2.0,0.0,2.0,0.0,Ended
 4464798,25,2025-12-14T14:30:00Z,2025,Round,354,341,Freiburg,Borussia Dortmund,1.0,1.0,1.0,1.0,Ended
@@ -327,48 +327,48 @@ game_id,comp_id,fecha,temporada,ronda,home_id,away_id,home,away,hg,ag,hg90,ag90,
 4464778,25,2026-01-11T14:30:00Z,2025,Round,349,358,Borussia Mönchengladbach,FC Augsburg,4.0,0.0,4.0,0.0,Ended
 4464782,25,2026-01-11T16:30:00Z,2025,Round,331,339,Bayern Munich,Wolfsburg,8.0,1.0,8.0,1.0,Ended
 4464770,25,2026-01-13T17:30:00Z,2025,Round,338,337,Stuttgart,Eintracht Frankfurt,3.0,2.0,3.0,2.0,Ended
-4464773,25,2026-01-13T19:30:00Z,2025,Round,352,434,Mainz 05,FC Heidenheim,2.0,1.0,2.0,1.0,Ended
 4464774,25,2026-01-13T19:30:00Z,2025,Round,341,332,Borussia Dortmund,Werder Bremen,3.0,0.0,3.0,0.0,Ended
+4464773,25,2026-01-13T19:30:00Z,2025,Round,352,434,Mainz 05,FC Heidenheim,2.0,1.0,2.0,1.0,Ended
 4464771,25,2026-01-14T17:30:00Z,2025,Round,339,359,Wolfsburg,St. Pauli,2.0,1.0,2.0,1.0,Ended
 4464769,25,2026-01-14T19:30:00Z,2025,Round,351,349,Hoffenheim,Borussia Mönchengladbach,5.0,1.0,5.0,1.0,Ended
 4464772,25,2026-01-14T19:30:00Z,2025,Round,7171,354,RB Leipzig,Freiburg,2.0,0.0,2.0,0.0,Ended
 4464767,25,2026-01-14T19:30:00Z,2025,Round,350,331,1. FC Köln,Bayern Munich,1.0,3.0,1.0,3.0,Ended
 4464768,25,2026-01-15T19:30:00Z,2025,Round,358,392,FC Augsburg,Union Berlin,1.0,1.0,1.0,1.0,Ended
 4464762,25,2026-01-16T19:30:00Z,2025,Round,332,337,Werder Bremen,Eintracht Frankfurt,3.0,3.0,3.0,3.0,Ended
-4464757,25,2026-01-17T14:30:00Z,2025,Round,334,349,Hamburger SV,Borussia Mönchengladbach,0.0,0.0,0.0,0.0,Ended
-4464758,25,2026-01-17T14:30:00Z,2025,Round,350,352,1. FC Köln,Mainz 05,2.0,1.0,2.0,1.0,Ended
-4464759,25,2026-01-17T14:30:00Z,2025,Round,351,333,Hoffenheim,Bayer Leverkusen,1.0,0.0,1.0,0.0,Ended
-4464761,25,2026-01-17T14:30:00Z,2025,Round,339,434,Wolfsburg,FC Heidenheim,1.0,1.0,1.0,1.0,Ended
 4464765,25,2026-01-17T14:30:00Z,2025,Round,341,359,Borussia Dortmund,St. Pauli,3.0,2.0,3.0,2.0,Ended
+4464761,25,2026-01-17T14:30:00Z,2025,Round,339,434,Wolfsburg,FC Heidenheim,1.0,1.0,1.0,1.0,Ended
+4464759,25,2026-01-17T14:30:00Z,2025,Round,351,333,Hoffenheim,Bayer Leverkusen,1.0,0.0,1.0,0.0,Ended
+4464758,25,2026-01-17T14:30:00Z,2025,Round,350,352,1. FC Köln,Mainz 05,2.0,1.0,2.0,1.0,Ended
+4464757,25,2026-01-17T14:30:00Z,2025,Round,334,349,Hamburger SV,Borussia Mönchengladbach,0.0,0.0,0.0,0.0,Ended
 4464763,25,2026-01-17T17:30:00Z,2025,Round,7171,331,RB Leipzig,Bayern Munich,1.0,5.0,1.0,5.0,Ended
 4464764,25,2026-01-18T14:30:00Z,2025,Round,338,392,Stuttgart,Union Berlin,1.0,1.0,1.0,1.0,Ended
 4464760,25,2026-01-18T16:30:00Z,2025,Round,358,354,FC Augsburg,Freiburg,2.0,2.0,2.0,2.0,Ended
 4464750,25,2026-01-23T19:30:00Z,2025,Round,359,334,St. Pauli,Hamburger SV,0.0,0.0,0.0,0.0,Ended
-4464748,25,2026-01-24T14:30:00Z,2025,Round,434,7171,FC Heidenheim,RB Leipzig,0.0,3.0,0.0,3.0,Ended
-4464752,25,2026-01-24T14:30:00Z,2025,Round,352,339,Mainz 05,Wolfsburg,3.0,1.0,3.0,1.0,Ended
+4464756,25,2026-01-24T14:30:00Z,2025,Round,331,358,Bayern Munich,FC Augsburg,1.0,2.0,1.0,2.0,Ended
 4464754,25,2026-01-24T14:30:00Z,2025,Round,337,351,Eintracht Frankfurt,Hoffenheim,1.0,3.0,1.0,3.0,Ended
 4464755,25,2026-01-24T14:30:00Z,2025,Round,333,332,Bayer Leverkusen,Werder Bremen,1.0,0.0,1.0,0.0,Ended
-4464756,25,2026-01-24T14:30:00Z,2025,Round,331,358,Bayern Munich,FC Augsburg,1.0,2.0,1.0,2.0,Ended
+4464752,25,2026-01-24T14:30:00Z,2025,Round,352,339,Mainz 05,Wolfsburg,3.0,1.0,3.0,1.0,Ended
+4464748,25,2026-01-24T14:30:00Z,2025,Round,434,7171,FC Heidenheim,RB Leipzig,0.0,3.0,0.0,3.0,Ended
 4464749,25,2026-01-24T17:30:00Z,2025,Round,392,341,Union Berlin,Borussia Dortmund,0.0,3.0,0.0,3.0,Ended
 4464751,25,2026-01-25T14:30:00Z,2025,Round,349,338,Borussia Mönchengladbach,Stuttgart,0.0,3.0,0.0,3.0,Ended
 4464753,25,2026-01-25T16:30:00Z,2025,Round,354,350,Freiburg,1. FC Köln,2.0,1.0,2.0,1.0,Ended
 4464776,25,2026-01-27T19:30:00Z,2025,Round,359,7171,St. Pauli,RB Leipzig,1.0,1.0,1.0,1.0,Ended
 4464779,25,2026-01-27T19:30:00Z,2025,Round,332,351,Werder Bremen,Hoffenheim,0.0,2.0,0.0,2.0,Ended
 4464740,25,2026-01-30T19:30:00Z,2025,Round,350,339,1. FC Köln,Wolfsburg,1.0,0.0,1.0,0.0,Ended
-4464741,25,2026-01-31T14:30:00Z,2025,Round,351,392,Hoffenheim,Union Berlin,3.0,1.0,3.0,1.0,Ended
-4464742,25,2026-01-31T14:30:00Z,2025,Round,358,359,FC Augsburg,St. Pauli,2.0,1.0,2.0,1.0,Ended
-4464744,25,2026-01-31T14:30:00Z,2025,Round,332,349,Werder Bremen,Borussia Mönchengladbach,1.0,1.0,1.0,1.0,Ended
-4464745,25,2026-01-31T14:30:00Z,2025,Round,7171,352,RB Leipzig,Mainz 05,1.0,2.0,1.0,2.0,Ended
 4464747,25,2026-01-31T14:30:00Z,2025,Round,337,333,Eintracht Frankfurt,Bayer Leverkusen,1.0,3.0,1.0,3.0,Ended
+4464745,25,2026-01-31T14:30:00Z,2025,Round,7171,352,RB Leipzig,Mainz 05,1.0,2.0,1.0,2.0,Ended
+4464742,25,2026-01-31T14:30:00Z,2025,Round,358,359,FC Augsburg,St. Pauli,2.0,1.0,2.0,1.0,Ended
+4464741,25,2026-01-31T14:30:00Z,2025,Round,351,392,Hoffenheim,Union Berlin,3.0,1.0,3.0,1.0,Ended
+4464744,25,2026-01-31T14:30:00Z,2025,Round,332,349,Werder Bremen,Borussia Mönchengladbach,1.0,1.0,1.0,1.0,Ended
 4464739,25,2026-01-31T17:30:00Z,2025,Round,334,331,Hamburger SV,Bayern Munich,2.0,2.0,2.0,2.0,Ended
 4464743,25,2026-02-01T14:30:00Z,2025,Round,338,354,Stuttgart,Freiburg,1.0,0.0,1.0,0.0,Ended
 4464746,25,2026-02-01T16:30:00Z,2025,Round,341,434,Borussia Dortmund,FC Heidenheim,3.0,2.0,3.0,2.0,Ended
 4464734,25,2026-02-06T19:30:00Z,2025,Round,392,337,Union Berlin,Eintracht Frankfurt,1.0,1.0,1.0,1.0,Ended
-4464729,25,2026-02-07T14:30:00Z,2025,Round,434,334,FC Heidenheim,Hamburger SV,0.0,2.0,0.0,2.0,Ended
-4464732,25,2026-02-07T14:30:00Z,2025,Round,359,338,St. Pauli,Stuttgart,2.0,1.0,2.0,1.0,Ended
-4464733,25,2026-02-07T14:30:00Z,2025,Round,339,341,Wolfsburg,Borussia Dortmund,1.0,2.0,1.0,2.0,Ended
 4464736,25,2026-02-07T14:30:00Z,2025,Round,352,358,Mainz 05,FC Augsburg,2.0,0.0,2.0,0.0,Ended
 4464737,25,2026-02-07T14:30:00Z,2025,Round,354,332,Freiburg,Werder Bremen,1.0,0.0,1.0,0.0,Ended
+4464733,25,2026-02-07T14:30:00Z,2025,Round,339,341,Wolfsburg,Borussia Dortmund,1.0,2.0,1.0,2.0,Ended
+4464729,25,2026-02-07T14:30:00Z,2025,Round,434,334,FC Heidenheim,Hamburger SV,0.0,2.0,0.0,2.0,Ended
+4464732,25,2026-02-07T14:30:00Z,2025,Round,359,338,St. Pauli,Stuttgart,2.0,1.0,2.0,1.0,Ended
 4464735,25,2026-02-07T17:30:00Z,2025,Round,349,333,Borussia Mönchengladbach,Bayer Leverkusen,1.0,1.0,1.0,1.0,Ended
 4464731,25,2026-02-08T14:30:00Z,2025,Round,350,7171,1. FC Köln,RB Leipzig,1.0,2.0,1.0,2.0,Ended
 4464738,25,2026-02-08T16:30:00Z,2025,Round,331,351,Bayern Munich,Hoffenheim,5.0,1.0,5.0,1.0,Ended
@@ -382,9 +382,9 @@ game_id,comp_id,fecha,temporada,ronda,home_id,away_id,home,away,hg,ag,hg90,ag90,
 4464723,25,2026-02-15T14:30:00Z,2025,Round,358,434,FC Augsburg,FC Heidenheim,1.0,0.0,1.0,0.0,Ended
 4464726,25,2026-02-15T16:30:00Z,2025,Round,7171,339,RB Leipzig,Wolfsburg,2.0,2.0,2.0,2.0,Ended
 4464718,25,2026-02-20T19:30:00Z,2025,Round,352,334,Mainz 05,Hamburger SV,1.0,1.0,1.0,1.0,Ended
-4464712,25,2026-02-21T14:30:00Z,2025,Round,350,351,1. FC Köln,Hoffenheim,2.0,2.0,2.0,2.0,Ended
 4464715,25,2026-02-21T14:30:00Z,2025,Round,392,333,Union Berlin,Bayer Leverkusen,1.0,0.0,1.0,0.0,Ended
 4464716,25,2026-02-21T14:30:00Z,2025,Round,339,358,Wolfsburg,FC Augsburg,2.0,3.0,2.0,3.0,Ended
+4464712,25,2026-02-21T14:30:00Z,2025,Round,350,351,1. FC Köln,Hoffenheim,2.0,2.0,2.0,2.0,Ended
 4464720,25,2026-02-21T14:30:00Z,2025,Round,331,337,Bayern Munich,Eintracht Frankfurt,3.0,2.0,3.0,2.0,Ended
 4464717,25,2026-02-21T17:30:00Z,2025,Round,7171,341,RB Leipzig,Borussia Dortmund,2.0,2.0,2.0,2.0,Ended
 4464719,25,2026-02-22T14:30:00Z,2025,Round,354,349,Freiburg,Borussia Mönchengladbach,2.0,1.0,2.0,1.0,Ended
@@ -401,11 +401,11 @@ game_id,comp_id,fecha,temporada,ronda,home_id,away_id,home,away,hg,ag,hg90,ag90,
 4464708,25,2026-03-01T18:30:00Z,2025,Round,334,7171,Hamburger SV,RB Leipzig,1.0,2.0,1.0,2.0,Ended
 4657298,25,2026-03-04T19:30:00Z,2025,Round,334,333,Hamburger SV,Bayer Leverkusen,0.0,1.0,0.0,1.0,Ended
 4464702,25,2026-03-06T19:30:00Z,2025,Round,331,349,Bayern Munich,Borussia Mönchengladbach,4.0,1.0,4.0,1.0,Ended
+4464700,25,2026-03-07T14:30:00Z,2025,Round,352,338,Mainz 05,Stuttgart,2.0,2.0,2.0,2.0,Ended
+4464699,25,2026-03-07T14:30:00Z,2025,Round,7171,358,RB Leipzig,FC Augsburg,2.0,1.0,2.0,1.0,Ended
+4464701,25,2026-03-07T14:30:00Z,2025,Round,354,333,Freiburg,Bayer Leverkusen,3.0,3.0,3.0,3.0,Ended
 4464695,25,2026-03-07T14:30:00Z,2025,Round,434,351,FC Heidenheim,Hoffenheim,2.0,4.0,2.0,4.0,Ended
 4464698,25,2026-03-07T14:30:00Z,2025,Round,339,334,Wolfsburg,Hamburger SV,1.0,2.0,1.0,2.0,Ended
-4464699,25,2026-03-07T14:30:00Z,2025,Round,7171,358,RB Leipzig,FC Augsburg,2.0,1.0,2.0,1.0,Ended
-4464700,25,2026-03-07T14:30:00Z,2025,Round,352,338,Mainz 05,Stuttgart,2.0,2.0,2.0,2.0,Ended
-4464701,25,2026-03-07T14:30:00Z,2025,Round,354,333,Freiburg,Bayer Leverkusen,3.0,3.0,3.0,3.0,Ended
 4464694,25,2026-03-07T17:30:00Z,2025,Round,350,341,1. FC Köln,Borussia Dortmund,1.0,2.0,1.0,2.0,Ended
 4464697,25,2026-03-08T14:30:00Z,2025,Round,359,337,St. Pauli,Eintracht Frankfurt,0.0,0.0,0.0,0.0,Ended
 4464696,25,2026-03-08T16:30:00Z,2025,Round,392,332,Union Berlin,Werder Bremen,1.0,4.0,1.0,4.0,Ended
@@ -455,58 +455,58 @@ game_id,comp_id,fecha,temporada,ronda,home_id,away_id,home,away,hg,ag,hg90,ag90,
 4464657,25,2026-04-19T15:30:00Z,2025,Round,331,338,Bayern Munich,Stuttgart,4.0,2.0,4.0,2.0,Ended
 4464652,25,2026-04-19T17:30:00Z,2025,Round,349,352,Borussia Mönchengladbach,Mainz 05,1.0,1.0,1.0,1.0,Ended
 4464646,25,2026-04-24T18:30:00Z,2025,Round,7171,392,RB Leipzig,Union Berlin,3.0,1.0,3.0,1.0,Ended
+4464643,25,2026-04-25T13:30:00Z,2025,Round,358,337,FC Augsburg,Eintracht Frankfurt,1.0,1.0,1.0,1.0,Ended
+4464641,25,2026-04-25T13:30:00Z,2025,Round,350,333,1. FC Köln,Bayer Leverkusen,1.0,2.0,1.0,2.0,Ended
 4464647,25,2026-04-25T13:30:00Z,2025,Round,352,331,Mainz 05,Bayern Munich,3.0,4.0,3.0,4.0,Ended
 4464644,25,2026-04-25T13:30:00Z,2025,Round,339,349,Wolfsburg,Borussia Mönchengladbach,0.0,0.0,0.0,0.0,Ended
 4464642,25,2026-04-25T13:30:00Z,2025,Round,434,359,FC Heidenheim,St. Pauli,2.0,0.0,2.0,0.0,Ended
-4464641,25,2026-04-25T13:30:00Z,2025,Round,350,333,1. FC Köln,Bayer Leverkusen,1.0,2.0,1.0,2.0,Ended
-4464643,25,2026-04-25T13:30:00Z,2025,Round,358,337,FC Augsburg,Eintracht Frankfurt,1.0,1.0,1.0,1.0,Ended
 4464639,25,2026-04-25T16:30:00Z,2025,Round,334,351,Hamburger SV,Hoffenheim,1.0,2.0,1.0,2.0,Ended
 4464645,25,2026-04-26T13:30:00Z,2025,Round,338,332,Stuttgart,Werder Bremen,1.0,1.0,1.0,1.0,Ended
 4464648,25,2026-04-26T15:30:00Z,2025,Round,341,354,Borussia Dortmund,Freiburg,4.0,0.0,4.0,0.0,Ended
+4464640,25,2026-05-02T13:30:00Z,2025,Round,331,434,Bayern Munich,FC Heidenheim,3.0,3.0,3.0,3.0,Ended
+4464637,25,2026-05-02T13:30:00Z,2025,Round,337,334,Eintracht Frankfurt,Hamburger SV,1.0,2.0,1.0,2.0,Ended
 4464631,25,2026-05-02T13:30:00Z,2025,Round,351,338,Hoffenheim,Stuttgart,3.0,3.0,3.0,3.0,Ended
 4464632,25,2026-05-02T13:30:00Z,2025,Round,392,350,Union Berlin,1. FC Köln,2.0,2.0,2.0,2.0,Ended
 4464636,25,2026-05-02T13:30:00Z,2025,Round,332,358,Werder Bremen,FC Augsburg,1.0,3.0,1.0,3.0,Ended
-4464637,25,2026-05-02T13:30:00Z,2025,Round,337,334,Eintracht Frankfurt,Hamburger SV,1.0,2.0,1.0,2.0,Ended
-4464640,25,2026-05-02T13:30:00Z,2025,Round,331,434,Bayern Munich,FC Heidenheim,3.0,3.0,3.0,3.0,Ended
 4464638,25,2026-05-02T16:30:00Z,2025,Round,333,7171,Bayer Leverkusen,RB Leipzig,4.0,1.0,4.0,1.0,Ended
 4464633,25,2026-05-03T13:30:00Z,2025,Round,359,352,St. Pauli,Mainz 05,1.0,2.0,1.0,2.0,Ended
 4464634,25,2026-05-03T15:30:00Z,2025,Round,349,341,Borussia Mönchengladbach,Borussia Dortmund,1.0,0.0,1.0,0.0,Ended
 4464635,25,2026-05-03T17:30:00Z,2025,Round,354,339,Freiburg,Wolfsburg,1.0,1.0,1.0,1.0,Ended
 4464630,25,2026-05-08T18:30:00Z,2025,Round,341,337,Borussia Dortmund,Eintracht Frankfurt,3.0,2.0,3.0,2.0,Ended
-4464628,25,2026-05-09T13:30:00Z,2025,Round,7171,359,RB Leipzig,St. Pauli,2.0,1.0,2.0,1.0,Ended
 4464627,25,2026-05-09T13:30:00Z,2025,Round,338,333,Stuttgart,Bayer Leverkusen,3.0,1.0,3.0,1.0,Ended
-4464624,25,2026-05-09T13:30:00Z,2025,Round,351,332,Hoffenheim,Werder Bremen,1.0,0.0,1.0,0.0,Ended
 4464625,25,2026-05-09T13:30:00Z,2025,Round,358,349,FC Augsburg,Borussia Mönchengladbach,3.0,1.0,3.0,1.0,Ended
+4464628,25,2026-05-09T13:30:00Z,2025,Round,7171,359,RB Leipzig,St. Pauli,2.0,1.0,2.0,1.0,Ended
+4464624,25,2026-05-09T13:30:00Z,2025,Round,351,332,Hoffenheim,Werder Bremen,1.0,0.0,1.0,0.0,Ended
 4464626,25,2026-05-09T16:30:00Z,2025,Round,339,331,Wolfsburg,Bayern Munich,0.0,1.0,0.0,1.0,Ended
 4464622,25,2026-05-10T13:30:00Z,2025,Round,334,354,Hamburger SV,Freiburg,3.0,2.0,3.0,2.0,Ended
 4464623,25,2026-05-10T15:30:00Z,2025,Round,350,434,1. FC Köln,FC Heidenheim,1.0,3.0,1.0,3.0,Ended
 4464629,25,2026-05-10T17:30:00Z,2025,Round,352,392,Mainz 05,Union Berlin,1.0,3.0,1.0,3.0,Ended
-4464615,25,2026-05-16T13:30:00Z,2025,Round,359,339,St. Pauli,Wolfsburg,1.0,3.0,1.0,3.0,Ended
-4464613,25,2026-05-16T13:30:00Z,2025,Round,434,352,FC Heidenheim,Mainz 05,0.0,2.0,0.0,2.0,Ended
-4464614,25,2026-05-16T13:30:00Z,2025,Round,392,358,Union Berlin,FC Augsburg,4.0,0.0,4.0,0.0,Ended
-4464616,25,2026-05-16T13:30:00Z,2025,Round,331,350,Bayern Munich,1. FC Köln,5.0,1.0,5.0,1.0,Ended
-4464617,25,2026-05-16T13:30:00Z,2025,Round,333,334,Bayer Leverkusen,Hamburger SV,1.0,1.0,1.0,1.0,Ended
 4464618,25,2026-05-16T13:30:00Z,2025,Round,349,351,Borussia Mönchengladbach,Hoffenheim,4.0,0.0,4.0,0.0,Ended
-4464619,25,2026-05-16T13:30:00Z,2025,Round,332,341,Werder Bremen,Borussia Dortmund,0.0,2.0,0.0,2.0,Ended
-4464620,25,2026-05-16T13:30:00Z,2025,Round,354,7171,Freiburg,RB Leipzig,4.0,1.0,4.0,1.0,Ended
 4464621,25,2026-05-16T13:30:00Z,2025,Round,337,338,Eintracht Frankfurt,Stuttgart,2.0,2.0,2.0,2.0,Ended
+4464620,25,2026-05-16T13:30:00Z,2025,Round,354,7171,Freiburg,RB Leipzig,4.0,1.0,4.0,1.0,Ended
+4464619,25,2026-05-16T13:30:00Z,2025,Round,332,341,Werder Bremen,Borussia Dortmund,0.0,2.0,0.0,2.0,Ended
+4464616,25,2026-05-16T13:30:00Z,2025,Round,331,350,Bayern Munich,1. FC Köln,5.0,1.0,5.0,1.0,Ended
+4464614,25,2026-05-16T13:30:00Z,2025,Round,392,358,Union Berlin,FC Augsburg,4.0,0.0,4.0,0.0,Ended
+4464613,25,2026-05-16T13:30:00Z,2025,Round,434,352,FC Heidenheim,Mainz 05,0.0,2.0,0.0,2.0,Ended
+4464615,25,2026-05-16T13:30:00Z,2025,Round,359,339,St. Pauli,Wolfsburg,1.0,3.0,1.0,3.0,Ended
+4464617,25,2026-05-16T13:30:00Z,2025,Round,333,334,Bayer Leverkusen,Hamburger SV,1.0,1.0,1.0,1.0,Ended
 4715784,25,2026-05-21T18:30:00Z,2025,Round,339,366,Wolfsburg,SC Paderborn 07,0.0,0.0,0.0,0.0,Ended
 4715786,25,2026-05-25T18:30:00Z,2025,Round,366,339,SC Paderborn 07,Wolfsburg,2.0,1.0,1.0,1.0,After ET
 4755425,25,2026-08-28T18:30:00Z,2026,Round,331,338,Bayern Munich,Stuttgart,5.0,1.0,5.0,1.0,Ended
-4755418,25,2026-08-29T13:30:00Z,2026,Round,350,351,1. FC Köln,Hoffenheim,3.0,2.0,3.0,2.0,Ended
-4755423,25,2026-08-29T13:30:00Z,2026,Round,7171,349,RB Leipzig,Borussia Mönchengladbach,3.0,0.0,3.0,0.0,Ended
-4755420,25,2026-08-29T13:30:00Z,2026,Round,352,366,Mainz 05,SC Paderborn 07,0.0,0.0,0.0,0.0,Ended
-4755417,25,2026-08-29T13:30:00Z,2026,Round,418,333,SV 07 Elversberg,Bayer Leverkusen,3.0,2.0,3.0,2.0,Ended
 4755419,25,2026-08-29T13:30:00Z,2026,Round,392,337,Union Berlin,Eintracht Frankfurt,3.0,3.0,3.0,3.0,Ended
+4755417,25,2026-08-29T13:30:00Z,2026,Round,418,333,SV 07 Elversberg,Bayer Leverkusen,3.0,2.0,3.0,2.0,Ended
+4755423,25,2026-08-29T13:30:00Z,2026,Round,7171,349,RB Leipzig,Borussia Mönchengladbach,3.0,0.0,3.0,0.0,Ended
+4755418,25,2026-08-29T13:30:00Z,2026,Round,350,351,1. FC Köln,Hoffenheim,3.0,2.0,3.0,2.0,Ended
+4755420,25,2026-08-29T13:30:00Z,2026,Round,352,366,Mainz 05,SC Paderborn 07,0.0,0.0,0.0,0.0,Ended
 4755424,25,2026-08-29T16:30:00Z,2026,Round,341,334,Borussia Dortmund,Hamburger SV,2.0,0.0,2.0,0.0,Ended
 4755422,25,2026-08-30T13:30:00Z,2026,Round,354,332,Freiburg,Werder Bremen,4.0,1.0,4.0,1.0,Ended
 4755421,25,2026-08-30T15:30:00Z,2026,Round,358,335,FC Augsburg,Schalke 04,3.0,0.0,3.0,0.0,Ended
 4755416,25,2026-09-04T18:30:00Z,2026,Round,338,350,Stuttgart,1. FC Köln,4.0,1.0,4.0,1.0,Ended
+4755415,25,2026-09-05T13:30:00Z,2026,Round,351,341,Hoffenheim,Borussia Dortmund,2.0,3.0,2.0,3.0,Ended
+4755412,25,2026-09-05T13:30:00Z,2026,Round,349,418,Borussia Mönchengladbach,SV 07 Elversberg,3.0,4.0,3.0,4.0,Ended
 4755414,25,2026-09-05T13:30:00Z,2026,Round,333,392,Bayer Leverkusen,Union Berlin,4.0,0.0,4.0,0.0,Ended
 4755408,25,2026-09-05T13:30:00Z,2026,Round,366,354,SC Paderborn 07,Freiburg,0.0,1.0,0.0,1.0,Ended
 4755410,25,2026-09-05T13:30:00Z,2026,Round,332,7171,Werder Bremen,RB Leipzig,3.0,1.0,3.0,1.0,Ended
-4755412,25,2026-09-05T13:30:00Z,2026,Round,349,418,Borussia Mönchengladbach,SV 07 Elversberg,3.0,4.0,3.0,4.0,Ended
-4755415,25,2026-09-05T13:30:00Z,2026,Round,351,341,Hoffenheim,Borussia Dortmund,2.0,3.0,2.0,3.0,Ended
 4755409,25,2026-09-05T16:30:00Z,2026,Round,335,331,Schalke 04,Bayern Munich,0.0,0.0,0.0,0.0,Ended
 4755411,25,2026-09-06T13:30:00Z,2026,Round,334,352,Hamburger SV,Mainz 05,0.0,5.0,0.0,5.0,Ended
 4755413,25,2026-09-06T15:30:00Z,2026,Round,337,358,Eintracht Frankfurt,FC Augsburg,1.0,4.0,1.0,4.0,Ended
@@ -520,92 +520,101 @@ game_id,comp_id,fecha,temporada,ronda,home_id,away_id,home,away,hg,ag,hg90,ag90,
 4755406,25,2026-09-13T13:30:00Z,2026,Round,7171,334,RB Leipzig,Hamburger SV,5.0,0.0,5.0,0.0,Ended
 4755399,25,2026-09-13T15:30:00Z,2026,Round,418,331,SV 07 Elversberg,Bayern Munich,1.0,2.0,1.0,2.0,Ended
 4755398,25,2026-09-18T18:30:00Z,2026,Round,331,392,Bayern Munich,Union Berlin,7.0,0.0,7.0,0.0,Ended
+4755395,25,2026-09-19T13:30:00Z,2026,Round,337,354,Eintracht Frankfurt,Freiburg,2.0,2.0,2.0,2.0,Ended
+4755394,25,2026-09-19T13:30:00Z,2026,Round,349,352,Borussia Mönchengladbach,Mainz 05,3.0,4.0,3.0,4.0,Ended
 4755392,25,2026-09-19T13:30:00Z,2026,Round,332,358,Werder Bremen,FC Augsburg,3.0,2.0,3.0,2.0,Ended
 4755393,25,2026-09-19T13:30:00Z,2026,Round,334,350,Hamburger SV,1. FC Köln,2.0,1.0,2.0,1.0,Ended
-4755394,25,2026-09-19T13:30:00Z,2026,Round,349,352,Borussia Mönchengladbach,Mainz 05,3.0,4.0,3.0,4.0,Ended
-4755395,25,2026-09-19T13:30:00Z,2026,Round,337,354,Eintracht Frankfurt,Freiburg,2.0,2.0,2.0,2.0,Ended
 4755397,25,2026-09-19T16:30:00Z,2026,Round,338,341,Stuttgart,Borussia Dortmund,0.0,1.0,0.0,1.0,Ended
 4755396,25,2026-09-20T13:30:00Z,2026,Round,333,7171,Bayer Leverkusen,RB Leipzig,2.0,0.0,2.0,0.0,Ended
 4755391,25,2026-09-20T15:30:00Z,2026,Round,335,418,Schalke 04,SV 07 Elversberg,0.0,0.0,0.0,0.0,Ended
 4755390,25,2026-09-20T17:30:00Z,2026,Round,366,351,SC Paderborn 07,Hoffenheim,3.0,1.0,3.0,1.0,Ended
 4755389,25,2026-10-09T18:30:00Z,2026,Round,341,332,Borussia Dortmund,Werder Bremen,2.0,2.0,2.0,2.0,Ended
 4755387,25,2026-10-10T13:30:00Z,2026,Round,351,334,Hoffenheim,Hamburger SV,2.0,3.0,2.0,3.0,Ended
-4755384,25,2026-10-10T13:30:00Z,2026,Round,352,333,Mainz 05,Bayer Leverkusen,3.0,4.0,3.0,4.0,Ended
 4755385,25,2026-10-10T13:30:00Z,2026,Round,358,331,FC Augsburg,Bayern Munich,2.0,2.0,2.0,2.0,Ended
 4755383,25,2026-10-10T13:30:00Z,2026,Round,392,418,Union Berlin,SV 07 Elversberg,1.0,0.0,1.0,0.0,Ended
 4755381,25,2026-10-10T13:30:00Z,2026,Round,366,338,SC Paderborn 07,Stuttgart,0.0,2.0,0.0,2.0,Ended
+4755384,25,2026-10-10T13:30:00Z,2026,Round,352,333,Mainz 05,Bayer Leverkusen,3.0,4.0,3.0,4.0,Ended
 4755388,25,2026-10-10T16:30:00Z,2026,Round,7171,337,RB Leipzig,Eintracht Frankfurt,6.0,0.0,6.0,0.0,Ended
 4755382,25,2026-10-11T13:30:00Z,2026,Round,350,349,1. FC Köln,Borussia Mönchengladbach,2.0,1.0,2.0,1.0,Ended
 4755386,25,2026-10-11T15:30:00Z,2026,Round,354,335,Freiburg,Schalke 04,2.0,1.0,2.0,1.0,Ended
 4755378,25,2026-10-16T18:30:00Z,2026,Round,337,350,Eintracht Frankfurt,1. FC Köln,1.0,0.0,1.0,0.0,Ended
 4755377,25,2026-10-17T13:30:00Z,2026,Round,392,341,Union Berlin,Borussia Dortmund,0.0,0.0,0.0,0.0,Ended
-4755375,25,2026-10-17T13:30:00Z,2026,Round,334,338,Hamburger SV,Stuttgart,1.0,0.0,1.0,0.0,Ended
 4755374,25,2026-10-17T13:30:00Z,2026,Round,332,366,Werder Bremen,SC Paderborn 07,2.0,2.0,2.0,2.0,Ended
-4755373,25,2026-10-17T13:30:00Z,2026,Round,335,352,Schalke 04,Mainz 05,0.0,1.0,0.0,1.0,Ended
+4755375,25,2026-10-17T13:30:00Z,2026,Round,334,338,Hamburger SV,Stuttgart,1.0,0.0,1.0,0.0,Ended
 4755372,25,2026-10-17T13:30:00Z,2026,Round,418,358,SV 07 Elversberg,FC Augsburg,4.0,3.0,4.0,3.0,Ended
+4755373,25,2026-10-17T13:30:00Z,2026,Round,335,352,Schalke 04,Mainz 05,0.0,1.0,0.0,1.0,Ended
 4755380,25,2026-10-17T16:30:00Z,2026,Round,331,7171,Bayern Munich,RB Leipzig,6.0,1.0,6.0,1.0,Ended
 4755379,25,2026-10-18T13:30:00Z,2026,Round,333,354,Bayer Leverkusen,Freiburg,2.0,1.0,2.0,1.0,Ended
 4755376,25,2026-10-18T15:30:00Z,2026,Round,349,351,Borussia Mönchengladbach,Hoffenheim,1.0,2.0,1.0,2.0,Ended
 4755369,25,2026-10-23T18:30:00Z,2026,Round,338,349,Stuttgart,Borussia Mönchengladbach,2.0,3.0,2.0,3.0,Ended
 4755370,25,2026-10-24T13:30:00Z,2026,Round,7171,418,RB Leipzig,SV 07 Elversberg,4.0,0.0,4.0,0.0,Ended
-4755365,25,2026-10-24T13:30:00Z,2026,Round,352,332,Mainz 05,Werder Bremen,2.0,3.0,2.0,3.0,Ended
 4755366,25,2026-10-24T13:30:00Z,2026,Round,358,392,FC Augsburg,Union Berlin,1.0,1.0,1.0,1.0,Ended
-4755362,25,2026-10-24T13:30:00Z,2026,Round,366,334,SC Paderborn 07,Hamburger SV,1.0,0.0,1.0,0.0,Ended
+4755365,25,2026-10-24T13:30:00Z,2026,Round,352,332,Mainz 05,Werder Bremen,2.0,3.0,2.0,3.0,Ended
 4755363,25,2026-10-24T13:30:00Z,2026,Round,350,335,1. FC Köln,Schalke 04,0.0,0.0,0.0,0.0,Ended
+4755362,25,2026-10-24T13:30:00Z,2026,Round,366,334,SC Paderborn 07,Hamburger SV,1.0,0.0,1.0,0.0,Ended
 4755371,25,2026-10-24T16:30:00Z,2026,Round,341,337,Borussia Dortmund,Eintracht Frankfurt,1.0,0.0,1.0,0.0,Ended
 4755368,25,2026-10-25T14:30:00Z,2026,Round,351,333,Hoffenheim,Bayer Leverkusen,3.0,0.0,3.0,0.0,Ended
 4755367,25,2026-10-25T16:30:00Z,2026,Round,354,331,Freiburg,Bayern Munich,1.0,3.0,1.0,3.0,Ended
 4755354,25,2026-10-30T19:30:00Z,2026,Round,418,352,SV 07 Elversberg,Mainz 05,4.0,1.0,4.0,1.0,Ended
+4755361,25,2026-10-31T14:30:00Z,2026,Round,333,338,Bayer Leverkusen,Stuttgart,2.0,4.0,2.0,4.0,Ended
+4755357,25,2026-10-31T14:30:00Z,2026,Round,349,366,Borussia Mönchengladbach,SC Paderborn 07,0.0,0.0,0.0,0.0,Ended
 4755359,25,2026-10-31T14:30:00Z,2026,Round,358,354,FC Augsburg,Freiburg,1.0,2.0,1.0,2.0,Ended
 4755355,25,2026-10-31T14:30:00Z,2026,Round,335,7171,Schalke 04,RB Leipzig,0.0,2.0,0.0,2.0,Ended
 4755356,25,2026-10-31T14:30:00Z,2026,Round,332,351,Werder Bremen,Hoffenheim,2.0,0.0,2.0,0.0,Ended
-4755357,25,2026-10-31T14:30:00Z,2026,Round,349,366,Borussia Mönchengladbach,SC Paderborn 07,0.0,0.0,0.0,0.0,Ended
-4755361,25,2026-10-31T14:30:00Z,2026,Round,333,338,Bayer Leverkusen,Stuttgart,2.0,4.0,2.0,4.0,Ended
 4755364,25,2026-10-31T17:30:00Z,2026,Round,331,341,Bayern Munich,Borussia Dortmund,2.0,2.0,2.0,2.0,Ended
 4755358,25,2026-11-01T14:30:00Z,2026,Round,392,350,Union Berlin,1. FC Köln,1.0,1.0,1.0,1.0,Ended
 4755360,25,2026-11-01T16:30:00Z,2026,Round,337,334,Eintracht Frankfurt,Hamburger SV,3.0,1.0,3.0,1.0,Ended
 4755347,25,2026-11-06T19:30:00Z,2026,Round,334,349,Hamburger SV,Borussia Mönchengladbach,3.0,1.0,3.0,1.0,Ended
+4755353,25,2026-11-07T14:30:00Z,2026,Round,341,418,Borussia Dortmund,SV 07 Elversberg,2.0,1.0,2.0,1.0,Ended
+4755345,25,2026-11-07T14:30:00Z,2026,Round,366,337,SC Paderborn 07,Eintracht Frankfurt,2.0,2.0,2.0,2.0,Ended
 4755348,25,2026-11-07T14:30:00Z,2026,Round,352,331,Mainz 05,Bayern Munich,1.0,2.0,1.0,2.0,Ended
 4755352,25,2026-11-07T14:30:00Z,2026,Round,7171,358,RB Leipzig,FC Augsburg,5.0,2.0,5.0,2.0,Ended
-4755345,25,2026-11-07T14:30:00Z,2026,Round,366,337,SC Paderborn 07,Eintracht Frankfurt,2.0,2.0,2.0,2.0,Ended
-4755353,25,2026-11-07T14:30:00Z,2026,Round,341,418,Borussia Dortmund,SV 07 Elversberg,2.0,1.0,2.0,1.0,Ended
 4755351,25,2026-11-07T17:30:00Z,2026,Round,338,332,Stuttgart,Werder Bremen,1.0,0.0,1.0,0.0,Ended
 4755346,25,2026-11-08T14:30:00Z,2026,Round,350,333,1. FC Köln,Bayer Leverkusen,1.0,2.0,1.0,2.0,Ended
 4755349,25,2026-11-08T16:30:00Z,2026,Round,354,392,Freiburg,Union Berlin,2.0,0.0,2.0,0.0,Ended
 4755350,25,2026-11-08T18:30:00Z,2026,Round,351,335,Hoffenheim,Schalke 04,2.0,1.0,2.0,1.0,Ended
 4755344,25,2026-11-20T19:30:00Z,2026,Round,331,350,Bayern Munich,1. FC Köln,1.0,1.0,1.0,1.0,Ended
-4755342,25,2026-11-21T14:30:00Z,2026,Round,337,351,Eintracht Frankfurt,Hoffenheim,1.0,0.0,1.0,0.0,Ended
 4755340,25,2026-11-21T14:30:00Z,2026,Round,392,7171,Union Berlin,RB Leipzig,1.0,5.0,1.0,5.0,Ended
-4755343,25,2026-11-21T14:30:00Z,2026,Round,333,366,Bayer Leverkusen,SC Paderborn 07,4.0,0.0,4.0,0.0,Ended
+4755342,25,2026-11-21T14:30:00Z,2026,Round,337,351,Eintracht Frankfurt,Hoffenheim,1.0,0.0,1.0,0.0,Ended
 4755336,25,2026-11-21T14:30:00Z,2026,Round,418,354,SV 07 Elversberg,Freiburg,0.0,1.0,0.0,1.0,Ended
 4755339,25,2026-11-21T14:30:00Z,2026,Round,349,341,Borussia Mönchengladbach,Borussia Dortmund,0.0,1.0,0.0,1.0,Ended
+4755343,25,2026-11-21T14:30:00Z,2026,Round,333,366,Bayer Leverkusen,SC Paderborn 07,4.0,0.0,4.0,0.0,Ended
 4755337,25,2026-11-21T17:30:00Z,2026,Round,335,338,Schalke 04,Stuttgart,0.0,0.0,0.0,0.0,Ended
 4755341,25,2026-11-22T14:30:00Z,2026,Round,358,352,FC Augsburg,Mainz 05,3.0,1.0,3.0,1.0,Ended
 4755338,25,2026-11-22T16:30:00Z,2026,Round,332,334,Werder Bremen,Hamburger SV,4.0,0.0,4.0,0.0,Ended
 4755327,25,2026-11-27T19:30:00Z,2026,Round,332,349,Werder Bremen,Borussia Mönchengladbach,3.0,3.0,3.0,3.0,Ended
-4755330,25,2026-11-28T14:30:00Z,2026,Round,334,331,Hamburger SV,Bayern Munich,0.0,0.0,0.0,0.0,Ended
 4755328,25,2026-11-28T14:30:00Z,2026,Round,366,335,SC Paderborn 07,Schalke 04,8.0,1.0,8.0,1.0,Ended
 4755329,25,2026-11-28T14:30:00Z,2026,Round,350,418,1. FC Köln,SV 07 Elversberg,5.0,0.0,5.0,0.0,Ended
+4755330,25,2026-11-28T14:30:00Z,2026,Round,334,331,Hamburger SV,Bayern Munich,0.0,0.0,0.0,0.0,Ended
 4755331,25,2026-11-28T14:30:00Z,2026,Round,352,392,Mainz 05,Union Berlin,2.0,1.0,2.0,1.0,Ended
 4755333,25,2026-11-28T17:30:00Z,2026,Round,338,337,Stuttgart,Eintracht Frankfurt,2.0,2.0,2.0,2.0,Ended
 4755334,25,2026-11-29T14:30:00Z,2026,Round,354,7171,Freiburg,RB Leipzig,2.0,2.0,2.0,2.0,Ended
 4755332,25,2026-11-29T16:30:00Z,2026,Round,351,358,Hoffenheim,FC Augsburg,0.0,4.0,0.0,4.0,Ended
 4755335,25,2026-11-29T18:30:00Z,2026,Round,341,333,Borussia Dortmund,Bayer Leverkusen,1.0,2.0,1.0,2.0,Ended
 4755326,25,2026-12-04T19:30:00Z,2026,Round,331,366,Bayern Munich,SC Paderborn 07,1.0,0.0,1.0,0.0,Ended
-4755324,25,2026-12-05T14:30:00Z,2026,Round,333,349,Bayer Leverkusen,Borussia Mönchengladbach,3.0,1.0,3.0,1.0,Ended
-4755323,25,2026-12-05T14:30:00Z,2026,Round,354,351,Freiburg,Hoffenheim,1.0,1.0,1.0,1.0,Ended
-4755325,25,2026-12-05T14:30:00Z,2026,Round,7171,352,RB Leipzig,Mainz 05,1.0,3.0,1.0,3.0,Ended
 4755320,25,2026-12-05T14:30:00Z,2026,Round,392,334,Union Berlin,Hamburger SV,1.0,2.0,1.0,2.0,Ended
 4755321,25,2026-12-05T14:30:00Z,2026,Round,358,350,FC Augsburg,1. FC Köln,2.0,0.0,2.0,0.0,Ended
+4755323,25,2026-12-05T14:30:00Z,2026,Round,354,351,Freiburg,Hoffenheim,1.0,1.0,1.0,1.0,Ended
+4755324,25,2026-12-05T14:30:00Z,2026,Round,333,349,Bayer Leverkusen,Borussia Mönchengladbach,3.0,1.0,3.0,1.0,Ended
+4755325,25,2026-12-05T14:30:00Z,2026,Round,7171,352,RB Leipzig,Mainz 05,1.0,3.0,1.0,3.0,Ended
 4755322,25,2026-12-05T17:30:00Z,2026,Round,337,332,Eintracht Frankfurt,Werder Bremen,2.0,1.0,2.0,1.0,Ended
 4755318,25,2026-12-06T14:30:00Z,2026,Round,335,341,Schalke 04,Borussia Dortmund,0.0,1.0,0.0,1.0,Ended
 4755319,25,2026-12-06T16:30:00Z,2026,Round,418,338,SV 07 Elversberg,Stuttgart,5.0,2.0,5.0,2.0,Ended
 4755312,25,2026-12-11T19:30:00Z,2026,Round,334,335,Hamburger SV,Schalke 04,1.0,3.0,1.0,3.0,Ended
-4755316,25,2026-12-12T14:30:00Z,2026,Round,338,392,Stuttgart,Union Berlin,2.0,1.0,2.0,1.0,Ended
 4755308,25,2026-12-12T14:30:00Z,2026,Round,366,418,SC Paderborn 07,SV 07 Elversberg,1.0,4.0,1.0,4.0,Ended
 4755311,25,2026-12-12T14:30:00Z,2026,Round,350,7171,1. FC Köln,RB Leipzig,4.0,1.0,4.0,1.0,Ended
+4755316,25,2026-12-12T14:30:00Z,2026,Round,338,392,Stuttgart,Union Berlin,2.0,1.0,2.0,1.0,Ended
 4755317,25,2026-12-12T14:30:00Z,2026,Round,341,358,Borussia Dortmund,FC Augsburg,4.0,2.0,4.0,2.0,Ended
 4755313,25,2026-12-12T17:30:00Z,2026,Round,349,337,Borussia Mönchengladbach,Eintracht Frankfurt,2.0,2.0,2.0,2.0,Ended
 4755314,25,2026-12-13T14:30:00Z,2026,Round,352,354,Mainz 05,Freiburg,1.0,4.0,1.0,4.0,Ended
 4755315,25,2026-12-13T16:30:00Z,2026,Round,351,331,Hoffenheim,Bayern Munich,3.0,1.0,3.0,1.0,Ended
 4755310,25,2026-12-13T18:30:00Z,2026,Round,332,333,Werder Bremen,Bayer Leverkusen,0.0,3.0,0.0,3.0,Ended
+4755309,25,2026-12-18T19:30:00Z,2026,Round,331,332,Bayern Munich,Werder Bremen,2.0,0.0,2.0,0.0,Ended
+4755300,25,2026-12-19T14:30:00Z,2026,Round,418,334,SV 07 Elversberg,Hamburger SV,1.0,1.0,1.0,1.0,Ended
+4755303,25,2026-12-19T14:30:00Z,2026,Round,352,350,Mainz 05,1. FC Köln,2.0,2.0,2.0,2.0,Ended
+4755304,25,2026-12-19T14:30:00Z,2026,Round,358,366,FC Augsburg,SC Paderborn 07,3.0,2.0,3.0,2.0,Ended
+4755306,25,2026-12-19T14:30:00Z,2026,Round,333,337,Bayer Leverkusen,Eintracht Frankfurt,4.0,1.0,4.0,1.0,Ended
+4755307,25,2026-12-19T17:30:00Z,2026,Round,7171,341,RB Leipzig,Borussia Dortmund,2.0,0.0,2.0,0.0,Ended
+4755305,25,2026-12-20T14:30:00Z,2026,Round,354,338,Freiburg,Stuttgart,2.0,1.0,2.0,1.0,Ended
+4755302,25,2026-12-20T16:30:00Z,2026,Round,392,351,Union Berlin,Hoffenheim,1.0,5.0,1.0,5.0,Ended
+4755301,25,2026-12-20T18:30:00Z,2026,Round,335,349,Schalke 04,Borussia Mönchengladbach,2.0,1.0,2.0,1.0,Ended

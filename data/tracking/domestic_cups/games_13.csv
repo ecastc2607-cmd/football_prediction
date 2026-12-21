@@ -6,8 +6,8 @@ game_id,comp_id,fecha,temporada,ronda,home_id,away_id,home,away,hg,ag,hg90,ag90,
 4310276,13,2025-01-04T15:30:00Z,2024,Round,160,143,Tenerife,Osasuna,1.0,2.0,1.0,2.0,Ended
 4310278,13,2025-01-04T16:30:00Z,2024,Round,138,135,Almeria,Sevilla,4.0,1.0,4.0,1.0,Ended
 4310138,13,2025-01-04T18:00:00Z,2024,Round,17917,132,UD Barbastro,FC Barcelona,0.0,4.0,0.0,4.0,Ended
-4310140,13,2025-01-04T20:30:00Z,2024,Round,6184,134,Marbella,Atletico Madrid,0.0,1.0,0.0,1.0,Ended
 4310142,13,2025-01-04T20:30:00Z,2024,Round,7813,144,UD Logrones,Athletic Bilbao,0.0,0.0,0.0,0.0,After Penalties
+4310140,13,2025-01-04T20:30:00Z,2024,Round,6184,134,Marbella,Atletico Madrid,0.0,1.0,0.0,1.0,Ended
 4310143,13,2025-01-05T11:00:00Z,2024,Round,55569,141,Ourense CF,Real Valladolid,3.0,2.0,3.0,2.0,Ended
 4310274,13,2025-01-05T11:00:00Z,2024,Round,156,167,Elche,Las Palmas,4.0,0.0,4.0,0.0,Ended
 4310141,13,2025-01-05T14:30:00Z,2024,Round,201,154,Ponferradina,Real Sociedad,0.0,2.0,0.0,2.0,Ended
@@ -16,8 +16,8 @@ game_id,comp_id,fecha,temporada,ronda,home_id,away_id,home,away,hg,ag,hg90,ag90,
 4310139,13,2025-01-06T18:00:00Z,2024,Round,17992,131,Deportiva Minera,Real Madrid,0.0,5.0,0.0,5.0,Ended
 4310275,13,2025-01-07T20:00:00Z,2024,Round,18086,139,CD Eldense,Valencia,0.0,2.0,0.0,2.0,Ended
 4338616,13,2025-01-14T20:00:00Z,2024,Round,55569,139,Ourense CF,Valencia,0.0,2.0,0.0,2.0,Ended
-4338615,13,2025-01-15T18:30:00Z,2024,Round,178,140,Pontevedra,Getafe,0.0,1.0,0.0,1.0,Ended
 4338617,13,2025-01-15T18:30:00Z,2024,Round,138,9242,Almeria,CD Leganés,2.0,3.0,2.0,3.0,Ended
+4338615,13,2025-01-15T18:30:00Z,2024,Round,178,140,Pontevedra,Getafe,0.0,1.0,0.0,1.0,Ended
 4338620,13,2025-01-15T20:00:00Z,2024,Round,132,146,FC Barcelona,Real Betis,5.0,1.0,5.0,1.0,Ended
 4338618,13,2025-01-15T20:30:00Z,2024,Round,156,134,Elche,Atletico Madrid,0.0,4.0,0.0,4.0,Ended
 4338621,13,2025-01-16T18:30:00Z,2024,Round,154,174,Real Sociedad,Rayo Vallecano,3.0,1.0,3.0,1.0,Ended
@@ -50,30 +50,31 @@ game_id,comp_id,fecha,temporada,ronda,home_id,away_id,home,away,hg,ag,hg90,ag90,
 4589029,13,2025-10-04T16:00:00Z,2025,Round,49346,84065,Los Garres,Manises,4.0,0.0,2.0,0.0,After ET
 4590274,13,2025-10-04T16:00:00Z,2025,Round,43874,91695,Yuncos,CF Campanario,2.0,0.0,2.0,0.0,Ended
 4590273,13,2025-10-04T16:30:00Z,2025,Round,18042,91696,Ud Maracena,Sporting de Ceuta,2.0,0.0,2.0,0.0,Ended
-4589027,13,2025-10-28T18:00:00Z,2025,Round,9862,175,CD Constancia,Girona,2.0,3.0,1.0,1.0,After ET
 4588868,13,2025-10-28T18:00:00Z,2025,Round,55569,193,Ourense CF,Real Oviedo,4.0,2.0,2.0,2.0,After ET
 4588932,13,2025-10-28T18:00:00Z,2025,Round,18058,180,Atlético Tordesillas,Burgos CF,1.0,2.0,1.0,1.0,After ET
+4589027,13,2025-10-28T18:00:00Z,2025,Round,9862,175,CD Constancia,Girona,2.0,3.0,1.0,1.0,After ET
 4588870,13,2025-10-28T18:30:00Z,2025,Round,18154,166,UP Langreo,Racing Ferrol,0.0,0.0,0.0,0.0,After Penalties
 4588914,13,2025-10-28T18:30:00Z,2025,Round,9866,137,SD Logrones,Racing Santander,0.0,4.0,0.0,4.0,Ended
 4588920,13,2025-10-28T18:30:00Z,2025,Round,10166,163,UCAM Murcia,Cadiz CF,1.0,3.0,1.0,3.0,Ended
-4588874,13,2025-10-28T19:00:00Z,2025,Round,14251,6347,CD Tropezón,Cultural Leonesa,1.0,3.0,1.0,3.0,Ended
-4588910,13,2025-10-28T19:00:00Z,2025,Round,18084,170,UD San Fernando,Albacete,0.0,3.0,0.0,3.0,Ended
-4588913,13,2025-10-28T19:00:00Z,2025,Round,18068,17901,Rayo Majadahonda,CF Talavera De La Reina,1.0,4.0,1.0,4.0,Ended
-4588926,13,2025-10-28T19:00:00Z,2025,Round,8577,9259,Guadalajara,Polideportivo Cacereno,2.0,1.0,2.0,1.0,Ended
-4588990,13,2025-10-28T19:00:00Z,2025,Round,18042,139,Ud Maracena,Valencia,0.0,5.0,0.0,5.0,Ended
 4588994,13,2025-10-28T19:00:00Z,2025,Round,91677,140,Inter Valdemoro,Getafe,0.0,11.0,0.0,11.0,Ended
 4589026,13,2025-10-28T19:00:00Z,2025,Round,49367,159,Roda,Granada,1.0,5.0,1.0,5.0,Ended
+4588926,13,2025-10-28T19:00:00Z,2025,Round,8577,9259,Guadalajara,Polideportivo Cacereno,2.0,1.0,2.0,1.0,Ended
+4588990,13,2025-10-28T19:00:00Z,2025,Round,18042,139,Ud Maracena,Valencia,0.0,5.0,0.0,5.0,Ended
+4588910,13,2025-10-28T19:00:00Z,2025,Round,18084,170,UD San Fernando,Albacete,0.0,3.0,0.0,3.0,Ended
+4588874,13,2025-10-28T19:00:00Z,2025,Round,14251,6347,CD Tropezón,Cultural Leonesa,1.0,3.0,1.0,3.0,Ended
+4588913,13,2025-10-28T19:00:00Z,2025,Round,18068,17901,Rayo Majadahonda,CF Talavera De La Reina,1.0,4.0,1.0,4.0,Ended
 4588865,13,2025-10-28T19:30:00Z,2025,Round,17923,176,Utebo FC,SD Huesca,0.0,3.0,0.0,3.0,Ended
 4588921,13,2025-10-28T19:30:00Z,2025,Round,9254,160,RSD Alcala,Tenerife,0.0,4.0,0.0,4.0,Ended
+4588995,13,2025-10-28T20:00:00Z,2025,Round,18173,154,SD Negreira,Real Sociedad,0.0,3.0,0.0,3.0,Ended
 4588933,13,2025-10-28T20:00:00Z,2025,Round,196,135,CD Toledo,Sevilla,1.0,4.0,1.0,4.0,Ended
 4588866,13,2025-10-28T20:00:00Z,2025,Round,14287,167,Extremadura UD,Las Palmas,3.0,1.0,3.0,1.0,Ended
-4588995,13,2025-10-28T20:00:00Z,2025,Round,18173,154,SD Negreira,Real Sociedad,0.0,3.0,0.0,3.0,Ended
 4588911,13,2025-10-29T17:00:00Z,2025,Round,18023,6160,UD Poblense,Sabadell,1.0,2.0,1.0,1.0,After ET
+4588999,13,2025-10-29T18:00:00Z,2025,Round,91680,143,CD Sant Jordi,Osasuna,0.0,5.0,0.0,5.0,Ended
+4588998,13,2025-10-29T18:00:00Z,2025,Round,49346,156,Los Garres,Elche,0.0,4.0,0.0,4.0,Ended
 4588915,13,2025-10-29T18:00:00Z,2025,Round,17925,17915,CD Ebro,SD Tarazona,1.0,1.0,1.0,1.0,After Penalties
 4588939,13,2025-10-29T18:00:00Z,2025,Round,17955,145,UD Mutilvera,Real Zaragoza,1.0,3.0,1.0,3.0,Ended
-4588998,13,2025-10-29T18:00:00Z,2025,Round,49346,156,Los Garres,Elche,0.0,4.0,0.0,4.0,Ended
-4588999,13,2025-10-29T18:00:00Z,2025,Round,91680,143,CD Sant Jordi,Osasuna,0.0,5.0,0.0,5.0,Ended
 4588927,13,2025-10-29T18:30:00Z,2025,Round,77103,6144,La Union,AD Ceuta FC,0.0,2.0,0.0,2.0,Ended
+4588923,13,2025-10-29T19:00:00Z,2025,Round,151,18122,Numancia,Arenas de Getxo,3.0,0.0,3.0,0.0,Ended
 4588993,13,2025-10-29T19:00:00Z,2025,Round,91678,142,Atletic Sant Just FC,Mallorca,0.0,2.0,0.0,2.0,Ended
 4588940,13,2025-10-29T19:00:00Z,2025,Round,18325,9242,Cd Azuaga,CD Leganés,1.0,4.0,1.0,4.0,Ended
 4588938,13,2025-10-29T19:00:00Z,2025,Round,17938,164,Náxara Cd,Eibar,2.0,4.0,2.0,4.0,Ended
@@ -81,18 +82,17 @@ game_id,comp_id,fecha,temporada,ronda,home_id,away_id,home,away,hg,ag,hg90,ag90,
 4588929,13,2025-10-29T19:00:00Z,2025,Round,9859,153,Caudal Deportivo,Sporting Gijon,0.0,1.0,0.0,1.0,Ended
 4608068,13,2025-10-29T19:00:00Z,2025,Round,26854,138,Lorca Deportiva,Almeria,0.0,2.0,0.0,2.0,Ended
 4588925,13,2025-10-29T19:00:00Z,2025,Round,6161,9227,Sant Andreu,CD Teruel,2.0,1.0,1.0,1.0,After ET
-4588923,13,2025-10-29T19:00:00Z,2025,Round,151,18122,Numancia,Arenas de Getxo,3.0,0.0,3.0,0.0,Ended
 4588912,13,2025-10-29T19:00:00Z,2025,Round,22186,195,Navalcarnero,Merida,2.0,1.0,2.0,1.0,Ended
 4588909,13,2025-10-29T19:00:00Z,2025,Round,13445,8800,Atlético Astorga,Mirandes,1.0,1.0,1.0,1.0,After Penalties
 4588908,13,2025-10-29T19:00:00Z,2025,Round,17985,165,CD Cieza,Cordoba,1.0,0.0,1.0,0.0,Ended
 4588928,13,2025-10-29T19:00:00Z,2025,Round,67763,49342,Torrent,Juventud Torremolinos,3.0,1.0,3.0,1.0,Ended
+4588934,13,2025-10-29T19:30:00Z,2025,Round,9861,178,CD Ourense,Pontevedra,1.0,1.0,1.0,1.0,After Penalties
 4588917,13,2025-10-29T19:30:00Z,2025,Round,86346,13902,Reus FC Reddis,CE Europa,2.0,2.0,1.0,1.0,After Penalties
 4588931,13,2025-10-29T19:30:00Z,2025,Round,50158,5999,Puente Genil,Cartagena,0.0,1.0,0.0,1.0,Ended
-4588934,13,2025-10-29T19:30:00Z,2025,Round,9861,178,CD Ourense,Pontevedra,1.0,1.0,1.0,1.0,After Penalties
+4588871,13,2025-10-29T20:00:00Z,2025,Round,9257,18086,Real Jaen,CD Eldense,1.0,3.0,1.0,3.0,Ended
+4588873,13,2025-10-29T20:00:00Z,2025,Round,49362,133,Ciudad De Lucena,Villarreal,0.0,6.0,0.0,6.0,Ended
 4588997,13,2025-10-29T20:00:00Z,2025,Round,43874,174,Yuncos,Rayo Vallecano,1.0,6.0,1.0,6.0,Ended
 4588918,13,2025-10-29T20:00:00Z,2025,Round,17908,49471,Quintanar Del Rey,UD Ibiza,1.0,1.0,1.0,1.0,After Penalties
-4588873,13,2025-10-29T20:00:00Z,2025,Round,49362,133,Ciudad De Lucena,Villarreal,0.0,6.0,0.0,6.0,Ended
-4588871,13,2025-10-29T20:00:00Z,2025,Round,9257,18086,Real Jaen,CD Eldense,1.0,3.0,1.0,3.0,Ended
 4588872,13,2025-10-30T18:00:00Z,2025,Round,202,150,Orihuela,Levante,3.0,4.0,3.0,4.0,Ended
 4588991,13,2025-10-30T18:00:00Z,2025,Round,91681,158,Puerto De Vega,Celta Vigo,0.0,2.0,0.0,2.0,Ended
 4588937,13,2025-10-30T18:30:00Z,2025,Round,17948,9256,Valle De Egüés,Andorra CF,1.0,5.0,1.0,5.0,Ended
@@ -100,16 +100,16 @@ game_id,comp_id,fecha,temporada,ronda,home_id,away_id,home,away,hg,ag,hg90,ag90,
 4588922,13,2025-10-30T19:00:00Z,2025,Round,9237,169,Atletico Baleares,Gimnastic,2.0,0.0,2.0,0.0,Ended
 4588930,13,2025-10-30T19:00:00Z,2025,Round,18056,10159,Real Ávila,Real Aviles,1.0,0.0,0.0,0.0,After ET
 4588989,13,2025-10-30T19:00:00Z,2025,Round,26713,168,CD Getxo,Alaves,0.0,7.0,0.0,7.0,Ended
-4588996,13,2025-10-30T20:00:00Z,2025,Round,91688,146,Palma del Río,Real Betis,1.0,7.0,1.0,7.0,Ended
-4588992,13,2025-10-30T20:00:00Z,2025,Round,91671,136,Atlètic Lleida,Espanyol,1.0,2.0,1.0,2.0,Ended
-4588935,13,2025-10-30T20:00:00Z,2025,Round,149,18041,Real Murcia,Antequera CF,1.0,1.0,1.0,1.0,After Penalties
-4588924,13,2025-10-30T20:00:00Z,2025,Round,44536,157,Antoniano,Castellon,1.0,0.0,1.0,0.0,Ended
 4588919,13,2025-10-30T20:00:00Z,2025,Round,26718,148,Sámano,Deportivo A Coruña,1.0,5.0,1.0,5.0,Ended
+4588924,13,2025-10-30T20:00:00Z,2025,Round,44536,157,Antoniano,Castellon,1.0,0.0,1.0,0.0,Ended
 4588867,13,2025-10-30T20:00:00Z,2025,Round,6181,152,Estepona,Malaga,1.0,3.0,1.0,3.0,Ended
+4588992,13,2025-10-30T20:00:00Z,2025,Round,91671,136,Atlètic Lleida,Espanyol,1.0,2.0,1.0,2.0,Ended
+4588996,13,2025-10-30T20:00:00Z,2025,Round,91688,146,Palma del Río,Real Betis,1.0,7.0,1.0,7.0,Ended
+4588935,13,2025-10-30T20:00:00Z,2025,Round,149,18041,Real Murcia,Antequera CF,1.0,1.0,1.0,1.0,After Penalties
+4614023,13,2025-12-02T18:00:00Z,2025,Round,166,176,Racing Ferrol,SD Huesca,0.0,2.0,0.0,2.0,Ended
+4614016,13,2025-12-02T18:00:00Z,2025,Round,198,168,Portugalete,Alaves,0.0,3.0,0.0,3.0,Ended
 4614010,13,2025-12-02T18:00:00Z,2025,Round,17925,143,CD Ebro,Osasuna,3.0,5.0,3.0,5.0,Ended
 4614011,13,2025-12-02T18:00:00Z,2025,Round,151,142,Numancia,Mallorca,2.0,3.0,2.0,3.0,Ended
-4614016,13,2025-12-02T18:00:00Z,2025,Round,198,168,Portugalete,Alaves,0.0,3.0,0.0,3.0,Ended
-4614023,13,2025-12-02T18:00:00Z,2025,Round,166,176,Racing Ferrol,SD Huesca,0.0,2.0,0.0,2.0,Ended
 4614014,13,2025-12-02T19:00:00Z,2025,Round,8577,6144,Guadalajara,AD Ceuta FC,1.0,0.0,1.0,0.0,Ended
 4614021,13,2025-12-02T20:00:00Z,2025,Round,22186,140,Navalcarnero,Getafe,2.0,3.0,2.0,2.0,After ET
 4614013,13,2025-12-03T19:00:00Z,2025,Round,149,163,Real Murcia,Cadiz CF,3.0,2.0,3.0,2.0,Ended
@@ -117,13 +117,13 @@ game_id,comp_id,fecha,temporada,ronda,home_id,away_id,home,away,hg,ag,hg90,ag90,
 4614022,13,2025-12-03T19:00:00Z,2025,Round,18086,138,CD Eldense,Almeria,2.0,1.0,2.0,1.0,Ended
 4614029,13,2025-12-03T19:00:00Z,2025,Round,8800,153,Mirandes,Sporting Gijon,0.0,2.0,0.0,2.0,Ended
 4614031,13,2025-12-03T19:00:00Z,2025,Round,6347,9256,Cultural Leonesa,Andorra CF,4.0,2.0,4.0,2.0,Ended
-4614030,13,2025-12-03T20:00:00Z,2025,Round,44536,133,Antoniano,Villarreal,1.0,1.0,0.0,0.0,After Penalties
-4614028,13,2025-12-03T20:00:00Z,2025,Round,67763,146,Torrent,Real Betis,1.0,4.0,1.0,4.0,Ended
-4614026,13,2025-12-03T20:00:00Z,2025,Round,86346,154,Reus FC Reddis,Real Sociedad,0.0,2.0,0.0,2.0,Ended
-4614020,13,2025-12-03T20:00:00Z,2025,Round,178,164,Pontevedra,Eibar,0.0,3.0,0.0,3.0,Ended
-4614019,13,2025-12-03T20:00:00Z,2025,Round,17908,156,Quintanar Del Rey,Elche,1.0,2.0,1.0,1.0,After ET
-4614008,13,2025-12-03T20:00:00Z,2025,Round,55569,175,Ourense CF,Girona,2.0,1.0,2.0,1.0,Ended
 4614005,13,2025-12-03T20:00:00Z,2025,Round,17985,150,CD Cieza,Levante,0.0,1.0,0.0,1.0,Ended
+4614019,13,2025-12-03T20:00:00Z,2025,Round,17908,156,Quintanar Del Rey,Elche,1.0,2.0,1.0,1.0,After ET
+4614020,13,2025-12-03T20:00:00Z,2025,Round,178,164,Pontevedra,Eibar,0.0,3.0,0.0,3.0,Ended
+4614008,13,2025-12-03T20:00:00Z,2025,Round,55569,175,Ourense CF,Girona,2.0,1.0,2.0,1.0,Ended
+4614028,13,2025-12-03T20:00:00Z,2025,Round,67763,146,Torrent,Real Betis,1.0,4.0,1.0,4.0,Ended
+4614030,13,2025-12-03T20:00:00Z,2025,Round,44536,133,Antoniano,Villarreal,1.0,1.0,0.0,0.0,After Penalties
+4614026,13,2025-12-03T20:00:00Z,2025,Round,86346,154,Reus FC Reddis,Real Sociedad,0.0,2.0,0.0,2.0,Ended
 4614006,13,2025-12-04T18:00:00Z,2025,Round,18056,174,Real Ávila,Rayo Vallecano,1.0,2.0,1.0,1.0,After ET
 4614007,13,2025-12-04T18:00:00Z,2025,Round,9237,136,Atletico Baleares,Espanyol,1.0,0.0,1.0,0.0,Ended
 4614017,13,2025-12-04T18:00:00Z,2025,Round,6160,148,Sabadell,Deportivo A Coruña,0.0,2.0,0.0,2.0,Ended
@@ -136,40 +136,40 @@ game_id,comp_id,fecha,temporada,ronda,home_id,away_id,home,away,hg,ag,hg90,ag90,
 4614024,13,2025-12-04T21:00:00Z,2025,Round,160,159,Tenerife,Granada,0.0,1.0,0.0,1.0,Ended
 4629343,13,2025-12-16T18:00:00Z,2025,Round,164,156,Eibar,Elche,0.0,1.0,0.0,1.0,Ended
 4629344,13,2025-12-16T18:00:00Z,2025,Round,148,142,Deportivo A Coruña,Mallorca,1.0,0.0,1.0,0.0,Ended
-4629339,13,2025-12-16T20:00:00Z,2025,Round,18086,154,CD Eldense,Real Sociedad,1.0,2.0,1.0,2.0,Ended
 4629346,13,2025-12-16T20:00:00Z,2025,Round,153,139,Sporting Gijon,Valencia,0.0,2.0,0.0,2.0,Ended
+4629339,13,2025-12-16T20:00:00Z,2025,Round,18086,154,CD Eldense,Real Sociedad,1.0,2.0,1.0,2.0,Ended
 4629337,13,2025-12-16T20:30:00Z,2025,Round,8577,132,Guadalajara,FC Barcelona,0.0,2.0,0.0,2.0,Ended
 4629341,13,2025-12-17T17:00:00Z,2025,Round,6347,150,Cultural Leonesa,Levante,1.0,0.0,1.0,0.0,Ended
-4629335,13,2025-12-17T18:00:00Z,2025,Round,9237,134,Atletico Baleares,Atletico Madrid,2.0,3.0,2.0,3.0,Ended
-4629345,13,2025-12-17T18:00:00Z,2025,Round,137,133,Racing Santander,Villarreal,2.0,1.0,2.0,1.0,Ended
 4629347,13,2025-12-17T18:00:00Z,2025,Round,176,143,SD Huesca,Osasuna,2.0,4.0,1.0,1.0,After ET
 4629349,13,2025-12-17T18:00:00Z,2025,Round,170,158,Albacete,Celta Vigo,2.0,2.0,2.0,2.0,After Penalties
+4629335,13,2025-12-17T18:00:00Z,2025,Round,9237,134,Atletico Baleares,Atletico Madrid,2.0,3.0,2.0,3.0,Ended
+4629345,13,2025-12-17T18:00:00Z,2025,Round,137,133,Racing Santander,Villarreal,2.0,1.0,2.0,1.0,Ended
 4629336,13,2025-12-17T20:00:00Z,2025,Round,17901,131,CF Talavera De La Reina,Real Madrid,2.0,3.0,2.0,3.0,Ended
 4629350,13,2025-12-17T20:00:00Z,2025,Round,168,135,Alaves,Sevilla,1.0,0.0,1.0,0.0,Ended
 4629340,13,2025-12-18T18:00:00Z,2025,Round,180,140,Burgos CF,Getafe,3.0,1.0,3.0,1.0,Ended
 4629334,13,2025-12-18T18:00:00Z,2025,Round,55569,144,Ourense CF,Athletic Bilbao,0.0,1.0,0.0,0.0,After ET
 4629338,13,2025-12-18T20:00:00Z,2025,Round,149,146,Real Murcia,Real Betis,0.0,2.0,0.0,2.0,Ended
 4629348,13,2026-01-06T18:00:00Z,2025,Round,159,174,Granada,Rayo Vallecano,1.0,3.0,1.0,3.0,Ended
+4648814,13,2026-01-13T20:00:00Z,2025,Round,154,143,Real Sociedad,Osasuna,2.0,2.0,2.0,2.0,After Penalties
 4648808,13,2026-01-13T20:00:00Z,2025,Round,148,134,Deportivo A Coruña,Atletico Madrid,0.0,1.0,0.0,1.0,Ended
 4648810,13,2026-01-13T20:00:00Z,2025,Round,6347,144,Cultural Leonesa,Athletic Bilbao,3.0,4.0,3.0,3.0,After ET
-4648814,13,2026-01-13T20:00:00Z,2025,Round,154,143,Real Sociedad,Osasuna,2.0,2.0,2.0,2.0,After Penalties
 4648813,13,2026-01-14T20:00:00Z,2025,Round,146,156,Real Betis,Elche,2.0,1.0,2.0,1.0,Ended
 4648811,13,2026-01-14T20:00:00Z,2025,Round,170,131,Albacete,Real Madrid,3.0,2.0,3.0,2.0,Ended
 4648815,13,2026-01-14T20:00:00Z,2025,Round,168,174,Alaves,Rayo Vallecano,2.0,0.0,2.0,0.0,Ended
 4648812,13,2026-01-15T20:00:00Z,2025,Round,180,139,Burgos CF,Valencia,0.0,2.0,0.0,2.0,Ended
 4648809,13,2026-01-15T20:15:00Z,2025,Round,137,132,Racing Santander,FC Barcelona,0.0,2.0,0.0,2.0,Ended
 4655152,13,2026-02-03T20:00:00Z,2025,Round,170,132,Albacete,FC Barcelona,1.0,2.0,1.0,2.0,Ended
-4655153,13,2026-02-04T20:00:00Z,2025,Round,168,154,Alaves,Real Sociedad,2.0,3.0,2.0,3.0,Ended
 4655154,13,2026-02-04T20:00:00Z,2025,Round,139,144,Valencia,Athletic Bilbao,1.0,2.0,1.0,2.0,Ended
+4655153,13,2026-02-04T20:00:00Z,2025,Round,168,154,Alaves,Real Sociedad,2.0,3.0,2.0,3.0,Ended
 4655155,13,2026-02-05T20:00:00Z,2025,Round,146,134,Real Betis,Atletico Madrid,0.0,5.0,0.0,5.0,Ended
 4667238,13,2026-02-11T20:00:00Z,2025,Round,144,154,Athletic Bilbao,Real Sociedad,0.0,1.0,0.0,1.0,Ended
 4667237,13,2026-02-12T20:00:00Z,2025,Round,134,132,Atletico Madrid,FC Barcelona,4.0,0.0,4.0,0.0,Ended
 4667259,13,2026-03-03T20:00:00Z,2025,Round,132,134,FC Barcelona,Atletico Madrid,3.0,0.0,3.0,0.0,Ended
 4667258,13,2026-03-04T20:00:00Z,2025,Round,154,144,Real Sociedad,Athletic Bilbao,1.0,0.0,1.0,0.0,Ended
 4682488,13,2026-04-18T19:00:00Z,2025,Round,134,154,Atletico Madrid,Real Sociedad,2.0,2.0,2.0,2.0,After Penalties
-4851239,13,2026-09-26T16:00:00Z,2026,Round,17913,84074,Atlético Calatayud,Baztán,2.0,0.0,2.0,0.0,Ended
 4851733,13,2026-09-26T16:00:00Z,2026,Round,49364,21938,CD Anaitasuna,Cd Tedeón,5.0,0.0,5.0,0.0,Ended
 4851734,13,2026-09-26T16:00:00Z,2026,Round,18037,69094,Ub Lebrijana,Ceuta 6 De Junio,5.0,0.0,5.0,0.0,Ended
+4851239,13,2026-09-26T16:00:00Z,2026,Round,17913,84074,Atlético Calatayud,Baztán,2.0,0.0,2.0,0.0,Ended
 4870297,13,2026-09-26T17:00:00Z,2026,Round,98220,9864,Ribadesella CF,SD Noja,1.0,0.0,1.0,0.0,Ended
 4853955,13,2026-09-26T18:00:00Z,2026,Round,21966,22197,Pinatar Cf,Atlético Melilla,8.0,0.0,8.0,0.0,Ended
 4853953,13,2026-09-27T10:00:00Z,2026,Round,97643,43887,Auriense,San José De Soria,2.0,0.0,2.0,0.0,Ended
@@ -178,8 +178,8 @@ game_id,comp_id,fecha,temporada,ronda,home_id,away_id,home,away,hg,ag,hg90,ag90,
 4853954,13,2026-09-27T15:30:00Z,2026,Round,97644,17909,Talayuela,Gimnástico De Alcázar,1.0,2.0,1.0,2.0,Ended
 4865683,13,2026-09-27T16:00:00Z,2026,Round,18042,98071,Ud Maracena,Tavernes,1.0,1.0,1.0,1.0,Ended
 4851238,13,2026-10-03T15:30:00Z,2026,Round,84074,17913,Baztán,Atlético Calatayud,1.0,2.0,1.0,2.0,Ended
-4851727,13,2026-10-03T16:00:00Z,2026,Round,69094,18037,Ceuta 6 De Junio,Ub Lebrijana,1.0,2.0,1.0,2.0,Ended
 4851728,13,2026-10-03T16:00:00Z,2026,Round,21938,49364,Cd Tedeón,CD Anaitasuna,2.0,5.0,2.0,5.0,Ended
+4851727,13,2026-10-03T16:00:00Z,2026,Round,69094,18037,Ceuta 6 De Junio,Ub Lebrijana,1.0,2.0,1.0,2.0,Ended
 4851726,13,2026-10-04T11:00:00Z,2026,Round,49395,84064,Güímar,Sporting Mahón,,,,,Post.
 4853950,13,2026-10-04T14:00:00Z,2026,Round,43887,97643,San José De Soria,Auriense,1.0,0.0,1.0,0.0,Ended
 4870298,13,2026-10-04T14:00:00Z,2026,Round,9864,98220,SD Noja,Ribadesella CF,1.0,1.0,1.0,1.0,Ended
@@ -196,38 +196,38 @@ game_id,comp_id,fecha,temporada,ronda,home_id,away_id,home,away,hg,ag,hg90,ag90,
 4870790,13,2026-10-27T19:00:00Z,2026,Round,9217,6347,Gimnastica Segoviana,Cultural Leonesa,0.0,1.0,0.0,1.0,Ended
 4870792,13,2026-10-27T19:00:00Z,2026,Round,9254,167,RSD Alcala,Las Palmas,1.0,3.0,1.0,3.0,After ET
 4870794,13,2026-10-27T19:00:00Z,2026,Round,18058,8800,Atlético Tordesillas,Mirandes,3.0,3.0,3.0,3.0,After Penalties
-4870803,13,2026-10-27T19:00:00Z,2026,Round,43875,201,Llanera,Ponferradina,1.0,1.0,1.0,1.0,After Penalties
 4870822,13,2026-10-27T19:00:00Z,2026,Round,49362,18068,Ciudad De Lucena,Rayo Majadahonda,0.0,1.0,0.0,1.0,Ended
-4870813,13,2026-10-27T19:30:00Z,2026,Round,57338,6161,CE Manresa,Sant Andreu,2.0,2.0,0.0,0.0,After Penalties
+4870803,13,2026-10-27T19:00:00Z,2026,Round,43875,201,Llanera,Ponferradina,1.0,1.0,1.0,1.0,After Penalties
 4870826,13,2026-10-27T19:30:00Z,2026,Round,189,14287,Don Benito,Extremadura UD,2.0,4.0,2.0,2.0,After ET
-4870815,13,2026-10-27T20:00:00Z,2026,Round,10150,145,Tudelano,Real Zaragoza,0.0,4.0,0.0,4.0,Ended
-4870812,13,2026-10-27T20:00:00Z,2026,Round,147,174,Recreativo Huelva,Rayo Vallecano,2.0,3.0,2.0,3.0,After ET
-4870797,13,2026-10-27T20:00:00Z,2026,Round,17909,152,Gimnástico De Alcázar,Malaga,0.0,3.0,0.0,3.0,Ended
-4870791,13,2026-10-27T20:00:00Z,2026,Round,9238,133,CD Manacor,Villarreal,0.0,5.0,0.0,5.0,Ended
+4870813,13,2026-10-27T19:30:00Z,2026,Round,57338,6161,CE Manresa,Sant Andreu,2.0,2.0,0.0,0.0,After Penalties
 4870782,13,2026-10-27T20:00:00Z,2026,Round,57347,165,CD Atletico Paso,Cordoba,3.0,1.0,3.0,1.0,Ended
+4870791,13,2026-10-27T20:00:00Z,2026,Round,9238,133,CD Manacor,Villarreal,0.0,5.0,0.0,5.0,Ended
 4870796,13,2026-10-27T20:00:00Z,2026,Round,13904,178,Arosa SC,Pontevedra,2.0,0.0,2.0,0.0,Ended
+4870797,13,2026-10-27T20:00:00Z,2026,Round,17909,152,Gimnástico De Alcázar,Malaga,0.0,3.0,0.0,3.0,Ended
+4870812,13,2026-10-27T20:00:00Z,2026,Round,147,174,Recreativo Huelva,Rayo Vallecano,2.0,3.0,2.0,3.0,After ET
+4870815,13,2026-10-27T20:00:00Z,2026,Round,10150,145,Tudelano,Real Zaragoza,0.0,4.0,0.0,4.0,Ended
 4870809,13,2026-10-29T17:00:00Z,2026,Round,151,193,Numancia,Real Oviedo,3.0,3.0,3.0,3.0,After Penalties
 4870818,13,2026-10-29T17:00:00Z,2026,Round,10152,176,Peña Sport FC,SD Huesca,1.0,5.0,1.0,5.0,Ended
-4870825,13,2026-10-29T18:00:00Z,2026,Round,40221,17967,San Sebastian De Los Reyes,CD Coria,1.0,2.0,1.0,1.0,After ET
-4870829,13,2026-10-29T18:00:00Z,2026,Round,18037,140,Ub Lebrijana,Getafe,2.0,3.0,2.0,3.0,Ended
-4870824,13,2026-10-29T18:00:00Z,2026,Round,18023,6144,UD Poblense,AD Ceuta FC,1.0,2.0,1.0,2.0,Ended
 4870786,13,2026-10-29T18:00:00Z,2026,Round,9253,185,Coruxo FC,Zamora CF,0.0,2.0,0.0,2.0,Ended
 4870804,13,2026-10-29T18:00:00Z,2026,Round,17913,143,Atlético Calatayud,Osasuna,0.0,6.0,0.0,6.0,Ended
 4870814,13,2026-10-29T18:00:00Z,2026,Round,9237,18086,Atletico Baleares,CD Eldense,0.0,1.0,0.0,1.0,Ended
+4870824,13,2026-10-29T18:00:00Z,2026,Round,18023,6144,UD Poblense,AD Ceuta FC,1.0,2.0,1.0,2.0,Ended
+4870825,13,2026-10-29T18:00:00Z,2026,Round,40221,17967,San Sebastian De Los Reyes,CD Coria,1.0,2.0,1.0,1.0,After ET
+4870829,13,2026-10-29T18:00:00Z,2026,Round,18037,140,Ub Lebrijana,Getafe,2.0,3.0,2.0,3.0,Ended
 4870817,13,2026-10-29T18:30:00Z,2026,Round,17985,159,CD Cieza,Granada,0.0,3.0,0.0,3.0,Ended
-4870778,13,2026-10-29T19:00:00Z,2026,Round,18056,162,Real Ávila,Unionistas de Salamanca,1.0,0.0,1.0,0.0,After ET
-4870795,13,2026-10-29T19:00:00Z,2026,Round,17932,9256,CD Varea,Andorra CF,0.0,3.0,0.0,3.0,Ended
-4870801,13,2026-10-29T19:00:00Z,2026,Round,18041,186,Antequera CF,Aguilas,2.0,0.0,2.0,0.0,Ended
-4870816,13,2026-10-29T19:00:00Z,2026,Round,18146,180,SD Laredo,Burgos CF,2.0,4.0,2.0,4.0,Ended
-4870819,13,2026-10-29T19:00:00Z,2026,Round,9251,153,CD Guijuelo,Sporting Gijon,1.0,3.0,1.0,3.0,Ended
 4870823,13,2026-10-29T19:00:00Z,2026,Round,18159,141,CD Covadonga,Real Valladolid,0.0,1.0,0.0,1.0,Ended
 4870828,13,2026-10-29T19:00:00Z,2026,Round,199,157,Conquense,Castellon,0.0,3.0,0.0,3.0,Ended
+4870819,13,2026-10-29T19:00:00Z,2026,Round,9251,153,CD Guijuelo,Sporting Gijon,1.0,3.0,1.0,3.0,Ended
+4870778,13,2026-10-29T19:00:00Z,2026,Round,18056,162,Real Ávila,Unionistas de Salamanca,1.0,0.0,1.0,0.0,After ET
+4870801,13,2026-10-29T19:00:00Z,2026,Round,18041,186,Antequera CF,Aguilas,2.0,0.0,2.0,0.0,Ended
+4870795,13,2026-10-29T19:00:00Z,2026,Round,17932,9256,CD Varea,Andorra CF,0.0,3.0,0.0,3.0,Ended
+4870816,13,2026-10-29T19:00:00Z,2026,Round,18146,180,SD Laredo,Burgos CF,2.0,4.0,2.0,4.0,Ended
 4870830,13,2026-10-29T19:30:00Z,2026,Round,9240,55570,Gimnastica Torrelavega,UD Ourense,3.0,1.0,1.0,1.0,After ET
-4875582,13,2026-10-29T20:00:00Z,2026,Round,98069,135,Sporting Hortaleza,Sevilla,0.0,3.0,0.0,3.0,Ended
-4870802,13,2026-10-29T20:00:00Z,2026,Round,98220,137,Ribadesella CF,Racing Santander,0.0,2.0,0.0,2.0,Ended
-4875583,13,2026-10-29T20:00:00Z,2026,Round,9858,144,AE Prat,Athletic Bilbao,1.0,6.0,1.0,6.0,Ended
 4870783,13,2026-10-29T20:00:00Z,2026,Round,171,163,Xerez,Cadiz CF,1.0,3.0,1.0,3.0,Ended
 4870787,13,2026-10-29T20:00:00Z,2026,Round,97643,148,Auriense,Deportivo A Coruña,0.0,3.0,0.0,3.0,Ended
+4870802,13,2026-10-29T20:00:00Z,2026,Round,98220,137,Ribadesella CF,Racing Santander,0.0,2.0,0.0,2.0,Ended
+4875582,13,2026-10-29T20:00:00Z,2026,Round,98069,135,Sporting Hortaleza,Sevilla,0.0,3.0,0.0,3.0,Ended
+4875583,13,2026-10-29T20:00:00Z,2026,Round,9858,144,AE Prat,Athletic Bilbao,1.0,6.0,1.0,6.0,Ended
 4870798,13,2026-11-05T19:00:00Z,2026,Round,18073,9242,Trival Valderas,CD Leganés,0.0,1.0,0.0,1.0,Ended
 4870800,13,2026-11-05T19:00:00Z,2026,Round,9262,7813,SD Amorebieta,UD Logrones,,,,,Sched.
 4870793,13,2026-11-10T18:00:00Z,2026,Round,49364,168,CD Anaitasuna,Alaves,1.0,6.0,1.0,6.0,Ended
@@ -243,38 +243,49 @@ game_id,comp_id,fecha,temporada,ronda,home_id,away_id,home,away,hg,ag,hg90,ag90,
 4870821,13,2026-11-18T18:00:00Z,2026,Round,17923,6160,Utebo FC,Sabadell,0.0,3.0,0.0,3.0,Ended
 4870781,13,2026-11-18T19:00:00Z,2026,Round,181,142,Alcoyano,Mallorca,1.0,3.0,1.0,1.0,After ET
 4870788,13,2026-11-18T19:00:00Z,2026,Round,21942,160,CD Badajoz,Tenerife,2.0,5.0,2.0,5.0,Ended
-4870811,13,2026-11-18T19:30:00Z,2026,Round,17992,5999,Deportiva Minera,Cartagena,1.0,2.0,1.0,1.0,After ET
 4870805,13,2026-11-18T19:30:00Z,2026,Round,86346,188,Reus FC Reddis,Barakaldo CF,1.0,1.0,1.0,1.0,After Penalties
+4870811,13,2026-11-18T19:30:00Z,2026,Round,17992,5999,Deportiva Minera,Cartagena,1.0,2.0,1.0,1.0,After ET
 4899361,13,2026-12-01T18:00:00Z,2026,Round,86346,137,Reus FC Reddis,Racing Santander,3.0,1.0,3.0,1.0,Ended
 4899396,13,2026-12-01T18:00:00Z,2026,Round,18041,150,Antequera CF,Levante,2.0,0.0,2.0,0.0,Ended
 4899376,13,2026-12-01T18:30:00Z,2026,Round,176,175,SD Huesca,Girona,2.0,3.0,2.0,3.0,Ended
 4899380,13,2026-12-01T19:00:00Z,2026,Round,201,9256,Ponferradina,Andorra CF,1.0,2.0,0.0,0.0,After ET
 4899393,13,2026-12-01T19:00:00Z,2026,Round,170,167,Albacete,Las Palmas,2.0,1.0,2.0,1.0,Ended
 4899391,13,2026-12-01T20:00:00Z,2026,Round,14287,146,Extremadura UD,Real Betis,1.0,3.0,1.0,3.0,Ended
-4899387,13,2026-12-01T20:00:00Z,2026,Round,5999,156,Cartagena,Elche,4.0,3.0,4.0,3.0,After ET
 4899377,13,2026-12-01T20:00:00Z,2026,Round,13902,174,CE Europa,Rayo Vallecano,4.0,4.0,4.0,4.0,After Penalties
-4899364,13,2026-12-01T20:00:00Z,2026,Round,151,144,Numancia,Athletic Bilbao,0.0,2.0,0.0,2.0,Ended
+4899387,13,2026-12-01T20:00:00Z,2026,Round,5999,156,Cartagena,Elche,4.0,3.0,4.0,3.0,After ET
 4899351,13,2026-12-01T20:00:00Z,2026,Round,9240,168,Gimnastica Torrelavega,Alaves,0.0,2.0,0.0,2.0,Ended
+4899364,13,2026-12-01T20:00:00Z,2026,Round,151,144,Numancia,Athletic Bilbao,0.0,2.0,0.0,2.0,Ended
 4899400,13,2026-12-02T17:30:00Z,2026,Round,6144,163,AD Ceuta FC,Cadiz CF,1.0,2.0,1.0,1.0,After ET
 4899352,13,2026-12-02T18:00:00Z,2026,Round,198,148,Portugalete,Deportivo A Coruña,2.0,3.0,2.0,3.0,Ended
 4899378,13,2026-12-02T18:00:00Z,2026,Round,6161,164,Sant Andreu,Eibar,3.0,0.0,3.0,0.0,Ended
-4899394,13,2026-12-02T19:00:00Z,2026,Round,138,159,Almeria,Granada,0.0,2.0,0.0,2.0,Ended
-4899392,13,2026-12-02T19:00:00Z,2026,Round,18086,160,CD Eldense,Tenerife,1.0,2.0,1.0,2.0,Ended
-4899384,13,2026-12-02T19:00:00Z,2026,Round,8800,9242,Mirandes,CD Leganés,5.0,4.0,5.0,4.0,After ET
-4899379,13,2026-12-02T19:00:00Z,2026,Round,6347,157,Cultural Leonesa,Castellon,0.0,4.0,0.0,4.0,Ended
 4899374,13,2026-12-02T19:00:00Z,2026,Round,185,141,Zamora CF,Real Valladolid,1.0,0.0,1.0,0.0,After ET
+4899379,13,2026-12-02T19:00:00Z,2026,Round,6347,157,Cultural Leonesa,Castellon,0.0,4.0,0.0,4.0,Ended
+4899384,13,2026-12-02T19:00:00Z,2026,Round,8800,9242,Mirandes,CD Leganés,5.0,4.0,5.0,4.0,After ET
+4899392,13,2026-12-02T19:00:00Z,2026,Round,18086,160,CD Eldense,Tenerife,1.0,2.0,1.0,2.0,Ended
+4899394,13,2026-12-02T19:00:00Z,2026,Round,138,159,Almeria,Granada,0.0,2.0,0.0,2.0,Ended
 4899385,13,2026-12-02T19:00:00Z,2026,Round,6160,153,Sabadell,Sporting Gijon,0.0,3.0,0.0,3.0,Ended
 4899353,13,2026-12-02T20:00:00Z,2026,Round,9225,133,Sestao River,Villarreal,1.0,2.0,1.0,2.0,Ended
 4899363,13,2026-12-02T20:00:00Z,2026,Round,13904,158,Arosa SC,Celta Vigo,1.0,0.0,1.0,0.0,Ended
-4899373,13,2026-12-02T20:00:00Z,2026,Round,18068,142,Rayo Majadahonda,Mallorca,1.0,1.0,,,After Penalties
+4899373,13,2026-12-02T20:00:00Z,2026,Round,18068,142,Rayo Majadahonda,Mallorca,1.0,1.0,0.0,0.0,After Penalties
 4899362,13,2026-12-03T18:00:00Z,2026,Round,18056,140,Real Ávila,Getafe,1.0,0.0,1.0,0.0,Ended
 4899388,13,2026-12-03T18:00:00Z,2026,Round,57347,135,CD Atletico Paso,Sevilla,1.0,8.0,1.0,8.0,Ended
-4899375,13,2026-12-03T20:00:00Z,2026,Round,9262,143,SD Amorebieta,Osasuna,0.0,3.0,0.0,3.0,Ended
-4899383,13,2026-12-03T20:00:00Z,2026,Round,145,180,Real Zaragoza,Burgos CF,5.0,0.0,5.0,0.0,Ended
 4899386,13,2026-12-03T20:00:00Z,2026,Round,17967,152,CD Coria,Malaga,0.0,2.0,0.0,2.0,Ended
 4899395,13,2026-12-03T20:00:00Z,2026,Round,9257,139,Real Jaen,Valencia,0.0,2.0,0.0,2.0,Ended
-4906035,13,2026-12-15T18:00:00Z,2026,Round,185,146,Zamora CF,Real Betis,,,,,Sched.
-4906038,13,2026-12-15T18:00:00Z,2026,Round,13902,152,CE Europa,Malaga,,,,,Sched.
-4906033,13,2026-12-15T20:00:00Z,2026,Round,5999,135,Cartagena,Sevilla,,,,,Sched.
-4906030,13,2026-12-15T20:00:00Z,2026,Round,145,132,Real Zaragoza,FC Barcelona,,,,,Sched.
-4906039,13,2026-12-15T20:00:00Z,2026,Round,18041,133,Antequera CF,Villarreal,,,,,Sched.
+4899383,13,2026-12-03T20:00:00Z,2026,Round,145,180,Real Zaragoza,Burgos CF,5.0,0.0,5.0,0.0,Ended
+4899375,13,2026-12-03T20:00:00Z,2026,Round,9262,143,SD Amorebieta,Osasuna,0.0,3.0,0.0,3.0,Ended
+4906035,13,2026-12-15T18:00:00Z,2026,Round,185,146,Zamora CF,Real Betis,0.0,3.0,0.0,3.0,Ended
+4906038,13,2026-12-15T18:00:00Z,2026,Round,13902,152,CE Europa,Malaga,1.0,0.0,1.0,0.0,Ended
+4906030,13,2026-12-15T20:00:00Z,2026,Round,145,132,Real Zaragoza,FC Barcelona,0.0,3.0,0.0,3.0,Ended
+4906033,13,2026-12-15T20:00:00Z,2026,Round,5999,135,Cartagena,Sevilla,1.0,1.0,1.0,1.0,After Penalties
+4906039,13,2026-12-15T20:00:00Z,2026,Round,18041,133,Antequera CF,Villarreal,1.0,1.0,1.0,1.0,After Penalties
+4906051,13,2026-12-16T18:00:00Z,2026,Round,157,170,Castellon,Albacete,3.0,1.0,3.0,1.0,Ended
+4906029,13,2026-12-16T18:00:00Z,2026,Round,86346,154,Reus FC Reddis,Real Sociedad,1.0,2.0,1.0,2.0,Ended
+4906036,13,2026-12-16T18:00:00Z,2026,Round,175,168,Girona,Alaves,0.0,3.0,0.0,3.0,Ended
+4906027,13,2026-12-16T20:00:00Z,2026,Round,13904,134,Arosa SC,Atletico Madrid,0.0,5.0,0.0,5.0,Ended
+4906031,13,2026-12-16T20:00:00Z,2026,Round,18068,143,Rayo Majadahonda,Osasuna,2.0,1.0,2.0,1.0,Ended
+4906032,13,2026-12-16T20:00:00Z,2026,Round,6161,139,Sant Andreu,Valencia,1.0,2.0,1.0,2.0,Ended
+4906034,13,2026-12-16T20:00:00Z,2026,Round,8800,148,Mirandes,Deportivo A Coruña,1.0,2.0,1.0,2.0,Ended
+4906049,13,2026-12-17T18:00:00Z,2026,Round,9256,160,Andorra CF,Tenerife,1.0,1.0,1.0,1.0,After Penalties
+4906050,13,2026-12-17T18:00:00Z,2026,Round,163,153,Cadiz CF,Sporting Gijon,2.0,4.0,2.0,4.0,After ET
+4906028,13,2026-12-17T20:00:00Z,2026,Round,18056,131,Real Ávila,Real Madrid,1.0,3.0,1.0,3.0,Ended
+4906037,13,2026-12-17T20:00:00Z,2026,Round,159,144,Granada,Athletic Bilbao,0.0,6.0,0.0,6.0,Ended
