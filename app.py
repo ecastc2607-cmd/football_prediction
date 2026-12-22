@@ -3932,11 +3932,31 @@ def load_day_plays(partidos: tuple, total: int, ganancia: int, n: int) -> list:
 
 
 def _usar_jugada(gid: int, etiquetas: list[str], montos: list[float]) -> None:
-    """Carga la jugada recomendada en las casillas (corre antes de redibujarlas)."""
-    st.session_state["an_n"] = len(etiquetas) - 1
-    for i, (etiqueta, monto) in enumerate(zip(etiquetas, montos)):
-        st.session_state[f"an_{gid}_{i}_m"] = [etiqueta]
-        st.session_state[f"an_{gid}_{i}_s"] = int(monto)
+    """Carga la jugada recomendada en las casillas (corre antes de redibujarlas).
+    Sin contraoferta que convenga, su casilla queda vacía; sin jugada, todas."""
+    n = max(len(etiquetas) - 1, 1)
+    st.session_state["an_n"] = n
+    for i in range(n + 1):
+        hay = i < len(etiquetas)
+        st.session_state[f"an_{gid}_{i}_m"] = [etiquetas[i]] if hay else []
+        st.session_state[f"an_{gid}_{i}_s"] = max(int(montos[i]), 100) if hay else 1000
+    st.session_state["an_auto"] = (gid, _casillas_jugada(gid))
+
+
+def _casillas_jugada(gid: int) -> tuple:
+    """Lo que hay ahora en las casillas de "Arma tu jugada"."""
+    n = int(st.session_state.get("an_n", 1))
+    return tuple((tuple(st.session_state.get(f"an_{gid}_{i}_m") or ()), st.session_state.get(f"an_{gid}_{i}_s"))
+                 for i in range(n + 1))
+
+
+def _preseleccionar(gid: int, jugada) -> None:
+    """Deja puesta la jugada recomendada al abrir el partido y la actualiza si cambia
+    (plata, ganancia mínima, cuotas), salvo que el usuario ya haya tocado las casillas."""
+    previo = st.session_state.get("an_auto")
+    if previo and previo[0] == gid and previo[1] != _casillas_jugada(gid):
+        return
+    _usar_jugada(gid, jugada.labels if jugada else [], jugada.stakes if jugada else [])
 
 
 def _jugada_recomendada(p: dict, gid: int, partidos: list[dict]) -> None:
@@ -3952,6 +3972,7 @@ def _jugada_recomendada(p: dict, gid: int, partidos: list[dict]) -> None:
                                  "probabilidad de ganar.")
     n = int(n_contra) + 1
     jugada = load_recommended_play(gid, p["home"], p["away"], int(plata), int(gmin), n)
+    _preseleccionar(gid, jugada)
     if jugada is None:
         st.info("Con las cuotas actuales de BWIN ninguna jugada de este partido deja esa ganancia mínima.")
     else:
@@ -3969,8 +3990,8 @@ def _jugada_recomendada(p: dict, gid: int, partidos: list[dict]) -> None:
                   help=f"De los 49 del mapa (0 a 6 goles por equipo). Entre todos suman "
                        f"{1 - jugada.win_prob:.1%} de probabilidad.")
         m4.metric("Resultado promedio", _pesos(jugada.average))
-        st.button("⬇️ Cargar esta jugada abajo", key=f"an_usar_{gid}", on_click=_usar_jugada,
-                  args=(gid, jugada.labels, jugada.stakes), help="La pone en las casillas para ver su mapa de marcadores.")
+        st.button("⬇️ Volver a cargar esta jugada abajo", key=f"an_usar_{gid}", on_click=_usar_jugada,
+                  args=(gid, jugada.labels, jugada.stakes), help="Ya viene puesta al abrir el partido. Úsalo para recuperarla si cambiaste las casillas.")
 
     with st.expander("⚖️ Menos riesgo o más ganancia: la mejor jugada de este partido para cada nivel"):
         filas = []
@@ -4165,8 +4186,12 @@ def render_hedge_calculator() -> None:
     if not any(ahora.values()):
         st.info("BWIN todavía no publica cuotas de este partido.")
         return
-    meta = st.number_input("Cubrir cuando la contraoferta asegure al menos (% de lo apostado en la oferta)",
-                           min_value=0.0, max_value=50.0, value=2.0, step=0.5, key="hc_meta") / 100
+    # Lista y no casilla numérica: st.number_input no admite el símbolo % en el formato.
+    metas = [x / 2 for x in range(21)] + [float(x) for x in range(15, 55, 5)]
+    meta = st.selectbox("Cubrir cuando la contraoferta asegure al menos (% de lo apostado en la oferta)",
+                        metas, index=metas.index(2.0), format_func=lambda v: f"{v:g}%", key="hc_meta") / 100
+    st.caption(f"**{100 * meta:g}%**: por cada \\$10,000 de tu oferta, cubrir cuando puedas asegurar al menos "
+               f"**{_md(_pesos(meta * 10000))}**.")
 
     # 1) Propuestas
     st.markdown("#### Opciones propuestas para este partido")
@@ -4381,11 +4406,11 @@ def _render_analyzer_main() -> None:
     st.session_state.setdefault("an_n", 1)
     n_contra = c_n.number_input("Contraofertas", min_value=0, max_value=5, step=1, key="an_n")
     apuestas = [_fila_apuesta("Principal", f"an_{gid}_0", ba, cat, matriz, lineas, modo,
-                              ["Ambos marcan: no", "Más de 2.5 goles"], 5000)]
+                              [], 5000)]
     for i in range(1, int(n_contra) + 1):
         apuestas.append(_fila_apuesta("Contraoferta" if n_contra == 1 else f"Contraoferta {i}", f"an_{gid}_{i}", ba,
                                       cat, matriz, lineas, modo,
-                                      [ba.score_label(1, 1)] if i == 1 else [], 1000))
+                                      [], 1000))
     if apuestas[0] is None:
         st.info("Elige los mercados de la apuesta principal para ver los escenarios.")
         return
