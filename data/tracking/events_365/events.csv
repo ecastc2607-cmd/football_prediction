@@ -43346,3 +43346,18 @@ game_id,side,minute,added_time,half,type,subtype,player
 4757236,away,90.0,0,2,Goal,Field Goal,André Clovis
 4757236,away,90.0,3,2,Red Card,,Bruno Pinheiro
 4757236,home,90.0,4,2,Goal,Penalty,Ricardo Horta
+4757240,away,10.0,0,1,Yellow Card,,Antef Tsoungui
+4757240,away,12.0,0,1,Yellow Card,,Ferro
+4757240,home,17.0,0,1,Goal Disallowed,Var,Silas Andersen
+4757240,home,35.0,0,1,Yellow Card,,Paulo Fonseca
+4757240,away,36.0,0,1,Goal,Field Goal,Yanis Begraoui
+4757240,home,45.0,1,1,Yellow Card,,Silas Andersen
+4757240,away,45.0,2,1,Yellow Card,,Ricard Sánchez
+4757240,home,45.0,3,1,Goal Disallowed,Var,Goncalo Inacio
+4757240,home,49.0,0,2,Goal,Field Goal,Rodrigo Zalazar
+4757240,away,54.0,0,2,Yellow Card,,Axel Camblan
+4757240,home,57.0,0,2,Goal Disallowed,Var,Luis Suarez
+4757240,home,62.0,0,2,Goal,Field Goal,Luis Guilherme
+4757240,away,64.0,0,2,Yellow Card,,Jordan Holsgrove
+4757240,home,64.0,0,2,Yellow Card,,Flavio Goncalves
+4757240,home,75.0,0,2,Goal,Field Goal,Fotis Ioannidis
