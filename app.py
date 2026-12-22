@@ -2214,9 +2214,9 @@ with tab_tips:
                                         for r in candidatos.itertuples()], index=candidatos.index, dtype="float")
 
                 # Primero lo que se mira para armar una combinada (dic-2026): porcentaje, fuerza y cuota.
-                ORDEN_PICKS = ["Partido", "Mercado", "Pick", "Prob. modelo", "Fuerza en la liga", "Fuerza (pts)",
+                ORDEN_PICKS = ["Partido", "Hora", "Mercado", "Pick", "Prob. modelo", "Fuerza en la liga", "Fuerza (pts)",
                                "Mejor cuota", "A la larga", "Casa", "Cuota manual", "Fortaleza local",
-                               "Fortaleza visitante", "Alerta 365", "Cuota justa", "Hora", "Liga", "Qué significa"]
+                               "Fortaleza visitante", "Alerta 365", "Cuota justa", "Liga", "Qué significa"]
 
                 def _tabla_picks(d: pd.DataFrame, con_flechas: bool) -> pd.DataFrame:
                     cuota_ = pd.Series([estado_tips["manual"].get(pick_id[i]) for i in d.index], index=d.index, dtype="float")
