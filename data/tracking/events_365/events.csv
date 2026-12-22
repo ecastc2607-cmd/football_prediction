@@ -43338,3 +43338,11 @@ game_id,side,minute,added_time,half,type,subtype,player
 4757224,away,76.0,0,2,Yellow Card,,Zé Vitor
 4757224,away,78.0,0,2,Yellow Card,,Chiheb Labidi
 4757224,away,90.0,3,2,Yellow Card,,Matheus Dias
+4757236,home,44.0,0,1,Goal,Field Goal,Gabriel Silva
+4757236,home,51.0,0,2,Yellow Card,,Pau Victor
+4757236,away,69.0,0,2,Goal,Field Goal,Nils Mortimer
+4757236,away,74.0,0,2,Yellow Card,,Ewerton
+4757236,home,76.0,0,2,Goal,Penalty,Pau Victor
+4757236,away,90.0,0,2,Goal,Field Goal,André Clovis
+4757236,away,90.0,3,2,Red Card,,Bruno Pinheiro
+4757236,home,90.0,4,2,Goal,Penalty,Ricardo Horta
