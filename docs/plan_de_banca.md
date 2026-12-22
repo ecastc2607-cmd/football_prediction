@@ -1,0 +1,102 @@
+# Plan de banca: qué se probó y qué esperar
+
+Medición del 22 de diciembre de 2026. Se repite con `python -m src.value_backtest`.
+
+## Resumen
+
+- **Ninguna forma de repartir la banca gana con apuestas que pagan de menos.** Con los tips del modelo (−5,1% por
+  selección contra el cierre) se simularon 396 combinaciones de banca, monto, cuota y apuestas por día: ninguna terminó
+  en ganancia en el caso típico.
+- **Sí hay ventaja al apostar solo donde Rushbet o BWIN pagan más que el precio justo de Pinnacle:** +2,7% ±0,2 por
+  selección en 1.729 apuestas de 2026.
+- **El resultado real va en línea, pero todavía no lo demuestra por sí solo:** +2,5% ±2,5 en 1.455 apuestas.
+- **La ganancia realista es modesta:** cerca de +14% al año, con 70% de probabilidad de cerrar en ganancia.
+
+## Cómo se midió
+
+1. **Datos.** Historial de cuotas de Pinnacle, Rushbet y BWIN de 3.369 partidos de 2026: 9 ligas de la app y 16 poco
+   comunes (OddsPapi, `data/external/oddspapi/prepartido_*.jsonl.xz`).
+2. **Precio justo.** Las cuotas de Pinnacle sin su margen. En 2.448 partidos con marcador, la probabilidad de cierre se
+   apartó menos de 1 punto de lo que ocurrió en los seis mercados de goles y resultado, y cerca de 1 punto en córners y
+   tarjetas.
+3. **Apuesta simulada.** Una por partido. Se detecta 12, 6, 3 o 1,5 horas antes y se hace media hora después, solo si la
+   ventaja sigue siendo de al menos 1%.
+4. **Dos medidas.** El valor contra el cierre de Pinnacle (poco ruido) y el resultado real (mucho ruido).
+
+La regla para aceptar el plan se escribió antes de ver la muestra grande: valor medio positivo por más de 1,65 errores y
+positivo en las dos mitades de fechas. Se cumplió.
+
+## Resultados
+
+| Grupo | Apuestas | Valor al cierre | Resultado real |
+|---|---|---|---|
+| Todas | 1.729 | +2,7% ±0,2 | +2,5% ±2,5 |
+| Enero–agosto | 950 | +2,9% ±0,2 | −0,2% ±3,7 |
+| Septiembre–diciembre | 779 | +2,3% ±0,2 | +5,6% ±3,2 |
+| Rushbet | 936 | +1,9% ±0,2 | +1,7% ±3,2 |
+| BWIN | 793 | +3,6% ±0,2 | +3,4% ±3,7 |
+
+| Mercado | Apuestas | Valor al cierre | Resultado real |
+|---|---|---|---|
+| Tarjetas | 592 | +2,4% ±0,3 | +8,3% ±3,5 |
+| Resultado | 372 | +1,9% ±0,4 | +7,1% ±6,1 |
+| Córners | 322 | +1,9% ±0,3 | −7,9% ±7,1 |
+| Goles | 203 | +3,5% ±0,4 | −7,7% ±7,5 |
+| Hándicap asiático | 102 | +3,8% ±0,8 | −9,4% ±8,5 |
+| Ambos anotan | 59 | +4,5% ±1,0 | +1,8% ±12,5 |
+| Empate no válido | 48 | +4,2% ±1,6 | −3,8% ±10,7 |
+| Doble oportunidad | 31 | +8,9% ±1,1 | +23,7% ±13,8 |
+
+**Prueba de que ganarle al cierre es ganar dinero.** Entre todas las opciones que pagaron de 5% a 25% más que el cierre,
+el resultado real fue +10,1% ±3,9 en BWIN y +10,7% ±3,9 en Rushbet. Se esperaba +9,7% y +9,4%.
+
+**Ligas poco comunes.** En la primera medición rindieron igual que las conocidas (+1,7% ±0,7 contra +1,4% ±0,4), con
+solo 35 partidos por liga. No hay motivo para preferirlas; servirían para tener más oportunidades.
+
+## Escenarios de monto (un año)
+
+180 días de apuesta en el año. "Se queda sin banca" es terminar con menos del 10%.
+
+| Monto por apuesta (dobles, una por día) | Con los tips del modelo | Solo con ventaja (+1,8%) |
+|---|---|---|
+| 30% de la banca inicial, fijo | 96% se queda sin banca | 81% se queda sin banca |
+| 10% fijo | 83% se queda sin banca | 51% se queda sin banca |
+| 5% fijo | 58% se queda sin banca | 23% se queda sin banca |
+| 1% de la banca actual | típico −17% | típico +5%, 0% se queda sin banca |
+
+El monto decide si la ventaja alcanza a verse. Aun con ventaja, apostar 10% o más de la banca termina mal la mayoría de las veces.
+
+## El plan
+
+- **Ventaja mínima 1%** por selección, cuota de cada una entre 1,20 y 4,00, una por partido.
+- **Monto:** medio Kelly sobre el 60% de la ventaja vista, máximo 2% de la banca por apuesta y 5% por día.
+- **Hasta 3 apuestas por día.** Las selecciones de cuota baja se juntan en dobles de cuota total 1,9 a 4,0.
+- **Cuota mínima** en cada selección. Si la casa ya paga menos, no se apuesta.
+- **Parar si la banca cae a la mitad.** En la simulación solo 1 de cada 100 años cae más de 44%.
+
+Repitiendo el plan de la app día por día sobre septiembre–diciembre (una revisión diaria, córners y tarjetas solo en
+Rushbet): 115 apuestas, apuesta en 56% de los días, cuota típica 2,37 y acierto esperado 46%.
+
+| Si la ventaja real es… | Mes en ganancia | Año en ganancia | Año típico | 1 de cada 10 peor | 1 de cada 10 mejor |
+|---|---|---|---|---|---|
+| la medida | 55% | 70% | +14% | −17% | +57% |
+| la mitad | 52% | 59% | +6% | −23% | +47% |
+| cero | 49% | 48% | −1% | −28% | +37% |
+
+La peor racha típica del año es de 9 apuestas falladas seguidas y una caída de 20%. Las 17 variantes probadas (monto,
+umbral, hora, sencillas o dobles, apuestas por día) también salieron positivas, entre +10% y +26%.
+
+## Límites
+
+- **Esos 115 boletos reales, con las cuotas y los resultados de esos meses, dieron −3,8% ±11,4** en los 103 que se pueden
+  liquidar. Es una muestra muy corta: el año completo, 257 boletos, dio +0,5% ±7,5.
+- **Tarjetas y córners se agregaron después de ver los datos.** Cumplen la misma regla, pero su resultado hacia adelante
+  puede ser menor. Sin ellos el año típico baja a cerca de +7%.
+- **La ventaja cambia con el tiempo.** En enero–marzo BWIN pagó de más mucho más seguido que desde septiembre. Por eso la
+  expectativa usa solo septiembre–diciembre.
+- **Copas nacionales y Liga BetPlay** están en la app, pero no en esta medición.
+- **Las casas pueden limitar** a quien gana de forma constante.
+- **Cada casa tiene sus reglas** para contar tarjetas; conviene leerlas antes de apostar en ese mercado.
+
+La captura diaria guarda el plan con una banca de referencia. Cuando tenga 100 apuestas, Reportes → Valor de los tips dirá
+si la ventaja se mantiene fuera de esta muestra.

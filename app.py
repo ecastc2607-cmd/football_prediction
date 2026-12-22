@@ -55,11 +55,10 @@ from src.tips_log import FINISHED_AFTER  # 150 min desde el inicio = partido ter
 from src.backtest_walkforward import SOURCE as BACKTEST_SOURCE
 from src.support_leagues import ensure_support_leagues
 from src.prediction_log import MARKETS
-from src.daily_plan import MAX_TICKETS, build_plans, ticket_rows
 from src.timezones import BOGOTA_TZ, format_bogota, to_bogota
 from src.value_tips import (GAP_STATE, LIVE_MODEL_WEIGHT, MAX_DAILY_EXPOSURE, MIN_MODEL_PROB, candidate_picks,
-                             drop_redundant, strength_marks, strength_values, team_form_columns,
-                             day_summary, evaluate, live_candidate_picks, special_candidates, totals_candidates)
+                             drop_redundant, market_strength, strength_marks, strength_values, team_form_columns,
+                             evaluate, live_candidate_picks, special_candidates, totals_candidates)
 
 st.set_page_config(page_title="Football Analytics · Jornada", page_icon="⚽", layout="wide")
 
@@ -506,77 +505,116 @@ def load_live_odds(codes: tuple) -> list:
     return scores365.live_rows(list(codes), odds_api.PRICE_KEYS)
 
 
-def render_daily_plan(evaluado: pd.DataFrame, presupuesto: float, banca: float,
-                      fecha: str | None = None) -> None:
-    """Plan del día: el presupuesto concentrado en hasta 3 boletos (ver
-    src/daily_plan.py), con tres planes comparados por riesgo. Con `fecha`,
-    los tres planes quedan guardados en el historial de Reportes."""
-    st.subheader(f"🎯 Plan del día — hasta {MAX_TICKETS} apuestas")
-    planes = build_plans(evaluado, presupuesto)
-    if not planes:
-        st.info("Ningún pick tiene valor hoy: no hay plan que armar.")
+def _pesos(v: float) -> str:
+    """-6000 -> '-$6,000'."""
+    return f"{'-' if round(v) < 0 else ''}${abs(round(v)):,.0f}"
+
+
+def _md(texto: str) -> str:
+    """Escapa el $ para st.markdown/st.success: dos $ seguidos se leen como fórmula."""
+    return texto.replace("$", "\\$")
+
+
+def _guardar_banca() -> None:
+    """La banca queda en la dirección de la página: al recargar o guardar el marcador, sigue ahí."""
+    st.query_params["banca"] = str(int(st.session_state["tips_banca"]))
+
+
+@st.cache_data(ttl=1800, show_spinner=False)
+def _ligas_del_dia(dia_iso: str) -> tuple:
+    """Ligas con partidos ese día que también cubre OddsPapi (1 consulta gratis a 365scores)."""
+    from src import value_feed
+
+    ids = {v: k for k, v in {**scores365.COMPETITION_IDS, **scores365.CUP_COMPETITION_IDS}.items() if k in value_feed.TOURNAMENTS}
+    fecha = datetime.fromisoformat(dia_iso).strftime("%d/%m/%Y")
+    datos = scores365._get("/games/", {"competitions": ",".join(map(str, ids)), "startDate": fecha, "endDate": fecha}) or {}
+    return tuple(sorted({ids[g["competitionId"]] for g in datos.get("games", []) if g.get("competitionId") in ids}))
+
+
+def _opciones_con_ventaja(dia_iso: str, solo_colombia: bool, buscar: bool) -> tuple[list, str, str]:
+    """(selecciones del día, hora de las cuotas, aviso). `buscar`: pide cuotas frescas a OddsPapi
+    (2 consultas por cada 5 ligas); si no, usa lo último guardado."""
+    from src import value_feed
+    from src.value_tips import market_strength
+
+    ini = datetime.combine(datetime.fromisoformat(dia_iso).date(), datetime.min.time(), tzinfo=BOGOTA_TZ)
+    fmt = "%Y-%m-%dT%H:%M:%SZ"
+    ahora = datetime.now(timezone.utc)
+    desde = max(ini.astimezone(timezone.utc), ahora).strftime(fmt)
+    hasta = (ini + pd.Timedelta(days=1)).astimezone(timezone.utc).strftime(fmt)
+    aviso = ""
+    if buscar:
+        try:
+            ligas = _ligas_del_dia(dia_iso)
+        except Exception:
+            ligas = ()
+        if ligas:
+            datos, aviso = value_feed.refresh(list(ligas), max_age_h=1.0)
+        else:
+            datos, aviso = value_feed.load(), "Ese día no hay partidos en las ligas que cubre el plan."
+    else:
+        datos = value_feed.load()
+    d = datos[(datos["start_utc"] >= desde) & (datos["start_utc"] < hasta)] if not datos.empty else datos
+    if d.empty:
+        return [], "", aviso or ("Todavía no hay cuotas de las dos casas para comparar en los partidos de ese día." if buscar else "")
+    tablas = {}
+    for code in d["competition"].unique():  # BWIN, gratis
+        try:
+            tablas[code] = load_odds_table(code, ini.astimezone(timezone.utc).strftime(fmt), hasta, False)[0]
+        except Exception:
+            tablas[code] = []
+
+    def otra_casa(r, clave):
+        return value_feed.table_price(tablas, r, clave, solo_colombia)
+
+    op = value_feed.options(d, desde, hasta, otra_casa, market_strength)
+    return op, str(d["fetched_at"].max()), aviso
+
+
+def _pierna(partido: str, hora: str, pick: str, cuota: str, detalle: str) -> str:
+    return f"**{pick}** · `{cuota}`  \n<small>{' · '.join(x for x in (partido, hora, detalle) if x)}</small>"
+
+
+def render_bank_plan(apuestas: list, banca: float, hora: str, hay_ventaja: bool = False) -> None:
+    """Cuánto apostar hoy y en qué: un número grande y una tarjeta por apuesta. `hay_ventaja`: había
+    selecciones que valían la pena (para explicar por qué el plan sale en $0 con una banca muy chica)."""
+    from src import bank_plan, value_feed
+
+    r = bank_plan.outcomes(apuestas)
+    with st.container(border=True):
+        c1, c2, c3 = st.columns(3)
+        c1.metric("Hoy apuesta en total", _pesos(r["total"]),
+                  help=f"Es el {r['total'] / banca:.1%} de tu banca. El tope por día es {bank_plan.MAX_PER_DAY:.0%}.")
+        c2.metric("Apuestas", len(apuestas))
+        c3.metric("Si hoy fallan todas, te quedan", _pesos(banca - r["total"]))
+    if not apuestas and hay_ventaja:
+        minimo = bank_plan.MIN_STAKE / bank_plan.MAX_PER_BET
+        st.warning(_md(f"Hay apuestas con ventaja, pero con esta banca el monto prudente queda por debajo del mínimo "
+                       f"({_pesos(bank_plan.MIN_STAKE)}). El plan necesita una banca de al menos {_pesos(minimo)}."))
         return
-    if fecha:
-        for p in planes:
-            tips_log.record(fecha, p.name, tips_log.tickets_from_plan(p, evaluado, presupuesto), "app")
-    comparacion = pd.DataFrame([{
-        "Plan": p.name,
-        "Boletos": len(p.tickets),
-        "Apostado": p.metrics["apostado"],
-        "Prob. de ganar algo": round(p.metrics["prob_gana"] * 100),
-        "Prob. de perderlo todo": round(p.metrics["prob_pierde_todo"] * 100),
-        "Ganancia esperada": round(p.metrics["esperado"]),
-        "Ganancia máxima": round(p.metrics["max_ganancia"]),
-    } for p in planes])
-    st.dataframe(
-        comparacion, hide_index=True, width="stretch",
-        column_config={
-            "Apostado": st.column_config.NumberColumn(format="$%d"),
-            "Prob. de ganar algo": st.column_config.NumberColumn(format="%d%%"),
-            "Prob. de perderlo todo": st.column_config.NumberColumn(format="%d%%"),
-            "Ganancia esperada": st.column_config.NumberColumn(
-                format="$%d", help="Promedio a la larga si se repitiera muchas veces este mismo plan."),
-            "Ganancia máxima": st.column_config.NumberColumn(format="$%d", help="Si aciertan todos los picks."),
-        },
-    )
-    nombres = [p.name for p in planes]
-    elegido = st.radio("Plan a jugar", nombres, index=nombres.index("Equilibrado") if "Equilibrado" in nombres else 0,
-                       horizontal=True, key="tips_plan")
-    plan = planes[nombres.index(elegido)]
-    st.caption(plan.description)
-    # st.table (no st.dataframe): respeta los saltos de línea dentro de la
-    # celda, así cada pick de una combinada va en su propio renglón.
-    # El índice es la columna "Boleto" (st.table siempre muestra el índice);
-    # los números no se parten en pantallas angostas ("$12, / 000").
-    boletos = ticket_rows(plan, evaluado).set_index("Boleto")
-    pesos = lambda v: f"${v:,.0f}"  # noqa: E731
-    numeros = [c for c in boletos.columns if c != "Picks"]
-    st.table(
-        boletos.style
-        .format({"Cuota": "{:.2f}", "Prob.": "{:.0f}%", "Apostar": pesos,
-                 "Recibes si acierta": pesos, "Ganancia neta": pesos})
-        .set_properties(subset=["Picks"], **{"white-space": "pre-wrap", "min-width": "16em"})
-        .set_properties(subset=numeros, **{"white-space": "nowrap"})
-    )
-    if "alerta_365" in evaluado:  # picks del plan que van en contra de las cifras de 365scores
-        avisos = [f"- Boleto {n}: **{evaluado.at[i, 'partido']} · {evaluado.at[i, 'pick']}** — "
-                  f"{evaluado.at[i, 'alerta_365'].replace('⚠ ', '')}"
-                  for n, t in enumerate(plan.tickets, 1) for i in t.picks if evaluado.at[i, "alerta_365"]]
-        if avisos:
-            st.warning("⚠ Alerta 365 en este plan:\n" + "\n".join(avisos))
-    m = plan.metrics
-    st.caption(
-        f"Apuestas ${m['apostado']:,.0f} en {len(plan.tickets)} boleto(s), repartidos según el valor de cada uno. "
-        f"Ganas algo {m['prob_gana']:.0%} de las veces, lo pierdes todo {m['prob_pierde_todo']:.0%}; "
-        f"en promedio {m['esperado']:+,.0f} por día jugado así."
-    )
-    if banca and presupuesto > 0.2 * banca:
-        st.warning(
-            f"⚠ Este presupuesto es el {presupuesto / banca:.0%} de tu banca (${banca:,.0f}). Con "
-            f"{m['prob_pierde_todo']:.0%} de perderlo todo en un día, dos o tres días malos seguidos "
-            "(algo normal) se llevan buena parte de la banca. La regla prudente es no arriesgar más del "
-            "20% de la banca por día."
-        )
+    if not apuestas:
+        st.info("**Hoy no apuestes.** Ninguna casa está pagando más del precio justo en los partidos del día. "
+                "Guardar la banca también es parte del plan.")
+        return
+    for i, (col, b) in enumerate(zip(st.columns(max(len(apuestas), 2)), apuestas), 1):
+        with col.container(border=True):
+            st.markdown(f"##### {i}. {b.kind} · cuota {b.odds:.2f}")
+            for l in b.legs:
+                detalle = f"{l.house}, no menos de {l.min_odds:.2f}"
+                if l.strength is not None and l.strength >= 5:
+                    detalle += " · 🔵 fortaleza"
+                st.markdown(_pierna(f"{l.home} vs {l.away}", format_bogota(l.start_utc),
+                                    value_feed.pick_label(l.market, l.pick, l.home, l.away), f"{l.odds:.2f}", detalle),
+                            unsafe_allow_html=True)
+            st.markdown(_md(f"### Apuesta {_pesos(b.stake)}"))
+            st.caption(_md(f"Recibes {_pesos(b.stake * b.odds)} si acierta · gana {100 * b.prob:.0f} de cada 100 · "
+                           f"ventaja {b.edge:+.1%}"))
+            for l in b.legs:
+                if l.link:
+                    st.link_button(f"Abrir {l.home} en {l.house} ↗", l.link, width="stretch")
+    local = to_bogota(hora)
+    st.caption((f"Cuotas de las {local.strftime('%H:%M')} del {local.strftime('%d/%m')}. " if local else "")
+               + "Si tu casa ya paga menos del mínimo indicado, no hagas esa apuesta: la ventaja se fue.")
 
 
 def live_refresh_button(key: str) -> None:
@@ -666,6 +704,20 @@ def make_odds_lookup(tables: dict, only_colombia: bool = True):
     return lookup
 
 
+def _con_precio_justo(combinadas: list, df: pd.DataFrame) -> list:
+    """Agrega a cada selección su hora y, si está guardado, el precio justo de Pinnacle."""
+    from src import value_feed
+
+    justo = value_feed.fair_lookup(value_feed.load())
+    filas = {(r.home_team, r.away_team): r for r in df.itertuples()}
+    for l in (l for p in combinadas for l in p.legs):
+        r = filas.get((l.home_team, l.away_team))
+        if r is not None:
+            l.start_utc = str(r.utc_date)
+            l.sharp_prob = justo(r.competition, l.home_team, l.away_team, r.utc_date, l.market, l.pick)
+    return combinadas
+
+
 def parlays_with_real_odds(df: pd.DataFrame, only_colombia: bool = True,
                            paid_fallback: bool = True, extra_legs: dict | None = None) -> tuple[list, list[str]]:
     """Arma las combinadas, y solo para las competiciones que aparecen en ellas
@@ -673,7 +725,7 @@ def parlays_with_real_odds(df: pd.DataFrame, only_colombia: bool = True,
     historial reciente) y las vuelve a armar ya con esas cuotas.
     Devuelve (combinadas, avisos)."""
     calibracion = load_calibrator()
-    base = build_parlays(df, calibracion, extra_legs=extra_legs)
+    base = build_parlays(df, calibracion, extra_legs=extra_legs, strength_of=market_strength)
     if not base:
         return base, []
     comp_por_partido = {(r.home_team, r.away_team): r.competition for r in df.itertuples()}
@@ -690,7 +742,8 @@ def parlays_with_real_odds(df: pd.DataFrame, only_colombia: bool = True,
             tablas[code] = eventos
     if restante is not None:
         avisos.append(f"Créditos de The Odds API restantes este mes: {restante}")
-    return build_parlays(df, calibracion, make_odds_lookup(tablas, only_colombia), extra_legs=extra_legs), avisos
+    return _con_precio_justo(build_parlays(df, calibracion, make_odds_lookup(tablas, only_colombia), extra_legs=extra_legs,
+                                           strength_of=market_strength), df), avisos
 
 
 @st.cache_data(ttl=1800, show_spinner=False)
@@ -782,7 +835,7 @@ def render_finished_stats_block(home_team: str, away_team: str, utc_date: str, c
 @st.cache_data(ttl=1800, show_spinner="Armando combinadas...")
 def load_parlays(code: str, season: int, matchday: int) -> list:
     df = get_predictions(code, season, matchday)
-    return build_parlays(df, load_calibrator()) if not df.empty else []
+    return _con_precio_justo(build_parlays(df, load_calibrator(), strength_of=market_strength), df) if not df.empty else []
 
 
 @st.cache_data(ttl=1800, show_spinner=False)
@@ -815,62 +868,38 @@ _TIER_META = {
 }
 
 
-def render_parlays(parlays: list, bankroll: float | None = None, avisos: list[str] | None = None) -> None:
-    """Combinadas como cupones: probabilidad calibrada, cuota justa, lo que
-    paga la casa (real si se trajo, estimada si no), valor esperado y monto
-    sugerido. Debajo, cómo le habría ido a la estrategia en jornadas ya
-    resueltas — para que cada número se pueda contrastar."""
-    ayuda(titulo="ℹ️ Cómo leer esto · probabilidades calibradas", texto=
-        f"Probabilidades **calibradas** con los resultados reales del proyecto (no las del modelo "
-        f"en bruto): solo entran picks con ≥{MIN_LEG_PROB:.0%} calibrado, así que un pick que en el "
-        "histórico acertó poco queda fuera aunque el modelo le dé más. Un pick por partido como mucho "
-        "(dos del mismo partido estarían correlacionados). En cada nivel va primero la de mayor "
-        "**valor esperado** (probabilidad × lo que paga la casa). 'Paga' usa la mejor cuota real "
-        "cuando está disponible (✔) y si no, la justa menos ~5% de margen por pick. Doble "
-        "oportunidad se deriva del 1X2 de la misma casa; Ambos anotan no tiene cuota real. "
-        "Estadística sobre datos históricos, no garantía."
-    )
+def render_parlays(parlays: list, avisos: list[str] | None = None) -> None:
+    """Sugerencias armadas como lo haría el usuario a mano: por porcentaje y fortaleza, con mercados
+    distintos y sin repetir partidos. Una tarjeta por combinada."""
+    from src.value_feed import pick_label
+
+    ayuda(titulo="ℹ️ Cómo se arman estas combinadas", texto=(
+        f"- Entra lo que el modelo ve con **{MIN_LEG_PROB:.0%} o más**, ya corregido con los resultados reales.\n"
+        "- Se descartan los mercados 🔴 **débiles** en esa liga: son los que peor les ha ido a los tips.\n"
+        "- Se ordenan por **porcentaje + fortaleza** y se prefieren mercados distintos.\n"
+        "- **Cada partido sale en una sola combinada:** si falla, no se caen varias.\n"
+        "- **A la larga** compara lo que paga la casa con el precio justo de Pinnacle. Si es negativo, ese es el costo "
+        "promedio de jugarla aunque el modelo la vea bien. Las que sí tienen ventaja están en el plan de banca de Tips."))
     for aviso in avisos or []:
         st.caption(f"ℹ️ {aviso}")
     if not parlays:
-        st.info("Hoy no hay combinadas recomendables: no hay al menos 2 picks que lleguen al mínimo "
-                "calibrado en partidos distintos.")
+        st.info("No hay combinadas para sugerir: faltan al menos 2 partidos con picks fuertes.")
     else:
-        if not any(p.risk == "Alta probabilidad" for p in parlays):
-            st.warning("No hay combinadas de **alta probabilidad** con estos partidos: lo que queda "
-                       "abajo falla la mayoría de las veces.")
-        for nombre, _, _ in PARLAY_TIERS:
-            del_nivel = [p for p in parlays if p.risk == nombre]
-            if not del_nivel:
-                continue
-            emoji, explicacion = _TIER_META[nombre]
-            st.markdown(f"**{emoji} {nombre}** — {explicacion}")
-            for i, p in enumerate(del_nivel):
-                with st.container(border=True):
-                    etiqueta = "⭐ Recomendada · " if i == 0 else ""
-                    paga = f"paga `{p.estimated_odds}x`" + (" ✔ real" if p.all_real_odds else " (estimada)")
-                    st.markdown(
-                        f"{etiqueta}prob. **{p.combined_probability:.0%}** · cuota justa `{p.combined_odds}x` · {paga}"
-                    )
-                    if p.all_real_odds and p.expected_value > 0:
-                        monto = (f" → apostar **${p.stake(bankroll):,.0f}** (1% de la banca)" if bankroll
-                                 else " → monto sugerido: 1% de tu banca")
-                        st.success(f"Con valor: +{p.expected_value:.1%} esperado por peso a cuota real{monto}")
-                    elif p.all_real_odds:
-                        st.caption(f"Sin valor a cuota real ({p.expected_value:+.1%} esperado): la casa "
-                                   "paga menos de lo que vale — mejor no apostarla.")
-                    else:
-                        st.caption("Valor sin confirmar: falta la cuota real de algún pick.")
-                    st.dataframe(
-                        pd.DataFrame([
-                            {"Partido": l.match, "Mercado": l.market, "Pick": l.pick,
-                             "Prob.": f"{l.probability:.0%}",
-                             "Cuota": f"{l.book_odds:.2f}" if l.book_odds else f"~{l.payout_odds:.2f}",
-                             "Casa": l.bookmaker or "estimada"}
-                            for l in p.legs
-                        ]),
-                        width="stretch", hide_index=True,
-                    )
+        for col, p in zip(st.columns(max(len(parlays), 2)), parlays):
+            with col.container(border=True):
+                st.markdown(f"##### {_TIER_META[p.risk][0]} {p.risk} · cuota {p.estimated_odds:.2f}"
+                            + ("" if p.all_real_odds else " (estimada)"))
+                for l in p.legs:
+                    pick = {"+": "Más de ", "-": "Menos de "}.get(l.pick[:1], l.pick[:1]) + l.pick[1:]
+                    detalle = f"{l.probability:.0%}" + (f" · 🔵 fortaleza {l.strength:+.0f}" if (l.strength or 0) >= 5 else "")
+                    texto = (pick if l.market == "Goles" else pick_label(l.market, pick, *l.match.split(" vs ", 1))
+                             if l.market in ("Resultado", "Doble oportunidad", "Ambos anotan") else f"{l.market}: {pick}")
+                    st.markdown(_pierna(l.match, format_bogota(l.start_utc) if l.start_utc else "", texto,
+                                        f"{l.payout_odds:.2f}", detalle), unsafe_allow_html=True)
+                st.markdown(f"**Acierta {100 * p.combined_probability:.0f} de cada 100** según el modelo")
+                v = p.real_value
+                st.caption("Sin precio de Pinnacle para comparar: ventaja sin confirmar." if v is None else
+                           f"A la larga: {v:+.1%} por peso apostado" + (" ✅" if v > 0 else " (la casa paga menos de lo justo)"))
 
     with st.expander("📈 ¿Cómo le habría ido a esta estrategia en jornadas ya jugadas?"):
         try:
@@ -2005,38 +2034,24 @@ def _analizar_tips(fecha_tips, solo_colombia: bool) -> dict:
 
 # ============================== PESTAÑA: TIPS ==============================
 with tab_tips:
-    st.title("💡 Tips de valor del día")
-    ayuda(titulo="ℹ️ Cómo leer esto · tips de valor", texto=
-        f"Picks de cualquier liga con probabilidad del modelo ≥{MIN_MODEL_PROB:.0%}, solo de partidos "
-        "sin baja confianza, comparados contra la mejor cuota disponible. Se sugiere apostar solo "
-        "si la cuota paga más de lo que el partido 'vale' — y aun así un pick de 75% falla 1 de cada 4."
-    )
-    with st.expander("¿Por qué la meta no es doblar la banca cada día?"):
-        st.markdown(
-            "- Una apuesta que paga **2x** se gana, en el mejor caso, el **50%** de las veces "
-            "(cuota justa 2.0 = 50%); con el margen de la casa, menos. Doblar = perder todo lo "
-            "apostado más de la mitad de los días.\n"
-            "- Combinar picks 'seguros' no lo evita: 3 picks de 78% dan ~2.1x con **47%** de acierto.\n"
-            "- Encadenado es peor: doblar 7 días seguidos a 50% tiene **0.8%** de probabilidad.\n"
-            "- Lo que sí hacen los apostadores profesionales: apuestas simples con valor, un "
-            "**cuarto de Kelly** por apuesta (máx. 5% de la banca) y máx. 20% expuesto por día. "
-            "Eso busca crecer unos puntos por semana, no 100% por día.\n"
-            "- Los días sin picks con valor, lo correcto es **no apostar** — ese día no cuenta."
-        )
-
-    col_banca, col_presu, col_fecha, col_casas = st.columns([1, 1, 1, 1.3])
-    banca = col_banca.number_input("Banca (COP)", min_value=10_000, value=50_000, step=10_000, key="tips_banca")
-    presupuesto = col_presu.number_input(
-        "Presupuesto del día (COP)", min_value=5_000, value=50_000, step=5_000, key="tips_presupuesto",
-        help="Lo máximo que quieres apostar hoy, repartido en hasta 3 boletos (ver 'Plan del día').")
+    st.title("💡 Tips de hoy")
+    if "tips_banca" not in st.session_state:
+        try:
+            st.session_state["tips_banca"] = max(10_000, int(st.query_params.get("banca", 100_000)))
+        except ValueError:
+            st.session_state["tips_banca"] = 100_000
     hoy_col = datetime.now(BOGOTA_TZ).date()
-    fecha_tips = col_fecha.date_input("Día", value=hoy_col, key="tips_fecha")
+    col_banca, col_fecha, col_op = st.columns([1.4, 1, 0.8], vertical_alignment="bottom")
+    banca = col_banca.number_input(
+        "💰 Tu banca (COP)", min_value=10_000, step=10_000, key="tips_banca", on_change=_guardar_banca,
+        help="Lo único que tienes que llenar: el dinero que tienes hoy para apostar. El plan calcula cuánto va en cada apuesta.")
+    fecha_tips = col_fecha.date_input("📅 Día", value=hoy_col, key="tips_fecha")
+    with col_op.popover("⚙️ Opciones", width="stretch"):
+        solo_colombia = st.toggle(
+            "Solo casas que operan en Colombia", value=True, key="tips_solo_co",
+            help="Betsson, Codere, 1xBet, bwin, Betway, Stake... — cuotas de sus sitios europeos, "
+                 "parecidas pero no idénticas a las de Colombia.")
     expuesto_prepartido = 0.0  # fracción de la banca ya sugerida antes del inicio (tope diario compartido)
-    solo_colombia = col_casas.toggle(
-        "Solo casas que operan en Colombia", value=True, key="tips_solo_co",
-        help="Betsson, Codere, 1xBet, bwin, Betway, Stake... — cuotas de sus sitios europeos, "
-             "parecidas pero no idénticas a las de Colombia.",
-    )
 
     # Reunir todas las ligas del día es pesado la primera vez (varias APIs con
     # límite de peticiones), y Streamlit ejecuta todas las pestañas en cada
@@ -2047,8 +2062,38 @@ with tab_tips:
     # En vivo no depende del botón de análisis.
     sub_90, sub_1t, sub_vivo = st.tabs(["⚽ 90 minutos", "⏱️ 1er tiempo", "🔴 En vivo"])
     with sub_90:
+        from src import bank_plan, oddspapi
+
+        # El plan no depende del análisis pesado de abajo: sale de comparar casas.
+        buscar = st.button("🎯 Buscar las apuestas del día", type="primary", key="tips_buscar",
+                           help="Compara las cuotas de Rushbet y BWIN con el precio justo de Pinnacle. Mejor unas 3 horas antes "
+                                "de los partidos, y otra vez cerca del inicio.")
+        clave_plan = (fecha_tips.isoformat(), bool(solo_colombia))
+        guardado = st.session_state.get("tips_plan_cache")
+        if buscar or not guardado or guardado["clave"] != clave_plan:
+            with st.spinner("Comparando casas..."):
+                op_, hora_, aviso_ = _opciones_con_ventaja(*clave_plan, buscar=buscar)
+            guardado = {"clave": clave_plan, "opciones": op_, "hora": hora_, "aviso": aviso_}
+            st.session_state["tips_plan_cache"] = guardado
+        if guardado["aviso"]:
+            st.caption(f"⚠ {guardado['aviso']}")
+        if guardado["hora"]:
+            apuestas_plan = bank_plan.plan(guardado["opciones"], float(banca))
+            expuesto_prepartido = sum(b.stake for b in apuestas_plan) / banca
+            render_bank_plan(apuestas_plan, float(banca), guardado["hora"], bool(bank_plan.best_per_match(guardado["opciones"])))
+            if fecha_tips >= hoy_col:
+                # Con una banca de referencia: el historial es público y la del usuario no debe verse.
+                tips_log.record(fecha_tips.isoformat(), bank_plan.PLAN_NAME,
+                                bank_plan.tickets(bank_plan.plan(guardado["opciones"], bank_plan.REFERENCE_BANK)), "app")
+        elif not oddspapi.api_key():
+            st.warning("Falta la clave de OddsPapi (ODDSPAPI_KEY) para comparar casas y armar el plan.")
+        elif not guardado["aviso"]:
+            st.caption("Pulsa el botón y te digo cuánto apostar y en qué. Si no hay ventaja, la respuesta es $0. Hazlo el mismo día, unas 3 horas antes del primer partido: las cuotas de tarjetas y córners salen tarde.")
+        ayuda(titulo="ℹ️ Cómo funciona el plan de banca", texto=_md(bank_plan.HELP))
+        st.divider()
+        st.subheader("📊 Combinadas por estadística y tabla para armar la tuya")
         if not st.session_state.get("tips_on"):
-            if st.button("🔎 Analizar partidos del día", type="primary"):
+            if st.button("🔎 Analizar partidos del día", key="tips_analizar"):
                 st.session_state["tips_on"] = True
             else:
                 st.caption("La primera vez puede tardar 1-3 minutos (junta todas las ligas); luego queda en caché.")
@@ -2076,6 +2121,7 @@ with tab_tips:
                        + (f" (incluye {len(especiales)} de mercados especiales, ver 🧪 Avanzada)"
                           if not especiales.empty else "") + ".")
 
+            zona_combinadas = st.container()  # las sugerencias van antes que la tabla
             if dia.empty:
                 st.info("No hay partidos por jugar ese día en las competiciones que sigue el proyecto.")
             elif candidatos.empty:
@@ -2162,7 +2208,19 @@ with tab_tips:
                     estado_tips["detalle"] = None
                 detalle = candidatos.loc[hijos[abierto]] if abierto is not None else candidatos.iloc[0:0]
 
+                from src import value_feed
+                justo_ = value_feed.fair_lookup(value_feed.load())
+                prob_justa = pd.Series([justo_(r.competition, r.home_team, r.away_team, r.utc_date, r.mercado, r.pick)
+                                        for r in candidatos.itertuples()], index=candidatos.index, dtype="float")
+
+                # Primero lo que se mira para armar una combinada (dic-2026): porcentaje, fuerza y cuota.
+                ORDEN_PICKS = ["Partido", "Mercado", "Pick", "Prob. modelo", "Fuerza en la liga", "Fuerza (pts)",
+                               "Mejor cuota", "A la larga", "Casa", "Cuota manual", "Fortaleza local",
+                               "Fortaleza visitante", "Alerta 365", "Cuota justa", "Hora", "Liga", "Qué significa"]
+
                 def _tabla_picks(d: pd.DataFrame, con_flechas: bool) -> pd.DataFrame:
+                    cuota_ = pd.Series([estado_tips["manual"].get(pick_id[i]) for i in d.index], index=d.index, dtype="float")
+                    cuota_ = cuota_.fillna(pd.to_numeric(d["cuota_auto"], errors="coerce"))
                     return pd.DataFrame({
                         "Partido": d["partido"],
                         "Liga": d["competition_name"],
@@ -2182,11 +2240,12 @@ with tab_tips:
                         "Cuota justa": d["cuota_justa"],
                         "Mejor cuota": pd.to_numeric(d["cuota_auto"], errors="coerce").astype(float),
                         "Casa": d["casa"],
+                        "A la larga": ((cuota_ * prob_justa.reindex(d.index) - 1) * 100).round(1),
                         "Cuota manual": [f"{estado_tips['manual'][pick_id[i]]:.2f}" if pick_id[i] in estado_tips["manual"]
                                          else "✎" for i in d.index],
                         "Qué significa": (d["explicacion"].fillna("") if "explicacion" in d
                                           else pd.Series([""] * len(d), index=d.index)),
-                    }, index=d.index)
+                    }, index=d.index)[ORDEN_PICKS]
 
                 config_picks = {
                     "Partido": st.column_config.Column(pinned=True),
@@ -2207,10 +2266,13 @@ with tab_tips:
                         width="large", help="Solo en los mercados especiales (vista 🧪 Avanzada)."),
                     "Prob. modelo": st.column_config.NumberColumn(format="%.0f%%"),
                     "Mejor cuota": st.column_config.NumberColumn(format="%.2f"),
+                    "A la larga": st.column_config.NumberColumn(
+                        format="%+.1f%%", help="Lo que ganas o pierdes en promedio por peso apostado a esa cuota (la tuya si la "
+                                               "escribiste), contra el precio justo de Pinnacle. Vacío = sin precio para comparar."),
                     "Cuota manual": st.column_config.Column(
                         help="Clic en esta celda para escribir la cuota de tu casa (aparece una casilla debajo)."),
                 }
-                st.markdown("**Picks candidatos**")
+                st.markdown("**🧰 Arma la tuya**")
                 if hijos:
                     st.caption("👆 Clic en una celda **▸** de 'Mercado' para ver debajo su detalle (▾ = abierto).",
                                help="Las filas de Tarjetas, Corners, Faltas, Tiros al arco y Fueras de juego con ▸ "
@@ -2273,137 +2335,18 @@ with tab_tips:
                 # Una cuota manual fuera de rango NO cae a la automática en silencio:
                 # queda marcada como inválida para que se corrija a la vista.
                 candidatos["cuota"] = manual.where(manual.notna(), auto)
-                evaluado = evaluate(candidatos, float(banca))
-                evaluado["alerta_365"] = alerta_365.reindex(evaluado.index).fillna("")
-                resumen = day_summary(evaluado, float(banca))
-                expuesto_prepartido = float(evaluado["fraccion"].sum())
-
-                st.divider()
-                if resumen["n"] == 0:
-                    evaluados = evaluado["estado"].isin(["Sin valor", "Otro pick del mismo partido", GAP_STATE]).sum()
-                    pendientes = len(evaluado) - evaluados
-                    if evaluados == 0:
-                        st.info(
-                            f"✍️ Falta la cuota de {pendientes} pick(s) para poder evaluarlos: escríbela en "
-                            "'Cuota manual' (o configura ODDS_API_KEY para traerla sola)."
-                        )
-                    else:
-                        st.warning(
-                            "🚫 **Hoy no hay tips con valor.** Con las cuotas disponibles, ninguna apuesta "
-                            "paga lo suficiente para su riesgo"
-                            + (f" ({pendientes} pick(s) siguen sin cuota válida)" if pendientes else "")
-                            + ". Recomendación: no apostar — este día no cuenta para la meta."
-                        )
-                else:
-                    # Solo se guarda en el historial lo de hoy o días futuros (un día
-                    # pasado ya no tiene partidos por jugar que recomendar).
-                    render_daily_plan(evaluado, float(presupuesto), float(banca),
-                                      fecha=fecha_tips.isoformat() if fecha_tips >= hoy_col else None)
-                    with st.expander("Reparto por ¼ de Kelly sobre la banca (método anterior, montos chicos)"):
-                        st.subheader(f"✅ {resumen['n']} apuesta(s) SIMPLE(S) sugerida(s)")
-                        st.caption("Cada apuesta va por separado, con su propio monto — no es una combinada: "
-                                   "si una falla, las otras se cobran igual.")
-                        # Todo en GANANCIA/PÉRDIDA NETA (antes "Si todo acierta" mostraba
-                        # la banca final, $62.066, y se confundía con lo que se gana).
-                        neta_todo = resumen["si_todo_acierta"] - banca
-                        m1, m2, m3, m4 = st.columns(4)
-                        m1.metric("Total a apostar", f"${resumen['apostado']:,.0f}",
-                                  f"{resumen['apostado'] / banca:.0%} de la banca", delta_color="off")
-                        m2.metric("Ganancia neta si todas aciertan", f"+${neta_todo:,.0f}",
-                                  f"prob. {resumen['prob_todo_acierta']:.0%}", delta_color="off")
-                        m3.metric("Pérdida si todas fallan", f"-${resumen['apostado']:,.0f}")
-                        m4.metric("Ganancia esperada", f"+${resumen['esperado']:,.0f}",
-                                  help="Promedio a la larga si se repitieran muchas veces apuestas como estas: "
-                                       "unos días se gana más, otros se pierde. Es la medida de si conviene apostar.")
-                        st.caption(f"Tu banca: ${banca:,.0f} → ${resumen['si_todo_acierta']:,.0f} si todas aciertan · "
-                                   f"${resumen['si_todo_falla']:,.0f} si todas fallan.")
-
-                        apuestas = evaluado[evaluado["monto"] > 0]
-                        st.dataframe(
-                            pd.DataFrame({
-                                "Partido": apuestas["partido"],
-                                "Hora": apuestas["utc_date"].map(format_bogota),
-                                "Mercado": apuestas["mercado"],
-                                "Pick": apuestas["pick"],
-                                "Fuerza en la liga": strength_marks(apuestas),
-                                "Fortaleza local": forma_local.reindex(apuestas.index),
-                                "Fortaleza visitante": forma_visita.reindex(apuestas.index),
-                                "Alerta 365": alerta_365.reindex(apuestas.index),
-                                "Cuota": apuestas["cuota"].astype(float).round(2),
-                                "Casa": apuestas["casa"].where(manual.reindex(apuestas.index).isna(), "Tu casa (manual)"),
-                                "Valor": (apuestas["valor"] * 100).round(1),
-                                "Apostar": apuestas["monto"],
-                                "Recibes si acierta": (apuestas["monto"] * apuestas["cuota"].astype(float)).round(0),
-                                "Ganancia neta": apuestas["ganancia"],
-                            }),
-                            hide_index=True, width="stretch",
-                            column_config={
-                                "Partido": st.column_config.Column(pinned=True),
-                        "Qué significa": st.column_config.Column(
-                            width="large", help="Solo en los mercados especiales (vista 🧪 Avanzada)."),
-                                "Valor": st.column_config.NumberColumn(format="+%.1f%%"),
-                                "Apostar": st.column_config.NumberColumn(format="$%d"),
-                                "Recibes si acierta": st.column_config.NumberColumn(
-                                    format="$%d", help="Monto × cuota: lo que paga la casa, incluida tu apuesta."),
-                                "Ganancia neta": st.column_config.NumberColumn(
-                                    format="$%d", help="Lo que recibes menos lo apostado."),
-                            },
-                        )
-                        if len(apuestas) >= 2:
-                            # Comparación con armarlas como UNA combinada — la cuenta que
-                            # suele hacerse a mano (cuota = producto de las cuotas).
-                            cuota_comb = float(apuestas["cuota"].astype(float).prod())
-                            prob_comb = float(apuestas["prob_ajustada"].prod())
-                            with st.expander("¿Y si las combino en una sola apuesta?"):
-                                st.markdown(
-                                    f"- Cuota combinada: **{cuota_comb:.2f}** (= "
-                                    + " × ".join(f"{c:.2f}" for c in apuestas["cuota"].astype(float)) + ")\n"
-                                    f"- Apostando los mismos **${resumen['apostado']:,.0f}**: recibes "
-                                    f"**${resumen['apostado'] * cuota_comb:,.0f}** (ganancia neta "
-                                    f"${resumen['apostado'] * (cuota_comb - 1):,.0f}) — pero **solo si aciertan las "
-                                    f"{len(apuestas)}**: probabilidad **{prob_comb:.0%}**. Si falla una sola, pierdes todo.\n"
-                                    f"- Por cada $10.000 en la combinada recibes ${10_000 * cuota_comb:,.0f} si acierta.\n"
-                                    f"- Ganancia esperada de la combinada: **{prob_comb * cuota_comb - 1:+.1%}** por peso "
-                                    f"apostado, contra **{resumen['esperado'] / resumen['apostado']:+.1%}** de las simples."
-                                )
-                                st.caption(
-                                    f"Si cada pick de verdad tiene valor, la combinada lo multiplica — pero gana solo "
-                                    f"{prob_comb:.0%} de las veces, y si el modelo se equivoca en UN pick, el error "
-                                    "también se multiplica. Por eso la base son las simples (¼ de Kelly); si juegas la "
-                                    "combinada, que sea con un monto chico (~1% de la banca, como en '🎯 Combinadas')."
-                                )
-                        st.caption(
-                            "Apuestas simples, no combinadas. 'Valor' = ganancia esperada por cada peso apostado, "
-                            "ya descontando la mitad de la ventaja que ve el modelo (un modelo simple se equivoca "
-                            "más que el mercado). Montos: ¼ de Kelly, máx. 5% por apuesta y 20% por día."
-                        )
-
-                descartes = evaluado[evaluado["estado"] != "Apostar"]
-                if not descartes.empty:
-                    with st.expander(f"Picks descartados ({len(descartes)})"):
-                        st.dataframe(
-                            pd.DataFrame({
-                                "Partido": descartes["partido"],
-                                "Pick": descartes["mercado"] + ": " + descartes["pick"],
-                                "Cuota": pd.to_numeric(descartes["cuota"], errors="coerce").round(2),
-                                "Motivo": descartes["estado"],
-                            }),
-                            hide_index=True, width="stretch",
-                        )
-
             # Combinadas entre TODAS las ligas del día (la de "Jornada" solo combina
             # partidos de una misma liga y jornada).
             if not dia.empty:
-                st.divider()
-                st.subheader("🎯 Combinadas del día — todas las ligas")
-                combinadas_dia, avisos_dia = parlays_with_real_odds(
-                    dia, only_colombia=solo_colombia, extra_legs=legs_from_candidates(candidatos))
-                render_parlays(combinadas_dia, bankroll=float(banca), avisos=avisos_dia)
+                with zona_combinadas:
+                    combinadas_dia, avisos_dia = parlays_with_real_odds(
+                        dia, only_colombia=solo_colombia, extra_legs=legs_from_candidates(candidatos))
+                    render_parlays(combinadas_dia, avisos=avisos_dia)
                 if fecha_tips >= hoy_col:
                     for nivel in sorted({c.risk for c in combinadas_dia}):
                         tips_log.record(fecha_tips.isoformat(), f"Combinada del día · {nivel}",
                                         tips_log.tickets_from_parlays([c for c in combinadas_dia if c.risk == nivel],
-                                                                      dia, float(banca)), "app")
+                                                                      dia, 100_000.0), "app")
 
         with sub_1t:
             # ------------------------- Tips del 1er TIEMPO -------------------------
@@ -3081,6 +3024,76 @@ def _render_tips_report(boletos: pd.DataFrame, cerrados: pd.DataFrame, mostrar_p
     )
 
 
+@st.cache_data(ttl=900, show_spinner="Comparando los tips con la cuota de cierre...")
+def load_closing_value(log_tips: pd.DataFrame) -> pd.DataFrame:
+    from src import closing_value
+    return closing_value.tips_value(log_tips)
+
+
+def _render_closing_value(d: pd.DataFrame) -> None:
+    """Valor contra el cierre de cada tip (src/closing_value.py)."""
+    from src import closing_value as cv
+
+    ayuda(titulo="ℹ️ Cómo leer esto · valor contra el cierre", texto=(
+        "Compara la cuota de cada tip con el **precio justo** justo antes del partido: la cuota de cierre de BWIN sin "
+        "el margen de la casa, que es la mejor estimación pública de la probabilidad real.\n\n"
+        "- **Valor +2%:** tomaste el tip 2% más caro de lo que valía. A la larga ganarías cerca de eso, aunque "
+        "algunos fallen.\n"
+        "- **Valor -5%:** es lo que da apostar **al azar** en BWIN, porque ese es más o menos su margen.\n"
+        "- **Por qué mirarlo antes que la ganancia:** con pocos tips la ganancia depende de la suerte; esta medida "
+        "muestra mucho antes si la regla sirve.\n"
+        "- Cada tip cuenta una vez, aunque salga en varios planes. No incluye tips en vivo."))
+    if d.empty:
+        st.info("No hay tips terminados en el filtro.")
+        return
+    r = cv.summary(d)
+    if not r["n"]:
+        st.info("Ninguno de los tips del filtro tiene cuota de cierre guardada.")
+        return
+    error = lambda v: f"± {100 * v:.1f} puntos" if v == v else None  # noqa: E731
+    m1, m2, m3, m4 = st.columns(4)
+    m1.metric("Tips medidos", r["n"], f"{r['sin_cierre']} sin cuota de cierre" if r["sin_cierre"] else None, delta_color="off")
+    m2.metric("Valor contra el cierre", f"{r['valor']:+.1%}", error(r["valor_ee"]), delta_color="off")
+    m3.metric("A mejor precio que el justo", f"{r['ganan']:.0%}")
+    m4.metric("Ganancia real", f"{r['roi']:+.1%}", error(r["roi_ee"]), delta_color="off",
+              help="Apostando lo mismo a cada tip. El margen de error muestra cuánto depende todavía de la suerte.")
+    if r["veredicto"] == "muestra":
+        st.info(f"Todavía son pocos tips para concluir (mínimo {cv.MIN_TIPS}).")
+    elif r["veredicto"] == "bueno":
+        st.success("✅ Estos tips se están tomando a mejor precio que el justo: la regla tiene valor.")
+    elif r["veredicto"] == "malo":
+        st.error("⚠ Estos tips se están tomando a peor precio que el justo: con esta regla se pierde a la larga, "
+                 "aunque haya rachas buenas.")
+    else:
+        st.warning("Todavía no se distingue de cero: ni ventaja ni desventaja clara.")
+
+    semanas = cv.by(d.assign(semana=pd.to_datetime(d["fecha"]).dt.to_period("W-SUN").dt.start_time), "semana")
+    if len(semanas) > 1:
+        st.markdown("**Valor promedio por semana**")
+        st.altair_chart(alt.Chart(semanas).mark_bar(cornerRadiusEnd=4, size=22).encode(
+            x=alt.X("semana:T", title=None, axis=alt.Axis(format="%d/%m")),
+            y=alt.Y("valor:Q", title="Valor contra el cierre", axis=alt.Axis(format="+.0%")),
+            color=alt.condition("datum.valor >= 0", alt.value(COLOR_FUERTE), alt.value(COLOR_DEBIL)),
+            tooltip=[alt.Tooltip("semana:T", title="Semana del", format="%d/%m/%Y"), alt.Tooltip("tips:Q", title="Tips"),
+                     alt.Tooltip("valor:Q", title="Valor", format="+.1%")],
+        ).properties(height=220), use_container_width=True)
+    pct = lambda s, f="{:+.1%}": s.map(lambda v: f.format(v) if pd.notna(v) else "-")  # noqa: E731
+    t = cv.by(d, "market").sort_values("tips", ascending=False)
+    st.markdown("**Por mercado**")
+    st.dataframe(pd.DataFrame({"Mercado": t["market"], "Tips": t["tips"], "Valor contra el cierre": pct(t["valor"]),
+                               "A mejor precio que el justo": pct(t["ganan"], "{:.0%}"), "Ganancia real": pct(t["roi"])}),
+                 hide_index=True, width="stretch")
+    st.markdown("**Cada tip**")
+    v = d.sort_values(["fecha", "home_team"], ascending=[False, True])
+    st.dataframe(pd.DataFrame({
+        "Fecha": v["fecha"], "Partido": v["home_team"] + " vs " + v["away_team"], "Mercado": v["market"], "Pick": v["pick"],
+        "Cuota del tip": v["cuota"].map("{:.2f}".format), "Cuota de cierre": pct(v["cierre"], "{:.2f}"),
+        "Cuota justa": pct(1 / v["prob_cierre"], "{:.2f}"), "Valor": pct(v["valor"]),
+        "Resultado": v["leg_result"].map({"acierto": "✔ acertó", "fallo": "✘ falló", "devuelto": "↺ devuelto"})}),
+        hide_index=True, width="stretch")
+    st.caption("Cuota justa = la de cierre sin el margen de la casa. Valor = cuota del tip / cuota justa - 1.")
+
+
 # Colores de estado (paleta de estados de la guía, siempre con ícono + texto).
 COLOR_ACERTADO, COLOR_FALLADO, COLOR_PENDIENTE = "#0ca30c", "#d03b3b", "#5f5f5b"
 DAY_MARKETS = ["1X2", "Doble oportunidad", "Goles 2.5", "Ambos anotan", "Corners", "Faltas", "Tarjetas"]
@@ -3245,9 +3258,9 @@ with tab_reportes:
         ganancia_tips = pd.to_numeric(cerrados["ganancia"], errors="coerce").sum() if len(cerrados) else 0
         k4.metric("Ganancia neta de Tips", f"${ganancia_tips:+,.0f}")
 
-        t_partidos, t_dia, t_liga, t_equipo, t_mercado, t_fd, t_tips, t_mias = st.tabs(
+        t_partidos, t_dia, t_liga, t_equipo, t_mercado, t_fd, t_tips, t_valor, t_mias = st.tabs(
             ["Partidos del día", "Por día", "Por liga", "Por equipo", "Por mercado", "Fortalezas y debilidades",
-             "Boletos de Tips", "Mis apuestas"])
+             "Boletos de Tips", "Valor de los tips", "Mis apuestas"])
 
         with t_partidos:
             _render_day_matches(log_pred, log_tips, ligas, equipos, mercados, incluir_bt, hasta, tipo)
@@ -3327,6 +3340,18 @@ with tab_reportes:
 
         with t_tips:
             _render_tips_report(boletos, cerrados, mostrar_planes=tipo == reports.TIPO_MODELO)
+
+        with t_valor:
+            valor = load_closing_value(log_tips)
+            if not valor.empty:
+                fv = pd.to_datetime(valor["fecha"]).dt.date
+                valor = valor[(fv >= desde) & (fv <= hasta) & valor["competition"].isin(ligas)
+                              & valor["market"].map(lambda m: reports.TIPS_MARKET_NAMES.get(m, m)).isin(mercados)]
+                if tipo != reports.TIPO_MODELO:
+                    valor = valor[valor["planes"].map(lambda ps: tipo in {reports.plan_tipo(x) for x in ps}).astype(bool)]
+                if equipos:
+                    valor = valor[valor["home_team"].isin(equipos) | valor["away_team"].isin(equipos)]
+            _render_closing_value(valor)
 
         with t_mias:
             _render_my_bets(desde, hasta)
@@ -3837,16 +3862,6 @@ def load_analyzer_lines(game_id: int) -> tuple:
     from src import bet_analyzer
     lineas = bet_analyzer.lines(game_id)
     return lineas, bet_analyzer.implied_matrix(lineas)
-
-
-def _pesos(v: float) -> str:
-    """-6000 -> '-$6,000'."""
-    return f"{'-' if round(v) < 0 else ''}${abs(round(v)):,.0f}"
-
-
-def _md(texto: str) -> str:
-    """Escapa el $ para st.markdown/st.success: dos $ seguidos se leen como fórmula."""
-    return texto.replace("$", "\\$")
 
 
 _MODOS_PAGO = {"Cuota": "Cuota", "Pago total": "Pago total (COP)", "Ganancia": "Ganancia (COP)"}

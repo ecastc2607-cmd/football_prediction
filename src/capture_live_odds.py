@@ -62,6 +62,7 @@ TRACKED_FILES = [
     "data/tracking/support_leagues", "data/tracking/closed_seasons",
     "data/tracking/predictions_log.csv",
     "data/tracking/tips_log.csv",
+    "data/tracking/value_feed.csv.gz",  # última comparación Rushbet - Pinnacle (plan de banca)
     "data/tracking/match_stats_log.csv",
     "data/tracking/live_odds_snapshots.csv",
     "data/tracking/odds_snapshots.csv",
@@ -345,6 +346,47 @@ def capture_daily_tips(fecha: str) -> int:
     return guardados
 
 
+# Plan de banca (dic-2026): una revisión por día, VALUE_HOURS antes de los partidos. La captura
+# deja de gastar consultas de OddsPapi cuando quedan VALUE_RESERVE, para que alcancen en la app.
+VALUE_HOURS, VALUE_MAX_AGE_H, VALUE_RESERVE = 3, 10, 80
+
+
+def capture_value_plan(fecha: str, games: list[dict]) -> int:
+    """Guarda el plan de banca del día con una banca de referencia. Sin ODDSPAPI_KEY no hace nada."""
+    from . import bank_plan, oddspapi, value_feed
+    from .value_tips import market_strength
+
+    if not oddspapi.api_key():
+        return 0
+    hist = tips_log.load()
+    if not hist.empty and ((hist["fecha"] == fecha) & (hist["origin"] == "capture_task")
+                           & (hist["plan"] == bank_plan.PLAN_NAME)).any():
+        return 0
+    ahora = datetime.now(timezone.utc)
+    ids = {v: k for k, v in scores365.COMPETITION_IDS.items()}
+    fmt = "%Y-%m-%dT%H:%M:%SZ"
+    inicios = [(ids.get(g.get("competitionId")), scores365._utc(g.get("startTime"))) for g in games
+               if g.get("statusGroup") == scores365.STATUS_SCHEDULED]
+    inicios = [(c, i) for c, i in inicios if c in value_feed.TOURNAMENTS and i and i > ahora.strftime(fmt)]
+    if not any(i <= (ahora + timedelta(hours=VALUE_HOURS)).strftime(fmt) for _, i in inicios):
+        return 0
+    datos, aviso = value_feed.refresh(sorted({c for c, _ in inicios}), VALUE_MAX_AGE_H, reserve=VALUE_RESERVE)
+    if aviso:
+        _log(f"plan de banca: {aviso}")
+    # Solo con cuotas de esta misma revisión: con las de hace horas la ventaja ya no existe.
+    if datos.empty or str(datos["fetched_at"].max()) < (ahora - timedelta(minutes=30)).strftime(fmt):
+        return 0
+    fin = datetime.strptime(fecha, "%Y-%m-%d").replace(hour=5, tzinfo=timezone.utc) + timedelta(days=1)
+    desde, hasta = ahora.strftime(fmt), fin.strftime(fmt)
+    tablas = {c: odds_api.get_odds_table(c, desde, hasta, paid_fallback=False)[0] for c in {c for c, _ in inicios}}
+
+    def bwin(r, clave):
+        return value_feed.table_price(tablas, r, clave)
+
+    plan = bank_plan.plan(value_feed.options(datos, desde, hasta, bwin, market_strength), bank_plan.REFERENCE_BANK)
+    return tips_log.record(fecha, bank_plan.PLAN_NAME, bank_plan.tickets(plan), "capture_task")
+
+
 def capture_prematch(games: list[dict]) -> int:
     """Cuota prepartido de las competiciones con partidos por empezar pronto."""
     ahora = datetime.now(timezone.utc)
@@ -466,6 +508,12 @@ def run_once() -> None:
     n_tips = capture_daily_tips(hoy_col)
     if n_tips:
         _log(f"tips del día: {n_tips} boletos guardados")
+    try:
+        n_plan = capture_value_plan(hoy_col, games)
+        if n_plan:
+            _log(f"plan de banca: {n_plan} apuestas guardadas")
+    except Exception as e:
+        _log(f"plan de banca: error {e}")
     n_res = tips_log.resolve()
     if n_res:
         _log(f"tips resueltos: {n_res} picks")

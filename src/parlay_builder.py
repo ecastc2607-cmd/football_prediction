@@ -11,8 +11,8 @@ Qué cambió respecto de la v1 y por qué (medido sobre el histórico resuelto):
   - v1 usaba la probabilidad del modelo tal cual. Ahora cada pick usa la
     probabilidad CALIBRADA con resultados reales: "Goles 2.5" (mal calibrado)
     queda fuera solo, y entra "Doble oportunidad" (el mercado más fiable).
-  - v1 sugería 4 combinadas casi idénticas por nivel. Ahora no se repiten
-    partidos más allá de MAX_SHARED_FRACTION entre combinadas del mismo nivel.
+  - v1 sugería 4 combinadas casi idénticas por nivel. Ahora un partido sale en
+    una sola combinada (dic-2026).
   - Dentro de cada nivel se elige la de MAYOR cuota que respeta su piso de
     probabilidad: la mejor paga posible para ese riesgo, no la "menos mala".
 
@@ -64,8 +64,18 @@ TIERS = [
     ("Equilibrada", 0.25, 0.40),
     ("Cuota alta", 0.12, 0.25),
 ]
-MAX_SUGGESTIONS_PER_TIER = 3
-MAX_SHARED_FRACTION = 0.5  # dos combinadas del mismo nivel comparten como mucho la mitad de sus partidos
+# Dic-2026 (pedido del usuario): un partido sale en UNA sola combinada, de cualquier
+# nivel. Antes podían compartir la mitad y las sugerencias se veían repetidas; además,
+# si ese partido fallaba, se caían varias a la vez.
+MAX_SUGGESTIONS_PER_TIER = 1
+# Mercados donde el modelo rinde peor que la frecuencia de la liga ("🔴 Débil"): fuera.
+# En los tips resueltos fueron los peores contra la cuota de cierre (-8,0%, contra
+# -4,0% en los de fuerza 0 a 5; 108 tips, dic-2026).
+WEAK_STRENGTH = -5.0
+# Pisos de cuota al ordenar por porcentaje + fortaleza (la app): sin ellos salían combinadas
+# de cuota 1.20 (dos picks de 1.06 y 1.13). No mejoran el retorno (131 jornadas: 0,97 -> 0,94
+# por peso, dentro del ruido); son para que la sugerencia pague algo.
+MIN_SUGGESTED_LEG, MIN_SUGGESTED_COMBO = 1.20, 1.80
 
 # Monto plano por combinada: una fracción FIJA y chica de la banca, solo para las
 # que tienen valor confirmado a cuota real. Kelly no sirve acá: en combinadas da
@@ -112,6 +122,14 @@ class Leg:
     away_team: str = ""
     book_odds: float | None = None  # mejor cuota real encontrada (None = no hay)
     bookmaker: str = ""
+    strength: float | None = None  # "Fuerza en la liga" del mercado, en puntos
+    sharp_prob: float | None = None  # probabilidad justa de Pinnacle, si se conoce (value_feed)
+    start_utc: str = ""
+
+    @property
+    def score(self) -> float:
+        """Lo que se mira al armarlas a mano: el porcentaje más la fortaleza (en puntos)."""
+        return 100 * self.probability + max(-10.0, min(10.0, self.strength or 0.0))
 
     @property
     def payout_odds(self) -> float:
@@ -140,6 +158,16 @@ class Parlay:
         """Ganancia esperada por peso apostado (0.05 = +5%). Solo es una
         medida de VALOR real si all_real_odds; si no, es una estimación."""
         return self.combined_probability * self.estimated_odds - 1
+
+    @property
+    def real_value(self) -> float | None:
+        """Ganancia a la larga por peso contra el precio justo de Pinnacle; None si falta alguno."""
+        if not self.all_real_odds or any(l.sharp_prob is None for l in self.legs):
+            return None
+        v = 1.0
+        for l in self.legs:
+            v *= l.sharp_prob * l.book_odds
+        return v - 1
 
     def stake(self, bankroll: float) -> int:
         """Monto sugerido (múltiplo de $100) — 0 si no hay valor confirmado."""
@@ -235,17 +263,33 @@ def legs_from_candidates(candidatos: pd.DataFrame) -> dict[str, list[Leg]]:
 
 def build_parlays(predictions: pd.DataFrame, calibrator: Calibrator | None = None,
                   odds_lookup=None, include_half: bool | None = None,
-                  extra_legs: dict[str, list[Leg]] | None = None) -> list[Parlay]:
+                  extra_legs: dict[str, list[Leg]] | None = None, strength_of=None) -> list[Parlay]:
+    """Hasta una combinada por nivel, sin repetir partidos. `strength_of(competición, mercado,
+    clave, pick)` -> puntos o None: descarta los mercados débiles y ordena por porcentaje +
+    fortaleza (los backtests no lo pasan: esa fuerza ya vio los resultados)."""
     por_partido = legs_by_match(predictions, calibrator, odds_lookup, include_half)
     # Estadísticas / especiales de Tips: compiten con los de goles por el cupo
     # de cada partido (se queda lo más probable); nunca dos del mismo partido.
     for partido, legs in (extra_legs or {}).items():
         todos = por_partido.get(partido, []) + legs
         todos.sort(key=lambda l: l.probability, reverse=True)
-        por_partido[partido] = todos[:LEGS_PER_MATCH]
+        por_partido[partido] = todos if strength_of else todos[:LEGS_PER_MATCH]
+    if strength_of:
+        liga = {(r["home_team"], r["away_team"]): r.get("competition") for _, r in predictions.iterrows()}
+        for partido, legs in list(por_partido.items()):
+            for l in legs:
+                if l.strength is None:
+                    l.strength = strength_of(liga.get((l.home_team, l.away_team)), l.market,
+                                             odds_key(l.market, l.pick) or "", l.pick)
+            fuertes = sorted((l for l in legs if (l.strength or 0.0) > WEAK_STRENGTH
+                              and l.payout_odds >= MIN_SUGGESTED_LEG), key=lambda l: -l.score)
+            if fuertes:
+                por_partido[partido] = fuertes[:LEGS_PER_MATCH]
+            else:
+                del por_partido[partido]
     if len(por_partido) < MIN_LEGS:
         return []
-    partidos = sorted(por_partido, key=lambda m: por_partido[m][0].probability,
+    partidos = sorted(por_partido, key=lambda m: por_partido[m][0].score,
                       reverse=True)[:MAX_MATCHES_CONSIDERED]
 
     candidatas: dict[str, list[Parlay]] = {nombre: [] for nombre, _, _ in TIERS}
@@ -261,12 +305,15 @@ def build_parlays(predictions: pd.DataFrame, calibrator: Calibrator | None = Non
                 paga = 1.0
                 for l in legs:
                     paga *= l.payout_odds
+                if strength_of and paga < MIN_SUGGESTED_COMBO:
+                    continue
                 candidatas[nivel].append(Parlay(
                     legs=list(legs), combined_probability=prob, combined_odds=round(1 / prob, 2),
                     estimated_odds=round(paga, 2), risk=nivel,
                 ))
 
     elegidas: list[Parlay] = []
+    usados: set[str] = set()  # partidos ya puestos en otra combinada
     for nombre, _, _ in TIERS:
         # Primero el mayor VALOR ESPERADO (prob. calibrada x lo que paga la
         # casa): con cuotas reales premia los picks que la casa paga de más; sin
@@ -275,16 +322,21 @@ def build_parlays(predictions: pd.DataFrame, calibrator: Calibrator | None = Non
         # Con todas las cuotas reales, solo las de valor esperado positivo
         # (dic-2026): si la casa paga menos de lo que vale, no se sugiere.
         candidatas[nombre] = [p for p in candidatas[nombre] if not p.all_real_odds or p.expected_value > 0]
-        orden = sorted(candidatas[nombre],
-                       key=lambda p: (-round(p.expected_value, 4), -p.estimated_odds, len(p.legs)))
-        del_nivel: list[Parlay] = []
+        if strength_of:  # como se arma a mano: mercados distintos y, entre ellos, los mejores
+            orden = sorted(candidatas[nombre], key=lambda p: (
+                -len({l.market for l in p.legs}) / len(p.legs), -round(sum(l.score for l in p.legs) / len(p.legs), 1),
+                -p.estimated_odds))
+        else:
+            orden = sorted(candidatas[nombre],
+                           key=lambda p: (-round(p.expected_value, 4), -p.estimated_odds, len(p.legs)))
+        n = 0
         for p in orden:
             partidos_p = {l.match for l in p.legs}
-            if any(len(partidos_p & {l.match for l in q.legs}) > MAX_SHARED_FRACTION * min(len(p.legs), len(q.legs))
-                   for q in del_nivel):
+            if partidos_p & usados:
                 continue
-            del_nivel.append(p)
-            if len(del_nivel) == MAX_SUGGESTIONS_PER_TIER:
+            usados |= partidos_p
+            elegidas.append(p)
+            n += 1
+            if n == MAX_SUGGESTIONS_PER_TIER:
                 break
-        elegidas.extend(del_nivel)
     return elegidas

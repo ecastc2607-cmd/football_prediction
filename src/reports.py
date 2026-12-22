@@ -94,7 +94,7 @@ def stat_base_rate(r: pd.DataFrame, m: str) -> pd.Series:
 # Tipo de predicción (segmento de Reportes): las del modelo, o los picks que
 # entraron en boletos de Tips según su plan.
 TIPO_MODELO = "Modelo"
-TIPOS = [TIPO_MODELO, "Conservador", "Equilibrado", "Agresivo", "Combinadas del día", "En vivo"]
+TIPOS = [TIPO_MODELO, "Plan de banca", "Conservador", "Equilibrado", "Agresivo", "Combinadas del día", "En vivo"]
 # Nombre del mercado en tips_log -> el mismo nombre que usan las del modelo.
 TIPS_MARKET_NAMES = {"Resultado": "Resultado (1X2)", "Goles": "Goles +/-2.5"}
 DAY_MARKET_NAMES = {"Resultado": "1X2", "Goles": "Goles 2.5"}
