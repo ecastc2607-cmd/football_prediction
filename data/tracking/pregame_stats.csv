@@ -10335,3 +10335,37 @@ fetched_at,competition,game_id,utc_date,home_team,away_team,side,stat_id,group,n
 2026-12-21T17:45:37Z,PPL,4757235,2026-12-21T20:45:00Z,Famalicão,FC Porto,away,171,2,Saques de Esquina,5.73,Últimos 23 partidos
 2026-12-21T17:45:37Z,PPL,4757235,2026-12-21T20:45:00Z,Famalicão,FC Porto,away,174,2,Tarjetas,1.91,Últimos 23 partidos
 2026-12-21T17:45:37Z,PPL,4757235,2026-12-21T20:45:00Z,Famalicão,FC Porto,away,175,2,Penales convertidos/penales ejecutados,5/5,Últimos 23 partidos
+2026-12-22T15:45:33Z,PPL,4757236,2026-12-22T18:45:00Z,SC Braga,Viseu,home,141,1,Partidos ganados,14 (52%),Últimos 27 partidos
+2026-12-22T15:45:33Z,PPL,4757236,2026-12-22T18:45:00Z,SC Braga,Viseu,home,142,1,Ambos equipos marcaron,10 (37%),Últimos 27 partidos
+2026-12-22T15:45:33Z,PPL,4757236,2026-12-22T18:45:00Z,SC Braga,Viseu,home,143,1,Más de 2.5 goles,13 (48%),Últimos 27 partidos
+2026-12-22T15:45:33Z,PPL,4757236,2026-12-22T18:45:00Z,SC Braga,Viseu,home,144,1,Marcó primero,17 (63%),Últimos 27 partidos
+2026-12-22T15:45:33Z,PPL,4757236,2026-12-22T18:45:00Z,SC Braga,Viseu,home,146,1,Recibió gol primero,7 (26%),Últimos 27 partidos
+2026-12-22T15:45:33Z,PPL,4757236,2026-12-22T18:45:00Z,SC Braga,Viseu,home,148,1,Empató o Ganó,20 (74%),Últimos 27 partidos
+2026-12-22T15:45:33Z,PPL,4757236,2026-12-22T18:45:00Z,SC Braga,Viseu,home,149,1,Vencedor al entretiempo,9 (33%),Últimos 27 partidos
+2026-12-22T15:45:33Z,PPL,4757236,2026-12-22T18:45:00Z,SC Braga,Viseu,home,150,1,Valla invicta,14 (52%),Últimos 27 partidos
+2026-12-22T15:45:33Z,PPL,4757236,2026-12-22T18:45:00Z,SC Braga,Viseu,home,153,2,Goles convertidos,1.52,Últimos 27 partidos
+2026-12-22T15:45:33Z,PPL,4757236,2026-12-22T18:45:00Z,SC Braga,Viseu,home,156,2,Goles recibidos,0.93,Últimos 27 partidos
+2026-12-22T15:45:33Z,PPL,4757236,2026-12-22T18:45:00Z,SC Braga,Viseu,home,159,2,Goles esperados,1.43,Últimos 27 partidos
+2026-12-22T15:45:33Z,PPL,4757236,2026-12-22T18:45:00Z,SC Braga,Viseu,home,162,2,Goles esperados recibidos,0.92,Últimos 27 partidos
+2026-12-22T15:45:33Z,PPL,4757236,2026-12-22T18:45:00Z,SC Braga,Viseu,home,165,2,Remates,14.7,Últimos 27 partidos
+2026-12-22T15:45:33Z,PPL,4757236,2026-12-22T18:45:00Z,SC Braga,Viseu,home,168,2,Remates al arco,4.93,Últimos 27 partidos
+2026-12-22T15:45:33Z,PPL,4757236,2026-12-22T18:45:00Z,SC Braga,Viseu,home,171,2,Saques de Esquina,5.96,Últimos 27 partidos
+2026-12-22T15:45:33Z,PPL,4757236,2026-12-22T18:45:00Z,SC Braga,Viseu,home,174,2,Tarjetas,2,Últimos 27 partidos
+2026-12-22T15:45:33Z,PPL,4757236,2026-12-22T18:45:00Z,SC Braga,Viseu,home,175,2,Penales convertidos/penales ejecutados,8/11,Últimos 27 partidos
+2026-12-22T15:45:33Z,PPL,4757236,2026-12-22T18:45:00Z,SC Braga,Viseu,away,141,1,Partidos ganados,6 (38%),Últimos 16 partidos
+2026-12-22T15:45:33Z,PPL,4757236,2026-12-22T18:45:00Z,SC Braga,Viseu,away,142,1,Ambos equipos marcaron,9 (56%),Últimos 16 partidos
+2026-12-22T15:45:33Z,PPL,4757236,2026-12-22T18:45:00Z,SC Braga,Viseu,away,143,1,Más de 2.5 goles,9 (56%),Últimos 16 partidos
+2026-12-22T15:45:33Z,PPL,4757236,2026-12-22T18:45:00Z,SC Braga,Viseu,away,144,1,Marcó primero,6 (38%),Últimos 16 partidos
+2026-12-22T15:45:33Z,PPL,4757236,2026-12-22T18:45:00Z,SC Braga,Viseu,away,146,1,Recibió gol primero,10 (62%),Últimos 16 partidos
+2026-12-22T15:45:33Z,PPL,4757236,2026-12-22T18:45:00Z,SC Braga,Viseu,away,148,1,Empató o Ganó,9 (56%),Últimos 16 partidos
+2026-12-22T15:45:33Z,PPL,4757236,2026-12-22T18:45:00Z,SC Braga,Viseu,away,149,1,Vencedor al entretiempo,5 (31%),Últimos 16 partidos
+2026-12-22T15:45:33Z,PPL,4757236,2026-12-22T18:45:00Z,SC Braga,Viseu,away,150,1,Valla invicta,2 (12%),Últimos 16 partidos
+2026-12-22T15:45:33Z,PPL,4757236,2026-12-22T18:45:00Z,SC Braga,Viseu,away,153,2,Goles convertidos,1.12,Últimos 16 partidos
+2026-12-22T15:45:33Z,PPL,4757236,2026-12-22T18:45:00Z,SC Braga,Viseu,away,156,2,Goles recibidos,1.31,Últimos 16 partidos
+2026-12-22T15:45:33Z,PPL,4757236,2026-12-22T18:45:00Z,SC Braga,Viseu,away,159,2,Goles esperados,1.29,Últimos 16 partidos
+2026-12-22T15:45:33Z,PPL,4757236,2026-12-22T18:45:00Z,SC Braga,Viseu,away,162,2,Goles esperados recibidos,1.62,Últimos 16 partidos
+2026-12-22T15:45:33Z,PPL,4757236,2026-12-22T18:45:00Z,SC Braga,Viseu,away,165,2,Remates,11.38,Últimos 16 partidos
+2026-12-22T15:45:33Z,PPL,4757236,2026-12-22T18:45:00Z,SC Braga,Viseu,away,168,2,Remates al arco,3.62,Últimos 16 partidos
+2026-12-22T15:45:33Z,PPL,4757236,2026-12-22T18:45:00Z,SC Braga,Viseu,away,171,2,Saques de Esquina,3.75,Últimos 16 partidos
+2026-12-22T15:45:33Z,PPL,4757236,2026-12-22T18:45:00Z,SC Braga,Viseu,away,174,2,Tarjetas,2.88,Últimos 16 partidos
+2026-12-22T15:45:33Z,PPL,4757236,2026-12-22T18:45:00Z,SC Braga,Viseu,away,175,2,Penales convertidos/penales ejecutados,0/0,Últimos 16 partidos
