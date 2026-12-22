@@ -47,11 +47,13 @@ H, A = ba.H, ba.A
 OPCIONES = [
     ("home", "Gana {home}"), ("draw", "Empate"), ("away", "Gana {away}"),
     ("dc_1x", "{home} o empate (1X)"), ("dc_x2", "{away} o empate (X2)"),
+    ("dnb_home", "Empate no válido: {home}"), ("dnb_away", "Empate no válido: {away}"),
     ("over", "Más de 2.5 goles"), ("under", "Menos de 2.5 goles"),
     ("btts_yes", "Ambos marcan: sí"), ("btts_no", "Ambos marcan: no"),
 ]
 MASCARA = {
     "home": H > A, "draw": H == A, "away": H < A, "dc_1x": H >= A, "dc_x2": H <= A,
+    "dnb_home": ba.result_grid(H > A, H == A), "dnb_away": ba.result_grid(H < A, H == A),
     "over": H + A > 2.5, "under": H + A < 2.5, "btts_yes": (H > 0) & (A > 0), "btts_no": (H == 0) | (A == 0),
 }
 
@@ -60,7 +62,18 @@ def label(clave: str, home: str, away: str) -> str:
     return dict(OPCIONES)[clave].format(home=home, away=away)
 
 
+# Las fotos en vivo no guardan el empate no válido: se reconstruye con 1X2, porque
+# apostar al equipo y al empate lo justo para recuperar equivale a cuota·(1 - 1/empate).
+# Contra la cuota real de BWIN antes del partido (839 y 871 partidos): mediana de
+# real/reconstruida 1.008 local y 1.003 visitante.
+DNB = {"dnb_home": "home", "dnb_away": "away"}
+
+
 def _q(fila: dict, clave: str) -> float | None:
+    if clave in DNB:
+        q, x = _q(fila, DNB[clave]), _q(fila, "draw")
+        v = q * (1 - 1 / x) if q and x else 0
+        return v if v > 1 else None
     try:
         v = float(fila.get(f"co_{clave}"))
     except (TypeError, ValueError):
@@ -72,17 +85,18 @@ def _q(fila: dict, clave: str) -> float | None:
 
 def best_cover(entradas: list[tuple[np.ndarray, float, float]], opciones: list[tuple[str, np.ndarray, float]],
                h0: int = 0, a0: int = 0, tope: float | None = None) -> dict:
-    """entradas: [(máscara, cuota, monto)]; opciones: [(nombre, máscara, cuota)] para cubrir.
+    """Máscara = booleana o reja de bet_analyzer (con ba.VOID donde devuelven).
+    entradas: [(máscara, cuota, monto)]; opciones: [(nombre, máscara, cuota)] para cubrir.
     Devuelve {"garantia": peor ganancia con la contraoferta, "sin_cubrir": peor sin ella,
     "montos": {nombre: monto}} sobre los marcadores finales todavía posibles (>= h0-a0)."""
     posible = (H >= h0) & (A >= a0)
     if not posible.any():
         posible = (H == min(h0, ba.N - 1)) & (A == min(a0, ba.N - 1))
     total = sum(m for _, _, m in entradas)
-    pago = sum((mk * q * m for mk, q, m in entradas), np.zeros(H.shape))[posible] - total
+    pago = sum((ba.payout(mk, q) * m for mk, q, m in entradas), np.zeros(H.shape))[posible] - total
     if not opciones:
         return {"garantia": float(pago.min()), "sin_cubrir": float(pago.min()), "montos": {}}
-    coef = np.array([np.where(mk[posible], q, 0.0) - 1 for _, mk, q in opciones]).T  # celdas x opciones
+    coef = np.array([ba.payout(mk[posible], q) - 1 for _, mk, q in opciones]).T  # celdas x opciones
     filas, idx = np.unique(np.column_stack([pago, coef]).round(9), axis=0, return_index=True)
     e, c = filas[:, 0], filas[:, 1:]
     n = c.shape[1]
@@ -118,7 +132,7 @@ def outcome_net(entradas, cobertura: list[tuple[np.ndarray, float, float]], h: i
     """Neto final con el marcador h-a (apuestas de la oferta + de la contraoferta)."""
     h, a = min(h, ba.N - 1), min(a, ba.N - 1)
     todo = list(entradas) + list(cobertura)
-    return float(sum(m * (q if mk[h, a] else 0.0) for mk, q, m in todo) - sum(m for _, _, m in todo))
+    return float(sum(m * float(ba.payout(mk[h, a], q)) for mk, q, m in todo) - sum(m for _, _, m in todo))
 
 
 # --- Historial: partidos con fotos en vivo -------------------------------------------
@@ -174,20 +188,24 @@ _COMPLEMENTO = {  # contraoferta "natural" de cada opción: [(claves que cubren 
     "home": [("draw", "away"), ("dc_x2",)], "draw": [("home", "away")], "away": [("home", "draw"), ("dc_1x",)],
     "dc_1x": [("away",)], "dc_x2": [("home",)], "over": [("under",)], "under": [("over",)],
     "btts_yes": [("btts_no",)], "btts_no": [("btts_yes",)],
+    "dnb_home": [("draw", "away"), ("dc_x2",)], "dnb_away": [("draw", "home"), ("dc_1x",)],
 }
 
 
-def _suma_complemento(f: dict, clave: str) -> float | None:
+def _suma_complemento(f: dict, clave: str, q1: float) -> float | None:
+    """Σ 1/cuota de la contraoferta más barata, por cada 1 que paga la oferta."""
     sumas = []
     for grupo in _COMPLEMENTO[clave]:
         qs = [_q(f, k) for k in grupo]
         if None not in qs:
-            sumas.append(sum(1 / x for x in qs))
+            peso = [1 - 1 / q1 if clave in DNB and k == "draw" else 1 for k in grupo]  # al empate ya vuelve 1
+            sumas.append(sum(w / x for w, x in zip(peso, qs)))
     return min(sumas) if sumas else None
 
 
-def _gano(clave: str, h: int, a: int) -> bool:
-    return bool(MASCARA[clave][min(h, ba.N - 1), min(a, ba.N - 1)])
+def _neto(clave: str, q: float, h: int, a: int) -> float:
+    """Ganancia por cada 1 apostado sin cubrir: cuota - 1, 0 si la devuelven, o -1."""
+    return outcome_net([(MASCARA[clave], q, 1.0)], [], h, a)
 
 
 def min_cover_odds(clave: str, q1: float, meta: float = META) -> float | None:
@@ -213,15 +231,14 @@ def proposals(cuotas_ahora: dict[str, float], meta: float = META, vecinos: int =
             qe = _q(p["entrada"], clave)
             hecho = None
             for f in p["resto"]:
-                s = _suma_complemento(f, clave)
+                s = _suma_complemento(f, clave, qe)
                 if s is not None and qe * (1 - 1 / qe - s) >= meta:
                     hecho = (qe * (1 - 1 / qe - s), qe * (1 / qe + s), f["game_minute"])
                     break
             if hecho:
                 res.append({"neto": hecho[0], "apostado": hecho[1], "cubierta": True, "minuto": hecho[2]})
             else:
-                g = _gano(clave, p["h"], p["a"])
-                res.append({"neto": (qe - 1) if g else -1.0, "apostado": 1.0, "cubierta": False, "minuto": None})
+                res.append({"neto": _neto(clave, qe, p["h"], p["a"]), "apostado": 1.0, "cubierta": False, "minuto": None})
         d = pd.DataFrame(res)
         if d.empty:
             continue
@@ -229,6 +246,7 @@ def proposals(cuotas_ahora: dict[str, float], meta: float = META, vecinos: int =
         filas.append({
             "clave": clave, "cuota": q1, "n": len(d),
             "pct_ganancia": 100 * (d.neto > 1e-9).mean(),
+            "pct_devuelta": 100 * (d.neto.abs() <= 1e-9).mean(),
             "roi": 100 * d.neto.sum() / d.apostado.sum(),
             "pct_cubierta": 100 * d.cubierta.mean(),
             "minuto": float(cub.minuto.median()) if not cub.empty else None,
@@ -262,7 +280,7 @@ def selection_stats(claves: list[str], cuotas: list[float], montos: list[float],
         entradas = [(MASCARA[k], q, m) for k, q, m in zip(claves, qs, montos)]
         cubierta, minuto, neto, apostado = None, None, None, total
         for f in p["resto"]:
-            ops = [(k, MASCARA[k], _q(f, k)) for k, _ in OPCIONES if _q(f, k)]
+            ops = [(k, MASCARA[k], _q(f, k)) for k, _ in OPCIONES if k not in DNB and _q(f, k)]
             if not ops:
                 continue
             r = best_cover(entradas, ops, int(f["home_score"]), int(f["away_score"]))
@@ -277,7 +295,8 @@ def selection_stats(claves: list[str], cuotas: list[float], montos: list[float],
         res.append({"neto": neto, "apostado": apostado, "cubierta": cubierta is not None, "minuto": minuto})
     d = pd.DataFrame(res)
     cub = d[d.cubierta]
-    return {"n": len(d), "pct_ganancia": 100 * (d.neto > 1e-9).mean(), "roi": 100 * d.neto.sum() / d.apostado.sum(),
+    return {"n": len(d), "pct_ganancia": 100 * (d.neto > 1e-9).mean(),
+            "pct_devuelta": 100 * (d.neto.abs() <= 1e-9).mean(), "roi": 100 * d.neto.sum() / d.apostado.sum(),
             "pct_cubierta": 100 * d.cubierta.mean(),
             "minuto": float(cub.minuto.median()) if not cub.empty else None,
             "peor": float(d.neto.min()), "promedio": float(d.neto.mean())}

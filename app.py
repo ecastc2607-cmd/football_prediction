@@ -3867,6 +3867,8 @@ def _fila_apuesta(nombre: str, clave: str, ba, cat: dict, matriz, lineas: pd.Dat
         c3.empty()
         return None
     mascara = ba.combined_mask(cat, elegidos)
+    push = ba.combined_push(cat, elegidos)
+    devuelve_p = float(matriz[push].sum()) if push is not None else 0.0
     prob = float(matriz[mascara].sum())
     if prob <= 0:
         st.warning(f"{nombre}: esos mercados no se pueden cumplir a la vez en ningún marcador.")
@@ -3885,13 +3887,16 @@ def _fila_apuesta(nombre: str, clave: str, ba, cat: dict, matriz, lineas: pd.Dat
     if cuota <= 1:
         st.warning(f"{nombre}: el pago total tiene que ser mayor que lo apostado.")
         return None
-    valor = prob * cuota - 1
+    valor = prob * cuota + devuelve_p - 1
     nota = ""
     if abs(cuota - original) < 1e-6:
         nota = " · cuota de BWIN" if origen == "BWIN" else " · ⚠ cuota **estimada**: escribe la de tu casa"
-    st.caption(f"Probabilidad **{prob:.1%}** · cuota justa **{1 / prob:.2f}** · tu cuota **{cuota:.2f}**{nota} · en "
+    if push is not None and len(elegidos) > 1:
+        nota += " · si empatan, algunas casas siguen con las demás a menor cuota; aquí se cuenta como devuelta"
+    st.caption(f"Probabilidad **{prob:.1%}**" + (f" · te devuelven **{devuelve_p:.1%}**" if push is not None else "")
+               + f" · cuota justa **{(1 - devuelve_p) / prob:.2f}** · tu cuota **{cuota:.2f}**{nota} · en "
                f"promedio {'ganas' if valor >= 0 else 'pierdes'} \\${abs(valor) * 100:.0f} por cada \\$100")
-    return ba.Bet(nombre, mascara, float(cuota), float(monto))
+    return ba.Bet(nombre, mascara, float(cuota), float(monto), push)
 
 
 GANANCIAS_MIN = [10, 20, 30, 50, 75, 100, 150, 200]  # % de lo apostado
@@ -4012,8 +4017,10 @@ def _mapa_marcadores(matriz, esc: pd.DataFrame, home: str, away: str, hasta: int
     for r in e.itertuples(index=False):
         if r.neto > 0:
             icono, color = "✓", COLOR_FUERTE
-        elif r.ganadas == 0:
+        elif r.ganadas == 0 and r.devueltas == 0:
             icono, color = "✗", COLOR_DEBIL
+        elif abs(r.neto) < 0.01:
+            icono, color = "↩", COLOR_NEUTRO
         else:
             icono, color = "~", COLOR_NEUTRO
         fondo = _hex_mix("#2a2a2a", color, 0.3 + 0.7 * (r.prob / tope) ** 0.5)
@@ -4103,7 +4110,8 @@ def load_hedge_selection(claves: tuple, cuotas: tuple, montos: tuple, meta: floa
 # (lista fija: así lo escrito no se pierde cuando BWIN cambia lo que publica).
 def _hedge_cover_labels(home: str, away: str) -> list[str]:
     base = [f"Gana {home}", "Empate", f"Gana {away}", f"{home} o empate (1X)", f"{away} o empate (X2)",
-            "Cualquiera gana (12)", "Ambos marcan: sí", "Ambos marcan: no"]
+            "Cualquiera gana (12)", f"Empate no válido: {home}", f"Empate no válido: {away}",
+            "Ambos marcan: sí", "Ambos marcan: no"]
     for l in (0.5, 1.5, 2.5, 3.5, 4.5):
         base += [f"Más de {l:g} goles", f"Menos de {l:g} goles"]
     return base
@@ -4173,6 +4181,7 @@ def render_hedge_calculator() -> None:
         "Opción": pr["clave"].map(lambda k: hc.label(k, home, away)),
         "Cuota BWIN": pr["cuota"].map("{:.2f}".format),
         "Termina en ganancia": pr["pct_ganancia"].map("{:.0f}%".format),
+        "Te devuelven": pr["pct_devuelta"].map("{:.0f}%".format),
         "Resultado total": pr["roi"].map("{:+.1f}%".format),
         "Se pudo cubrir": pr["pct_cubierta"].map("{:.0f}%".format),
         "Minuto típico": pr["minuto"].map(lambda v: f"{v:.0f}'" if v == v and v is not None else "-"),
@@ -4181,7 +4190,8 @@ def render_hedge_calculator() -> None:
     }), hide_index=True, use_container_width=True)
     st.caption(f"Cada fila: los {int(pr['n'].iloc[0])} partidos capturados en vivo con la cuota de inicio más parecida. "
                "**Termina en ganancia** = cubrió con ganancia o, sin cubrir, la oferta ganó. **Resultado total** = "
-               "ganancia o pérdida sobre todo lo apostado (negativo = la casa gana a la larga). **La contraoferta "
+               "ganancia o pérdida sobre todo lo apostado (negativo = la casa gana a la larga). **Te devuelven** = "
+               "empate sin cubrir en *empate no válido* (su cuota histórica se reconstruye con el 1X2). **La contraoferta "
                "debe pagar** = cuota que necesita la apuesta contraria (o 1/Σ si son dos) para asegurar la meta.")
 
     # 2) Selección
@@ -4228,7 +4238,7 @@ def render_hedge_calculator() -> None:
                                column_config={"Otra casa": st.column_config.NumberColumn(min_value=1.01, format="%.2f")})
     otra = {m: float(q) for m, q in zip(otras["Mercado"], pd.to_numeric(otras["Otra casa"], errors="coerce"))
             if q == q and q > 1}
-    entradas = [(cat[o].mask, q, m) for o, q, m in zip(ed["Opción"], cuotas, montos)]
+    entradas = [(cat[o].grid, q, m) for o, q, m in zip(ed["Opción"], cuotas, montos)]
 
     def _contraoferta():
         partido = next((x for x in load_hedge_matches(dia.isoformat()) if x["game_id"] == gid), p)
@@ -4244,7 +4254,7 @@ def render_hedge_calculator() -> None:
             qo = otra.get(etq)
             mejor = max([x for x in (qb, qo) if x] or [0])
             if mejor > 1:
-                opciones.append((etq, mk.mask, mejor))
+                opciones.append((etq, mk.grid, mejor))
                 origen[etq] = ("Otra casa" if qo and (not qb or qo > qb) else "BWIN", qb)
         st.markdown("#### Contraoferta ahora" + (f" · 🔴 {partido['minute']:.0f}' {h0}-{a0}"
                                                  if partido["live"] and partido.get("minute") else ""))
@@ -4288,7 +4298,8 @@ def render_hedge_calculator() -> None:
                 if h < h0 or a < a0:
                     continue
                 pr_ = float(matriz[h, a]) if matriz is not None else None
-                ganan = " + ".join(n for n, (mk, _, _) in zip(nombres, todas) if mk[h, a]) or "Ninguna"
+                ganan = " + ".join(n + (" (devuelta)" if mk[h, a] == ba.VOID else "")
+                                   for n, (mk, _, _) in zip(nombres, todas) if mk[h, a]) or "Ninguna"
                 g = grupos.setdefault(ganan, {"prob": 0.0, "sin": hc.outcome_net(entradas, [], h, a),
                                               "con": hc.outcome_net(entradas, cub, h, a)})
                 g["prob"] += pr_ or 0.0
@@ -4330,7 +4341,8 @@ def _render_analyzer_main() -> None:
         "- **Cuota justa:** la que no le daría ventaja a nadie. Si la tuya es menor, en promedio pierdes.\n"
         "- **Varios mercados en una apuesta:** gana solo si se cumplen todos. BWIN no publica esa cuota combinada: "
         "aparece una estimada y hay que escribir la de tu casa.\n"
-        "- **Jugada recomendada:** entre todos los mercados con cuota de BWIN, busca la principal y la contraoferta que "
+        "- **Empate no válido:** si empatan te devuelven lo apostado (↩ en el mapa). La jugada recomendada no lo usa.\n"
+        "- **Jugada recomendada:** entre los demás mercados con cuota de BWIN, busca la principal y la contraoferta que "
         f"dejan menos marcadores en rojo, cediendo como mucho {100 * ba.params()['red_tol']:g} puntos de probabilidad "
         "frente a la más segura, y reparte la plata para ganar parecido salga la que salga.\n"
         + _texto_simulacion(cal) +
@@ -4393,6 +4405,8 @@ def _render_analyzer_main() -> None:
     st.dataframe(pd.DataFrame({
         "Qué apuesta gana": t["ganan"], "Probabilidad": t["prob"].map("{:.1%}".format),
         "Te queda (neto)": t["neto"].map(_pesos)}), hide_index=True, width="stretch")
+    if r["devuelven"] > 0:
+        st.caption(f"↩ En {r['devuelven']:.1%} de los casos no gana ninguna, pero te devuelven lo del empate no válido.")
     if r["gana_alguna_pero_pierde"] > 0:
         st.caption(f"⚠ En {r['gana_alguna_pero_pierde']:.1%} de los casos ganas una apuesta pero igual pierdes plata: "
                    "lo que paga no cubre el total apostado.")
@@ -4408,9 +4422,9 @@ def _render_analyzer_main() -> None:
             hide_index=True, width="stretch")
 
     st.subheader("Marcadores donde pierdes todo")
-    pierde = esc[esc["ganadas"] == 0]
+    pierde = esc[ba.loses_all(esc)]
     if pierde.empty:
-        st.success("Con estas apuestas siempre gana al menos una.")
+        st.success("Con estas apuestas siempre gana al menos una o te devuelven plata.")
     else:
         ver, resto = pierde.head(12), pierde.iloc[12:]
         filas = [{"Marcador": f"{p['home']} {x.local} - {x.visita} {p['away']}", "Probabilidad": f"{x.prob:.1%}",
@@ -4423,7 +4437,7 @@ def _render_analyzer_main() -> None:
     st.markdown("**Mapa de marcadores**")
     st.dataframe(_mapa_marcadores(matriz, esc, p["home"], p["away"]), width="stretch")
     fuera = float(esc.loc[(esc["local"] > 6) | (esc["visita"] > 6), "prob"].sum())
-    st.caption("✓ ganas plata · ✗ pierdes todo · ~ gana una apuesta pero no cubre el total. Más intenso = más probable."
+    st.caption("✓ ganas plata · ✗ pierdes todo · ~ recuperas una parte · ↩ quedas en cero (devuelta). Más intenso = más probable."
                + (f" Marcadores con 7+ goles de un equipo: {fuera:.1%}." if fuera >= 0.0005 else ""))
 
     cubrir = ba.cover_options(matriz, bets, cat, lineas)

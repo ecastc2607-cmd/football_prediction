@@ -34,6 +34,7 @@ from . import config, scores365
 from .special_markets import RHO, score_matrix
 
 LINE_1X2, LINE_GOALS, LINE_BTTS, LINE_DC, LINE_SCORE = 1, 3, 12, 14, 126
+LINE_DNB = 15  # empate no válido (Draw No Bet)
 LINE_AH, LINE_HOME_CS, LINE_AWAY_CS = 11, 144, 145  # hándicap (línea del local) y valla invicta
 N = score_matrix(1.0, 1.0).shape[0]  # goles 0..N-1 por equipo
 H, A = np.indices((N, N))
@@ -177,6 +178,27 @@ class Market:
     label: str
     mask: np.ndarray
     bwin: tuple | None = None  # (tipo de línea de 365, opción, línea)
+    push: np.ndarray | None = None  # marcadores donde devuelven lo apostado (empate no válido)
+
+    @property
+    def grid(self) -> np.ndarray:
+        """0 pierde, 1 gana, VOID devuelven lo apostado."""
+        return result_grid(self.mask, self.push)
+
+
+VOID = 2
+
+
+def result_grid(mask: np.ndarray, push: np.ndarray | None = None) -> np.ndarray:
+    g = np.asarray(mask).astype(np.int8)
+    if push is not None:
+        g[push] = VOID
+    return g
+
+
+def payout(grid: np.ndarray, odds: float) -> np.ndarray:
+    """Lo que paga cada $1 en cada marcador: la cuota, $1 si la devuelven, o 0."""
+    return np.where(grid == VOID, 1.0, np.where(grid == 1, odds, 0.0))
 
 
 def markets(home: str, away: str) -> dict[str, Market]:
@@ -188,6 +210,8 @@ def markets(home: str, away: str) -> dict[str, Market]:
         Market(f"{home} o empate (1X)", H >= A, (LINE_DC, "1X", None)),
         Market(f"{away} o empate (X2)", H <= A, (LINE_DC, "X2", None)),
         Market("Cualquiera gana (12)", H != A, (LINE_DC, "12", None)),
+        Market(dnb_label(home), H > A, (LINE_DNB, "Home", None), H == A),
+        Market(dnb_label(away), H < A, (LINE_DNB, "Away", None), H == A),
         Market("Ambos marcan: sí", (H > 0) & (A > 0), (LINE_BTTS, "Yes", None)),
         Market("Ambos marcan: no", (H == 0) | (A == 0), (LINE_BTTS, "No", None)),
     ]
@@ -214,6 +238,22 @@ def markets(home: str, away: str) -> dict[str, Market]:
 
 def score_label(i: int, j: int) -> str:
     return f"Exacto {i}-{j}"  # corto: en la casilla se tiene que leer el marcador
+
+
+def dnb_label(equipo: str) -> str:
+    return f"Empate no válido: {equipo}"
+
+
+def combined_push(cat: dict[str, Market], etiquetas: list[str]) -> np.ndarray | None:
+    """Marcadores donde devuelven lo apostado: ninguna pierde y al menos una se anula.
+    En una combinada real la casa puede seguir con las demás a menor cuota: contar
+    solo la devolución es lo prudente."""
+    if all(cat[e].push is None for e in etiquetas):
+        return None
+    vivas = np.ones((N, N), dtype=bool)
+    for e in etiquetas:
+        vivas &= cat[e].grid > 0
+    return vivas & ~combined_mask(cat, etiquetas)
 
 
 def combined_mask(cat: dict[str, Market], etiquetas: list[str]) -> np.ndarray:
@@ -249,8 +289,9 @@ def suggested_odds(cat: dict[str, Market], etiquetas: list[str], matriz: np.ndar
         q = bwin_price(cat[etiquetas[0]], lineas)
         if q:
             return q, "BWIN"
-    p = float(matriz[combined_mask(cat, etiquetas)].sum())
-    return (max(round((1 - COMBO_MARGIN) / p, 2), 1.01) if p > 0 else 1.01), "estimada"
+    p, push = float(matriz[combined_mask(cat, etiquetas)].sum()), combined_push(cat, etiquetas)
+    en_juego = 1 - (float(matriz[push].sum()) if push is not None else 0.0)
+    return (max(round((1 - COMBO_MARGIN) * en_juego / p, 2), 1.01) if p > 0 else 1.01), "estimada"
 
 
 # --- Escenarios ----------------------------------------------------------------------
@@ -261,24 +302,38 @@ class Bet:
     mask: np.ndarray
     odds: float
     stake: float
+    push: np.ndarray | None = None  # marcadores donde devuelven lo apostado
+
+    @property
+    def grid(self) -> np.ndarray:
+        return result_grid(self.mask, self.push)
 
 
 def scenarios(matriz: np.ndarray, bets: list[Bet]) -> pd.DataFrame:
     """Un renglón por marcador: probabilidad, qué apuestas ganan y el neto en plata."""
     total = sum(b.stake for b in bets)
-    pago = sum((b.mask * b.stake * b.odds for b in bets), np.zeros((N, N)))
-    cuantas = sum((b.mask.astype(int) for b in bets), np.zeros((N, N), dtype=int))
+    rejas = [b.grid for b in bets]
+    pago = sum((b.stake * payout(g, b.odds) for b, g in zip(bets, rejas)), np.zeros((N, N)))
+    cuantas = sum(((g == 1).astype(int) for g in rejas), np.zeros((N, N), dtype=int))
+    nulas = sum(((g == VOID).astype(int) for g in rejas), np.zeros((N, N), dtype=int))
     df = pd.DataFrame({"local": H.ravel(), "visita": A.ravel(), "prob": matriz.ravel(),
-                       "neto": (pago - total).ravel(), "ganadas": cuantas.ravel()})
-    df["ganan"] = [" + ".join(b.name for b in bets if b.mask[i, j]) or "Ninguna"
+                       "neto": (pago - total).ravel(), "ganadas": cuantas.ravel(), "devueltas": nulas.ravel()})
+    df["ganan"] = [" + ".join(b.name + (" (devuelta)" if g[i, j] == VOID else "")
+                              for b, g in zip(bets, rejas) if g[i, j]) or "Ninguna"
                    for i, j in zip(df["local"], df["visita"])]
     df["marcador"] = df["local"].astype(str) + "-" + df["visita"].astype(str)
     return df.sort_values("prob", ascending=False).reset_index(drop=True)
 
 
+def loses_all(esc: pd.DataFrame) -> pd.Series:
+    """Marcadores donde no gana ni se devuelve ninguna apuesta."""
+    return (esc.ganadas == 0) & (esc.devueltas == 0)
+
+
 def summary(esc: pd.DataFrame) -> dict[str, float]:
     """Probabilidades (0-1) y resultado promedio en plata."""
-    return {"pierde_todo": float(esc.loc[esc.ganadas == 0, "prob"].sum()),
+    return {"pierde_todo": float(esc.loc[loses_all(esc), "prob"].sum()),
+            "devuelven": float(esc.loc[(esc.ganadas == 0) & (esc.devueltas > 0), "prob"].sum()),
             "gana_plata": float(esc.loc[esc.neto > 0, "prob"].sum()),
             "gana_alguna_pero_pierde": float(esc.loc[(esc.ganadas > 0) & (esc.neto < 0), "prob"].sum()),
             "promedio": float((esc.prob * esc.neto).sum())}
@@ -298,7 +353,7 @@ def cover_options(matriz: np.ndarray, bets: list[Bet], cat: dict[str, Market], l
     esc = scenarios(matriz, bets)
     pierde, total = summary(esc)["pierde_todo"], sum(b.stake for b in bets)
     filas, precios = [], _price_table(lineas)
-    for r in esc[esc.ganadas == 0].itertuples(index=False):
+    for r in esc[loses_all(esc)].itertuples(index=False):
         m = cat.get(score_label(r.local, r.visita))
         q = precios.get(m.bwin) if m else None
         if not q:
@@ -373,7 +428,8 @@ def _candidates(matriz: np.ndarray, cat: dict[str, Market], lineas: pd.DataFrame
     mejores: dict[bytes, tuple[str, float, np.ndarray]] = {}
     precios = _price_table(lineas)
     for m in cat.values():
-        q = precios.get(m.bwin) if m.bwin else None
+        # Sin el empate no válido: el reparto supone que cada apuesta gana o pierde.
+        q = precios.get(m.bwin) if m.bwin and m.push is None else None
         if q and matriz[m.mask].sum() > 0:
             clave = m.mask.tobytes()
             if clave not in mejores or q > mejores[clave][1]:
