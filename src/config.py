@@ -59,8 +59,19 @@ DOMESTIC_CUPS = {
 }
 
 
+# Ligas que solo usa el plan de banca (dic-2026, pedido del usuario): comparan casas, sin modelo
+# propio, y se consultan los días con pocos partidos de las ligas principales (value_feed.day_leagues).
+PLAN_LEAGUES = {
+    "ELC": "Championship (Inglaterra)", "EL1": "League One (Inglaterra)", "BEL": "Bélgica", "SCO": "Escocia",
+    "SB": "Serie B (Italia)", "TUR": "Turquía", "ARG": "Argentina", "BRA": "Brasil", "CHI": "Chile",
+    "ECU": "Ecuador", "PER": "Perú", "URU": "Uruguay", "BOL": "Bolivia", "SUE": "Suecia", "NOR": "Noruega",
+    "FIN": "Finlandia", "IRL": "Irlanda", "POL": "Polonia", "CRO": "Croacia", "RUM": "Rumania",
+    "KOR": "Corea del Sur", "JP2": "Japón 2",
+}
+
+
 def competition_name(code: str) -> str:
-    return COMPETITIONS.get(code) or DOMESTIC_CUPS.get(code) or code
+    return COMPETITIONS.get(code) or DOMESTIC_CUPS.get(code) or PLAN_LEAGUES.get(code) or code
 
 # Competiciones que NO vienen de football-data.org (ver comentario arriba).
 # "NT" (selecciones) tampoco: football-data.org solo tiene Mundial/Eurocopa, y

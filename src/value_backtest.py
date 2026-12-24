@@ -32,14 +32,17 @@ CHECKS = {720: 690, 360: 330, 180: 150, 90: 60}
 BOOKS = {"rushbet.co": "Rushbet", "bwin": "BWIN"}
 
 
-def pack(real: dict[str, dict]) -> None:
+def pack(real: dict[str, dict], solo: list[str] | None = None) -> None:
     """Junta la descarga en un archivo por liga, solo con los mercados del plan. `real`:
-    {fixtureId: {"goles": [local, visita], "corners": n, "amarillas": n, "rojas": n}}."""
+    {fixtureId: {"goles": [local, visita], "corners": n, "amarillas": n, "rojas": n}}. `solo`: no toca
+    los archivos de las demás ligas."""
     catalogo = {str(k) for k in value_feed._catalog()}
     ligas: dict[str, list] = {}
     for ruta in sorted(PREMATCH_DIR.glob("*.json.gz")):
         with gzip.open(ruta, "rt", encoding="utf-8") as f:
             d = json.load(f)
+        if solo and d["liga"] not in solo:
+            continue
         d["odds"] = {b: {k: v for k, v in x.items() if k.split(":")[0] in catalogo} for b, x in d["odds"].items()}
         d["real"] = real.get(d["fixtureId"])
         if d["odds"].get("pinnacle"):

@@ -341,7 +341,8 @@ def resolve(now: datetime | None = None) -> int:
             if clave not in cache:
                 cache[clave] = _final_scores(r["competition"], dia) if (
                     r["competition"] in scores365.COMPETITION_IDS
-                    or r["competition"] in scores365.CUP_COMPETITION_IDS) else []
+                    or r["competition"] in scores365.CUP_COMPETITION_IDS
+                    or r["competition"] in scores365.PLAN_COMPETITION_IDS) else []
             ev = find_event(cache[clave], r["home_team"], r["away_team"], r["utc_date"]) if cache[clave] else None
             if ev:
                 stats = None

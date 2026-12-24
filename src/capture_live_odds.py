@@ -363,11 +363,10 @@ def capture_value_plan(fecha: str, games: list[dict]) -> int:
                            & (hist["plan"] == bank_plan.PLAN_NAME)).any():
         return 0
     ahora = datetime.now(timezone.utc)
-    ids = {v: k for k, v in scores365.COMPETITION_IDS.items()}
     fmt = "%Y-%m-%dT%H:%M:%SZ"
-    inicios = [(ids.get(g.get("competitionId")), scores365._utc(g.get("startTime"))) for g in games
-               if g.get("statusGroup") == scores365.STATUS_SCHEDULED]
-    inicios = [(c, i) for c, i in inicios if c in value_feed.TOURNAMENTS and i and i > ahora.strftime(fmt)]
+    fin = datetime.strptime(fecha, "%Y-%m-%d").replace(hour=5, tzinfo=timezone.utc) + timedelta(days=1)
+    desde, hasta = ahora.strftime(fmt), fin.strftime(fmt)
+    inicios = [(c, i) for c, v in value_feed.day_leagues(desde, hasta).items() for i in v]
     if not any(i <= (ahora + timedelta(hours=VALUE_HOURS)).strftime(fmt) for _, i in inicios):
         return 0
     datos, aviso = value_feed.refresh(sorted({c for c, _ in inicios}), VALUE_MAX_AGE_H, reserve=VALUE_RESERVE)
@@ -376,8 +375,6 @@ def capture_value_plan(fecha: str, games: list[dict]) -> int:
     # Solo con cuotas de esta misma revisión: con las de hace horas la ventaja ya no existe.
     if datos.empty or str(datos["fetched_at"].max()) < (ahora - timedelta(minutes=30)).strftime(fmt):
         return 0
-    fin = datetime.strptime(fecha, "%Y-%m-%d").replace(hour=5, tzinfo=timezone.utc) + timedelta(days=1)
-    desde, hasta = ahora.strftime(fmt), fin.strftime(fmt)
     tablas = {c: odds_api.get_odds_table(c, desde, hasta, paid_fallback=False)[0] for c in {c for c, _ in inicios}}
 
     def bwin(r, clave):

@@ -44,6 +44,11 @@ COMPETITION_IDS = {
 CUP_COMPETITION_IDS = {"CDR": 13, "FAC": 8, "EFL": 9, "CIT": 20, "DFB": 28, "CDF": 37,
                        "SCE": 15, "CSH": 10, "SCI": 23, "DFS": 32, "TDC": 40}  # supercopas (dic-2026)
 
+# Ligas del plan de banca (config.PLAN_LEAGUES): solo su cuota BWIN y sus resultados.
+PLAN_COMPETITION_IDS = {"ELC": 1, "EL1": 2, "BEL": 98, "SCO": 61, "SB": 18, "TUR": 78, "ARG": 72, "BRA": 113,
+                        "CHI": 135, "ECU": 5062, "PER": 583, "URU": 617, "BOL": 5055, "SUE": 122, "NOR": 131,
+                        "FIN": 126, "IRL": 70, "POL": 153, "CRO": 158, "RUM": 136, "KOR": 618, "JP2": 148}
+
 # Tipos de línea de /bets/lines/ y el orden ("num") de sus opciones.
 LINE_1X2, LINE_GOALS, LINE_BTTS, LINE_DOUBLE_CHANCE = 1, 3, 12, 14
 # Corners y tarjetas totales: la casa ofrece varias líneas por partido (ej.
@@ -92,7 +97,7 @@ def _score(competitor: dict | None) -> int | None:
 
 def games(code: str, date_from_utc: str, date_to_utc: str) -> list[dict]:
     """Partidos de la competición cuyo inicio cae en [desde, hasta) UTC."""
-    comp = COMPETITION_IDS.get(code) or CUP_COMPETITION_IDS.get(code)
+    comp = COMPETITION_IDS.get(code) or CUP_COMPETITION_IDS.get(code) or PLAN_COMPETITION_IDS.get(code)
     if comp is None:
         return []
     desde = datetime.strptime(date_from_utc, "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=timezone.utc)

@@ -100,3 +100,20 @@ umbral, hora, sencillas o dobles, apuestas por día) también salieron positivas
 
 La captura diaria guarda el plan con una banca de referencia. Cuando tenga 100 apuestas, Reportes → Valor de los tips dirá
 si la ventaja se mantiene fuera de esta muestra.
+
+## Ligas para días con pocos partidos (24-dic-2026)
+
+Si las ligas principales suman menos de 10 partidos, el plan agrega hasta 5 ligas más. Regla escrita antes de medir:
+30 apuestas o más, y valor contra el cierre menos su error por encima de cero. Partidos desde septiembre de 2026.
+
+| Liga | Partidos | Apuestas | Valor al cierre |
+|---|---|---|---|
+| Championship | 150 | 84 | +2,0% ±0,6 |
+| Escocia | 92 | 41 | +1,6% ±0,7 |
+| Serie B (Italia) | 150 | 65 | +1,5% ±0,6 |
+| Turquía | 117 | 43 | +1,3% ±0,7 |
+| League One | 150 | 51 | +1,1% ±0,7 |
+| Bélgica | 102 | 42 | +1,0% ±0,9 |
+
+Juntas: 326 apuestas, +1,5% ±0,3 al cierre; resultado real +12,5% ±8,9 en 143 (sin córners ni tarjetas), muy ruidoso.
+Las 16 ligas poco comunes de la primera medición quedan fuera: ninguna llega a 30 apuestas.

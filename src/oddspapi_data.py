@@ -159,7 +159,9 @@ def download_history(book: str = "rushbet.co") -> None:
 LEAGUES = {**TOURNAMENTS, "Colombia": 241, "Argentina": 155, "Brasil": 325, "Chile": 27665, "Ecuador": 240,
            "Perú": 406, "Uruguay": 278, "Paraguay": 693, "Bolivia": 33980, "Suecia": 40, "Noruega": 20,
            "Finlandia": 41, "Irlanda": 192, "Polonia": 202, "Croacia": 170, "Rumania": 152,
-           "Corea del Sur": 410, "Japón 2": 402}
+           "Corea del Sur": 410, "Japón 2": 402,
+           "Championship": 18, "League One": 24, "Bélgica": 38, "Escocia": 36, "Serie B": 53, "Turquía": 52,
+           "Egipto": 808, "Emiratos": 971, "Marruecos": 937, "Tailandia": 1032, "Copa de Turquía": 96}
 PREMATCH_DIR = DATA_DIR / "prepartido"
 PREMATCH_BOOKS = ("pinnacle", "rushbet.co", "bwin")
 PREMATCH_SAMPLE = 35  # partidos por liga poco común
@@ -194,23 +196,27 @@ def _fixtures(liga: str) -> list[dict]:
     return sorted(f, key=lambda x: x["fixtureId"])
 
 
-def download_prematch() -> None:
+def download_prematch(ligas: list[str] | None = None, desde: str = "", muestra: int = 150) -> None:
     """Historial gratis de las tres casas. Reanudable. Primero mezcla los partidos con foto
-    de BWIN y las ligas poco comunes; al final, el resto de las ligas principales."""
+    de BWIN y las ligas poco comunes; al final, el resto de las ligas principales.
+    Con `ligas`: solo esas, hasta `muestra` partidos al azar de cada una a partir de `desde`."""
     import random
 
     PREMATCH_DIR.mkdir(parents=True, exist_ok=True)
     azar = random.Random(7)
-    primero = [(p["code"], p["fixture"]) for p in matched_fixtures()]
+    primero = [(p["code"], p["fixture"]) for p in matched_fixtures()] if not ligas else []
     resto = []
-    for liga in LEAGUES:
+    for liga in ligas or LEAGUES:
         try:
             f = _fixtures(liga)
         except OddsPapiError as e:
             print(f"{liga}: {e}", flush=True)
             time.sleep(1.2)
             continue
-        if liga in TOURNAMENTS:
+        if ligas:
+            f = [x for x in f if x["startTime"] >= desde]
+            primero += [(liga, x) for x in azar.sample(f, min(muestra, len(f)))]
+        elif liga in TOURNAMENTS:
             resto += [(liga, x) for x in f]
         else:
             primero += [(liga, x) for x in azar.sample(f, min(PREMATCH_SAMPLE, len(f)))]
@@ -257,8 +263,8 @@ def download_prematch() -> None:
 if __name__ == "__main__":
     import sys
 
-    if sys.argv[1:] == ["prepartido"]:
-        download_prematch()
+    if sys.argv[1:2] == ["prepartido"]:  # prepartido [desde AAAA-MM-DD liga liga ...]
+        download_prematch(sys.argv[3:] or None, "".join(sys.argv[2:3]))
         raise SystemExit
     for casa in sys.argv[1:] or list(HISTORY_DIRS):
         print(casa, flush=True)

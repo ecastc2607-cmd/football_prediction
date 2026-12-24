@@ -32,6 +32,12 @@ SOFT_NAME = "Rushbet"
 # Código del proyecto -> torneo de OddsPapi.
 TOURNAMENTS = {"PL": 17, "PD": 8, "SA": 23, "BL1": 35, "FL1": 34, "PPL": 238, "CL": 7, "EL": 679, "ECL": 34480,
                "COL": 241, "NT": 23755, "CDR": 329, "FAC": 19, "EFL": 21, "CIT": 328, "DFB": 217, "CDF": 335}
+MAIN_LEAGUES = tuple(TOURNAMENTS)
+# Ligas de config.PLAN_LEAGUES: solo los días con menos de FEW_MATCHES partidos en las principales.
+# Solo entran las que pasaron la medición (30 apuestas o más y valor al cierre menos su error > 0).
+TOURNAMENTS.update({"ELC": 18, "EL1": 24, "BEL": 38, "SCO": 36, "SB": 53, "TUR": 52})
+FEW_MATCHES = 10
+MAX_EXTRA = 5  # una consulta más por casa: las que tengan más partidos ese día
 PER_CALL = 5  # torneos por consulta (límite del API)
 MAX_AGE_HOURS = 3.0
 QUOTA_RESERVE = 10  # consultas del mes que no se tocan
@@ -191,6 +197,30 @@ def _save(df: pd.DataFrame) -> None:
 
 def _parse(texto: str) -> datetime:
     return datetime.strptime(str(texto)[:19] + "Z", "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=timezone.utc)
+
+
+def day_leagues(desde: str, hasta: str) -> dict[str, list[str]]:
+    """{liga: horas de inicio UTC} de los partidos por jugar entre `desde` y `hasta` en las ligas del
+    plan (1 consulta gratis a 365scores). Con pocos partidos en las principales, suma hasta
+    MAX_EXTRA ligas de config.PLAN_LEAGUES."""
+    from collections import Counter
+
+    from . import scores365 as s
+
+    ids = {v: k for k, v in {**s.COMPETITION_IDS, **s.CUP_COMPETITION_IDS, **s.PLAN_COMPETITION_IDS}.items()
+           if k in TOURNAMENTS}
+    dia = lambda t: f"{t[8:10]}/{t[5:7]}/{t[:4]}"  # noqa: E731
+    datos = s._get("/games/", {"competitions": ",".join(map(str, ids)), "startDate": dia(desde), "endDate": dia(hasta)}) or {}
+    inicios: dict[str, list[str]] = {}
+    for g in datos.get("games", []):
+        code, inicio = ids.get(g.get("competitionId")), s._utc(g.get("startTime"))
+        if code and inicio and g.get("statusGroup") == s.STATUS_SCHEDULED and desde <= inicio < hasta:
+            inicios.setdefault(code, []).append(inicio)
+    salida = {c: v for c, v in inicios.items() if c in MAIN_LEAGUES}
+    if sum(map(len, salida.values())) < FEW_MATCHES:
+        extra = Counter({c: len(v) for c, v in inicios.items() if c not in MAIN_LEAGUES})
+        salida.update({c: inicios[c] for c, _ in extra.most_common(MAX_EXTRA)})
+    return salida
 
 
 def stale(codes: list[str], df: pd.DataFrame, ahora: datetime, max_age_h: float = MAX_AGE_HOURS) -> list[str]:

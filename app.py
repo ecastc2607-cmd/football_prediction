@@ -521,14 +521,11 @@ def _guardar_banca() -> None:
 
 
 @st.cache_data(ttl=1800, show_spinner=False)
-def _ligas_del_dia(dia_iso: str) -> tuple:
-    """Ligas con partidos ese día que también cubre OddsPapi (1 consulta gratis a 365scores)."""
+def _ligas_del_dia(desde: str, hasta: str) -> tuple:
+    """Ligas del plan con partidos por jugar entre esas horas UTC."""
     from src import value_feed
 
-    ids = {v: k for k, v in {**scores365.COMPETITION_IDS, **scores365.CUP_COMPETITION_IDS}.items() if k in value_feed.TOURNAMENTS}
-    fecha = datetime.fromisoformat(dia_iso).strftime("%d/%m/%Y")
-    datos = scores365._get("/games/", {"competitions": ",".join(map(str, ids)), "startDate": fecha, "endDate": fecha}) or {}
-    return tuple(sorted({ids[g["competitionId"]] for g in datos.get("games", []) if g.get("competitionId") in ids}))
+    return tuple(sorted(value_feed.day_leagues(desde, hasta)))
 
 
 def _opciones_con_ventaja(dia_iso: str, solo_colombia: bool, buscar: bool) -> tuple[list, str, str]:
@@ -545,7 +542,7 @@ def _opciones_con_ventaja(dia_iso: str, solo_colombia: bool, buscar: bool) -> tu
     aviso = ""
     if buscar:
         try:
-            ligas = _ligas_del_dia(dia_iso)
+            ligas = _ligas_del_dia(desde[:14] + "00:00Z", hasta)
         except Exception:
             ligas = ()
         if ligas:
@@ -601,6 +598,8 @@ def render_bank_plan(apuestas: list, banca: float, hora: str, hay_ventaja: bool 
             st.markdown(f"##### {i}. {b.kind} · cuota {b.odds:.2f}")
             for l in b.legs:
                 detalle = f"{l.house}, no menos de {l.min_odds:.2f}"
+                if l.competition in config.PLAN_LEAGUES:
+                    detalle = f"{config.competition_name(l.competition)} · {detalle}"
                 if l.strength is not None and l.strength >= 5:
                     detalle += " · 🔵 fortaleza"
                 st.markdown(_pierna(f"{l.home} vs {l.away}", format_bogota(l.start_utc),
