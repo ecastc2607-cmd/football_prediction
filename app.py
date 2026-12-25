@@ -275,7 +275,7 @@ def upcoming_kickoffs() -> dict:
          calendario completo de la temporada.
       2. Solo las competiciones SIN CSV (típico tras un reinicio de Streamlit
          Cloud): football-data.org con UNA consulta para todas las que falten;
-         Europa League/selecciones, Goal API de hoy y los 2 días siguientes.
+         las europeas menores, selecciones y Colombia, 365scores (gratis).
     Caché de 6 h compartida por todas las sesiones: los horarios casi nunca
     cambian, y el filtro "en juego o por jugar" se aplica afuera, en
     nearest_competition, con la hora del momento."""
@@ -299,17 +299,20 @@ def upcoming_kickoffs() -> dict:
                     inicios.setdefault(m["competition"]["code"], []).append(m["utcDate"])
         except Exception:
             pass
-    for code in config.GOAL_API_COMPETITIONS:
-        if code in inicios:
-            continue
-        if GOAL_KEY:
-            for delta in range(3):
-                try:
-                    fixtures = GoalApiClient(api_key=GOAL_KEY).fixtures_by_date(
-                        (hoy + pd.Timedelta(days=delta)).isoformat(), code)
-                except Exception:
-                    continue
-                inicios.setdefault(code, []).extend(f.get("kickoffUtc") for f in fixtures if f.get("kickoffUtc"))
+    # Gratis y en una consulta. Goal API no conoce la Copa BetPlay: devolvía los partidos de TODAS
+    # las ligas y la Copa quedaba por defecto aunque ya hubiera terminado.
+    ids = {scores365.COMPETITION_IDS[c]: c for c in config.GOAL_API_COMPETITIONS
+           if c not in inicios and c in scores365.COMPETITION_IDS}
+    if ids:
+        try:
+            datos = scores365._get("/games/", {
+                "competitions": ",".join(map(str, ids)), "startDate": f"{hoy:%d/%m/%Y}",
+                "endDate": f"{hoy + pd.Timedelta(days=9):%d/%m/%Y}"}) or {}
+            for g in datos.get("games", []):
+                if g.get("competitionId") in ids and g.get("statusGroup") != 4:  # 4 = terminado
+                    inicios.setdefault(ids[g["competitionId"]], []).append(scores365._utc(g["startTime"]))
+        except Exception:
+            pass
     return inicios
 
 
