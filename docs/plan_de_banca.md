@@ -116,4 +116,30 @@ Si las ligas principales suman menos de 10 partidos, el plan agrega hasta 5 liga
 | Bélgica | 102 | 42 | +1,0% ±0,9 |
 
 Juntas: 326 apuestas, +1,5% ±0,3 al cierre; resultado real +12,5% ±8,9 en 143 (sin córners ni tarjetas), muy ruidoso.
-Las 16 ligas poco comunes de la primera medición quedan fuera: ninguna llega a 30 apuestas.
+### Segunda tanda (25-dic-2026)
+
+Las 16 ligas poco comunes de la primera medición, ahora con 1.929 partidos de 2026 y la misma regla. Juntas:
+675 apuestas, +2,1% ±0,3 al cierre (solo los partidos nuevos: 479, +2,2% ±0,3); resultado real +12,1% ±5,7 en 395.
+
+| Liga | Apuestas | Valor al cierre | ¿Entra? |
+|---|---|---|---|
+| Finlandia | 30 | +5,8% ±1,2 | Sí |
+| Rumania | 53 | +3,9% ±1,2 | Sí |
+| Polonia | 37 | +3,6% ±1,0 | Sí |
+| Noruega | 42 | +3,0% ±0,6 | Sí |
+| Brasil | 88 | +2,9% ±0,5 | Sí |
+| Corea del Sur | 39 | +2,5% ±1,2 | Sí |
+| Ecuador | 47 | +2,5% ±1,2 | Sí |
+| Croacia | 35 | +1,6% ±1,5 | Sí, por poco |
+| Suecia | 49 | +1,2% ±0,9 | Sí |
+| Bolivia | 19 | +6,8% ±2,0 | No: menos de 30 apuestas |
+| Chile | 27 | +2,5% ±1,4 | No: menos de 30 apuestas |
+| Irlanda | 45 | +0,6% ±1,1 | No |
+| Argentina | 60 | +0,5% ±0,9 | No |
+| Perú | 47 | +0,4% ±1,0 | No |
+| Uruguay | 36 | -0,6% ±1,0 | No |
+| Japón 2 | 21 | -1,4% ±1,7 | No |
+
+Egipto, Emiratos, Marruecos, Tailandia y Copa de Turquía, medidas como grupo aparte (380 partidos, 82 apuestas):
++0,8% ±0,6, no pasa la regla de grupo y no entra ninguna. Egipto sola daba +2,3% ±1,0 con 30 apuestas: se puede
+repetir con más partidos.
