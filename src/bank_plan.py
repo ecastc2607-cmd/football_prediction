@@ -100,11 +100,11 @@ def best_per_match(options: list[Option]) -> list[Option]:
 
 def _pair_up(legs: list[Option], n_bets: int) -> list[list[Option]]:
     """Hasta `n_bets` apuestas sin repetir partido. Las selecciones de cuota baja se juntan de a
-    dos (la ventaja se suma) buscando mercados distintos; las de cuota media van solas."""
+    dos (la ventaja se suma) en la misma casa (un cupón no mezcla casas), buscando mercados distintos; las demás van solas."""
     libres, grupos = list(legs[:2 * n_bets]), []
     while libres and len(grupos) < n_bets:
         a = libres.pop(0)
-        parejas = [b for b in libres if TARGET_ODDS[0] <= a.odds * b.odds <= TARGET_ODDS[1]]
+        parejas = [b for b in libres if b.house == a.house and TARGET_ODDS[0] <= a.odds * b.odds <= TARGET_ODDS[1]]
         if a.odds < TARGET_ODDS[0] and parejas:
             b = max(parejas, key=lambda b: (b.market != a.market, b.edge))
             libres.remove(b)
@@ -160,7 +160,8 @@ marcan, hándicap, empate no válido, córners y tarjetas.
 **Cuánto.** Un porcentaje de tu banca según la ventaja: máximo {MAX_PER_BET:.0%} por apuesta y {MAX_PER_DAY:.0%} por día,
 hasta {MAX_BETS} apuestas. Si la banca baja, el monto baja solo; si sube, sube solo.
 
-**Cómo se arman.** Una selección por partido. Las de cuota baja se juntan de a dos; las de cuota media van solas.
+**Cómo se arman.** Una selección por partido. Las de cuota baja se juntan de a dos
+si son de la misma casa; las demás van solas.
 
 **Reglas para que funcione**
 1. Consulta el mismo día, unas 3 horas antes del primer partido: antes casi no hay cuotas de tarjetas ni córners.
