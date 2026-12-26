@@ -123,6 +123,19 @@ def action(delta: float, modelo: float | None, p_ahora: float) -> str:
     return texto
 
 
+def short_action(delta: float, modelo: float | None, p_ahora: float) -> str:
+    """action() en pocas palabras: las celdas de la tabla no parten el texto en líneas."""
+    texto = "⛔ No entrar" if delta <= -VIGILAR_PTS else "✋ No perseguir"
+    if modelo is not None and abs(modelo - p_ahora) >= ALERTA_PTS:
+        texto += f" · modelo ve {'más' if modelo > p_ahora else 'menos'}"
+    return texto
+
+
+ACTION_HELP = """**⛔ No entrar:** el mercado se alejó. No entres aunque la cuota se vea alta; si ya la apostaste, piensa en cubrir o cerrar.
+
+**✋ No perseguir:** el mercado la reforzó. La cuota de ahora ya es la justa; si la tomaste antes, vas ganando a la cuota."""
+
+
 def minutes_to_kickoff(kickoff_utc: str, ahora: datetime | None = None) -> float | None:
     try:
         inicio = datetime.strptime(str(kickoff_utc)[:19], "%Y-%m-%dT%H:%M:%S").replace(tzinfo=timezone.utc)

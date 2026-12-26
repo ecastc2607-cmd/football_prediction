@@ -1089,11 +1089,12 @@ def _alertas_cuotas(df: pd.DataFrame, comp: str) -> None:
                 accion = odds_movement.action(m["delta"], modelo, m["p_ahora"])
                 emoji = "🔴" if m["nivel"] == "alerta" else "🟡"
                 filas.append({
-                    "Partido": partido, "Revisión": odds_movement.review_label(pred["utc_date"]),
-                    "Opción": m["opcion"], "Apertura": f"{m['apertura']:.2f}", "Ahora": f"{m['ahora']:.2f}",
-                    "Prob. apertura": f"{m['p_apertura']:.0f}%", "Prob. ahora": f"{m['p_ahora']:.0f}%",
-                    "Cambio": f"{emoji} {m['delta']:+.1f} pts",
-                    "Modelo": f"{modelo:.0f}%" if modelo is not None else "-", "Qué hacer": accion,
+                    "Partido": partido, "Opción": m["opcion"],
+                    "Qué hacer": odds_movement.short_action(m["delta"], modelo, m["p_ahora"]),
+                    "Cambio": f"{emoji} {m['delta']:+.1f} pts", "Cuota": f"{m['apertura']:.2f} → {m['ahora']:.2f}",
+                    "Prob.": f"{m['p_apertura']:.0f}% → {m['p_ahora']:.0f}%",
+                    "Modelo": f"{modelo:.0f}%" if modelo is not None else "-",
+                    "Revisión": odds_movement.review_label(pred["utc_date"]).replace("Revisión ", ""),
                 })
                 if m["nivel"] != "alerta":
                     continue
@@ -1105,6 +1106,7 @@ def _alertas_cuotas(df: pd.DataFrame, comp: str) -> None:
                     st.warning(f"{odds_movement.review_label(pred['utc_date'])} — {texto}")
         if filas:
             st.dataframe(pd.DataFrame(filas), hide_index=True, use_container_width=True)
+            st.markdown(odds_movement.ACTION_HELP)
         else:
             st.success(f"Sin cambios de {odds_movement.VIGILAR_PTS:.0f} pts o más entre la apertura y ahora.")
         if hora_cuota:
