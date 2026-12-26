@@ -1054,6 +1054,46 @@ def load_odds_movement_table(code: str, desde_utc: str, hasta_utc: str, fresca: 
     return eventos or []
 
 
+@st.cache_data(ttl=1800, show_spinner=False, max_entries=4)
+def load_odds_photos(code: str, mtime: float) -> dict:
+    """{event_id: fotos guardadas} de los partidos por jugar de una liga (cacheado por fecha del archivo)."""
+    h = pd.read_csv(odds_api.SNAPSHOT_PATH, low_memory=False)
+    h = h[(h["competition"] == code) & (h["source"] == scores365.SOURCE)
+          & (h["commence_time"] >= datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"))]
+    return {k: g.to_dict("records") for k, g in h.groupby("event_id")}
+
+
+def _cuotas_quietas(ev: dict, pred: dict, comp: str) -> list[dict]:
+    """Opciones que elige el modelo, en un mercado con fortaleza (la misma de la tabla de Jornada; en
+    córners y tarjetas, la de esa línea) y con la cuota quieta (odds_movement.steady)."""
+    from src.value_tips import STRENGTH_MARK_MIN, market_strength
+
+    mtime = odds_api.SNAPSHOT_PATH.stat().st_mtime
+    quietas = odds_movement.steady(ev, load_odds_photos(comp, mtime).get(ev.get("event_id"), []),
+                                   pred["home_team_short"], pred["away_team_short"])
+    if not quietas:
+        return []
+    rutas = (config.ROOT_DIR / "data" / "tracking" / "predictions_log.csv", special_markets.BACKTEST_PATH)
+    liga, equipo, _ = _strength_sources(*(r.stat().st_mtime if r.exists() else 0 for r in rutas))
+    base = config.strength_code(comp)
+    salida = []
+    for m in quietas:
+        if m["linea"]:
+            m["modelo"] = None
+            fuerza = market_strength(comp, m["mercado"], m["clave"],
+                                     f"{'Más' if m['clave'].endswith('over') else 'Menos'} de {m['linea']:g}")
+        else:
+            probs = {k: odds_movement.MODEL_PROB[k](pred) for k, _ in dict((n, o) for n, o in odds_movement.MARKETS)[m["mercado"]]}
+            m["modelo"] = probs[m["clave"]]
+            if m["modelo"] is None or m["modelo"] < max(p or 0 for p in probs.values()):
+                continue  # la fortaleza es de lo que el modelo elige, no del lado contrario
+            nombre = {"1X2": "Resultado (1X2)", "Goles": "Goles +/-2.5"}.get(m["mercado"], m["mercado"])
+            fuerza = reports.match_strength(liga, equipo, base, pred["home_team"], pred["away_team"], nombre)[0]
+        if fuerza is not None and fuerza >= STRENGTH_MARK_MIN:
+            salida.append(dict(m, fuerza=fuerza))
+    return salida
+
+
 def _alertas_cuotas(df: pd.DataFrame, comp: str) -> None:
     """Alerta de la Jornada: cambio significativo de la cuota BWIN entre su
     apertura y ahora, con la revisión de 30 min antes del inicio para actuar
@@ -1075,7 +1115,7 @@ def _alertas_cuotas(df: pd.DataFrame, comp: str) -> None:
         if not eventos:
             st.caption("BWIN todavía no tiene cuotas para estos partidos.")
             return
-        filas, hora_cuota = [], None
+        filas, quietas, hora_cuota = [], [], None
         for pred in pend.to_dict("records"):
             ev = odds_api.find_event(eventos, pred["home_team"], pred["away_team"], pred["utc_date"],
                                      pred.get("home_team_short") or "", pred.get("away_team_short") or "")
@@ -1084,6 +1124,14 @@ def _alertas_cuotas(df: pd.DataFrame, comp: str) -> None:
             hora_cuota = max(hora_cuota or "", str(ev.get("fetched_at") or ""))
             partido = f"{pred['home_team_short']} vs {pred['away_team_short']}"
             faltan = odds_movement.minutes_to_kickoff(pred["utc_date"])
+            for m in _cuotas_quietas(ev, pred, comp):
+                quietas.append({
+                    "Partido": partido, "Opción": m["opcion"], "Qué hacer": f"🔵 Quieta · fortaleza {m['fuerza']:+.0f}",
+                    "Cambio": f"{m['delta']:+.1f} pts", "Cuota": f"{m['apertura']:.2f} → {m['ahora']:.2f}",
+                    "Prob.": f"{m['p_apertura']:.0f}% → {m['p_ahora']:.0f}%",
+                    "Modelo": f"{m['modelo']:.0f}%" if m["modelo"] is not None else "-",
+                    "Revisión": odds_movement.review_label(pred["utc_date"]).replace("Revisión ", ""),
+                })
             for m in odds_movement.significant(ev, pred["home_team_short"], pred["away_team_short"]):
                 modelo = odds_movement.MODEL_PROB[m["clave"]](pred)
                 accion = odds_movement.action(m["delta"], modelo, m["p_ahora"])
@@ -1104,11 +1152,16 @@ def _alertas_cuotas(df: pd.DataFrame, comp: str) -> None:
                     st.error(f"⏰ Revisión de 30 min · empieza en {faltan:.0f} min — {texto}")
                 else:
                     st.warning(f"{odds_movement.review_label(pred['utc_date'])} — {texto}")
-        if filas:
-            st.dataframe(pd.DataFrame(filas), hide_index=True, use_container_width=True)
-            st.markdown(odds_movement.ACTION_HELP)
-        else:
+        if not filas:
             st.success(f"Sin cambios de {odds_movement.VIGILAR_PTS:.0f} pts o más entre la apertura y ahora.")
+        if filas or quietas:
+            st.dataframe(pd.DataFrame(filas + quietas), hide_index=True, use_container_width=True)
+        if filas:
+            st.markdown(odds_movement.ACTION_HELP)
+        if quietas:
+            st.markdown(odds_movement.STEADY_HELP)
+        else:
+            st.caption("🔵 Ninguna cuota quieta con fortaleza por ahora en estos partidos.")
         if hora_cuota:
             st.caption(f"Cuotas BWIN de {format_bogota(hora_cuota)} (hora Colombia).")
         st.caption(

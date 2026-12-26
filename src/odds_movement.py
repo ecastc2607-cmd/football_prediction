@@ -123,6 +123,63 @@ def action(delta: float, modelo: float | None, p_ahora: float) -> str:
     return texto
 
 
+# Cuota "quieta": no se alejó más de esto (pts de prob. sin margen) ni de la apertura ni en las
+# últimas 24 h, con al menos QUIETA_HORAS de seguimiento.
+QUIETA_PTS = 2.0
+QUIETA_HORAS = 3
+STAT_MARKETS = (
+    ("Corners", (("corners_over", "Más de {linea} córners"), ("corners_under", "Menos de {linea} córners")), "corners_line"),
+    ("Tarjetas", (("cards_over", "Más de {linea} tarjetas"), ("cards_under", "Menos de {linea} tarjetas")), "cards_line"),
+)
+
+
+def steady(row: dict, fotos: list[dict], local: str = "Local", visitante: str = "Visitante",
+           ahora: datetime | None = None) -> list[dict]:
+    """Opciones de `row` con la cuota quieta. `fotos`: filas guardadas de ese partido (el historial
+    solo guarda cambios, así que la última anterior a la ventana de 24 h también cuenta). Mismo
+    formato que moves(), más "linea" y "horas" de seguimiento."""
+    ahora = ahora or datetime.now(timezone.utc)
+    fmt = "%Y-%m-%dT%H:%M:%SZ"
+    corte = (ahora - timedelta(hours=24)).strftime(fmt)
+    fotos = sorted((f for f in fotos if str(f.get("fetched_at") or "")), key=lambda f: str(f["fetched_at"]))
+    salida = []
+    for mercado, opciones, col in [(m, o, None) for m, o in MARKETS] + list(STAT_MARKETS):
+        # Córners y tarjetas se publican días después que el 1X2: cada mercado se sigue desde su primera foto.
+        propias = [f for f in fotos if all(_cuota(f.get(f"co_{k}")) for k, _ in opciones)]
+        if not propias:
+            continue
+        desde = datetime.strptime(str(propias[0]["fetched_at"])[:19] + "Z", fmt).replace(tzinfo=timezone.utc)
+        horas = (ahora - desde).total_seconds() / 3600
+        if horas < QUIETA_HORAS:
+            continue
+        dia = [f for f in propias if str(f["fetched_at"]) < corte][-1:] \
+            + [f for f in propias if str(f["fetched_at"]) >= corte] + [row]
+        linea = _cuota(row.get(col)) if col else None
+        if col and (linea is None or any(_cuota(f.get(col)) != linea for f in dia)):
+            continue  # la casa cambió de línea: no es la misma apuesta
+        ap = [_cuota(row.get(f"open_{k}")) for k, _ in opciones]
+        serie = [[_cuota(f.get(f"co_{k}")) for k, _ in opciones] for f in dia]
+        if None in ap or None in serie[-1]:
+            continue
+        p_ap, ps = _sin_margen(ap), [_sin_margen(s) for s in serie]
+        for i, (clave, nombre) in enumerate(opciones):
+            v = [p[i] for p in ps]
+            if max(v) - min(v) > QUIETA_PTS or abs(v[-1] - p_ap[i]) > QUIETA_PTS:
+                continue
+            salida.append({
+                "mercado": mercado, "clave": clave, "linea": linea, "horas": horas,
+                "opcion": nombre.format(local=local, visitante=visitante, linea=f"{linea:g}" if linea else ""),
+                "apertura": ap[i], "ahora": serie[-1][i], "p_apertura": p_ap[i], "p_ahora": v[-1],
+                "delta": v[-1] - p_ap[i],
+            })
+    return salida
+
+
+STEADY_HELP = """**🔵 Quieta:** el modelo acierta en ese mercado más de lo que espera (fortaleza) y la cuota casi no se ha movido desde la
+apertura. Es información, **no una señal para apostar**: en 552 partidos, las cuotas quietas con fortaleza no acertaron más
+de lo que ya decía la cuota."""
+
+
 def short_action(delta: float, modelo: float | None, p_ahora: float) -> str:
     """action() en pocas palabras: las celdas de la tabla no parten el texto en líneas."""
     texto = "⛔ No entrar" if delta <= -VIGILAR_PTS else "✋ No perseguir"
