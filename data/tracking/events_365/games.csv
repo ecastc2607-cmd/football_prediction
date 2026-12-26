@@ -5268,3 +5268,6 @@ game_id,competition,start_utc,home_team,away_team,home_goals,away_goals,ht_home_
 4757236,PPL,2026-12-22T18:45:00Z,SC Braga,Viseu,3,2,1.0,0.0,True,2026-12-22T20:40:32Z
 4757240,PPL,2026-12-22T20:45:00Z,Sporting CP,Estoril,3,1,0.0,1.0,True,2026-12-22T22:55:28Z
 4741941,PL,2026-12-26T12:30:00Z,Aston Villa,Leeds United,2,0,2.0,0.0,True,2026-12-26T14:25:46Z
+4741932,PL,2026-12-26T15:00:00Z,Tottenham,Bournemouth,1,0,1.0,0.0,True,2026-12-26T16:55:44Z
+4741937,PL,2026-12-26T15:00:00Z,Fulham,Brighton,0,4,0.0,1.0,True,2026-12-26T16:55:44Z
+4741938,PL,2026-12-26T15:00:00Z,Everton,Sunderland,0,2,0.0,1.0,True,2026-12-26T16:55:44Z
