@@ -10437,3 +10437,139 @@ fetched_at,competition,game_id,utc_date,home_team,away_team,side,stat_id,group,n
 2026-12-26T09:30:35Z,PL,4741941,2026-12-26T12:30:00Z,Aston Villa,Leeds United,away,171,2,Saques de Esquina,4.22,Últimos 18 partidos
 2026-12-26T09:30:35Z,PL,4741941,2026-12-26T12:30:00Z,Aston Villa,Leeds United,away,174,2,Tarjetas,1.72,Últimos 18 partidos
 2026-12-26T09:30:35Z,PL,4741941,2026-12-26T12:30:00Z,Aston Villa,Leeds United,away,175,2,Penales convertidos/penales ejecutados,1/2,Últimos 18 partidos
+2026-12-26T12:00:30Z,PL,4741932,2026-12-26T15:00:00Z,Tottenham,Bournemouth,home,141,1,Partidos ganados,6 (33%),Últimos 18 partidos
+2026-12-26T12:00:30Z,PL,4741932,2026-12-26T15:00:00Z,Tottenham,Bournemouth,home,142,1,Ambos equipos marcaron,8 (44%),Últimos 18 partidos
+2026-12-26T12:00:30Z,PL,4741932,2026-12-26T15:00:00Z,Tottenham,Bournemouth,home,143,1,Más de 2.5 goles,6 (33%),Últimos 18 partidos
+2026-12-26T12:00:30Z,PL,4741932,2026-12-26T15:00:00Z,Tottenham,Bournemouth,home,144,1,Marcó primero,7 (39%),Últimos 18 partidos
+2026-12-26T12:00:30Z,PL,4741932,2026-12-26T15:00:00Z,Tottenham,Bournemouth,home,146,1,Recibió gol primero,9 (50%),Últimos 18 partidos
+2026-12-26T12:00:30Z,PL,4741932,2026-12-26T15:00:00Z,Tottenham,Bournemouth,home,148,1,Empató o Ganó,11 (61%),Últimos 18 partidos
+2026-12-26T12:00:30Z,PL,4741932,2026-12-26T15:00:00Z,Tottenham,Bournemouth,home,149,1,Vencedor al entretiempo,6 (33%),Últimos 18 partidos
+2026-12-26T12:00:30Z,PL,4741932,2026-12-26T15:00:00Z,Tottenham,Bournemouth,home,150,1,Valla invicta,6 (33%),Últimos 18 partidos
+2026-12-26T12:00:30Z,PL,4741932,2026-12-26T15:00:00Z,Tottenham,Bournemouth,home,153,2,Goles convertidos,1.28,Últimos 18 partidos
+2026-12-26T12:00:30Z,PL,4741932,2026-12-26T15:00:00Z,Tottenham,Bournemouth,home,156,2,Goles recibidos,1.17,Últimos 18 partidos
+2026-12-26T12:00:30Z,PL,4741932,2026-12-26T15:00:00Z,Tottenham,Bournemouth,home,159,2,Goles esperados,1.36,Últimos 18 partidos
+2026-12-26T12:00:30Z,PL,4741932,2026-12-26T15:00:00Z,Tottenham,Bournemouth,home,162,2,Goles esperados recibidos,1.08,Últimos 18 partidos
+2026-12-26T12:00:30Z,PL,4741932,2026-12-26T15:00:00Z,Tottenham,Bournemouth,home,165,2,Remates,15.83,Últimos 18 partidos
+2026-12-26T12:00:30Z,PL,4741932,2026-12-26T15:00:00Z,Tottenham,Bournemouth,home,168,2,Remates al arco,5.06,Últimos 18 partidos
+2026-12-26T12:00:30Z,PL,4741932,2026-12-26T15:00:00Z,Tottenham,Bournemouth,home,171,2,Saques de Esquina,7.33,Últimos 18 partidos
+2026-12-26T12:00:30Z,PL,4741932,2026-12-26T15:00:00Z,Tottenham,Bournemouth,home,174,2,Tarjetas,1.94,Últimos 18 partidos
+2026-12-26T12:00:30Z,PL,4741932,2026-12-26T15:00:00Z,Tottenham,Bournemouth,home,175,2,Penales convertidos/penales ejecutados,0/0,Últimos 18 partidos
+2026-12-26T12:00:30Z,PL,4741932,2026-12-26T15:00:00Z,Tottenham,Bournemouth,away,141,1,Partidos ganados,12 (50%),Últimos 24 partidos
+2026-12-26T12:00:30Z,PL,4741932,2026-12-26T15:00:00Z,Tottenham,Bournemouth,away,142,1,Ambos equipos marcaron,14 (58%),Últimos 24 partidos
+2026-12-26T12:00:30Z,PL,4741932,2026-12-26T15:00:00Z,Tottenham,Bournemouth,away,143,1,Más de 2.5 goles,17 (71%),Últimos 24 partidos
+2026-12-26T12:00:30Z,PL,4741932,2026-12-26T15:00:00Z,Tottenham,Bournemouth,away,144,1,Marcó primero,15 (62%),Últimos 24 partidos
+2026-12-26T12:00:30Z,PL,4741932,2026-12-26T15:00:00Z,Tottenham,Bournemouth,away,146,1,Recibió gol primero,8 (33%),Últimos 24 partidos
+2026-12-26T12:00:30Z,PL,4741932,2026-12-26T15:00:00Z,Tottenham,Bournemouth,away,148,1,Empató o Ganó,17 (71%),Últimos 24 partidos
+2026-12-26T12:00:30Z,PL,4741932,2026-12-26T15:00:00Z,Tottenham,Bournemouth,away,149,1,Vencedor al entretiempo,14 (58%),Últimos 24 partidos
+2026-12-26T12:00:30Z,PL,4741932,2026-12-26T15:00:00Z,Tottenham,Bournemouth,away,150,1,Valla invicta,8 (33%),Últimos 24 partidos
+2026-12-26T12:00:30Z,PL,4741932,2026-12-26T15:00:00Z,Tottenham,Bournemouth,away,153,2,Goles convertidos,1.83,Últimos 24 partidos
+2026-12-26T12:00:30Z,PL,4741932,2026-12-26T15:00:00Z,Tottenham,Bournemouth,away,156,2,Goles recibidos,1.33,Últimos 24 partidos
+2026-12-26T12:00:30Z,PL,4741932,2026-12-26T15:00:00Z,Tottenham,Bournemouth,away,159,2,Goles esperados,1.82,Últimos 24 partidos
+2026-12-26T12:00:30Z,PL,4741932,2026-12-26T15:00:00Z,Tottenham,Bournemouth,away,162,2,Goles esperados recibidos,1.35,Últimos 24 partidos
+2026-12-26T12:00:30Z,PL,4741932,2026-12-26T15:00:00Z,Tottenham,Bournemouth,away,165,2,Remates,16.67,Últimos 24 partidos
+2026-12-26T12:00:30Z,PL,4741932,2026-12-26T15:00:00Z,Tottenham,Bournemouth,away,168,2,Remates al arco,5.83,Últimos 24 partidos
+2026-12-26T12:00:30Z,PL,4741932,2026-12-26T15:00:00Z,Tottenham,Bournemouth,away,171,2,Saques de Esquina,6.12,Últimos 24 partidos
+2026-12-26T12:00:30Z,PL,4741932,2026-12-26T15:00:00Z,Tottenham,Bournemouth,away,174,2,Tarjetas,2.25,Últimos 24 partidos
+2026-12-26T12:00:30Z,PL,4741932,2026-12-26T15:00:00Z,Tottenham,Bournemouth,away,175,2,Penales convertidos/penales ejecutados,3/4,Últimos 24 partidos
+2026-12-26T12:00:30Z,PL,4741935,2026-12-26T15:00:00Z,Ipswich,Brentford,home,141,1,Partidos ganados,4 (22%),Últimos 18 partidos
+2026-12-26T12:00:30Z,PL,4741935,2026-12-26T15:00:00Z,Ipswich,Brentford,home,142,1,Ambos equipos marcaron,12 (67%),Últimos 18 partidos
+2026-12-26T12:00:30Z,PL,4741935,2026-12-26T15:00:00Z,Ipswich,Brentford,home,143,1,Más de 2.5 goles,13 (72%),Últimos 18 partidos
+2026-12-26T12:00:30Z,PL,4741935,2026-12-26T15:00:00Z,Ipswich,Brentford,home,144,1,Marcó primero,4 (22%),Últimos 18 partidos
+2026-12-26T12:00:30Z,PL,4741935,2026-12-26T15:00:00Z,Ipswich,Brentford,home,146,1,Recibió gol primero,14 (78%),Últimos 18 partidos
+2026-12-26T12:00:30Z,PL,4741935,2026-12-26T15:00:00Z,Ipswich,Brentford,home,148,1,Empató o Ganó,7 (39%),Últimos 18 partidos
+2026-12-26T12:00:30Z,PL,4741935,2026-12-26T15:00:00Z,Ipswich,Brentford,home,149,1,Vencedor al entretiempo,2 (11%),Últimos 18 partidos
+2026-12-26T12:00:30Z,PL,4741935,2026-12-26T15:00:00Z,Ipswich,Brentford,home,150,1,Valla invicta,0 (0%),Últimos 18 partidos
+2026-12-26T12:00:30Z,PL,4741935,2026-12-26T15:00:00Z,Ipswich,Brentford,home,153,2,Goles convertidos,1.28,Últimos 18 partidos
+2026-12-26T12:00:30Z,PL,4741935,2026-12-26T15:00:00Z,Ipswich,Brentford,home,156,2,Goles recibidos,2.22,Últimos 18 partidos
+2026-12-26T12:00:30Z,PL,4741935,2026-12-26T15:00:00Z,Ipswich,Brentford,home,159,2,Goles esperados,1.1,Últimos 18 partidos
+2026-12-26T12:00:30Z,PL,4741935,2026-12-26T15:00:00Z,Ipswich,Brentford,home,162,2,Goles esperados recibidos,1.92,Últimos 18 partidos
+2026-12-26T12:00:30Z,PL,4741935,2026-12-26T15:00:00Z,Ipswich,Brentford,home,165,2,Remates,10.78,Últimos 18 partidos
+2026-12-26T12:00:30Z,PL,4741935,2026-12-26T15:00:00Z,Ipswich,Brentford,home,168,2,Remates al arco,3.78,Últimos 18 partidos
+2026-12-26T12:00:30Z,PL,4741935,2026-12-26T15:00:00Z,Ipswich,Brentford,home,171,2,Saques de Esquina,3.39,Últimos 18 partidos
+2026-12-26T12:00:30Z,PL,4741935,2026-12-26T15:00:00Z,Ipswich,Brentford,home,174,2,Tarjetas,2.11,Últimos 18 partidos
+2026-12-26T12:00:30Z,PL,4741935,2026-12-26T15:00:00Z,Ipswich,Brentford,home,175,2,Penales convertidos/penales ejecutados,2/2,Últimos 18 partidos
+2026-12-26T12:00:30Z,PL,4741935,2026-12-26T15:00:00Z,Ipswich,Brentford,away,141,1,Partidos ganados,8 (42%),Últimos 19 partidos
+2026-12-26T12:00:30Z,PL,4741935,2026-12-26T15:00:00Z,Ipswich,Brentford,away,142,1,Ambos equipos marcaron,12 (63%),Últimos 19 partidos
+2026-12-26T12:00:30Z,PL,4741935,2026-12-26T15:00:00Z,Ipswich,Brentford,away,143,1,Más de 2.5 goles,11 (58%),Últimos 19 partidos
+2026-12-26T12:00:30Z,PL,4741935,2026-12-26T15:00:00Z,Ipswich,Brentford,away,144,1,Marcó primero,14 (74%),Últimos 19 partidos
+2026-12-26T12:00:30Z,PL,4741935,2026-12-26T15:00:00Z,Ipswich,Brentford,away,146,1,Recibió gol primero,5 (26%),Últimos 19 partidos
+2026-12-26T12:00:30Z,PL,4741935,2026-12-26T15:00:00Z,Ipswich,Brentford,away,148,1,Empató o Ganó,15 (79%),Últimos 19 partidos
+2026-12-26T12:00:30Z,PL,4741935,2026-12-26T15:00:00Z,Ipswich,Brentford,away,149,1,Vencedor al entretiempo,9 (47%),Últimos 19 partidos
+2026-12-26T12:00:30Z,PL,4741935,2026-12-26T15:00:00Z,Ipswich,Brentford,away,150,1,Valla invicta,6 (32%),Últimos 19 partidos
+2026-12-26T12:00:30Z,PL,4741935,2026-12-26T15:00:00Z,Ipswich,Brentford,away,153,2,Goles convertidos,2.05,Últimos 19 partidos
+2026-12-26T12:00:30Z,PL,4741935,2026-12-26T15:00:00Z,Ipswich,Brentford,away,156,2,Goles recibidos,1.16,Últimos 19 partidos
+2026-12-26T12:00:30Z,PL,4741935,2026-12-26T15:00:00Z,Ipswich,Brentford,away,159,2,Goles esperados,1.79,Últimos 19 partidos
+2026-12-26T12:00:30Z,PL,4741935,2026-12-26T15:00:00Z,Ipswich,Brentford,away,162,2,Goles esperados recibidos,1.62,Últimos 19 partidos
+2026-12-26T12:00:30Z,PL,4741935,2026-12-26T15:00:00Z,Ipswich,Brentford,away,165,2,Remates,14.58,Últimos 19 partidos
+2026-12-26T12:00:30Z,PL,4741935,2026-12-26T15:00:00Z,Ipswich,Brentford,away,168,2,Remates al arco,4.47,Últimos 19 partidos
+2026-12-26T12:00:30Z,PL,4741935,2026-12-26T15:00:00Z,Ipswich,Brentford,away,171,2,Saques de Esquina,4.37,Últimos 19 partidos
+2026-12-26T12:00:30Z,PL,4741935,2026-12-26T15:00:00Z,Ipswich,Brentford,away,174,2,Tarjetas,1.84,Últimos 19 partidos
+2026-12-26T12:00:30Z,PL,4741935,2026-12-26T15:00:00Z,Ipswich,Brentford,away,175,2,Penales convertidos/penales ejecutados,0/1,Últimos 19 partidos
+2026-12-26T12:00:30Z,PL,4741937,2026-12-26T15:00:00Z,Fulham,Brighton,home,141,1,Partidos ganados,4 (21%),Últimos 19 partidos
+2026-12-26T12:00:30Z,PL,4741937,2026-12-26T15:00:00Z,Fulham,Brighton,home,142,1,Ambos equipos marcaron,11 (58%),Últimos 19 partidos
+2026-12-26T12:00:30Z,PL,4741937,2026-12-26T15:00:00Z,Fulham,Brighton,home,143,1,Más de 2.5 goles,8 (42%),Últimos 19 partidos
+2026-12-26T12:00:30Z,PL,4741937,2026-12-26T15:00:00Z,Fulham,Brighton,home,144,1,Marcó primero,9 (47%),Últimos 19 partidos
+2026-12-26T12:00:30Z,PL,4741937,2026-12-26T15:00:00Z,Fulham,Brighton,home,146,1,Recibió gol primero,9 (47%),Últimos 19 partidos
+2026-12-26T12:00:30Z,PL,4741937,2026-12-26T15:00:00Z,Fulham,Brighton,home,148,1,Empató o Ganó,11 (58%),Últimos 19 partidos
+2026-12-26T12:00:30Z,PL,4741937,2026-12-26T15:00:00Z,Fulham,Brighton,home,149,1,Vencedor al entretiempo,5 (26%),Últimos 19 partidos
+2026-12-26T12:00:30Z,PL,4741937,2026-12-26T15:00:00Z,Fulham,Brighton,home,150,1,Valla invicta,4 (21%),Últimos 19 partidos
+2026-12-26T12:00:30Z,PL,4741937,2026-12-26T15:00:00Z,Fulham,Brighton,home,153,2,Goles convertidos,1.11,Últimos 19 partidos
+2026-12-26T12:00:30Z,PL,4741937,2026-12-26T15:00:00Z,Fulham,Brighton,home,156,2,Goles recibidos,1.37,Últimos 19 partidos
+2026-12-26T12:00:30Z,PL,4741937,2026-12-26T15:00:00Z,Fulham,Brighton,home,159,2,Goles esperados,1.45,Últimos 19 partidos
+2026-12-26T12:00:30Z,PL,4741937,2026-12-26T15:00:00Z,Fulham,Brighton,home,162,2,Goles esperados recibidos,1.4,Últimos 19 partidos
+2026-12-26T12:00:30Z,PL,4741937,2026-12-26T15:00:00Z,Fulham,Brighton,home,165,2,Remates,13.42,Últimos 19 partidos
+2026-12-26T12:00:30Z,PL,4741937,2026-12-26T15:00:00Z,Fulham,Brighton,home,168,2,Remates al arco,4.68,Últimos 19 partidos
+2026-12-26T12:00:30Z,PL,4741937,2026-12-26T15:00:00Z,Fulham,Brighton,home,171,2,Saques de Esquina,5.68,Últimos 19 partidos
+2026-12-26T12:00:30Z,PL,4741937,2026-12-26T15:00:00Z,Fulham,Brighton,home,174,2,Tarjetas,2,Últimos 19 partidos
+2026-12-26T12:00:30Z,PL,4741937,2026-12-26T15:00:00Z,Fulham,Brighton,home,175,2,Penales convertidos/penales ejecutados,1/1,Últimos 19 partidos
+2026-12-26T12:00:30Z,PL,4741937,2026-12-26T15:00:00Z,Fulham,Brighton,away,141,1,Partidos ganados,12 (50%),Últimos 24 partidos
+2026-12-26T12:00:30Z,PL,4741937,2026-12-26T15:00:00Z,Fulham,Brighton,away,142,1,Ambos equipos marcaron,7 (29%),Últimos 24 partidos
+2026-12-26T12:00:30Z,PL,4741937,2026-12-26T15:00:00Z,Fulham,Brighton,away,143,1,Más de 2.5 goles,11 (46%),Últimos 24 partidos
+2026-12-26T12:00:30Z,PL,4741937,2026-12-26T15:00:00Z,Fulham,Brighton,away,144,1,Marcó primero,14 (58%),Últimos 24 partidos
+2026-12-26T12:00:30Z,PL,4741937,2026-12-26T15:00:00Z,Fulham,Brighton,away,146,1,Recibió gol primero,6 (25%),Últimos 24 partidos
+2026-12-26T12:00:30Z,PL,4741937,2026-12-26T15:00:00Z,Fulham,Brighton,away,148,1,Empató o Ganó,20 (83%),Últimos 24 partidos
+2026-12-26T12:00:30Z,PL,4741937,2026-12-26T15:00:00Z,Fulham,Brighton,away,149,1,Vencedor al entretiempo,11 (46%),Últimos 24 partidos
+2026-12-26T12:00:30Z,PL,4741937,2026-12-26T15:00:00Z,Fulham,Brighton,away,150,1,Valla invicta,14 (58%),Últimos 24 partidos
+2026-12-26T12:00:30Z,PL,4741937,2026-12-26T15:00:00Z,Fulham,Brighton,away,153,2,Goles convertidos,1.92,Últimos 24 partidos
+2026-12-26T12:00:30Z,PL,4741937,2026-12-26T15:00:00Z,Fulham,Brighton,away,156,2,Goles recibidos,0.75,Últimos 24 partidos
+2026-12-26T12:00:30Z,PL,4741937,2026-12-26T15:00:00Z,Fulham,Brighton,away,159,2,Goles esperados,1.95,Últimos 24 partidos
+2026-12-26T12:00:30Z,PL,4741937,2026-12-26T15:00:00Z,Fulham,Brighton,away,162,2,Goles esperados recibidos,1.08,Últimos 24 partidos
+2026-12-26T12:00:30Z,PL,4741937,2026-12-26T15:00:00Z,Fulham,Brighton,away,165,2,Remates,18.54,Últimos 24 partidos
+2026-12-26T12:00:30Z,PL,4741937,2026-12-26T15:00:00Z,Fulham,Brighton,away,168,2,Remates al arco,5.54,Últimos 24 partidos
+2026-12-26T12:00:30Z,PL,4741937,2026-12-26T15:00:00Z,Fulham,Brighton,away,171,2,Saques de Esquina,5.71,Últimos 24 partidos
+2026-12-26T12:00:30Z,PL,4741937,2026-12-26T15:00:00Z,Fulham,Brighton,away,174,2,Tarjetas,2.29,Últimos 24 partidos
+2026-12-26T12:00:30Z,PL,4741937,2026-12-26T15:00:00Z,Fulham,Brighton,away,175,2,Penales convertidos/penales ejecutados,2/2,Últimos 24 partidos
+2026-12-26T12:00:30Z,PL,4741938,2026-12-26T15:00:00Z,Everton,Sunderland,home,141,1,Partidos ganados,8 (40%),Últimos 20 partidos
+2026-12-26T12:00:30Z,PL,4741938,2026-12-26T15:00:00Z,Everton,Sunderland,home,142,1,Ambos equipos marcaron,10 (50%),Últimos 20 partidos
+2026-12-26T12:00:30Z,PL,4741938,2026-12-26T15:00:00Z,Everton,Sunderland,home,143,1,Más de 2.5 goles,11 (55%),Últimos 20 partidos
+2026-12-26T12:00:30Z,PL,4741938,2026-12-26T15:00:00Z,Everton,Sunderland,home,144,1,Marcó primero,9/20 (45%),Últimos 20 partidos
+2026-12-26T12:00:30Z,PL,4741938,2026-12-26T15:00:00Z,Everton,Sunderland,home,146,1,Recibió gol primero,10/20 (50%),Últimos 20 partidos
+2026-12-26T12:00:30Z,PL,4741938,2026-12-26T15:00:00Z,Everton,Sunderland,home,148,1,Empató o Ganó,14 (70%),Últimos 20 partidos
+2026-12-26T12:00:30Z,PL,4741938,2026-12-26T15:00:00Z,Everton,Sunderland,home,149,1,Vencedor al entretiempo,6 (30%),Últimos 20 partidos
+2026-12-26T12:00:30Z,PL,4741938,2026-12-26T15:00:00Z,Everton,Sunderland,home,150,1,Valla invicta,7 (35%),Últimos 20 partidos
+2026-12-26T12:00:30Z,PL,4741938,2026-12-26T15:00:00Z,Everton,Sunderland,home,153,2,Goles convertidos,1.5,Últimos 20 partidos
+2026-12-26T12:00:30Z,PL,4741938,2026-12-26T15:00:00Z,Everton,Sunderland,home,156,2,Goles recibidos,1.2,Últimos 20 partidos
+2026-12-26T12:00:30Z,PL,4741938,2026-12-26T15:00:00Z,Everton,Sunderland,home,159,2,Goles esperados,1.59,Últimos 20 partidos
+2026-12-26T12:00:30Z,PL,4741938,2026-12-26T15:00:00Z,Everton,Sunderland,home,162,2,Goles esperados recibidos,1.45,Últimos 20 partidos
+2026-12-26T12:00:30Z,PL,4741938,2026-12-26T15:00:00Z,Everton,Sunderland,home,165,2,Remates,14.4,Últimos 20 partidos
+2026-12-26T12:00:30Z,PL,4741938,2026-12-26T15:00:00Z,Everton,Sunderland,home,168,2,Remates al arco,4.9,Últimos 20 partidos
+2026-12-26T12:00:30Z,PL,4741938,2026-12-26T15:00:00Z,Everton,Sunderland,home,171,2,Saques de Esquina,5,Últimos 20 partidos
+2026-12-26T12:00:30Z,PL,4741938,2026-12-26T15:00:00Z,Everton,Sunderland,home,174,2,Tarjetas,1.9,Últimos 20 partidos
+2026-12-26T12:00:30Z,PL,4741938,2026-12-26T15:00:00Z,Everton,Sunderland,home,175,2,Penales convertidos/penales ejecutados,0/0,Últimos 20 partidos
+2026-12-26T12:00:30Z,PL,4741938,2026-12-26T15:00:00Z,Everton,Sunderland,away,141,1,Partidos ganados,8 (31%),Últimos 26 partidos
+2026-12-26T12:00:30Z,PL,4741938,2026-12-26T15:00:00Z,Everton,Sunderland,away,142,1,Ambos equipos marcaron,12 (46%),Últimos 26 partidos
+2026-12-26T12:00:30Z,PL,4741938,2026-12-26T15:00:00Z,Everton,Sunderland,away,143,1,Más de 2.5 goles,10 (38%),Últimos 26 partidos
+2026-12-26T12:00:30Z,PL,4741938,2026-12-26T15:00:00Z,Everton,Sunderland,away,144,1,Marcó primero,10/25 (40%),Últimos 26 partidos
+2026-12-26T12:00:30Z,PL,4741938,2026-12-26T15:00:00Z,Everton,Sunderland,away,146,1,Recibió gol primero,13/25 (52%),Últimos 26 partidos
+2026-12-26T12:00:30Z,PL,4741938,2026-12-26T15:00:00Z,Everton,Sunderland,away,148,1,Empató o Ganó,15 (58%),Últimos 26 partidos
+2026-12-26T12:00:30Z,PL,4741938,2026-12-26T15:00:00Z,Everton,Sunderland,away,149,1,Vencedor al entretiempo,5 (19%),Últimos 26 partidos
+2026-12-26T12:00:30Z,PL,4741938,2026-12-26T15:00:00Z,Everton,Sunderland,away,150,1,Valla invicta,8 (31%),Últimos 26 partidos
+2026-12-26T12:00:30Z,PL,4741938,2026-12-26T15:00:00Z,Everton,Sunderland,away,153,2,Goles convertidos,1.04,Últimos 26 partidos
+2026-12-26T12:00:30Z,PL,4741938,2026-12-26T15:00:00Z,Everton,Sunderland,away,156,2,Goles recibidos,1.46,Últimos 26 partidos
+2026-12-26T12:00:30Z,PL,4741938,2026-12-26T15:00:00Z,Everton,Sunderland,away,159,2,Goles esperados,1.55,Últimos 26 partidos
+2026-12-26T12:00:30Z,PL,4741938,2026-12-26T15:00:00Z,Everton,Sunderland,away,162,2,Goles esperados recibidos,1.46,Últimos 26 partidos
+2026-12-26T12:00:30Z,PL,4741938,2026-12-26T15:00:00Z,Everton,Sunderland,away,165,2,Remates,13.04,Últimos 26 partidos
+2026-12-26T12:00:30Z,PL,4741938,2026-12-26T15:00:00Z,Everton,Sunderland,away,168,2,Remates al arco,4.31,Últimos 26 partidos
+2026-12-26T12:00:30Z,PL,4741938,2026-12-26T15:00:00Z,Everton,Sunderland,away,171,2,Saques de Esquina,4.38,Últimos 26 partidos
+2026-12-26T12:00:30Z,PL,4741938,2026-12-26T15:00:00Z,Everton,Sunderland,away,174,2,Tarjetas,1.88,Últimos 26 partidos
+2026-12-26T12:00:30Z,PL,4741938,2026-12-26T15:00:00Z,Everton,Sunderland,away,175,2,Penales convertidos/penales ejecutados,5/6,Últimos 26 partidos
