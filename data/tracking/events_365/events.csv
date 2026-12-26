@@ -43401,3 +43401,8 @@ game_id,side,minute,added_time,half,type,subtype,player
 4741936,home,77.0,0,2,Yellow Card,,Regan Slater
 4741936,away,82.0,0,2,Yellow Card,,Milos Kerkez
 4741936,home,90.0,2,2,Yellow Card,,Lucas Gourna-Douath
+4741933,away,17.0,0,1,Goal,Field Goal,Erling Haaland
+4741933,home,41.0,0,1,Goal,Field Goal,Jacob Murphy
+4741933,away,44.0,0,1,Goal,Field Goal,Jeremy Doku
+4741933,away,90.0,1,2,Woodwork,,Rayan Cherki
+4741933,away,90.0,8,2,Yellow Card,,Rayan Cherki
