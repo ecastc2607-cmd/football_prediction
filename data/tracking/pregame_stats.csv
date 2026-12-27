@@ -10675,3 +10675,37 @@ fetched_at,competition,game_id,utc_date,home_team,away_team,side,stat_id,group,n
 2026-12-27T11:00:49Z,PL,4741940,2026-12-27T14:00:00Z,Coventry,Chelsea,away,171,2,Saques de Esquina,5.74,Últimos 19 partidos
 2026-12-27T11:00:49Z,PL,4741940,2026-12-27T14:00:00Z,Coventry,Chelsea,away,174,2,Tarjetas,2.11,Últimos 19 partidos
 2026-12-27T11:00:49Z,PL,4741940,2026-12-27T14:00:00Z,Coventry,Chelsea,away,175,2,Penales convertidos/penales ejecutados,3/3,Últimos 19 partidos
+2026-12-27T12:30:29Z,PPL,4757248,2026-12-27T15:30:00Z,Santa Clara,Estrela da Amadora,home,141,1,Partidos ganados,7 (44%),Últimos 16 partidos
+2026-12-27T12:30:29Z,PPL,4757248,2026-12-27T15:30:00Z,Santa Clara,Estrela da Amadora,home,142,1,Ambos equipos marcaron,8 (50%),Últimos 16 partidos
+2026-12-27T12:30:29Z,PPL,4757248,2026-12-27T15:30:00Z,Santa Clara,Estrela da Amadora,home,143,1,Más de 2.5 goles,7 (44%),Últimos 16 partidos
+2026-12-27T12:30:29Z,PPL,4757248,2026-12-27T15:30:00Z,Santa Clara,Estrela da Amadora,home,144,1,Marcó primero,11 (69%),Últimos 16 partidos
+2026-12-27T12:30:29Z,PPL,4757248,2026-12-27T15:30:00Z,Santa Clara,Estrela da Amadora,home,146,1,Recibió gol primero,4 (25%),Últimos 16 partidos
+2026-12-27T12:30:29Z,PPL,4757248,2026-12-27T15:30:00Z,Santa Clara,Estrela da Amadora,home,148,1,Empató o Ganó,13 (81%),Últimos 16 partidos
+2026-12-27T12:30:29Z,PPL,4757248,2026-12-27T15:30:00Z,Santa Clara,Estrela da Amadora,home,149,1,Vencedor al entretiempo,8 (50%),Últimos 16 partidos
+2026-12-27T12:30:29Z,PPL,4757248,2026-12-27T15:30:00Z,Santa Clara,Estrela da Amadora,home,150,1,Valla invicta,7 (44%),Últimos 16 partidos
+2026-12-27T12:30:29Z,PPL,4757248,2026-12-27T15:30:00Z,Santa Clara,Estrela da Amadora,home,153,2,Goles convertidos,1.44,Últimos 16 partidos
+2026-12-27T12:30:29Z,PPL,4757248,2026-12-27T15:30:00Z,Santa Clara,Estrela da Amadora,home,156,2,Goles recibidos,0.94,Últimos 16 partidos
+2026-12-27T12:30:29Z,PPL,4757248,2026-12-27T15:30:00Z,Santa Clara,Estrela da Amadora,home,159,2,Goles esperados,1.15,Últimos 16 partidos
+2026-12-27T12:30:29Z,PPL,4757248,2026-12-27T15:30:00Z,Santa Clara,Estrela da Amadora,home,162,2,Goles esperados recibidos,1.05,Últimos 16 partidos
+2026-12-27T12:30:29Z,PPL,4757248,2026-12-27T15:30:00Z,Santa Clara,Estrela da Amadora,home,165,2,Remates,13.13,Últimos 16 partidos
+2026-12-27T12:30:29Z,PPL,4757248,2026-12-27T15:30:00Z,Santa Clara,Estrela da Amadora,home,168,2,Remates al arco,3.67,Últimos 16 partidos
+2026-12-27T12:30:29Z,PPL,4757248,2026-12-27T15:30:00Z,Santa Clara,Estrela da Amadora,home,171,2,Saques de Esquina,4.53,Últimos 16 partidos
+2026-12-27T12:30:29Z,PPL,4757248,2026-12-27T15:30:00Z,Santa Clara,Estrela da Amadora,home,174,2,Tarjetas,3.07,Últimos 16 partidos
+2026-12-27T12:30:29Z,PPL,4757248,2026-12-27T15:30:00Z,Santa Clara,Estrela da Amadora,home,175,2,Penales convertidos/penales ejecutados,3/3,Últimos 16 partidos
+2026-12-27T12:30:29Z,PPL,4757248,2026-12-27T15:30:00Z,Santa Clara,Estrela da Amadora,away,141,1,Partidos ganados,5 (29%),Últimos 17 partidos
+2026-12-27T12:30:29Z,PPL,4757248,2026-12-27T15:30:00Z,Santa Clara,Estrela da Amadora,away,142,1,Ambos equipos marcaron,12 (71%),Últimos 17 partidos
+2026-12-27T12:30:29Z,PPL,4757248,2026-12-27T15:30:00Z,Santa Clara,Estrela da Amadora,away,143,1,Más de 2.5 goles,10 (59%),Últimos 17 partidos
+2026-12-27T12:30:29Z,PPL,4757248,2026-12-27T15:30:00Z,Santa Clara,Estrela da Amadora,away,144,1,Marcó primero,6 (35%),Últimos 17 partidos
+2026-12-27T12:30:29Z,PPL,4757248,2026-12-27T15:30:00Z,Santa Clara,Estrela da Amadora,away,146,1,Recibió gol primero,11 (65%),Últimos 17 partidos
+2026-12-27T12:30:29Z,PPL,4757248,2026-12-27T15:30:00Z,Santa Clara,Estrela da Amadora,away,148,1,Empató o Ganó,11 (65%),Últimos 17 partidos
+2026-12-27T12:30:29Z,PPL,4757248,2026-12-27T15:30:00Z,Santa Clara,Estrela da Amadora,away,149,1,Vencedor al entretiempo,1 (6%),Últimos 17 partidos
+2026-12-27T12:30:29Z,PPL,4757248,2026-12-27T15:30:00Z,Santa Clara,Estrela da Amadora,away,150,1,Valla invicta,2 (12%),Últimos 17 partidos
+2026-12-27T12:30:29Z,PPL,4757248,2026-12-27T15:30:00Z,Santa Clara,Estrela da Amadora,away,153,2,Goles convertidos,1.47,Últimos 17 partidos
+2026-12-27T12:30:29Z,PPL,4757248,2026-12-27T15:30:00Z,Santa Clara,Estrela da Amadora,away,156,2,Goles recibidos,1.65,Últimos 17 partidos
+2026-12-27T12:30:29Z,PPL,4757248,2026-12-27T15:30:00Z,Santa Clara,Estrela da Amadora,away,159,2,Goles esperados,1.13,Últimos 17 partidos
+2026-12-27T12:30:29Z,PPL,4757248,2026-12-27T15:30:00Z,Santa Clara,Estrela da Amadora,away,162,2,Goles esperados recibidos,1.35,Últimos 17 partidos
+2026-12-27T12:30:29Z,PPL,4757248,2026-12-27T15:30:00Z,Santa Clara,Estrela da Amadora,away,165,2,Remates,10.65,Últimos 17 partidos
+2026-12-27T12:30:29Z,PPL,4757248,2026-12-27T15:30:00Z,Santa Clara,Estrela da Amadora,away,168,2,Remates al arco,3.53,Últimos 17 partidos
+2026-12-27T12:30:29Z,PPL,4757248,2026-12-27T15:30:00Z,Santa Clara,Estrela da Amadora,away,171,2,Saques de Esquina,4.06,Últimos 17 partidos
+2026-12-27T12:30:29Z,PPL,4757248,2026-12-27T15:30:00Z,Santa Clara,Estrela da Amadora,away,174,2,Tarjetas,2.06,Últimos 17 partidos
+2026-12-27T12:30:29Z,PPL,4757248,2026-12-27T15:30:00Z,Santa Clara,Estrela da Amadora,away,175,2,Penales convertidos/penales ejecutados,2/3,Últimos 17 partidos
