@@ -660,6 +660,54 @@ def load_live_stats(game_id: int, home_id, away_id) -> dict:
     return scores365.live_stats(game_id, home_id, away_id)
 
 
+@st.cache_data(ttl=1800, show_spinner=False, max_entries=2)
+def load_prematch_rows(ids: tuple, mtime: float) -> dict:
+    """{event_id de 365: última fila de cuotas guardada antes del inicio}."""
+    h = pd.read_csv(odds_api.SNAPSHOT_PATH, low_memory=False)
+    h = h[h["event_id"].isin(ids) & (h["fetched_at"] < h["commence_time"])].sort_values("fetched_at")
+    return {r["event_id"]: r for r in h.drop_duplicates("event_id", keep="last").to_dict("records")}
+
+
+@st.cache_data(ttl=24 * 3600, show_spinner=False)
+def load_comeback_records() -> pd.DataFrame:
+    from src import comebacks, odds_patterns
+    return comebacks.team_records(odds_patterns.load())
+
+
+def render_comeback_alerts(cuotas: list) -> None:
+    """Alerta: un favorito va perdiendo, con la probabilidad de que remonte (src/comebacks.py)."""
+    from src import comebacks
+
+    previas = load_prematch_rows(tuple(sorted(str(c.get("event_id")) for c in cuotas)),
+                                 odds_api.SNAPSHOT_PATH.stat().st_mtime) if cuotas else {}
+    avisos = comebacks.alerts(cuotas, previas)
+    if not avisos:
+        st.caption("🔔 Favoritos perdiendo: ninguno ahora mismo.")
+        return
+    try:
+        historial = load_comeback_records()
+    except Exception:
+        historial = pd.DataFrame()
+    st.subheader("🔔 Favoritos que van perdiendo")
+    for a in avisos:
+        st.warning(f"**{a['equipo']}** (favorito, {a['p_previa']:.0%} antes del partido) pierde · {a['partido']} "
+                   f"{a['marcador']} · min. {a['minuto']}'. De cada 10 casos así, gana ~{a['gana'] * 10:.0f} y "
+                   f"no pierde ~{a['no_pierde'] * 10:.0f}.")
+        st.dataframe(comebacks.table(a), hide_index=True, width="stretch")
+        texto = comebacks.record_text(a["equipo"], historial)
+        if texto:
+            st.caption("📚 " + texto)
+    ayuda(titulo="ℹ️ Cómo leer esto · favoritos que van perdiendo", texto=
+        "**Historial**: cuántas veces remontó un favorito igual de fuerte, perdiendo por los mismos goles en ese "
+        "minuto (907 partidos de las 5 grandes ligas). **BWIN**: lo que dice su cuota en vivo, sin margen. "
+        "**Cuota mínima**: por debajo de ella, apostar pierde a la larga según el historial. "
+        "'Paga más que el historial' **no es una señal probada**: puede ser que BWIN sepa algo que el historial no ve "
+        "(una expulsión, un lesionado). En 128 partidos, apostarle al favorito la primera vez que iba perdiendo "
+        "dio +11% (±21) a ganar y −5% (±8) a no perder: no se distingue del azar. "
+        "**Si doblas** (tu apuesta más otras dos iguales) y no gana, pierdes el triple; pasó en 6 de cada 10."
+    )
+
+
 def live_event_state(row, cuotas: list):
     """(row, evento_365) con marcador y minuto REALES de 365scores cuando el
     partido aparece ahí (football-data no da el minuto: se estimaba desde la
@@ -1815,6 +1863,10 @@ with tab_vivo:
         if live_data_time(cuotas_vivo):
             st.caption(f"Cuotas BWIN de las {live_data_time(cuotas_vivo)} · se renuevan solas cada minuto "
                        "al interactuar con la app, o al pulsar 'Actualizar en vivo'.")
+        try:
+            render_comeback_alerts(cuotas_vivo)
+        except Exception as e:  # la alerta nunca debe tumbar En vivo
+            st.caption(f"No se pudo revisar los favoritos que van perdiendo: {e}")
         for _, row in live_df.iterrows():
             live_1x2 = (
                 f"{row.live_home_win:.0f}% / {row.live_draw:.0f}% / {row.live_away_win:.0f}%"
