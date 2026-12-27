@@ -175,9 +175,13 @@ def steady(row: dict, fotos: list[dict], local: str = "Local", visitante: str = 
     return salida
 
 
+# Medido el 26-dic-2026, con la fortaleza calculada solo con partidos anteriores:
+# - Ganador, goles y ambos anotan (552 partidos): 21 casos, 48% real contra 51% que daba la cuota.
+# - Córners (569) y tarjetas (459): 64 casos, 53.1% contra 53.2% (±6.4), ROI -6% ±11. Córners solos
+#   +7.6 ±11.3 (20 casos) y tarjetas solas -3.5 ±7.7 (44): ninguno se distingue del azar.
 STEADY_HELP = """**🔵 Quieta:** el modelo acierta en ese mercado más de lo que espera (fortaleza) y la cuota casi no se ha movido desde la
-apertura. Es información, **no una señal para apostar**: en 552 partidos, las cuotas quietas con fortaleza no acertaron más
-de lo que ya decía la cuota."""
+apertura. Es información, **no una señal para apostar**: en los partidos ya jugados, estas cuotas acertaron lo mismo que ya
+decía la cuota (en córners y tarjetas, 53% contra 53% en 64 casos)."""
 
 
 def short_action(delta: float, modelo: float | None, p_ahora: float) -> str:
