@@ -646,7 +646,6 @@ def render_plan_leagues(fecha_iso: str) -> None:
     """Tabla de Tips parecida a la de la Jornada, solo con las ligas poco conocidas (pedido del usuario, dic-2026)."""
     from src import plan_leagues
 
-    st.subheader("🌍 Ligas poco conocidas: fortalezas y debilidades")
     ruta = plan_leagues.STRENGTH_PATH
     try:
         with st.spinner("Armando la tabla de ligas poco conocidas..."):
@@ -663,7 +662,8 @@ def render_plan_leagues(fecha_iso: str) -> None:
         if elegidas:
             tabla = tabla[tabla["Liga"].isin(elegidas)]
     tabla = tabla.assign(Fecha=tabla["utc_date"].map(format_bogota))
-    orden = ["Partido", "Liga", "Fecha", "Fuerza (mayor → menor)"]
+    # La Fuerza queda donde la trae day_table: tras las estadísticas y antes del marcador, como en la Jornada.
+    orden = ["Partido", "Liga", "Fecha"]
     tabla = tabla[orden + [c for c in tabla.columns if c not in orden and c != "utc_date"]]
     colores = pd.DataFrame("", index=tabla.index, columns=tabla.columns)
     for col in fuerza.columns:
@@ -2294,8 +2294,6 @@ with tab_tips:
             st.caption("Pulsa el botón y te digo cuánto apostar y en qué. Si no hay ventaja, la respuesta es $0. Hazlo el mismo día, unas 3 horas antes del primer partido: las cuotas de tarjetas y córners salen tarde.")
         ayuda(titulo="ℹ️ Cómo funciona el plan de banca", texto=_md(bank_plan.HELP))
         st.divider()
-        render_plan_leagues(fecha_tips.isoformat())
-        st.divider()
         st.subheader("📊 Combinadas por estadística y tabla para armar la tuya")
         if not st.session_state.get("tips_on"):
             if st.button("🔎 Analizar partidos del día", key="tips_analizar"):
@@ -2599,6 +2597,12 @@ with tab_tips:
     if not st.session_state.get("tips_on"):
         with sub_1t:
             st.caption("Pulsa «🔎 Analizar partidos del día» en la subpestaña ⚽ 90 minutos.")
+
+    # Al final de la subpestaña, después de las combinadas (pedido del usuario, dic-2026).
+    with sub_90:
+        st.divider()
+        with st.expander("🌍 Ligas poco conocidas: fortalezas y debilidades", expanded=False):
+            render_plan_leagues(fecha_tips.isoformat())
 
     with sub_vivo:
         # ------------------------- Tips EN VIVO (BWIN) -------------------------
