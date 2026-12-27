@@ -1,0 +1,640 @@
+game_id,comp_id,fecha,temporada,ronda,home_id,away_id,home,away,hg,ag,hg90,ag90,estado
+4174197,78,2025-01-03T17:00:00Z,2024,Round,960,947,Rizespor,Besiktas,1.0,1.0,1.0,1.0,Ended
+4174201,78,2025-01-03T17:00:00Z,2024,Round,1009,957,Alanyaspor,Konyaspor,2.0,1.0,2.0,1.0,Ended
+4174199,78,2025-01-04T10:30:00Z,2024,Round,1001,958,Adana Demirspor,Başakşehir,0.0,1.0,0.0,1.0,Ended
+4179735,78,2025-01-04T13:00:00Z,2024,Round,964,6174,Antalyaspor,Eyupspor,1.0,4.0,1.0,4.0,Ended
+4174196,78,2025-01-04T16:00:00Z,2024,Round,945,6173,Galatasaray,Goztepe,2.0,1.0,2.0,1.0,Ended
+4174198,78,2025-01-04T17:00:00Z,2024,Round,997,950,Samsunspor,Trabzonspor,2.0,1.0,2.0,1.0,Ended
+4174200,78,2025-01-05T10:30:00Z,2024,Round,962,996,Kasimpasa,Gaziantep FK,2.0,2.0,2.0,2.0,Ended
+4179734,78,2025-01-05T13:00:00Z,2024,Round,26767,949,Bodrumspor,Kayserispor,1.0,1.0,1.0,1.0,Ended
+4174202,78,2025-01-05T16:00:00Z,2024,Round,946,12275,Fenerbahçe SK,Hatayspor,2.0,1.0,2.0,1.0,Ended
+4174205,78,2025-01-11T10:30:00Z,2024,Round,949,997,Kayserispor,Samsunspor,0.0,1.0,0.0,1.0,Ended
+4174203,78,2025-01-11T13:00:00Z,2024,Round,12275,960,Hatayspor,Rizespor,1.0,2.0,1.0,2.0,Ended
+4179736,78,2025-01-11T16:00:00Z,2024,Round,947,26767,Besiktas,Bodrumspor,2.0,1.0,2.0,1.0,Ended
+4174204,78,2025-01-12T10:30:00Z,2024,Round,948,1009,Sivasspor,Alanyaspor,1.0,1.0,1.0,1.0,Ended
+4174207,78,2025-01-12T13:00:00Z,2024,Round,950,964,Trabzonspor,Antalyaspor,5.0,0.0,5.0,0.0,Ended
+4174208,78,2025-01-12T16:00:00Z,2024,Round,958,945,Başakşehir,Galatasaray,1.0,2.0,1.0,2.0,Ended
+4174209,78,2025-01-12T16:00:00Z,2024,Round,996,1001,Gaziantep FK,Adana Demirspor,1.0,0.0,1.0,0.0,Ended
+4174206,78,2025-01-13T17:00:00Z,2024,Round,957,946,Konyaspor,Fenerbahçe SK,2.0,3.0,2.0,3.0,Ended
+4174210,78,2025-01-13T17:00:00Z,2024,Round,6173,962,Goztepe,Kasimpasa,5.0,0.0,5.0,0.0,Ended
+4174216,78,2025-01-17T17:00:00Z,2024,Round,12275,945,Hatayspor,Galatasaray,1.0,1.0,1.0,1.0,Ended
+4174212,78,2025-01-18T10:30:00Z,2024,Round,958,960,Başakşehir,Rizespor,2.0,0.0,2.0,0.0,Ended
+4179737,78,2025-01-18T13:00:00Z,2024,Round,996,26767,Gaziantep FK,Bodrumspor,0.0,0.0,0.0,0.0,Ended
+4174217,78,2025-01-18T16:00:00Z,2024,Round,947,997,Besiktas,Samsunspor,0.0,0.0,0.0,0.0,Ended
+4174211,78,2025-01-19T10:30:00Z,2024,Round,6173,964,Goztepe,Antalyaspor,1.0,0.0,1.0,0.0,Ended
+4174214,78,2025-01-19T13:00:00Z,2024,Round,957,962,Konyaspor,Kasimpasa,3.0,3.0,3.0,3.0,Ended
+4179738,78,2025-01-19T16:00:00Z,2024,Round,6174,1009,Eyupspor,Alanyaspor,3.0,0.0,3.0,0.0,Ended
+4174215,78,2025-01-19T16:00:00Z,2024,Round,1001,946,Adana Demirspor,Fenerbahçe SK,0.0,4.0,0.0,4.0,Ended
+4174213,78,2025-01-20T17:00:00Z,2024,Round,950,948,Trabzonspor,Sivasspor,4.0,0.0,4.0,0.0,Ended
+4174223,78,2025-01-24T17:00:00Z,2024,Round,997,996,Samsunspor,Gaziantep FK,2.0,1.0,2.0,1.0,Ended
+4174220,78,2025-01-25T10:30:00Z,2024,Round,948,949,Sivasspor,Kayserispor,5.0,2.0,5.0,2.0,Ended
+4174221,78,2025-01-25T13:00:00Z,2024,Round,1009,958,Alanyaspor,Başakşehir,5.0,4.0,5.0,4.0,Ended
+4174224,78,2025-01-25T16:00:00Z,2024,Round,945,957,Galatasaray,Konyaspor,1.0,0.0,1.0,0.0,Ended
+4174225,78,2025-01-26T10:30:00Z,2024,Round,960,1001,Rizespor,Adana Demirspor,3.0,2.0,3.0,2.0,Ended
+4174219,78,2025-01-26T13:00:00Z,2024,Round,964,947,Antalyaspor,Besiktas,1.0,1.0,1.0,1.0,Ended
+4179739,78,2025-01-26T13:00:00Z,2024,Round,26767,6174,Bodrumspor,Eyupspor,0.0,1.0,0.0,1.0,Ended
+4174218,78,2025-01-26T16:00:00Z,2024,Round,946,6173,Fenerbahçe SK,Goztepe,3.0,2.0,3.0,2.0,Ended
+4174222,78,2025-01-27T17:00:00Z,2024,Round,962,12275,Kasimpasa,Hatayspor,5.0,4.0,5.0,4.0,Ended
+4179741,78,2025-01-31T17:00:00Z,2024,Round,957,26767,Konyaspor,Bodrumspor,3.0,1.0,3.0,1.0,Ended
+4179740,78,2025-01-31T17:00:00Z,2024,Round,6174,948,Eyupspor,Sivasspor,1.0,0.0,1.0,0.0,Ended
+4174231,78,2025-02-01T10:30:00Z,2024,Round,12275,964,Hatayspor,Antalyaspor,2.0,3.0,2.0,3.0,Ended
+4174230,78,2025-02-01T13:00:00Z,2024,Round,949,950,Kayserispor,Trabzonspor,0.0,0.0,0.0,0.0,Ended
+4174227,78,2025-02-01T16:00:00Z,2024,Round,958,997,Başakşehir,Samsunspor,4.0,0.0,4.0,0.0,Ended
+4174229,78,2025-02-02T10:30:00Z,2024,Round,1001,962,Adana Demirspor,Kasimpasa,3.0,5.0,3.0,5.0,Ended
+4174228,78,2025-02-02T13:00:00Z,2024,Round,6173,1009,Goztepe,Alanyaspor,0.0,1.0,0.0,1.0,Ended
+4174232,78,2025-02-02T16:00:00Z,2024,Round,946,960,Fenerbahçe SK,Rizespor,3.0,2.0,3.0,2.0,Ended
+4174226,78,2025-02-03T17:00:00Z,2024,Round,996,945,Gaziantep FK,Galatasaray,0.0,1.0,0.0,1.0,Ended
+4174238,78,2025-02-07T17:00:00Z,2024,Round,997,12275,Samsunspor,Hatayspor,2.0,0.0,2.0,0.0,Ended
+4174233,78,2025-02-08T13:00:00Z,2024,Round,949,957,Kayserispor,Konyaspor,3.0,2.0,3.0,2.0,Ended
+4174234,78,2025-02-08T16:00:00Z,2024,Round,948,947,Sivasspor,Besiktas,0.0,2.0,0.0,2.0,Ended
+4174237,78,2025-02-09T10:30:00Z,2024,Round,962,960,Kasimpasa,Rizespor,3.0,2.0,3.0,2.0,Ended
+4174235,78,2025-02-09T13:00:00Z,2024,Round,1009,946,Alanyaspor,Fenerbahçe SK,0.0,2.0,0.0,2.0,Ended
+4174236,78,2025-02-09T16:00:00Z,2024,Round,964,958,Antalyaspor,Başakşehir,0.0,0.0,0.0,0.0,Ended
+4174239,78,2025-02-09T16:00:00Z,2024,Round,945,1001,Galatasaray,Adana Demirspor,3.0,0.0,,,Awarded
+4179742,78,2025-02-10T17:00:00Z,2024,Round,950,6174,Trabzonspor,Eyupspor,1.0,0.0,1.0,0.0,Ended
+4179743,78,2025-02-10T17:00:00Z,2024,Round,26767,6173,Bodrumspor,Goztepe,0.0,0.0,0.0,0.0,Ended
+4174245,78,2025-02-14T17:00:00Z,2024,Round,1001,964,Adana Demirspor,Antalyaspor,1.0,1.0,1.0,1.0,Ended
+4174242,78,2025-02-15T10:30:00Z,2024,Round,996,948,Gaziantep FK,Sivasspor,2.0,1.0,2.0,1.0,Ended
+4179745,78,2025-02-15T13:00:00Z,2024,Round,958,26767,Başakşehir,Bodrumspor,0.0,1.0,0.0,1.0,Ended
+4174241,78,2025-02-15T16:00:00Z,2024,Round,947,950,Besiktas,Trabzonspor,2.0,1.0,2.0,1.0,Ended
+4174246,78,2025-02-16T10:30:00Z,2024,Round,12275,1009,Hatayspor,Alanyaspor,1.0,0.0,1.0,0.0,Ended
+4179744,78,2025-02-16T13:00:00Z,2024,Round,6174,949,Eyupspor,Kayserispor,1.0,1.0,1.0,1.0,Ended
+4174244,78,2025-02-16T13:00:00Z,2024,Round,957,997,Konyaspor,Samsunspor,0.0,1.0,0.0,1.0,Ended
+4174240,78,2025-02-16T16:00:00Z,2024,Round,946,962,Fenerbahçe SK,Kasimpasa,3.0,1.0,3.0,1.0,Ended
+4174243,78,2025-02-17T17:00:00Z,2024,Round,960,945,Rizespor,Galatasaray,1.0,2.0,1.0,2.0,Ended
+4179746,78,2025-02-21T17:00:00Z,2024,Round,6174,947,Eyupspor,Besiktas,1.0,3.0,1.0,3.0,Ended
+4179747,78,2025-02-21T17:00:00Z,2024,Round,26767,12275,Bodrumspor,Hatayspor,1.0,0.0,1.0,0.0,Ended
+4174247,78,2025-02-22T10:30:00Z,2024,Round,948,957,Sivasspor,Konyaspor,1.0,1.0,1.0,1.0,Ended
+4174249,78,2025-02-22T13:00:00Z,2024,Round,964,962,Antalyaspor,Kasimpasa,2.0,1.0,2.0,1.0,Ended
+4174251,78,2025-02-22T16:00:00Z,2024,Round,997,960,Samsunspor,Rizespor,2.0,3.0,2.0,3.0,Ended
+4174250,78,2025-02-23T10:30:00Z,2024,Round,949,6173,Kayserispor,Goztepe,1.0,0.0,1.0,0.0,Ended
+4174248,78,2025-02-23T13:00:00Z,2024,Round,1009,1001,Alanyaspor,Adana Demirspor,3.0,2.0,3.0,2.0,Ended
+4174252,78,2025-02-23T16:00:00Z,2024,Round,950,996,Trabzonspor,Gaziantep FK,3.0,2.0,3.0,2.0,Ended
+4174253,78,2025-02-24T17:00:00Z,2024,Round,945,946,Galatasaray,Fenerbahçe SK,0.0,0.0,0.0,0.0,Ended
+4179749,78,2025-03-01T13:00:00Z,2024,Round,1001,26767,Adana Demirspor,Bodrumspor,0.0,0.0,0.0,0.0,Ended
+4174259,78,2025-03-01T17:30:00Z,2024,Round,947,949,Besiktas,Kayserispor,2.0,0.0,2.0,0.0,Ended
+4174255,78,2025-03-02T10:30:00Z,2024,Round,960,1009,Rizespor,Alanyaspor,3.0,1.0,3.0,1.0,Ended
+4174258,78,2025-03-02T13:00:00Z,2024,Round,962,945,Kasimpasa,Galatasaray,3.0,3.0,3.0,3.0,Ended
+4174260,78,2025-03-02T17:30:00Z,2024,Round,946,964,Fenerbahçe SK,Antalyaspor,3.0,0.0,3.0,0.0,Ended
+4174256,78,2025-03-03T13:00:00Z,2024,Round,957,950,Konyaspor,Trabzonspor,1.0,0.0,1.0,0.0,Ended
+4179748,78,2025-03-03T13:00:00Z,2024,Round,996,6174,Gaziantep FK,Eyupspor,3.0,1.0,3.0,1.0,Ended
+4174257,78,2025-03-03T17:30:00Z,2024,Round,958,948,Başakşehir,Sivasspor,1.0,0.0,1.0,0.0,Ended
+4174254,78,2025-03-03T17:30:00Z,2024,Round,6173,997,Goztepe,Samsunspor,2.0,2.0,2.0,2.0,Ended
+4179751,78,2025-03-07T17:30:00Z,2024,Round,26767,962,Bodrumspor,Kasimpasa,1.0,0.0,1.0,0.0,Ended
+4174263,78,2025-03-08T10:30:00Z,2024,Round,949,958,Kayserispor,Başakşehir,3.0,1.0,3.0,1.0,Ended
+4174265,78,2025-03-08T13:00:00Z,2024,Round,964,960,Antalyaspor,Rizespor,2.0,1.0,2.0,1.0,Ended
+4174266,78,2025-03-08T17:30:00Z,2024,Round,950,12275,Trabzonspor,Hatayspor,1.0,2.0,1.0,2.0,Ended
+4174262,78,2025-03-09T10:30:00Z,2024,Round,948,6173,Sivasspor,Goztepe,3.0,1.0,3.0,1.0,Ended
+4174267,78,2025-03-09T13:00:00Z,2024,Round,997,1001,Samsunspor,Adana Demirspor,3.0,2.0,3.0,2.0,Ended
+4179750,78,2025-03-09T13:00:00Z,2024,Round,6174,957,Eyupspor,Konyaspor,2.0,1.0,2.0,1.0,Ended
+4174264,78,2025-03-09T17:30:00Z,2024,Round,1009,945,Alanyaspor,Galatasaray,1.0,2.0,1.0,2.0,Ended
+4174261,78,2025-03-10T17:30:00Z,2024,Round,947,996,Besiktas,Gaziantep FK,1.0,2.0,1.0,2.0,Ended
+4174270,78,2025-03-14T17:30:00Z,2024,Round,945,964,Galatasaray,Antalyaspor,4.0,0.0,4.0,0.0,Ended
+4174268,78,2025-03-15T10:30:00Z,2024,Round,996,949,Gaziantep FK,Kayserispor,1.0,0.0,1.0,0.0,Ended
+4174273,78,2025-03-15T13:00:00Z,2024,Round,962,1009,Kasimpasa,Alanyaspor,2.0,1.0,2.0,1.0,Ended
+4174269,78,2025-03-15T17:30:00Z,2024,Round,958,950,Başakşehir,Trabzonspor,0.0,3.0,0.0,3.0,Ended
+4174272,78,2025-03-15T17:30:00Z,2024,Round,957,947,Konyaspor,Besiktas,1.0,0.0,1.0,0.0,Ended
+4179753,78,2025-03-16T10:30:00Z,2024,Round,960,26767,Rizespor,Bodrumspor,0.0,2.0,0.0,2.0,Ended
+4174274,78,2025-03-16T13:00:00Z,2024,Round,12275,948,Hatayspor,Sivasspor,3.0,2.0,3.0,2.0,Ended
+4179752,78,2025-03-16T13:00:00Z,2024,Round,6173,6174,Goztepe,Eyupspor,1.0,1.0,1.0,1.0,Ended
+4174271,78,2025-03-16T17:30:00Z,2024,Round,946,997,Fenerbahçe SK,Samsunspor,0.0,0.0,0.0,0.0,Ended
+4174278,78,2025-03-28T13:00:00Z,2024,Round,949,12275,Kayserispor,Hatayspor,5.0,0.0,5.0,0.0,Ended
+4174277,78,2025-03-28T13:00:00Z,2024,Round,964,1009,Antalyaspor,Alanyaspor,2.0,1.0,2.0,1.0,Ended
+4174280,78,2025-03-28T17:30:00Z,2024,Round,957,996,Konyaspor,Gaziantep FK,1.0,0.0,1.0,0.0,Ended
+4179756,78,2025-03-28T17:30:00Z,2024,Round,26767,946,Bodrumspor,Fenerbahçe SK,2.0,4.0,2.0,4.0,Ended
+4174275,78,2025-03-29T10:30:00Z,2024,Round,948,1001,Sivasspor,Adana Demirspor,5.0,1.0,5.0,1.0,Ended
+4174279,78,2025-03-29T13:00:00Z,2024,Round,950,6173,Trabzonspor,Goztepe,1.0,1.0,1.0,1.0,Ended
+4174281,78,2025-03-29T13:00:00Z,2024,Round,997,962,Samsunspor,Kasimpasa,0.0,2.0,0.0,2.0,Ended
+4174276,78,2025-03-29T17:30:00Z,2024,Round,947,945,Besiktas,Galatasaray,2.0,1.0,2.0,1.0,Ended
+4179754,78,2025-03-31T17:00:00Z,2024,Round,6174,958,Eyupspor,Başakşehir,1.0,3.0,1.0,3.0,Ended
+4174286,78,2025-04-04T17:00:00Z,2024,Round,1001,949,Adana Demirspor,Kayserispor,0.0,2.0,0.0,2.0,Ended
+4174285,78,2025-04-05T10:30:00Z,2024,Round,960,948,Rizespor,Sivasspor,1.0,1.0,1.0,1.0,Ended
+4174283,78,2025-04-05T13:00:00Z,2024,Round,958,957,Başakşehir,Konyaspor,1.0,0.0,1.0,0.0,Ended
+4174287,78,2025-04-05T16:00:00Z,2024,Round,964,997,Antalyaspor,Samsunspor,2.0,1.0,2.0,1.0,Ended
+4179755,78,2025-04-06T10:30:00Z,2024,Round,1009,26767,Alanyaspor,Bodrumspor,0.0,1.0,0.0,1.0,Ended
+4179757,78,2025-04-06T13:00:00Z,2024,Round,12275,6174,Hatayspor,Eyupspor,0.0,1.0,0.0,1.0,Ended
+4174284,78,2025-04-06T16:00:00Z,2024,Round,946,950,Fenerbahçe SK,Trabzonspor,4.0,1.0,4.0,1.0,Ended
+4174282,78,2025-04-07T17:00:00Z,2024,Round,6173,996,Goztepe,Gaziantep FK,1.0,1.0,1.0,1.0,Ended
+4174288,78,2025-04-07T17:00:00Z,2024,Round,962,947,Kasimpasa,Besiktas,1.0,1.0,1.0,1.0,Ended
+4174292,78,2025-04-11T17:00:00Z,2024,Round,997,945,Samsunspor,Galatasaray,0.0,2.0,0.0,2.0,Ended
+4174291,78,2025-04-12T13:00:00Z,2024,Round,957,6173,Konyaspor,Goztepe,1.0,0.0,1.0,0.0,Ended
+4179759,78,2025-04-12T16:00:00Z,2024,Round,26767,964,Bodrumspor,Antalyaspor,0.0,0.0,0.0,0.0,Ended
+4174290,78,2025-04-12T16:00:00Z,2024,Round,947,958,Besiktas,Başakşehir,0.0,2.0,0.0,2.0,Ended
+4174293,78,2025-04-13T13:00:00Z,2024,Round,949,962,Kayserispor,Kasimpasa,1.0,0.0,1.0,0.0,Ended
+4174295,78,2025-04-13T13:00:00Z,2024,Round,996,12275,Gaziantep FK,Hatayspor,2.0,1.0,2.0,1.0,Ended
+4174289,78,2025-04-13T16:00:00Z,2024,Round,948,946,Sivasspor,Fenerbahçe SK,1.0,3.0,1.0,3.0,Ended
+4174294,78,2025-04-13T16:00:00Z,2024,Round,950,960,Trabzonspor,Rizespor,2.0,0.0,2.0,0.0,Ended
+4179758,78,2025-04-14T17:00:00Z,2024,Round,6174,1001,Eyupspor,Adana Demirspor,6.0,0.0,6.0,0.0,Ended
+4174302,78,2025-04-18T17:00:00Z,2024,Round,12275,957,Hatayspor,Konyaspor,2.0,3.0,2.0,3.0,Ended
+4179761,78,2025-04-18T17:00:00Z,2024,Round,945,26767,Galatasaray,Bodrumspor,2.0,0.0,2.0,0.0,Ended
+4174299,78,2025-04-19T10:30:00Z,2024,Round,962,948,Kasimpasa,Sivasspor,3.0,1.0,3.0,1.0,Ended
+4174298,78,2025-04-19T13:00:00Z,2024,Round,1001,950,Adana Demirspor,Trabzonspor,0.0,1.0,0.0,1.0,Ended
+4174296,78,2025-04-19T16:00:00Z,2024,Round,6173,947,Goztepe,Besiktas,1.0,1.0,1.0,1.0,Ended
+4174297,78,2025-04-20T10:30:00Z,2024,Round,958,996,Başakşehir,Gaziantep FK,2.0,1.0,2.0,1.0,Ended
+4179760,78,2025-04-20T13:00:00Z,2024,Round,960,6174,Rizespor,Eyupspor,1.0,0.0,1.0,0.0,Ended
+4174301,78,2025-04-20T16:00:00Z,2024,Round,946,949,Fenerbahçe SK,Kayserispor,3.0,3.0,3.0,3.0,Ended
+4174300,78,2025-04-21T17:00:00Z,2024,Round,1009,997,Alanyaspor,Samsunspor,1.0,0.0,1.0,0.0,Ended
+4174304,78,2025-04-25T17:00:00Z,2024,Round,947,12275,Besiktas,Hatayspor,5.0,1.0,5.0,1.0,Ended
+4174303,78,2025-04-26T13:00:00Z,2024,Round,948,964,Sivasspor,Antalyaspor,2.0,0.0,2.0,0.0,Ended
+4174309,78,2025-04-26T16:00:00Z,2024,Round,996,946,Gaziantep FK,Fenerbahçe SK,1.0,3.0,1.0,3.0,Ended
+4179763,78,2025-04-26T16:00:00Z,2024,Round,26767,997,Bodrumspor,Samsunspor,1.0,2.0,1.0,2.0,Ended
+4174307,78,2025-04-27T13:00:00Z,2024,Round,950,1009,Trabzonspor,Alanyaspor,4.0,3.0,4.0,3.0,Ended
+4174306,78,2025-04-27T13:00:00Z,2024,Round,957,1001,Konyaspor,Adana Demirspor,3.0,1.0,3.0,1.0,Ended
+4174305,78,2025-04-27T16:00:00Z,2024,Round,949,960,Kayserispor,Rizespor,1.0,0.0,1.0,0.0,Ended
+4179762,78,2025-04-27T16:00:00Z,2024,Round,6174,945,Eyupspor,Galatasaray,1.0,5.0,1.0,5.0,Ended
+4174308,78,2025-04-28T17:00:00Z,2024,Round,6173,958,Goztepe,Başakşehir,4.0,1.0,4.0,1.0,Ended
+4174313,78,2025-05-02T17:00:00Z,2024,Round,964,957,Antalyaspor,Konyaspor,1.0,0.0,1.0,0.0,Ended
+4174311,78,2025-05-03T13:00:00Z,2024,Round,960,996,Rizespor,Gaziantep FK,2.0,0.0,2.0,0.0,Ended
+4174315,78,2025-05-03T13:00:00Z,2024,Round,1009,949,Alanyaspor,Kayserispor,1.0,1.0,1.0,1.0,Ended
+4174310,78,2025-05-03T16:00:00Z,2024,Round,945,948,Galatasaray,Sivasspor,4.0,1.0,4.0,1.0,Ended
+4174317,78,2025-05-03T16:00:00Z,2024,Round,12275,958,Hatayspor,Başakşehir,2.0,4.0,2.0,4.0,Ended
+4179764,78,2025-05-04T13:00:00Z,2024,Round,997,6174,Samsunspor,Eyupspor,3.0,0.0,3.0,0.0,Ended
+4174312,78,2025-05-04T16:00:00Z,2024,Round,1001,6173,Adana Demirspor,Goztepe,1.0,2.0,1.0,2.0,Ended
+4174316,78,2025-05-04T16:00:00Z,2024,Round,946,947,Fenerbahçe SK,Besiktas,0.0,1.0,0.0,1.0,Ended
+4174314,78,2025-05-05T17:00:00Z,2024,Round,962,950,Kasimpasa,Trabzonspor,1.0,1.0,1.0,1.0,Ended
+4174322,78,2025-05-09T17:00:00Z,2024,Round,958,946,Başakşehir,Fenerbahçe SK,1.0,4.0,1.0,4.0,Ended
+4174324,78,2025-05-09T17:00:00Z,2024,Round,996,1009,Gaziantep FK,Alanyaspor,0.0,1.0,0.0,1.0,Ended
+4174320,78,2025-05-10T13:00:00Z,2024,Round,957,960,Konyaspor,Rizespor,2.0,1.0,2.0,1.0,Ended
+4179766,78,2025-05-10T13:00:00Z,2024,Round,6174,962,Eyupspor,Kasimpasa,0.0,3.0,0.0,3.0,Ended
+4174321,78,2025-05-10T16:00:00Z,2024,Round,950,945,Trabzonspor,Galatasaray,0.0,2.0,0.0,2.0,Ended
+4179765,78,2025-05-11T13:00:00Z,2024,Round,948,26767,Sivasspor,Bodrumspor,0.0,0.0,0.0,0.0,Ended
+4174323,78,2025-05-11T16:00:00Z,2024,Round,6173,12275,Goztepe,Hatayspor,1.0,1.0,1.0,1.0,Ended
+4174319,78,2025-05-11T16:00:00Z,2024,Round,947,1001,Besiktas,Adana Demirspor,4.0,1.0,4.0,1.0,Ended
+4174318,78,2025-05-12T17:00:00Z,2024,Round,949,964,Kayserispor,Antalyaspor,3.0,1.0,3.0,1.0,Ended
+4174328,78,2025-05-17T16:00:00Z,2024,Round,1001,12275,Adana Demirspor,Hatayspor,0.0,5.0,0.0,5.0,Ended
+4179767,78,2025-05-18T16:00:00Z,2024,Round,26767,950,Bodrumspor,Trabzonspor,1.0,1.0,1.0,1.0,Ended
+4174331,78,2025-05-18T16:00:00Z,2024,Round,962,958,Kasimpasa,Başakşehir,2.0,3.0,2.0,3.0,Ended
+4174330,78,2025-05-18T16:00:00Z,2024,Round,1009,947,Alanyaspor,Besiktas,1.0,1.0,1.0,1.0,Ended
+4179769,78,2025-05-18T16:00:00Z,2024,Round,946,6174,Fenerbahçe SK,Eyupspor,2.0,1.0,2.0,1.0,Ended
+4174327,78,2025-05-18T16:00:00Z,2024,Round,997,948,Samsunspor,Sivasspor,1.0,0.0,1.0,0.0,Ended
+4174326,78,2025-05-18T16:00:00Z,2024,Round,960,6173,Rizespor,Goztepe,6.0,3.0,6.0,3.0,Ended
+4174325,78,2025-05-18T16:00:00Z,2024,Round,945,949,Galatasaray,Kayserispor,3.0,0.0,3.0,0.0,Ended
+4174329,78,2025-05-18T16:00:00Z,2024,Round,964,996,Antalyaspor,Gaziantep FK,0.0,0.0,0.0,0.0,Ended
+4179770,78,2025-05-24T13:00:00Z,2024,Round,6174,964,Eyupspor,Antalyaspor,2.0,1.0,2.0,1.0,Ended
+4174336,78,2025-05-24T16:00:00Z,2024,Round,996,962,Gaziantep FK,Kasimpasa,2.0,2.0,2.0,2.0,Ended
+4174337,78,2025-05-24T16:00:00Z,2024,Round,6173,945,Goztepe,Galatasaray,0.0,2.0,0.0,2.0,Ended
+4174332,78,2025-05-25T16:00:00Z,2024,Round,947,960,Besiktas,Rizespor,1.0,2.0,1.0,2.0,Ended
+4174334,78,2025-05-25T16:00:00Z,2024,Round,957,1009,Konyaspor,Alanyaspor,1.0,2.0,1.0,2.0,Ended
+4174335,78,2025-05-25T16:00:00Z,2024,Round,950,997,Trabzonspor,Samsunspor,2.0,2.0,2.0,2.0,Ended
+4174338,78,2025-05-25T16:00:00Z,2024,Round,958,1001,Başakşehir,Adana Demirspor,2.0,3.0,2.0,3.0,Ended
+4179768,78,2025-05-25T16:00:00Z,2024,Round,949,26767,Kayserispor,Bodrumspor,1.0,1.0,1.0,1.0,Ended
+4174333,78,2025-05-26T17:00:00Z,2024,Round,12275,946,Hatayspor,Fenerbahçe SK,4.0,2.0,4.0,2.0,Ended
+4174345,78,2025-05-30T17:00:00Z,2024,Round,962,6173,Kasimpasa,Goztepe,1.0,2.0,1.0,2.0,Ended
+4174339,78,2025-05-30T17:00:00Z,2024,Round,945,958,Galatasaray,Başakşehir,2.0,0.0,2.0,0.0,Ended
+4174344,78,2025-05-30T17:00:00Z,2024,Round,964,950,Antalyaspor,Trabzonspor,0.0,2.0,0.0,2.0,Ended
+4174340,78,2025-05-31T13:00:00Z,2024,Round,960,12275,Rizespor,Hatayspor,5.0,2.0,5.0,2.0,Ended
+4174341,78,2025-05-31T13:00:00Z,2024,Round,946,957,Fenerbahçe SK,Konyaspor,2.0,1.0,2.0,1.0,Ended
+4174343,78,2025-05-31T16:00:00Z,2024,Round,1001,996,Adana Demirspor,Gaziantep FK,2.0,2.0,2.0,2.0,Ended
+4174346,78,2025-05-31T16:00:00Z,2024,Round,1009,948,Alanyaspor,Sivasspor,2.0,0.0,2.0,0.0,Ended
+4174342,78,2025-06-01T16:00:00Z,2024,Round,997,949,Samsunspor,Kayserispor,2.0,1.0,2.0,1.0,Ended
+4179771,78,2025-06-01T16:00:00Z,2024,Round,26767,947,Bodrumspor,Besiktas,0.0,4.0,0.0,4.0,Ended
+4475719,78,2025-08-08T18:30:00Z,2025,Round,996,945,Gaziantep FK,Galatasaray,0.0,3.0,0.0,3.0,Ended
+4476063,78,2025-08-09T16:00:00Z,2025,Round,997,955,Samsunspor,Genclerbirligi,2.0,1.0,2.0,1.0,Ended
+4475720,78,2025-08-09T18:30:00Z,2025,Round,964,962,Antalyaspor,Kasimpasa,2.0,1.0,2.0,1.0,Ended
+4475717,78,2025-08-10T16:00:00Z,2025,Round,960,6173,Rizespor,Goztepe,0.0,3.0,0.0,3.0,Ended
+4475721,78,2025-08-10T18:30:00Z,2025,Round,6174,957,Eyupspor,Konyaspor,1.0,4.0,1.0,4.0,Ended
+4476064,78,2025-08-11T18:30:00Z,2025,Round,950,963,Trabzonspor,Kocaelispor,1.0,0.0,1.0,0.0,Ended
+4476062,78,2025-08-15T18:30:00Z,2025,Round,945,12341,Galatasaray,Fatih Karagümrük,3.0,0.0,3.0,0.0,Ended
+4476060,78,2025-08-16T16:00:00Z,2025,Round,963,997,Kocaelispor,Samsunspor,0.0,1.0,0.0,1.0,Ended
+4475712,78,2025-08-16T18:30:00Z,2025,Round,1009,960,Alanyaspor,Rizespor,0.0,0.0,0.0,0.0,Ended
+4475710,78,2025-08-16T18:30:00Z,2025,Round,6173,946,Goztepe,Fenerbahçe SK,0.0,0.0,0.0,0.0,Ended
+4476061,78,2025-08-17T16:00:00Z,2025,Round,955,964,Genclerbirligi,Antalyaspor,0.0,1.0,0.0,1.0,Ended
+4475714,78,2025-08-17T16:00:00Z,2025,Round,957,996,Konyaspor,Gaziantep FK,3.0,0.0,3.0,0.0,Ended
+4475711,78,2025-08-17T18:30:00Z,2025,Round,958,949,Başakşehir,Kayserispor,1.0,1.0,1.0,1.0,Ended
+4475713,78,2025-08-17T18:30:00Z,2025,Round,947,6174,Besiktas,Eyupspor,2.0,1.0,2.0,1.0,Ended
+4475715,78,2025-08-18T18:30:00Z,2025,Round,962,950,Kasimpasa,Trabzonspor,0.0,1.0,0.0,1.0,Ended
+4476059,78,2025-08-22T18:30:00Z,2025,Round,12341,6173,Fatih Karagümrük,Goztepe,0.0,2.0,0.0,2.0,Ended
+4476057,78,2025-08-23T18:30:00Z,2025,Round,946,963,Fenerbahçe SK,Kocaelispor,3.0,1.0,3.0,1.0,Ended
+4476058,78,2025-08-23T18:30:00Z,2025,Round,996,955,Gaziantep FK,Genclerbirligi,2.0,1.0,2.0,1.0,Ended
+4475707,78,2025-08-24T16:00:00Z,2025,Round,950,964,Trabzonspor,Antalyaspor,1.0,0.0,1.0,0.0,Ended
+4475704,78,2025-08-24T18:30:00Z,2025,Round,949,945,Kayserispor,Galatasaray,0.0,4.0,0.0,4.0,Ended
+4475709,78,2025-08-25T16:00:00Z,2025,Round,6174,1009,Eyupspor,Alanyaspor,2.0,1.0,2.0,1.0,Ended
+4475699,78,2025-08-29T18:30:00Z,2025,Round,6173,957,Goztepe,Konyaspor,1.0,1.0,1.0,1.0,Ended
+4475703,78,2025-08-30T16:00:00Z,2025,Round,962,996,Kasimpasa,Gaziantep FK,2.0,3.0,2.0,3.0,Ended
+4476054,78,2025-08-30T16:00:00Z,2025,Round,963,949,Kocaelispor,Kayserispor,1.0,1.0,1.0,1.0,Ended
+4475698,78,2025-08-30T18:30:00Z,2025,Round,945,960,Galatasaray,Rizespor,3.0,1.0,3.0,1.0,Ended
+4476056,78,2025-08-30T18:30:00Z,2025,Round,964,12341,Antalyaspor,Fatih Karagümrük,1.0,2.0,1.0,2.0,Ended
+4475700,78,2025-08-31T16:00:00Z,2025,Round,958,6174,Başakşehir,Eyupspor,0.0,0.0,0.0,0.0,Ended
+4476055,78,2025-08-31T16:00:00Z,2025,Round,955,946,Genclerbirligi,Fenerbahçe SK,1.0,3.0,1.0,3.0,Ended
+4475701,78,2025-08-31T18:30:00Z,2025,Round,1009,947,Alanyaspor,Besiktas,2.0,0.0,2.0,0.0,Ended
+4475702,78,2025-08-31T18:30:00Z,2025,Round,950,997,Trabzonspor,Samsunspor,1.0,1.0,1.0,1.0,Ended
+4476053,78,2025-09-13T14:00:00Z,2025,Round,12341,962,Fatih Karagümrük,Kasimpasa,0.0,1.0,0.0,1.0,Ended
+4475694,78,2025-09-13T14:00:00Z,2025,Round,997,964,Samsunspor,Antalyaspor,1.0,2.0,1.0,2.0,Ended
+4475697,78,2025-09-13T14:00:00Z,2025,Round,6174,945,Eyupspor,Galatasaray,0.0,2.0,0.0,2.0,Ended
+4475695,78,2025-09-13T17:00:00Z,2025,Round,947,958,Besiktas,Başakşehir,2.0,1.0,2.0,1.0,Ended
+4475696,78,2025-09-13T17:00:00Z,2025,Round,957,1009,Konyaspor,Alanyaspor,1.0,2.0,1.0,2.0,Ended
+4475692,78,2025-09-14T14:00:00Z,2025,Round,949,6173,Kayserispor,Goztepe,1.0,1.0,1.0,1.0,Ended
+4475693,78,2025-09-14T16:00:00Z,2025,Round,946,950,Fenerbahçe SK,Trabzonspor,1.0,0.0,1.0,0.0,Ended
+4476052,78,2025-09-14T16:00:00Z,2025,Round,996,963,Gaziantep FK,Kocaelispor,2.0,0.0,2.0,0.0,Ended
+4476051,78,2025-09-15T17:00:00Z,2025,Round,960,955,Rizespor,Genclerbirligi,1.0,0.0,1.0,0.0,Ended
+4475718,78,2025-09-17T17:00:00Z,2025,Round,946,1009,Fenerbahçe SK,Alanyaspor,2.0,2.0,2.0,2.0,Ended
+4475706,78,2025-09-17T17:00:00Z,2025,Round,997,962,Samsunspor,Kasimpasa,0.0,0.0,0.0,0.0,Ended
+4476065,78,2025-09-17T17:00:00Z,2025,Round,12341,958,Fatih Karagümrük,Başakşehir,0.0,2.0,0.0,2.0,Ended
+4475687,78,2025-09-19T17:00:00Z,2025,Round,6173,947,Goztepe,Besiktas,3.0,0.0,3.0,0.0,Ended
+4476049,78,2025-09-20T14:00:00Z,2025,Round,955,6174,Genclerbirligi,Eyupspor,1.0,0.0,1.0,0.0,Ended
+4475689,78,2025-09-20T17:00:00Z,2025,Round,950,996,Trabzonspor,Gaziantep FK,1.0,1.0,1.0,1.0,Ended
+4475690,78,2025-09-20T17:00:00Z,2025,Round,964,949,Antalyaspor,Kayserispor,1.0,1.0,1.0,1.0,Ended
+4475688,78,2025-09-21T14:00:00Z,2025,Round,958,1009,Başakşehir,Alanyaspor,1.0,1.0,1.0,1.0,Ended
+4476048,78,2025-09-21T14:00:00Z,2025,Round,963,960,Kocaelispor,Rizespor,1.0,1.0,1.0,1.0,Ended
+4475691,78,2025-09-21T17:00:00Z,2025,Round,962,946,Kasimpasa,Fenerbahçe SK,1.0,1.0,1.0,1.0,Ended
+4476050,78,2025-09-21T17:00:00Z,2025,Round,997,12341,Samsunspor,Fatih Karagümrük,3.0,2.0,3.0,2.0,Ended
+4475686,78,2025-09-22T17:00:00Z,2025,Round,945,957,Galatasaray,Konyaspor,3.0,1.0,3.0,1.0,Ended
+4475716,78,2025-09-24T17:00:00Z,2025,Round,949,947,Kayserispor,Besiktas,0.0,4.0,0.0,4.0,Ended
+4475683,78,2025-09-26T17:00:00Z,2025,Round,1009,945,Alanyaspor,Galatasaray,0.0,1.0,0.0,1.0,Ended
+4475682,78,2025-09-27T14:00:00Z,2025,Round,996,997,Gaziantep FK,Samsunspor,2.0,2.0,2.0,2.0,Ended
+4475685,78,2025-09-27T14:00:00Z,2025,Round,6174,6173,Eyupspor,Goztepe,0.0,0.0,0.0,0.0,Ended
+4476046,78,2025-09-27T17:00:00Z,2025,Round,12341,950,Fatih Karagümrük,Trabzonspor,3.0,4.0,3.0,4.0,Ended
+4475680,78,2025-09-28T14:00:00Z,2025,Round,960,962,Rizespor,Kasimpasa,1.0,2.0,1.0,2.0,Ended
+4475684,78,2025-09-28T14:00:00Z,2025,Round,957,958,Konyaspor,Başakşehir,2.0,1.0,2.0,1.0,Ended
+4475681,78,2025-09-28T17:00:00Z,2025,Round,946,964,Fenerbahçe SK,Antalyaspor,2.0,0.0,2.0,0.0,Ended
+4476045,78,2025-09-28T17:00:00Z,2025,Round,949,955,Kayserispor,Genclerbirligi,1.0,1.0,1.0,1.0,Ended
+4476047,78,2025-09-29T17:00:00Z,2025,Round,947,963,Besiktas,Kocaelispor,3.0,1.0,3.0,1.0,Ended
+4475677,78,2025-10-03T17:00:00Z,2025,Round,950,949,Trabzonspor,Kayserispor,4.0,0.0,4.0,0.0,Ended
+4475678,78,2025-10-03T17:00:00Z,2025,Round,964,960,Antalyaspor,Rizespor,2.0,5.0,2.0,5.0,Ended
+4476043,78,2025-10-04T11:30:00Z,2025,Round,955,1009,Genclerbirligi,Alanyaspor,2.0,2.0,2.0,2.0,Ended
+4476042,78,2025-10-04T14:00:00Z,2025,Round,963,6174,Kocaelispor,Eyupspor,1.0,0.0,1.0,0.0,Ended
+4475674,78,2025-10-04T17:00:00Z,2025,Round,945,947,Galatasaray,Besiktas,1.0,1.0,1.0,1.0,Ended
+4475679,78,2025-10-05T11:30:00Z,2025,Round,962,957,Kasimpasa,Konyaspor,1.0,1.0,1.0,1.0,Ended
+4476044,78,2025-10-05T14:00:00Z,2025,Round,12341,996,Fatih Karagümrük,Gaziantep FK,0.0,2.0,0.0,2.0,Ended
+4475675,78,2025-10-05T17:00:00Z,2025,Round,6173,958,Goztepe,Başakşehir,1.0,0.0,1.0,0.0,Ended
+4475676,78,2025-10-05T17:00:00Z,2025,Round,997,946,Samsunspor,Fenerbahçe SK,0.0,0.0,0.0,0.0,Ended
+4476041,78,2025-10-18T11:30:00Z,2025,Round,957,963,Konyaspor,Kocaelispor,2.0,3.0,2.0,3.0,Ended
+4475669,78,2025-10-18T14:00:00Z,2025,Round,960,950,Rizespor,Trabzonspor,1.0,2.0,1.0,2.0,Ended
+4476040,78,2025-10-18T14:00:00Z,2025,Round,947,955,Besiktas,Genclerbirligi,1.0,2.0,1.0,2.0,Ended
+4475671,78,2025-10-18T17:00:00Z,2025,Round,958,945,Başakşehir,Galatasaray,1.0,2.0,1.0,2.0,Ended
+4475668,78,2025-10-19T11:30:00Z,2025,Round,949,997,Kayserispor,Samsunspor,1.0,3.0,1.0,3.0,Ended
+4475670,78,2025-10-19T14:00:00Z,2025,Round,996,964,Gaziantep FK,Antalyaspor,3.0,2.0,3.0,2.0,Ended
+4475672,78,2025-10-19T14:00:00Z,2025,Round,1009,6173,Alanyaspor,Goztepe,1.0,0.0,1.0,0.0,Ended
+4476039,78,2025-10-19T17:00:00Z,2025,Round,946,12341,Fenerbahçe SK,Fatih Karagümrük,2.0,1.0,2.0,1.0,Ended
+4475673,78,2025-10-20T17:00:00Z,2025,Round,6174,962,Eyupspor,Kasimpasa,2.0,0.0,2.0,0.0,Ended
+4475708,78,2025-10-22T17:00:00Z,2025,Round,957,947,Konyaspor,Besiktas,0.0,2.0,0.0,2.0,Ended
+4475705,78,2025-10-22T17:00:00Z,2025,Round,960,958,Rizespor,Başakşehir,0.0,0.0,0.0,0.0,Ended
+4476038,78,2025-10-24T17:00:00Z,2025,Round,12341,949,Fatih Karagümrük,Kayserispor,2.0,2.0,2.0,2.0,Ended
+4476036,78,2025-10-25T14:00:00Z,2025,Round,963,1009,Kocaelispor,Alanyaspor,2.0,0.0,2.0,0.0,Ended
+4475665,78,2025-10-25T17:00:00Z,2025,Round,950,6174,Trabzonspor,Eyupspor,2.0,0.0,2.0,0.0,Ended
+4475666,78,2025-10-26T11:30:00Z,2025,Round,964,958,Antalyaspor,Başakşehir,0.0,4.0,0.0,4.0,Ended
+4475662,78,2025-10-26T14:00:00Z,2025,Round,945,6173,Galatasaray,Goztepe,3.0,1.0,3.0,1.0,Ended
+4476037,78,2025-10-26T14:00:00Z,2025,Round,955,957,Genclerbirligi,Konyaspor,1.0,2.0,1.0,2.0,Ended
+4475667,78,2025-10-26T17:00:00Z,2025,Round,962,947,Kasimpasa,Besiktas,1.0,1.0,1.0,1.0,Ended
+4475663,78,2025-10-27T17:00:00Z,2025,Round,996,946,Gaziantep FK,Fenerbahçe SK,0.0,4.0,0.0,4.0,Ended
+4475664,78,2025-10-27T17:00:00Z,2025,Round,997,960,Samsunspor,Rizespor,1.0,1.0,1.0,1.0,Ended
+4476035,78,2025-10-31T17:00:00Z,2025,Round,958,963,Başakşehir,Kocaelispor,1.0,0.0,1.0,0.0,Ended
+4476034,78,2025-11-01T14:00:00Z,2025,Round,6173,955,Goztepe,Genclerbirligi,1.0,0.0,1.0,0.0,Ended
+4475657,78,2025-11-01T17:00:00Z,2025,Round,945,950,Galatasaray,Trabzonspor,0.0,0.0,0.0,0.0,Ended
+4475660,78,2025-11-02T11:30:00Z,2025,Round,957,997,Konyaspor,Samsunspor,1.0,3.0,1.0,3.0,Ended
+4475656,78,2025-11-02T14:00:00Z,2025,Round,949,962,Kayserispor,Kasimpasa,3.0,2.0,3.0,2.0,Ended
+4475659,78,2025-11-02T17:00:00Z,2025,Round,947,946,Besiktas,Fenerbahçe SK,2.0,3.0,2.0,3.0,Ended
+4475658,78,2025-11-03T17:00:00Z,2025,Round,1009,996,Alanyaspor,Gaziantep FK,0.0,0.0,0.0,0.0,Ended
+4475661,78,2025-11-03T17:00:00Z,2025,Round,6174,964,Eyupspor,Antalyaspor,0.0,1.0,0.0,1.0,Ended
+4476033,78,2025-11-03T17:00:00Z,2025,Round,960,12341,Rizespor,Fatih Karagümrük,1.0,0.0,1.0,0.0,Ended
+4476031,78,2025-11-07T17:00:00Z,2025,Round,955,958,Genclerbirligi,Başakşehir,2.0,1.0,2.0,1.0,Ended
+4475651,78,2025-11-08T11:30:00Z,2025,Round,996,960,Gaziantep FK,Rizespor,2.0,2.0,2.0,2.0,Ended
+4475653,78,2025-11-08T14:00:00Z,2025,Round,950,1009,Trabzonspor,Alanyaspor,1.0,1.0,1.0,1.0,Ended
+4475654,78,2025-11-08T17:00:00Z,2025,Round,964,947,Antalyaspor,Besiktas,1.0,3.0,1.0,3.0,Ended
+4475655,78,2025-11-08T17:00:00Z,2025,Round,962,6173,Kasimpasa,Goztepe,0.0,2.0,0.0,2.0,Ended
+4476032,78,2025-11-09T11:30:00Z,2025,Round,12341,957,Fatih Karagümrük,Konyaspor,2.0,0.0,2.0,0.0,Ended
+4476030,78,2025-11-09T14:00:00Z,2025,Round,963,945,Kocaelispor,Galatasaray,1.0,0.0,1.0,0.0,Ended
+4475650,78,2025-11-09T17:00:00Z,2025,Round,946,949,Fenerbahçe SK,Kayserispor,4.0,2.0,4.0,2.0,Ended
+4475652,78,2025-11-09T17:00:00Z,2025,Round,997,6174,Samsunspor,Eyupspor,1.0,0.0,1.0,0.0,Ended
+4475644,78,2025-11-22T11:30:00Z,2025,Round,949,996,Kayserispor,Gaziantep FK,0.0,3.0,0.0,3.0,Ended
+4476029,78,2025-11-22T14:00:00Z,2025,Round,6174,12341,Eyupspor,Fatih Karagümrük,1.0,1.0,1.0,1.0,Ended
+4476027,78,2025-11-22T17:00:00Z,2025,Round,945,955,Galatasaray,Genclerbirligi,3.0,2.0,3.0,2.0,Ended
+4476028,78,2025-11-23T11:30:00Z,2025,Round,6173,963,Goztepe,Kocaelispor,0.0,0.0,0.0,0.0,Ended
+4475647,78,2025-11-23T14:00:00Z,2025,Round,1009,962,Alanyaspor,Kasimpasa,1.0,2.0,1.0,2.0,Ended
+4475648,78,2025-11-23T14:00:00Z,2025,Round,947,997,Besiktas,Samsunspor,1.0,1.0,1.0,1.0,Ended
+4475645,78,2025-11-23T17:00:00Z,2025,Round,960,946,Rizespor,Fenerbahçe SK,2.0,5.0,2.0,5.0,Ended
+4475646,78,2025-11-24T17:00:00Z,2025,Round,958,950,Başakşehir,Trabzonspor,3.0,4.0,3.0,4.0,Ended
+4475649,78,2025-11-24T17:00:00Z,2025,Round,957,964,Konyaspor,Antalyaspor,0.0,0.0,0.0,0.0,Ended
+4476025,78,2025-11-28T17:00:00Z,2025,Round,963,955,Kocaelispor,Genclerbirligi,1.0,0.0,1.0,0.0,Ended
+4475637,78,2025-11-29T11:30:00Z,2025,Round,960,949,Rizespor,Kayserispor,0.0,1.0,0.0,1.0,Ended
+4475639,78,2025-11-29T14:00:00Z,2025,Round,996,6174,Gaziantep FK,Eyupspor,1.0,2.0,1.0,2.0,Ended
+4475643,78,2025-11-29T17:00:00Z,2025,Round,962,958,Kasimpasa,Başakşehir,1.0,3.0,1.0,3.0,Ended
+4475641,78,2025-11-29T17:00:00Z,2025,Round,950,957,Trabzonspor,Konyaspor,3.0,1.0,3.0,1.0,Ended
+4475642,78,2025-11-30T14:00:00Z,2025,Round,964,6173,Antalyaspor,Goztepe,1.0,2.0,1.0,2.0,Ended
+4476026,78,2025-11-30T17:00:00Z,2025,Round,12341,947,Fatih Karagümrük,Besiktas,0.0,2.0,0.0,2.0,Ended
+4475638,78,2025-12-01T17:00:00Z,2025,Round,946,945,Fenerbahçe SK,Galatasaray,1.0,1.0,1.0,1.0,Ended
+4475640,78,2025-12-01T17:00:00Z,2025,Round,997,1009,Samsunspor,Alanyaspor,1.0,1.0,1.0,1.0,Ended
+4475630,78,2025-12-05T17:00:00Z,2025,Round,945,997,Galatasaray,Samsunspor,3.0,2.0,3.0,2.0,Ended
+4475636,78,2025-12-06T11:30:00Z,2025,Round,6174,949,Eyupspor,Kayserispor,1.0,1.0,1.0,1.0,Ended
+4475635,78,2025-12-06T14:00:00Z,2025,Round,957,960,Konyaspor,Rizespor,1.0,1.0,1.0,1.0,Ended
+4475632,78,2025-12-06T17:00:00Z,2025,Round,958,946,Başakşehir,Fenerbahçe SK,1.0,1.0,1.0,1.0,Ended
+4476024,78,2025-12-07T11:30:00Z,2025,Round,955,12341,Genclerbirligi,Fatih Karagümrük,3.0,0.0,3.0,0.0,Ended
+4476023,78,2025-12-07T14:00:00Z,2025,Round,963,962,Kocaelispor,Kasimpasa,0.0,0.0,0.0,0.0,Ended
+4475631,78,2025-12-07T17:00:00Z,2025,Round,6173,950,Goztepe,Trabzonspor,1.0,2.0,1.0,2.0,Ended
+4475633,78,2025-12-08T17:00:00Z,2025,Round,1009,964,Alanyaspor,Antalyaspor,0.0,0.0,0.0,0.0,Ended
+4475634,78,2025-12-08T17:00:00Z,2025,Round,947,996,Besiktas,Gaziantep FK,2.0,2.0,2.0,2.0,Ended
+4476022,78,2025-12-12T17:00:00Z,2025,Round,962,955,Kasimpasa,Genclerbirligi,0.0,0.0,0.0,0.0,Ended
+4475624,78,2025-12-13T11:30:00Z,2025,Round,960,6174,Rizespor,Eyupspor,3.0,0.0,3.0,0.0,Ended
+4475623,78,2025-12-13T14:00:00Z,2025,Round,949,1009,Kayserispor,Alanyaspor,0.0,0.0,0.0,0.0,Ended
+4475629,78,2025-12-13T17:00:00Z,2025,Round,964,945,Antalyaspor,Galatasaray,1.0,4.0,1.0,4.0,Ended
+4475626,78,2025-12-14T11:30:00Z,2025,Round,996,6173,Gaziantep FK,Goztepe,0.0,1.0,0.0,1.0,Ended
+4476021,78,2025-12-14T14:00:00Z,2025,Round,12341,963,Fatih Karagümrük,Kocaelispor,1.0,1.0,1.0,1.0,Ended
+4475627,78,2025-12-14T17:00:00Z,2025,Round,997,958,Samsunspor,Başakşehir,0.0,2.0,0.0,2.0,Ended
+4475628,78,2025-12-14T17:00:00Z,2025,Round,950,947,Trabzonspor,Besiktas,3.0,3.0,3.0,3.0,Ended
+4475625,78,2025-12-15T17:00:00Z,2025,Round,946,957,Fenerbahçe SK,Konyaspor,4.0,0.0,4.0,0.0,Ended
+4476018,78,2025-12-19T17:00:00Z,2025,Round,963,964,Kocaelispor,Antalyaspor,2.0,1.0,2.0,1.0,Ended
+4475621,78,2025-12-20T11:30:00Z,2025,Round,957,949,Konyaspor,Kayserispor,1.0,1.0,1.0,1.0,Ended
+4475622,78,2025-12-20T14:00:00Z,2025,Round,6174,946,Eyupspor,Fenerbahçe SK,0.0,3.0,0.0,3.0,Ended
+4475620,78,2025-12-20T17:00:00Z,2025,Round,947,960,Besiktas,Rizespor,1.0,0.0,1.0,0.0,Ended
+4476020,78,2025-12-21T11:30:00Z,2025,Round,1009,12341,Alanyaspor,Fatih Karagümrük,2.0,0.0,2.0,0.0,Ended
+4475617,78,2025-12-21T17:00:00Z,2025,Round,945,962,Galatasaray,Kasimpasa,3.0,0.0,3.0,0.0,Ended
+4475618,78,2025-12-21T17:00:00Z,2025,Round,6173,997,Goztepe,Samsunspor,2.0,0.0,2.0,0.0,Ended
+4475619,78,2025-12-22T14:00:00Z,2025,Round,958,996,Başakşehir,Gaziantep FK,5.0,1.0,5.0,1.0,Ended
+4476019,78,2025-12-22T17:00:00Z,2025,Round,955,950,Genclerbirligi,Trabzonspor,4.0,3.0,4.0,3.0,Ended
+4476015,78,2026-01-17T14:00:00Z,2025,Round,958,12341,Başakşehir,Fatih Karagümrük,2.0,1.0,2.0,1.0,Ended
+4475614,78,2026-01-17T17:00:00Z,2025,Round,945,996,Galatasaray,Gaziantep FK,1.0,1.0,1.0,1.0,Ended
+4475615,78,2026-01-18T11:30:00Z,2025,Round,962,964,Kasimpasa,Antalyaspor,0.0,0.0,0.0,0.0,Ended
+4476016,78,2026-01-18T14:00:00Z,2025,Round,955,997,Genclerbirligi,Samsunspor,1.0,1.0,1.0,1.0,Ended
+4476017,78,2026-01-18T14:00:00Z,2025,Round,963,950,Kocaelispor,Trabzonspor,1.0,2.0,1.0,2.0,Ended
+4475613,78,2026-01-18T17:00:00Z,2025,Round,1009,946,Alanyaspor,Fenerbahçe SK,2.0,3.0,2.0,3.0,Ended
+4475616,78,2026-01-19T14:00:00Z,2025,Round,957,6174,Konyaspor,Eyupspor,1.0,1.0,1.0,1.0,Ended
+4475612,78,2026-01-19T17:00:00Z,2025,Round,6173,960,Goztepe,Rizespor,3.0,1.0,3.0,1.0,Ended
+4475611,78,2026-01-19T17:00:00Z,2025,Round,947,949,Besiktas,Kayserispor,1.0,0.0,1.0,0.0,Ended
+4475610,78,2026-01-23T17:00:00Z,2025,Round,950,962,Trabzonspor,Kasimpasa,2.0,1.0,2.0,1.0,Ended
+4475606,78,2026-01-24T11:30:00Z,2025,Round,949,958,Kayserispor,Başakşehir,0.0,3.0,0.0,3.0,Ended
+4476012,78,2026-01-24T14:00:00Z,2025,Round,997,963,Samsunspor,Kocaelispor,0.0,0.0,0.0,0.0,Ended
+4476014,78,2026-01-24T17:00:00Z,2025,Round,12341,945,Fatih Karagümrük,Galatasaray,1.0,3.0,1.0,3.0,Ended
+4475609,78,2026-01-25T11:30:00Z,2025,Round,996,957,Gaziantep FK,Konyaspor,1.0,1.0,1.0,1.0,Ended
+4475607,78,2026-01-25T14:00:00Z,2025,Round,960,1009,Rizespor,Alanyaspor,1.0,1.0,1.0,1.0,Ended
+4476013,78,2026-01-25T14:00:00Z,2025,Round,964,955,Antalyaspor,Genclerbirligi,2.0,1.0,2.0,1.0,Ended
+4475605,78,2026-01-25T17:00:00Z,2025,Round,946,6173,Fenerbahçe SK,Goztepe,1.0,1.0,1.0,1.0,Ended
+4475608,78,2026-01-26T17:00:00Z,2025,Round,6174,947,Eyupspor,Besiktas,2.0,2.0,2.0,2.0,Ended
+4475602,78,2026-01-30T17:00:00Z,2025,Round,964,950,Antalyaspor,Trabzonspor,1.0,1.0,1.0,1.0,Ended
+4475601,78,2026-01-30T17:00:00Z,2025,Round,962,997,Kasimpasa,Samsunspor,0.0,1.0,0.0,1.0,Ended
+4475604,78,2026-01-31T11:30:00Z,2025,Round,1009,6174,Alanyaspor,Eyupspor,1.0,3.0,1.0,3.0,Ended
+4475600,78,2026-01-31T14:00:00Z,2025,Round,958,960,Başakşehir,Rizespor,2.0,2.0,2.0,2.0,Ended
+4475603,78,2026-01-31T17:00:00Z,2025,Round,947,957,Besiktas,Konyaspor,2.0,1.0,2.0,1.0,Ended
+4476011,78,2026-01-31T17:00:00Z,2025,Round,6173,12341,Goztepe,Fatih Karagümrük,2.0,1.0,2.0,1.0,Ended
+4476010,78,2026-02-01T14:00:00Z,2025,Round,955,996,Genclerbirligi,Gaziantep FK,2.0,1.0,2.0,1.0,Ended
+4475599,78,2026-02-01T17:00:00Z,2025,Round,945,949,Galatasaray,Kayserispor,4.0,0.0,4.0,0.0,Ended
+4476009,78,2026-02-02T17:00:00Z,2025,Round,963,946,Kocaelispor,Fenerbahçe SK,0.0,2.0,0.0,2.0,Ended
+4476008,78,2026-02-07T11:30:00Z,2025,Round,12341,964,Fatih Karagümrük,Antalyaspor,1.0,0.0,1.0,0.0,Ended
+4475597,78,2026-02-07T17:00:00Z,2025,Round,997,950,Samsunspor,Trabzonspor,0.0,3.0,0.0,3.0,Ended
+4475595,78,2026-02-08T11:30:00Z,2025,Round,6174,958,Eyupspor,Başakşehir,1.0,2.0,1.0,2.0,Ended
+4475593,78,2026-02-08T14:00:00Z,2025,Round,960,945,Rizespor,Galatasaray,0.0,3.0,0.0,3.0,Ended
+4475594,78,2026-02-08T14:00:00Z,2025,Round,957,6173,Konyaspor,Goztepe,0.0,0.0,0.0,0.0,Ended
+4475596,78,2026-02-08T17:00:00Z,2025,Round,947,1009,Besiktas,Alanyaspor,2.0,2.0,2.0,2.0,Ended
+4476006,78,2026-02-09T14:00:00Z,2025,Round,949,963,Kayserispor,Kocaelispor,1.0,2.0,1.0,2.0,Ended
+4475598,78,2026-02-09T17:00:00Z,2025,Round,996,962,Gaziantep FK,Kasimpasa,2.0,1.0,2.0,1.0,Ended
+4476007,78,2026-02-09T17:00:00Z,2025,Round,946,955,Fenerbahçe SK,Genclerbirligi,3.0,1.0,3.0,1.0,Ended
+4475589,78,2026-02-13T17:00:00Z,2025,Round,964,997,Antalyaspor,Samsunspor,3.0,1.0,3.0,1.0,Ended
+4475592,78,2026-02-13T17:00:00Z,2025,Round,945,6174,Galatasaray,Eyupspor,5.0,1.0,5.0,1.0,Ended
+4476003,78,2026-02-14T11:30:00Z,2025,Round,955,960,Genclerbirligi,Rizespor,2.0,2.0,2.0,2.0,Ended
+4475591,78,2026-02-14T14:00:00Z,2025,Round,1009,957,Alanyaspor,Konyaspor,2.0,1.0,2.0,1.0,Ended
+4475588,78,2026-02-14T17:00:00Z,2025,Round,950,946,Trabzonspor,Fenerbahçe SK,2.0,3.0,2.0,3.0,Ended
+4476004,78,2026-02-15T11:30:00Z,2025,Round,963,996,Kocaelispor,Gaziantep FK,3.0,0.0,3.0,0.0,Ended
+4475587,78,2026-02-15T14:00:00Z,2025,Round,6173,949,Goztepe,Kayserispor,0.0,0.0,0.0,0.0,Ended
+4475590,78,2026-02-15T17:00:00Z,2025,Round,958,947,Başakşehir,Besiktas,2.0,3.0,2.0,3.0,Ended
+4476005,78,2026-02-16T17:00:00Z,2025,Round,962,12341,Kasimpasa,Fatih Karagümrük,3.0,2.0,3.0,2.0,Ended
+4476000,78,2026-02-20T17:00:00Z,2025,Round,960,963,Rizespor,Kocaelispor,2.0,0.0,2.0,0.0,Ended
+4476001,78,2026-02-21T10:30:00Z,2025,Round,6174,955,Eyupspor,Genclerbirligi,1.0,0.0,1.0,0.0,Ended
+4475583,78,2026-02-21T13:00:00Z,2025,Round,1009,958,Alanyaspor,Başakşehir,1.0,2.0,1.0,2.0,Ended
+4475581,78,2026-02-21T17:00:00Z,2025,Round,957,945,Konyaspor,Galatasaray,2.0,0.0,2.0,0.0,Ended
+4475585,78,2026-02-22T10:30:00Z,2025,Round,949,964,Kayserispor,Antalyaspor,1.0,0.0,1.0,0.0,Ended
+4475584,78,2026-02-22T13:00:00Z,2025,Round,996,950,Gaziantep FK,Trabzonspor,1.0,2.0,1.0,2.0,Ended
+4475582,78,2026-02-22T17:00:00Z,2025,Round,947,6173,Besiktas,Goztepe,4.0,0.0,4.0,0.0,Ended
+4476002,78,2026-02-22T17:00:00Z,2025,Round,12341,997,Fatih Karagümrük,Samsunspor,0.0,0.0,0.0,0.0,Ended
+4475586,78,2026-02-23T17:00:00Z,2025,Round,946,962,Fenerbahçe SK,Kasimpasa,1.0,1.0,1.0,1.0,Ended
+4475579,78,2026-02-27T17:00:00Z,2025,Round,958,957,Başakşehir,Konyaspor,2.0,0.0,2.0,0.0,Ended
+4475998,78,2026-02-27T17:00:00Z,2025,Round,950,12341,Trabzonspor,Fatih Karagümrük,3.0,1.0,3.0,1.0,Ended
+4475575,78,2026-02-28T10:30:00Z,2025,Round,962,960,Kasimpasa,Rizespor,0.0,3.0,0.0,3.0,Ended
+4475999,78,2026-02-28T13:00:00Z,2025,Round,963,947,Kocaelispor,Besiktas,0.0,1.0,0.0,1.0,Ended
+4475580,78,2026-02-28T17:00:00Z,2025,Round,6173,6174,Goztepe,Eyupspor,0.0,0.0,0.0,0.0,Ended
+4475578,78,2026-02-28T17:00:00Z,2025,Round,945,1009,Galatasaray,Alanyaspor,3.0,1.0,3.0,1.0,Ended
+4475997,78,2026-03-01T13:00:00Z,2025,Round,955,949,Genclerbirligi,Kayserispor,0.0,0.0,0.0,0.0,Ended
+4475576,78,2026-03-01T17:00:00Z,2025,Round,964,946,Antalyaspor,Fenerbahçe SK,2.0,2.0,2.0,2.0,Ended
+4475577,78,2026-03-01T17:00:00Z,2025,Round,997,996,Samsunspor,Gaziantep FK,0.0,0.0,0.0,0.0,Ended
+4475570,78,2026-03-07T13:00:00Z,2025,Round,958,6173,Başakşehir,Goztepe,2.0,1.0,2.0,1.0,Ended
+4475569,78,2026-03-07T17:00:00Z,2025,Round,947,945,Besiktas,Galatasaray,0.0,1.0,0.0,1.0,Ended
+4475573,78,2026-03-08T10:30:00Z,2025,Round,960,964,Rizespor,Antalyaspor,1.0,0.0,1.0,0.0,Ended
+4475996,78,2026-03-08T10:30:00Z,2025,Round,996,12341,Gaziantep FK,Fatih Karagümrük,1.0,1.0,1.0,1.0,Ended
+4475574,78,2026-03-08T13:00:00Z,2025,Round,957,962,Konyaspor,Kasimpasa,1.0,1.0,1.0,1.0,Ended
+4475571,78,2026-03-08T17:00:00Z,2025,Round,946,997,Fenerbahçe SK,Samsunspor,3.0,2.0,3.0,2.0,Ended
+4475994,78,2026-03-09T13:00:00Z,2025,Round,6174,963,Eyupspor,Kocaelispor,0.0,1.0,0.0,1.0,Ended
+4475572,78,2026-03-09T17:00:00Z,2025,Round,949,950,Kayserispor,Trabzonspor,1.0,3.0,1.0,3.0,Ended
+4475995,78,2026-03-09T17:00:00Z,2025,Round,1009,955,Alanyaspor,Genclerbirligi,0.0,0.0,0.0,0.0,Ended
+4475565,78,2026-03-13T17:00:00Z,2025,Round,964,996,Antalyaspor,Gaziantep FK,1.0,4.0,1.0,4.0,Ended
+4475991,78,2026-03-13T17:00:00Z,2025,Round,12341,946,Fatih Karagümrük,Fenerbahçe SK,2.0,0.0,2.0,0.0,Ended
+4475993,78,2026-03-14T10:30:00Z,2025,Round,963,957,Kocaelispor,Konyaspor,1.0,2.0,1.0,2.0,Ended
+4475564,78,2026-03-14T17:00:00Z,2025,Round,950,960,Trabzonspor,Rizespor,1.0,0.0,1.0,0.0,Ended
+4475566,78,2026-03-14T17:00:00Z,2025,Round,945,958,Galatasaray,Başakşehir,3.0,0.0,3.0,0.0,Ended
+4475567,78,2026-03-14T17:00:00Z,2025,Round,6173,1009,Goztepe,Alanyaspor,2.0,2.0,2.0,2.0,Ended
+4475568,78,2026-03-15T13:00:00Z,2025,Round,962,6174,Kasimpasa,Eyupspor,1.0,0.0,1.0,0.0,Ended
+4475992,78,2026-03-15T17:00:00Z,2025,Round,955,947,Genclerbirligi,Besiktas,0.0,2.0,0.0,2.0,Ended
+4475563,78,2026-03-15T17:00:00Z,2025,Round,997,949,Samsunspor,Kayserispor,2.0,1.0,2.0,1.0,Ended
+4475558,78,2026-03-17T17:00:00Z,2025,Round,946,996,Fenerbahçe SK,Gaziantep FK,4.0,1.0,4.0,1.0,Ended
+4475988,78,2026-03-18T13:00:00Z,2025,Round,1009,963,Alanyaspor,Kocaelispor,5.0,0.0,5.0,0.0,Ended
+4475560,78,2026-03-18T17:00:00Z,2025,Round,6174,950,Eyupspor,Trabzonspor,0.0,1.0,0.0,1.0,Ended
+4475561,78,2026-03-18T17:00:00Z,2025,Round,958,964,Başakşehir,Antalyaspor,0.0,0.0,0.0,0.0,Ended
+4475990,78,2026-03-19T13:00:00Z,2025,Round,949,12341,Kayserispor,Fatih Karagümrük,1.0,0.0,1.0,0.0,Ended
+4475562,78,2026-03-19T17:00:00Z,2025,Round,947,962,Besiktas,Kasimpasa,2.0,1.0,2.0,1.0,Ended
+4475989,78,2026-03-19T17:00:00Z,2025,Round,957,955,Konyaspor,Genclerbirligi,1.0,0.0,1.0,0.0,Ended
+4475986,78,2026-04-04T11:30:00Z,2025,Round,955,6173,Genclerbirligi,Goztepe,0.0,2.0,0.0,2.0,Ended
+4475551,78,2026-04-04T11:30:00Z,2025,Round,962,949,Kasimpasa,Kayserispor,2.0,0.0,2.0,0.0,Ended
+4475554,78,2026-04-04T14:00:00Z,2025,Round,996,1009,Gaziantep FK,Alanyaspor,1.0,1.0,1.0,1.0,Ended
+4475552,78,2026-04-04T17:00:00Z,2025,Round,950,945,Trabzonspor,Galatasaray,2.0,1.0,2.0,1.0,Ended
+4475555,78,2026-04-05T11:30:00Z,2025,Round,997,957,Samsunspor,Konyaspor,2.0,2.0,2.0,2.0,Ended
+4475985,78,2026-04-05T11:30:00Z,2025,Round,12341,960,Fatih Karagümrük,Rizespor,2.0,1.0,2.0,1.0,Ended
+4475556,78,2026-04-05T14:00:00Z,2025,Round,964,6174,Antalyaspor,Eyupspor,3.0,0.0,3.0,0.0,Ended
+4475553,78,2026-04-05T17:00:00Z,2025,Round,946,947,Fenerbahçe SK,Besiktas,1.0,0.0,1.0,0.0,Ended
+4475987,78,2026-04-06T17:00:00Z,2025,Round,963,958,Kocaelispor,Başakşehir,0.0,0.0,0.0,0.0,Ended
+4475557,78,2026-04-08T17:00:00Z,2025,Round,6173,945,Goztepe,Galatasaray,1.0,3.0,1.0,3.0,Ended
+4475559,78,2026-04-09T17:00:00Z,2025,Round,960,997,Rizespor,Samsunspor,4.0,1.0,4.0,1.0,Ended
+4475549,78,2026-04-10T17:00:00Z,2025,Round,947,964,Besiktas,Antalyaspor,4.0,2.0,4.0,2.0,Ended
+4475983,78,2026-04-11T11:30:00Z,2025,Round,958,955,Başakşehir,Genclerbirligi,3.0,0.0,3.0,0.0,Ended
+4475548,78,2026-04-11T14:00:00Z,2025,Round,1009,950,Alanyaspor,Trabzonspor,1.0,1.0,1.0,1.0,Ended
+4475545,78,2026-04-11T17:00:00Z,2025,Round,949,946,Kayserispor,Fenerbahçe SK,0.0,4.0,0.0,4.0,Ended
+4475984,78,2026-04-12T11:30:00Z,2025,Round,957,12341,Konyaspor,Fatih Karagümrük,3.0,0.0,3.0,0.0,Ended
+4475550,78,2026-04-12T14:00:00Z,2025,Round,6173,962,Goztepe,Kasimpasa,3.0,3.0,3.0,3.0,Ended
+4475982,78,2026-04-12T17:00:00Z,2025,Round,945,963,Galatasaray,Kocaelispor,1.0,1.0,1.0,1.0,Ended
+4475546,78,2026-04-13T17:00:00Z,2025,Round,960,996,Rizespor,Gaziantep FK,2.0,1.0,2.0,1.0,Ended
+4475547,78,2026-04-13T17:00:00Z,2025,Round,6174,997,Eyupspor,Samsunspor,1.0,2.0,1.0,2.0,Ended
+4475544,78,2026-04-17T17:00:00Z,2025,Round,964,957,Antalyaspor,Konyaspor,0.0,2.0,0.0,2.0,Ended
+4475540,78,2026-04-17T17:00:00Z,2025,Round,946,960,Fenerbahçe SK,Rizespor,2.0,2.0,2.0,2.0,Ended
+4475981,78,2026-04-18T11:30:00Z,2025,Round,12341,6174,Fatih Karagümrük,Eyupspor,1.0,2.0,1.0,2.0,Ended
+4475980,78,2026-04-18T14:00:00Z,2025,Round,963,6173,Kocaelispor,Goztepe,1.0,1.0,1.0,1.0,Ended
+4475978,78,2026-04-18T17:00:00Z,2025,Round,955,945,Genclerbirligi,Galatasaray,1.0,2.0,1.0,2.0,Ended
+4475542,78,2026-04-19T11:30:00Z,2025,Round,962,1009,Kasimpasa,Alanyaspor,1.0,0.0,1.0,0.0,Ended
+4475543,78,2026-04-19T14:00:00Z,2025,Round,997,947,Samsunspor,Besiktas,2.0,1.0,2.0,1.0,Ended
+4475541,78,2026-04-19T17:00:00Z,2025,Round,950,958,Trabzonspor,Başakşehir,1.0,1.0,1.0,1.0,Ended
+4475539,78,2026-04-20T17:00:00Z,2025,Round,996,949,Gaziantep FK,Kayserispor,3.0,0.0,3.0,0.0,Ended
+4475538,78,2026-04-24T17:00:00Z,2025,Round,958,962,Başakşehir,Kasimpasa,4.0,0.0,4.0,0.0,Ended
+4475534,78,2026-04-25T11:30:00Z,2025,Round,6174,996,Eyupspor,Gaziantep FK,3.0,0.0,3.0,0.0,Ended
+4475532,78,2026-04-25T14:00:00Z,2025,Round,949,960,Kayserispor,Rizespor,2.0,0.0,2.0,0.0,Ended
+4475537,78,2026-04-25T17:00:00Z,2025,Round,6173,964,Goztepe,Antalyaspor,2.0,0.0,2.0,0.0,Ended
+4475979,78,2026-04-26T11:30:00Z,2025,Round,955,963,Genclerbirligi,Kocaelispor,1.0,0.0,1.0,0.0,Ended
+4475533,78,2026-04-26T17:00:00Z,2025,Round,945,946,Galatasaray,Fenerbahçe SK,3.0,0.0,3.0,0.0,Ended
+4475535,78,2026-04-27T14:00:00Z,2025,Round,1009,997,Alanyaspor,Samsunspor,2.0,3.0,2.0,3.0,Ended
+4475536,78,2026-04-27T17:00:00Z,2025,Round,957,950,Konyaspor,Trabzonspor,2.0,1.0,2.0,1.0,Ended
+4475977,78,2026-04-27T17:00:00Z,2025,Round,947,12341,Besiktas,Fatih Karagümrük,0.0,0.0,0.0,0.0,Ended
+4475531,78,2026-05-01T14:00:00Z,2025,Round,960,957,Rizespor,Konyaspor,3.0,2.0,3.0,2.0,Ended
+4475529,78,2026-05-01T17:00:00Z,2025,Round,996,947,Gaziantep FK,Besiktas,0.0,2.0,0.0,2.0,Ended
+4475527,78,2026-05-02T17:00:00Z,2025,Round,946,958,Fenerbahçe SK,Başakşehir,3.0,1.0,3.0,1.0,Ended
+4475526,78,2026-05-02T17:00:00Z,2025,Round,950,6173,Trabzonspor,Goztepe,1.0,1.0,1.0,1.0,Ended
+4475525,78,2026-05-02T17:00:00Z,2025,Round,997,945,Samsunspor,Galatasaray,4.0,1.0,4.0,1.0,Ended
+4475528,78,2026-05-03T17:00:00Z,2025,Round,964,1009,Antalyaspor,Alanyaspor,0.0,0.0,0.0,0.0,Ended
+4475530,78,2026-05-03T17:00:00Z,2025,Round,949,6174,Kayserispor,Eyupspor,1.0,1.0,1.0,1.0,Ended
+4475975,78,2026-05-03T17:00:00Z,2025,Round,962,963,Kasimpasa,Kocaelispor,1.0,1.0,1.0,1.0,Ended
+4475976,78,2026-05-03T17:00:00Z,2025,Round,12341,955,Fatih Karagümrük,Genclerbirligi,1.0,0.0,1.0,0.0,Ended
+4475974,78,2026-05-09T17:00:00Z,2025,Round,963,12341,Kocaelispor,Fatih Karagümrük,0.0,1.0,0.0,1.0,Ended
+4475973,78,2026-05-09T17:00:00Z,2025,Round,955,962,Genclerbirligi,Kasimpasa,3.0,2.0,3.0,2.0,Ended
+4475524,78,2026-05-09T17:00:00Z,2025,Round,945,964,Galatasaray,Antalyaspor,4.0,2.0,4.0,2.0,Ended
+4475523,78,2026-05-09T17:00:00Z,2025,Round,947,950,Besiktas,Trabzonspor,1.0,2.0,1.0,2.0,Ended
+4475520,78,2026-05-09T17:00:00Z,2025,Round,6173,996,Goztepe,Gaziantep FK,2.0,1.0,2.0,1.0,Ended
+4475521,78,2026-05-09T17:00:00Z,2025,Round,6174,960,Eyupspor,Rizespor,4.0,0.0,4.0,0.0,Ended
+4475518,78,2026-05-09T17:00:00Z,2025,Round,1009,949,Alanyaspor,Kayserispor,3.0,1.0,3.0,1.0,Ended
+4475522,78,2026-05-09T17:00:00Z,2025,Round,958,997,Başakşehir,Samsunspor,3.0,0.0,3.0,0.0,Ended
+4475519,78,2026-05-09T17:00:00Z,2025,Round,957,946,Konyaspor,Fenerbahçe SK,0.0,3.0,0.0,3.0,Ended
+4475515,78,2026-05-15T17:00:00Z,2025,Round,960,947,Rizespor,Besiktas,2.0,2.0,2.0,2.0,Ended
+4475972,78,2026-05-16T14:00:00Z,2025,Round,12341,1009,Fatih Karagümrük,Alanyaspor,2.0,1.0,2.0,1.0,Ended
+4475513,78,2026-05-16T17:00:00Z,2025,Round,997,6173,Samsunspor,Goztepe,3.0,0.0,3.0,0.0,Ended
+4475514,78,2026-05-16T17:00:00Z,2025,Round,996,958,Gaziantep FK,Başakşehir,1.0,2.0,1.0,2.0,Ended
+4475516,78,2026-05-17T14:00:00Z,2025,Round,949,957,Kayserispor,Konyaspor,2.0,1.0,2.0,1.0,Ended
+4475971,78,2026-05-17T17:00:00Z,2025,Round,964,963,Antalyaspor,Kocaelispor,1.0,0.0,1.0,0.0,Ended
+4475970,78,2026-05-17T17:00:00Z,2025,Round,950,955,Trabzonspor,Genclerbirligi,0.0,3.0,0.0,3.0,Ended
+4475512,78,2026-05-17T17:00:00Z,2025,Round,962,945,Kasimpasa,Galatasaray,1.0,0.0,1.0,0.0,Ended
+4475517,78,2026-05-17T17:00:00Z,2025,Round,946,6174,Fenerbahçe SK,Eyupspor,3.0,3.0,3.0,3.0,Ended
+4764264,78,2026-08-14T18:30:00Z,2026,Round,945,8891,Galatasaray,Corum FK,2.0,2.0,2.0,2.0,Ended
+4763773,78,2026-08-15T16:00:00Z,2026,Round,962,950,Kasimpasa,Trabzonspor,1.0,1.0,1.0,1.0,Ended
+4764262,78,2026-08-15T16:00:00Z,2026,Round,957,960,Konyaspor,Rizespor,0.0,1.0,0.0,1.0,Ended
+4763770,78,2026-08-15T18:30:00Z,2026,Round,955,946,Genclerbirligi,Fenerbahçe SK,2.0,1.0,2.0,1.0,Ended
+4763774,78,2026-08-15T18:30:00Z,2026,Round,996,1009,Gaziantep FK,Alanyaspor,1.0,1.0,1.0,1.0,Ended
+4763772,78,2026-08-16T16:00:00Z,2026,Round,958,963,Başakşehir,Kocaelispor,2.0,0.0,2.0,0.0,Ended
+4763771,78,2026-08-16T18:30:00Z,2026,Round,26968,14693,Amed SK,Erzurumspor FK,3.0,0.0,3.0,0.0,Ended
+4764260,78,2026-08-16T18:30:00Z,2026,Round,947,6174,Besiktas,Eyupspor,1.0,0.0,1.0,0.0,Ended
+4764261,78,2026-08-17T18:30:00Z,2026,Round,997,6173,Samsunspor,Goztepe,3.0,3.0,3.0,3.0,Ended
+4764271,78,2026-08-21T18:30:00Z,2026,Round,14693,945,Erzurumspor FK,Galatasaray,0.0,4.0,0.0,4.0,Ended
+4764267,78,2026-08-22T16:00:00Z,2026,Round,960,997,Rizespor,Samsunspor,0.0,2.0,0.0,2.0,Ended
+4764268,78,2026-08-22T16:00:00Z,2026,Round,8891,962,Corum FK,Kasimpasa,0.0,1.0,0.0,1.0,Ended
+4764269,78,2026-08-22T18:30:00Z,2026,Round,946,957,Fenerbahçe SK,Konyaspor,4.0,2.0,4.0,2.0,Ended
+4764259,78,2026-08-23T16:00:00Z,2026,Round,950,958,Trabzonspor,Başakşehir,2.0,1.0,2.0,1.0,Ended
+4764263,78,2026-08-23T16:00:00Z,2026,Round,6174,996,Eyupspor,Gaziantep FK,0.0,1.0,0.0,1.0,Ended
+4764265,78,2026-08-23T18:30:00Z,2026,Round,1009,947,Alanyaspor,Besiktas,1.0,0.0,1.0,0.0,Ended
+4764266,78,2026-08-23T18:30:00Z,2026,Round,6173,955,Goztepe,Genclerbirligi,0.0,1.0,0.0,1.0,Ended
+4764270,78,2026-08-24T18:30:00Z,2026,Round,963,26968,Kocaelispor,Amed SK,2.0,0.0,2.0,0.0,Ended
+4764276,78,2026-08-28T18:30:00Z,2026,Round,955,14693,Genclerbirligi,Erzurumspor FK,1.0,1.0,1.0,1.0,Ended
+4764277,78,2026-08-29T16:00:00Z,2026,Round,957,963,Konyaspor,Kocaelispor,1.0,2.0,1.0,2.0,Ended
+4764272,78,2026-08-29T18:30:00Z,2026,Round,996,960,Gaziantep FK,Rizespor,1.0,2.0,1.0,2.0,Ended
+4764278,78,2026-08-29T18:30:00Z,2026,Round,945,6173,Galatasaray,Goztepe,3.0,2.0,3.0,2.0,Ended
+4764273,78,2026-08-30T16:00:00Z,2026,Round,6174,1009,Eyupspor,Alanyaspor,2.0,1.0,2.0,1.0,Ended
+4764274,78,2026-08-30T18:30:00Z,2026,Round,958,962,Başakşehir,Kasimpasa,1.0,1.0,1.0,1.0,Ended
+4764280,78,2026-08-30T18:30:00Z,2026,Round,997,946,Samsunspor,Fenerbahçe SK,0.0,2.0,0.0,2.0,Ended
+4764275,78,2026-08-31T18:30:00Z,2026,Round,26968,950,Amed SK,Trabzonspor,2.0,1.0,2.0,1.0,Ended
+4764279,78,2026-08-31T18:30:00Z,2026,Round,947,8891,Besiktas,Corum FK,6.0,2.0,6.0,2.0,Ended
+4764283,78,2026-09-04T17:00:00Z,2026,Round,958,945,Başakşehir,Galatasaray,2.0,3.0,2.0,3.0,Ended
+4764289,78,2026-09-05T14:00:00Z,2026,Round,14693,957,Erzurumspor FK,Konyaspor,1.0,0.0,1.0,0.0,Ended
+4764286,78,2026-09-05T17:00:00Z,2026,Round,946,947,Fenerbahçe SK,Besiktas,1.0,2.0,1.0,2.0,Ended
+4764282,78,2026-09-06T14:00:00Z,2026,Round,962,26968,Kasimpasa,Amed SK,2.0,2.0,2.0,2.0,Ended
+4764287,78,2026-09-06T14:00:00Z,2026,Round,8891,6174,Corum FK,Eyupspor,3.0,0.0,3.0,0.0,Ended
+4764281,78,2026-09-06T17:00:00Z,2026,Round,950,955,Trabzonspor,Genclerbirligi,5.0,0.0,5.0,0.0,Ended
+4764288,78,2026-09-06T17:00:00Z,2026,Round,963,997,Kocaelispor,Samsunspor,1.0,0.0,1.0,0.0,Ended
+4764284,78,2026-09-07T17:00:00Z,2026,Round,960,1009,Rizespor,Alanyaspor,0.0,1.0,0.0,1.0,Ended
+4764285,78,2026-09-07T17:00:00Z,2026,Round,6173,996,Goztepe,Gaziantep FK,2.0,4.0,2.0,4.0,Ended
+4764297,78,2026-09-11T17:00:00Z,2026,Round,947,14693,Besiktas,Erzurumspor FK,3.0,0.0,3.0,0.0,Ended
+4764298,78,2026-09-12T14:00:00Z,2026,Round,997,8891,Samsunspor,Corum FK,1.0,5.0,1.0,5.0,Ended
+4764291,78,2026-09-12T14:00:00Z,2026,Round,6174,960,Eyupspor,Rizespor,0.0,2.0,0.0,2.0,Ended
+4764292,78,2026-09-12T17:00:00Z,2026,Round,1009,6173,Alanyaspor,Goztepe,2.0,2.0,2.0,2.0,Ended
+4764295,78,2026-09-12T17:00:00Z,2026,Round,957,950,Konyaspor,Trabzonspor,1.0,0.0,1.0,0.0,Ended
+4764294,78,2026-09-13T14:00:00Z,2026,Round,955,962,Genclerbirligi,Kasimpasa,1.0,2.0,1.0,2.0,Ended
+4764293,78,2026-09-13T17:00:00Z,2026,Round,26968,958,Amed SK,Başakşehir,5.0,0.0,5.0,0.0,Ended
+4764296,78,2026-09-13T17:00:00Z,2026,Round,945,963,Galatasaray,Kocaelispor,1.0,0.0,1.0,0.0,Ended
+4764290,78,2026-09-14T17:00:00Z,2026,Round,996,946,Gaziantep FK,Fenerbahçe SK,0.0,0.0,0.0,0.0,Ended
+4764300,78,2026-09-18T17:00:00Z,2026,Round,962,957,Kasimpasa,Konyaspor,0.0,0.0,0.0,0.0,Ended
+4764305,78,2026-09-19T14:00:00Z,2026,Round,963,996,Kocaelispor,Gaziantep FK,2.0,0.0,2.0,0.0,Ended
+4764303,78,2026-09-19T14:00:00Z,2026,Round,8891,1009,Corum FK,Alanyaspor,1.0,2.0,1.0,2.0,Ended
+4764299,78,2026-09-19T17:00:00Z,2026,Round,950,945,Trabzonspor,Galatasaray,4.0,0.0,4.0,0.0,Ended
+4764301,78,2026-09-19T17:00:00Z,2026,Round,958,955,Başakşehir,Genclerbirligi,4.0,0.0,4.0,0.0,Ended
+4764304,78,2026-09-20T14:00:00Z,2026,Round,946,6174,Fenerbahçe SK,Eyupspor,8.0,0.0,8.0,0.0,Ended
+4764306,78,2026-09-20T14:00:00Z,2026,Round,14693,997,Erzurumspor FK,Samsunspor,1.0,0.0,1.0,0.0,Ended
+4763768,78,2026-09-20T17:00:00Z,2026,Round,26968,947,Amed SK,Besiktas,3.0,2.0,3.0,2.0,Ended
+4764302,78,2026-09-20T17:00:00Z,2026,Round,6173,960,Goztepe,Rizespor,2.0,2.0,2.0,2.0,Ended
+4764313,78,2026-10-09T17:00:00Z,2026,Round,945,962,Galatasaray,Kasimpasa,3.0,1.0,3.0,1.0,Ended
+4764311,78,2026-10-10T10:30:00Z,2026,Round,955,26968,Genclerbirligi,Amed SK,2.0,2.0,2.0,2.0,Ended
+4764315,78,2026-10-10T13:00:00Z,2026,Round,997,950,Samsunspor,Trabzonspor,0.0,3.0,0.0,3.0,Ended
+4764309,78,2026-10-10T13:00:00Z,2026,Round,1009,14693,Alanyaspor,Erzurumspor FK,0.0,0.0,0.0,0.0,Ended
+4764310,78,2026-10-10T16:00:00Z,2026,Round,960,946,Rizespor,Fenerbahçe SK,0.0,3.0,0.0,3.0,Ended
+4764312,78,2026-10-11T10:30:00Z,2026,Round,957,958,Konyaspor,Başakşehir,0.0,0.0,0.0,0.0,Ended
+4764307,78,2026-10-11T13:00:00Z,2026,Round,996,8891,Gaziantep FK,Corum FK,0.0,3.0,0.0,3.0,Ended
+4764314,78,2026-10-11T16:00:00Z,2026,Round,947,963,Besiktas,Kocaelispor,2.0,1.0,2.0,1.0,Ended
+4764308,78,2026-10-12T17:00:00Z,2026,Round,6174,6173,Eyupspor,Goztepe,0.0,4.0,0.0,4.0,Ended
+4764322,78,2026-10-16T17:00:00Z,2026,Round,8891,960,Corum FK,Rizespor,2.0,1.0,2.0,1.0,Ended
+4764324,78,2026-10-17T10:30:00Z,2026,Round,14693,6174,Erzurumspor FK,Eyupspor,2.0,0.0,2.0,0.0,Ended
+4764320,78,2026-10-17T13:00:00Z,2026,Round,955,945,Genclerbirligi,Galatasaray,0.0,1.0,0.0,1.0,Ended
+4764318,78,2026-10-17T13:00:00Z,2026,Round,26968,957,Amed SK,Konyaspor,1.0,0.0,1.0,0.0,Ended
+4764321,78,2026-10-17T16:00:00Z,2026,Round,946,1009,Fenerbahçe SK,Alanyaspor,3.0,0.0,3.0,0.0,Ended
+4764317,78,2026-10-18T10:30:00Z,2026,Round,962,997,Kasimpasa,Samsunspor,4.0,1.0,4.0,1.0,Ended
+4764323,78,2026-10-18T13:00:00Z,2026,Round,963,6173,Kocaelispor,Goztepe,1.0,2.0,1.0,2.0,Ended
+4764319,78,2026-10-18T16:00:00Z,2026,Round,958,996,Başakşehir,Gaziantep FK,2.0,1.0,2.0,1.0,Ended
+4764316,78,2026-10-19T17:00:00Z,2026,Round,950,947,Trabzonspor,Besiktas,2.0,0.0,2.0,0.0,Ended
+4764327,78,2026-10-23T17:00:00Z,2026,Round,1009,963,Alanyaspor,Kocaelispor,1.0,2.0,1.0,2.0,Ended
+4764326,78,2026-10-24T10:30:00Z,2026,Round,6174,962,Eyupspor,Kasimpasa,0.0,1.0,0.0,1.0,Ended
+4764325,78,2026-10-24T13:00:00Z,2026,Round,996,14693,Gaziantep FK,Erzurumspor FK,1.0,3.0,1.0,3.0,Ended
+4763764,78,2026-10-24T16:00:00Z,2026,Round,997,26968,Samsunspor,Amed SK,1.0,2.0,1.0,2.0,Ended
+4763767,78,2026-10-25T13:00:00Z,2026,Round,957,955,Konyaspor,Genclerbirligi,2.0,0.0,2.0,0.0,Ended
+4763769,78,2026-10-25T16:00:00Z,2026,Round,6173,8891,Goztepe,Corum FK,2.0,0.0,2.0,0.0,Ended
+4763766,78,2026-10-26T16:00:00Z,2026,Round,947,958,Besiktas,Başakşehir,2.0,0.0,2.0,0.0,Ended
+4764328,78,2026-10-26T16:00:00Z,2026,Round,960,950,Rizespor,Trabzonspor,3.0,4.0,3.0,4.0,Ended
+4763765,78,2026-10-26T18:30:00Z,2026,Round,945,946,Galatasaray,Fenerbahçe SK,2.0,1.0,2.0,1.0,Ended
+4763758,78,2026-10-30T17:00:00Z,2026,Round,957,945,Konyaspor,Galatasaray,0.0,4.0,0.0,4.0,Ended
+4764329,78,2026-10-31T10:30:00Z,2026,Round,14693,8891,Erzurumspor FK,Corum FK,1.0,3.0,1.0,3.0,Ended
+4763756,78,2026-10-31T13:00:00Z,2026,Round,963,960,Kocaelispor,Rizespor,0.0,0.0,0.0,0.0,Ended
+4763757,78,2026-10-31T16:00:00Z,2026,Round,946,6173,Fenerbahçe SK,Goztepe,1.0,2.0,1.0,2.0,Ended
+4763760,78,2026-11-01T10:30:00Z,2026,Round,26968,6174,Amed SK,Eyupspor,5.0,1.0,5.0,1.0,Ended
+4763762,78,2026-11-01T13:00:00Z,2026,Round,958,997,Başakşehir,Samsunspor,5.0,2.0,5.0,2.0,Ended
+4763763,78,2026-11-01T13:00:00Z,2026,Round,950,996,Trabzonspor,Gaziantep FK,2.0,0.0,2.0,0.0,Ended
+4763761,78,2026-11-01T16:00:00Z,2026,Round,962,947,Kasimpasa,Besiktas,2.0,2.0,2.0,2.0,Ended
+4763759,78,2026-11-02T17:00:00Z,2026,Round,955,1009,Genclerbirligi,Alanyaspor,5.0,0.0,5.0,0.0,Ended
+4763755,78,2026-11-06T17:00:00Z,2026,Round,996,962,Gaziantep FK,Kasimpasa,0.0,2.0,0.0,2.0,Ended
+4763754,78,2026-11-07T10:30:00Z,2026,Round,6174,963,Eyupspor,Kocaelispor,0.0,2.0,0.0,2.0,Ended
+4763747,78,2026-11-07T13:00:00Z,2026,Round,997,957,Samsunspor,Konyaspor,1.0,0.0,1.0,0.0,Ended
+4763751,78,2026-11-07T16:00:00Z,2026,Round,6173,958,Goztepe,Başakşehir,1.0,2.0,1.0,2.0,Ended
+4763750,78,2026-11-07T16:00:00Z,2026,Round,945,26968,Galatasaray,Amed SK,4.0,3.0,4.0,3.0,Ended
+4763752,78,2026-11-08T10:30:00Z,2026,Round,960,14693,Rizespor,Erzurumspor FK,2.0,1.0,2.0,1.0,Ended
+4763749,78,2026-11-08T13:00:00Z,2026,Round,8891,946,Corum FK,Fenerbahçe SK,0.0,5.0,0.0,5.0,Ended
+4763753,78,2026-11-08T15:30:00Z,2026,Round,1009,950,Alanyaspor,Trabzonspor,0.0,2.0,0.0,2.0,Ended
+4763748,78,2026-11-08T18:00:00Z,2026,Round,947,955,Besiktas,Genclerbirligi,3.0,0.0,3.0,0.0,Ended
+4763745,78,2026-11-21T10:30:00Z,2026,Round,955,996,Genclerbirligi,Gaziantep FK,1.0,0.0,1.0,0.0,Ended
+4763741,78,2026-11-21T13:00:00Z,2026,Round,945,997,Galatasaray,Samsunspor,2.0,1.0,2.0,1.0,Ended
+4763746,78,2026-11-21T13:00:00Z,2026,Round,26968,960,Amed SK,Rizespor,0.0,2.0,0.0,2.0,Ended
+4763743,78,2026-11-21T16:00:00Z,2026,Round,963,946,Kocaelispor,Fenerbahçe SK,2.0,2.0,2.0,2.0,Ended
+4763742,78,2026-11-22T10:30:00Z,2026,Round,14693,6173,Erzurumspor FK,Goztepe,0.0,1.0,0.0,1.0,Ended
+4764331,78,2026-11-22T13:00:00Z,2026,Round,962,1009,Kasimpasa,Alanyaspor,2.0,1.0,2.0,1.0,Ended
+4763744,78,2026-11-22T13:00:00Z,2026,Round,957,947,Konyaspor,Besiktas,2.0,4.0,2.0,4.0,Ended
+4764330,78,2026-11-22T16:00:00Z,2026,Round,950,6174,Trabzonspor,Eyupspor,1.0,0.0,1.0,0.0,Ended
+4764332,78,2026-11-23T17:00:00Z,2026,Round,958,8891,Başakşehir,Corum FK,4.0,2.0,4.0,2.0,Ended
+4763737,78,2026-11-27T17:00:00Z,2026,Round,960,962,Rizespor,Kasimpasa,3.0,2.0,3.0,2.0,Ended
+4763738,78,2026-11-27T17:00:00Z,2026,Round,1009,957,Alanyaspor,Konyaspor,1.0,2.0,1.0,2.0,Ended
+4763733,78,2026-11-28T13:00:00Z,2026,Round,997,955,Samsunspor,Genclerbirligi,3.0,1.0,3.0,1.0,Ended
+4763740,78,2026-11-28T16:00:00Z,2026,Round,996,26968,Gaziantep FK,Amed SK,1.0,2.0,1.0,2.0,Ended
+4763735,78,2026-11-29T10:30:00Z,2026,Round,8891,963,Corum FK,Kocaelispor,0.0,1.0,0.0,1.0,Ended
+4763739,78,2026-11-29T13:00:00Z,2026,Round,6174,958,Eyupspor,Başakşehir,1.0,5.0,1.0,5.0,Ended
+4763732,78,2026-11-29T16:00:00Z,2026,Round,946,14693,Fenerbahçe SK,Erzurumspor FK,3.0,0.0,3.0,0.0,Ended
+4763736,78,2026-11-30T16:00:00Z,2026,Round,6173,950,Goztepe,Trabzonspor,0.0,1.0,0.0,1.0,Ended
+4763734,78,2026-11-30T18:00:00Z,2026,Round,947,945,Besiktas,Galatasaray,1.0,1.0,1.0,1.0,Ended
+4763725,78,2026-12-04T17:00:00Z,2026,Round,945,960,Galatasaray,Rizespor,3.0,2.0,3.0,2.0,Ended
+4763726,78,2026-12-05T10:30:00Z,2026,Round,957,996,Konyaspor,Gaziantep FK,2.0,0.0,2.0,0.0,Ended
+4763729,78,2026-12-05T13:00:00Z,2026,Round,26968,1009,Amed SK,Alanyaspor,1.0,1.0,1.0,1.0,Ended
+4763728,78,2026-12-05T16:00:00Z,2026,Round,958,946,Başakşehir,Fenerbahçe SK,2.0,2.0,2.0,2.0,Ended
+4763723,78,2026-12-06T10:30:00Z,2026,Round,14693,963,Erzurumspor FK,Kocaelispor,2.0,2.0,2.0,2.0,Ended
+4763727,78,2026-12-06T13:00:00Z,2026,Round,955,6174,Genclerbirligi,Eyupspor,0.0,0.0,0.0,0.0,Ended
+4764333,78,2026-12-06T13:00:00Z,2026,Round,947,997,Besiktas,Samsunspor,6.0,2.0,6.0,2.0,Ended
+4763731,78,2026-12-06T16:00:00Z,2026,Round,950,8891,Trabzonspor,Corum FK,3.0,0.0,3.0,0.0,Ended
+4763730,78,2026-12-07T17:00:00Z,2026,Round,962,6173,Kasimpasa,Goztepe,1.0,1.0,1.0,1.0,Ended
+4763718,78,2026-12-11T17:00:00Z,2026,Round,8891,26968,Corum FK,Amed SK,0.0,4.0,0.0,4.0,Ended
+4763715,78,2026-12-12T10:30:00Z,2026,Round,14693,962,Erzurumspor FK,Kasimpasa,0.0,1.0,0.0,1.0,Ended
+4763719,78,2026-12-12T13:00:00Z,2026,Round,1009,997,Alanyaspor,Samsunspor,1.0,2.0,1.0,2.0,Ended
+4763722,78,2026-12-12T16:00:00Z,2026,Round,6174,945,Eyupspor,Galatasaray,0.0,4.0,0.0,4.0,Ended
+4763716,78,2026-12-13T10:30:00Z,2026,Round,963,955,Kocaelispor,Genclerbirligi,2.0,1.0,2.0,1.0,Ended
+4763720,78,2026-12-13T13:00:00Z,2026,Round,6173,957,Goztepe,Konyaspor,3.0,1.0,3.0,1.0,Ended
+4763721,78,2026-12-13T13:00:00Z,2026,Round,960,958,Rizespor,Başakşehir,2.0,0.0,2.0,0.0,Ended
+4763717,78,2026-12-13T16:00:00Z,2026,Round,946,950,Fenerbahçe SK,Trabzonspor,3.0,1.0,3.0,1.0,Ended
+4763724,78,2026-12-14T17:00:00Z,2026,Round,996,947,Gaziantep FK,Besiktas,1.0,3.0,1.0,3.0,Ended
+4764335,78,2026-12-18T17:00:00Z,2026,Round,962,946,Kasimpasa,Fenerbahçe SK,0.0,0.0,0.0,0.0,Ended
+4764337,78,2026-12-18T17:00:00Z,2026,Round,26968,6173,Amed SK,Goztepe,3.0,0.0,3.0,0.0,Ended
+4764339,78,2026-12-19T10:30:00Z,2026,Round,957,6174,Konyaspor,Eyupspor,1.0,0.0,1.0,0.0,Ended
+4764336,78,2026-12-19T13:00:00Z,2026,Round,958,14693,Başakşehir,Erzurumspor FK,1.0,1.0,1.0,1.0,Ended
+4764340,78,2026-12-19T16:00:00Z,2026,Round,945,1009,Galatasaray,Alanyaspor,1.0,1.0,1.0,1.0,Ended
+4764338,78,2026-12-20T10:30:00Z,2026,Round,955,8891,Genclerbirligi,Corum FK,2.0,1.0,2.0,1.0,Ended
+4764342,78,2026-12-20T13:00:00Z,2026,Round,997,996,Samsunspor,Gaziantep FK,1.0,1.0,1.0,1.0,Ended
+4764341,78,2026-12-20T16:00:00Z,2026,Round,947,960,Besiktas,Rizespor,3.0,0.0,3.0,0.0,Ended
+4764334,78,2026-12-21T17:00:00Z,2026,Round,950,963,Trabzonspor,Kocaelispor,0.0,1.0,0.0,1.0,Ended

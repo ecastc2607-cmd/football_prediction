@@ -1,0 +1,603 @@
+game_id,comp_id,fecha,temporada,ronda,home_id,away_id,home,away,hg,ag,hg90,ag90,estado
+4361618,617,2025-01-31T22:00:00Z,2024,Round,8618,10192,Cerro Largo,Juventud,1.0,1.0,1.0,1.0,Ended
+4361612,617,2025-02-01T00:30:00Z,2024,Round,7639,12673,Defensor Sporting,Boston River,2.0,0.0,2.0,0.0,Ended
+4361617,617,2025-02-01T20:00:00Z,2024,Round,8611,8358,Danubio FC,Liverpool Montevideo,1.0,1.0,1.0,1.0,Ended
+4361615,617,2025-02-01T23:00:00Z,2024,Round,10191,7766,Progreso,Peñarol,1.0,3.0,1.0,3.0,Ended
+4361616,617,2025-02-02T20:00:00Z,2024,Round,12567,12774,Miramar Misiones,Plaza Colonia,0.0,1.0,0.0,1.0,Ended
+4361613,617,2025-02-02T22:30:00Z,2024,Round,12675,7478,Montevideo City Torque,Nacional,1.0,0.0,1.0,0.0,Ended
+4361611,617,2025-02-03T00:45:00Z,2024,Round,8614,7087,Montevideo Wanderers,Racing Club Montevideo,0.0,0.0,0.0,0.0,Ended
+4361614,617,2025-02-03T22:30:00Z,2024,Round,7477,8612,Cerro,CA River Plate,1.0,1.0,1.0,1.0,Ended
+4362174,617,2025-02-07T22:00:00Z,2024,Round,8618,10191,Cerro Largo,Progreso,4.0,1.0,4.0,1.0,Ended
+4362171,617,2025-02-08T00:30:00Z,2024,Round,12774,8614,Plaza Colonia,Montevideo Wanderers,2.0,0.0,2.0,0.0,Ended
+4362173,617,2025-02-08T12:45:00Z,2024,Round,8358,12567,Liverpool Montevideo,Miramar Misiones,2.0,1.0,2.0,1.0,Ended
+4362170,617,2025-02-08T20:00:00Z,2024,Round,7087,7477,Racing Club Montevideo,Cerro,0.0,1.0,0.0,1.0,Ended
+4362169,617,2025-02-08T22:30:00Z,2024,Round,8612,7639,CA River Plate,Defensor Sporting,0.0,1.0,0.0,1.0,Ended
+4362172,617,2025-02-09T12:45:00Z,2024,Round,10192,8611,Juventud,Danubio FC,2.0,2.0,2.0,2.0,Ended
+4362168,617,2025-02-09T20:00:00Z,2024,Round,12673,12675,Boston River,Montevideo City Torque,0.0,0.0,0.0,0.0,Ended
+4362166,617,2025-02-09T22:30:00Z,2024,Round,7478,7766,Nacional,Peñarol,1.0,1.0,1.0,1.0,Ended
+4362162,617,2025-02-14T22:00:00Z,2024,Round,7477,12774,Cerro,Plaza Colonia,0.0,1.0,0.0,1.0,Ended
+4362161,617,2025-02-15T00:15:00Z,2024,Round,8614,8358,Montevideo Wanderers,Liverpool Montevideo,1.0,1.0,1.0,1.0,Ended
+4362159,617,2025-02-15T20:00:00Z,2024,Round,8611,8618,Danubio FC,Cerro Largo,0.0,0.0,0.0,0.0,Ended
+4362165,617,2025-02-15T22:30:00Z,2024,Round,7766,12673,Peñarol,Boston River,1.0,1.0,1.0,1.0,Ended
+4362164,617,2025-02-16T00:45:00Z,2024,Round,7639,7087,Defensor Sporting,Racing Club Montevideo,2.0,0.0,2.0,0.0,Ended
+4362167,617,2025-02-16T20:00:00Z,2024,Round,10191,7478,Progreso,Nacional,1.0,5.0,1.0,5.0,Ended
+4362160,617,2025-02-16T22:30:00Z,2024,Round,12567,10192,Miramar Misiones,Juventud,1.0,2.0,1.0,2.0,Ended
+4362163,617,2025-02-17T00:45:00Z,2024,Round,12675,8612,Montevideo City Torque,CA River Plate,2.0,1.0,2.0,1.0,Ended
+4362153,617,2025-02-21T20:00:00Z,2024,Round,7087,12675,Racing Club Montevideo,Montevideo City Torque,3.0,1.0,3.0,1.0,Ended
+4362155,617,2025-02-22T12:45:00Z,2024,Round,8358,7477,Liverpool Montevideo,Cerro,2.0,1.0,2.0,1.0,Ended
+4362151,617,2025-02-22T20:00:00Z,2024,Round,12673,7478,Boston River,Nacional,2.0,3.0,2.0,3.0,Ended
+4362158,617,2025-02-22T22:30:00Z,2024,Round,8618,12567,Cerro Largo,Miramar Misiones,3.0,2.0,3.0,2.0,Ended
+4362157,617,2025-02-23T12:45:00Z,2024,Round,8611,10191,Danubio FC,Progreso,1.0,1.0,1.0,1.0,Ended
+4362156,617,2025-02-23T20:00:00Z,2024,Round,10192,8614,Juventud,Montevideo Wanderers,1.0,0.0,1.0,0.0,Ended
+4362154,617,2025-02-23T22:15:00Z,2024,Round,12774,7639,Plaza Colonia,Defensor Sporting,1.0,2.0,1.0,2.0,Ended
+4362152,617,2025-02-24T00:30:00Z,2024,Round,8612,7766,CA River Plate,Peñarol,1.0,1.0,1.0,1.0,Ended
+4362147,617,2025-03-07T20:00:00Z,2024,Round,12675,12774,Montevideo City Torque,Plaza Colonia,1.0,1.0,1.0,1.0,Ended
+4362146,617,2025-03-07T22:30:00Z,2024,Round,7639,8358,Defensor Sporting,Liverpool Montevideo,0.0,1.0,0.0,1.0,Ended
+4362145,617,2025-03-08T20:00:00Z,2024,Round,7477,10192,Cerro,Juventud,2.0,1.0,2.0,1.0,Ended
+4362149,617,2025-03-08T23:00:00Z,2024,Round,7478,8612,Nacional,CA River Plate,3.0,3.0,3.0,3.0,Ended
+4362150,617,2025-03-09T20:00:00Z,2024,Round,10191,12673,Progreso,Boston River,2.0,2.0,2.0,2.0,Ended
+4362148,617,2025-03-09T22:30:00Z,2024,Round,7766,7087,Peñarol,Racing Club Montevideo,0.0,2.0,0.0,2.0,Ended
+4362143,617,2025-03-10T00:45:00Z,2024,Round,12567,8611,Miramar Misiones,Danubio FC,1.0,0.0,1.0,0.0,Ended
+4362144,617,2025-03-10T23:00:00Z,2024,Round,8614,8618,Montevideo Wanderers,Cerro Largo,3.0,0.0,3.0,0.0,Ended
+4362138,617,2025-03-15T20:00:00Z,2024,Round,8358,12675,Liverpool Montevideo,Montevideo City Torque,4.0,1.0,4.0,1.0,Ended
+4362137,617,2025-03-15T22:30:00Z,2024,Round,12774,7766,Plaza Colonia,Peñarol,1.0,0.0,1.0,0.0,Ended
+4362142,617,2025-03-16T00:45:00Z,2024,Round,12567,10191,Miramar Misiones,Progreso,1.0,1.0,1.0,1.0,Ended
+4362141,617,2025-03-16T12:45:00Z,2024,Round,8611,8614,Danubio FC,Montevideo Wanderers,2.0,2.0,2.0,2.0,Ended
+4362139,617,2025-03-16T20:00:00Z,2024,Round,10192,7639,Juventud,Defensor Sporting,2.0,1.0,2.0,1.0,Ended
+4362136,617,2025-03-16T22:30:00Z,2024,Round,7087,7478,Racing Club Montevideo,Nacional,0.0,1.0,0.0,1.0,Ended
+4362140,617,2025-03-17T22:00:00Z,2024,Round,8618,7477,Cerro Largo,Cerro,0.0,0.0,0.0,0.0,Ended
+4362135,617,2025-03-18T00:15:00Z,2024,Round,8612,12673,CA River Plate,Boston River,0.0,2.0,0.0,2.0,Ended
+4362130,617,2025-03-20T20:00:00Z,2024,Round,12675,10192,Montevideo City Torque,Juventud,2.0,4.0,2.0,4.0,Ended
+4362131,617,2025-03-20T23:00:00Z,2024,Round,7766,8358,Peñarol,Liverpool Montevideo,0.0,3.0,0.0,3.0,Ended
+4362133,617,2025-03-22T19:00:00Z,2024,Round,12673,7087,Boston River,Racing Club Montevideo,1.0,3.0,1.0,3.0,Ended
+4362132,617,2025-03-22T22:00:00Z,2024,Round,7478,12774,Nacional,Plaza Colonia,1.0,1.0,1.0,1.0,Ended
+4362129,617,2025-03-23T00:15:00Z,2024,Round,7639,8618,Defensor Sporting,Cerro Largo,0.0,0.0,0.0,0.0,Ended
+4362134,617,2025-03-23T18:30:00Z,2024,Round,10191,8612,Progreso,CA River Plate,2.0,1.0,2.0,1.0,Ended
+4362128,617,2025-03-23T20:45:00Z,2024,Round,7477,8611,Cerro,Danubio FC,1.0,1.0,1.0,1.0,Ended
+4362126,617,2025-03-23T23:00:00Z,2024,Round,8614,12567,Montevideo Wanderers,Miramar Misiones,1.0,2.0,1.0,2.0,Ended
+4362123,617,2025-03-25T23:00:00Z,2024,Round,8618,12675,Cerro Largo,Montevideo City Torque,1.0,1.0,1.0,1.0,Ended
+4362119,617,2025-03-26T17:00:00Z,2024,Round,7087,8612,Racing Club Montevideo,CA River Plate,1.0,0.0,1.0,0.0,Ended
+4362121,617,2025-03-26T19:30:00Z,2024,Round,8358,7478,Liverpool Montevideo,Nacional,2.0,2.0,2.0,2.0,Ended
+4362120,617,2025-03-26T22:00:00Z,2024,Round,12774,12673,Plaza Colonia,Boston River,0.0,1.0,0.0,1.0,Ended
+4362124,617,2025-03-27T17:00:00Z,2024,Round,8611,7639,Danubio FC,Defensor Sporting,1.0,1.0,1.0,1.0,Ended
+4362122,617,2025-03-27T19:30:00Z,2024,Round,10192,7766,Juventud,Peñarol,0.0,2.0,0.0,2.0,Ended
+4362127,617,2025-03-27T22:00:00Z,2024,Round,8614,10191,Montevideo Wanderers,Progreso,1.0,1.0,1.0,1.0,Ended
+4362125,617,2025-03-28T00:15:00Z,2024,Round,12567,7477,Miramar Misiones,Cerro,1.0,1.0,1.0,1.0,Ended
+4362117,617,2025-03-29T20:00:00Z,2024,Round,8612,12774,CA River Plate,Plaza Colonia,1.0,2.0,1.0,2.0,Ended
+4362116,617,2025-03-29T22:15:00Z,2024,Round,12673,8358,Boston River,Liverpool Montevideo,0.0,1.0,0.0,1.0,Ended
+4362118,617,2025-03-30T13:00:00Z,2024,Round,10191,7087,Progreso,Racing Club Montevideo,0.0,1.0,0.0,1.0,Ended
+4362115,617,2025-03-30T18:00:00Z,2024,Round,7478,10192,Nacional,Juventud,1.0,2.0,1.0,2.0,Ended
+4362113,617,2025-03-30T21:00:00Z,2024,Round,12675,8611,Montevideo City Torque,Danubio FC,1.0,1.0,1.0,1.0,Ended
+4362114,617,2025-03-30T23:30:00Z,2024,Round,7766,8618,Peñarol,Cerro Largo,0.0,2.0,0.0,2.0,Ended
+4362112,617,2025-03-31T22:00:00Z,2024,Round,7477,8614,Cerro,Montevideo Wanderers,2.0,1.0,2.0,1.0,Ended
+4362111,617,2025-04-01T00:15:00Z,2024,Round,7639,12567,Defensor Sporting,Miramar Misiones,2.0,0.0,2.0,0.0,Ended
+4362105,617,2025-04-05T16:00:00Z,2024,Round,10192,12673,Juventud,Boston River,4.0,1.0,4.0,1.0,Ended
+4362107,617,2025-04-05T19:00:00Z,2024,Round,8611,7766,Danubio FC,Peñarol,0.0,1.0,0.0,1.0,Ended
+4362103,617,2025-04-05T21:30:00Z,2024,Round,12774,7087,Plaza Colonia,Racing Club Montevideo,0.0,1.0,0.0,1.0,Ended
+4362110,617,2025-04-06T13:00:00Z,2024,Round,7477,10191,Cerro,Progreso,0.0,0.0,0.0,0.0,Ended
+4362104,617,2025-04-06T17:30:00Z,2024,Round,8358,8612,Liverpool Montevideo,CA River Plate,0.0,0.0,0.0,0.0,Ended
+4362106,617,2025-04-06T20:30:00Z,2024,Round,8618,7478,Cerro Largo,Nacional,0.0,4.0,0.0,4.0,Ended
+4362108,617,2025-04-06T23:00:00Z,2024,Round,12567,12675,Miramar Misiones,Montevideo City Torque,0.0,1.0,0.0,1.0,Ended
+4362109,617,2025-04-07T19:00:00Z,2024,Round,8614,7639,Montevideo Wanderers,Defensor Sporting,0.0,0.0,0.0,0.0,Ended
+4362102,617,2025-04-12T16:00:00Z,2024,Round,10191,12774,Progreso,Plaza Colonia,1.0,1.0,1.0,1.0,Ended
+4362096,617,2025-04-12T18:30:00Z,2024,Round,8614,12675,Montevideo Wanderers,Montevideo City Torque,0.0,0.0,0.0,0.0,Ended
+4362097,617,2025-04-12T21:30:00Z,2024,Round,7766,12567,Peñarol,Miramar Misiones,4.0,2.0,4.0,2.0,Ended
+4362099,617,2025-04-13T18:00:00Z,2024,Round,12673,8618,Boston River,Cerro Largo,1.0,0.0,1.0,0.0,Ended
+4362098,617,2025-04-13T20:30:00Z,2024,Round,7478,8611,Nacional,Danubio FC,2.0,0.0,2.0,0.0,Ended
+4362100,617,2025-04-13T23:00:00Z,2024,Round,8612,10192,CA River Plate,Juventud,1.0,0.0,1.0,0.0,Ended
+4362101,617,2025-04-14T18:30:00Z,2024,Round,7087,8358,Racing Club Montevideo,Liverpool Montevideo,1.0,1.0,1.0,1.0,Ended
+4362095,617,2025-04-14T21:00:00Z,2024,Round,7639,7477,Defensor Sporting,Cerro,3.0,2.0,3.0,2.0,Ended
+4362090,617,2025-04-18T17:00:00Z,2024,Round,8611,12673,Danubio FC,Boston River,1.0,2.0,1.0,2.0,Ended
+4362091,617,2025-04-18T19:00:00Z,2024,Round,12567,7478,Miramar Misiones,Nacional,1.0,3.0,1.0,3.0,Ended
+4362089,617,2025-04-18T21:30:00Z,2024,Round,8618,8612,Cerro Largo,CA River Plate,1.0,0.0,1.0,0.0,Ended
+4362088,617,2025-04-19T18:30:00Z,2024,Round,10192,7087,Juventud,Racing Club Montevideo,1.0,0.0,1.0,0.0,Ended
+4362092,617,2025-04-19T21:30:00Z,2024,Round,8614,7766,Montevideo Wanderers,Peñarol,1.0,2.0,1.0,2.0,Ended
+4362087,617,2025-04-20T18:00:00Z,2024,Round,8358,12774,Liverpool Montevideo,Plaza Colonia,1.0,0.0,1.0,0.0,Ended
+4362093,617,2025-04-20T20:15:00Z,2024,Round,7477,12675,Cerro,Montevideo City Torque,1.0,2.0,1.0,2.0,Ended
+4362094,617,2025-04-20T22:30:00Z,2024,Round,7639,10191,Defensor Sporting,Progreso,1.0,2.0,1.0,2.0,Ended
+4362083,617,2025-04-26T18:00:00Z,2024,Round,8612,8611,CA River Plate,Danubio FC,1.0,0.0,1.0,0.0,Ended
+4362085,617,2025-04-26T20:15:00Z,2024,Round,12774,10192,Plaza Colonia,Juventud,0.0,0.0,0.0,0.0,Ended
+4362080,617,2025-04-26T23:15:00Z,2024,Round,7478,8614,Nacional,Montevideo Wanderers,3.0,1.0,3.0,1.0,Ended
+4362079,617,2025-04-27T13:45:00Z,2024,Round,12675,7639,Montevideo City Torque,Defensor Sporting,0.0,1.0,0.0,1.0,Ended
+4362082,617,2025-04-27T16:00:00Z,2024,Round,12673,12567,Boston River,Miramar Misiones,2.0,0.0,2.0,0.0,Ended
+4362086,617,2025-04-27T18:15:00Z,2024,Round,10191,8358,Progreso,Liverpool Montevideo,0.0,2.0,0.0,2.0,Ended
+4362081,617,2025-04-27T21:15:00Z,2024,Round,7766,7477,Peñarol,Cerro,3.0,1.0,3.0,1.0,Ended
+4362084,617,2025-04-28T18:00:00Z,2024,Round,7087,8618,Racing Club Montevideo,Cerro Largo,1.0,1.0,1.0,1.0,Ended
+4362075,617,2025-05-02T22:00:00Z,2024,Round,12673,8614,Boston River,Montevideo Wanderers,1.0,0.0,1.0,0.0,Ended
+4362077,617,2025-05-03T00:30:00Z,2024,Round,7639,7766,Defensor Sporting,Peñarol,0.0,1.0,0.0,1.0,Ended
+4362073,617,2025-05-03T18:00:00Z,2024,Round,8611,7087,Danubio FC,Racing Club Montevideo,0.0,0.0,0.0,0.0,Ended
+4362074,617,2025-05-03T20:30:00Z,2024,Round,7478,7477,Nacional,Cerro,4.0,0.0,4.0,0.0,Ended
+4362072,617,2025-05-03T23:30:00Z,2024,Round,8618,12774,Cerro Largo,Plaza Colonia,2.0,1.0,2.0,1.0,Ended
+4362078,617,2025-05-04T13:45:00Z,2024,Round,12675,10191,Montevideo City Torque,Progreso,2.0,3.0,2.0,3.0,Ended
+4362071,617,2025-05-04T18:00:00Z,2024,Round,10192,8358,Juventud,Liverpool Montevideo,1.0,0.0,1.0,0.0,Ended
+4362076,617,2025-05-04T23:00:00Z,2024,Round,12567,8612,Miramar Misiones,CA River Plate,3.0,0.0,3.0,0.0,Ended
+4362064,617,2025-05-17T18:00:00Z,2024,Round,8612,8614,CA River Plate,Montevideo Wanderers,0.0,1.0,0.0,1.0,Ended
+4362067,617,2025-05-17T23:00:00Z,2024,Round,7766,12675,Peñarol,Montevideo City Torque,2.0,1.0,2.0,1.0,Ended
+4362065,617,2025-05-18T18:00:00Z,2024,Round,7478,7639,Nacional,Defensor Sporting,2.0,1.0,2.0,1.0,Ended
+4362069,617,2025-05-18T18:00:00Z,2024,Round,8358,8618,Liverpool Montevideo,Cerro Largo,1.0,0.0,1.0,0.0,Ended
+4362070,617,2025-05-18T18:00:00Z,2024,Round,10191,10192,Progreso,Juventud,1.0,2.0,1.0,2.0,Ended
+4362063,617,2025-05-19T18:00:00Z,2024,Round,7087,12567,Racing Club Montevideo,Miramar Misiones,1.0,1.0,1.0,1.0,Ended
+4362068,617,2025-05-19T21:00:00Z,2024,Round,12774,8611,Plaza Colonia,Danubio FC,1.0,2.0,1.0,2.0,Ended
+4362066,617,2025-05-19T23:15:00Z,2024,Round,12673,7477,Boston River,Cerro,0.0,0.0,0.0,0.0,Ended
+4429907,617,2025-05-23T18:00:00Z,2024,Round,7087,12673,Racing Club Montevideo,Boston River,2.0,0.0,2.0,0.0,Ended
+4429905,617,2025-05-23T23:30:00Z,2024,Round,7478,10191,Nacional,Progreso,1.0,0.0,1.0,0.0,Ended
+4429906,617,2025-05-24T18:00:00Z,2024,Round,10192,12675,Juventud,Montevideo City Torque,3.0,2.0,3.0,2.0,Ended
+4429903,617,2025-05-24T20:30:00Z,2024,Round,7766,12774,Peñarol,Plaza Colonia,2.0,0.0,2.0,0.0,Ended
+4429904,617,2025-05-24T23:00:00Z,2024,Round,7639,8618,Defensor Sporting,Cerro Largo,3.0,2.0,3.0,2.0,Ended
+4429908,617,2025-05-25T14:00:00Z,2024,Round,8611,12567,Danubio FC,Miramar Misiones,2.0,0.0,2.0,0.0,Ended
+4429910,617,2025-05-25T18:00:00Z,2024,Round,8358,7477,Liverpool Montevideo,Cerro,0.0,0.0,0.0,0.0,Ended
+4429911,617,2025-05-25T20:30:00Z,2024,Round,8614,8612,Montevideo Wanderers,CA River Plate,1.0,0.0,1.0,0.0,Ended
+4429918,617,2025-05-31T18:00:00Z,2024,Round,10191,8611,Progreso,Danubio FC,0.0,1.0,0.0,1.0,Ended
+4429913,617,2025-05-31T20:30:00Z,2024,Round,12774,8358,Plaza Colonia,Liverpool Montevideo,1.0,1.0,1.0,1.0,Ended
+4429915,617,2025-05-31T23:00:00Z,2024,Round,12567,7087,Miramar Misiones,Racing Club Montevideo,0.0,1.0,0.0,1.0,Ended
+4429909,617,2025-06-01T14:00:00Z,2024,Round,8612,7639,CA River Plate,Defensor Sporting,1.0,2.0,1.0,2.0,Ended
+4429916,617,2025-06-01T18:00:00Z,2024,Round,12675,7478,Montevideo City Torque,Nacional,1.0,2.0,1.0,2.0,Ended
+4429912,617,2025-06-01T20:30:00Z,2024,Round,8618,7766,Cerro Largo,Peñarol,1.0,1.0,1.0,1.0,Ended
+4429917,617,2025-06-01T23:00:00Z,2024,Round,7477,8614,Cerro,Montevideo Wanderers,1.0,2.0,1.0,2.0,Ended
+4429914,617,2025-06-02T22:00:00Z,2024,Round,12673,10192,Boston River,Juventud,3.0,2.0,3.0,2.0,Ended
+4429919,617,2025-06-06T22:00:00Z,2024,Round,7477,8612,Cerro,CA River Plate,1.0,0.0,1.0,0.0,Ended
+4429922,617,2025-06-07T14:00:00Z,2024,Round,8358,8618,Liverpool Montevideo,Cerro Largo,2.0,1.0,2.0,1.0,Ended
+4429925,617,2025-06-07T18:00:00Z,2024,Round,8611,12675,Danubio FC,Montevideo City Torque,3.0,2.0,3.0,2.0,Ended
+4429921,617,2025-06-07T20:30:00Z,2024,Round,8614,12774,Montevideo Wanderers,Plaza Colonia,1.0,1.0,1.0,1.0,Ended
+4429920,617,2025-06-07T23:00:00Z,2024,Round,7766,7639,Peñarol,Defensor Sporting,3.0,0.0,3.0,0.0,Ended
+4429923,617,2025-06-08T13:30:00Z,2024,Round,10191,12567,Progreso,Miramar Misiones,1.0,0.0,1.0,0.0,Ended
+4429926,617,2025-06-08T18:00:00Z,2024,Round,10192,7087,Juventud,Racing Club Montevideo,2.0,1.0,2.0,1.0,Ended
+4429924,617,2025-06-08T21:00:00Z,2024,Round,7478,12673,Nacional,Boston River,2.0,1.0,2.0,1.0,Ended
+4429929,617,2025-06-12T22:00:00Z,2024,Round,8618,8614,Cerro Largo,Montevideo Wanderers,0.0,0.0,0.0,0.0,Ended
+4429934,617,2025-06-13T19:00:00Z,2024,Round,12675,10191,Montevideo City Torque,Progreso,3.0,1.0,3.0,1.0,Ended
+4429931,617,2025-06-13T21:15:00Z,2024,Round,12774,7477,Plaza Colonia,Cerro,2.0,2.0,2.0,2.0,Ended
+4429930,617,2025-06-14T14:00:00Z,2024,Round,12567,10192,Miramar Misiones,Juventud,0.0,1.0,0.0,1.0,Ended
+4429933,617,2025-06-14T17:30:00Z,2024,Round,12673,8611,Boston River,Danubio FC,1.0,1.0,1.0,1.0,Ended
+4429932,617,2025-06-14T20:30:00Z,2024,Round,7087,7478,Racing Club Montevideo,Nacional,1.0,2.0,1.0,2.0,Ended
+4429928,617,2025-06-14T23:00:00Z,2024,Round,7639,8358,Defensor Sporting,Liverpool Montevideo,4.0,2.0,4.0,2.0,Ended
+4429927,617,2025-06-15T18:00:00Z,2024,Round,8612,7766,CA River Plate,Peñarol,1.0,3.0,1.0,3.0,Ended
+4429936,617,2025-06-17T23:00:00Z,2024,Round,8614,7639,Montevideo Wanderers,Defensor Sporting,0.0,0.0,0.0,0.0,Ended
+4429942,617,2025-06-18T18:00:00Z,2024,Round,8611,7087,Danubio FC,Racing Club Montevideo,1.0,2.0,1.0,2.0,Ended
+4429939,617,2025-06-18T20:30:00Z,2024,Round,12675,12567,Montevideo City Torque,Miramar Misiones,0.0,0.0,0.0,0.0,Ended
+4429940,617,2025-06-18T23:30:00Z,2024,Round,7478,10192,Nacional,Juventud,4.0,1.0,4.0,1.0,Ended
+4429937,617,2025-06-19T13:15:00Z,2024,Round,7477,8618,Cerro,Cerro Largo,2.0,1.0,2.0,1.0,Ended
+4429941,617,2025-06-19T15:30:00Z,2024,Round,10191,12673,Progreso,Boston River,2.0,0.0,2.0,0.0,Ended
+4429938,617,2025-06-19T18:00:00Z,2024,Round,8358,7766,Liverpool Montevideo,Peñarol,3.0,2.0,3.0,2.0,Ended
+4429935,617,2025-06-19T20:30:00Z,2024,Round,12774,8612,Plaza Colonia,CA River Plate,0.0,0.0,0.0,0.0,Ended
+4429948,617,2025-06-21T17:00:00Z,2024,Round,10192,8611,Juventud,Danubio FC,3.0,1.0,3.0,1.0,Ended
+4429947,617,2025-06-21T19:30:00Z,2024,Round,12567,7478,Miramar Misiones,Nacional,0.0,2.0,0.0,2.0,Ended
+4429943,617,2025-06-22T14:00:00Z,2024,Round,8612,8358,CA River Plate,Liverpool Montevideo,2.0,1.0,2.0,1.0,Ended
+4429949,617,2025-06-22T18:00:00Z,2024,Round,7087,10191,Racing Club Montevideo,Progreso,3.0,0.0,3.0,0.0,Ended
+4429944,617,2025-06-22T20:30:00Z,2024,Round,7766,8614,Peñarol,Montevideo Wanderers,2.0,0.0,2.0,0.0,Ended
+4429945,617,2025-06-22T23:00:00Z,2024,Round,7639,7477,Defensor Sporting,Cerro,2.0,1.0,2.0,1.0,Ended
+4429952,617,2025-06-23T21:00:00Z,2024,Round,12673,12675,Boston River,Montevideo City Torque,2.0,1.0,2.0,1.0,Ended
+4429946,617,2025-06-23T23:00:00Z,2024,Round,8618,12774,Cerro Largo,Plaza Colonia,0.0,1.0,0.0,1.0,Ended
+4429956,617,2025-06-28T15:00:00Z,2024,Round,8358,8614,Liverpool Montevideo,Montevideo Wanderers,1.0,2.0,1.0,2.0,Ended
+4429950,617,2025-06-28T18:00:00Z,2024,Round,7639,12774,Defensor Sporting,Plaza Colonia,1.0,1.0,1.0,1.0,Ended
+4429953,617,2025-06-28T18:00:00Z,2024,Round,7766,7477,Peñarol,Cerro,2.0,0.0,2.0,0.0,Ended
+4429954,617,2025-06-28T23:00:00Z,2024,Round,12673,12567,Boston River,Miramar Misiones,1.0,2.0,1.0,2.0,Ended
+4429957,617,2025-06-29T15:30:00Z,2024,Round,10192,10191,Juventud,Progreso,2.0,0.0,2.0,0.0,Ended
+4429955,617,2025-06-29T18:00:00Z,2024,Round,7087,12675,Racing Club Montevideo,Montevideo City Torque,1.0,1.0,1.0,1.0,Ended
+4429958,617,2025-06-29T21:00:00Z,2024,Round,7478,8611,Nacional,Danubio FC,3.0,2.0,3.0,2.0,Ended
+4429951,617,2025-06-30T22:00:00Z,2024,Round,8618,8612,Cerro Largo,CA River Plate,2.0,2.0,2.0,2.0,Ended
+4465827,617,2025-07-06T18:00:00Z,2025,Round,7766,7478,Peñarol,Nacional,0.0,0.0,0.0,0.0,After Penalties
+4491101,617,2025-08-01T23:00:00Z,2025,Round,7766,10191,Peñarol,Progreso,2.0,1.0,2.0,1.0,Ended
+4491108,617,2025-08-02T14:00:00Z,2025,Round,10192,8618,Juventud,Cerro Largo,0.0,2.0,0.0,2.0,Ended
+4491103,617,2025-08-02T18:00:00Z,2025,Round,8612,7477,CA River Plate,Cerro,0.0,0.0,0.0,0.0,Ended
+4491102,617,2025-08-02T20:30:00Z,2025,Round,7478,12675,Nacional,Montevideo City Torque,5.0,2.0,5.0,2.0,Ended
+4491104,617,2025-08-02T23:00:00Z,2025,Round,12673,7639,Boston River,Defensor Sporting,4.0,0.0,4.0,0.0,Ended
+4491105,617,2025-08-03T15:30:00Z,2025,Round,7087,8614,Racing Club Montevideo,Montevideo Wanderers,1.0,0.0,1.0,0.0,Ended
+4491106,617,2025-08-03T18:00:00Z,2025,Round,8358,8611,Liverpool Montevideo,Danubio FC,0.0,0.0,0.0,0.0,Ended
+4491110,617,2025-08-03T20:30:00Z,2025,Round,12774,12567,Plaza Colonia,Miramar Misiones,1.0,3.0,1.0,3.0,Ended
+4491116,617,2025-08-08T22:00:00Z,2025,Round,12675,12673,Montevideo City Torque,Boston River,1.0,1.0,1.0,1.0,Ended
+4491111,617,2025-08-09T14:00:00Z,2025,Round,10191,8618,Progreso,Cerro Largo,1.0,2.0,1.0,2.0,Ended
+4491107,617,2025-08-09T18:00:00Z,2025,Round,7766,7478,Peñarol,Nacional,3.0,0.0,3.0,0.0,Ended
+4491114,617,2025-08-10T14:00:00Z,2025,Round,7477,7087,Cerro,Racing Club Montevideo,1.0,2.0,1.0,2.0,Ended
+4491109,617,2025-08-10T16:30:00Z,2025,Round,8611,10192,Danubio FC,Juventud,2.0,1.0,2.0,1.0,Ended
+4491112,617,2025-08-10T19:00:00Z,2025,Round,8614,12774,Montevideo Wanderers,Plaza Colonia,0.0,0.0,0.0,0.0,Ended
+4491113,617,2025-08-10T21:30:00Z,2025,Round,12567,8358,Miramar Misiones,Liverpool Montevideo,0.0,1.0,0.0,1.0,Ended
+4491115,617,2025-08-11T22:00:00Z,2025,Round,7639,8612,Defensor Sporting,CA River Plate,1.0,0.0,1.0,0.0,Ended
+4517656,617,2025-08-15T23:00:00Z,2025,Round,12673,7766,Boston River,Peñarol,2.0,1.0,2.0,1.0,Ended
+4517655,617,2025-08-16T16:00:00Z,2025,Round,10192,12567,Juventud,Miramar Misiones,2.0,1.0,2.0,1.0,Ended
+4517654,617,2025-08-16T18:30:00Z,2025,Round,8358,8614,Liverpool Montevideo,Montevideo Wanderers,2.0,1.0,2.0,1.0,Ended
+4517653,617,2025-08-16T21:00:00Z,2025,Round,7478,10191,Nacional,Progreso,3.0,1.0,3.0,1.0,Ended
+4517652,617,2025-08-17T14:00:00Z,2025,Round,8612,12675,CA River Plate,Montevideo City Torque,0.0,2.0,0.0,2.0,Ended
+4517651,617,2025-08-17T18:00:00Z,2025,Round,7087,7639,Racing Club Montevideo,Defensor Sporting,0.0,1.0,0.0,1.0,Ended
+4517649,617,2025-08-17T20:30:00Z,2025,Round,12774,7477,Plaza Colonia,Cerro,0.0,2.0,0.0,2.0,Ended
+4517648,617,2025-08-18T22:00:00Z,2025,Round,8618,8611,Cerro Largo,Danubio FC,1.0,0.0,1.0,0.0,Ended
+4517650,617,2025-08-22T22:00:00Z,2025,Round,8614,10192,Montevideo Wanderers,Juventud,0.0,1.0,0.0,1.0,Ended
+4517646,617,2025-08-23T18:30:00Z,2025,Round,7639,12774,Defensor Sporting,Plaza Colonia,1.0,0.0,1.0,0.0,Ended
+4517647,617,2025-08-23T21:00:00Z,2025,Round,7478,12673,Nacional,Boston River,0.0,0.0,0.0,0.0,Ended
+4517641,617,2025-08-23T23:30:00Z,2025,Round,12567,8618,Miramar Misiones,Cerro Largo,1.0,1.0,1.0,1.0,Ended
+4517643,617,2025-08-24T13:30:00Z,2025,Round,10191,8611,Progreso,Danubio FC,1.0,0.0,1.0,0.0,Ended
+4517645,617,2025-08-24T18:30:00Z,2025,Round,7477,8358,Cerro,Liverpool Montevideo,2.0,1.0,2.0,1.0,Ended
+4517642,617,2025-08-24T21:00:00Z,2025,Round,7766,8612,Peñarol,CA River Plate,2.0,0.0,2.0,0.0,Ended
+4517644,617,2025-08-24T23:30:00Z,2025,Round,12675,7087,Montevideo City Torque,Racing Club Montevideo,4.0,0.0,4.0,0.0,Ended
+4530394,617,2025-08-30T16:30:00Z,2025,Round,8358,7639,Liverpool Montevideo,Defensor Sporting,2.0,0.0,2.0,0.0,Ended
+4530392,617,2025-08-30T19:00:00Z,2025,Round,8612,7478,CA River Plate,Nacional,0.0,3.0,0.0,3.0,Ended
+4530393,617,2025-08-31T13:30:00Z,2025,Round,12774,12675,Plaza Colonia,Montevideo City Torque,2.0,4.0,2.0,4.0,Ended
+4530391,617,2025-08-31T16:00:00Z,2025,Round,8611,12567,Danubio FC,Miramar Misiones,2.0,3.0,2.0,3.0,Ended
+4530390,617,2025-08-31T18:30:00Z,2025,Round,10192,7477,Juventud,Cerro,1.0,0.0,1.0,0.0,Ended
+4530389,617,2025-08-31T21:00:00Z,2025,Round,7087,7766,Racing Club Montevideo,Peñarol,1.0,4.0,1.0,4.0,Ended
+4530388,617,2025-08-31T23:30:00Z,2025,Round,12673,10191,Boston River,Progreso,2.0,1.0,2.0,1.0,Ended
+4530385,617,2025-09-01T22:00:00Z,2025,Round,8618,8614,Cerro Largo,Montevideo Wanderers,0.0,1.0,0.0,1.0,Ended
+4530387,617,2025-09-05T23:00:00Z,2025,Round,7639,10192,Defensor Sporting,Juventud,1.0,0.0,1.0,0.0,Ended
+4530386,617,2025-09-06T18:30:00Z,2025,Round,8614,8611,Montevideo Wanderers,Danubio FC,0.0,2.0,0.0,2.0,Ended
+4530384,617,2025-09-06T21:00:00Z,2025,Round,7766,12774,Peñarol,Plaza Colonia,1.0,0.0,1.0,0.0,Ended
+4530379,617,2025-09-06T23:30:00Z,2025,Round,12673,8612,Boston River,CA River Plate,2.0,0.0,2.0,0.0,Ended
+4530382,617,2025-09-07T14:00:00Z,2025,Round,7477,8618,Cerro,Cerro Largo,0.0,1.0,0.0,1.0,Ended
+4530380,617,2025-09-07T18:30:00Z,2025,Round,10191,12567,Progreso,Miramar Misiones,3.0,2.0,3.0,2.0,Ended
+4530381,617,2025-09-07T21:00:00Z,2025,Round,7478,7087,Nacional,Racing Club Montevideo,3.0,0.0,3.0,0.0,Ended
+4530383,617,2025-09-07T23:30:00Z,2025,Round,12675,8358,Montevideo City Torque,Liverpool Montevideo,1.0,1.0,1.0,1.0,Ended
+4540896,617,2025-09-13T16:00:00Z,2025,Round,7087,12673,Racing Club Montevideo,Boston River,0.0,0.0,0.0,0.0,Ended
+4540897,617,2025-09-13T18:30:00Z,2025,Round,8358,7766,Liverpool Montevideo,Peñarol,2.0,2.0,2.0,2.0,Ended
+4540895,617,2025-09-13T21:00:00Z,2025,Round,8618,7639,Cerro Largo,Defensor Sporting,1.0,0.0,1.0,0.0,Ended
+4540894,617,2025-09-14T13:30:00Z,2025,Round,8612,10191,CA River Plate,Progreso,0.0,0.0,0.0,0.0,Ended
+4540893,617,2025-09-14T16:00:00Z,2025,Round,10192,12675,Juventud,Montevideo City Torque,0.0,1.0,0.0,1.0,Ended
+4540892,617,2025-09-14T18:30:00Z,2025,Round,8611,7477,Danubio FC,Cerro,5.0,1.0,5.0,1.0,Ended
+4540891,617,2025-09-14T21:00:00Z,2025,Round,12774,7478,Plaza Colonia,Nacional,1.0,2.0,1.0,2.0,Ended
+4540890,617,2025-09-14T23:30:00Z,2025,Round,12567,8614,Miramar Misiones,Montevideo Wanderers,3.0,0.0,3.0,0.0,Ended
+4540889,617,2025-09-19T23:00:00Z,2025,Round,7639,8611,Defensor Sporting,Danubio FC,2.0,1.0,2.0,1.0,Ended
+4540888,617,2025-09-20T16:00:00Z,2025,Round,12675,8618,Montevideo City Torque,Cerro Largo,1.0,0.0,1.0,0.0,Ended
+4540887,617,2025-09-20T18:30:00Z,2025,Round,12673,12774,Boston River,Plaza Colonia,6.0,1.0,6.0,1.0,Ended
+4540885,617,2025-09-20T21:30:00Z,2025,Round,7478,8358,Nacional,Liverpool Montevideo,3.0,1.0,3.0,1.0,Ended
+4540886,617,2025-09-21T13:30:00Z,2025,Round,10191,8614,Progreso,Montevideo Wanderers,2.0,0.0,2.0,0.0,Ended
+4540883,617,2025-09-21T16:00:00Z,2025,Round,7477,12567,Cerro,Miramar Misiones,1.0,0.0,1.0,0.0,Ended
+4540882,617,2025-09-21T18:30:00Z,2025,Round,8612,7087,CA River Plate,Racing Club Montevideo,2.0,3.0,2.0,3.0,Ended
+4540884,617,2025-09-21T21:30:00Z,2025,Round,7766,10192,Peñarol,Juventud,1.0,0.0,1.0,0.0,Ended
+4554769,617,2025-09-26T23:00:00Z,2025,Round,8614,7477,Montevideo Wanderers,Cerro,0.0,1.0,0.0,1.0,Ended
+4554768,617,2025-09-27T18:30:00Z,2025,Round,8358,12673,Liverpool Montevideo,Boston River,2.0,1.0,2.0,1.0,Ended
+4554770,617,2025-09-27T21:00:00Z,2025,Round,8618,7766,Cerro Largo,Peñarol,1.0,3.0,1.0,3.0,Ended
+4554764,617,2025-09-28T16:30:00Z,2025,Round,8611,12675,Danubio FC,Montevideo City Torque,2.0,0.0,2.0,0.0,Ended
+4554766,617,2025-09-28T19:00:00Z,2025,Round,10192,7478,Juventud,Nacional,0.0,0.0,0.0,0.0,Ended
+4554765,617,2025-09-28T21:30:00Z,2025,Round,12774,8612,Plaza Colonia,CA River Plate,1.0,1.0,1.0,1.0,Ended
+4554763,617,2025-09-29T00:00:00Z,2025,Round,12567,7639,Miramar Misiones,Defensor Sporting,0.0,0.0,0.0,0.0,Ended
+4554767,617,2025-09-29T19:00:00Z,2025,Round,7087,10191,Racing Club Montevideo,Progreso,0.0,0.0,0.0,0.0,Ended
+4559450,617,2025-10-03T19:00:00Z,2025,Round,8612,8358,CA River Plate,Liverpool Montevideo,0.0,1.0,0.0,1.0,Ended
+4559449,617,2025-10-03T22:00:00Z,2025,Round,12675,12567,Montevideo City Torque,Miramar Misiones,3.0,0.0,3.0,0.0,Ended
+4559448,617,2025-10-04T18:30:00Z,2025,Round,12673,10192,Boston River,Juventud,0.0,0.0,0.0,0.0,Ended
+4559443,617,2025-10-04T21:00:00Z,2025,Round,7478,8618,Nacional,Cerro Largo,2.0,1.0,2.0,1.0,Ended
+4559444,617,2025-10-05T13:30:00Z,2025,Round,10191,7477,Progreso,Cerro,2.0,0.0,2.0,0.0,Ended
+4559446,617,2025-10-05T18:30:00Z,2025,Round,7087,12774,Racing Club Montevideo,Plaza Colonia,0.0,1.0,0.0,1.0,Ended
+4559447,617,2025-10-05T21:00:00Z,2025,Round,7766,8611,Peñarol,Danubio FC,2.0,0.0,2.0,0.0,Ended
+4559445,617,2025-10-06T22:00:00Z,2025,Round,7639,8614,Defensor Sporting,Montevideo Wanderers,2.0,1.0,2.0,1.0,Ended
+4567830,617,2025-10-10T22:00:00Z,2025,Round,12774,10191,Plaza Colonia,Progreso,0.0,1.0,0.0,1.0,Ended
+4567829,617,2025-10-11T15:30:00Z,2025,Round,8358,7087,Liverpool Montevideo,Racing Club Montevideo,2.0,2.0,2.0,2.0,Ended
+4567828,617,2025-10-11T18:00:00Z,2025,Round,8618,12673,Cerro Largo,Boston River,2.0,2.0,2.0,2.0,Ended
+4567825,617,2025-10-11T21:00:00Z,2025,Round,12567,7766,Miramar Misiones,Peñarol,2.0,2.0,2.0,2.0,Ended
+4567826,617,2025-10-11T23:30:00Z,2025,Round,7477,7639,Cerro,Defensor Sporting,1.0,0.0,1.0,0.0,Ended
+4567827,617,2025-10-12T13:30:00Z,2025,Round,12675,8614,Montevideo City Torque,Montevideo Wanderers,2.0,2.0,2.0,2.0,Ended
+4567824,617,2025-10-12T16:00:00Z,2025,Round,10192,8612,Juventud,CA River Plate,1.0,2.0,1.0,2.0,Ended
+4567823,617,2025-10-12T19:00:00Z,2025,Round,8611,7478,Danubio FC,Nacional,0.0,0.0,0.0,0.0,Ended
+4590290,617,2025-10-17T23:00:00Z,2025,Round,12673,8611,Boston River,Danubio FC,0.0,0.0,0.0,0.0,Ended
+4590291,617,2025-10-18T18:30:00Z,2025,Round,12675,7477,Montevideo City Torque,Cerro,1.0,2.0,1.0,2.0,Ended
+4590289,617,2025-10-18T21:30:00Z,2025,Round,7478,12567,Nacional,Miramar Misiones,3.0,1.0,3.0,1.0,Ended
+4590288,617,2025-10-19T13:30:00Z,2025,Round,8612,8618,CA River Plate,Cerro Largo,1.0,1.0,1.0,1.0,Ended
+4590287,617,2025-10-19T18:30:00Z,2025,Round,10191,7639,Progreso,Defensor Sporting,2.0,3.0,2.0,3.0,Ended
+4590286,617,2025-10-19T21:30:00Z,2025,Round,7766,8614,Peñarol,Montevideo Wanderers,3.0,0.0,3.0,0.0,Ended
+4590285,617,2025-10-20T19:00:00Z,2025,Round,7087,10192,Racing Club Montevideo,Juventud,0.0,0.0,0.0,0.0,Ended
+4590284,617,2025-10-20T22:00:00Z,2025,Round,12774,8358,Plaza Colonia,Liverpool Montevideo,0.0,1.0,0.0,1.0,Ended
+4599997,617,2025-10-24T22:30:00Z,2025,Round,7639,12675,Defensor Sporting,Montevideo City Torque,0.0,1.0,0.0,1.0,Ended
+4599998,617,2025-10-25T16:30:00Z,2025,Round,10192,12774,Juventud,Plaza Colonia,0.0,2.0,0.0,2.0,Ended
+4599999,617,2025-10-25T19:00:00Z,2025,Round,7477,7766,Cerro,Peñarol,2.0,0.0,2.0,0.0,Ended
+4599996,617,2025-10-25T21:30:00Z,2025,Round,8618,7087,Cerro Largo,Racing Club Montevideo,2.0,2.0,2.0,2.0,Ended
+4600000,617,2025-10-26T16:30:00Z,2025,Round,8611,8612,Danubio FC,CA River Plate,0.0,1.0,0.0,1.0,Ended
+4600001,617,2025-10-26T19:00:00Z,2025,Round,8358,10191,Liverpool Montevideo,Progreso,3.0,1.0,3.0,1.0,Ended
+4600002,617,2025-10-26T21:30:00Z,2025,Round,8614,7478,Montevideo Wanderers,Nacional,0.0,0.0,0.0,0.0,Ended
+4600003,617,2025-10-27T00:00:00Z,2025,Round,12567,12673,Miramar Misiones,Boston River,0.0,4.0,0.0,4.0,Ended
+4604552,617,2025-10-31T23:00:00Z,2025,Round,8614,12673,Montevideo Wanderers,Boston River,2.0,2.0,2.0,2.0,Ended
+4604553,617,2025-11-01T13:00:00Z,2025,Round,10191,12675,Progreso,Montevideo City Torque,0.0,5.0,0.0,5.0,Ended
+4604554,617,2025-11-01T19:30:00Z,2025,Round,8358,10192,Liverpool Montevideo,Juventud,0.0,1.0,0.0,1.0,Ended
+4604555,617,2025-11-01T22:00:00Z,2025,Round,7477,7478,Cerro,Nacional,0.0,0.0,0.0,0.0,Ended
+4604556,617,2025-11-02T13:00:00Z,2025,Round,8612,12567,CA River Plate,Miramar Misiones,1.0,1.0,1.0,1.0,Ended
+4604557,617,2025-11-02T19:30:00Z,2025,Round,7087,8611,Racing Club Montevideo,Danubio FC,1.0,2.0,1.0,2.0,Ended
+4604558,617,2025-11-02T22:00:00Z,2025,Round,7766,7639,Peñarol,Defensor Sporting,2.0,1.0,2.0,1.0,Ended
+4604559,617,2025-11-03T22:00:00Z,2025,Round,12774,8618,Plaza Colonia,Cerro Largo,0.0,2.0,0.0,2.0,Ended
+4611521,617,2025-11-07T19:30:00Z,2025,Round,12567,7087,Miramar Misiones,Racing Club Montevideo,0.0,2.0,0.0,2.0,Ended
+4611523,617,2025-11-07T22:30:00Z,2025,Round,8618,8358,Cerro Largo,Liverpool Montevideo,2.0,0.0,2.0,0.0,Ended
+4611525,617,2025-11-08T19:30:00Z,2025,Round,8611,12774,Danubio FC,Plaza Colonia,2.0,0.0,2.0,0.0,Ended
+4611524,617,2025-11-08T22:00:00Z,2025,Round,8614,8612,Montevideo Wanderers,CA River Plate,0.0,4.0,0.0,4.0,Ended
+4611522,617,2025-11-09T13:00:00Z,2025,Round,7477,12673,Cerro,Boston River,0.0,0.0,0.0,0.0,Ended
+4611526,617,2025-11-09T19:30:00Z,2025,Round,7639,7478,Defensor Sporting,Nacional,1.0,1.0,1.0,1.0,Ended
+4611527,617,2025-11-09T19:30:00Z,2025,Round,10192,10191,Juventud,Progreso,1.0,1.0,1.0,1.0,Ended
+4611528,617,2025-11-09T19:30:00Z,2025,Round,12675,7766,Montevideo City Torque,Peñarol,0.0,2.0,0.0,2.0,Ended
+4613945,617,2025-11-16T21:00:00Z,2025,Round,8358,7766,Liverpool Montevideo,Peñarol,1.0,2.0,1.0,1.0,After ET
+4619497,617,2025-11-23T19:45:00Z,2025,Round,7766,7478,Peñarol,Nacional,2.0,2.0,2.0,2.0,Ended
+4619498,617,2025-11-30T19:30:00Z,2025,Round,7478,7766,Nacional,Peñarol,1.0,0.0,0.0,0.0,After ET
+4662761,617,2026-02-06T22:00:00Z,2025,Round,51522,8358,Albion,Liverpool Montevideo,1.0,2.0,1.0,2.0,Ended
+4662760,617,2026-02-07T00:30:00Z,2025,Round,8614,7639,Montevideo Wanderers,Defensor Sporting,1.0,1.0,1.0,1.0,Ended
+4662757,617,2026-02-07T20:00:00Z,2025,Round,10191,10193,Progreso,Central Espanol,0.0,3.0,0.0,3.0,Ended
+4662763,617,2026-02-07T23:30:00Z,2025,Round,7766,12675,Peñarol,Montevideo City Torque,3.0,1.0,3.0,1.0,Ended
+4662762,617,2026-02-08T12:45:00Z,2025,Round,10192,8618,Juventud,Cerro Largo,0.0,1.0,0.0,1.0,Ended
+4662756,617,2026-02-08T20:00:00Z,2025,Round,7087,14062,Racing Club Montevideo,Deportivo Maldonado,2.0,4.0,2.0,4.0,Ended
+4662758,617,2026-02-08T23:30:00Z,2025,Round,12673,7478,Boston River,Nacional,1.0,2.0,1.0,2.0,Ended
+4662759,617,2026-02-09T23:00:00Z,2025,Round,7477,8611,Cerro,Danubio FC,0.0,1.0,0.0,1.0,Ended
+4665282,617,2026-02-13T22:00:00Z,2025,Round,8618,8614,Cerro Largo,Montevideo Wanderers,1.0,2.0,1.0,2.0,Ended
+4665283,617,2026-02-14T00:30:00Z,2025,Round,8358,7639,Liverpool Montevideo,Defensor Sporting,1.0,2.0,1.0,2.0,Ended
+4665281,617,2026-02-14T20:00:00Z,2025,Round,14062,10191,Deportivo Maldonado,Progreso,2.0,0.0,2.0,0.0,Ended
+4665280,617,2026-02-14T23:30:00Z,2025,Round,7478,7087,Nacional,Racing Club Montevideo,1.0,1.0,1.0,1.0,Ended
+4665279,617,2026-02-15T20:00:00Z,2025,Round,8611,12673,Danubio FC,Boston River,2.0,0.0,2.0,0.0,Ended
+4665277,617,2026-02-15T23:30:00Z,2025,Round,10193,7766,Central Espanol,Peñarol,2.0,1.0,2.0,1.0,Ended
+4665276,617,2026-02-16T22:00:00Z,2025,Round,51522,7477,Albion,Cerro,3.0,0.0,3.0,0.0,Ended
+4665278,617,2026-02-17T00:30:00Z,2025,Round,12675,10192,Montevideo City Torque,Juventud,2.0,2.0,2.0,2.0,Ended
+4671376,617,2026-02-20T21:45:00Z,2025,Round,7477,8358,Cerro,Liverpool Montevideo,1.0,1.0,1.0,1.0,Ended
+4671375,617,2026-02-21T00:30:00Z,2025,Round,7639,8618,Defensor Sporting,Cerro Largo,1.0,0.0,1.0,0.0,Ended
+4671374,617,2026-02-21T12:45:00Z,2025,Round,7087,8611,Racing Club Montevideo,Danubio FC,4.0,0.0,4.0,0.0,Ended
+4671373,617,2026-02-21T20:00:00Z,2025,Round,12673,51522,Boston River,Albion,0.0,0.0,0.0,0.0,Ended
+4671372,617,2026-02-21T23:30:00Z,2025,Round,10191,7478,Progreso,Nacional,0.0,1.0,0.0,1.0,Ended
+4671371,617,2026-02-22T12:45:00Z,2025,Round,8614,12675,Montevideo Wanderers,Montevideo City Torque,0.0,4.0,0.0,4.0,Ended
+4671370,617,2026-02-22T20:00:00Z,2025,Round,10192,10193,Juventud,Central Espanol,0.0,1.0,0.0,1.0,Ended
+4671369,617,2026-02-22T23:30:00Z,2025,Round,7766,14062,Peñarol,Deportivo Maldonado,2.0,1.0,2.0,1.0,Ended
+4671368,617,2026-02-26T23:00:00Z,2025,Round,12675,7639,Montevideo City Torque,Defensor Sporting,1.0,0.0,1.0,0.0,Ended
+4671366,617,2026-02-27T23:00:00Z,2025,Round,7477,12673,Cerro,Boston River,1.0,1.0,1.0,1.0,Ended
+4671367,617,2026-02-28T12:45:00Z,2025,Round,51522,7087,Albion,Racing Club Montevideo,1.0,3.0,1.0,3.0,Ended
+4671365,617,2026-02-28T20:00:00Z,2025,Round,8611,10191,Danubio FC,Progreso,2.0,2.0,2.0,2.0,Ended
+4671364,617,2026-02-28T23:00:00Z,2025,Round,10193,8614,Central Espanol,Montevideo Wanderers,0.0,1.0,0.0,1.0,Ended
+4671361,617,2026-03-01T12:45:00Z,2025,Round,8358,8618,Liverpool Montevideo,Cerro Largo,2.0,0.0,2.0,0.0,Ended
+4671362,617,2026-03-01T22:30:00Z,2025,Round,7478,7766,Nacional,Peñarol,0.0,1.0,0.0,1.0,Ended
+4671363,617,2026-03-02T23:00:00Z,2025,Round,14062,10192,Deportivo Maldonado,Juventud,2.0,1.0,2.0,1.0,Ended
+4674840,617,2026-03-06T23:00:00Z,2025,Round,8614,14062,Montevideo Wanderers,Deportivo Maldonado,0.0,0.0,0.0,0.0,Ended
+4674839,617,2026-03-07T20:00:00Z,2025,Round,10191,51522,Progreso,Albion,2.0,2.0,2.0,2.0,Ended
+4674836,617,2026-03-07T23:30:00Z,2025,Round,7766,8611,Peñarol,Danubio FC,1.0,1.0,1.0,1.0,Ended
+4674837,617,2026-03-08T12:45:00Z,2025,Round,7087,7477,Racing Club Montevideo,Cerro,1.0,0.0,1.0,0.0,Ended
+4674838,617,2026-03-08T20:00:00Z,2025,Round,10192,7478,Juventud,Nacional,3.0,1.0,3.0,1.0,Ended
+4674842,617,2026-03-08T23:00:00Z,2025,Round,7639,10193,Defensor Sporting,Central Espanol,0.0,0.0,0.0,0.0,Ended
+4674841,617,2026-03-09T21:30:00Z,2025,Round,8618,12675,Cerro Largo,Montevideo City Torque,0.0,1.0,0.0,1.0,Ended
+4674835,617,2026-03-10T00:30:00Z,2025,Round,12673,8358,Boston River,Liverpool Montevideo,0.0,1.0,0.0,1.0,Ended
+4674846,617,2026-03-13T23:00:00Z,2025,Round,7478,8614,Nacional,Montevideo Wanderers,2.0,0.0,2.0,0.0,Ended
+4674849,617,2026-03-14T13:00:00Z,2025,Round,7477,10191,Cerro,Progreso,0.0,1.0,0.0,1.0,Ended
+4674852,617,2026-03-14T20:00:00Z,2025,Round,12673,7087,Boston River,Racing Club Montevideo,0.0,1.0,0.0,1.0,Ended
+4674848,617,2026-03-14T23:30:00Z,2025,Round,51522,7766,Albion,Peñarol,0.0,1.0,0.0,1.0,Ended
+4674844,617,2026-03-15T13:00:00Z,2025,Round,10193,8618,Central Espanol,Cerro Largo,1.0,3.0,1.0,3.0,Ended
+4674845,617,2026-03-15T20:00:00Z,2025,Round,14062,7639,Deportivo Maldonado,Defensor Sporting,1.0,0.0,1.0,0.0,Ended
+4674847,617,2026-03-16T20:00:00Z,2025,Round,8611,10192,Danubio FC,Juventud,4.0,1.0,4.0,1.0,Ended
+4674843,617,2026-03-16T23:00:00Z,2025,Round,8358,12675,Liverpool Montevideo,Montevideo City Torque,0.0,0.0,0.0,0.0,Ended
+4674857,617,2026-03-20T21:00:00Z,2025,Round,8618,14062,Cerro Largo,Deportivo Maldonado,3.0,1.0,3.0,1.0,Ended
+4674856,617,2026-03-21T00:30:00Z,2025,Round,7639,7478,Defensor Sporting,Nacional,2.0,1.0,2.0,1.0,Ended
+4674850,617,2026-03-21T13:00:00Z,2025,Round,7087,8358,Racing Club Montevideo,Liverpool Montevideo,1.0,0.0,1.0,0.0,Ended
+4674858,617,2026-03-21T16:00:00Z,2025,Round,12675,10193,Montevideo City Torque,Central Espanol,2.0,1.0,2.0,1.0,Ended
+4674855,617,2026-03-21T19:00:00Z,2025,Round,8614,8611,Montevideo Wanderers,Danubio FC,2.0,1.0,2.0,1.0,Ended
+4674853,617,2026-03-21T22:30:00Z,2025,Round,7766,7477,Peñarol,Cerro,3.0,1.0,3.0,1.0,Ended
+4674854,617,2026-03-22T13:00:00Z,2025,Round,10192,51522,Juventud,Albion,0.0,1.0,0.0,1.0,Ended
+4674851,617,2026-03-22T19:00:00Z,2025,Round,10191,12673,Progreso,Boston River,0.0,1.0,0.0,1.0,Ended
+4674861,617,2026-03-24T17:00:00Z,2025,Round,14062,12675,Deportivo Maldonado,Montevideo City Torque,1.0,0.0,1.0,0.0,Ended
+4674859,617,2026-03-24T20:00:00Z,2025,Round,8358,10193,Liverpool Montevideo,Central Espanol,3.0,3.0,3.0,3.0,Ended
+4674860,617,2026-03-24T23:30:00Z,2025,Round,7478,8618,Nacional,Cerro Largo,3.0,0.0,3.0,0.0,Ended
+4674863,617,2026-03-25T17:00:00Z,2025,Round,51522,8614,Albion,Montevideo Wanderers,2.0,1.0,2.0,1.0,Ended
+4674864,617,2026-03-25T20:00:00Z,2025,Round,7477,10192,Cerro,Juventud,1.0,0.0,1.0,0.0,Ended
+4674865,617,2026-03-25T23:30:00Z,2025,Round,12673,7766,Boston River,Peñarol,0.0,2.0,0.0,2.0,Ended
+4674866,617,2026-03-26T16:00:00Z,2025,Round,7087,10191,Racing Club Montevideo,Progreso,1.0,1.0,1.0,1.0,Ended
+4674862,617,2026-03-26T19:00:00Z,2025,Round,8611,7639,Danubio FC,Defensor Sporting,0.0,0.0,0.0,0.0,Ended
+4674931,617,2026-03-28T19:00:00Z,2025,Round,8614,7477,Montevideo Wanderers,Cerro,3.0,0.0,3.0,0.0,Ended
+4674933,617,2026-03-28T22:30:00Z,2025,Round,12675,7478,Montevideo City Torque,Nacional,2.0,3.0,2.0,3.0,Ended
+4674929,617,2026-03-29T22:30:00Z,2025,Round,7766,7087,Peñarol,Racing Club Montevideo,1.0,2.0,1.0,2.0,Ended
+4674930,617,2026-03-30T18:00:00Z,2025,Round,10192,12673,Juventud,Boston River,1.0,2.0,1.0,2.0,Ended
+4674934,617,2026-03-30T23:30:00Z,2025,Round,8618,8611,Cerro Largo,Danubio FC,2.0,0.0,2.0,0.0,Ended
+4674935,617,2026-03-31T00:00:00Z,2025,Round,10193,14062,Central Espanol,Deportivo Maldonado,2.0,1.0,2.0,1.0,Ended
+4674928,617,2026-03-31T14:00:00Z,2025,Round,10191,8358,Progreso,Liverpool Montevideo,3.0,3.0,3.0,3.0,Ended
+4674932,617,2026-03-31T22:00:00Z,2025,Round,7639,51522,Defensor Sporting,Albion,1.0,1.0,1.0,1.0,Ended
+4674941,617,2026-04-03T20:00:00Z,2025,Round,12673,8614,Boston River,Montevideo Wanderers,4.0,1.0,4.0,1.0,Ended
+4674937,617,2026-04-03T23:30:00Z,2025,Round,7478,10193,Nacional,Central Espanol,0.0,1.0,0.0,1.0,Ended
+4674942,617,2026-04-04T13:00:00Z,2025,Round,7087,10192,Racing Club Montevideo,Juventud,2.0,1.0,2.0,1.0,Ended
+4674938,617,2026-04-04T18:30:00Z,2025,Round,8611,12675,Danubio FC,Montevideo City Torque,1.0,1.0,1.0,1.0,Ended
+4674943,617,2026-04-04T22:00:00Z,2025,Round,10191,7766,Progreso,Peñarol,0.0,2.0,0.0,2.0,Ended
+4674939,617,2026-04-05T13:00:00Z,2025,Round,51522,8618,Albion,Cerro Largo,2.0,2.0,2.0,2.0,Ended
+4674940,617,2026-04-05T18:30:00Z,2025,Round,7477,7639,Cerro,Defensor Sporting,1.0,0.0,1.0,0.0,Ended
+4674936,617,2026-04-05T21:30:00Z,2025,Round,8358,14062,Liverpool Montevideo,Deportivo Maldonado,0.0,2.0,0.0,2.0,Ended
+4674948,617,2026-04-10T23:00:00Z,2025,Round,8618,7477,Cerro Largo,Cerro,1.0,1.0,1.0,1.0,Ended
+4674949,617,2026-04-11T13:00:00Z,2025,Round,12675,51522,Montevideo City Torque,Albion,0.0,1.0,0.0,1.0,Ended
+4674947,617,2026-04-11T18:30:00Z,2025,Round,7639,12673,Defensor Sporting,Boston River,2.0,0.0,2.0,0.0,Ended
+4674951,617,2026-04-11T22:00:00Z,2025,Round,14062,7478,Deportivo Maldonado,Nacional,4.0,2.0,4.0,2.0,Ended
+4674950,617,2026-04-12T13:00:00Z,2025,Round,10193,8611,Central Espanol,Danubio FC,2.0,2.0,2.0,2.0,Ended
+4674945,617,2026-04-12T18:30:00Z,2025,Round,10192,10191,Juventud,Progreso,1.0,0.0,1.0,0.0,Ended
+4674946,617,2026-04-12T21:30:00Z,2025,Round,8614,7087,Montevideo Wanderers,Racing Club Montevideo,1.0,2.0,1.0,2.0,Ended
+4674944,617,2026-04-13T23:00:00Z,2025,Round,7766,8358,Peñarol,Liverpool Montevideo,0.0,2.0,0.0,2.0,Ended
+4674954,617,2026-04-17T23:00:00Z,2025,Round,51522,10193,Albion,Central Espanol,6.0,1.0,6.0,1.0,Ended
+4674958,617,2026-04-18T16:00:00Z,2025,Round,10191,8614,Progreso,Montevideo Wanderers,2.0,1.0,2.0,1.0,Ended
+4674957,617,2026-04-18T19:00:00Z,2025,Round,7087,7639,Racing Club Montevideo,Defensor Sporting,1.0,1.0,1.0,1.0,Ended
+4674955,617,2026-04-19T13:00:00Z,2025,Round,7477,12675,Cerro,Montevideo City Torque,1.0,1.0,1.0,1.0,Ended
+4674953,617,2026-04-19T19:00:00Z,2025,Round,8611,14062,Danubio FC,Deportivo Maldonado,1.0,1.0,1.0,1.0,Ended
+4674952,617,2026-04-19T22:30:00Z,2025,Round,8358,7478,Liverpool Montevideo,Nacional,1.0,3.0,1.0,3.0,Ended
+4674956,617,2026-04-20T20:00:00Z,2025,Round,12673,8618,Boston River,Cerro Largo,1.0,0.0,1.0,0.0,Ended
+4674959,617,2026-04-20T23:30:00Z,2025,Round,7766,10192,Peñarol,Juventud,2.0,2.0,2.0,2.0,Ended
+4674964,617,2026-04-24T22:30:00Z,2025,Round,12675,12673,Montevideo City Torque,Boston River,4.0,1.0,4.0,1.0,Ended
+4674960,617,2026-04-25T15:00:00Z,2025,Round,10192,8358,Juventud,Liverpool Montevideo,1.0,1.0,1.0,1.0,Ended
+4674966,617,2026-04-25T18:30:00Z,2025,Round,14062,51522,Deportivo Maldonado,Albion,1.0,2.0,1.0,2.0,Ended
+4674967,617,2026-04-25T22:00:00Z,2025,Round,7478,8611,Nacional,Danubio FC,1.0,2.0,1.0,2.0,Ended
+4674965,617,2026-04-26T13:00:00Z,2025,Round,10193,7477,Central Espanol,Cerro,3.0,1.0,3.0,1.0,Ended
+4674963,617,2026-04-26T18:30:00Z,2025,Round,8618,7087,Cerro Largo,Racing Club Montevideo,0.0,1.0,0.0,1.0,Ended
+4674961,617,2026-04-26T22:00:00Z,2025,Round,8614,7766,Montevideo Wanderers,Peñarol,1.0,0.0,1.0,0.0,Ended
+4674962,617,2026-04-27T22:30:00Z,2025,Round,7639,10191,Defensor Sporting,Progreso,1.0,0.0,1.0,0.0,Ended
+4674975,617,2026-05-02T15:30:00Z,2025,Round,10192,8614,Juventud,Montevideo Wanderers,2.0,1.0,2.0,1.0,Ended
+4674970,617,2026-05-02T18:30:00Z,2025,Round,7477,14062,Cerro,Deportivo Maldonado,0.0,1.0,0.0,1.0,Ended
+4674968,617,2026-05-02T21:30:00Z,2025,Round,8358,8611,Liverpool Montevideo,Danubio FC,3.0,0.0,3.0,0.0,Ended
+4674973,617,2026-05-03T12:30:00Z,2025,Round,10191,8618,Progreso,Cerro Largo,0.0,1.0,0.0,1.0,Ended
+4674971,617,2026-05-03T15:00:00Z,2025,Round,12673,10193,Boston River,Central Espanol,2.0,1.0,2.0,1.0,Ended
+4674972,617,2026-05-03T18:30:00Z,2025,Round,7087,12675,Racing Club Montevideo,Montevideo City Torque,1.0,1.0,1.0,1.0,Ended
+4674969,617,2026-05-03T23:00:00Z,2025,Round,51522,7478,Albion,Nacional,3.0,2.0,3.0,2.0,Ended
+4674974,617,2026-05-04T22:30:00Z,2025,Round,7766,7639,Peñarol,Defensor Sporting,1.0,1.0,1.0,1.0,Ended
+4674976,617,2026-05-08T22:30:00Z,2025,Round,8614,8358,Montevideo Wanderers,Liverpool Montevideo,1.0,0.0,1.0,0.0,Ended
+4674983,617,2026-05-09T18:30:00Z,2025,Round,8611,51522,Danubio FC,Albion,0.0,1.0,0.0,1.0,Ended
+4674980,617,2026-05-09T21:30:00Z,2025,Round,10193,7087,Central Espanol,Racing Club Montevideo,2.0,0.0,2.0,0.0,Ended
+4674977,617,2026-05-10T14:00:00Z,2025,Round,7639,10192,Defensor Sporting,Juventud,1.0,2.0,1.0,2.0,Ended
+4674979,617,2026-05-10T19:00:00Z,2025,Round,12675,10191,Montevideo City Torque,Progreso,2.0,1.0,2.0,1.0,Ended
+4674982,617,2026-05-10T22:30:00Z,2025,Round,7478,7477,Nacional,Cerro,4.0,0.0,4.0,0.0,Ended
+4674981,617,2026-05-11T20:00:00Z,2025,Round,14062,12673,Deportivo Maldonado,Boston River,2.0,1.0,2.0,1.0,Ended
+4674978,617,2026-05-11T23:30:00Z,2025,Round,8618,7766,Cerro Largo,Peñarol,2.0,3.0,2.0,3.0,Ended
+4713653,617,2026-05-15T23:00:00Z,2025,Round,12675,7478,Montevideo City Torque,Nacional,1.0,2.0,1.0,2.0,Ended
+4713654,617,2026-05-16T15:00:00Z,2025,Round,12673,7477,Boston River,Cerro,4.0,1.0,4.0,1.0,Ended
+4713652,617,2026-05-16T18:00:00Z,2025,Round,10192,10191,Juventud,Progreso,2.0,0.0,2.0,0.0,Ended
+4713648,617,2026-05-16T21:30:00Z,2025,Round,7766,8358,Peñarol,Liverpool Montevideo,2.0,1.0,2.0,1.0,Ended
+4713650,617,2026-05-17T13:00:00Z,2025,Round,10193,7639,Central Espanol,Defensor Sporting,2.0,1.0,2.0,1.0,Ended
+4713647,617,2026-05-17T18:00:00Z,2025,Round,7087,8618,Racing Club Montevideo,Cerro Largo,1.0,0.0,1.0,0.0,Ended
+4713649,617,2026-05-17T21:00:00Z,2025,Round,51522,8614,Albion,Montevideo Wanderers,0.0,0.0,0.0,0.0,Ended
+4713651,617,2026-05-18T21:30:00Z,2025,Round,14062,8611,Deportivo Maldonado,Danubio FC,3.0,1.0,3.0,1.0,Ended
+4714479,617,2026-05-22T22:30:00Z,2025,Round,8358,7087,Liverpool Montevideo,Racing Club Montevideo,0.0,0.0,0.0,0.0,Ended
+4714477,617,2026-05-23T13:00:00Z,2025,Round,10191,12675,Progreso,Montevideo City Torque,1.0,2.0,1.0,2.0,Ended
+4714478,617,2026-05-23T18:00:00Z,2025,Round,8618,12673,Cerro Largo,Boston River,3.0,0.0,3.0,0.0,Ended
+4714476,617,2026-05-23T21:30:00Z,2025,Round,7478,51522,Nacional,Albion,1.0,0.0,1.0,0.0,Ended
+4714481,617,2026-05-24T13:00:00Z,2025,Round,7477,10193,Cerro,Central Espanol,1.0,0.0,1.0,0.0,Ended
+4714475,617,2026-05-24T18:00:00Z,2025,Round,8614,14062,Montevideo Wanderers,Deportivo Maldonado,1.0,1.0,1.0,1.0,Ended
+4714480,617,2026-05-24T21:30:00Z,2025,Round,7639,7766,Defensor Sporting,Peñarol,0.0,2.0,0.0,2.0,Ended
+4714473,617,2026-05-29T22:30:00Z,2025,Round,8618,7477,Cerro Largo,Cerro,2.0,0.0,2.0,0.0,Ended
+4714471,617,2026-05-30T13:00:00Z,2025,Round,7087,7639,Racing Club Montevideo,Defensor Sporting,0.0,0.0,0.0,0.0,Ended
+4714469,617,2026-05-30T18:00:00Z,2025,Round,8611,10191,Danubio FC,Progreso,1.0,2.0,1.0,2.0,Ended
+4714466,617,2026-05-31T13:00:00Z,2025,Round,51522,12675,Albion,Montevideo City Torque,1.0,2.0,1.0,2.0,Ended
+4714468,617,2026-05-31T18:00:00Z,2025,Round,10192,8614,Juventud,Montevideo Wanderers,2.0,5.0,2.0,5.0,Ended
+4714467,617,2026-05-31T21:30:00Z,2025,Round,14062,7478,Deportivo Maldonado,Nacional,3.0,0.0,3.0,0.0,Ended
+4714472,617,2026-06-01T18:00:00Z,2025,Round,12673,8358,Boston River,Liverpool Montevideo,0.0,1.0,0.0,1.0,Ended
+4714470,617,2026-06-01T23:00:00Z,2025,Round,7766,10193,Peñarol,Central Espanol,0.0,1.0,0.0,1.0,Ended
+4714458,617,2026-06-05T22:00:00Z,2025,Round,8614,8611,Montevideo Wanderers,Danubio FC,0.0,0.0,0.0,0.0,Ended
+4714464,617,2026-06-06T13:00:00Z,2025,Round,10193,7087,Central Espanol,Racing Club Montevideo,1.0,1.0,1.0,1.0,Ended
+4714460,617,2026-06-06T18:00:00Z,2025,Round,12675,14062,Montevideo City Torque,Deportivo Maldonado,2.0,4.0,2.0,4.0,Ended
+4714459,617,2026-06-06T21:30:00Z,2025,Round,7478,10192,Nacional,Juventud,2.0,1.0,2.0,1.0,Ended
+4714461,617,2026-06-07T13:00:00Z,2025,Round,10191,51522,Progreso,Albion,1.0,2.0,1.0,2.0,Ended
+4714465,617,2026-06-07T18:00:00Z,2025,Round,7477,7766,Cerro,Peñarol,0.0,1.0,0.0,1.0,Ended
+4714463,617,2026-06-07T21:30:00Z,2025,Round,7639,12673,Defensor Sporting,Boston River,1.0,1.0,1.0,1.0,Ended
+4714462,617,2026-06-08T22:00:00Z,2025,Round,8358,8618,Liverpool Montevideo,Cerro Largo,0.0,0.0,0.0,0.0,Ended
+4714474,617,2026-07-05T17:00:00Z,2026,Round,8611,10192,Danubio FC,Juventud,1.0,1.0,1.0,1.0,Ended
+4714450,617,2026-07-10T22:00:00Z,2026,Round,14062,51522,Deportivo Maldonado,Albion,1.0,1.0,1.0,1.0,Ended
+4714451,617,2026-07-11T13:00:00Z,2026,Round,10192,12675,Juventud,Montevideo City Torque,1.0,3.0,1.0,3.0,Ended
+4714452,617,2026-07-11T18:00:00Z,2026,Round,8611,7478,Danubio FC,Nacional,0.0,0.0,0.0,0.0,Ended
+4714453,617,2026-07-11T21:00:00Z,2026,Round,8614,10191,Montevideo Wanderers,Progreso,2.0,0.0,2.0,0.0,Ended
+4714457,617,2026-07-12T15:00:00Z,2026,Round,8358,7477,Liverpool Montevideo,Cerro,1.0,2.0,1.0,2.0,Ended
+4714455,617,2026-07-12T18:00:00Z,2026,Round,12673,10193,Boston River,Central Espanol,0.0,0.0,0.0,0.0,Ended
+4714454,617,2026-07-12T21:30:00Z,2026,Round,7087,7766,Racing Club Montevideo,Peñarol,1.0,1.0,1.0,1.0,Ended
+4714456,617,2026-07-13T22:00:00Z,2026,Round,8618,7639,Cerro Largo,Defensor Sporting,1.0,1.0,1.0,1.0,Ended
+4714444,617,2026-07-17T18:00:00Z,2026,Round,51522,10192,Albion,Juventud,0.0,1.0,0.0,1.0,Ended
+4714443,617,2026-07-17T22:30:00Z,2026,Round,7478,8614,Nacional,Montevideo Wanderers,1.0,2.0,1.0,2.0,Ended
+4714445,617,2026-07-18T15:30:00Z,2026,Round,10191,14062,Progreso,Deportivo Maldonado,1.0,0.0,1.0,0.0,Ended
+4714447,617,2026-07-18T19:00:00Z,2026,Round,7766,12673,Peñarol,Boston River,3.0,0.0,3.0,0.0,Ended
+4714448,617,2026-07-19T13:00:00Z,2026,Round,10193,8618,Central Espanol,Cerro Largo,,,,,Post.
+4714442,617,2026-07-24T22:00:00Z,2026,Round,12675,8611,Montevideo City Torque,Danubio FC,1.0,0.0,1.0,0.0,Ended
+4789894,617,2026-07-25T18:00:00Z,2026,Round,10193,8618,Central Espanol,Cerro Largo,0.0,1.0,0.0,1.0,Ended
+4714446,617,2026-07-25T21:00:00Z,2026,Round,7639,8358,Defensor Sporting,Liverpool Montevideo,1.0,2.0,1.0,2.0,Ended
+4714449,617,2026-07-26T18:00:00Z,2026,Round,7477,7087,Cerro,Racing Club Montevideo,1.0,0.0,1.0,0.0,Ended
+4714434,617,2026-07-31T22:00:00Z,2026,Round,12675,8614,Montevideo City Torque,Montevideo Wanderers,0.0,2.0,0.0,2.0,Ended
+4714438,617,2026-08-01T15:00:00Z,2026,Round,51522,8611,Albion,Danubio FC,2.0,2.0,2.0,2.0,Ended
+4714437,617,2026-08-01T18:00:00Z,2026,Round,14062,10192,Deportivo Maldonado,Juventud,0.0,0.0,0.0,0.0,Ended
+4714439,617,2026-08-01T21:30:00Z,2026,Round,7766,8618,Peñarol,Cerro Largo,3.0,0.0,3.0,0.0,Ended
+4714436,617,2026-08-02T15:00:00Z,2026,Round,7087,12673,Racing Club Montevideo,Boston River,1.0,0.0,1.0,0.0,Ended
+4714440,617,2026-08-02T18:00:00Z,2026,Round,10193,8358,Central Espanol,Liverpool Montevideo,0.0,0.0,0.0,0.0,Ended
+4714435,617,2026-08-02T21:30:00Z,2026,Round,7478,10191,Nacional,Progreso,2.0,1.0,2.0,1.0,Ended
+4714441,617,2026-08-03T22:00:00Z,2026,Round,7639,7477,Defensor Sporting,Cerro,2.0,1.0,2.0,1.0,Ended
+4801993,617,2026-08-05T23:00:00Z,2026,Round,7766,8614,Peñarol,Montevideo Wanderers,5.0,1.0,5.0,1.0,Ended
+4803927,617,2026-08-07T22:00:00Z,2026,Round,8618,10192,Cerro Largo,Juventud,1.0,1.0,1.0,1.0,Ended
+4803926,617,2026-08-08T14:00:00Z,2026,Round,10193,10191,Central Espanol,Progreso,1.0,0.0,1.0,0.0,Ended
+4803925,617,2026-08-08T18:00:00Z,2026,Round,8358,51522,Liverpool Montevideo,Albion,1.0,0.0,1.0,0.0,Ended
+4803923,617,2026-08-08T21:30:00Z,2026,Round,12675,7766,Montevideo City Torque,Peñarol,,,,,Post.
+4803921,617,2026-08-09T14:00:00Z,2026,Round,8611,7477,Danubio FC,Cerro,0.0,1.0,0.0,1.0,Ended
+4803920,617,2026-08-09T18:00:00Z,2026,Round,7639,8614,Defensor Sporting,Montevideo Wanderers,0.0,1.0,0.0,1.0,Ended
+4803924,617,2026-08-09T21:30:00Z,2026,Round,7478,12673,Nacional,Boston River,1.0,2.0,1.0,2.0,Ended
+4803922,617,2026-08-10T22:00:00Z,2026,Round,14062,7087,Deportivo Maldonado,Racing Club Montevideo,2.0,2.0,2.0,2.0,Ended
+4806029,617,2026-08-14T22:00:00Z,2026,Round,12673,8611,Boston River,Danubio FC,0.0,0.0,0.0,0.0,Ended
+4806030,617,2026-08-15T13:00:00Z,2026,Round,7477,51522,Cerro,Albion,2.0,1.0,2.0,1.0,Ended
+4806028,617,2026-08-15T16:00:00Z,2026,Round,10192,12675,Juventud,Montevideo City Torque,0.0,1.0,0.0,1.0,Ended
+4806024,617,2026-08-15T19:30:00Z,2026,Round,7087,7478,Racing Club Montevideo,Nacional,2.0,0.0,2.0,0.0,Ended
+4815304,617,2026-08-15T22:30:00Z,2026,Round,8614,8618,Montevideo Wanderers,Cerro Largo,1.0,1.0,1.0,1.0,Ended
+4806026,617,2026-08-16T14:00:00Z,2026,Round,10191,14062,Progreso,Deportivo Maldonado,0.0,2.0,0.0,2.0,Ended
+4806023,617,2026-08-16T18:00:00Z,2026,Round,7639,8358,Defensor Sporting,Liverpool Montevideo,0.0,4.0,0.0,4.0,Ended
+4806025,617,2026-08-16T21:30:00Z,2026,Round,7766,10193,Peñarol,Central Espanol,2.0,1.0,2.0,1.0,Ended
+4809681,617,2026-08-21T18:30:00Z,2026,Round,51522,12673,Albion,Boston River,2.0,3.0,2.0,3.0,Ended
+4809682,617,2026-08-21T22:00:00Z,2026,Round,8358,7477,Liverpool Montevideo,Cerro,4.0,0.0,4.0,0.0,Ended
+4809680,617,2026-08-22T14:00:00Z,2026,Round,10193,10192,Central Espanol,Juventud,0.0,1.0,0.0,1.0,Ended
+4809675,617,2026-08-22T18:00:00Z,2026,Round,8618,7639,Cerro Largo,Defensor Sporting,1.0,1.0,1.0,1.0,Ended
+4809677,617,2026-08-22T21:30:00Z,2026,Round,14062,7766,Deportivo Maldonado,Peñarol,0.0,0.0,0.0,0.0,Ended
+4809676,617,2026-08-23T14:00:00Z,2026,Round,8611,7087,Danubio FC,Racing Club Montevideo,0.0,0.0,0.0,0.0,Ended
+4809678,617,2026-08-23T18:00:00Z,2026,Round,12675,8614,Montevideo City Torque,Montevideo Wanderers,5.0,1.0,5.0,1.0,Ended
+4809679,617,2026-08-23T21:30:00Z,2026,Round,7478,10191,Nacional,Progreso,1.0,0.0,1.0,0.0,Ended
+4817106,617,2026-08-28T22:00:00Z,2026,Round,8614,10193,Montevideo Wanderers,Central Espanol,3.0,0.0,3.0,0.0,Ended
+4817110,617,2026-08-29T14:00:00Z,2026,Round,10191,8611,Progreso,Danubio FC,1.0,0.0,1.0,0.0,Ended
+4817105,617,2026-08-29T17:00:00Z,2026,Round,10192,14062,Juventud,Deportivo Maldonado,2.0,0.0,2.0,0.0,Ended
+4817109,617,2026-08-29T17:00:00Z,2026,Round,12673,7477,Boston River,Cerro,1.0,1.0,1.0,1.0,Ended
+4817107,617,2026-08-29T20:00:00Z,2026,Round,7639,12675,Defensor Sporting,Montevideo City Torque,1.0,3.0,1.0,3.0,Ended
+4817111,617,2026-08-30T18:30:00Z,2026,Round,7766,7478,Peñarol,Nacional,0.0,1.0,0.0,1.0,Ended
+4817112,617,2026-08-30T22:00:00Z,2026,Round,8618,8358,Cerro Largo,Liverpool Montevideo,1.0,1.0,1.0,1.0,Ended
+4817108,617,2026-08-31T18:30:00Z,2026,Round,7087,51522,Racing Club Montevideo,Albion,1.0,0.0,1.0,0.0,Ended
+4826567,617,2026-09-04T22:00:00Z,2026,Round,12675,8618,Montevideo City Torque,Cerro Largo,2.0,1.0,2.0,1.0,Ended
+4826566,617,2026-09-05T18:00:00Z,2026,Round,8611,7766,Danubio FC,Peñarol,0.0,4.0,0.0,4.0,Ended
+4826563,617,2026-09-05T21:00:00Z,2026,Round,14062,8614,Deportivo Maldonado,Montevideo Wanderers,2.0,0.0,2.0,0.0,Ended
+4826564,617,2026-09-06T13:00:00Z,2026,Round,7477,7087,Cerro,Racing Club Montevideo,1.0,0.0,1.0,0.0,Ended
+4826561,617,2026-09-06T16:00:00Z,2026,Round,10193,7639,Central Espanol,Defensor Sporting,1.0,1.0,1.0,1.0,Ended
+4826565,617,2026-09-06T19:30:00Z,2026,Round,7478,10192,Nacional,Juventud,2.0,2.0,2.0,2.0,Ended
+4826562,617,2026-09-06T22:30:00Z,2026,Round,8358,12673,Liverpool Montevideo,Boston River,1.0,0.0,1.0,0.0,Ended
+4826568,617,2026-09-07T18:00:00Z,2026,Round,51522,10191,Albion,Progreso,0.0,1.0,0.0,1.0,Ended
+4843614,617,2026-09-12T16:00:00Z,2026,Round,7087,12673,Racing Club Montevideo,Boston River,3.0,2.0,3.0,2.0,Ended
+4843613,617,2026-09-12T19:30:00Z,2026,Round,8614,7478,Montevideo Wanderers,Nacional,1.0,1.0,1.0,1.0,Ended
+4843612,617,2026-09-12T23:00:00Z,2026,Round,8618,10193,Cerro Largo,Central Espanol,0.0,0.0,0.0,0.0,Ended
+4843611,617,2026-09-13T13:00:00Z,2026,Round,10191,7477,Progreso,Cerro,1.0,3.0,1.0,3.0,Ended
+4843610,617,2026-09-13T16:00:00Z,2026,Round,10192,8611,Juventud,Danubio FC,1.0,1.0,1.0,1.0,Ended
+4843608,617,2026-09-13T19:00:00Z,2026,Round,7639,14062,Defensor Sporting,Deportivo Maldonado,1.0,0.0,1.0,0.0,Ended
+4843609,617,2026-09-13T22:30:00Z,2026,Round,7766,51522,Peñarol,Albion,3.0,1.0,3.0,1.0,Ended
+4843607,617,2026-09-14T22:00:00Z,2026,Round,12675,8358,Montevideo City Torque,Liverpool Montevideo,3.0,1.0,3.0,1.0,Ended
+4856760,617,2026-09-19T15:00:00Z,2026,Round,12673,10191,Boston River,Progreso,1.0,2.0,1.0,2.0,Ended
+4856759,617,2026-09-19T18:30:00Z,2026,Round,7477,7766,Cerro,Peñarol,1.0,2.0,1.0,2.0,Ended
+4856758,617,2026-09-19T21:30:00Z,2026,Round,14062,8618,Deportivo Maldonado,Cerro Largo,2.0,0.0,2.0,0.0,Ended
+4856757,617,2026-09-20T13:00:00Z,2026,Round,51522,10192,Albion,Juventud,1.0,3.0,1.0,3.0,Ended
+4856755,617,2026-09-20T16:00:00Z,2026,Round,8611,8614,Danubio FC,Montevideo Wanderers,1.0,1.0,1.0,1.0,Ended
+4856754,617,2026-09-20T19:30:00Z,2026,Round,7478,7639,Nacional,Defensor Sporting,3.0,2.0,3.0,2.0,Ended
+4856752,617,2026-09-20T23:00:00Z,2026,Round,8358,7087,Liverpool Montevideo,Racing Club Montevideo,0.0,0.0,0.0,0.0,Ended
+4856753,617,2026-09-21T22:30:00Z,2026,Round,10193,12675,Central Espanol,Montevideo City Torque,1.0,4.0,1.0,4.0,Ended
+4861907,617,2026-09-26T14:00:00Z,2026,Round,10191,7087,Progreso,Racing Club Montevideo,2.0,1.0,2.0,1.0,Ended
+4861906,617,2026-09-26T18:00:00Z,2026,Round,8618,7478,Cerro Largo,Nacional,0.0,2.0,0.0,2.0,Ended
+4861908,617,2026-09-26T21:30:00Z,2026,Round,7766,12673,Peñarol,Boston River,2.0,1.0,2.0,1.0,Ended
+4861905,617,2026-09-27T00:30:00Z,2026,Round,12675,14062,Montevideo City Torque,Deportivo Maldonado,0.0,2.0,0.0,2.0,Ended
+4861902,617,2026-09-27T14:00:00Z,2026,Round,10193,8358,Central Espanol,Liverpool Montevideo,1.0,2.0,1.0,2.0,Ended
+4861901,617,2026-09-27T18:00:00Z,2026,Round,10192,7477,Juventud,Cerro,0.0,0.0,0.0,0.0,Ended
+4861903,617,2026-09-27T21:00:00Z,2026,Round,7639,8611,Defensor Sporting,Danubio FC,1.0,0.0,1.0,0.0,Ended
+4861904,617,2026-09-28T23:00:00Z,2026,Round,8614,51522,Montevideo Wanderers,Albion,2.0,1.0,2.0,1.0,Ended
+4856756,617,2026-09-30T23:00:00Z,2026,Round,12675,7766,Montevideo City Torque,Peñarol,1.0,1.0,1.0,1.0,Ended
+4862069,617,2026-10-03T14:00:00Z,2026,Round,8358,10191,Liverpool Montevideo,Progreso,3.0,2.0,3.0,2.0,Ended
+4862068,617,2026-10-03T18:00:00Z,2026,Round,51522,7639,Albion,Defensor Sporting,3.0,2.0,3.0,2.0,Ended
+4862070,617,2026-10-03T21:00:00Z,2026,Round,14062,10193,Deportivo Maldonado,Central Espanol,3.0,0.0,3.0,0.0,Ended
+4862066,617,2026-10-04T13:00:00Z,2026,Round,8611,8618,Danubio FC,Cerro Largo,2.0,1.0,2.0,1.0,Ended
+4862064,617,2026-10-04T16:00:00Z,2026,Round,12673,10192,Boston River,Juventud,0.0,0.0,0.0,0.0,Ended
+4862067,617,2026-10-04T19:00:00Z,2026,Round,7477,8614,Cerro,Montevideo Wanderers,0.0,2.0,0.0,2.0,Ended
+4862063,617,2026-10-04T22:30:00Z,2026,Round,7087,7766,Racing Club Montevideo,Peñarol,0.0,1.0,0.0,1.0,Ended
+4862065,617,2026-10-05T23:00:00Z,2026,Round,7478,12675,Nacional,Montevideo City Torque,2.0,0.0,2.0,0.0,Ended
+4867341,617,2026-10-09T20:00:00Z,2026,Round,12675,8611,Montevideo City Torque,Danubio FC,1.0,0.0,1.0,0.0,Ended
+4867344,617,2026-10-09T23:00:00Z,2026,Round,14062,8358,Deportivo Maldonado,Liverpool Montevideo,1.0,1.0,1.0,1.0,Ended
+4867343,617,2026-10-10T14:00:00Z,2026,Round,7639,7477,Defensor Sporting,Cerro,2.0,3.0,2.0,3.0,Ended
+4867339,617,2026-10-10T18:00:00Z,2026,Round,8614,12673,Montevideo Wanderers,Boston River,1.0,3.0,1.0,3.0,Ended
+4867338,617,2026-10-10T21:30:00Z,2026,Round,7766,10191,Peñarol,Progreso,1.0,1.0,1.0,1.0,Ended
+4867342,617,2026-10-11T14:00:00Z,2026,Round,10192,7087,Juventud,Racing Club Montevideo,2.0,0.0,2.0,0.0,Ended
+4867337,617,2026-10-11T18:00:00Z,2026,Round,8618,51522,Cerro Largo,Albion,0.0,1.0,0.0,1.0,Ended
+4867340,617,2026-10-11T21:30:00Z,2026,Round,10193,7478,Central Espanol,Nacional,0.0,1.0,0.0,1.0,Ended
+4873316,617,2026-10-16T22:00:00Z,2026,Round,7477,8618,Cerro,Cerro Largo,1.0,1.0,1.0,1.0,Ended
+4873315,617,2026-10-17T13:00:00Z,2026,Round,10191,10192,Progreso,Juventud,2.0,0.0,2.0,0.0,Ended
+4873314,617,2026-10-17T16:00:00Z,2026,Round,7087,8614,Racing Club Montevideo,Montevideo Wanderers,3.0,0.0,3.0,0.0,Ended
+4873310,617,2026-10-17T19:00:00Z,2026,Round,12673,7639,Boston River,Defensor Sporting,1.0,0.0,1.0,0.0,Ended
+4873312,617,2026-10-18T13:00:00Z,2026,Round,51522,12675,Albion,Montevideo City Torque,2.0,1.0,2.0,1.0,Ended
+4873313,617,2026-10-18T18:00:00Z,2026,Round,8611,10193,Danubio FC,Central Espanol,1.0,0.0,1.0,0.0,Ended
+4873311,617,2026-10-18T21:30:00Z,2026,Round,8358,7766,Liverpool Montevideo,Peñarol,1.0,0.0,1.0,0.0,Ended
+4873309,617,2026-10-19T23:00:00Z,2026,Round,7478,14062,Nacional,Deportivo Maldonado,3.0,2.0,3.0,2.0,Ended
+4876318,617,2026-10-23T23:00:00Z,2026,Round,10192,7766,Juventud,Peñarol,0.0,0.0,0.0,0.0,Ended
+4876319,617,2026-10-24T13:00:00Z,2026,Round,10193,51522,Central Espanol,Albion,1.0,3.0,1.0,3.0,Ended
+4876320,617,2026-10-24T19:00:00Z,2026,Round,7639,7087,Defensor Sporting,Racing Club Montevideo,3.0,3.0,3.0,3.0,Ended
+4876315,617,2026-10-24T21:59:00Z,2026,Round,14062,8611,Deportivo Maldonado,Danubio FC,2.0,1.0,2.0,1.0,Ended
+4876314,617,2026-10-25T13:00:00Z,2026,Round,8614,10191,Montevideo Wanderers,Progreso,0.0,1.0,0.0,1.0,Ended
+4876317,617,2026-10-25T16:00:00Z,2026,Round,12675,7477,Montevideo City Torque,Cerro,3.0,1.0,3.0,1.0,Ended
+4876316,617,2026-10-25T19:00:00Z,2026,Round,8618,12673,Cerro Largo,Boston River,2.0,0.0,2.0,0.0,Ended
+4876313,617,2026-10-25T22:30:00Z,2026,Round,7478,8358,Nacional,Liverpool Montevideo,0.0,1.0,0.0,1.0,Ended
+4883386,617,2026-10-31T13:00:00Z,2026,Round,7087,8618,Racing Club Montevideo,Cerro Largo,3.0,1.0,3.0,1.0,Ended
+4883385,617,2026-10-31T16:00:00Z,2026,Round,7477,10193,Cerro,Central Espanol,1.0,2.0,1.0,2.0,Ended
+4883384,617,2026-10-31T19:30:00Z,2026,Round,7766,8614,Peñarol,Montevideo Wanderers,1.0,1.0,1.0,1.0,Ended
+4883382,617,2026-11-01T13:00:00Z,2026,Round,10191,7639,Progreso,Defensor Sporting,0.0,2.0,0.0,2.0,Ended
+4883383,617,2026-11-01T16:00:00Z,2026,Round,12673,12675,Boston River,Montevideo City Torque,1.0,2.0,1.0,2.0,Ended
+4883379,617,2026-11-01T19:30:00Z,2026,Round,8611,7478,Danubio FC,Nacional,1.0,2.0,1.0,2.0,Ended
+4883381,617,2026-11-01T23:00:00Z,2026,Round,8358,10192,Liverpool Montevideo,Juventud,2.0,0.0,2.0,0.0,Ended
+4883380,617,2026-11-02T23:00:00Z,2026,Round,51522,14062,Albion,Deportivo Maldonado,0.0,0.0,0.0,0.0,Ended
+4890145,617,2026-11-12T23:00:00Z,2026,Round,8618,10191,Cerro Largo,Progreso,2.0,2.0,2.0,2.0,Ended
+4890149,617,2026-11-13T19:30:00Z,2026,Round,12675,7087,Montevideo City Torque,Racing Club Montevideo,2.0,2.0,2.0,2.0,Ended
+4890144,617,2026-11-14T13:00:00Z,2026,Round,10193,12673,Central Espanol,Boston River,1.0,0.0,1.0,0.0,Ended
+4890143,617,2026-11-14T19:30:00Z,2026,Round,14062,7477,Deportivo Maldonado,Cerro,0.0,1.0,0.0,1.0,Ended
+4890148,617,2026-11-14T23:00:00Z,2026,Round,7478,51522,Nacional,Albion,1.0,1.0,1.0,1.0,Ended
+4890147,617,2026-11-15T19:30:00Z,2026,Round,8611,8358,Danubio FC,Liverpool Montevideo,1.0,2.0,1.0,2.0,Ended
+4890146,617,2026-11-15T23:00:00Z,2026,Round,7639,7766,Defensor Sporting,Peñarol,1.0,1.0,1.0,1.0,Ended
+4890142,617,2026-11-16T23:00:00Z,2026,Round,8614,10192,Montevideo Wanderers,Juventud,2.0,1.0,2.0,1.0,Ended
+4894925,617,2026-11-19T19:30:00Z,2026,Round,12673,14062,Boston River,Deportivo Maldonado,1.0,0.0,1.0,0.0,Ended
+4894924,617,2026-11-19T19:30:00Z,2026,Round,10191,12675,Progreso,Montevideo City Torque,1.0,1.0,1.0,1.0,Ended
+4894923,617,2026-11-19T19:30:00Z,2026,Round,7766,8618,Peñarol,Cerro Largo,3.0,0.0,3.0,0.0,Ended
+4894920,617,2026-11-20T19:30:00Z,2026,Round,7087,10193,Racing Club Montevideo,Central Espanol,1.0,0.0,1.0,0.0,Ended
+4894921,617,2026-11-20T19:30:00Z,2026,Round,8358,8614,Liverpool Montevideo,Montevideo Wanderers,0.0,2.0,0.0,2.0,Ended
+4894922,617,2026-11-20T19:30:00Z,2026,Round,7477,7478,Cerro,Nacional,2.0,0.0,2.0,0.0,Ended
+4894919,617,2026-11-23T19:30:00Z,2026,Round,10192,7639,Juventud,Defensor Sporting,0.0,1.0,0.0,1.0,Ended
+4894918,617,2026-11-23T22:30:00Z,2026,Round,51522,8611,Albion,Danubio FC,1.0,1.0,1.0,1.0,Ended
+4896541,617,2026-11-27T23:30:00Z,2026,Round,8358,7087,Liverpool Montevideo,Racing Club Montevideo,2.0,2.0,2.0,2.0,After Penalties
+4902473,617,2026-12-03T23:00:00Z,2026,Round,8358,7766,Liverpool Montevideo,Peñarol,1.0,1.0,1.0,1.0,Ended
+4902474,617,2026-12-06T22:00:00Z,2026,Round,7766,8358,Peñarol,Liverpool Montevideo,1.0,0.0,1.0,0.0,Ended

@@ -1,0 +1,613 @@
+game_id,comp_id,fecha,temporada,ronda,home_id,away_id,home,away,hg,ag,hg90,ag90,estado
+4171263,153,2025-01-31T17:00:00Z,2024,Round,2233,13461,GKS Katowice,Stal Mielec,1.0,0.0,1.0,0.0,Ended
+4171266,153,2025-01-31T19:30:00Z,2024,Round,2211,2222,Lech Poznan,Widzew Lodz,4.0,1.0,4.0,1.0,Ended
+4171269,153,2025-02-01T13:45:00Z,2024,Round,2235,2224,Motor Lublin,Lechia Gdansk,1.0,1.0,1.0,1.0,Ended
+4171262,153,2025-02-01T16:30:00Z,2024,Round,2215,13058,Cracovia Krakow,Rakow Czestochowa,0.0,0.0,0.0,0.0,Ended
+4171268,153,2025-02-01T19:15:00Z,2024,Round,6016,2213,Pogon,Zaglebie Lubin,1.0,0.0,1.0,0.0,Ended
+4171264,153,2025-02-02T11:15:00Z,2024,Round,2214,12378,Gornik Zabrze,Puszcza Niepolomice,1.0,1.0,1.0,1.0,Ended
+4171265,153,2025-02-02T13:45:00Z,2024,Round,2220,12384,Jagiellonia,Radomiak Radom,5.0,0.0,5.0,0.0,Ended
+4171267,153,2025-02-02T16:30:00Z,2024,Round,2209,2212,Legia Warszawa,Korona Kielce,1.0,1.0,1.0,1.0,Ended
+4171270,153,2025-02-03T18:00:00Z,2024,Round,2227,2226,Slask Wroclaw,Piast Gliwice,1.0,3.0,1.0,3.0,Ended
+4171278,153,2025-02-07T17:00:00Z,2024,Round,13461,2220,Stal Mielec,Jagiellonia,2.0,1.0,2.0,1.0,Ended
+4171274,153,2025-02-07T19:30:00Z,2024,Round,6016,2214,Pogon,Gornik Zabrze,3.0,0.0,3.0,0.0,Ended
+4171276,153,2025-02-08T13:45:00Z,2024,Round,12384,2227,Radomiak Radom,Slask Wroclaw,1.0,1.0,1.0,1.0,Ended
+4171277,153,2025-02-08T16:30:00Z,2024,Round,13058,2233,Rakow Czestochowa,GKS Katowice,1.0,2.0,1.0,2.0,Ended
+4171273,153,2025-02-08T19:15:00Z,2024,Round,2226,2209,Piast Gliwice,Legia Warszawa,1.0,0.0,1.0,0.0,Ended
+4171271,153,2025-02-09T11:15:00Z,2024,Round,2212,2235,Korona Kielce,Motor Lublin,1.0,0.0,1.0,0.0,Ended
+4171279,153,2025-02-09T13:45:00Z,2024,Round,2222,2215,Widzew Lodz,Cracovia Krakow,1.0,1.0,1.0,1.0,Ended
+4171272,153,2025-02-09T16:30:00Z,2024,Round,2224,2211,Lechia Gdansk,Lech Poznan,1.0,0.0,1.0,0.0,Ended
+4171275,153,2025-02-10T18:00:00Z,2024,Round,12378,2213,Puszcza Niepolomice,Zaglebie Lubin,1.0,2.0,1.0,2.0,Ended
+4171280,153,2025-02-14T17:00:00Z,2024,Round,2215,2212,Cracovia Krakow,Korona Kielce,1.0,1.0,1.0,1.0,Ended
+4171285,153,2025-02-14T19:30:00Z,2024,Round,2211,13058,Lech Poznan,Rakow Czestochowa,0.0,1.0,0.0,1.0,Ended
+4171288,153,2025-02-15T13:45:00Z,2024,Round,2227,2222,Slask Wroclaw,Widzew Lodz,3.0,0.0,3.0,0.0,Ended
+4171282,153,2025-02-15T16:30:00Z,2024,Round,2214,12384,Gornik Zabrze,Radomiak Radom,3.0,2.0,3.0,2.0,Ended
+4171286,153,2025-02-15T19:15:00Z,2024,Round,2209,12378,Legia Warszawa,Puszcza Niepolomice,2.0,0.0,2.0,0.0,Ended
+4171287,153,2025-02-16T11:15:00Z,2024,Round,13461,6016,Stal Mielec,Pogon,1.0,2.0,1.0,2.0,Ended
+4171281,153,2025-02-16T13:45:00Z,2024,Round,2233,2226,GKS Katowice,Piast Gliwice,0.0,0.0,0.0,0.0,Ended
+4171283,153,2025-02-16T16:30:00Z,2024,Round,2220,2235,Jagiellonia,Motor Lublin,3.0,0.0,3.0,0.0,Ended
+4171284,153,2025-02-17T18:00:00Z,2024,Round,2213,2224,Zaglebie Lubin,Lechia Gdansk,1.0,3.0,1.0,3.0,Ended
+4171294,153,2025-02-21T17:00:00Z,2024,Round,2226,13461,Piast Gliwice,Stal Mielec,2.0,2.0,2.0,2.0,Ended
+4171297,153,2025-02-21T19:30:00Z,2024,Round,13058,2214,Rakow Czestochowa,Gornik Zabrze,1.0,0.0,1.0,0.0,Ended
+4171290,153,2025-02-22T13:45:00Z,2024,Round,2212,2227,Korona Kielce,Slask Wroclaw,2.0,0.0,2.0,0.0,Ended
+4171296,153,2025-02-22T16:30:00Z,2024,Round,2222,6016,Widzew Lodz,Pogon,0.0,4.0,0.0,4.0,Ended
+4171295,153,2025-02-22T19:15:00Z,2024,Round,12384,2209,Radomiak Radom,Legia Warszawa,3.0,1.0,3.0,1.0,Ended
+4171292,153,2025-02-23T11:15:00Z,2024,Round,2224,12378,Lechia Gdansk,Puszcza Niepolomice,0.0,2.0,0.0,2.0,Ended
+4171289,153,2025-02-23T13:45:00Z,2024,Round,2215,2220,Cracovia Krakow,Jagiellonia,2.0,2.0,2.0,2.0,Ended
+4171291,153,2025-02-23T16:30:00Z,2024,Round,2211,2213,Lech Poznan,Zaglebie Lubin,3.0,1.0,3.0,1.0,Ended
+4171293,153,2025-02-24T18:00:00Z,2024,Round,2235,2233,Motor Lublin,GKS Katowice,3.0,2.0,3.0,2.0,Ended
+4171303,153,2025-02-28T17:00:00Z,2024,Round,12384,2222,Radomiak Radom,Widzew Lodz,1.0,1.0,1.0,1.0,Ended
+4171298,153,2025-02-28T19:30:00Z,2024,Round,2214,2215,Gornik Zabrze,Cracovia Krakow,0.0,1.0,0.0,1.0,Ended
+4171306,153,2025-03-01T13:45:00Z,2024,Round,13461,2212,Stal Mielec,Korona Kielce,0.0,1.0,0.0,1.0,Ended
+4171302,153,2025-03-01T16:30:00Z,2024,Round,6016,2211,Pogon,Lech Poznan,0.0,3.0,0.0,3.0,Ended
+4171300,153,2025-03-01T19:15:00Z,2024,Round,2213,2226,Zaglebie Lubin,Piast Gliwice,0.0,1.0,0.0,1.0,Ended
+4171304,153,2025-03-02T11:15:00Z,2024,Round,12378,2235,Puszcza Niepolomice,Motor Lublin,0.0,1.0,0.0,1.0,Ended
+4171301,153,2025-03-02T13:45:00Z,2024,Round,2209,2227,Legia Warszawa,Slask Wroclaw,3.0,1.0,3.0,1.0,Ended
+4171299,153,2025-03-02T16:30:00Z,2024,Round,2220,2233,Jagiellonia,GKS Katowice,1.0,0.0,1.0,0.0,Ended
+4171305,153,2025-03-03T18:00:00Z,2024,Round,13058,2224,Rakow Czestochowa,Lechia Gdansk,3.0,1.0,3.0,1.0,Ended
+4171309,153,2025-03-07T17:00:00Z,2024,Round,2212,12378,Korona Kielce,Puszcza Niepolomice,2.0,1.0,2.0,1.0,Ended
+4171314,153,2025-03-07T19:30:00Z,2024,Round,2227,6016,Slask Wroclaw,Pogon,1.0,1.0,1.0,1.0,Ended
+4171307,153,2025-03-08T13:45:00Z,2024,Round,2215,12384,Cracovia Krakow,Radomiak Radom,1.0,2.0,1.0,2.0,Ended
+4171313,153,2025-03-08T16:30:00Z,2024,Round,2226,13058,Piast Gliwice,Rakow Czestochowa,0.0,3.0,0.0,3.0,Ended
+4171310,153,2025-03-08T19:15:00Z,2024,Round,2211,13461,Lech Poznan,Stal Mielec,3.0,1.0,3.0,1.0,Ended
+4171308,153,2025-03-09T11:15:00Z,2024,Round,2233,2213,GKS Katowice,Zaglebie Lubin,1.0,0.0,1.0,0.0,Ended
+4171311,153,2025-03-09T13:45:00Z,2024,Round,2224,2214,Lechia Gdansk,Gornik Zabrze,1.0,2.0,1.0,2.0,Ended
+4171315,153,2025-03-09T16:30:00Z,2024,Round,2222,2220,Widzew Lodz,Jagiellonia,0.0,1.0,0.0,1.0,Ended
+4171312,153,2025-03-10T18:00:00Z,2024,Round,2235,2209,Motor Lublin,Legia Warszawa,3.0,3.0,3.0,3.0,Ended
+4171321,153,2025-03-14T17:00:00Z,2024,Round,12384,2224,Radomiak Radom,Lechia Gdansk,2.0,1.0,2.0,1.0,Ended
+4171319,153,2025-03-14T19:30:00Z,2024,Round,6016,2215,Pogon,Cracovia Krakow,5.0,2.0,5.0,2.0,Ended
+4171323,153,2025-03-15T13:45:00Z,2024,Round,13461,2227,Stal Mielec,Slask Wroclaw,1.0,4.0,1.0,4.0,Ended
+4171316,153,2025-03-15T16:30:00Z,2024,Round,2214,2235,Gornik Zabrze,Motor Lublin,4.0,0.0,4.0,0.0,Ended
+4171324,153,2025-03-15T19:15:00Z,2024,Round,2222,2233,Widzew Lodz,GKS Katowice,1.0,0.0,1.0,0.0,Ended
+4171320,153,2025-03-16T11:15:00Z,2024,Round,12378,2226,Puszcza Niepolomice,Piast Gliwice,2.0,1.0,2.0,1.0,Ended
+4171318,153,2025-03-16T13:45:00Z,2024,Round,2213,2212,Zaglebie Lubin,Korona Kielce,1.0,1.0,1.0,1.0,Ended
+4171322,153,2025-03-16T16:30:00Z,2024,Round,13058,2209,Rakow Czestochowa,Legia Warszawa,3.0,2.0,3.0,2.0,Ended
+4171317,153,2025-03-16T19:15:00Z,2024,Round,2220,2211,Jagiellonia,Lech Poznan,2.0,1.0,2.0,1.0,Ended
+4171332,153,2025-03-28T17:00:00Z,2024,Round,2226,2222,Piast Gliwice,Widzew Lodz,0.0,2.0,0.0,2.0,Ended
+4171330,153,2025-03-28T19:30:00Z,2024,Round,2209,6016,Legia Warszawa,Pogon,0.0,0.0,0.0,0.0,Ended
+4171325,153,2025-03-29T13:45:00Z,2024,Round,2215,12378,Cracovia Krakow,Puszcza Niepolomice,3.0,1.0,3.0,1.0,Ended
+4171329,153,2025-03-29T16:30:00Z,2024,Round,2224,2220,Lechia Gdansk,Jagiellonia,1.0,0.0,1.0,0.0,Ended
+4171333,153,2025-03-29T19:15:00Z,2024,Round,2227,2211,Slask Wroclaw,Lech Poznan,3.0,1.0,3.0,1.0,Ended
+4171328,153,2025-03-30T10:15:00Z,2024,Round,2212,12384,Korona Kielce,Radomiak Radom,1.0,3.0,1.0,3.0,Ended
+4171331,153,2025-03-30T12:45:00Z,2024,Round,2235,13461,Motor Lublin,Stal Mielec,4.0,1.0,4.0,1.0,Ended
+4171326,153,2025-03-30T15:30:00Z,2024,Round,2233,2214,GKS Katowice,Gornik Zabrze,2.0,1.0,2.0,1.0,Ended
+4171327,153,2025-03-31T17:00:00Z,2024,Round,2213,13058,Zaglebie Lubin,Rakow Czestochowa,0.0,2.0,0.0,2.0,Ended
+4171340,153,2025-04-04T16:00:00Z,2024,Round,13461,2215,Stal Mielec,Cracovia Krakow,1.0,1.0,1.0,1.0,Ended
+4171341,153,2025-04-04T18:30:00Z,2024,Round,2222,2224,Widzew Lodz,Lechia Gdansk,2.0,0.0,2.0,0.0,Ended
+4171339,153,2025-04-05T12:45:00Z,2024,Round,12384,2213,Radomiak Radom,Zaglebie Lubin,0.0,1.0,0.0,1.0,Ended
+4171342,153,2025-04-05T15:30:00Z,2024,Round,2227,2235,Slask Wroclaw,Motor Lublin,1.0,1.0,1.0,1.0,Ended
+4171337,153,2025-04-05T18:15:00Z,2024,Round,2211,2212,Lech Poznan,Korona Kielce,2.0,0.0,2.0,0.0,Ended
+4171335,153,2025-04-06T10:15:00Z,2024,Round,2220,2226,Jagiellonia,Piast Gliwice,1.0,1.0,1.0,1.0,Ended
+4171334,153,2025-04-06T12:45:00Z,2024,Round,2214,2209,Gornik Zabrze,Legia Warszawa,1.0,2.0,1.0,2.0,Ended
+4171336,153,2025-04-06T15:30:00Z,2024,Round,6016,2233,Pogon,GKS Katowice,4.0,0.0,4.0,0.0,Ended
+4171338,153,2025-04-07T17:00:00Z,2024,Round,12378,13058,Puszcza Niepolomice,Rakow Czestochowa,1.0,1.0,1.0,1.0,Ended
+4171345,153,2025-04-11T16:00:00Z,2024,Round,2213,2214,Zaglebie Lubin,Gornik Zabrze,2.0,1.0,2.0,1.0,Ended
+4171346,153,2025-04-11T18:30:00Z,2024,Round,2212,2222,Korona Kielce,Widzew Lodz,2.0,1.0,2.0,1.0,Ended
+4171344,153,2025-04-12T12:45:00Z,2024,Round,2233,12378,GKS Katowice,Puszcza Niepolomice,3.0,1.0,3.0,1.0,Ended
+4171343,153,2025-04-12T15:30:00Z,2024,Round,2215,2227,Cracovia Krakow,Slask Wroclaw,2.0,4.0,2.0,4.0,Ended
+4171350,153,2025-04-12T18:15:00Z,2024,Round,13058,12384,Rakow Czestochowa,Radomiak Radom,2.0,1.0,2.0,1.0,Ended
+4171352,153,2025-04-13T12:45:00Z,2024,Round,2226,6016,Piast Gliwice,Pogon,2.0,1.0,2.0,1.0,Ended
+4171349,153,2025-04-13T15:30:00Z,2024,Round,2235,2211,Motor Lublin,Lech Poznan,1.0,2.0,1.0,2.0,Ended
+4171348,153,2025-04-13T18:15:00Z,2024,Round,2209,2220,Legia Warszawa,Jagiellonia,0.0,1.0,0.0,1.0,Ended
+4171347,153,2025-04-14T17:00:00Z,2024,Round,2224,13461,Lechia Gdansk,Stal Mielec,3.0,2.0,3.0,2.0,Ended
+4171355,153,2025-04-19T10:15:00Z,2024,Round,2226,2212,Piast Gliwice,Korona Kielce,1.0,1.0,1.0,1.0,Ended
+4171360,153,2025-04-19T12:45:00Z,2024,Round,2227,2233,Slask Wroclaw,GKS Katowice,0.0,2.0,0.0,2.0,Ended
+4171359,153,2025-04-19T15:30:00Z,2024,Round,2222,2235,Widzew Lodz,Motor Lublin,1.0,2.0,1.0,2.0,Ended
+4171357,153,2025-04-19T18:15:00Z,2024,Round,6016,13058,Pogon,Rakow Czestochowa,1.0,0.0,1.0,0.0,Ended
+4171356,153,2025-04-21T10:15:00Z,2024,Round,12378,12384,Puszcza Niepolomice,Radomiak Radom,2.0,2.0,2.0,2.0,Ended
+4171351,153,2025-04-21T12:45:00Z,2024,Round,2220,2213,Jagiellonia,Zaglebie Lubin,1.0,3.0,1.0,3.0,Ended
+4171354,153,2025-04-21T15:30:00Z,2024,Round,2209,2224,Legia Warszawa,Lechia Gdansk,2.0,1.0,2.0,1.0,Ended
+4171353,153,2025-04-21T18:15:00Z,2024,Round,2211,2215,Lech Poznan,Cracovia Krakow,2.0,1.0,2.0,1.0,Ended
+4171358,153,2025-04-22T17:00:00Z,2024,Round,13461,2214,Stal Mielec,Gornik Zabrze,0.0,0.0,0.0,0.0,Ended
+4171367,153,2025-04-25T16:00:00Z,2024,Round,12378,6016,Puszcza Niepolomice,Pogon,4.0,5.0,4.0,5.0,Ended
+4171369,153,2025-04-25T18:30:00Z,2024,Round,13058,2227,Rakow Czestochowa,Slask Wroclaw,3.0,0.0,3.0,0.0,Ended
+4171365,153,2025-04-26T12:45:00Z,2024,Round,2224,2226,Lechia Gdansk,Piast Gliwice,3.0,1.0,3.0,1.0,Ended
+4171366,153,2025-04-26T15:30:00Z,2024,Round,2235,2215,Motor Lublin,Cracovia Krakow,0.0,1.0,0.0,1.0,Ended
+4171361,153,2025-04-26T18:15:00Z,2024,Round,2233,2209,GKS Katowice,Legia Warszawa,1.0,3.0,1.0,3.0,Ended
+4171364,153,2025-04-27T10:15:00Z,2024,Round,2212,2220,Korona Kielce,Jagiellonia,3.0,1.0,3.0,1.0,Ended
+4171362,153,2025-04-27T12:45:00Z,2024,Round,2214,2222,Gornik Zabrze,Widzew Lodz,0.0,0.0,0.0,0.0,Ended
+4171368,153,2025-04-27T15:30:00Z,2024,Round,12384,2211,Radomiak Radom,Lech Poznan,2.0,2.0,2.0,2.0,Ended
+4171363,153,2025-04-28T17:00:00Z,2024,Round,2213,13461,Zaglebie Lubin,Stal Mielec,2.0,2.0,2.0,2.0,Ended
+4171376,153,2025-05-03T12:45:00Z,2024,Round,13461,13058,Stal Mielec,Rakow Czestochowa,0.0,2.0,0.0,2.0,Ended
+4171378,153,2025-05-03T15:30:00Z,2024,Round,2227,2213,Slask Wroclaw,Zaglebie Lubin,3.0,1.0,3.0,1.0,Ended
+4171373,153,2025-05-03T18:15:00Z,2024,Round,2211,12378,Lech Poznan,Puszcza Niepolomice,8.0,1.0,8.0,1.0,Ended
+4171374,153,2025-05-04T10:15:00Z,2024,Round,2226,12384,Piast Gliwice,Radomiak Radom,0.0,0.0,0.0,0.0,Ended
+4171370,153,2025-05-04T12:45:00Z,2024,Round,2215,2224,Cracovia Krakow,Lechia Gdansk,0.0,2.0,0.0,2.0,Ended
+4171371,153,2025-05-04T15:30:00Z,2024,Round,2220,2214,Jagiellonia,Gornik Zabrze,1.0,1.0,1.0,1.0,Ended
+4171372,153,2025-05-05T17:00:00Z,2024,Round,2212,2233,Korona Kielce,GKS Katowice,2.0,1.0,2.0,1.0,Ended
+4171384,153,2025-05-09T16:00:00Z,2024,Round,2235,2226,Motor Lublin,Piast Gliwice,1.0,4.0,1.0,4.0,Ended
+4171380,153,2025-05-09T18:30:00Z,2024,Round,2214,2227,Gornik Zabrze,Slask Wroclaw,2.0,0.0,2.0,0.0,Ended
+4171386,153,2025-05-10T12:45:00Z,2024,Round,12384,6016,Radomiak Radom,Pogon,2.0,0.0,2.0,0.0,Ended
+4171381,153,2025-05-10T15:30:00Z,2024,Round,2213,2222,Zaglebie Lubin,Widzew Lodz,2.0,1.0,2.0,1.0,Ended
+4171387,153,2025-05-10T18:15:00Z,2024,Round,13058,2220,Rakow Czestochowa,Jagiellonia,1.0,2.0,1.0,2.0,Ended
+4171382,153,2025-05-11T10:15:00Z,2024,Round,2224,2212,Lechia Gdansk,Korona Kielce,3.0,2.0,3.0,2.0,Ended
+4171379,153,2025-05-11T12:45:00Z,2024,Round,2233,2215,GKS Katowice,Cracovia Krakow,2.0,1.0,2.0,1.0,Ended
+4171383,153,2025-05-11T15:30:00Z,2024,Round,2209,2211,Legia Warszawa,Lech Poznan,0.0,1.0,0.0,1.0,Ended
+4171385,153,2025-05-12T17:00:00Z,2024,Round,12378,13461,Puszcza Niepolomice,Stal Mielec,2.0,3.0,2.0,3.0,Ended
+4171375,153,2025-05-14T18:30:00Z,2024,Round,6016,2235,Pogon,Motor Lublin,3.0,0.0,3.0,0.0,Ended
+4171377,153,2025-05-15T18:30:00Z,2024,Round,2222,2209,Widzew Lodz,Legia Warszawa,0.0,2.0,0.0,2.0,Ended
+4171394,153,2025-05-16T16:00:00Z,2024,Round,13461,12384,Stal Mielec,Radomiak Radom,2.0,2.0,2.0,2.0,Ended
+4171396,153,2025-05-16T18:30:00Z,2024,Round,2227,2220,Slask Wroclaw,Jagiellonia,1.0,1.0,1.0,1.0,Ended
+4171393,153,2025-05-17T12:45:00Z,2024,Round,6016,2224,Pogon,Lechia Gdansk,3.0,3.0,3.0,3.0,Ended
+4171392,153,2025-05-17T15:30:00Z,2024,Round,2226,2214,Piast Gliwice,Gornik Zabrze,2.0,0.0,2.0,0.0,Ended
+4171389,153,2025-05-17T18:15:00Z,2024,Round,2212,13058,Korona Kielce,Rakow Czestochowa,1.0,1.0,1.0,1.0,Ended
+4171391,153,2025-05-18T10:15:00Z,2024,Round,2235,2213,Motor Lublin,Zaglebie Lubin,1.0,0.0,1.0,0.0,Ended
+4171388,153,2025-05-18T12:45:00Z,2024,Round,2215,2209,Cracovia Krakow,Legia Warszawa,3.0,1.0,3.0,1.0,Ended
+4171390,153,2025-05-18T15:30:00Z,2024,Round,2233,2211,GKS Katowice,Lech Poznan,2.0,2.0,2.0,2.0,Ended
+4171395,153,2025-05-19T17:00:00Z,2024,Round,2222,12378,Widzew Lodz,Puszcza Niepolomice,2.0,0.0,2.0,0.0,Ended
+4171405,153,2025-05-24T15:30:00Z,2024,Round,13058,2222,Rakow Czestochowa,Widzew Lodz,2.0,1.0,2.0,1.0,Ended
+4171403,153,2025-05-24T15:30:00Z,2024,Round,12378,2227,Puszcza Niepolomice,Slask Wroclaw,1.0,1.0,1.0,1.0,Ended
+4171402,153,2025-05-24T15:30:00Z,2024,Round,2209,13461,Legia Warszawa,Stal Mielec,2.0,2.0,2.0,2.0,Ended
+4171401,153,2025-05-24T15:30:00Z,2024,Round,2224,2233,Lechia Gdansk,GKS Katowice,2.0,3.0,2.0,3.0,Ended
+4171404,153,2025-05-24T15:30:00Z,2024,Round,12384,2235,Radomiak Radom,Motor Lublin,2.0,3.0,2.0,3.0,Ended
+4171399,153,2025-05-24T15:30:00Z,2024,Round,2213,2215,Zaglebie Lubin,Cracovia Krakow,1.0,2.0,1.0,2.0,Ended
+4171398,153,2025-05-24T15:30:00Z,2024,Round,2220,6016,Jagiellonia,Pogon,1.0,1.0,1.0,1.0,Ended
+4171397,153,2025-05-24T15:30:00Z,2024,Round,2214,2212,Gornik Zabrze,Korona Kielce,1.0,1.0,1.0,1.0,Ended
+4171400,153,2025-05-24T15:30:00Z,2024,Round,2211,2226,Lech Poznan,Piast Gliwice,1.0,0.0,1.0,0.0,Ended
+4445682,153,2025-07-18T16:00:00Z,2025,Round,2220,7556,Jagiellonia,Termalica Nieciecza,0.0,4.0,0.0,4.0,Ended
+4445683,153,2025-07-18T18:30:00Z,2025,Round,2211,2215,Lech Poznan,Cracovia Krakow,1.0,4.0,1.0,4.0,Ended
+4445687,153,2025-07-19T12:45:00Z,2025,Round,2222,2213,Widzew Lodz,Zaglebie Lubin,1.0,0.0,1.0,0.0,Ended
+4447063,153,2025-07-19T15:30:00Z,2025,Round,2231,2212,Wisla Plock,Korona Kielce,2.0,0.0,2.0,0.0,Ended
+4445684,153,2025-07-19T18:15:00Z,2025,Round,2233,13058,GKS Katowice,Rakow Czestochowa,0.0,1.0,0.0,1.0,Ended
+4445686,153,2025-07-20T12:45:00Z,2025,Round,2214,2224,Gornik Zabrze,Lechia Gdansk,2.0,1.0,2.0,1.0,Ended
+4445688,153,2025-07-20T15:30:00Z,2025,Round,2235,2225,Motor Lublin,Arka Gdynia,1.0,0.0,1.0,0.0,Ended
+4445685,153,2025-07-20T18:15:00Z,2025,Round,12384,6016,Radomiak Radom,Pogon,5.0,1.0,5.0,1.0,Ended
+4445677,153,2025-07-25T16:00:00Z,2025,Round,2215,7556,Cracovia Krakow,Termalica Nieciecza,2.0,0.0,2.0,0.0,Ended
+4445681,153,2025-07-25T18:30:00Z,2025,Round,2225,12384,Arka Gdynia,Radomiak Radom,1.0,1.0,1.0,1.0,Ended
+4445674,153,2025-07-26T12:45:00Z,2025,Round,2226,2214,Piast Gliwice,Gornik Zabrze,0.0,1.0,0.0,1.0,Ended
+4445679,153,2025-07-26T15:30:00Z,2025,Round,6016,2235,Pogon,Motor Lublin,4.0,1.0,4.0,1.0,Ended
+4445680,153,2025-07-26T18:15:00Z,2025,Round,2224,2211,Lechia Gdansk,Lech Poznan,3.0,4.0,3.0,4.0,Ended
+4447097,153,2025-07-27T12:45:00Z,2025,Round,13058,2231,Rakow Czestochowa,Wisla Plock,1.0,2.0,1.0,2.0,Ended
+4445675,153,2025-07-27T15:30:00Z,2025,Round,2220,2222,Jagiellonia,Widzew Lodz,3.0,2.0,3.0,2.0,Ended
+4445678,153,2025-07-27T18:15:00Z,2025,Round,2212,2209,Korona Kielce,Legia Warszawa,0.0,2.0,0.0,2.0,Ended
+4445676,153,2025-07-28T17:00:00Z,2025,Round,2233,2213,GKS Katowice,Zaglebie Lubin,2.0,2.0,2.0,2.0,Ended
+4445670,153,2025-08-01T16:00:00Z,2025,Round,2213,2212,Zaglebie Lubin,Korona Kielce,1.0,1.0,1.0,1.0,Ended
+4447096,153,2025-08-01T18:30:00Z,2025,Round,2231,2226,Wisla Plock,Piast Gliwice,2.0,0.0,2.0,0.0,Ended
+4445673,153,2025-08-02T12:45:00Z,2025,Round,7556,6016,Termalica Nieciecza,Pogon,1.0,1.0,1.0,1.0,Ended
+4445666,153,2025-08-02T15:30:00Z,2025,Round,2222,2233,Widzew Lodz,GKS Katowice,3.0,0.0,3.0,0.0,Ended
+4445667,153,2025-08-02T18:15:00Z,2025,Round,2211,2214,Lech Poznan,Gornik Zabrze,2.0,1.0,2.0,1.0,Ended
+4445668,153,2025-08-03T12:45:00Z,2025,Round,2215,2224,Cracovia Krakow,Lechia Gdansk,2.0,2.0,2.0,2.0,Ended
+4445669,153,2025-08-03T15:30:00Z,2025,Round,12384,13058,Radomiak Radom,Rakow Czestochowa,3.0,1.0,3.0,1.0,Ended
+4445672,153,2025-08-03T18:15:00Z,2025,Round,2209,2225,Legia Warszawa,Arka Gdynia,0.0,0.0,0.0,0.0,Ended
+4445661,153,2025-08-08T16:00:00Z,2025,Round,2212,12384,Korona Kielce,Radomiak Radom,3.0,0.0,3.0,0.0,Ended
+4445662,153,2025-08-08T18:30:00Z,2025,Round,2214,7556,Gornik Zabrze,Termalica Nieciecza,0.0,1.0,0.0,1.0,Ended
+4445665,153,2025-08-09T15:30:00Z,2025,Round,2225,6016,Arka Gdynia,Pogon,2.0,1.0,2.0,1.0,Ended
+4447095,153,2025-08-09T18:15:00Z,2025,Round,2222,2231,Widzew Lodz,Wisla Plock,1.0,1.0,1.0,1.0,Ended
+4445659,153,2025-08-10T15:30:00Z,2025,Round,2220,2215,Jagiellonia,Cracovia Krakow,5.0,2.0,5.0,2.0,Ended
+4445664,153,2025-08-10T18:15:00Z,2025,Round,2209,2233,Legia Warszawa,GKS Katowice,3.0,1.0,3.0,1.0,Ended
+4445663,153,2025-08-11T17:00:00Z,2025,Round,2224,2235,Lechia Gdansk,Motor Lublin,3.0,3.0,3.0,3.0,Ended
+4445655,153,2025-08-15T16:00:00Z,2025,Round,2213,2224,Zaglebie Lubin,Lechia Gdansk,6.0,2.0,6.0,2.0,Ended
+4445652,153,2025-08-15T18:30:00Z,2025,Round,2215,2222,Cracovia Krakow,Widzew Lodz,1.0,0.0,1.0,0.0,Ended
+4445656,153,2025-08-16T12:45:00Z,2025,Round,2235,2226,Motor Lublin,Piast Gliwice,0.0,0.0,0.0,0.0,Ended
+4445651,153,2025-08-16T15:30:00Z,2025,Round,2233,2225,GKS Katowice,Arka Gdynia,4.0,1.0,4.0,1.0,Ended
+4445650,153,2025-08-16T18:15:00Z,2025,Round,2211,2212,Lech Poznan,Korona Kielce,1.0,1.0,1.0,1.0,Ended
+4445653,153,2025-08-17T15:30:00Z,2025,Round,6016,2214,Pogon,Gornik Zabrze,0.0,3.0,0.0,3.0,Ended
+4445654,153,2025-08-17T15:30:00Z,2025,Round,12384,2220,Radomiak Radom,Jagiellonia,1.0,2.0,1.0,2.0,Ended
+4445657,153,2025-08-17T18:15:00Z,2025,Round,7556,13058,Termalica Nieciecza,Rakow Czestochowa,2.0,3.0,2.0,3.0,Ended
+4447094,153,2025-08-17T18:15:00Z,2025,Round,2231,2209,Wisla Plock,Legia Warszawa,1.0,0.0,1.0,0.0,Ended
+4445646,153,2025-08-22T16:00:00Z,2025,Round,12384,7556,Radomiak Radom,Termalica Nieciecza,1.0,1.0,1.0,1.0,Ended
+4445642,153,2025-08-22T18:30:00Z,2025,Round,2222,6016,Widzew Lodz,Pogon,1.0,2.0,1.0,2.0,Ended
+4445645,153,2025-08-23T15:30:00Z,2025,Round,2212,2235,Korona Kielce,Motor Lublin,2.0,0.0,2.0,0.0,Ended
+4445647,153,2025-08-23T18:15:00Z,2025,Round,2214,2233,Gornik Zabrze,GKS Katowice,3.0,0.0,3.0,0.0,Ended
+4445643,153,2025-08-24T12:45:00Z,2025,Round,2226,2215,Piast Gliwice,Cracovia Krakow,0.0,0.0,0.0,0.0,Ended
+4445648,153,2025-08-24T15:30:00Z,2025,Round,2224,2225,Lechia Gdansk,Arka Gdynia,1.0,0.0,1.0,0.0,Ended
+4447093,153,2025-08-25T17:00:00Z,2025,Round,2231,2213,Wisla Plock,Zaglebie Lubin,2.0,1.0,2.0,1.0,Ended
+4448682,153,2025-08-29T16:00:00Z,2025,Round,2225,2231,Arka Gdynia,Wisla Plock,1.0,0.0,1.0,0.0,Ended
+4445636,153,2025-08-29T18:30:00Z,2025,Round,2233,12384,GKS Katowice,Radomiak Radom,3.0,2.0,3.0,2.0,Ended
+4445641,153,2025-08-30T12:45:00Z,2025,Round,7556,2212,Termalica Nieciecza,Korona Kielce,1.0,3.0,1.0,3.0,Ended
+4445640,153,2025-08-30T15:30:00Z,2025,Round,2213,2226,Zaglebie Lubin,Piast Gliwice,2.0,2.0,2.0,2.0,Ended
+4445639,153,2025-08-30T18:15:00Z,2025,Round,2214,2235,Gornik Zabrze,Motor Lublin,0.0,1.0,0.0,1.0,Ended
+4445634,153,2025-08-31T15:30:00Z,2025,Round,2220,2224,Jagiellonia,Lechia Gdansk,2.0,0.0,2.0,0.0,Ended
+4445635,153,2025-08-31T15:30:00Z,2025,Round,2211,2222,Lech Poznan,Widzew Lodz,2.0,1.0,2.0,1.0,Ended
+4445638,153,2025-08-31T18:15:00Z,2025,Round,6016,13058,Pogon,Rakow Czestochowa,2.0,0.0,2.0,0.0,Ended
+4445637,153,2025-08-31T18:15:00Z,2025,Round,2215,2209,Cracovia Krakow,Legia Warszawa,2.0,1.0,2.0,1.0,Ended
+4445632,153,2025-09-12T16:00:00Z,2025,Round,2224,2233,Lechia Gdansk,GKS Katowice,2.0,0.0,2.0,0.0,Ended
+4445629,153,2025-09-12T18:30:00Z,2025,Round,2211,2213,Lech Poznan,Zaglebie Lubin,1.0,2.0,1.0,2.0,Ended
+4445630,153,2025-09-13T12:45:00Z,2025,Round,2212,6016,Korona Kielce,Pogon,1.0,0.0,1.0,0.0,Ended
+4445627,153,2025-09-13T18:15:00Z,2025,Round,2226,2220,Piast Gliwice,Jagiellonia,1.0,1.0,1.0,1.0,Ended
+4445631,153,2025-09-14T10:15:00Z,2025,Round,2235,7556,Motor Lublin,Termalica Nieciecza,1.0,1.0,1.0,1.0,Ended
+4445633,153,2025-09-14T12:45:00Z,2025,Round,2209,12384,Legia Warszawa,Radomiak Radom,4.0,1.0,4.0,1.0,Ended
+4445626,153,2025-09-14T15:30:00Z,2025,Round,2222,2225,Widzew Lodz,Arka Gdynia,2.0,0.0,2.0,0.0,Ended
+4445628,153,2025-09-15T17:00:00Z,2025,Round,13058,2214,Rakow Czestochowa,Gornik Zabrze,0.0,1.0,0.0,1.0,Ended
+4445619,153,2025-09-19T16:00:00Z,2025,Round,2233,2215,GKS Katowice,Cracovia Krakow,0.0,3.0,0.0,3.0,Ended
+4447091,153,2025-09-19T18:30:00Z,2025,Round,2231,2220,Wisla Plock,Jagiellonia,0.0,1.0,0.0,1.0,Ended
+4445621,153,2025-09-20T10:15:00Z,2025,Round,12384,2226,Radomiak Radom,Piast Gliwice,1.0,0.0,1.0,0.0,Ended
+4445625,153,2025-09-20T12:45:00Z,2025,Round,2225,2212,Arka Gdynia,Korona Kielce,0.0,0.0,0.0,0.0,Ended
+4445624,153,2025-09-20T15:30:00Z,2025,Round,7556,2211,Termalica Nieciecza,Lech Poznan,0.0,2.0,0.0,2.0,Ended
+4445618,153,2025-09-20T18:15:00Z,2025,Round,13058,2209,Rakow Czestochowa,Legia Warszawa,1.0,1.0,1.0,1.0,Ended
+4445623,153,2025-09-21T10:15:00Z,2025,Round,2213,2235,Zaglebie Lubin,Motor Lublin,2.0,2.0,2.0,2.0,Ended
+4445620,153,2025-09-21T12:45:00Z,2025,Round,6016,2224,Pogon,Lechia Gdansk,3.0,4.0,3.0,4.0,Ended
+4445622,153,2025-09-21T15:30:00Z,2025,Round,2214,2222,Gornik Zabrze,Widzew Lodz,3.0,2.0,3.0,2.0,Ended
+4445644,153,2025-09-24T16:45:00Z,2025,Round,13058,2211,Rakow Czestochowa,Lech Poznan,2.0,2.0,2.0,2.0,Ended
+4445649,153,2025-09-24T19:00:00Z,2025,Round,2209,2220,Legia Warszawa,Jagiellonia,0.0,0.0,0.0,0.0,Ended
+4447090,153,2025-09-26T18:30:00Z,2025,Round,2231,2233,Wisla Plock,GKS Katowice,1.0,1.0,1.0,1.0,Ended
+4445614,153,2025-09-27T12:45:00Z,2025,Round,2212,2224,Korona Kielce,Lechia Gdansk,3.0,0.0,3.0,0.0,Ended
+4445611,153,2025-09-27T15:30:00Z,2025,Round,2226,7556,Piast Gliwice,Termalica Nieciecza,4.0,2.0,4.0,2.0,Ended
+4445613,153,2025-09-27T18:15:00Z,2025,Round,2215,2214,Cracovia Krakow,Gornik Zabrze,1.0,1.0,1.0,1.0,Ended
+4445610,153,2025-09-28T10:15:00Z,2025,Round,2222,13058,Widzew Lodz,Rakow Czestochowa,0.0,1.0,0.0,1.0,Ended
+4445612,153,2025-09-28T12:45:00Z,2025,Round,2211,2220,Lech Poznan,Jagiellonia,2.0,2.0,2.0,2.0,Ended
+4445617,153,2025-09-28T15:30:00Z,2025,Round,2209,6016,Legia Warszawa,Pogon,1.0,0.0,1.0,0.0,Ended
+4445615,153,2025-09-29T16:00:00Z,2025,Round,2213,2225,Zaglebie Lubin,Arka Gdynia,4.0,0.0,4.0,0.0,Ended
+4445616,153,2025-09-29T18:30:00Z,2025,Round,2235,12384,Motor Lublin,Radomiak Radom,2.0,2.0,2.0,2.0,Ended
+4447089,153,2025-10-03T16:00:00Z,2025,Round,2224,2231,Lechia Gdansk,Wisla Plock,1.0,1.0,1.0,1.0,Ended
+4445605,153,2025-10-03T18:30:00Z,2025,Round,6016,2226,Pogon,Piast Gliwice,2.0,1.0,2.0,1.0,Ended
+4445608,153,2025-10-04T12:45:00Z,2025,Round,7556,2222,Termalica Nieciecza,Widzew Lodz,2.0,4.0,2.0,4.0,Ended
+4445606,153,2025-10-04T15:30:00Z,2025,Round,12384,2213,Radomiak Radom,Zaglebie Lubin,3.0,1.0,3.0,1.0,Ended
+4445609,153,2025-10-04T18:15:00Z,2025,Round,2225,2215,Arka Gdynia,Cracovia Krakow,2.0,1.0,2.0,1.0,Ended
+4445602,153,2025-10-05T10:15:00Z,2025,Round,2220,2212,Jagiellonia,Korona Kielce,3.0,1.0,3.0,1.0,Ended
+4445603,153,2025-10-05T12:45:00Z,2025,Round,13058,2235,Rakow Czestochowa,Motor Lublin,2.0,0.0,2.0,0.0,Ended
+4445604,153,2025-10-05T15:30:00Z,2025,Round,2233,2211,GKS Katowice,Lech Poznan,0.0,1.0,0.0,1.0,Ended
+4445607,153,2025-10-05T18:15:00Z,2025,Round,2214,2209,Gornik Zabrze,Legia Warszawa,3.0,1.0,3.0,1.0,Ended
+4445601,153,2025-10-17T16:00:00Z,2025,Round,2235,2233,Motor Lublin,GKS Katowice,2.0,5.0,2.0,5.0,Ended
+4445594,153,2025-10-17T18:30:00Z,2025,Round,2222,12384,Widzew Lodz,Radomiak Radom,3.0,2.0,3.0,2.0,Ended
+4445599,153,2025-10-18T12:45:00Z,2025,Round,2212,2214,Korona Kielce,Gornik Zabrze,1.0,1.0,1.0,1.0,Ended
+4445596,153,2025-10-18T15:30:00Z,2025,Round,2220,2225,Jagiellonia,Arka Gdynia,4.0,0.0,4.0,0.0,Ended
+4445598,153,2025-10-18T18:15:00Z,2025,Round,2215,13058,Cracovia Krakow,Rakow Czestochowa,2.0,0.0,2.0,0.0,Ended
+4445595,153,2025-10-19T10:15:00Z,2025,Round,2226,2224,Piast Gliwice,Lechia Gdansk,1.0,2.0,1.0,2.0,Ended
+4445597,153,2025-10-19T12:45:00Z,2025,Round,2211,6016,Lech Poznan,Pogon,2.0,2.0,2.0,2.0,Ended
+4445600,153,2025-10-19T15:30:00Z,2025,Round,2213,2209,Zaglebie Lubin,Legia Warszawa,3.0,1.0,3.0,1.0,Ended
+4448681,153,2025-10-20T17:00:00Z,2025,Round,2231,7556,Wisla Plock,Termalica Nieciecza,3.0,1.0,3.0,1.0,Ended
+4445592,153,2025-10-24T16:00:00Z,2025,Round,7556,2213,Termalica Nieciecza,Zaglebie Lubin,1.0,1.0,1.0,1.0,Ended
+4445590,153,2025-10-24T18:30:00Z,2025,Round,2235,2222,Motor Lublin,Widzew Lodz,3.0,0.0,3.0,0.0,Ended
+4445593,153,2025-10-25T12:45:00Z,2025,Round,2225,2226,Arka Gdynia,Piast Gliwice,2.0,1.0,2.0,1.0,Ended
+4445588,153,2025-10-25T15:30:00Z,2025,Round,6016,2215,Pogon,Cracovia Krakow,2.0,1.0,2.0,1.0,Ended
+4445587,153,2025-10-25T18:15:00Z,2025,Round,2233,2212,GKS Katowice,Korona Kielce,1.0,0.0,1.0,0.0,Ended
+4445586,153,2025-10-26T13:45:00Z,2025,Round,13058,2224,Rakow Czestochowa,Lechia Gdansk,2.0,1.0,2.0,1.0,Ended
+4445589,153,2025-10-26T16:30:00Z,2025,Round,2214,2220,Gornik Zabrze,Jagiellonia,2.0,1.0,2.0,1.0,Ended
+4445591,153,2025-10-26T19:15:00Z,2025,Round,2209,2211,Legia Warszawa,Lech Poznan,0.0,0.0,0.0,0.0,Ended
+4447088,153,2025-10-27T18:00:00Z,2025,Round,12384,2231,Radomiak Radom,Wisla Plock,1.0,1.0,1.0,1.0,Ended
+4445585,153,2025-10-31T17:00:00Z,2025,Round,7556,2233,Termalica Nieciecza,GKS Katowice,0.0,3.0,0.0,3.0,Ended
+4445579,153,2025-10-31T19:30:00Z,2025,Round,2226,2212,Piast Gliwice,Korona Kielce,0.0,0.0,0.0,0.0,Ended
+4445583,153,2025-11-02T11:15:00Z,2025,Round,2214,2225,Gornik Zabrze,Arka Gdynia,5.0,1.0,5.0,1.0,Ended
+4445581,153,2025-11-02T13:45:00Z,2025,Round,2211,2235,Lech Poznan,Motor Lublin,2.0,2.0,2.0,2.0,Ended
+4445580,153,2025-11-02T16:30:00Z,2025,Round,2220,13058,Jagiellonia,Rakow Czestochowa,1.0,2.0,1.0,2.0,Ended
+4445578,153,2025-11-02T19:15:00Z,2025,Round,2222,2209,Widzew Lodz,Legia Warszawa,1.0,1.0,1.0,1.0,Ended
+4445584,153,2025-11-03T17:00:00Z,2025,Round,2224,12384,Lechia Gdansk,Radomiak Radom,1.0,2.0,1.0,2.0,Ended
+4447087,153,2025-11-03T17:00:00Z,2025,Round,2231,6016,Wisla Plock,Pogon,2.0,0.0,2.0,0.0,Ended
+4445582,153,2025-11-03T19:30:00Z,2025,Round,2215,2213,Cracovia Krakow,Zaglebie Lubin,0.0,0.0,0.0,0.0,Ended
+4445573,153,2025-11-07T17:00:00Z,2025,Round,12384,2215,Radomiak Radom,Cracovia Krakow,3.0,0.0,3.0,0.0,Ended
+4445574,153,2025-11-07T19:30:00Z,2025,Round,2213,2214,Zaglebie Lubin,Gornik Zabrze,2.0,0.0,2.0,0.0,Ended
+4445575,153,2025-11-08T13:45:00Z,2025,Round,2224,2222,Lechia Gdansk,Widzew Lodz,2.0,1.0,2.0,1.0,Ended
+4447086,153,2025-11-08T16:30:00Z,2025,Round,2235,2231,Motor Lublin,Wisla Plock,1.0,1.0,1.0,1.0,Ended
+4445570,153,2025-11-08T19:15:00Z,2025,Round,2233,2226,GKS Katowice,Piast Gliwice,1.0,3.0,1.0,3.0,Ended
+4445571,153,2025-11-09T13:45:00Z,2025,Round,2212,13058,Korona Kielce,Rakow Czestochowa,1.0,4.0,1.0,4.0,Ended
+4445576,153,2025-11-09T13:45:00Z,2025,Round,2209,7556,Legia Warszawa,Termalica Nieciecza,1.0,2.0,1.0,2.0,Ended
+4445572,153,2025-11-09T16:30:00Z,2025,Round,6016,2220,Pogon,Jagiellonia,1.0,2.0,1.0,2.0,Ended
+4445577,153,2025-11-09T19:15:00Z,2025,Round,2225,2211,Arka Gdynia,Lech Poznan,3.0,1.0,3.0,1.0,Ended
+4445569,153,2025-11-21T17:00:00Z,2025,Round,7556,2225,Termalica Nieciecza,Arka Gdynia,2.0,0.0,2.0,0.0,Ended
+4447085,153,2025-11-21T19:30:00Z,2025,Round,2214,2231,Gornik Zabrze,Wisla Plock,1.0,1.0,1.0,1.0,Ended
+4445566,153,2025-11-22T13:45:00Z,2025,Round,2215,2235,Cracovia Krakow,Motor Lublin,1.0,2.0,1.0,2.0,Ended
+4445564,153,2025-11-22T16:30:00Z,2025,Round,13058,2226,Rakow Czestochowa,Piast Gliwice,1.0,3.0,1.0,3.0,Ended
+4445568,153,2025-11-22T19:15:00Z,2025,Round,2209,2224,Legia Warszawa,Lechia Gdansk,2.0,2.0,2.0,2.0,Ended
+4445565,153,2025-11-23T13:45:00Z,2025,Round,2211,12384,Lech Poznan,Radomiak Radom,4.0,1.0,4.0,1.0,Ended
+4445562,153,2025-11-23T16:30:00Z,2025,Round,2222,2212,Widzew Lodz,Korona Kielce,1.0,3.0,1.0,3.0,Ended
+4445567,153,2025-11-24T18:00:00Z,2025,Round,6016,2213,Pogon,Zaglebie Lubin,5.0,1.0,5.0,1.0,Ended
+4445554,153,2025-11-28T17:00:00Z,2025,Round,2226,2222,Piast Gliwice,Widzew Lodz,0.0,2.0,0.0,2.0,Ended
+4445557,153,2025-11-28T19:30:00Z,2025,Round,12384,2214,Radomiak Radom,Gornik Zabrze,4.0,0.0,4.0,0.0,Ended
+4445560,153,2025-11-29T13:45:00Z,2025,Round,2224,7556,Lechia Gdansk,Termalica Nieciecza,5.0,1.0,5.0,1.0,Ended
+4445556,153,2025-11-29T16:30:00Z,2025,Round,2212,2215,Korona Kielce,Cracovia Krakow,0.0,1.0,0.0,1.0,Ended
+4445555,153,2025-11-29T19:15:00Z,2025,Round,2233,6016,GKS Katowice,Pogon,2.0,0.0,2.0,0.0,Ended
+4445561,153,2025-11-30T13:45:00Z,2025,Round,2225,13058,Arka Gdynia,Rakow Czestochowa,1.0,4.0,1.0,4.0,Ended
+4445558,153,2025-11-30T16:30:00Z,2025,Round,2213,2220,Zaglebie Lubin,Jagiellonia,0.0,0.0,0.0,0.0,Ended
+4447084,153,2025-11-30T19:15:00Z,2025,Round,2231,2211,Wisla Plock,Lech Poznan,0.0,0.0,0.0,0.0,Ended
+4445559,153,2025-12-01T18:00:00Z,2025,Round,2235,2209,Motor Lublin,Legia Warszawa,1.0,1.0,1.0,1.0,Ended
+4447092,153,2025-12-04T16:00:00Z,2025,Round,2231,2215,Wisla Plock,Cracovia Krakow,0.0,0.0,0.0,0.0,Ended
+4445551,153,2025-12-05T19:30:00Z,2025,Round,2224,2214,Lechia Gdansk,Gornik Zabrze,5.0,2.0,5.0,2.0,Ended
+4445553,153,2025-12-06T11:15:00Z,2025,Round,2225,2235,Arka Gdynia,Motor Lublin,1.0,0.0,1.0,0.0,Ended
+4445550,153,2025-12-06T13:45:00Z,2025,Round,6016,12384,Pogon,Radomiak Radom,2.0,2.0,2.0,2.0,Ended
+4445546,153,2025-12-06T16:30:00Z,2025,Round,2213,2222,Zaglebie Lubin,Widzew Lodz,2.0,1.0,2.0,1.0,Ended
+4445547,153,2025-12-06T19:15:00Z,2025,Round,2226,2209,Piast Gliwice,Legia Warszawa,2.0,0.0,2.0,0.0,Ended
+4445552,153,2025-12-07T11:15:00Z,2025,Round,7556,2220,Termalica Nieciecza,Jagiellonia,2.0,1.0,2.0,1.0,Ended
+4445549,153,2025-12-07T13:45:00Z,2025,Round,2215,2211,Cracovia Krakow,Lech Poznan,2.0,2.0,2.0,2.0,Ended
+4445548,153,2025-12-07T16:30:00Z,2025,Round,13058,2233,Rakow Czestochowa,GKS Katowice,1.0,0.0,1.0,0.0,Ended
+4447083,153,2025-12-08T18:00:00Z,2025,Round,2212,2231,Korona Kielce,Wisla Plock,1.0,1.0,1.0,1.0,Ended
+4445660,153,2025-12-14T13:45:00Z,2025,Round,13058,2213,Rakow Czestochowa,Zaglebie Lubin,0.0,1.0,0.0,1.0,Ended
+4445671,153,2025-12-14T16:30:00Z,2025,Round,2235,2220,Motor Lublin,Jagiellonia,1.0,1.0,1.0,1.0,Ended
+4445689,153,2025-12-14T19:15:00Z,2025,Round,2209,2226,Legia Warszawa,Piast Gliwice,0.0,1.0,0.0,1.0,Ended
+4445542,153,2026-01-30T17:00:00Z,2025,Round,2213,2233,Zaglebie Lubin,GKS Katowice,0.0,2.0,0.0,2.0,Ended
+4445541,153,2026-01-31T13:45:00Z,2025,Round,2214,2226,Gornik Zabrze,Piast Gliwice,2.0,1.0,2.0,1.0,Ended
+4445538,153,2026-01-31T16:30:00Z,2025,Round,2222,2220,Widzew Lodz,Jagiellonia,1.0,3.0,1.0,3.0,Ended
+4445539,153,2026-01-31T19:15:00Z,2025,Round,2211,2224,Lech Poznan,Lechia Gdansk,1.0,3.0,1.0,3.0,Ended
+4445543,153,2026-02-01T11:15:00Z,2025,Round,2235,6016,Motor Lublin,Pogon,2.0,1.0,2.0,1.0,Ended
+4447082,153,2026-02-01T13:45:00Z,2025,Round,2231,13058,Wisla Plock,Rakow Czestochowa,2.0,1.0,2.0,1.0,Ended
+4445544,153,2026-02-01T16:30:00Z,2025,Round,2209,2212,Legia Warszawa,Korona Kielce,1.0,2.0,1.0,2.0,Ended
+4445545,153,2026-02-02T18:00:00Z,2025,Round,7556,2215,Termalica Nieciecza,Cracovia Krakow,0.0,1.0,0.0,1.0,Ended
+4445658,153,2026-02-03T19:30:00Z,2025,Round,2226,2211,Piast Gliwice,Lech Poznan,1.0,0.0,1.0,0.0,Ended
+4445534,153,2026-02-06T17:00:00Z,2025,Round,2212,2213,Korona Kielce,Zaglebie Lubin,1.0,2.0,1.0,2.0,Ended
+4445536,153,2026-02-06T19:30:00Z,2025,Round,2224,2215,Lechia Gdansk,Cracovia Krakow,1.0,1.0,1.0,1.0,Ended
+4445537,153,2026-02-07T13:45:00Z,2025,Round,2225,2209,Arka Gdynia,Legia Warszawa,2.0,2.0,2.0,2.0,Ended
+4445530,153,2026-02-07T16:30:00Z,2025,Round,2220,2235,Jagiellonia,Motor Lublin,4.0,1.0,4.0,1.0,Ended
+4445535,153,2026-02-07T19:15:00Z,2025,Round,2214,2211,Gornik Zabrze,Lech Poznan,0.0,1.0,0.0,1.0,Ended
+4445533,153,2026-02-08T11:15:00Z,2025,Round,6016,7556,Pogon,Termalica Nieciecza,1.0,1.0,1.0,1.0,Ended
+4445531,153,2026-02-08T13:45:00Z,2025,Round,13058,12384,Rakow Czestochowa,Radomiak Radom,0.0,0.0,0.0,0.0,Ended
+4445532,153,2026-02-08T16:30:00Z,2025,Round,2233,2222,GKS Katowice,Widzew Lodz,1.0,0.0,1.0,0.0,Ended
+4447081,153,2026-02-09T18:00:00Z,2025,Round,2226,2231,Piast Gliwice,Wisla Plock,1.0,0.0,1.0,0.0,Ended
+4445526,153,2026-02-13T17:00:00Z,2025,Round,12384,2212,Radomiak Radom,Korona Kielce,0.0,2.0,0.0,2.0,Ended
+4445523,153,2026-02-13T19:30:00Z,2025,Round,2233,2209,GKS Katowice,Legia Warszawa,1.0,1.0,1.0,1.0,Ended
+4445524,153,2026-02-14T13:45:00Z,2025,Round,2215,2220,Cracovia Krakow,Jagiellonia,0.0,0.0,0.0,0.0,Ended
+4445527,153,2026-02-14T16:30:00Z,2025,Round,2213,13058,Zaglebie Lubin,Rakow Czestochowa,0.0,0.0,0.0,0.0,Ended
+4447080,153,2026-02-14T19:15:00Z,2025,Round,2231,2222,Wisla Plock,Widzew Lodz,0.0,2.0,0.0,2.0,Ended
+4445528,153,2026-02-15T11:15:00Z,2025,Round,2235,2224,Motor Lublin,Lechia Gdansk,2.0,3.0,2.0,3.0,Ended
+4445525,153,2026-02-15T13:45:00Z,2025,Round,6016,2225,Pogon,Arka Gdynia,1.0,0.0,1.0,0.0,Ended
+4445522,153,2026-02-15T16:30:00Z,2025,Round,2211,2226,Lech Poznan,Piast Gliwice,3.0,0.0,3.0,0.0,Ended
+4445529,153,2026-02-16T18:00:00Z,2025,Round,7556,2214,Termalica Nieciecza,Gornik Zabrze,1.0,1.0,1.0,1.0,Ended
+4445515,153,2026-02-20T17:00:00Z,2025,Round,2226,2235,Piast Gliwice,Motor Lublin,1.0,2.0,1.0,2.0,Ended
+4445514,153,2026-02-20T19:30:00Z,2025,Round,2222,2215,Widzew Lodz,Cracovia Krakow,0.0,0.0,0.0,0.0,Ended
+4445518,153,2026-02-21T14:00:00Z,2025,Round,13058,7556,Rakow Czestochowa,Termalica Nieciecza,1.0,0.0,1.0,0.0,Ended
+4445519,153,2026-02-21T16:45:00Z,2025,Round,2214,6016,Gornik Zabrze,Pogon,0.0,1.0,0.0,1.0,Ended
+4447079,153,2026-02-21T19:30:00Z,2025,Round,2209,2231,Legia Warszawa,Wisla Plock,2.0,1.0,2.0,1.0,Ended
+4445521,153,2026-02-22T11:15:00Z,2025,Round,2225,2233,Arka Gdynia,GKS Katowice,2.0,1.0,2.0,1.0,Ended
+4445516,153,2026-02-22T13:45:00Z,2025,Round,2220,12384,Jagiellonia,Radomiak Radom,1.0,1.0,1.0,1.0,Ended
+4445517,153,2026-02-22T16:30:00Z,2025,Round,2212,2211,Korona Kielce,Lech Poznan,1.0,2.0,1.0,2.0,Ended
+4445520,153,2026-02-23T18:00:00Z,2025,Round,2224,2213,Lechia Gdansk,Zaglebie Lubin,0.0,2.0,0.0,2.0,Ended
+4445509,153,2026-02-27T17:00:00Z,2025,Round,2215,2226,Cracovia Krakow,Piast Gliwice,2.0,3.0,2.0,3.0,Ended
+4445513,153,2026-02-27T19:30:00Z,2025,Round,2225,2224,Arka Gdynia,Lechia Gdansk,2.0,2.0,2.0,2.0,Ended
+4445510,153,2026-02-28T13:45:00Z,2025,Round,6016,2222,Pogon,Widzew Lodz,1.0,0.0,1.0,0.0,Ended
+4445511,153,2026-02-28T16:30:00Z,2025,Round,2235,2212,Motor Lublin,Korona Kielce,2.0,0.0,2.0,0.0,Ended
+4445508,153,2026-02-28T19:15:00Z,2025,Round,2233,2214,GKS Katowice,Gornik Zabrze,3.0,1.0,3.0,1.0,Ended
+4445512,153,2026-03-01T11:15:00Z,2025,Round,7556,12384,Termalica Nieciecza,Radomiak Radom,1.0,1.0,1.0,1.0,Ended
+4445506,153,2026-03-01T13:45:00Z,2025,Round,2220,2209,Jagiellonia,Legia Warszawa,2.0,2.0,2.0,2.0,Ended
+4445507,153,2026-03-01T16:30:00Z,2025,Round,2211,13058,Lech Poznan,Rakow Czestochowa,4.0,3.0,4.0,3.0,Ended
+4447078,153,2026-03-02T18:00:00Z,2025,Round,2213,2231,Zaglebie Lubin,Wisla Plock,2.0,0.0,2.0,0.0,Ended
+4445540,153,2026-03-05T19:30:00Z,2025,Round,12384,2225,Radomiak Radom,Arka Gdynia,3.0,1.0,3.0,1.0,Ended
+4445504,153,2026-03-06T19:30:00Z,2025,Round,2224,2220,Lechia Gdansk,Jagiellonia,3.0,0.0,3.0,0.0,Ended
+4445501,153,2026-03-07T13:45:00Z,2025,Round,2212,7556,Korona Kielce,Termalica Nieciecza,2.0,1.0,2.0,1.0,Ended
+4445499,153,2026-03-07T16:30:00Z,2025,Round,2226,2213,Piast Gliwice,Zaglebie Lubin,1.0,3.0,1.0,3.0,Ended
+4445498,153,2026-03-07T19:15:00Z,2025,Round,2222,2211,Widzew Lodz,Lech Poznan,2.0,1.0,2.0,1.0,Ended
+4445503,153,2026-03-08T11:15:00Z,2025,Round,2235,2214,Motor Lublin,Gornik Zabrze,0.0,0.0,0.0,0.0,Ended
+4445502,153,2026-03-08T13:45:00Z,2025,Round,12384,2233,Radomiak Radom,GKS Katowice,0.0,1.0,0.0,1.0,Ended
+4445500,153,2026-03-08T16:30:00Z,2025,Round,13058,6016,Rakow Czestochowa,Pogon,2.0,0.0,2.0,0.0,Ended
+4445505,153,2026-03-08T19:15:00Z,2025,Round,2209,2215,Legia Warszawa,Cracovia Krakow,1.0,0.0,1.0,0.0,Ended
+4448680,153,2026-03-09T18:00:00Z,2025,Round,2231,2225,Wisla Plock,Arka Gdynia,0.0,3.0,0.0,3.0,Ended
+4445496,153,2026-03-13T17:00:00Z,2025,Round,7556,2235,Termalica Nieciecza,Motor Lublin,1.0,2.0,1.0,2.0,Ended
+4445493,153,2026-03-13T19:30:00Z,2025,Round,12384,2209,Radomiak Radom,Legia Warszawa,1.0,1.0,1.0,1.0,Ended
+4445490,153,2026-03-14T13:45:00Z,2025,Round,2220,2226,Jagiellonia,Piast Gliwice,1.0,2.0,1.0,2.0,Ended
+4445491,153,2026-03-14T16:30:00Z,2025,Round,2233,2224,GKS Katowice,Lechia Gdansk,2.0,0.0,2.0,0.0,Ended
+4447076,153,2026-03-14T19:15:00Z,2025,Round,2215,2231,Cracovia Krakow,Wisla Plock,1.0,2.0,1.0,2.0,Ended
+4445497,153,2026-03-15T11:15:00Z,2025,Round,2225,2222,Arka Gdynia,Widzew Lodz,0.0,0.0,0.0,0.0,Ended
+4445495,153,2026-03-15T13:45:00Z,2025,Round,2213,2211,Zaglebie Lubin,Lech Poznan,0.0,1.0,0.0,1.0,Ended
+4445494,153,2026-03-15T16:30:00Z,2025,Round,2214,13058,Gornik Zabrze,Rakow Czestochowa,3.0,1.0,3.0,1.0,Ended
+4445492,153,2026-03-16T18:00:00Z,2025,Round,6016,2212,Pogon,Korona Kielce,2.0,1.0,2.0,1.0,Ended
+4445563,153,2026-03-17T18:00:00Z,2025,Round,2220,2233,Jagiellonia,GKS Katowice,2.0,1.0,2.0,1.0,Ended
+4445483,153,2026-03-20T17:00:00Z,2025,Round,2226,12384,Piast Gliwice,Radomiak Radom,3.0,1.0,3.0,1.0,Ended
+4445487,153,2026-03-20T19:30:00Z,2025,Round,2235,2213,Motor Lublin,Zaglebie Lubin,1.0,0.0,1.0,0.0,Ended
+4445485,153,2026-03-21T13:45:00Z,2025,Round,2215,2233,Cracovia Krakow,GKS Katowice,1.0,0.0,1.0,0.0,Ended
+4445488,153,2026-03-21T16:30:00Z,2025,Round,2224,6016,Lechia Gdansk,Pogon,2.0,1.0,2.0,1.0,Ended
+4447077,153,2026-03-21T19:15:00Z,2025,Round,2220,2231,Jagiellonia,Wisla Plock,1.0,2.0,1.0,2.0,Ended
+4445486,153,2026-03-22T11:15:00Z,2025,Round,2212,2225,Korona Kielce,Arka Gdynia,3.0,0.0,3.0,0.0,Ended
+4445484,153,2026-03-22T13:45:00Z,2025,Round,2211,7556,Lech Poznan,Termalica Nieciecza,4.0,1.0,4.0,1.0,Ended
+4445482,153,2026-03-22T16:30:00Z,2025,Round,2222,2214,Widzew Lodz,Gornik Zabrze,0.0,0.0,0.0,0.0,Ended
+4445489,153,2026-03-22T19:15:00Z,2025,Round,2209,13058,Legia Warszawa,Rakow Czestochowa,1.0,1.0,1.0,1.0,Ended
+4447075,153,2026-04-04T10:15:00Z,2025,Round,2233,2231,GKS Katowice,Wisla Plock,1.0,0.0,1.0,0.0,Ended
+4445475,153,2026-04-04T12:45:00Z,2025,Round,13058,2222,Rakow Czestochowa,Widzew Lodz,1.0,1.0,1.0,1.0,Ended
+4445478,153,2026-04-04T15:30:00Z,2025,Round,2214,2215,Gornik Zabrze,Cracovia Krakow,3.0,0.0,3.0,0.0,Ended
+4445474,153,2026-04-04T18:15:00Z,2025,Round,2220,2211,Jagiellonia,Lech Poznan,0.0,0.0,0.0,0.0,Ended
+4445480,153,2026-04-06T10:15:00Z,2025,Round,7556,2226,Termalica Nieciecza,Piast Gliwice,3.0,2.0,3.0,2.0,Ended
+4445477,153,2026-04-06T12:45:00Z,2025,Round,12384,2235,Radomiak Radom,Motor Lublin,1.0,1.0,1.0,1.0,Ended
+4445476,153,2026-04-06T15:30:00Z,2025,Round,6016,2209,Pogon,Legia Warszawa,0.0,2.0,0.0,2.0,Ended
+4445479,153,2026-04-06T18:15:00Z,2025,Round,2224,2212,Lechia Gdansk,Korona Kielce,4.0,2.0,4.0,2.0,Ended
+4445481,153,2026-04-07T17:00:00Z,2025,Round,2225,2213,Arka Gdynia,Zaglebie Lubin,3.0,1.0,3.0,1.0,Ended
+4447074,153,2026-04-10T16:00:00Z,2025,Round,2231,2224,Wisla Plock,Lechia Gdansk,1.0,0.0,1.0,0.0,Ended
+4445470,153,2026-04-10T18:30:00Z,2025,Round,2212,2220,Korona Kielce,Jagiellonia,1.0,1.0,1.0,1.0,Ended
+4445466,153,2026-04-11T12:45:00Z,2025,Round,2222,7556,Widzew Lodz,Termalica Nieciecza,1.0,0.0,1.0,0.0,Ended
+4445471,153,2026-04-11T15:30:00Z,2025,Round,2213,12384,Zaglebie Lubin,Radomiak Radom,1.0,0.0,1.0,0.0,Ended
+4445473,153,2026-04-11T18:15:00Z,2025,Round,2209,2214,Legia Warszawa,Gornik Zabrze,1.0,1.0,1.0,1.0,Ended
+4445469,153,2026-04-12T10:15:00Z,2025,Round,2215,2225,Cracovia Krakow,Arka Gdynia,2.0,2.0,2.0,2.0,Ended
+4445472,153,2026-04-12T12:45:00Z,2025,Round,2235,13058,Motor Lublin,Rakow Czestochowa,1.0,1.0,1.0,1.0,Ended
+4445468,153,2026-04-12T15:30:00Z,2025,Round,2211,2233,Lech Poznan,GKS Katowice,3.0,3.0,3.0,3.0,Ended
+4445467,153,2026-04-13T17:00:00Z,2025,Round,2226,6016,Piast Gliwice,Pogon,0.0,2.0,0.0,2.0,Ended
+4445459,153,2026-04-17T16:00:00Z,2025,Round,2233,2235,GKS Katowice,Motor Lublin,3.0,2.0,3.0,2.0,Ended
+4445464,153,2026-04-17T18:30:00Z,2025,Round,2209,2213,Legia Warszawa,Zaglebie Lubin,1.0,0.0,1.0,0.0,Ended
+4445461,153,2026-04-18T12:45:00Z,2025,Round,12384,2222,Radomiak Radom,Widzew Lodz,2.0,1.0,2.0,1.0,Ended
+4445462,153,2026-04-18T15:30:00Z,2025,Round,2214,2212,Gornik Zabrze,Korona Kielce,1.0,0.0,1.0,0.0,Ended
+4445460,153,2026-04-18T18:15:00Z,2025,Round,6016,2211,Pogon,Lech Poznan,1.0,2.0,1.0,2.0,Ended
+4448679,153,2026-04-19T10:15:00Z,2025,Round,7556,2231,Termalica Nieciecza,Wisla Plock,1.0,3.0,1.0,3.0,Ended
+4445458,153,2026-04-19T12:45:00Z,2025,Round,13058,2215,Rakow Czestochowa,Cracovia Krakow,4.0,1.0,4.0,1.0,Ended
+4445465,153,2026-04-19T15:30:00Z,2025,Round,2225,2220,Arka Gdynia,Jagiellonia,0.0,3.0,0.0,3.0,Ended
+4445463,153,2026-04-20T17:00:00Z,2025,Round,2224,2226,Lechia Gdansk,Piast Gliwice,1.0,1.0,1.0,1.0,Ended
+4445457,153,2026-04-24T16:00:00Z,2025,Round,2213,7556,Zaglebie Lubin,Termalica Nieciecza,1.0,2.0,1.0,2.0,Ended
+4445452,153,2026-04-24T18:30:00Z,2025,Round,2220,2214,Jagiellonia,Gornik Zabrze,1.0,2.0,1.0,2.0,Ended
+4445455,153,2026-04-25T12:45:00Z,2025,Round,2212,2233,Korona Kielce,GKS Katowice,1.0,1.0,1.0,1.0,Ended
+4445456,153,2026-04-25T15:30:00Z,2025,Round,2224,13058,Lechia Gdansk,Rakow Czestochowa,1.0,2.0,1.0,2.0,Ended
+4445454,153,2026-04-25T18:15:00Z,2025,Round,2215,6016,Cracovia Krakow,Pogon,1.0,1.0,1.0,1.0,Ended
+4447073,153,2026-04-26T10:15:00Z,2025,Round,2231,12384,Wisla Plock,Radomiak Radom,0.0,1.0,0.0,1.0,Ended
+4445450,153,2026-04-26T12:45:00Z,2025,Round,2222,2235,Widzew Lodz,Motor Lublin,2.0,0.0,2.0,0.0,Ended
+4445453,153,2026-04-26T15:30:00Z,2025,Round,2211,2209,Lech Poznan,Legia Warszawa,4.0,0.0,4.0,0.0,Ended
+4445451,153,2026-04-27T17:00:00Z,2025,Round,2226,2225,Piast Gliwice,Arka Gdynia,4.0,1.0,4.0,1.0,Ended
+4445444,153,2026-05-01T15:30:00Z,2025,Round,2212,2226,Korona Kielce,Piast Gliwice,1.0,1.0,1.0,1.0,Ended
+4445448,153,2026-05-01T18:30:00Z,2025,Round,2209,2222,Legia Warszawa,Widzew Lodz,1.0,0.0,1.0,0.0,Ended
+4445447,153,2026-05-02T18:15:00Z,2025,Round,2235,2211,Motor Lublin,Lech Poznan,0.0,1.0,0.0,1.0,Ended
+4445443,153,2026-05-03T10:15:00Z,2025,Round,2233,7556,GKS Katowice,Termalica Nieciecza,5.0,1.0,5.0,1.0,Ended
+4445446,153,2026-05-03T12:45:00Z,2025,Round,2213,2215,Zaglebie Lubin,Cracovia Krakow,0.0,0.0,0.0,0.0,Ended
+4447072,153,2026-05-03T15:30:00Z,2025,Round,6016,2231,Pogon,Wisla Plock,3.0,0.0,3.0,0.0,Ended
+4445445,153,2026-05-04T17:00:00Z,2025,Round,12384,2224,Radomiak Radom,Lechia Gdansk,3.0,1.0,3.0,1.0,Ended
+4445437,153,2026-05-08T16:00:00Z,2025,Round,13058,2212,Rakow Czestochowa,Korona Kielce,2.0,0.0,2.0,0.0,Ended
+4445438,153,2026-05-08T18:30:00Z,2025,Round,2211,2225,Lech Poznan,Arka Gdynia,1.0,1.0,1.0,1.0,Ended
+4445434,153,2026-05-09T12:45:00Z,2025,Round,2222,2224,Widzew Lodz,Lechia Gdansk,3.0,1.0,3.0,1.0,Ended
+4445436,153,2026-05-09T15:30:00Z,2025,Round,2220,6016,Jagiellonia,Pogon,3.0,2.0,3.0,2.0,Ended
+4445440,153,2026-05-09T18:15:00Z,2025,Round,2214,2213,Gornik Zabrze,Zaglebie Lubin,0.0,2.0,0.0,2.0,Ended
+4445435,153,2026-05-10T10:15:00Z,2025,Round,2226,2233,Piast Gliwice,GKS Katowice,0.0,0.0,0.0,0.0,Ended
+4447070,153,2026-05-10T12:45:00Z,2025,Round,2231,2235,Wisla Plock,Motor Lublin,0.0,4.0,0.0,4.0,Ended
+4445441,153,2026-05-10T15:30:00Z,2025,Round,7556,2209,Termalica Nieciecza,Legia Warszawa,0.0,1.0,0.0,1.0,Ended
+4445439,153,2026-05-11T17:00:00Z,2025,Round,2215,12384,Cracovia Krakow,Radomiak Radom,0.0,0.0,0.0,0.0,Ended
+4445449,153,2026-05-13T16:00:00Z,2025,Round,2225,2214,Arka Gdynia,Gornik Zabrze,0.0,0.0,0.0,0.0,Ended
+4445442,153,2026-05-13T18:30:00Z,2025,Round,13058,2220,Rakow Czestochowa,Jagiellonia,0.0,2.0,0.0,2.0,Ended
+4445431,153,2026-05-15T16:00:00Z,2025,Round,2213,6016,Zaglebie Lubin,Pogon,0.0,1.0,0.0,1.0,Ended
+4445428,153,2026-05-15T18:30:00Z,2025,Round,2212,2222,Korona Kielce,Widzew Lodz,1.0,0.0,1.0,0.0,Ended
+4445430,153,2026-05-16T12:45:00Z,2025,Round,2235,2215,Motor Lublin,Cracovia Krakow,3.0,3.0,3.0,3.0,Ended
+4447071,153,2026-05-16T15:30:00Z,2025,Round,2231,2214,Wisla Plock,Gornik Zabrze,0.0,1.0,0.0,1.0,Ended
+4445429,153,2026-05-16T18:15:00Z,2025,Round,12384,2211,Radomiak Radom,Lech Poznan,1.0,3.0,1.0,3.0,Ended
+4445425,153,2026-05-17T10:15:00Z,2025,Round,2226,13058,Piast Gliwice,Rakow Czestochowa,1.0,3.0,1.0,3.0,Ended
+4445426,153,2026-05-17T12:45:00Z,2025,Round,2233,2220,GKS Katowice,Jagiellonia,2.0,2.0,2.0,2.0,Ended
+4445432,153,2026-05-17T15:30:00Z,2025,Round,2224,2209,Lechia Gdansk,Legia Warszawa,1.0,2.0,1.0,2.0,Ended
+4445433,153,2026-05-18T17:00:00Z,2025,Round,2225,7556,Arka Gdynia,Termalica Nieciecza,2.0,3.0,2.0,3.0,Ended
+4447069,153,2026-05-23T15:30:00Z,2025,Round,2211,2231,Lech Poznan,Wisla Plock,2.0,2.0,2.0,2.0,Ended
+4445424,153,2026-05-23T15:30:00Z,2025,Round,2209,2235,Legia Warszawa,Motor Lublin,4.0,0.0,4.0,0.0,Ended
+4445423,153,2026-05-23T15:30:00Z,2025,Round,2214,12384,Gornik Zabrze,Radomiak Radom,6.0,2.0,6.0,2.0,Ended
+4445422,153,2026-05-23T15:30:00Z,2025,Round,6016,2233,Pogon,GKS Katowice,1.0,1.0,1.0,1.0,Ended
+4445427,153,2026-05-23T15:30:00Z,2025,Round,7556,2224,Termalica Nieciecza,Lechia Gdansk,3.0,2.0,3.0,2.0,Ended
+4445420,153,2026-05-23T15:30:00Z,2025,Round,2215,2212,Cracovia Krakow,Korona Kielce,1.0,1.0,1.0,1.0,Ended
+4445419,153,2026-05-23T15:30:00Z,2025,Round,2220,2213,Jagiellonia,Zaglebie Lubin,1.0,0.0,1.0,0.0,Ended
+4445418,153,2026-05-23T15:30:00Z,2025,Round,2222,2226,Widzew Lodz,Piast Gliwice,2.0,1.0,2.0,1.0,Ended
+4445421,153,2026-05-23T15:30:00Z,2025,Round,13058,2225,Rakow Czestochowa,Arka Gdynia,3.0,0.0,3.0,0.0,Ended
+4736466,153,2026-07-24T16:00:00Z,2026,Round,12384,77656,Radomiak Radom,Wieczysta Krakow,2.0,1.0,2.0,1.0,Ended
+4736465,153,2026-07-24T18:30:00Z,2026,Round,6016,2209,Pogon,Legia Warszawa,0.0,1.0,0.0,1.0,Ended
+4736462,153,2026-07-25T12:45:00Z,2026,Round,2220,2212,Jagiellonia,Korona Kielce,1.0,0.0,1.0,0.0,Ended
+4736461,153,2026-07-25T15:30:00Z,2026,Round,2214,2227,Gornik Zabrze,Slask Wroclaw,2.0,1.0,2.0,1.0,Ended
+4736460,153,2026-07-25T18:15:00Z,2026,Round,2211,2215,Lech Poznan,Cracovia Krakow,0.0,0.0,0.0,0.0,Ended
+4736464,153,2026-07-26T12:45:00Z,2026,Round,13058,2231,Rakow Czestochowa,Wisla Plock,1.0,2.0,1.0,2.0,Ended
+4736463,153,2026-07-26T15:30:00Z,2026,Round,2222,2235,Widzew Lodz,Motor Lublin,2.0,2.0,2.0,2.0,Ended
+4736467,153,2026-07-26T18:15:00Z,2026,Round,2208,2233,Wisla Krakow,GKS Katowice,2.0,1.0,2.0,1.0,Ended
+4736459,153,2026-07-27T17:00:00Z,2026,Round,2213,2226,Zaglebie Lubin,Piast Gliwice,2.0,0.0,2.0,0.0,Ended
+4736450,153,2026-07-31T16:00:00Z,2026,Round,2231,2222,Wisla Plock,Widzew Lodz,0.0,0.0,0.0,0.0,Ended
+4736458,153,2026-07-31T18:30:00Z,2026,Round,2235,2220,Motor Lublin,Jagiellonia,1.0,2.0,1.0,2.0,Ended
+4736451,153,2026-08-01T12:45:00Z,2026,Round,2226,2208,Piast Gliwice,Wisla Krakow,4.0,3.0,4.0,3.0,Ended
+4736456,153,2026-08-01T15:30:00Z,2026,Round,77656,2211,Wieczysta Krakow,Lech Poznan,1.0,2.0,1.0,2.0,Ended
+4736454,153,2026-08-02T12:45:00Z,2026,Round,2209,2213,Legia Warszawa,Zaglebie Lubin,3.0,1.0,3.0,1.0,Ended
+4736452,153,2026-08-02T15:30:00Z,2026,Round,2227,13058,Slask Wroclaw,Rakow Czestochowa,2.0,1.0,2.0,1.0,Ended
+4736453,153,2026-08-02T18:15:00Z,2026,Round,2233,12384,GKS Katowice,Radomiak Radom,3.0,1.0,3.0,1.0,Ended
+4736455,153,2026-08-03T17:00:00Z,2026,Round,2215,6016,Cracovia Krakow,Pogon,0.0,2.0,0.0,2.0,Ended
+4736448,153,2026-08-07T18:30:00Z,2026,Round,2208,2231,Wisla Krakow,Wisla Plock,2.0,1.0,2.0,1.0,Ended
+4736447,153,2026-08-08T12:45:00Z,2026,Round,12384,2214,Radomiak Radom,Gornik Zabrze,1.0,3.0,1.0,3.0,Ended
+4736446,153,2026-08-08T15:30:00Z,2026,Round,6016,2235,Pogon,Motor Lublin,3.0,1.0,3.0,1.0,Ended
+4736449,153,2026-08-08T18:15:00Z,2026,Round,2212,2209,Korona Kielce,Legia Warszawa,1.0,1.0,1.0,1.0,Ended
+4736443,153,2026-08-09T12:45:00Z,2026,Round,2227,2215,Slask Wroclaw,Cracovia Krakow,0.0,0.0,0.0,0.0,Ended
+4736441,153,2026-08-09T15:30:00Z,2026,Round,2211,2226,Lech Poznan,Piast Gliwice,3.0,0.0,3.0,0.0,Ended
+4736442,153,2026-08-09T18:15:00Z,2026,Round,2220,2222,Jagiellonia,Widzew Lodz,0.0,2.0,0.0,2.0,Ended
+4736438,153,2026-08-14T18:30:00Z,2026,Round,2209,12384,Legia Warszawa,Radomiak Radom,5.0,0.0,5.0,0.0,Ended
+4736433,153,2026-08-15T12:45:00Z,2026,Round,2213,2227,Zaglebie Lubin,Slask Wroclaw,2.0,1.0,2.0,1.0,Ended
+4736436,153,2026-08-15T15:30:00Z,2026,Round,2226,77656,Piast Gliwice,Wieczysta Krakow,3.0,4.0,3.0,4.0,Ended
+4736437,153,2026-08-15T18:15:00Z,2026,Round,2222,2212,Widzew Lodz,Korona Kielce,1.0,2.0,1.0,2.0,Ended
+4736440,153,2026-08-16T12:45:00Z,2026,Round,2235,2233,Motor Lublin,GKS Katowice,1.0,0.0,1.0,0.0,Ended
+4736439,153,2026-08-16T15:30:00Z,2026,Round,2215,13058,Cracovia Krakow,Rakow Czestochowa,2.0,1.0,2.0,1.0,Ended
+4736434,153,2026-08-16T18:15:00Z,2026,Round,2214,2208,Gornik Zabrze,Wisla Krakow,2.0,1.0,2.0,1.0,Ended
+4736430,153,2026-08-21T18:30:00Z,2026,Round,2215,77656,Cracovia Krakow,Wieczysta Krakow,3.0,2.0,3.0,2.0,Ended
+4736431,153,2026-08-22T12:45:00Z,2026,Round,2212,2235,Korona Kielce,Motor Lublin,1.0,1.0,1.0,1.0,Ended
+4736425,153,2026-08-22T15:30:00Z,2026,Round,2226,2209,Piast Gliwice,Legia Warszawa,1.0,1.0,1.0,1.0,Ended
+4736424,153,2026-08-22T18:15:00Z,2026,Round,2227,2222,Slask Wroclaw,Widzew Lodz,3.0,3.0,3.0,3.0,Ended
+4736429,153,2026-08-23T12:45:00Z,2026,Round,12384,2213,Radomiak Radom,Zaglebie Lubin,0.0,0.0,0.0,0.0,Ended
+4736426,153,2026-08-23T15:30:00Z,2026,Round,2233,2231,GKS Katowice,Wisla Plock,5.0,0.0,5.0,0.0,Ended
+4736428,153,2026-08-23T18:15:00Z,2026,Round,6016,2208,Pogon,Wisla Krakow,2.0,2.0,2.0,2.0,Ended
+4736414,153,2026-08-28T16:00:00Z,2026,Round,2231,2212,Wisla Plock,Korona Kielce,0.0,2.0,0.0,2.0,Ended
+4736419,153,2026-08-28T18:30:00Z,2026,Round,2209,2227,Legia Warszawa,Slask Wroclaw,1.0,1.0,1.0,1.0,Ended
+4736420,153,2026-08-29T10:15:00Z,2026,Round,12384,2215,Radomiak Radom,Cracovia Krakow,2.0,1.0,2.0,1.0,Ended
+4736422,153,2026-08-29T12:45:00Z,2026,Round,2235,2226,Motor Lublin,Piast Gliwice,0.0,2.0,0.0,2.0,Ended
+4736421,153,2026-08-29T15:30:00Z,2026,Round,2208,77656,Wisla Krakow,Wieczysta Krakow,2.0,0.0,2.0,0.0,Ended
+4736415,153,2026-08-29T18:15:00Z,2026,Round,2213,6016,Zaglebie Lubin,Pogon,0.0,0.0,0.0,0.0,Ended
+4736417,153,2026-08-30T12:45:00Z,2026,Round,13058,2220,Rakow Czestochowa,Jagiellonia,2.0,5.0,2.0,5.0,Ended
+4736416,153,2026-08-30T15:30:00Z,2026,Round,2214,2233,Gornik Zabrze,GKS Katowice,2.0,3.0,2.0,3.0,Ended
+4736418,153,2026-08-30T18:15:00Z,2026,Round,2222,2211,Widzew Lodz,Lech Poznan,2.0,3.0,2.0,3.0,Ended
+4736427,153,2026-09-03T16:00:00Z,2026,Round,13058,2214,Rakow Czestochowa,Gornik Zabrze,1.0,2.0,1.0,2.0,Ended
+4736423,153,2026-09-03T18:30:00Z,2026,Round,2211,2220,Lech Poznan,Jagiellonia,2.0,1.0,2.0,1.0,Ended
+4736407,153,2026-09-04T18:30:00Z,2026,Round,2226,2233,Piast Gliwice,GKS Katowice,3.0,0.0,3.0,0.0,Ended
+4736408,153,2026-09-05T12:45:00Z,2026,Round,2222,12384,Widzew Lodz,Radomiak Radom,0.0,0.0,0.0,0.0,Ended
+4736412,153,2026-09-05T15:30:00Z,2026,Round,2212,2208,Korona Kielce,Wisla Krakow,1.0,1.0,1.0,1.0,Ended
+4736413,153,2026-09-05T18:15:00Z,2026,Round,2235,2209,Motor Lublin,Legia Warszawa,2.0,3.0,2.0,3.0,Ended
+4736411,153,2026-09-06T12:45:00Z,2026,Round,2215,2214,Cracovia Krakow,Gornik Zabrze,0.0,1.0,0.0,1.0,Ended
+4736405,153,2026-09-06T15:30:00Z,2026,Round,2211,13058,Lech Poznan,Rakow Czestochowa,1.0,0.0,1.0,0.0,Ended
+4736406,153,2026-09-06T18:15:00Z,2026,Round,2220,2227,Jagiellonia,Slask Wroclaw,2.0,1.0,2.0,1.0,Ended
+4736410,153,2026-09-07T16:00:00Z,2026,Round,77656,2213,Wieczysta Krakow,Zaglebie Lubin,1.0,1.0,1.0,1.0,Ended
+4736409,153,2026-09-07T18:30:00Z,2026,Round,6016,2231,Pogon,Wisla Plock,1.0,1.0,1.0,1.0,Ended
+4736400,153,2026-09-11T16:00:00Z,2026,Round,13058,2235,Rakow Czestochowa,Motor Lublin,2.0,1.0,2.0,1.0,Ended
+4736404,153,2026-09-11T18:30:00Z,2026,Round,2208,2220,Wisla Krakow,Jagiellonia,2.0,0.0,2.0,0.0,Ended
+4736399,153,2026-09-12T12:45:00Z,2026,Round,2227,2212,Slask Wroclaw,Korona Kielce,1.0,2.0,1.0,2.0,Ended
+4736398,153,2026-09-12T15:30:00Z,2026,Round,2214,2211,Gornik Zabrze,Lech Poznan,2.0,1.0,2.0,1.0,Ended
+4736397,153,2026-09-12T18:15:00Z,2026,Round,2213,2233,Zaglebie Lubin,GKS Katowice,2.0,1.0,2.0,1.0,Ended
+4736396,153,2026-09-13T10:15:00Z,2026,Round,2231,2215,Wisla Plock,Cracovia Krakow,3.0,1.0,3.0,1.0,Ended
+4736401,153,2026-09-13T12:45:00Z,2026,Round,6016,77656,Pogon,Wieczysta Krakow,2.0,0.0,2.0,0.0,Ended
+4736402,153,2026-09-13T15:30:00Z,2026,Round,2209,2222,Legia Warszawa,Widzew Lodz,1.0,1.0,1.0,1.0,Ended
+4736403,153,2026-09-14T17:00:00Z,2026,Round,12384,2226,Radomiak Radom,Piast Gliwice,0.0,2.0,0.0,2.0,Ended
+4736445,153,2026-09-15T16:00:00Z,2026,Round,13058,2213,Rakow Czestochowa,Zaglebie Lubin,2.0,3.0,2.0,3.0,Ended
+4736457,153,2026-09-15T18:30:00Z,2026,Round,2212,2214,Korona Kielce,Gornik Zabrze,0.0,2.0,0.0,2.0,Ended
+4736391,153,2026-09-18T16:00:00Z,2026,Round,2222,77656,Widzew Lodz,Wieczysta Krakow,2.0,2.0,2.0,2.0,Ended
+4736393,153,2026-09-18T18:30:00Z,2026,Round,2208,2227,Wisla Krakow,Slask Wroclaw,2.0,1.0,2.0,1.0,Ended
+4736394,153,2026-09-19T12:45:00Z,2026,Round,2212,13058,Korona Kielce,Rakow Czestochowa,3.0,2.0,3.0,2.0,Ended
+4736392,153,2026-09-19T15:30:00Z,2026,Round,2233,2215,GKS Katowice,Cracovia Krakow,3.0,2.0,3.0,2.0,Ended
+4736395,153,2026-09-19T18:15:00Z,2026,Round,2235,2214,Motor Lublin,Gornik Zabrze,0.0,0.0,0.0,0.0,Ended
+4736390,153,2026-09-20T10:15:00Z,2026,Round,2226,6016,Piast Gliwice,Pogon,1.0,2.0,1.0,2.0,Ended
+4736388,153,2026-09-20T12:45:00Z,2026,Round,2213,2231,Zaglebie Lubin,Wisla Plock,0.0,2.0,0.0,2.0,Ended
+4736389,153,2026-09-20T15:30:00Z,2026,Round,2220,2209,Jagiellonia,Legia Warszawa,1.0,3.0,1.0,3.0,Ended
+4736387,153,2026-09-20T18:15:00Z,2026,Round,2211,12384,Lech Poznan,Radomiak Radom,5.0,1.0,5.0,1.0,Ended
+4736386,153,2026-10-09T16:00:00Z,2026,Round,77656,2231,Wieczysta Krakow,Wisla Plock,3.0,0.0,3.0,0.0,Ended
+4736381,153,2026-10-09T18:30:00Z,2026,Round,13058,2233,Rakow Czestochowa,GKS Katowice,1.0,4.0,1.0,4.0,Ended
+4736385,153,2026-10-10T12:45:00Z,2026,Round,2215,2213,Cracovia Krakow,Zaglebie Lubin,3.0,1.0,3.0,1.0,Ended
+4736380,153,2026-10-10T15:30:00Z,2026,Round,2227,2211,Slask Wroclaw,Lech Poznan,1.0,4.0,1.0,4.0,Ended
+4736378,153,2026-10-10T18:15:00Z,2026,Round,2220,2214,Jagiellonia,Gornik Zabrze,1.0,3.0,1.0,3.0,Ended
+4736379,153,2026-10-11T12:45:00Z,2026,Round,2226,2222,Piast Gliwice,Widzew Lodz,2.0,1.0,2.0,1.0,Ended
+4736382,153,2026-10-11T15:30:00Z,2026,Round,6016,2212,Pogon,Korona Kielce,2.0,0.0,2.0,0.0,Ended
+4736383,153,2026-10-11T18:15:00Z,2026,Round,2209,2208,Legia Warszawa,Wisla Krakow,2.0,0.0,2.0,0.0,Ended
+4736384,153,2026-10-12T16:00:00Z,2026,Round,12384,2235,Radomiak Radom,Motor Lublin,2.0,3.0,2.0,3.0,Ended
+4736444,153,2026-10-12T18:30:00Z,2026,Round,2233,77656,GKS Katowice,Wieczysta Krakow,2.0,1.0,2.0,1.0,Ended
+4736375,153,2026-10-16T16:00:00Z,2026,Round,77656,13058,Wieczysta Krakow,Rakow Czestochowa,1.0,2.0,1.0,2.0,Ended
+4736373,153,2026-10-16T18:30:00Z,2026,Round,2222,2208,Widzew Lodz,Wisla Krakow,0.0,0.0,0.0,0.0,Ended
+4736376,153,2026-10-17T12:45:00Z,2026,Round,2235,2227,Motor Lublin,Slask Wroclaw,3.0,2.0,3.0,2.0,Ended
+4736374,153,2026-10-17T15:30:00Z,2026,Round,2233,6016,GKS Katowice,Pogon,0.0,1.0,0.0,1.0,Ended
+4736377,153,2026-10-17T18:15:00Z,2026,Round,2215,2209,Cracovia Krakow,Legia Warszawa,1.0,1.0,1.0,1.0,Ended
+4736372,153,2026-10-18T10:15:00Z,2026,Round,2214,2226,Gornik Zabrze,Piast Gliwice,1.0,1.0,1.0,1.0,Ended
+4736370,153,2026-10-18T12:45:00Z,2026,Round,2213,2220,Zaglebie Lubin,Jagiellonia,1.0,0.0,1.0,0.0,Ended
+4736371,153,2026-10-18T15:30:00Z,2026,Round,2211,2212,Lech Poznan,Korona Kielce,6.0,1.0,6.0,1.0,Ended
+4736369,153,2026-10-19T17:00:00Z,2026,Round,2231,12384,Wisla Plock,Radomiak Radom,1.0,0.0,1.0,0.0,Ended
+4736368,153,2026-10-23T16:00:00Z,2026,Round,2235,2213,Motor Lublin,Zaglebie Lubin,2.0,2.0,2.0,2.0,Ended
+4736362,153,2026-10-23T18:30:00Z,2026,Round,2222,2214,Widzew Lodz,Gornik Zabrze,1.0,1.0,1.0,1.0,Ended
+4736360,153,2026-10-24T10:15:00Z,2026,Round,2226,2215,Piast Gliwice,Cracovia Krakow,3.0,1.0,3.0,1.0,Ended
+4736367,153,2026-10-24T12:45:00Z,2026,Round,2212,2233,Korona Kielce,GKS Katowice,1.0,0.0,1.0,0.0,Ended
+4736365,153,2026-10-24T15:30:00Z,2026,Round,6016,12384,Pogon,Radomiak Radom,4.0,3.0,4.0,3.0,Ended
+4736366,153,2026-10-24T18:15:00Z,2026,Round,2208,13058,Wisla Krakow,Rakow Czestochowa,2.0,1.0,2.0,1.0,Ended
+4736363,153,2026-10-25T11:15:00Z,2026,Round,2227,77656,Slask Wroclaw,Wieczysta Krakow,2.0,0.0,2.0,0.0,Ended
+4736359,153,2026-10-25T13:45:00Z,2026,Round,2220,2231,Jagiellonia,Wisla Plock,1.0,0.0,1.0,0.0,Ended
+4736364,153,2026-10-25T16:30:00Z,2026,Round,2209,2211,Legia Warszawa,Lech Poznan,1.0,2.0,1.0,2.0,Ended
+4736358,153,2026-10-30T17:00:00Z,2026,Round,2215,2235,Cracovia Krakow,Motor Lublin,1.0,2.0,1.0,2.0,Ended
+4736354,153,2026-10-30T19:30:00Z,2026,Round,2214,2209,Gornik Zabrze,Legia Warszawa,0.0,0.0,0.0,0.0,Ended
+4736352,153,2026-10-31T11:15:00Z,2026,Round,2231,2226,Wisla Plock,Piast Gliwice,2.0,2.0,2.0,2.0,Ended
+4736361,153,2026-10-31T13:45:00Z,2026,Round,77656,2220,Wieczysta Krakow,Jagiellonia,1.0,3.0,1.0,3.0,Ended
+4736351,153,2026-10-31T16:30:00Z,2026,Round,2211,2208,Lech Poznan,Wisla Krakow,3.0,1.0,3.0,1.0,Ended
+4736355,153,2026-10-31T19:15:00Z,2026,Round,2233,2222,GKS Katowice,Widzew Lodz,3.0,2.0,3.0,2.0,Ended
+4736357,153,2026-11-02T17:00:00Z,2026,Round,12384,2227,Radomiak Radom,Slask Wroclaw,3.0,1.0,3.0,1.0,Ended
+4736353,153,2026-11-02T17:00:00Z,2026,Round,2213,2212,Zaglebie Lubin,Korona Kielce,1.0,0.0,1.0,0.0,Ended
+4736356,153,2026-11-02T19:30:00Z,2026,Round,13058,6016,Rakow Czestochowa,Pogon,3.0,1.0,3.0,1.0,Ended
+4736350,153,2026-11-06T17:00:00Z,2026,Round,2235,2231,Motor Lublin,Wisla Plock,3.0,2.0,3.0,2.0,Ended
+4736348,153,2026-11-06T19:30:00Z,2026,Round,2208,2215,Wisla Krakow,Cracovia Krakow,2.0,1.0,2.0,1.0,Ended
+4736349,153,2026-11-07T11:15:00Z,2026,Round,2212,12384,Korona Kielce,Radomiak Radom,0.0,2.0,0.0,2.0,Ended
+4736346,153,2026-11-07T13:45:00Z,2026,Round,2227,2226,Slask Wroclaw,Piast Gliwice,0.0,0.0,0.0,0.0,Ended
+4736343,153,2026-11-07T16:30:00Z,2026,Round,2214,77656,Gornik Zabrze,Wieczysta Krakow,2.0,1.0,2.0,1.0,Ended
+4736345,153,2026-11-07T19:15:00Z,2026,Round,2222,6016,Widzew Lodz,Pogon,3.0,0.0,3.0,0.0,Ended
+4736344,153,2026-11-08T13:45:00Z,2026,Round,2220,2233,Jagiellonia,GKS Katowice,1.0,0.0,1.0,0.0,Ended
+4736347,153,2026-11-08T16:30:00Z,2026,Round,2209,13058,Legia Warszawa,Rakow Czestochowa,2.0,4.0,2.0,4.0,Ended
+4736342,153,2026-11-08T19:15:00Z,2026,Round,2211,2213,Lech Poznan,Zaglebie Lubin,2.0,2.0,2.0,2.0,Ended
+4736335,153,2026-11-20T17:00:00Z,2026,Round,2226,2212,Piast Gliwice,Korona Kielce,2.0,0.0,2.0,0.0,Ended
+4736338,153,2026-11-20T19:30:00Z,2026,Round,6016,2227,Pogon,Slask Wroclaw,1.0,2.0,1.0,2.0,Ended
+4736340,153,2026-11-21T13:45:00Z,2026,Round,2215,2220,Cracovia Krakow,Jagiellonia,3.0,1.0,3.0,1.0,Ended
+4736334,153,2026-11-21T16:30:00Z,2026,Round,2213,2214,Zaglebie Lubin,Gornik Zabrze,2.0,0.0,2.0,0.0,Ended
+4736339,153,2026-11-21T19:45:00Z,2026,Round,12384,2208,Radomiak Radom,Wisla Krakow,0.0,0.0,0.0,0.0,Ended
+4736337,153,2026-11-22T11:15:00Z,2026,Round,13058,2222,Rakow Czestochowa,Widzew Lodz,3.0,1.0,3.0,1.0,Ended
+4736336,153,2026-11-22T13:45:00Z,2026,Round,2233,2211,GKS Katowice,Lech Poznan,0.0,1.0,0.0,1.0,Ended
+4736333,153,2026-11-22T16:30:00Z,2026,Round,2231,2209,Wisla Plock,Legia Warszawa,0.0,1.0,0.0,1.0,Ended
+4736341,153,2026-11-23T18:00:00Z,2026,Round,77656,2235,Wieczysta Krakow,Motor Lublin,2.0,1.0,2.0,1.0,Ended
+4736329,153,2026-11-27T17:00:00Z,2026,Round,13058,2226,Rakow Czestochowa,Piast Gliwice,1.0,2.0,1.0,2.0,Ended
+4736325,153,2026-11-27T19:30:00Z,2026,Round,2214,2231,Gornik Zabrze,Wisla Plock,3.0,2.0,3.0,2.0,Ended
+4736327,153,2026-11-28T13:45:00Z,2026,Round,2222,2213,Widzew Lodz,Zaglebie Lubin,2.0,0.0,2.0,0.0,Ended
+4736328,153,2026-11-28T16:30:00Z,2026,Round,2227,2233,Slask Wroclaw,GKS Katowice,0.0,3.0,0.0,3.0,Ended
+4736331,153,2026-11-28T19:15:00Z,2026,Round,2208,2235,Wisla Krakow,Motor Lublin,1.0,1.0,1.0,1.0,Ended
+4736324,153,2026-11-29T13:45:00Z,2026,Round,2211,6016,Lech Poznan,Pogon,0.0,3.0,0.0,3.0,Ended
+4736330,153,2026-11-29T16:30:00Z,2026,Round,2209,77656,Legia Warszawa,Wieczysta Krakow,2.0,0.0,2.0,0.0,Ended
+4736326,153,2026-11-29T19:15:00Z,2026,Round,2220,12384,Jagiellonia,Radomiak Radom,2.0,1.0,2.0,1.0,Ended
+4736332,153,2026-11-30T18:00:00Z,2026,Round,2212,2215,Korona Kielce,Cracovia Krakow,0.0,1.0,0.0,1.0,Ended
+4736322,153,2026-12-04T17:00:00Z,2026,Round,77656,2212,Wieczysta Krakow,Korona Kielce,2.0,3.0,2.0,3.0,Ended
+4736316,153,2026-12-04T19:30:00Z,2026,Round,2213,2208,Zaglebie Lubin,Wisla Krakow,1.0,0.0,1.0,0.0,Ended
+4736321,153,2026-12-05T13:45:00Z,2026,Round,2215,2222,Cracovia Krakow,Widzew Lodz,3.0,1.0,3.0,1.0,Ended
+4736323,153,2026-12-05T16:30:00Z,2026,Round,2235,2211,Motor Lublin,Lech Poznan,2.0,2.0,2.0,2.0,Ended
+4736318,153,2026-12-05T19:15:00Z,2026,Round,2233,2209,GKS Katowice,Legia Warszawa,1.0,1.0,1.0,1.0,Ended
+4736320,153,2026-12-06T11:15:00Z,2026,Round,12384,13058,Radomiak Radom,Rakow Czestochowa,0.0,5.0,0.0,5.0,Ended
+4736319,153,2026-12-06T13:45:00Z,2026,Round,6016,2214,Pogon,Gornik Zabrze,0.0,2.0,0.0,2.0,Ended
+4736317,153,2026-12-06T16:30:00Z,2026,Round,2226,2220,Piast Gliwice,Jagiellonia,0.0,1.0,0.0,1.0,Ended
+4736315,153,2026-12-07T18:00:00Z,2026,Round,2231,2227,Wisla Plock,Slask Wroclaw,1.0,0.0,1.0,0.0,Ended
+4736306,153,2026-12-11T17:00:00Z,2026,Round,2231,13058,Wisla Plock,Rakow Czestochowa,1.0,2.0,1.0,2.0,Ended
+4736310,153,2026-12-11T19:30:00Z,2026,Round,2209,6016,Legia Warszawa,Pogon,1.0,1.0,1.0,1.0,Ended
+4736312,153,2026-12-12T13:45:00Z,2026,Round,77656,12384,Wieczysta Krakow,Radomiak Radom,2.0,1.0,2.0,1.0,Ended
+4736313,153,2026-12-12T16:30:00Z,2026,Round,2235,2222,Motor Lublin,Widzew Lodz,1.0,3.0,1.0,3.0,Ended
+4736308,153,2026-12-12T19:15:00Z,2026,Round,2227,2214,Slask Wroclaw,Gornik Zabrze,1.0,1.0,1.0,1.0,Ended
+4736314,153,2026-12-13T11:15:00Z,2026,Round,2212,2220,Korona Kielce,Jagiellonia,2.0,1.0,2.0,1.0,Ended
+4736311,153,2026-12-13T13:45:00Z,2026,Round,2215,2211,Cracovia Krakow,Lech Poznan,1.0,4.0,1.0,4.0,Ended
+4736309,153,2026-12-13T16:30:00Z,2026,Round,2233,2208,GKS Katowice,Wisla Krakow,5.0,3.0,5.0,3.0,Ended
+4736307,153,2026-12-14T18:00:00Z,2026,Round,2226,2213,Piast Gliwice,Zaglebie Lubin,3.0,1.0,3.0,1.0,Ended
+4736435,153,2026-12-16T19:00:00Z,2026,Round,2220,6016,Jagiellonia,Pogon,1.0,0.0,1.0,0.0,Ended
+4736432,153,2026-12-17T19:00:00Z,2026,Round,2231,2211,Wisla Plock,Lech Poznan,1.0,1.0,1.0,1.0,Ended

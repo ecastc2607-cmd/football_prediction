@@ -636,6 +636,50 @@ def render_bank_plan(apuestas: list, banca: float, hora: str, hay_ventaja: bool 
                + "Si tu casa ya paga menos del mínimo indicado, no hagas esa apuesta: la ventaja se fue.")
 
 
+@st.cache_data(ttl=1800, show_spinner=False)
+def load_plan_leagues_table(fecha_iso: str, _version: float):
+    from src import plan_leagues
+    return plan_leagues.day_table(fecha_iso)
+
+
+def render_plan_leagues(fecha_iso: str) -> None:
+    """Tabla de Tips parecida a la de la Jornada, solo con las ligas poco conocidas (pedido del usuario, dic-2026)."""
+    from src import plan_leagues
+
+    st.subheader("🌍 Ligas poco conocidas: fortalezas y debilidades")
+    ruta = plan_leagues.STRENGTH_PATH
+    try:
+        with st.spinner("Armando la tabla de ligas poco conocidas..."):
+            tabla, fuerza = load_plan_leagues_table(fecha_iso, ruta.stat().st_mtime if ruta.exists() else 0.0)
+    except Exception as e:  # informativa: nunca debe tumbar Tips
+        st.caption(f"No se pudo armar la tabla de ligas poco conocidas: {e}")
+        return
+    if tabla.empty:
+        st.caption("No hay partidos por jugar de estas ligas en el día elegido.")
+        return
+    ligas = sorted(tabla["Liga"].unique())
+    if len(ligas) > 1:
+        elegidas = st.multiselect("Ligas", ligas, key="tips_ligas_menores", placeholder="Todas las ligas")
+        if elegidas:
+            tabla = tabla[tabla["Liga"].isin(elegidas)]
+    tabla = tabla.assign(Fecha=tabla["utc_date"].map(format_bogota))
+    orden = ["Partido", "Liga", "Fecha", "Fuerza (mayor → menor)"]
+    tabla = tabla[orden + [c for c in tabla.columns if c not in orden and c != "utc_date"]]
+    colores = pd.DataFrame("", index=tabla.index, columns=tabla.columns)
+    for col in fuerza.columns:
+        colores[col] = fuerza.loc[tabla.index, col].map(lambda v: _diverging_cell_css(v, 25.0))
+    st.dataframe(
+        tabla.style.apply(lambda _: colores, axis=None).format({c: "{:.0f}%" for c in ("Over 2.5 %", "BTTS %")}, na_rep="-"),
+        width="stretch", hide_index=True, key="tabla_ligas_menores",
+        column_config={"Partido": st.column_config.Column(pinned=True),
+                       "Fuerza (mayor → menor)": st.column_config.Column(
+                           width="large", help="Mercados del partido, del más fuerte al más débil: puntos de acierto real − esperado "
+                                               "(▲ fortaleza, ▼ debilidad)."),
+                       "⚠": st.column_config.Column(help="Alguno de los dos equipos tiene menos de "
+                                                         f"{plan_leagues.MIN_TEAM_GAMES} partidos guardados en la liga.")})
+    ayuda(titulo="ℹ️ Cómo leer esto · ligas poco conocidas", texto=_md(plan_leagues.HELP))
+
+
 def live_refresh_button(key: str) -> None:
     """Botón para traer marcador, minuto y cuotas en vivo frescos. Limpia la
     caché ANTES de que la sección los cargue, en la misma ejecución del clic:
@@ -2249,6 +2293,8 @@ with tab_tips:
         elif not guardado["aviso"]:
             st.caption("Pulsa el botón y te digo cuánto apostar y en qué. Si no hay ventaja, la respuesta es $0. Hazlo el mismo día, unas 3 horas antes del primer partido: las cuotas de tarjetas y córners salen tarde.")
         ayuda(titulo="ℹ️ Cómo funciona el plan de banca", texto=_md(bank_plan.HELP))
+        st.divider()
+        render_plan_leagues(fecha_tips.isoformat())
         st.divider()
         st.subheader("📊 Combinadas por estadística y tabla para armar la tuya")
         if not st.session_state.get("tips_on"):

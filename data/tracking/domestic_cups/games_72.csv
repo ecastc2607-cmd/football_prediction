@@ -1,0 +1,1021 @@
+game_id,comp_id,fecha,temporada,ronda,home_id,away_id,home,away,hg,ag,hg90,ag90,estado
+4319866,72,2025-01-23T22:00:00Z,2024,Round,873,875,Godoy Cruz,Rosario Central,0.0,3.0,0.0,3.0,Ended
+4319871,72,2025-01-23T22:00:00Z,2024,Round,883,872,Tigre,Velez Sarsfield,3.0,0.0,3.0,0.0,Ended
+4319865,72,2025-01-24T00:30:00Z,2024,Round,869,11940,Lanus,Riestra,0.0,2.0,0.0,2.0,Ended
+4319872,72,2025-01-24T00:30:00Z,2024,Round,7217,878,Defensa Y Justicia,Banfield,0.0,1.0,0.0,1.0,Ended
+4319873,72,2025-01-24T00:30:00Z,2024,Round,877,7227,Newell's Old Boys,Independiente Rivadavia,0.0,1.0,0.0,1.0,Ended
+4319874,72,2025-01-24T20:00:00Z,2024,Round,9051,876,Barracas Central,Racing Club,1.0,3.0,1.0,3.0,Ended
+4319867,72,2025-01-24T22:15:00Z,2024,Round,874,7117,Independiente,Sarmiento Junin,2.0,1.0,2.0,1.0,Ended
+4319875,72,2025-01-25T00:00:00Z,2024,Round,5783,884,Belgrano,Huracan,1.0,1.0,1.0,1.0,Ended
+4320197,72,2025-01-25T00:30:00Z,2024,Round,7208,6152,San Martin,Atletico Tucuman,0.0,1.0,0.0,1.0,Ended
+4319868,72,2025-01-25T20:00:00Z,2024,Round,865,9274,San Lorenzo,Talleres Cordoba,1.0,0.0,1.0,0.0,Ended
+4319869,72,2025-01-25T22:15:00Z,2024,Round,7272,880,Instituto AC Cordoba,Gimnasia La Plata,3.0,0.0,3.0,0.0,Ended
+4319876,72,2025-01-25T22:15:00Z,2024,Round,867,7206,Estudiantes de La Plata,Union Santa Fe,3.0,1.0,3.0,1.0,Ended
+4319870,72,2025-01-26T00:30:00Z,2024,Round,7207,868,Platense,River Plate,1.0,1.0,1.0,1.0,Ended
+4319877,72,2025-01-26T22:00:00Z,2024,Round,866,871,Boca Juniors,Argentinos Juniors,0.0,0.0,0.0,0.0,Ended
+4320198,72,2025-01-27T00:00:00Z,2024,Round,14057,7223,Central Cordoba SdE,Aldosivi,1.0,0.0,1.0,0.0,Ended
+4319864,72,2025-01-27T23:00:00Z,2024,Round,878,877,Banfield,Newell's Old Boys,3.0,0.0,3.0,0.0,Ended
+4320199,72,2025-01-28T20:00:00Z,2024,Round,11940,7208,Riestra,San Martin,0.0,0.0,0.0,0.0,Ended
+4319857,72,2025-01-28T22:15:00Z,2024,Round,7117,873,Sarmiento Junin,Godoy Cruz,0.0,0.0,0.0,0.0,Ended
+4319858,72,2025-01-28T22:15:00Z,2024,Round,875,869,Rosario Central,Lanus,2.0,1.0,2.0,1.0,Ended
+4319853,72,2025-01-29T00:30:00Z,2024,Round,872,7207,Velez Sarsfield,Platense,0.0,1.0,0.0,1.0,Ended
+4319863,72,2025-01-29T00:30:00Z,2024,Round,7227,9051,Independiente Rivadavia,Barracas Central,0.0,0.0,0.0,0.0,Ended
+4319855,72,2025-01-29T20:00:00Z,2024,Round,880,865,Gimnasia La Plata,San Lorenzo,0.0,2.0,0.0,2.0,Ended
+4319856,72,2025-01-29T20:00:00Z,2024,Round,9274,874,Talleres Cordoba,Independiente,2.0,3.0,2.0,3.0,Ended
+4319860,72,2025-01-29T22:15:00Z,2024,Round,7206,866,Union Santa Fe,Boca Juniors,1.0,1.0,1.0,1.0,Ended
+4319861,72,2025-01-29T22:15:00Z,2024,Round,884,867,Huracan,Estudiantes de La Plata,0.0,0.0,0.0,0.0,Ended
+4319854,72,2025-01-30T00:30:00Z,2024,Round,868,7272,River Plate,Instituto AC Cordoba,1.0,0.0,1.0,0.0,Ended
+4320196,72,2025-01-30T20:00:00Z,2024,Round,7223,7217,Aldosivi,Defensa Y Justicia,0.0,5.0,0.0,5.0,Ended
+4319862,72,2025-01-30T22:15:00Z,2024,Round,876,5783,Racing Club,Belgrano,4.0,0.0,4.0,0.0,Ended
+4319852,72,2025-01-31T00:30:00Z,2024,Round,14057,6152,Central Cordoba SdE,Atletico Tucuman,2.0,0.0,2.0,0.0,Ended
+4319859,72,2025-01-31T00:30:00Z,2024,Round,871,883,Argentinos Juniors,Tigre,1.0,0.0,1.0,0.0,Ended
+4319838,72,2025-02-01T20:00:00Z,2024,Round,9051,878,Barracas Central,Banfield,1.0,0.0,1.0,0.0,Ended
+4320250,72,2025-02-01T22:00:00Z,2024,Round,7208,875,San Martin,Rosario Central,0.0,0.0,0.0,0.0,Ended
+4319846,72,2025-02-02T00:00:00Z,2024,Round,869,7117,Lanus,Sarmiento Junin,2.0,0.0,2.0,0.0,Ended
+4319850,72,2025-02-02T20:00:00Z,2024,Round,865,868,San Lorenzo,River Plate,0.0,0.0,0.0,0.0,Ended
+4319841,72,2025-02-02T22:15:00Z,2024,Round,866,884,Boca Juniors,Huracan,2.0,1.0,2.0,1.0,Ended
+4320251,72,2025-02-02T22:15:00Z,2024,Round,877,7223,Newell's Old Boys,Aldosivi,1.0,0.0,1.0,0.0,Ended
+4319847,72,2025-02-03T00:30:00Z,2024,Round,874,880,Independiente,Gimnasia La Plata,2.0,0.0,2.0,0.0,Ended
+4319849,72,2025-02-03T00:30:00Z,2024,Round,7272,872,Instituto AC Cordoba,Velez Sarsfield,2.0,0.0,2.0,0.0,Ended
+4319851,72,2025-02-03T20:00:00Z,2024,Round,7217,14057,Defensa Y Justicia,Central Cordoba SdE,2.0,1.0,2.0,1.0,Ended
+4319842,72,2025-02-03T22:15:00Z,2024,Round,883,7206,Tigre,Union Santa Fe,1.0,0.0,1.0,0.0,Ended
+4319843,72,2025-02-03T22:15:00Z,2024,Round,867,876,Estudiantes de La Plata,Racing Club,2.0,0.0,2.0,0.0,Ended
+4319840,72,2025-02-04T00:30:00Z,2024,Round,5783,7227,Belgrano,Independiente Rivadavia,0.0,3.0,0.0,3.0,Ended
+4319844,72,2025-02-04T00:30:00Z,2024,Round,871,7207,Argentinos Juniors,Platense,1.0,0.0,1.0,0.0,Ended
+4319845,72,2025-02-05T00:00:00Z,2024,Round,6152,11940,Atletico Tucuman,Riestra,0.0,3.0,0.0,3.0,Ended
+4320249,72,2025-02-06T20:00:00Z,2024,Round,7223,9051,Aldosivi,Barracas Central,1.0,3.0,1.0,3.0,Ended
+4320248,72,2025-02-06T23:00:00Z,2024,Round,7117,7208,Sarmiento Junin,San Martin,1.0,1.0,1.0,1.0,Ended
+4319837,72,2025-02-07T20:45:00Z,2024,Round,878,5783,Banfield,Belgrano,1.0,1.0,1.0,1.0,Ended
+4319839,72,2025-02-07T23:00:00Z,2024,Round,14057,877,Central Cordoba SdE,Newell's Old Boys,2.0,0.0,2.0,0.0,Ended
+4319832,72,2025-02-07T23:00:00Z,2024,Round,884,883,Huracan,Tigre,2.0,0.0,2.0,0.0,Ended
+4319835,72,2025-02-08T01:15:00Z,2024,Round,7206,871,Union Santa Fe,Argentinos Juniors,0.0,1.0,0.0,1.0,Ended
+4319836,72,2025-02-08T01:15:00Z,2024,Round,7227,867,Independiente Rivadavia,Estudiantes de La Plata,2.0,2.0,2.0,2.0,Ended
+4319828,72,2025-02-08T21:00:00Z,2024,Round,872,865,Velez Sarsfield,San Lorenzo,0.0,0.0,0.0,0.0,Ended
+4319833,72,2025-02-08T22:30:00Z,2024,Round,875,6152,Rosario Central,Atletico Tucuman,3.0,1.0,3.0,1.0,Ended
+4319829,72,2025-02-08T23:15:00Z,2024,Round,868,874,River Plate,Independiente,2.0,0.0,2.0,0.0,Ended
+4319834,72,2025-02-09T01:15:00Z,2024,Round,876,866,Racing Club,Boca Juniors,2.0,0.0,2.0,0.0,Ended
+4319826,72,2025-02-09T20:00:00Z,2024,Round,7207,7272,Platense,Instituto AC Cordoba,1.0,0.0,1.0,0.0,Ended
+4319827,72,2025-02-09T20:00:00Z,2024,Round,11940,7217,Riestra,Defensa Y Justicia,1.0,1.0,1.0,1.0,Ended
+4319830,72,2025-02-09T22:15:00Z,2024,Round,880,873,Gimnasia La Plata,Godoy Cruz,3.0,0.0,3.0,0.0,Ended
+4319831,72,2025-02-10T00:30:00Z,2024,Round,9274,869,Talleres Cordoba,Lanus,0.0,1.0,0.0,1.0,Ended
+4319822,72,2025-02-11T20:45:00Z,2024,Round,9051,14057,Barracas Central,Central Cordoba SdE,3.0,3.0,3.0,3.0,Ended
+4319821,72,2025-02-11T23:00:00Z,2024,Round,867,878,Estudiantes de La Plata,Banfield,1.0,0.0,1.0,0.0,Ended
+4319823,72,2025-02-11T23:00:00Z,2024,Round,866,7227,Boca Juniors,Independiente Rivadavia,2.0,0.0,2.0,0.0,Ended
+4320247,72,2025-02-12T01:15:00Z,2024,Round,5783,7223,Belgrano,Aldosivi,2.0,0.0,2.0,0.0,Ended
+4319824,72,2025-02-12T01:15:00Z,2024,Round,883,876,Tigre,Racing Club,1.0,0.0,1.0,0.0,Ended
+4319814,72,2025-02-12T20:00:00Z,2024,Round,11940,875,Riestra,Rosario Central,0.0,0.0,0.0,0.0,Ended
+4319820,72,2025-02-12T20:45:00Z,2024,Round,877,7217,Newell's Old Boys,Defensa Y Justicia,0.0,1.0,0.0,1.0,Ended
+4319818,72,2025-02-12T23:00:00Z,2024,Round,874,872,Independiente,Velez Sarsfield,3.0,0.0,3.0,0.0,Ended
+4319825,72,2025-02-12T23:00:00Z,2024,Round,871,884,Argentinos Juniors,Huracan,1.0,1.0,1.0,1.0,Ended
+4319817,72,2025-02-13T01:15:00Z,2024,Round,873,868,Godoy Cruz,River Plate,0.0,0.0,0.0,0.0,Ended
+4319816,72,2025-02-13T20:45:00Z,2024,Round,869,880,Lanus,Gimnasia La Plata,0.0,0.0,0.0,0.0,Ended
+4319819,72,2025-02-13T23:00:00Z,2024,Round,865,7207,San Lorenzo,Platense,2.0,1.0,2.0,1.0,Ended
+4320246,72,2025-02-13T23:00:00Z,2024,Round,7208,9274,San Martin,Talleres Cordoba,0.0,1.0,0.0,1.0,Ended
+4319813,72,2025-02-14T01:15:00Z,2024,Round,7206,7272,Union Santa Fe,Instituto AC Cordoba,0.0,0.0,0.0,0.0,Ended
+4319815,72,2025-02-14T01:15:00Z,2024,Round,6152,7117,Atletico Tucuman,Sarmiento Junin,5.0,0.0,5.0,0.0,Ended
+4319810,72,2025-02-14T23:00:00Z,2024,Round,878,866,Banfield,Boca Juniors,0.0,1.0,0.0,1.0,Ended
+4319812,72,2025-02-15T20:00:00Z,2024,Round,7217,9051,Defensa Y Justicia,Barracas Central,1.0,1.0,1.0,1.0,Ended
+4320245,72,2025-02-15T20:00:00Z,2024,Round,7223,867,Aldosivi,Estudiantes de La Plata,2.0,2.0,2.0,2.0,Ended
+4319811,72,2025-02-15T22:15:00Z,2024,Round,14057,5783,Central Cordoba SdE,Belgrano,4.0,0.0,4.0,0.0,Ended
+4319809,72,2025-02-15T22:15:00Z,2024,Round,7227,883,Independiente Rivadavia,Tigre,1.0,4.0,1.0,4.0,Ended
+4319808,72,2025-02-16T00:30:00Z,2024,Round,876,871,Racing Club,Argentinos Juniors,2.0,3.0,2.0,3.0,Ended
+4319800,72,2025-02-16T20:00:00Z,2024,Round,877,875,Newell's Old Boys,Rosario Central,1.0,2.0,1.0,2.0,Ended
+4319804,72,2025-02-16T22:15:00Z,2024,Round,868,869,River Plate,Lanus,1.0,0.0,1.0,0.0,Ended
+4319805,72,2025-02-17T00:30:00Z,2024,Round,9274,6152,Talleres Cordoba,Atletico Tucuman,1.0,1.0,1.0,1.0,Ended
+4319807,72,2025-02-17T00:30:00Z,2024,Round,884,7206,Huracan,Union Santa Fe,1.0,0.0,1.0,0.0,Ended
+4319806,72,2025-02-17T20:00:00Z,2024,Round,7117,11940,Sarmiento Junin,Riestra,2.0,1.0,2.0,1.0,Ended
+4320244,72,2025-02-17T20:00:00Z,2024,Round,880,7208,Gimnasia La Plata,San Martin,1.0,0.0,1.0,0.0,Ended
+4319802,72,2025-02-17T22:15:00Z,2024,Round,7207,874,Platense,Independiente,1.0,1.0,1.0,1.0,Ended
+4319801,72,2025-02-18T00:30:00Z,2024,Round,7272,865,Instituto AC Cordoba,San Lorenzo,0.0,1.0,0.0,1.0,Ended
+4319803,72,2025-02-18T00:30:00Z,2024,Round,872,873,Velez Sarsfield,Godoy Cruz,0.0,2.0,0.0,2.0,Ended
+4319788,72,2025-02-21T20:00:00Z,2024,Round,11940,9274,Riestra,Talleres Cordoba,0.0,0.0,0.0,0.0,Ended
+4319792,72,2025-02-21T22:15:00Z,2024,Round,873,7207,Godoy Cruz,Platense,1.0,1.0,1.0,1.0,Ended
+4319796,72,2025-02-21T22:15:00Z,2024,Round,867,14057,Estudiantes de La Plata,Central Cordoba SdE,3.0,2.0,3.0,2.0,Ended
+4319791,72,2025-02-22T00:30:00Z,2024,Round,869,872,Lanus,Velez Sarsfield,0.0,0.0,0.0,0.0,Ended
+4319794,72,2025-02-22T21:00:00Z,2024,Round,874,7272,Independiente,Instituto AC Cordoba,2.0,0.0,2.0,0.0,Ended
+4320243,72,2025-02-22T22:30:00Z,2024,Round,866,7223,Boca Juniors,Aldosivi,2.0,1.0,2.0,1.0,Ended
+4320242,72,2025-02-23T00:30:00Z,2024,Round,7208,868,San Martin,River Plate,0.0,2.0,0.0,2.0,Ended
+4319787,72,2025-02-23T00:45:00Z,2024,Round,875,7117,Rosario Central,Sarmiento Junin,1.0,0.0,1.0,0.0,Ended
+4319789,72,2025-02-23T21:00:00Z,2024,Round,884,865,Huracan,San Lorenzo,2.0,0.0,2.0,0.0,Ended
+4319790,72,2025-02-24T00:00:00Z,2024,Round,6152,880,Atletico Tucuman,Gimnasia La Plata,0.0,1.0,0.0,1.0,Ended
+4319795,72,2025-02-24T00:00:00Z,2024,Round,5783,7217,Belgrano,Defensa Y Justicia,2.0,0.0,2.0,0.0,Ended
+4319793,72,2025-02-24T20:00:00Z,2024,Round,9051,877,Barracas Central,Newell's Old Boys,2.0,0.0,2.0,0.0,Ended
+4319798,72,2025-02-24T22:00:00Z,2024,Round,871,7227,Argentinos Juniors,Independiente Rivadavia,0.0,0.0,0.0,0.0,Ended
+4319797,72,2025-02-25T00:00:00Z,2024,Round,883,878,Tigre,Banfield,1.0,0.0,1.0,0.0,Ended
+4319774,72,2025-02-28T23:00:00Z,2024,Round,866,875,Boca Juniors,Rosario Central,1.0,0.0,1.0,0.0,Ended
+4319777,72,2025-03-01T01:15:00Z,2024,Round,14057,11940,Central Cordoba SdE,Riestra,0.0,0.0,0.0,0.0,Ended
+4320240,72,2025-03-01T01:15:00Z,2024,Round,7208,5783,San Martin,Belgrano,3.0,1.0,3.0,1.0,Ended
+4320241,72,2025-03-01T20:00:00Z,2024,Round,7223,7117,Aldosivi,Sarmiento Junin,2.0,2.0,2.0,2.0,Ended
+4319785,72,2025-03-01T22:15:00Z,2024,Round,868,867,River Plate,Estudiantes de La Plata,0.0,2.0,0.0,2.0,Ended
+4319778,72,2025-03-02T00:30:00Z,2024,Round,9274,883,Talleres Cordoba,Tigre,1.0,2.0,1.0,2.0,Ended
+4319776,72,2025-03-02T00:30:00Z,2024,Round,7206,880,Union Santa Fe,Gimnasia La Plata,1.0,0.0,1.0,0.0,Ended
+4319780,72,2025-03-02T20:00:00Z,2024,Round,871,7272,Argentinos Juniors,Instituto AC Cordoba,2.0,0.0,2.0,0.0,Ended
+4319782,72,2025-03-02T20:00:00Z,2024,Round,7227,869,Independiente Rivadavia,Lanus,1.0,1.0,1.0,1.0,Ended
+4319784,72,2025-03-02T22:15:00Z,2024,Round,872,884,Velez Sarsfield,Huracan,0.0,2.0,0.0,2.0,Ended
+4319783,72,2025-03-03T20:00:00Z,2024,Round,9051,873,Barracas Central,Godoy Cruz,1.0,2.0,1.0,2.0,Ended
+4319775,72,2025-03-03T22:00:00Z,2024,Round,865,876,San Lorenzo,Racing Club,3.0,2.0,3.0,2.0,Ended
+4319781,72,2025-03-04T00:00:00Z,2024,Round,6152,877,Atletico Tucuman,Newell's Old Boys,1.0,2.0,1.0,2.0,Ended
+4319786,72,2025-03-04T22:30:00Z,2024,Round,878,874,Banfield,Independiente,0.0,0.0,0.0,0.0,Ended
+4319779,72,2025-03-04T23:00:00Z,2024,Round,7207,7217,Platense,Defensa Y Justicia,0.0,1.0,0.0,1.0,Ended
+4319764,72,2025-03-07T22:00:00Z,2024,Round,878,871,Banfield,Argentinos Juniors,1.0,2.0,1.0,2.0,Ended
+4320239,72,2025-03-07T22:00:00Z,2024,Round,872,7208,Velez Sarsfield,San Martin,1.0,0.0,1.0,0.0,Ended
+4319765,72,2025-03-08T00:15:00Z,2024,Round,14057,866,Central Cordoba SdE,Boca Juniors,0.0,3.0,0.0,3.0,Ended
+4319768,72,2025-03-08T20:00:00Z,2024,Round,865,874,San Lorenzo,Independiente,1.0,2.0,1.0,2.0,Ended
+4319762,72,2025-03-08T22:15:00Z,2024,Round,876,884,Racing Club,Huracan,0.0,1.0,0.0,1.0,Ended
+4319767,72,2025-03-09T00:30:00Z,2024,Round,7117,9051,Sarmiento Junin,Barracas Central,1.0,1.0,1.0,1.0,Ended
+4319771,72,2025-03-09T00:30:00Z,2024,Round,7207,869,Platense,Lanus,0.0,0.0,0.0,0.0,Ended
+4320238,72,2025-03-09T20:00:00Z,2024,Round,7223,883,Aldosivi,Tigre,0.0,2.0,0.0,2.0,Ended
+4319766,72,2025-03-09T20:00:00Z,2024,Round,7217,867,Defensa Y Justicia,Estudiantes de La Plata,1.0,0.0,1.0,0.0,Ended
+4319773,72,2025-03-09T22:15:00Z,2024,Round,868,6152,River Plate,Atletico Tucuman,1.0,0.0,1.0,0.0,Ended
+4319769,72,2025-03-10T00:30:00Z,2024,Round,7272,873,Instituto AC Cordoba,Godoy Cruz,1.0,1.0,1.0,1.0,Ended
+4319770,72,2025-03-10T00:30:00Z,2024,Round,877,5783,Newell's Old Boys,Belgrano,0.0,0.0,0.0,0.0,Ended
+4319772,72,2025-03-10T22:00:00Z,2024,Round,880,11940,Gimnasia La Plata,Riestra,1.0,1.0,1.0,1.0,Ended
+4319761,72,2025-03-11T00:15:00Z,2024,Round,9274,875,Talleres Cordoba,Rosario Central,0.0,0.0,0.0,0.0,Ended
+4319763,72,2025-03-11T00:15:00Z,2024,Round,7227,7206,Independiente Rivadavia,Union Santa Fe,2.0,0.0,2.0,0.0,Ended
+4320237,72,2025-03-14T22:00:00Z,2024,Round,871,7223,Argentinos Juniors,Aldosivi,0.0,2.0,0.0,2.0,Ended
+4319754,72,2025-03-15T00:00:00Z,2024,Round,873,865,Godoy Cruz,San Lorenzo,0.0,0.0,0.0,0.0,Ended
+4319751,72,2025-03-15T19:00:00Z,2024,Round,11940,868,Riestra,River Plate,0.0,0.0,0.0,0.0,Ended
+4319750,72,2025-03-15T21:30:00Z,2024,Round,875,880,Rosario Central,Gimnasia La Plata,2.0,1.0,2.0,1.0,Ended
+4319756,72,2025-03-15T21:30:00Z,2024,Round,867,877,Estudiantes de La Plata,Newell's Old Boys,1.0,1.0,1.0,1.0,Ended
+4319749,72,2025-03-16T00:00:00Z,2024,Round,7117,9274,Sarmiento Junin,Talleres Cordoba,0.0,0.0,0.0,0.0,Ended
+4319760,72,2025-03-16T00:00:00Z,2024,Round,884,7227,Huracan,Independiente Rivadavia,2.0,0.0,2.0,0.0,Ended
+4319748,72,2025-03-16T19:00:00Z,2024,Round,874,876,Independiente,Racing Club,1.0,1.0,1.0,1.0,Ended
+4319757,72,2025-03-16T21:15:00Z,2024,Round,866,7217,Boca Juniors,Defensa Y Justicia,4.0,0.0,4.0,0.0,Ended
+4319753,72,2025-03-17T00:00:00Z,2024,Round,869,7272,Lanus,Instituto AC Cordoba,4.0,1.0,4.0,1.0,Ended
+4319755,72,2025-03-17T00:00:00Z,2024,Round,5783,9051,Belgrano,Barracas Central,1.0,1.0,1.0,1.0,Ended
+4319758,72,2025-03-17T22:00:00Z,2024,Round,883,14057,Tigre,Central Cordoba SdE,1.0,2.0,1.0,2.0,Ended
+4319759,72,2025-03-17T22:00:00Z,2024,Round,7206,878,Union Santa Fe,Banfield,3.0,1.0,3.0,1.0,Ended
+4319752,72,2025-03-18T00:15:00Z,2024,Round,6152,872,Atletico Tucuman,Velez Sarsfield,1.0,2.0,1.0,2.0,Ended
+4320236,72,2025-03-18T00:15:00Z,2024,Round,7208,7207,San Martin,Platense,0.0,2.0,0.0,2.0,Ended
+4319799,72,2025-03-21T00:00:00Z,2024,Round,7206,876,Union Santa Fe,Racing Club,0.0,1.0,0.0,1.0,Ended
+4319848,72,2025-03-22T20:00:00Z,2024,Round,873,9274,Godoy Cruz,Talleres Cordoba,0.0,0.0,0.0,0.0,Ended
+4320235,72,2025-03-27T18:30:00Z,2024,Round,7223,7206,Aldosivi,Union Santa Fe,2.0,1.0,2.0,1.0,Ended
+4319747,72,2025-03-27T21:00:00Z,2024,Round,9051,867,Barracas Central,Estudiantes de La Plata,2.0,1.0,2.0,1.0,Ended
+4319742,72,2025-03-28T00:00:00Z,2024,Round,7227,876,Independiente Rivadavia,Racing Club,2.0,1.0,2.0,1.0,Ended
+4319744,72,2025-03-28T20:00:00Z,2024,Round,7217,883,Defensa Y Justicia,Tigre,1.0,2.0,1.0,2.0,Ended
+4319737,72,2025-03-28T22:15:00Z,2024,Round,865,869,San Lorenzo,Lanus,1.0,1.0,1.0,1.0,Ended
+4319743,72,2025-03-28T22:15:00Z,2024,Round,878,884,Banfield,Huracan,0.0,0.0,0.0,0.0,Ended
+4319741,72,2025-03-29T00:30:00Z,2024,Round,872,11940,Velez Sarsfield,Riestra,0.0,1.0,0.0,1.0,Ended
+4319738,72,2025-03-29T00:30:00Z,2024,Round,7207,6152,Platense,Atletico Tucuman,2.0,1.0,2.0,1.0,Ended
+4320234,72,2025-03-29T19:30:00Z,2024,Round,7272,7208,Instituto AC Cordoba,San Martin,1.0,0.0,1.0,0.0,Ended
+4319745,72,2025-03-29T21:30:00Z,2024,Round,14057,871,Central Cordoba SdE,Argentinos Juniors,1.0,1.0,1.0,1.0,Ended
+4319736,72,2025-03-29T21:45:00Z,2024,Round,874,873,Independiente,Godoy Cruz,4.0,0.0,4.0,0.0,Ended
+4319740,72,2025-03-30T00:00:00Z,2024,Round,868,875,River Plate,Rosario Central,2.0,2.0,2.0,2.0,Ended
+4319735,72,2025-03-30T18:00:00Z,2024,Round,5783,9274,Belgrano,Talleres Cordoba,1.0,1.0,1.0,1.0,Ended
+4319739,72,2025-03-30T19:00:00Z,2024,Round,880,7117,Gimnasia La Plata,Sarmiento Junin,0.0,0.0,0.0,0.0,Ended
+4319746,72,2025-03-30T22:30:00Z,2024,Round,877,866,Newell's Old Boys,Boca Juniors,2.0,0.0,2.0,0.0,Ended
+4319729,72,2025-04-04T22:00:00Z,2024,Round,867,5783,Estudiantes de La Plata,Belgrano,0.0,1.0,0.0,1.0,Ended
+4320232,72,2025-04-05T01:00:00Z,2024,Round,7208,865,San Martin,San Lorenzo,0.0,1.0,0.0,1.0,Ended
+4319722,72,2025-04-05T18:30:00Z,2024,Round,873,7227,Godoy Cruz,Independiente Rivadavia,1.0,1.0,1.0,1.0,Ended
+4319726,72,2025-04-05T18:30:00Z,2024,Round,875,872,Rosario Central,Velez Sarsfield,2.0,1.0,2.0,1.0,Ended
+4319723,72,2025-04-05T21:00:00Z,2024,Round,9274,880,Talleres Cordoba,Gimnasia La Plata,2.0,0.0,2.0,0.0,Ended
+4320233,72,2025-04-05T21:00:00Z,2024,Round,884,7223,Huracan,Aldosivi,3.0,3.0,3.0,3.0,Ended
+4319724,72,2025-04-05T23:30:00Z,2024,Round,7117,868,Sarmiento Junin,River Plate,1.0,1.0,1.0,1.0,Ended
+4319732,72,2025-04-06T18:30:00Z,2024,Round,7206,14057,Union Santa Fe,Central Cordoba SdE,1.0,0.0,1.0,0.0,Ended
+4319728,72,2025-04-06T18:30:00Z,2024,Round,869,874,Lanus,Independiente,1.0,1.0,1.0,1.0,Ended
+4319730,72,2025-04-06T21:00:00Z,2024,Round,866,9051,Boca Juniors,Barracas Central,1.0,0.0,1.0,0.0,Ended
+4319731,72,2025-04-06T23:15:00Z,2024,Round,871,7217,Argentinos Juniors,Defensa Y Justicia,4.0,1.0,4.0,1.0,Ended
+4319733,72,2025-04-06T23:15:00Z,2024,Round,876,878,Racing Club,Banfield,4.0,1.0,4.0,1.0,Ended
+4319725,72,2025-04-07T18:30:00Z,2024,Round,11940,7207,Riestra,Platense,1.0,0.0,1.0,0.0,Ended
+4319727,72,2025-04-08T00:00:00Z,2024,Round,6152,7272,Atletico Tucuman,Instituto AC Cordoba,3.0,2.0,3.0,2.0,Ended
+4319734,72,2025-04-08T00:00:00Z,2024,Round,883,877,Tigre,Newell's Old Boys,0.0,2.0,0.0,2.0,Ended
+4319716,72,2025-04-11T22:00:00Z,2024,Round,878,7227,Banfield,Independiente Rivadavia,1.0,1.0,1.0,1.0,Ended
+4319718,72,2025-04-12T00:00:00Z,2024,Round,877,871,Newell's Old Boys,Argentinos Juniors,0.0,0.0,0.0,0.0,Ended
+4319712,72,2025-04-12T18:30:00Z,2024,Round,865,6152,San Lorenzo,Atletico Tucuman,1.0,0.0,1.0,0.0,Ended
+4319720,72,2025-04-12T21:00:00Z,2024,Round,9051,883,Barracas Central,Tigre,1.0,0.0,1.0,0.0,Ended
+4319721,72,2025-04-12T23:30:00Z,2024,Round,5783,866,Belgrano,Boca Juniors,1.0,3.0,1.0,3.0,Ended
+4319709,72,2025-04-13T18:30:00Z,2024,Round,880,867,Gimnasia La Plata,Estudiantes de La Plata,1.0,1.0,1.0,1.0,Ended
+4319711,72,2025-04-13T18:30:00Z,2024,Round,7272,11940,Instituto AC Cordoba,Riestra,3.0,0.0,3.0,0.0,Ended
+4320230,72,2025-04-13T21:00:00Z,2024,Round,874,7208,Independiente,San Martin,2.0,0.0,2.0,0.0,Ended
+4319715,72,2025-04-13T23:15:00Z,2024,Round,868,9274,River Plate,Talleres Cordoba,1.0,1.0,1.0,1.0,Ended
+4320231,72,2025-04-14T18:30:00Z,2024,Round,7223,876,Aldosivi,Racing Club,0.0,2.0,0.0,2.0,Ended
+4319717,72,2025-04-14T21:00:00Z,2024,Round,14057,884,Central Cordoba SdE,Huracan,1.0,2.0,1.0,2.0,Ended
+4319719,72,2025-04-14T22:00:00Z,2024,Round,7217,7206,Defensa Y Justicia,Union Santa Fe,0.0,0.0,0.0,0.0,Ended
+4319710,72,2025-04-15T00:15:00Z,2024,Round,873,869,Godoy Cruz,Lanus,0.0,0.0,0.0,0.0,Ended
+4319714,72,2025-04-15T00:15:00Z,2024,Round,872,7117,Velez Sarsfield,Sarmiento Junin,0.0,1.0,0.0,1.0,Ended
+4319713,72,2025-04-15T23:00:00Z,2024,Round,7207,875,Platense,Rosario Central,0.0,0.0,0.0,0.0,Ended
+4319697,72,2025-04-18T20:00:00Z,2024,Round,880,868,Gimnasia La Plata,River Plate,0.0,3.0,0.0,3.0,Ended
+4319698,72,2025-04-18T22:15:00Z,2024,Round,9274,872,Talleres Cordoba,Velez Sarsfield,0.0,1.0,0.0,1.0,Ended
+4319708,72,2025-04-18T22:15:00Z,2024,Round,876,14057,Racing Club,Central Cordoba SdE,1.0,0.0,1.0,0.0,Ended
+4319706,72,2025-04-19T00:30:00Z,2024,Round,7206,877,Union Santa Fe,Newell's Old Boys,1.0,1.0,1.0,1.0,Ended
+4319696,72,2025-04-19T19:15:00Z,2024,Round,869,878,Lanus,Banfield,1.0,1.0,1.0,1.0,Ended
+4319707,72,2025-04-19T21:15:00Z,2024,Round,884,7217,Huracan,Defensa Y Justicia,1.0,1.0,1.0,1.0,Ended
+4319703,72,2025-04-19T23:30:00Z,2024,Round,866,867,Boca Juniors,Estudiantes de La Plata,2.0,0.0,2.0,0.0,Ended
+4319701,72,2025-04-20T18:30:00Z,2024,Round,11940,865,Riestra,San Lorenzo,0.0,0.0,0.0,0.0,Ended
+4320228,72,2025-04-20T19:30:00Z,2024,Round,7208,873,San Martin,Godoy Cruz,1.0,0.0,1.0,0.0,Ended
+4319699,72,2025-04-20T21:00:00Z,2024,Round,7117,7207,Sarmiento Junin,Platense,0.0,1.0,0.0,1.0,Ended
+4319700,72,2025-04-20T23:30:00Z,2024,Round,875,7272,Rosario Central,Instituto AC Cordoba,3.0,0.0,3.0,0.0,Ended
+4319704,72,2025-04-22T22:00:00Z,2024,Round,883,5783,Tigre,Belgrano,0.0,0.0,0.0,0.0,Ended
+4319705,72,2025-04-22T22:00:00Z,2024,Round,871,9051,Argentinos Juniors,Barracas Central,3.0,0.0,3.0,0.0,Ended
+4320229,72,2025-04-23T00:15:00Z,2024,Round,7227,7223,Independiente Rivadavia,Aldosivi,1.0,0.0,1.0,0.0,Ended
+4320227,72,2025-04-26T18:00:00Z,2024,Round,7223,878,Aldosivi,Banfield,2.0,1.0,2.0,1.0,Ended
+4319686,72,2025-04-26T20:00:00Z,2024,Round,865,875,San Lorenzo,Rosario Central,0.0,1.0,0.0,1.0,Ended
+4319694,72,2025-04-26T22:00:00Z,2024,Round,5783,871,Belgrano,Argentinos Juniors,1.0,1.0,1.0,1.0,Ended
+4319683,72,2025-04-27T18:30:00Z,2024,Round,868,866,River Plate,Boca Juniors,2.0,1.0,2.0,1.0,Ended
+4319687,72,2025-04-27T22:00:00Z,2024,Round,7272,7117,Instituto AC Cordoba,Sarmiento Junin,1.0,1.0,1.0,1.0,Ended
+4320226,72,2025-04-27T22:00:00Z,2024,Round,869,7208,Lanus,San Martin,1.0,0.0,1.0,0.0,Ended
+4319684,72,2025-04-28T00:15:00Z,2024,Round,874,11940,Independiente,Riestra,0.0,0.0,0.0,0.0,Ended
+4319693,72,2025-04-28T18:00:00Z,2024,Round,9051,7206,Barracas Central,Union Santa Fe,2.0,1.0,2.0,1.0,Ended
+4319685,72,2025-04-28T20:15:00Z,2024,Round,873,6152,Godoy Cruz,Atletico Tucuman,1.0,0.0,1.0,0.0,Ended
+4319691,72,2025-04-28T22:30:00Z,2024,Round,7217,876,Defensa Y Justicia,Racing Club,1.0,2.0,1.0,2.0,Ended
+4319695,72,2025-04-28T22:30:00Z,2024,Round,867,883,Estudiantes de La Plata,Tigre,0.0,0.0,0.0,0.0,Ended
+4319690,72,2025-04-29T00:45:00Z,2024,Round,14057,7227,Central Cordoba SdE,Independiente Rivadavia,1.0,2.0,1.0,2.0,Ended
+4319689,72,2025-04-29T00:45:00Z,2024,Round,872,880,Velez Sarsfield,Gimnasia La Plata,1.0,0.0,1.0,0.0,Ended
+4319688,72,2025-04-29T22:00:00Z,2024,Round,7207,9274,Platense,Talleres Cordoba,2.0,1.0,2.0,1.0,Ended
+4319692,72,2025-04-29T22:00:00Z,2024,Round,877,884,Newell's Old Boys,Huracan,2.0,0.0,2.0,0.0,Ended
+4319702,72,2025-05-01T00:00:00Z,2024,Round,6152,874,Atletico Tucuman,Independiente,2.0,0.0,2.0,0.0,Ended
+4319677,72,2025-05-02T18:30:00Z,2024,Round,871,867,Argentinos Juniors,Estudiantes de La Plata,4.0,0.0,4.0,0.0,Ended
+4319680,72,2025-05-02T18:30:00Z,2024,Round,876,877,Racing Club,Newell's Old Boys,1.0,0.0,1.0,0.0,Ended
+4319681,72,2025-05-02T18:30:00Z,2024,Round,7227,7217,Independiente Rivadavia,Defensa Y Justicia,3.0,2.0,3.0,2.0,Ended
+4319682,72,2025-05-02T18:30:00Z,2024,Round,878,14057,Banfield,Central Cordoba SdE,3.0,1.0,3.0,1.0,Ended
+4319678,72,2025-05-02T21:00:00Z,2024,Round,7206,5783,Union Santa Fe,Belgrano,1.0,1.0,1.0,1.0,Ended
+4319669,72,2025-05-03T19:00:00Z,2024,Round,9274,7272,Talleres Cordoba,Instituto AC Cordoba,1.0,2.0,1.0,2.0,Ended
+4319673,72,2025-05-03T19:00:00Z,2024,Round,7117,865,Sarmiento Junin,San Lorenzo,1.0,1.0,1.0,1.0,Ended
+4319674,72,2025-05-03T19:00:00Z,2024,Round,11940,873,Riestra,Godoy Cruz,3.0,0.0,3.0,0.0,Ended
+4319672,72,2025-05-03T21:30:00Z,2024,Round,875,874,Rosario Central,Independiente,1.0,0.0,1.0,0.0,Ended
+4319675,72,2025-05-04T00:00:00Z,2024,Round,6152,869,Atletico Tucuman,Lanus,1.0,0.0,1.0,0.0,Ended
+4319679,72,2025-05-04T00:00:00Z,2024,Round,884,9051,Huracan,Barracas Central,0.0,1.0,0.0,1.0,Ended
+4320225,72,2025-05-04T18:30:00Z,2024,Round,7208,7223,San Martin,Aldosivi,0.0,3.0,0.0,3.0,Ended
+4319670,72,2025-05-04T18:30:00Z,2024,Round,880,7207,Gimnasia La Plata,Platense,1.0,0.0,1.0,0.0,Ended
+4319676,72,2025-05-04T21:00:00Z,2024,Round,883,866,Tigre,Boca Juniors,1.0,1.0,1.0,1.0,Ended
+4319671,72,2025-05-04T23:30:00Z,2024,Round,868,872,River Plate,Velez Sarsfield,4.0,1.0,4.0,1.0,Ended
+4423987,72,2025-05-10T17:00:00Z,2024,Round,865,883,San Lorenzo,Tigre,2.0,1.0,2.0,1.0,Ended
+4423900,72,2025-05-10T19:30:00Z,2024,Round,875,867,Rosario Central,Estudiantes de La Plata,2.0,0.0,2.0,0.0,Ended
+4423988,72,2025-05-10T21:45:00Z,2024,Round,876,7207,Racing Club,Platense,0.0,1.0,0.0,1.0,Ended
+4423990,72,2025-05-11T00:00:00Z,2024,Round,866,869,Boca Juniors,Lanus,0.0,0.0,0.0,0.0,After Penalties
+4424017,72,2025-05-11T18:30:00Z,2024,Round,874,7227,Independiente,Independiente Rivadavia,1.0,0.0,1.0,0.0,Ended
+4423986,72,2025-05-11T21:00:00Z,2024,Round,871,7272,Argentinos Juniors,Instituto AC Cordoba,3.0,1.0,3.0,1.0,Ended
+4423989,72,2025-05-11T23:30:00Z,2024,Round,884,11940,Huracan,Riestra,3.0,2.0,3.0,2.0,Ended
+4424018,72,2025-05-12T23:30:00Z,2024,Round,868,9051,River Plate,Barracas Central,3.0,0.0,3.0,0.0,Ended
+4426600,72,2025-05-18T22:00:00Z,2024,Round,875,884,Rosario Central,Huracan,0.0,1.0,0.0,1.0,Ended
+4426601,72,2025-05-19T22:00:00Z,2024,Round,871,865,Argentinos Juniors,San Lorenzo,1.0,1.0,1.0,1.0,After Penalties
+4426602,72,2025-05-20T00:30:00Z,2024,Round,866,874,Boca Juniors,Independiente,0.0,1.0,0.0,1.0,Ended
+4426898,72,2025-05-20T23:30:00Z,2024,Round,868,7207,River Plate,Platense,1.0,1.0,1.0,1.0,After Penalties
+4429664,72,2025-05-24T21:30:00Z,2024,Round,874,884,Independiente,Huracan,0.0,0.0,0.0,0.0,After Penalties
+4429960,72,2025-05-25T19:00:00Z,2024,Round,865,7207,San Lorenzo,Platense,0.0,1.0,0.0,1.0,Ended
+4432019,72,2025-06-01T20:00:00Z,2024,Round,884,7207,Huracan,Platense,0.0,1.0,0.0,1.0,Ended
+4326241,72,2025-07-11T18:30:00Z,2025,Round,7223,14057,Aldosivi,Central Cordoba SdE,0.0,0.0,0.0,0.0,Ended
+4326238,72,2025-07-11T23:00:00Z,2025,Round,9274,865,Talleres Cordoba,San Lorenzo,1.0,2.0,1.0,2.0,Ended
+4326235,72,2025-07-12T19:00:00Z,2025,Round,875,873,Rosario Central,Godoy Cruz,1.0,1.0,1.0,1.0,Ended
+4326237,72,2025-07-12T21:30:00Z,2025,Round,880,7272,Gimnasia La Plata,Instituto AC Cordoba,0.0,1.0,0.0,1.0,Ended
+4326245,72,2025-07-12T21:30:00Z,2025,Round,884,5783,Huracan,Belgrano,0.0,3.0,0.0,3.0,Ended
+4326243,72,2025-07-12T23:45:00Z,2025,Round,876,9051,Racing Club,Barracas Central,0.0,1.0,0.0,1.0,Ended
+4326236,72,2025-07-13T17:15:00Z,2025,Round,7117,874,Sarmiento Junin,Independiente,2.0,2.0,2.0,2.0,Ended
+4326233,72,2025-07-13T19:30:00Z,2025,Round,6152,7208,Atletico Tucuman,San Martin,2.0,1.0,2.0,1.0,Ended
+4326242,72,2025-07-13T19:30:00Z,2025,Round,7227,877,Independiente Rivadavia,Newell's Old Boys,1.0,2.0,1.0,2.0,Ended
+4326246,72,2025-07-13T21:45:00Z,2025,Round,871,866,Argentinos Juniors,Boca Juniors,0.0,0.0,0.0,0.0,Ended
+4326239,72,2025-07-14T00:00:00Z,2025,Round,868,7207,River Plate,Platense,3.0,1.0,3.0,1.0,Ended
+4326232,72,2025-07-14T19:30:00Z,2025,Round,11940,869,Riestra,Lanus,1.0,0.0,1.0,0.0,Ended
+4326244,72,2025-07-14T22:00:00Z,2025,Round,878,7217,Banfield,Defensa Y Justicia,0.0,0.0,0.0,0.0,Ended
+4326247,72,2025-07-15T00:15:00Z,2025,Round,7206,867,Union Santa Fe,Estudiantes de La Plata,1.0,0.0,1.0,0.0,Ended
+4326240,72,2025-07-15T00:15:00Z,2025,Round,872,883,Velez Sarsfield,Tigre,2.0,1.0,2.0,1.0,Ended
+4326227,72,2025-07-18T22:30:00Z,2025,Round,866,7206,Boca Juniors,Union Santa Fe,1.0,1.0,1.0,1.0,Ended
+4326217,72,2025-07-19T00:30:00Z,2025,Round,6152,14057,Atletico Tucuman,Central Cordoba SdE,1.0,1.0,1.0,1.0,Ended
+4326220,72,2025-07-19T17:30:00Z,2025,Round,865,880,San Lorenzo,Gimnasia La Plata,0.0,0.0,0.0,0.0,Ended
+4326224,72,2025-07-19T19:30:00Z,2025,Round,869,875,Lanus,Rosario Central,0.0,1.0,0.0,1.0,Ended
+4326218,72,2025-07-19T21:45:00Z,2025,Round,7207,872,Platense,Velez Sarsfield,0.0,0.0,0.0,0.0,Ended
+4326223,72,2025-07-19T21:45:00Z,2025,Round,873,7117,Godoy Cruz,Sarmiento Junin,0.0,0.0,0.0,0.0,Ended
+4326221,72,2025-07-20T00:00:00Z,2025,Round,7272,868,Instituto AC Cordoba,River Plate,0.0,4.0,0.0,4.0,Ended
+4326230,72,2025-07-20T17:30:00Z,2025,Round,9051,7227,Barracas Central,Independiente Rivadavia,0.0,3.0,0.0,3.0,Ended
+4326226,72,2025-07-20T19:45:00Z,2025,Round,883,871,Tigre,Argentinos Juniors,2.0,1.0,2.0,1.0,Ended
+4326231,72,2025-07-20T19:45:00Z,2025,Round,877,878,Newell's Old Boys,Banfield,1.0,2.0,1.0,2.0,Ended
+4326229,72,2025-07-20T22:00:00Z,2025,Round,5783,876,Belgrano,Racing Club,0.0,1.0,0.0,1.0,Ended
+4326222,72,2025-07-21T00:00:00Z,2025,Round,874,9274,Independiente,Talleres Cordoba,1.0,2.0,1.0,2.0,Ended
+4326228,72,2025-07-21T22:00:00Z,2025,Round,867,884,Estudiantes de La Plata,Huracan,2.0,1.0,2.0,1.0,Ended
+4326225,72,2025-07-22T00:15:00Z,2025,Round,7208,11940,San Martin,Riestra,3.0,2.0,3.0,2.0,Ended
+4326234,72,2025-07-22T00:15:00Z,2025,Round,7217,7223,Defensa Y Justicia,Aldosivi,2.0,0.0,2.0,0.0,Ended
+4326205,72,2025-07-25T22:00:00Z,2025,Round,7117,869,Sarmiento Junin,Lanus,0.0,2.0,0.0,2.0,Ended
+4326214,72,2025-07-26T00:15:00Z,2025,Round,7227,5783,Independiente Rivadavia,Belgrano,0.0,0.0,0.0,0.0,Ended
+4326219,72,2025-07-26T00:15:00Z,2025,Round,7206,883,Union Santa Fe,Tigre,0.0,0.0,0.0,0.0,Ended
+4326212,72,2025-07-26T17:30:00Z,2025,Round,7223,877,Aldosivi,Newell's Old Boys,0.0,0.0,0.0,0.0,Ended
+4326206,72,2025-07-26T20:00:00Z,2025,Round,875,7208,Rosario Central,San Martin,0.0,0.0,0.0,0.0,Ended
+4326203,72,2025-07-26T22:00:00Z,2025,Round,7207,871,Platense,Argentinos Juniors,0.0,0.0,0.0,0.0,Ended
+4326210,72,2025-07-26T22:15:00Z,2025,Round,872,7272,Velez Sarsfield,Instituto AC Cordoba,0.0,0.0,0.0,0.0,Ended
+4326216,72,2025-07-27T00:15:00Z,2025,Round,876,867,Racing Club,Estudiantes de La Plata,0.0,1.0,0.0,1.0,Ended
+4326207,72,2025-07-27T19:00:00Z,2025,Round,880,874,Gimnasia La Plata,Independiente,1.0,0.0,1.0,0.0,Ended
+4326209,72,2025-07-27T19:00:00Z,2025,Round,9274,873,Talleres Cordoba,Godoy Cruz,0.0,0.0,0.0,0.0,Ended
+4326215,72,2025-07-27T21:30:00Z,2025,Round,884,866,Huracan,Boca Juniors,1.0,0.0,1.0,0.0,Ended
+4326208,72,2025-07-27T23:30:00Z,2025,Round,868,865,River Plate,San Lorenzo,0.0,0.0,0.0,0.0,Ended
+4326204,72,2025-07-28T19:00:00Z,2025,Round,11940,6152,Riestra,Atletico Tucuman,1.0,0.0,1.0,0.0,Ended
+4326211,72,2025-07-28T21:00:00Z,2025,Round,14057,7217,Central Cordoba SdE,Defensa Y Justicia,2.0,1.0,2.0,1.0,Ended
+4326213,72,2025-07-28T23:00:00Z,2025,Round,878,9051,Banfield,Barracas Central,1.0,3.0,1.0,3.0,Ended
+4326192,72,2025-08-07T20:00:00Z,2025,Round,873,880,Godoy Cruz,Gimnasia La Plata,1.0,2.0,1.0,2.0,Ended
+4326190,72,2025-08-07T22:00:00Z,2025,Round,865,872,San Lorenzo,Velez Sarsfield,1.0,0.0,1.0,0.0,Ended
+4326199,72,2025-08-08T00:00:00Z,2025,Round,867,7227,Estudiantes de La Plata,Independiente Rivadavia,2.0,1.0,2.0,1.0,Ended
+4326198,72,2025-08-08T22:00:00Z,2025,Round,883,884,Tigre,Huracan,0.0,1.0,0.0,1.0,Ended
+4326202,72,2025-08-09T00:00:00Z,2025,Round,877,14057,Newell's Old Boys,Central Cordoba SdE,1.0,1.0,1.0,1.0,Ended
+4326193,72,2025-08-09T00:15:00Z,2025,Round,869,9274,Lanus,Talleres Cordoba,1.0,0.0,1.0,0.0,Ended
+4326194,72,2025-08-09T17:30:00Z,2025,Round,7208,7117,San Martin,Sarmiento Junin,0.0,1.0,0.0,1.0,Ended
+4326196,72,2025-08-09T19:30:00Z,2025,Round,866,876,Boca Juniors,Racing Club,1.0,1.0,1.0,1.0,Ended
+4326191,72,2025-08-09T21:30:00Z,2025,Round,874,868,Independiente,River Plate,0.0,0.0,0.0,0.0,Ended
+4326195,72,2025-08-09T23:45:00Z,2025,Round,6152,875,Atletico Tucuman,Rosario Central,0.0,0.0,0.0,0.0,Ended
+4326200,72,2025-08-09T23:45:00Z,2025,Round,5783,878,Belgrano,Banfield,2.0,1.0,2.0,1.0,Ended
+4326201,72,2025-08-10T18:00:00Z,2025,Round,9051,7223,Barracas Central,Aldosivi,3.0,1.0,3.0,1.0,Ended
+4326188,72,2025-08-10T20:00:00Z,2025,Round,7272,7207,Instituto AC Cordoba,Platense,1.0,1.0,1.0,1.0,Ended
+4326197,72,2025-08-10T23:00:00Z,2025,Round,871,7206,Argentinos Juniors,Union Santa Fe,1.0,0.0,1.0,0.0,Ended
+4326189,72,2025-08-11T22:00:00Z,2025,Round,7217,11940,Defensa Y Justicia,Riestra,1.0,0.0,1.0,0.0,Ended
+4326182,72,2025-08-15T18:30:00Z,2025,Round,7223,5783,Aldosivi,Belgrano,0.0,0.0,0.0,0.0,Ended
+4326173,72,2025-08-15T22:00:00Z,2025,Round,7272,7206,Instituto AC Cordoba,Union Santa Fe,0.0,4.0,0.0,4.0,Ended
+4326186,72,2025-08-16T00:00:00Z,2025,Round,876,883,Racing Club,Tigre,1.0,2.0,1.0,2.0,Ended
+4326180,72,2025-08-16T17:15:00Z,2025,Round,7207,865,Platense,San Lorenzo,2.0,1.0,2.0,1.0,Ended
+4326187,72,2025-08-16T19:15:00Z,2025,Round,884,871,Huracan,Argentinos Juniors,1.0,0.0,1.0,0.0,Ended
+4326174,72,2025-08-16T21:30:00Z,2025,Round,875,11940,Rosario Central,Riestra,1.0,1.0,1.0,1.0,Ended
+4326178,72,2025-08-16T23:30:00Z,2025,Round,872,874,Velez Sarsfield,Independiente,2.0,1.0,2.0,1.0,Ended
+4326177,72,2025-08-17T17:00:00Z,2025,Round,880,869,Gimnasia La Plata,Lanus,1.0,2.0,1.0,2.0,Ended
+4326181,72,2025-08-17T17:00:00Z,2025,Round,7217,877,Defensa Y Justicia,Newell's Old Boys,1.0,1.0,1.0,1.0,Ended
+4326183,72,2025-08-17T19:15:00Z,2025,Round,14057,9051,Central Cordoba SdE,Barracas Central,1.0,1.0,1.0,1.0,Ended
+4326184,72,2025-08-17T19:15:00Z,2025,Round,878,867,Banfield,Estudiantes de La Plata,3.0,2.0,3.0,2.0,Ended
+4326179,72,2025-08-17T21:30:00Z,2025,Round,868,873,River Plate,Godoy Cruz,4.0,2.0,4.0,2.0,Ended
+4326185,72,2025-08-17T23:30:00Z,2025,Round,7227,866,Independiente Rivadavia,Boca Juniors,0.0,3.0,0.0,3.0,Ended
+4326175,72,2025-08-18T22:00:00Z,2025,Round,7117,6152,Sarmiento Junin,Atletico Tucuman,2.0,2.0,2.0,2.0,Ended
+4326176,72,2025-08-19T00:00:00Z,2025,Round,9274,7208,Talleres Cordoba,San Martin,0.0,0.0,0.0,0.0,Ended
+4326171,72,2025-08-22T18:30:00Z,2025,Round,9051,7217,Barracas Central,Defensa Y Justicia,1.0,1.0,1.0,1.0,Ended
+4326168,72,2025-08-22T23:00:00Z,2025,Round,883,7227,Tigre,Independiente Rivadavia,1.0,1.0,1.0,1.0,Ended
+4326159,72,2025-08-23T17:30:00Z,2025,Round,865,7272,San Lorenzo,Instituto AC Cordoba,1.0,0.0,1.0,0.0,Ended
+4326158,72,2025-08-23T20:30:00Z,2025,Round,875,877,Rosario Central,Newell's Old Boys,1.0,0.0,1.0,0.0,Ended
+4326162,72,2025-08-23T23:00:00Z,2025,Round,6152,9274,Atletico Tucuman,Talleres Cordoba,3.0,0.0,3.0,0.0,Ended
+4326163,72,2025-08-23T23:00:00Z,2025,Round,7208,880,San Martin,Gimnasia La Plata,1.0,0.0,1.0,0.0,Ended
+4326166,72,2025-08-24T17:00:00Z,2025,Round,7206,884,Union Santa Fe,Huracan,1.0,1.0,1.0,1.0,Ended
+4326167,72,2025-08-24T19:15:00Z,2025,Round,871,876,Argentinos Juniors,Racing Club,4.0,1.0,4.0,1.0,Ended
+4326169,72,2025-08-24T21:15:00Z,2025,Round,866,878,Boca Juniors,Banfield,2.0,0.0,2.0,0.0,Ended
+4326165,72,2025-08-25T18:00:00Z,2025,Round,11940,7117,Riestra,Sarmiento Junin,3.0,0.0,3.0,0.0,Ended
+4326161,72,2025-08-25T20:00:00Z,2025,Round,873,872,Godoy Cruz,Velez Sarsfield,0.0,2.0,0.0,2.0,Ended
+4326170,72,2025-08-25T22:00:00Z,2025,Round,5783,14057,Belgrano,Central Cordoba SdE,0.0,3.0,0.0,3.0,Ended
+4326172,72,2025-08-25T22:15:00Z,2025,Round,867,7223,Estudiantes de La Plata,Aldosivi,1.0,0.0,1.0,0.0,Ended
+4326164,72,2025-08-26T00:15:00Z,2025,Round,869,868,Lanus,River Plate,1.0,1.0,1.0,1.0,Ended
+4326153,72,2025-08-29T22:00:00Z,2025,Round,877,9051,Newell's Old Boys,Barracas Central,1.0,2.0,1.0,2.0,Ended
+4326155,72,2025-08-29T22:00:00Z,2025,Round,878,883,Banfield,Tigre,1.0,0.0,1.0,0.0,Ended
+4326150,72,2025-08-30T00:15:00Z,2025,Round,7272,874,Instituto AC Cordoba,Independiente,0.0,0.0,0.0,0.0,Ended
+4326143,72,2025-08-30T17:45:00Z,2025,Round,865,884,San Lorenzo,Huracan,0.0,0.0,0.0,0.0,Ended
+4326156,72,2025-08-30T20:00:00Z,2025,Round,7227,871,Independiente Rivadavia,Argentinos Juniors,2.0,1.0,2.0,1.0,Ended
+4326152,72,2025-08-30T20:00:00Z,2025,Round,14057,867,Central Cordoba SdE,Estudiantes de La Plata,2.0,0.0,2.0,0.0,Ended
+4326148,72,2025-08-31T00:30:00Z,2025,Round,872,869,Velez Sarsfield,Lanus,3.0,0.0,3.0,0.0,Ended
+4326154,72,2025-08-31T17:30:00Z,2025,Round,7223,866,Aldosivi,Boca Juniors,0.0,2.0,0.0,2.0,Ended
+4326145,72,2025-08-31T19:45:00Z,2025,Round,9274,11940,Talleres Cordoba,Riestra,0.0,1.0,0.0,1.0,Ended
+4326151,72,2025-08-31T19:45:00Z,2025,Round,7217,5783,Defensa Y Justicia,Belgrano,2.0,1.0,2.0,1.0,Ended
+4326147,72,2025-08-31T22:15:00Z,2025,Round,868,7208,River Plate,San Martin,2.0,0.0,2.0,0.0,Ended
+4326157,72,2025-09-01T00:15:00Z,2025,Round,876,7206,Racing Club,Union Santa Fe,2.0,3.0,2.0,3.0,Ended
+4326146,72,2025-09-01T20:00:00Z,2025,Round,880,6152,Gimnasia La Plata,Atletico Tucuman,1.0,0.0,1.0,0.0,Ended
+4326149,72,2025-09-01T22:15:00Z,2025,Round,7207,873,Platense,Godoy Cruz,1.0,3.0,1.0,3.0,Ended
+4326130,72,2025-09-11T23:00:00Z,2025,Round,5783,7208,Belgrano,San Martin,0.0,0.0,0.0,0.0,Ended
+4326132,72,2025-09-12T17:30:00Z,2025,Round,11940,14057,Riestra,Central Cordoba SdE,2.0,0.0,2.0,0.0,Ended
+4326131,72,2025-09-12T22:00:00Z,2025,Round,876,865,Racing Club,San Lorenzo,2.0,0.0,2.0,0.0,Ended
+4326139,72,2025-09-12T22:00:00Z,2025,Round,884,872,Huracan,Velez Sarsfield,0.0,0.0,0.0,0.0,Ended
+4326138,72,2025-09-13T00:15:00Z,2025,Round,869,7227,Lanus,Independiente Rivadavia,1.0,0.0,1.0,0.0,Ended
+4326137,72,2025-09-13T00:15:00Z,2025,Round,877,6152,Newell's Old Boys,Atletico Tucuman,2.0,0.0,2.0,0.0,Ended
+4326140,72,2025-09-13T17:30:00Z,2025,Round,873,9051,Godoy Cruz,Barracas Central,0.0,0.0,0.0,0.0,Ended
+4326142,72,2025-09-13T19:45:00Z,2025,Round,874,878,Independiente,Banfield,0.0,1.0,0.0,1.0,Ended
+4326141,72,2025-09-13T22:00:00Z,2025,Round,867,868,Estudiantes de La Plata,River Plate,1.0,2.0,1.0,2.0,Ended
+4326128,72,2025-09-14T00:15:00Z,2025,Round,7117,7223,Sarmiento Junin,Aldosivi,2.0,0.0,2.0,0.0,Ended
+4326134,72,2025-09-14T18:00:00Z,2025,Round,880,7206,Gimnasia La Plata,Union Santa Fe,1.0,3.0,1.0,3.0,Ended
+4326136,72,2025-09-14T18:00:00Z,2025,Round,7272,871,Instituto AC Cordoba,Argentinos Juniors,2.0,0.0,2.0,0.0,Ended
+4326129,72,2025-09-14T20:30:00Z,2025,Round,875,866,Rosario Central,Boca Juniors,1.0,1.0,1.0,1.0,Ended
+4326133,72,2025-09-14T23:00:00Z,2025,Round,883,9274,Tigre,Talleres Cordoba,0.0,0.0,0.0,0.0,Ended
+4326135,72,2025-09-14T23:00:00Z,2025,Round,7217,7207,Defensa Y Justicia,Platense,1.0,2.0,1.0,2.0,Ended
+4326119,72,2025-09-19T20:00:00Z,2025,Round,11940,880,Riestra,Gimnasia La Plata,1.0,0.0,1.0,0.0,Ended
+4326120,72,2025-09-19T22:00:00Z,2025,Round,884,876,Huracan,Racing Club,0.0,2.0,0.0,2.0,Ended
+4326117,72,2025-09-19T22:15:00Z,2025,Round,7208,872,San Martin,Velez Sarsfield,1.0,2.0,1.0,2.0,Ended
+4326116,72,2025-09-20T00:15:00Z,2025,Round,869,7207,Lanus,Platense,2.0,1.0,2.0,1.0,Ended
+4326113,72,2025-09-20T17:30:00Z,2025,Round,9051,7117,Barracas Central,Sarmiento Junin,0.0,1.0,0.0,1.0,Ended
+4326121,72,2025-09-20T19:45:00Z,2025,Round,7206,7227,Union Santa Fe,Independiente Rivadavia,2.0,2.0,2.0,2.0,Ended
+4326118,72,2025-09-21T00:15:00Z,2025,Round,6152,868,Atletico Tucuman,River Plate,2.0,0.0,2.0,0.0,Ended
+4326124,72,2025-09-21T15:00:00Z,2025,Round,883,7223,Tigre,Aldosivi,2.0,0.0,2.0,0.0,Ended
+4326114,72,2025-09-21T17:30:00Z,2025,Round,874,865,Independiente,San Lorenzo,1.0,1.0,1.0,1.0,Ended
+4326115,72,2025-09-21T19:45:00Z,2025,Round,873,7272,Godoy Cruz,Instituto AC Cordoba,1.0,1.0,1.0,1.0,Ended
+4326122,72,2025-09-21T22:00:00Z,2025,Round,875,9274,Rosario Central,Talleres Cordoba,1.0,1.0,1.0,1.0,Ended
+4326123,72,2025-09-21T22:00:00Z,2025,Round,871,878,Argentinos Juniors,Banfield,3.0,0.0,3.0,0.0,Ended
+4326125,72,2025-09-22T00:15:00Z,2025,Round,866,14057,Boca Juniors,Central Cordoba SdE,2.0,2.0,2.0,2.0,Ended
+4326126,72,2025-09-22T22:00:00Z,2025,Round,867,7217,Estudiantes de La Plata,Defensa Y Justicia,1.0,0.0,1.0,0.0,Ended
+4326127,72,2025-09-23T00:00:00Z,2025,Round,5783,877,Belgrano,Newell's Old Boys,3.0,0.0,3.0,0.0,Ended
+4326104,72,2025-09-26T22:00:00Z,2025,Round,7207,7208,Platense,San Martin,2.0,2.0,2.0,2.0,Ended
+4326111,72,2025-09-26T22:00:00Z,2025,Round,878,7206,Banfield,Union Santa Fe,0.0,0.0,0.0,0.0,Ended
+4326109,72,2025-09-27T00:15:00Z,2025,Round,14057,883,Central Cordoba SdE,Tigre,0.0,1.0,0.0,1.0,Ended
+4326100,72,2025-09-27T17:30:00Z,2025,Round,880,875,Gimnasia La Plata,Rosario Central,0.0,3.0,0.0,3.0,Ended
+4326110,72,2025-09-27T17:30:00Z,2025,Round,7223,871,Aldosivi,Argentinos Juniors,0.0,2.0,0.0,2.0,Ended
+4326107,72,2025-09-27T19:45:00Z,2025,Round,865,873,San Lorenzo,Godoy Cruz,2.0,0.0,2.0,0.0,Ended
+4326108,72,2025-09-27T22:00:00Z,2025,Round,7217,866,Defensa Y Justicia,Boca Juniors,2.0,1.0,2.0,1.0,Ended
+4326099,72,2025-09-28T00:15:00Z,2025,Round,9274,7117,Talleres Cordoba,Sarmiento Junin,1.0,0.0,1.0,0.0,Ended
+4326098,72,2025-09-28T18:15:00Z,2025,Round,876,874,Racing Club,Independiente,0.0,0.0,0.0,0.0,Ended
+4326102,72,2025-09-28T21:00:00Z,2025,Round,868,11940,River Plate,Riestra,1.0,2.0,1.0,2.0,Ended
+4326112,72,2025-09-28T22:30:00Z,2025,Round,7227,884,Independiente Rivadavia,Huracan,0.0,0.0,0.0,0.0,Ended
+4326103,72,2025-09-28T23:15:00Z,2025,Round,7272,869,Instituto AC Cordoba,Lanus,0.0,0.0,0.0,0.0,Ended
+4326105,72,2025-09-29T18:30:00Z,2025,Round,9051,5783,Barracas Central,Belgrano,1.0,1.0,1.0,1.0,Ended
+4326101,72,2025-09-29T23:00:00Z,2025,Round,872,6152,Velez Sarsfield,Atletico Tucuman,3.0,1.0,3.0,1.0,Ended
+4326106,72,2025-09-30T22:00:00Z,2025,Round,877,867,Newell's Old Boys,Estudiantes de La Plata,1.0,1.0,1.0,1.0,Ended
+4326095,72,2025-10-03T22:00:00Z,2025,Round,883,7217,Tigre,Defensa Y Justicia,1.0,1.0,1.0,1.0,Ended
+4326093,72,2025-10-04T00:15:00Z,2025,Round,7206,7223,Union Santa Fe,Aldosivi,0.0,2.0,0.0,2.0,Ended
+4326094,72,2025-10-04T00:15:00Z,2025,Round,871,14057,Argentinos Juniors,Central Cordoba SdE,0.0,0.0,0.0,0.0,Ended
+4326089,72,2025-10-04T17:30:00Z,2025,Round,7117,880,Sarmiento Junin,Gimnasia La Plata,0.0,1.0,0.0,1.0,Ended
+4326086,72,2025-10-04T19:45:00Z,2025,Round,7208,7272,San Martin,Instituto AC Cordoba,0.0,0.0,0.0,0.0,Ended
+4326087,72,2025-10-04T22:00:00Z,2025,Round,6152,7207,Atletico Tucuman,Platense,2.0,0.0,2.0,0.0,Ended
+4326091,72,2025-10-04T22:00:00Z,2025,Round,884,878,Huracan,Banfield,1.0,0.0,1.0,0.0,Ended
+4326085,72,2025-10-05T00:15:00Z,2025,Round,869,865,Lanus,San Lorenzo,2.0,1.0,2.0,1.0,Ended
+4326084,72,2025-10-05T17:30:00Z,2025,Round,873,874,Godoy Cruz,Independiente,1.0,1.0,1.0,1.0,Ended
+4326097,72,2025-10-05T19:30:00Z,2025,Round,867,9051,Estudiantes de La Plata,Barracas Central,1.0,1.0,1.0,1.0,Ended
+4326083,72,2025-10-05T19:45:00Z,2025,Round,9274,5783,Talleres Cordoba,Belgrano,0.0,0.0,0.0,0.0,Ended
+4326096,72,2025-10-05T22:00:00Z,2025,Round,866,877,Boca Juniors,Newell's Old Boys,5.0,0.0,5.0,0.0,Ended
+4326090,72,2025-10-06T00:15:00Z,2025,Round,875,868,Rosario Central,River Plate,2.0,1.0,2.0,1.0,Ended
+4326088,72,2025-10-06T22:00:00Z,2025,Round,11940,872,Riestra,Velez Sarsfield,2.0,2.0,2.0,2.0,Ended
+4326092,72,2025-10-07T00:00:00Z,2025,Round,876,7227,Racing Club,Independiente Rivadavia,0.0,0.0,0.0,0.0,Ended
+4326074,72,2025-10-10T17:30:00Z,2025,Round,865,7208,San Lorenzo,San Martin,0.0,1.0,0.0,1.0,Ended
+4326078,72,2025-10-10T19:15:00Z,2025,Round,7217,871,Defensa Y Justicia,Argentinos Juniors,1.0,0.0,1.0,0.0,Ended
+4326080,72,2025-10-10T19:45:00Z,2025,Round,14057,7206,Central Cordoba SdE,Union Santa Fe,3.0,1.0,3.0,1.0,Ended
+4326079,72,2025-10-10T21:30:00Z,2025,Round,877,883,Newell's Old Boys,Tigre,1.0,1.0,1.0,1.0,Ended
+4326070,72,2025-10-11T19:00:00Z,2025,Round,880,9274,Gimnasia La Plata,Talleres Cordoba,1.0,2.0,1.0,2.0,Ended
+4326082,72,2025-10-11T21:00:00Z,2025,Round,878,876,Banfield,Racing Club,1.0,3.0,1.0,3.0,Ended
+4326069,72,2025-10-12T01:15:00Z,2025,Round,872,875,Velez Sarsfield,Rosario Central,1.0,2.0,1.0,2.0,Ended
+4326075,72,2025-10-12T01:15:00Z,2025,Round,5783,867,Belgrano,Estudiantes de La Plata,1.0,1.0,1.0,1.0,Ended
+4326081,72,2025-10-12T17:30:00Z,2025,Round,7223,884,Aldosivi,Huracan,2.0,0.0,2.0,0.0,Ended
+4326068,72,2025-10-12T19:45:00Z,2025,Round,7227,873,Independiente Rivadavia,Godoy Cruz,0.0,0.0,0.0,0.0,Ended
+4326073,72,2025-10-12T19:45:00Z,2025,Round,7272,6152,Instituto AC Cordoba,Atletico Tucuman,2.0,0.0,2.0,0.0,Ended
+4326072,72,2025-10-12T22:15:00Z,2025,Round,868,7117,River Plate,Sarmiento Junin,0.0,1.0,0.0,1.0,Ended
+4326076,72,2025-10-13T00:15:00Z,2025,Round,874,869,Independiente,Lanus,0.0,2.0,0.0,2.0,Ended
+4326071,72,2025-10-13T21:30:00Z,2025,Round,7207,11940,Platense,Riestra,1.0,1.0,1.0,1.0,Ended
+4326063,72,2025-10-17T22:00:00Z,2025,Round,876,7223,Racing Club,Aldosivi,1.0,0.0,1.0,0.0,Ended
+4326054,72,2025-10-18T00:15:00Z,2025,Round,869,873,Lanus,Godoy Cruz,2.0,0.0,2.0,0.0,Ended
+4326066,72,2025-10-18T00:15:00Z,2025,Round,871,877,Argentinos Juniors,Newell's Old Boys,3.0,1.0,3.0,1.0,Ended
+4326061,72,2025-10-18T18:45:00Z,2025,Round,7227,878,Independiente Rivadavia,Banfield,1.0,2.0,1.0,2.0,Ended
+4326067,72,2025-10-18T21:00:00Z,2025,Round,866,5783,Boca Juniors,Belgrano,1.0,2.0,1.0,2.0,Ended
+4326064,72,2025-10-18T23:30:00Z,2025,Round,9274,868,Talleres Cordoba,River Plate,0.0,2.0,0.0,2.0,Ended
+4326053,72,2025-10-19T18:00:00Z,2025,Round,867,880,Estudiantes de La Plata,Gimnasia La Plata,2.0,0.0,2.0,0.0,Ended
+4326057,72,2025-10-19T18:00:00Z,2025,Round,7117,872,Sarmiento Junin,Velez Sarsfield,0.0,2.0,0.0,2.0,Ended
+4326055,72,2025-10-19T21:00:00Z,2025,Round,7208,874,San Martin,Independiente,1.0,0.0,1.0,0.0,Ended
+4326058,72,2025-10-19T21:00:00Z,2025,Round,875,7207,Rosario Central,Platense,1.0,0.0,1.0,0.0,Ended
+4326059,72,2025-10-20T22:00:00Z,2025,Round,11940,7272,Riestra,Instituto AC Cordoba,1.0,0.0,1.0,0.0,Ended
+4326065,72,2025-10-20T22:00:00Z,2025,Round,883,9051,Tigre,Barracas Central,2.0,2.0,2.0,2.0,Ended
+4326056,72,2025-10-21T00:15:00Z,2025,Round,6152,865,Atletico Tucuman,San Lorenzo,1.0,2.0,1.0,2.0,Ended
+4326062,72,2025-10-21T22:15:00Z,2025,Round,7206,7217,Union Santa Fe,Defensa Y Justicia,3.0,0.0,3.0,0.0,Ended
+4326060,72,2025-10-22T22:30:00Z,2025,Round,884,14057,Huracan,Central Cordoba SdE,0.0,1.0,0.0,1.0,Ended
+4326144,72,2025-10-24T19:00:00Z,2025,Round,7117,875,Sarmiento Junin,Rosario Central,0.0,1.0,0.0,1.0,Ended
+4326160,72,2025-10-24T21:00:00Z,2025,Round,874,7207,Independiente,Platense,3.0,0.0,3.0,0.0,Ended
+4326077,72,2025-10-27T19:00:00Z,2025,Round,9051,866,Barracas Central,Boca Juniors,1.0,3.0,1.0,3.0,Ended
+4326043,72,2025-10-31T22:00:00Z,2025,Round,865,11940,San Lorenzo,Riestra,1.0,0.0,1.0,0.0,Ended
+4326042,72,2025-11-01T00:15:00Z,2025,Round,7272,875,Instituto AC Cordoba,Rosario Central,1.0,3.0,1.0,3.0,Ended
+4326049,72,2025-11-01T00:15:00Z,2025,Round,877,7206,Newell's Old Boys,Union Santa Fe,0.0,1.0,0.0,1.0,Ended
+4326052,72,2025-11-01T17:45:00Z,2025,Round,7223,7227,Aldosivi,Independiente Rivadavia,3.0,1.0,3.0,1.0,Ended
+4326048,72,2025-11-01T19:00:00Z,2025,Round,9051,871,Barracas Central,Argentinos Juniors,2.0,0.0,2.0,0.0,Ended
+4326039,72,2025-11-01T20:00:00Z,2025,Round,872,9274,Velez Sarsfield,Talleres Cordoba,0.0,1.0,0.0,1.0,Ended
+4326044,72,2025-11-01T23:00:00Z,2025,Round,874,6152,Independiente,Atletico Tucuman,3.0,0.0,3.0,0.0,Ended
+4326046,72,2025-11-02T19:00:00Z,2025,Round,867,866,Estudiantes de La Plata,Boca Juniors,1.0,2.0,1.0,2.0,Ended
+4326045,72,2025-11-02T21:30:00Z,2025,Round,873,7208,Godoy Cruz,San Martin,0.0,0.0,0.0,0.0,Ended
+4326040,72,2025-11-02T23:30:00Z,2025,Round,868,880,River Plate,Gimnasia La Plata,0.0,1.0,0.0,1.0,Ended
+4326050,72,2025-11-03T19:45:00Z,2025,Round,7217,884,Defensa Y Justicia,Huracan,1.0,3.0,1.0,3.0,Ended
+4326041,72,2025-11-03T19:45:00Z,2025,Round,7207,7117,Platense,Sarmiento Junin,1.0,1.0,1.0,1.0,Ended
+4326051,72,2025-11-03T22:00:00Z,2025,Round,14057,876,Central Cordoba SdE,Racing Club,0.0,0.0,0.0,0.0,Ended
+4326038,72,2025-11-04T00:15:00Z,2025,Round,878,869,Banfield,Lanus,2.0,1.0,2.0,1.0,Ended
+4326047,72,2025-11-04T00:15:00Z,2025,Round,5783,883,Belgrano,Tigre,0.0,0.0,0.0,0.0,Ended
+4326026,72,2025-11-08T00:00:00Z,2025,Round,875,865,Rosario Central,San Lorenzo,0.0,0.0,0.0,0.0,Ended
+4326033,72,2025-11-08T20:00:00Z,2025,Round,884,877,Huracan,Newell's Old Boys,0.0,2.0,0.0,2.0,Ended
+4326034,72,2025-11-08T20:00:00Z,2025,Round,876,7217,Racing Club,Defensa Y Justicia,1.0,0.0,1.0,0.0,Ended
+4326029,72,2025-11-08T22:15:00Z,2025,Round,9274,7207,Talleres Cordoba,Platense,1.0,0.0,1.0,0.0,Ended
+4326025,72,2025-11-09T00:30:00Z,2025,Round,7208,869,San Martin,Lanus,1.0,1.0,1.0,1.0,Ended
+4326035,72,2025-11-09T00:30:00Z,2025,Round,7206,9051,Union Santa Fe,Barracas Central,0.0,0.0,0.0,0.0,Ended
+4326023,72,2025-11-09T19:30:00Z,2025,Round,866,868,Boca Juniors,River Plate,2.0,0.0,2.0,0.0,Ended
+4326028,72,2025-11-09T22:20:00Z,2025,Round,7117,7272,Sarmiento Junin,Instituto AC Cordoba,2.0,1.0,2.0,1.0,Ended
+4326031,72,2025-11-09T22:20:00Z,2025,Round,878,7223,Banfield,Aldosivi,0.0,1.0,0.0,1.0,Ended
+4326037,72,2025-11-10T00:30:00Z,2025,Round,883,867,Tigre,Estudiantes de La Plata,1.0,0.0,1.0,0.0,Ended
+4326024,72,2025-11-10T00:30:00Z,2025,Round,6152,873,Atletico Tucuman,Godoy Cruz,2.0,1.0,2.0,1.0,Ended
+4326030,72,2025-11-10T20:00:00Z,2025,Round,880,872,Gimnasia La Plata,Velez Sarsfield,2.0,0.0,2.0,0.0,Ended
+4326027,72,2025-11-10T22:00:00Z,2025,Round,11940,874,Riestra,Independiente,0.0,1.0,0.0,1.0,Ended
+4326032,72,2025-11-11T00:15:00Z,2025,Round,7227,14057,Independiente Rivadavia,Central Cordoba SdE,0.0,0.0,0.0,0.0,Ended
+4326036,72,2025-11-11T00:15:00Z,2025,Round,871,5783,Argentinos Juniors,Belgrano,1.0,0.0,1.0,0.0,Ended
+4326015,72,2025-11-14T23:00:00Z,2025,Round,869,6152,Lanus,Atletico Tucuman,3.0,1.0,3.0,1.0,Ended
+4326011,72,2025-11-15T20:00:00Z,2025,Round,7223,7208,Aldosivi,San Martin,4.0,2.0,4.0,2.0,Ended
+4326014,72,2025-11-15T20:00:00Z,2025,Round,873,11940,Godoy Cruz,Riestra,1.0,1.0,1.0,1.0,Ended
+4326010,72,2025-11-15T22:30:00Z,2025,Round,865,7117,San Lorenzo,Sarmiento Junin,1.0,1.0,1.0,1.0,Ended
+4326013,72,2025-11-16T00:30:00Z,2025,Round,874,875,Independiente,Rosario Central,1.0,0.0,1.0,0.0,Ended
+4326008,72,2025-11-16T20:00:00Z,2025,Round,872,868,Velez Sarsfield,River Plate,0.0,0.0,0.0,0.0,Ended
+4326012,72,2025-11-16T20:00:00Z,2025,Round,7272,9274,Instituto AC Cordoba,Talleres Cordoba,0.0,0.0,0.0,0.0,Ended
+4326016,72,2025-11-16T23:15:00Z,2025,Round,866,883,Boca Juniors,Tigre,2.0,0.0,2.0,0.0,Ended
+4326019,72,2025-11-16T23:15:00Z,2025,Round,867,871,Estudiantes de La Plata,Argentinos Juniors,1.0,2.0,1.0,2.0,Ended
+4326020,72,2025-11-16T23:15:00Z,2025,Round,877,876,Newell's Old Boys,Racing Club,0.0,1.0,0.0,1.0,Ended
+4326022,72,2025-11-16T23:15:00Z,2025,Round,14057,878,Central Cordoba SdE,Banfield,1.0,1.0,1.0,1.0,Ended
+4326018,72,2025-11-17T20:00:00Z,2025,Round,9051,884,Barracas Central,Huracan,1.0,1.0,1.0,1.0,Ended
+4326021,72,2025-11-17T20:00:00Z,2025,Round,7217,7227,Defensa Y Justicia,Independiente Rivadavia,0.0,2.0,0.0,2.0,Ended
+4326017,72,2025-11-17T20:00:00Z,2025,Round,5783,7206,Belgrano,Union Santa Fe,0.0,0.0,0.0,0.0,Ended
+4326009,72,2025-11-17T22:30:00Z,2025,Round,7207,880,Platense,Gimnasia La Plata,0.0,3.0,0.0,3.0,Ended
+4619578,72,2025-11-22T23:00:00Z,2025,Round,872,871,Velez Sarsfield,Argentinos Juniors,0.0,2.0,0.0,2.0,Ended
+4619577,72,2025-11-23T01:00:00Z,2025,Round,14057,865,Central Cordoba SdE,San Lorenzo,2.0,1.0,2.0,1.0,Ended
+4619574,72,2025-11-23T20:30:00Z,2025,Round,875,867,Rosario Central,Estudiantes de La Plata,0.0,1.0,0.0,1.0,Ended
+4619579,72,2025-11-23T23:00:00Z,2025,Round,866,9274,Boca Juniors,Talleres Cordoba,2.0,0.0,2.0,0.0,Ended
+4619575,72,2025-11-24T20:00:00Z,2025,Round,11940,9051,Riestra,Barracas Central,0.0,1.0,0.0,0.0,After ET
+4619573,72,2025-11-24T22:15:00Z,2025,Round,876,868,Racing Club,River Plate,3.0,2.0,3.0,2.0,Ended
+4619576,72,2025-11-25T01:00:00Z,2025,Round,7206,880,Union Santa Fe,Gimnasia La Plata,1.0,2.0,1.0,2.0,Ended
+4619572,72,2025-11-27T00:30:00Z,2025,Round,869,883,Lanus,Tigre,0.0,1.0,0.0,1.0,Ended
+4622328,72,2025-11-30T00:30:00Z,2025,Round,14057,867,Central Cordoba SdE,Estudiantes de La Plata,0.0,1.0,0.0,1.0,Ended
+4622495,72,2025-11-30T21:30:00Z,2025,Round,866,871,Boca Juniors,Argentinos Juniors,1.0,0.0,1.0,0.0,Ended
+4622692,72,2025-12-01T20:00:00Z,2025,Round,9051,880,Barracas Central,Gimnasia La Plata,0.0,2.0,0.0,2.0,Ended
+4623596,72,2025-12-02T00:30:00Z,2025,Round,876,883,Racing Club,Tigre,0.0,0.0,0.0,0.0,After Penalties
+4625544,72,2025-12-07T22:00:00Z,2025,Round,866,876,Boca Juniors,Racing Club,0.0,1.0,0.0,1.0,Ended
+4625355,72,2025-12-08T20:00:00Z,2025,Round,880,867,Gimnasia La Plata,Estudiantes de La Plata,0.0,1.0,0.0,1.0,Ended
+4629143,72,2025-12-14T00:00:00Z,2025,Round,876,867,Racing Club,Estudiantes de La Plata,1.0,1.0,1.0,1.0,After Penalties
+4631800,72,2026-01-22T20:00:00Z,2025,Round,7223,7217,Aldosivi,Defensa Y Justicia,0.0,0.0,0.0,0.0,Ended
+4631789,72,2026-01-22T23:00:00Z,2025,Round,878,884,Banfield,Huracan,1.0,1.0,1.0,1.0,Ended
+4631795,72,2026-01-22T23:00:00Z,2025,Round,7206,7207,Union Santa Fe,Platense,0.0,0.0,0.0,0.0,Ended
+4631796,72,2026-01-23T01:15:00Z,2025,Round,7272,872,Instituto AC Cordoba,Velez Sarsfield,0.0,1.0,0.0,1.0,Ended
+4632162,72,2026-01-23T01:15:00Z,2025,Round,14057,11915,Central Cordoba SdE,Gimnasia Mendoza,0.0,1.0,0.0,1.0,Ended
+4631794,72,2026-01-23T22:00:00Z,2025,Round,865,869,San Lorenzo,Lanus,2.0,3.0,2.0,3.0,Ended
+4631798,72,2026-01-23T23:00:00Z,2025,Round,874,867,Independiente,Estudiantes de La Plata,1.0,1.0,1.0,1.0,Ended
+4631788,72,2026-01-24T01:15:00Z,2025,Round,7227,6152,Independiente Rivadavia,Atletico Tucuman,2.0,1.0,2.0,1.0,Ended
+4631797,72,2026-01-24T01:15:00Z,2025,Round,9274,877,Talleres Cordoba,Newell's Old Boys,2.0,1.0,2.0,1.0,Ended
+4631793,72,2026-01-24T20:00:00Z,2025,Round,9051,868,Barracas Central,River Plate,0.0,1.0,0.0,1.0,Ended
+4631792,72,2026-01-24T22:30:00Z,2025,Round,880,876,Gimnasia La Plata,Racing Club,2.0,1.0,2.0,1.0,Ended
+4631791,72,2026-01-25T01:00:00Z,2025,Round,875,5783,Rosario Central,Belgrano,1.0,2.0,1.0,2.0,Ended
+4631799,72,2026-01-25T21:30:00Z,2025,Round,866,11940,Boca Juniors,Riestra,1.0,0.0,1.0,0.0,Ended
+4632161,72,2026-01-26T00:00:00Z,2025,Round,883,17405,Tigre,Estudiantes Rio Cuarto,2.0,0.0,2.0,0.0,Ended
+4631790,72,2026-01-26T00:00:00Z,2025,Round,871,7117,Argentinos Juniors,Sarmiento Junin,1.0,0.0,1.0,0.0,Ended
+4631785,72,2026-01-26T20:00:00Z,2025,Round,7207,7272,Platense,Instituto AC Cordoba,2.0,1.0,2.0,1.0,Ended
+4631784,72,2026-01-27T20:45:00Z,2025,Round,872,9274,Velez Sarsfield,Talleres Cordoba,2.0,1.0,2.0,1.0,Ended
+4631780,72,2026-01-27T23:00:00Z,2025,Round,884,7227,Huracan,Independiente Rivadavia,1.0,2.0,1.0,2.0,Ended
+4632160,72,2026-01-27T23:00:00Z,2025,Round,11915,865,Gimnasia Mendoza,San Lorenzo,0.0,1.0,0.0,1.0,Ended
+4631783,72,2026-01-28T01:15:00Z,2025,Round,877,874,Newell's Old Boys,Independiente,1.0,1.0,1.0,1.0,Ended
+4631787,72,2026-01-28T01:15:00Z,2025,Round,6152,14057,Atletico Tucuman,Central Cordoba SdE,0.0,0.0,0.0,0.0,Ended
+4631775,72,2026-01-28T20:00:00Z,2025,Round,7223,9051,Aldosivi,Barracas Central,0.0,0.0,0.0,0.0,Ended
+4631777,72,2026-01-28T22:00:00Z,2025,Round,876,875,Racing Club,Rosario Central,1.0,2.0,1.0,2.0,Ended
+4631776,72,2026-01-28T23:00:00Z,2025,Round,868,880,River Plate,Gimnasia La Plata,2.0,0.0,2.0,0.0,Ended
+4631782,72,2026-01-29T01:15:00Z,2025,Round,867,866,Estudiantes de La Plata,Boca Juniors,2.0,1.0,2.0,1.0,Ended
+4631781,72,2026-01-29T20:00:00Z,2025,Round,11940,7217,Riestra,Defensa Y Justicia,0.0,1.0,0.0,1.0,Ended
+4631778,72,2026-01-29T22:15:00Z,2025,Round,5783,883,Belgrano,Tigre,1.0,1.0,1.0,1.0,Ended
+4631786,72,2026-01-29T22:15:00Z,2025,Round,869,7206,Lanus,Union Santa Fe,2.0,1.0,2.0,1.0,Ended
+4631779,72,2026-01-30T00:30:00Z,2025,Round,7117,878,Sarmiento Junin,Banfield,1.0,0.0,1.0,0.0,Ended
+4632159,72,2026-01-30T00:30:00Z,2025,Round,17405,871,Estudiantes Rio Cuarto,Argentinos Juniors,0.0,0.0,0.0,0.0,Ended
+4631768,72,2026-01-31T20:30:00Z,2025,Round,865,14057,San Lorenzo,Central Cordoba SdE,1.0,0.0,1.0,0.0,Ended
+4631771,72,2026-01-31T22:45:00Z,2025,Round,874,872,Independiente,Velez Sarsfield,1.0,1.0,1.0,1.0,Ended
+4631762,72,2026-02-01T01:00:00Z,2025,Round,6152,884,Atletico Tucuman,Huracan,1.0,1.0,1.0,1.0,Ended
+4631770,72,2026-02-01T01:00:00Z,2025,Round,9274,7207,Talleres Cordoba,Platense,1.0,2.0,1.0,2.0,Ended
+4631774,72,2026-02-01T20:00:00Z,2025,Round,9051,11940,Barracas Central,Riestra,1.0,1.0,1.0,1.0,Ended
+4631772,72,2026-02-01T22:15:00Z,2025,Round,866,877,Boca Juniors,Newell's Old Boys,2.0,0.0,2.0,0.0,Ended
+4631766,72,2026-02-02T00:30:00Z,2025,Round,875,868,Rosario Central,River Plate,0.0,0.0,0.0,0.0,Ended
+4631767,72,2026-02-02T20:30:00Z,2025,Round,880,7223,Gimnasia La Plata,Aldosivi,3.0,1.0,3.0,1.0,Ended
+4631765,72,2026-02-02T22:45:00Z,2025,Round,883,876,Tigre,Racing Club,3.0,1.0,3.0,1.0,Ended
+4631773,72,2026-02-02T22:45:00Z,2025,Round,7217,867,Defensa Y Justicia,Estudiantes de La Plata,0.0,0.0,0.0,0.0,Ended
+4631764,72,2026-02-03T01:00:00Z,2025,Round,871,5783,Argentinos Juniors,Belgrano,0.0,0.0,0.0,0.0,Ended
+4632158,72,2026-02-03T01:00:00Z,2025,Round,7206,11915,Union Santa Fe,Gimnasia Mendoza,4.0,0.0,4.0,0.0,Ended
+4632157,72,2026-02-03T22:00:00Z,2025,Round,878,17405,Banfield,Estudiantes Rio Cuarto,2.0,1.0,2.0,1.0,Ended
+4631763,72,2026-02-04T00:15:00Z,2025,Round,7227,7117,Independiente Rivadavia,Sarmiento Junin,2.0,1.0,2.0,1.0,Ended
+4631769,72,2026-02-04T00:15:00Z,2025,Round,7272,869,Instituto AC Cordoba,Lanus,2.0,2.0,2.0,2.0,Ended
+4631760,72,2026-02-07T00:00:00Z,2025,Round,14057,7206,Central Cordoba SdE,Union Santa Fe,1.0,0.0,1.0,0.0,Ended
+4631750,72,2026-02-07T20:00:00Z,2025,Round,7223,875,Aldosivi,Rosario Central,1.0,1.0,1.0,1.0,Ended
+4631752,72,2026-02-07T21:00:00Z,2025,Round,876,871,Racing Club,Argentinos Juniors,2.0,1.0,2.0,1.0,Ended
+4631751,72,2026-02-07T23:00:00Z,2025,Round,868,883,River Plate,Tigre,1.0,4.0,1.0,4.0,Ended
+4631753,72,2026-02-08T01:15:00Z,2025,Round,5783,878,Belgrano,Banfield,1.0,0.0,1.0,0.0,Ended
+4631756,72,2026-02-08T01:15:00Z,2025,Round,877,7217,Newell's Old Boys,Defensa Y Justicia,2.0,3.0,2.0,3.0,Ended
+4631754,72,2026-02-08T20:00:00Z,2025,Round,7117,6152,Sarmiento Junin,Atletico Tucuman,2.0,1.0,2.0,1.0,Ended
+4631758,72,2026-02-08T20:00:00Z,2025,Round,7207,874,Platense,Independiente,0.0,1.0,0.0,1.0,Ended
+4631761,72,2026-02-08T22:15:00Z,2025,Round,884,865,Huracan,San Lorenzo,1.0,0.0,1.0,0.0,Ended
+4631757,72,2026-02-09T01:15:00Z,2025,Round,872,866,Velez Sarsfield,Boca Juniors,2.0,1.0,2.0,1.0,Ended
+4632156,72,2026-02-09T01:15:00Z,2025,Round,11915,7272,Gimnasia Mendoza,Instituto AC Cordoba,1.0,0.0,1.0,0.0,Ended
+4631749,72,2026-02-09T20:00:00Z,2025,Round,9051,880,Barracas Central,Gimnasia La Plata,2.0,0.0,2.0,0.0,Ended
+4631755,72,2026-02-09T22:15:00Z,2025,Round,867,11940,Estudiantes de La Plata,Riestra,1.0,0.0,1.0,0.0,Ended
+4631759,72,2026-02-09T22:15:00Z,2025,Round,869,9274,Lanus,Talleres Cordoba,1.0,1.0,1.0,1.0,Ended
+4632155,72,2026-02-10T00:30:00Z,2025,Round,17405,7227,Estudiantes Rio Cuarto,Independiente Rivadavia,0.0,1.0,0.0,1.0,Ended
+4631740,72,2026-02-12T22:00:00Z,2025,Round,883,7223,Tigre,Aldosivi,1.0,0.0,1.0,0.0,Ended
+4631739,72,2026-02-13T00:15:00Z,2025,Round,871,868,Argentinos Juniors,River Plate,1.0,0.0,1.0,0.0,Ended
+4631744,72,2026-02-13T23:00:00Z,2025,Round,874,869,Independiente,Lanus,2.0,0.0,2.0,0.0,Ended
+4631742,72,2026-02-14T01:15:00Z,2025,Round,7206,865,Union Santa Fe,San Lorenzo,0.0,0.0,0.0,0.0,Ended
+4631746,72,2026-02-14T01:15:00Z,2025,Round,7217,872,Defensa Y Justicia,Velez Sarsfield,1.0,1.0,1.0,1.0,Ended
+4631737,72,2026-02-14T20:30:00Z,2025,Round,878,876,Banfield,Racing Club,0.0,2.0,0.0,2.0,Ended
+4631736,72,2026-02-14T22:45:00Z,2025,Round,884,7117,Huracan,Sarmiento Junin,1.0,0.0,1.0,0.0,Ended
+4632154,72,2026-02-14T22:45:00Z,2025,Round,9274,11915,Talleres Cordoba,Gimnasia Mendoza,2.0,1.0,2.0,1.0,Ended
+4631738,72,2026-02-15T01:00:00Z,2025,Round,7227,5783,Independiente Rivadavia,Belgrano,0.0,1.0,0.0,1.0,Ended
+4632153,72,2026-02-15T01:00:00Z,2025,Round,6152,17405,Atletico Tucuman,Estudiantes Rio Cuarto,4.0,0.0,4.0,0.0,Ended
+4631748,72,2026-02-15T20:00:00Z,2025,Round,880,867,Gimnasia La Plata,Estudiantes de La Plata,0.0,0.0,0.0,0.0,Ended
+4631745,72,2026-02-15T22:30:00Z,2025,Round,866,7207,Boca Juniors,Platense,0.0,0.0,0.0,0.0,Ended
+4631741,72,2026-02-16T01:00:00Z,2025,Round,875,9051,Rosario Central,Barracas Central,2.0,0.0,2.0,0.0,Ended
+4631743,72,2026-02-16T01:00:00Z,2025,Round,7272,14057,Instituto AC Cordoba,Central Cordoba SdE,2.0,0.0,2.0,0.0,Ended
+4631747,72,2026-02-16T22:00:00Z,2025,Round,11940,877,Riestra,Newell's Old Boys,1.0,1.0,1.0,1.0,Ended
+4631731,72,2026-02-20T20:15:00Z,2025,Round,7217,5783,Defensa Y Justicia,Belgrano,1.0,1.0,1.0,1.0,Ended
+4631732,72,2026-02-20T20:45:00Z,2025,Round,867,7117,Estudiantes de La Plata,Sarmiento Junin,1.0,0.0,1.0,0.0,Ended
+4631729,72,2026-02-20T23:00:00Z,2025,Round,866,876,Boca Juniors,Racing Club,0.0,0.0,0.0,0.0,Ended
+4631726,72,2026-02-20T23:00:00Z,2025,Round,7272,6152,Instituto AC Cordoba,Atletico Tucuman,2.0,1.0,2.0,1.0,Ended
+4631733,72,2026-02-21T01:15:00Z,2025,Round,875,9274,Rosario Central,Talleres Cordoba,0.0,1.0,0.0,1.0,Ended
+4632151,72,2026-02-21T01:15:00Z,2025,Round,11915,880,Gimnasia Mendoza,Gimnasia La Plata,0.0,1.0,0.0,1.0,Ended
+4631728,72,2026-02-21T20:00:00Z,2025,Round,7227,874,Independiente Rivadavia,Independiente,3.0,2.0,3.0,2.0,Ended
+4631734,72,2026-02-21T20:00:00Z,2025,Round,7207,9051,Platense,Barracas Central,1.0,0.0,1.0,0.0,Ended
+4631723,72,2026-02-21T22:15:00Z,2025,Round,878,877,Banfield,Newell's Old Boys,3.0,0.0,3.0,0.0,Ended
+4631724,72,2026-02-21T22:15:00Z,2025,Round,11940,884,Riestra,Huracan,0.0,0.0,0.0,0.0,Ended
+4631725,72,2026-02-22T00:30:00Z,2025,Round,14057,883,Central Cordoba SdE,Tigre,0.0,0.0,0.0,0.0,Ended
+4632152,72,2026-02-22T20:00:00Z,2025,Round,865,17405,San Lorenzo,Estudiantes Rio Cuarto,2.0,0.0,2.0,0.0,Ended
+4631735,72,2026-02-22T22:15:00Z,2025,Round,872,868,Velez Sarsfield,River Plate,1.0,0.0,1.0,0.0,Ended
+4631727,72,2026-02-23T00:30:00Z,2025,Round,7206,7223,Union Santa Fe,Aldosivi,1.0,0.0,1.0,0.0,Ended
+4631718,72,2026-02-24T20:00:00Z,2025,Round,7207,7217,Platense,Defensa Y Justicia,0.0,0.0,0.0,0.0,Ended
+4631721,72,2026-02-24T22:15:00Z,2025,Round,865,7272,San Lorenzo,Instituto AC Cordoba,1.0,1.0,1.0,1.0,Ended
+4631720,72,2026-02-24T22:45:00Z,2025,Round,14057,9274,Central Cordoba SdE,Talleres Cordoba,2.0,0.0,2.0,0.0,Ended
+4631715,72,2026-02-25T00:30:00Z,2025,Round,5783,6152,Belgrano,Atletico Tucuman,3.0,1.0,3.0,1.0,Ended
+4632150,72,2026-02-25T01:00:00Z,2025,Round,11915,874,Gimnasia Mendoza,Independiente,1.0,1.0,1.0,1.0,Ended
+4631710,72,2026-02-25T20:00:00Z,2025,Round,880,875,Gimnasia La Plata,Rosario Central,1.0,2.0,1.0,2.0,Ended
+4631711,72,2026-02-25T20:00:00Z,2025,Round,9051,883,Barracas Central,Tigre,2.0,1.0,2.0,1.0,Ended
+4631716,72,2026-02-25T22:30:00Z,2025,Round,877,867,Newell's Old Boys,Estudiantes de La Plata,0.0,2.0,0.0,2.0,Ended
+4631717,72,2026-02-25T22:30:00Z,2025,Round,872,11940,Velez Sarsfield,Riestra,0.0,0.0,0.0,0.0,Ended
+4631714,72,2026-02-26T20:15:00Z,2025,Round,876,7227,Racing Club,Independiente Rivadavia,1.0,1.0,1.0,1.0,Ended
+4631722,72,2026-02-26T20:15:00Z,2025,Round,7117,7206,Sarmiento Junin,Union Santa Fe,1.0,3.0,1.0,3.0,Ended
+4631713,72,2026-02-26T22:30:00Z,2025,Round,868,878,River Plate,Banfield,3.0,1.0,3.0,1.0,Ended
+4632149,72,2026-02-26T22:30:00Z,2025,Round,17405,884,Estudiantes Rio Cuarto,Huracan,2.0,0.0,2.0,0.0,Ended
+4632148,72,2026-02-28T20:45:00Z,2025,Round,866,11915,Boca Juniors,Gimnasia Mendoza,1.0,1.0,1.0,1.0,Ended
+4631705,72,2026-02-28T23:00:00Z,2025,Round,874,14057,Independiente,Central Cordoba SdE,2.0,0.0,2.0,0.0,Ended
+4631704,72,2026-03-01T01:15:00Z,2025,Round,9274,865,Talleres Cordoba,San Lorenzo,0.0,0.0,0.0,0.0,Ended
+4631708,72,2026-03-01T20:00:00Z,2025,Round,877,875,Newell's Old Boys,Rosario Central,0.0,2.0,0.0,2.0,Ended
+4631701,72,2026-03-01T22:15:00Z,2025,Round,871,9051,Argentinos Juniors,Barracas Central,1.0,1.0,1.0,1.0,Ended
+4631703,72,2026-03-01T22:15:00Z,2025,Round,7272,7206,Instituto AC Cordoba,Union Santa Fe,1.0,2.0,1.0,2.0,Ended
+4631706,72,2026-03-02T00:30:00Z,2025,Round,7217,869,Defensa Y Justicia,Lanus,1.0,1.0,1.0,1.0,Ended
+4631702,72,2026-03-02T00:30:00Z,2025,Round,883,880,Tigre,Gimnasia La Plata,2.0,2.0,2.0,2.0,Ended
+4631707,72,2026-03-02T22:15:00Z,2025,Round,11940,7207,Riestra,Platense,0.0,0.0,0.0,0.0,Ended
+4631709,72,2026-03-02T22:15:00Z,2025,Round,867,872,Estudiantes de La Plata,Velez Sarsfield,0.0,1.0,0.0,1.0,Ended
+4631699,72,2026-03-03T00:30:00Z,2025,Round,7227,868,Independiente Rivadavia,River Plate,1.0,1.0,1.0,1.0,Ended
+4631700,72,2026-03-03T00:30:00Z,2025,Round,878,7223,Banfield,Aldosivi,2.0,0.0,2.0,0.0,Ended
+4632147,72,2026-03-03T22:00:00Z,2025,Round,7117,17405,Sarmiento Junin,Estudiantes Rio Cuarto,1.0,0.0,1.0,0.0,Ended
+4631697,72,2026-03-03T22:15:00Z,2025,Round,884,5783,Huracan,Belgrano,3.0,1.0,3.0,1.0,Ended
+4631698,72,2026-03-04T00:15:00Z,2025,Round,6152,876,Atletico Tucuman,Racing Club,0.0,3.0,0.0,3.0,Ended
+4631719,72,2026-03-05T00:00:00Z,2025,Round,869,866,Lanus,Boca Juniors,0.0,3.0,0.0,3.0,Ended
+4631672,72,2026-03-10T22:45:00Z,2025,Round,883,872,Tigre,Velez Sarsfield,1.0,1.0,1.0,1.0,Ended
+4631681,72,2026-03-10T22:45:00Z,2025,Round,874,7206,Independiente,Union Santa Fe,4.0,4.0,4.0,4.0,Ended
+4631673,72,2026-03-11T01:00:00Z,2025,Round,877,7207,Newell's Old Boys,Platense,1.0,1.0,1.0,1.0,Ended
+4631675,72,2026-03-11T01:00:00Z,2025,Round,7117,876,Sarmiento Junin,Racing Club,0.0,0.0,0.0,0.0,Ended
+4631679,72,2026-03-11T20:30:00Z,2025,Round,871,875,Argentinos Juniors,Rosario Central,0.0,0.0,0.0,0.0,Ended
+4631678,72,2026-03-11T20:30:00Z,2025,Round,878,880,Banfield,Gimnasia La Plata,1.0,2.0,1.0,2.0,Ended
+4631682,72,2026-03-11T22:45:00Z,2025,Round,866,865,Boca Juniors,San Lorenzo,1.0,1.0,1.0,1.0,Ended
+4631677,72,2026-03-12T01:00:00Z,2025,Round,7227,9051,Independiente Rivadavia,Barracas Central,1.0,2.0,1.0,2.0,Ended
+4631676,72,2026-03-12T01:00:00Z,2025,Round,6152,7223,Atletico Tucuman,Aldosivi,1.0,1.0,1.0,1.0,Ended
+4631683,72,2026-03-12T20:00:00Z,2025,Round,7217,14057,Defensa Y Justicia,Central Cordoba SdE,1.0,1.0,1.0,1.0,Ended
+4632144,72,2026-03-12T20:00:00Z,2025,Round,11940,11915,Riestra,Gimnasia Mendoza,0.0,0.0,0.0,0.0,Ended
+4631680,72,2026-03-12T22:15:00Z,2025,Round,9274,7272,Talleres Cordoba,Instituto AC Cordoba,2.0,0.0,2.0,0.0,Ended
+4632143,72,2026-03-12T22:15:00Z,2025,Round,17405,5783,Estudiantes Rio Cuarto,Belgrano,0.0,1.0,0.0,1.0,Ended
+4631674,72,2026-03-13T00:30:00Z,2025,Round,884,868,Huracan,River Plate,1.0,2.0,1.0,2.0,Ended
+4631671,72,2026-03-13T23:00:00Z,2025,Round,867,869,Estudiantes de La Plata,Lanus,0.0,1.0,0.0,1.0,Ended
+4631665,72,2026-03-14T22:00:00Z,2025,Round,7207,872,Platense,Velez Sarsfield,0.0,2.0,0.0,2.0,Ended
+4631659,72,2026-03-15T00:00:00Z,2025,Round,875,878,Rosario Central,Banfield,2.0,1.0,2.0,1.0,Ended
+4631660,72,2026-03-15T18:15:00Z,2025,Round,880,7227,Gimnasia La Plata,Independiente Rivadavia,2.0,3.0,2.0,3.0,Ended
+4631670,72,2026-03-15T20:30:00Z,2025,Round,5783,9274,Belgrano,Talleres Cordoba,0.0,0.0,0.0,0.0,Ended
+4631663,72,2026-03-15T22:45:00Z,2025,Round,868,7117,River Plate,Sarmiento Junin,2.0,0.0,2.0,0.0,Ended
+4631658,72,2026-03-16T01:00:00Z,2025,Round,883,871,Tigre,Argentinos Juniors,1.0,1.0,1.0,1.0,Ended
+4631668,72,2026-03-16T01:00:00Z,2025,Round,7206,866,Union Santa Fe,Boca Juniors,1.0,1.0,1.0,1.0,Ended
+4631662,72,2026-03-16T18:30:00Z,2025,Round,7223,884,Aldosivi,Huracan,0.0,0.0,0.0,0.0,Ended
+4631661,72,2026-03-16T18:30:00Z,2025,Round,9051,6152,Barracas Central,Atletico Tucuman,2.0,1.0,2.0,1.0,Ended
+4631667,72,2026-03-16T21:30:00Z,2025,Round,865,7217,San Lorenzo,Defensa Y Justicia,2.0,5.0,2.0,5.0,Ended
+4632141,72,2026-03-16T23:00:00Z,2025,Round,876,17405,Racing Club,Estudiantes Rio Cuarto,2.0,0.0,2.0,0.0,Ended
+4631669,72,2026-03-17T01:15:00Z,2025,Round,7272,874,Instituto AC Cordoba,Independiente,2.0,1.0,2.0,1.0,Ended
+4631664,72,2026-03-17T22:00:00Z,2025,Round,869,877,Lanus,Newell's Old Boys,5.0,0.0,5.0,0.0,Ended
+4631666,72,2026-03-18T00:15:00Z,2025,Round,14057,11940,Central Cordoba SdE,Riestra,1.0,0.0,1.0,0.0,Ended
+4632142,72,2026-03-18T00:15:00Z,2025,Round,11915,867,Gimnasia Mendoza,Estudiantes de La Plata,1.0,2.0,1.0,2.0,Ended
+4631648,72,2026-03-21T00:00:00Z,2025,Round,6152,880,Atletico Tucuman,Gimnasia La Plata,1.0,0.0,1.0,0.0,Ended
+4631650,72,2026-03-21T00:00:00Z,2025,Round,878,883,Banfield,Tigre,1.0,0.0,1.0,0.0,Ended
+4631656,72,2026-03-21T18:30:00Z,2025,Round,872,869,Velez Sarsfield,Lanus,0.0,1.0,0.0,1.0,Ended
+4631653,72,2026-03-21T20:45:00Z,2025,Round,7217,7206,Defensa Y Justicia,Union Santa Fe,2.0,0.0,2.0,0.0,Ended
+4632140,72,2026-03-21T20:45:00Z,2025,Round,877,11915,Newell's Old Boys,Gimnasia Mendoza,1.0,0.0,1.0,0.0,Ended
+4631651,72,2026-03-21T23:00:00Z,2025,Round,874,9274,Independiente,Talleres Cordoba,1.0,2.0,1.0,2.0,Ended
+4631645,72,2026-03-22T01:15:00Z,2025,Round,5783,876,Belgrano,Racing Club,1.0,2.0,1.0,2.0,Ended
+4631646,72,2026-03-22T18:30:00Z,2025,Round,7117,7223,Sarmiento Junin,Aldosivi,2.0,0.0,2.0,0.0,Ended
+4632139,72,2026-03-22T20:45:00Z,2025,Round,17405,868,Estudiantes Rio Cuarto,River Plate,0.0,2.0,0.0,2.0,Ended
+4631652,72,2026-03-22T23:00:00Z,2025,Round,866,7272,Boca Juniors,Instituto AC Cordoba,2.0,0.0,2.0,0.0,Ended
+4631649,72,2026-03-23T01:15:00Z,2025,Round,7227,875,Independiente Rivadavia,Rosario Central,2.0,0.0,2.0,0.0,Ended
+4631657,72,2026-03-23T01:15:00Z,2025,Round,871,7207,Argentinos Juniors,Platense,1.0,0.0,1.0,0.0,Ended
+4631655,72,2026-03-23T22:00:00Z,2025,Round,867,14057,Estudiantes de La Plata,Central Cordoba SdE,5.0,0.0,5.0,0.0,Ended
+4631647,72,2026-03-24T00:15:00Z,2025,Round,884,9051,Huracan,Barracas Central,0.0,0.0,0.0,0.0,Ended
+4631654,72,2026-03-25T22:00:00Z,2025,Round,11940,865,Riestra,San Lorenzo,1.0,1.0,1.0,1.0,Ended
+4631730,72,2026-03-27T00:00:00Z,2025,Round,871,869,Argentinos Juniors,Lanus,2.0,1.0,2.0,1.0,Ended
+4631712,72,2026-03-31T17:00:00Z,2025,Round,7223,871,Aldosivi,Argentinos Juniors,0.0,2.0,0.0,2.0,Ended
+4631638,72,2026-04-01T23:00:00Z,2025,Round,869,7207,Lanus,Platense,0.0,0.0,0.0,0.0,Ended
+4631636,72,2026-04-02T18:00:00Z,2025,Round,9051,7117,Barracas Central,Sarmiento Junin,1.0,2.0,1.0,2.0,Ended
+4631633,72,2026-04-02T20:30:00Z,2025,Round,883,7227,Tigre,Independiente Rivadavia,0.0,2.0,0.0,2.0,Ended
+4631643,72,2026-04-02T23:30:00Z,2025,Round,9274,866,Talleres Cordoba,Boca Juniors,0.0,1.0,0.0,1.0,Ended
+4632138,72,2026-04-03T18:00:00Z,2025,Round,11915,872,Gimnasia Mendoza,Velez Sarsfield,3.0,2.0,3.0,2.0,Ended
+4631641,72,2026-04-03T20:15:00Z,2025,Round,7206,11940,Union Santa Fe,Riestra,2.0,0.0,2.0,0.0,Ended
+4631640,72,2026-04-03T22:30:00Z,2025,Round,865,867,San Lorenzo,Estudiantes de La Plata,1.0,0.0,1.0,0.0,Ended
+4632137,72,2026-04-04T16:30:00Z,2025,Round,7223,17405,Aldosivi,Estudiantes Rio Cuarto,0.0,0.0,0.0,0.0,Ended
+4631644,72,2026-04-04T20:30:00Z,2025,Round,874,876,Independiente,Racing Club,1.0,0.0,1.0,0.0,Ended
+4631634,72,2026-04-05T00:00:00Z,2025,Round,875,6152,Rosario Central,Atletico Tucuman,2.0,1.0,2.0,1.0,Ended
+4631635,72,2026-04-05T18:30:00Z,2025,Round,880,884,Gimnasia La Plata,Huracan,0.0,3.0,0.0,3.0,Ended
+4631637,72,2026-04-05T21:00:00Z,2025,Round,868,5783,River Plate,Belgrano,3.0,0.0,3.0,0.0,Ended
+4631639,72,2026-04-05T23:30:00Z,2025,Round,14057,877,Central Cordoba SdE,Newell's Old Boys,1.0,3.0,1.0,3.0,Ended
+4631632,72,2026-04-06T22:00:00Z,2025,Round,871,878,Argentinos Juniors,Banfield,3.0,2.0,3.0,2.0,Ended
+4631642,72,2026-04-07T00:15:00Z,2025,Round,7272,7217,Instituto AC Cordoba,Defensa Y Justicia,2.0,0.0,2.0,0.0,Ended
+4631627,72,2026-04-11T00:00:00Z,2025,Round,5783,7223,Belgrano,Aldosivi,1.0,0.0,1.0,0.0,Ended
+4631621,72,2026-04-11T18:00:00Z,2025,Round,11940,7272,Riestra,Instituto AC Cordoba,0.0,1.0,0.0,1.0,Ended
+4631631,72,2026-04-11T18:30:00Z,2025,Round,7227,871,Independiente Rivadavia,Argentinos Juniors,3.0,1.0,3.0,1.0,Ended
+4631622,72,2026-04-11T20:15:00Z,2025,Round,867,7206,Estudiantes de La Plata,Union Santa Fe,2.0,1.0,2.0,1.0,Ended
+4631619,72,2026-04-11T22:30:00Z,2025,Round,866,874,Boca Juniors,Independiente,1.0,1.0,1.0,1.0,Ended
+4632136,72,2026-04-12T00:45:00Z,2025,Round,17405,9051,Estudiantes Rio Cuarto,Barracas Central,1.0,2.0,1.0,2.0,Ended
+4631623,72,2026-04-12T18:00:00Z,2025,Round,877,865,Newell's Old Boys,San Lorenzo,0.0,0.0,0.0,0.0,Ended
+4632135,72,2026-04-12T18:00:00Z,2025,Round,7207,11915,Platense,Gimnasia Mendoza,1.0,1.0,1.0,1.0,Ended
+4631630,72,2026-04-12T20:30:00Z,2025,Round,6152,883,Atletico Tucuman,Tigre,0.0,0.0,0.0,0.0,Ended
+4631629,72,2026-04-12T20:30:00Z,2025,Round,884,875,Huracan,Rosario Central,3.0,1.0,3.0,1.0,Ended
+4631626,72,2026-04-12T23:00:00Z,2025,Round,876,868,Racing Club,River Plate,0.0,2.0,0.0,2.0,Ended
+4631620,72,2026-04-13T19:30:00Z,2025,Round,7217,9274,Defensa Y Justicia,Talleres Cordoba,1.0,2.0,1.0,2.0,Ended
+4631628,72,2026-04-13T19:30:00Z,2025,Round,7117,880,Sarmiento Junin,Gimnasia La Plata,1.0,2.0,1.0,2.0,Ended
+4631625,72,2026-04-13T22:00:00Z,2025,Round,869,878,Lanus,Banfield,1.0,0.0,1.0,0.0,Ended
+4631624,72,2026-04-14T00:30:00Z,2025,Round,872,14057,Velez Sarsfield,Central Cordoba SdE,1.0,0.0,1.0,0.0,Ended
+4631614,72,2026-04-17T23:30:00Z,2025,Round,7206,877,Union Santa Fe,Newell's Old Boys,2.0,3.0,2.0,3.0,Ended
+4632133,72,2026-04-18T18:00:00Z,2025,Round,880,17405,Gimnasia La Plata,Estudiantes Rio Cuarto,1.0,0.0,1.0,0.0,Ended
+4631615,72,2026-04-18T20:15:00Z,2025,Round,7272,867,Instituto AC Cordoba,Estudiantes de La Plata,0.0,1.0,0.0,1.0,Ended
+4631617,72,2026-04-18T22:30:00Z,2025,Round,874,7217,Independiente,Defensa Y Justicia,3.0,1.0,3.0,1.0,Ended
+4631606,72,2026-04-19T00:45:00Z,2025,Round,871,6152,Argentinos Juniors,Atletico Tucuman,1.0,0.0,1.0,0.0,Ended
+4631611,72,2026-04-19T16:30:00Z,2025,Round,7223,876,Aldosivi,Racing Club,1.0,1.0,1.0,1.0,Ended
+4631618,72,2026-04-19T20:00:00Z,2025,Round,868,866,River Plate,Boca Juniors,0.0,1.0,0.0,1.0,Ended
+4631609,72,2026-04-19T23:30:00Z,2025,Round,875,7117,Rosario Central,Sarmiento Junin,2.0,1.0,2.0,1.0,Ended
+4631616,72,2026-04-19T23:30:00Z,2025,Round,9274,11940,Talleres Cordoba,Riestra,2.0,0.0,2.0,0.0,Ended
+4631610,72,2026-04-20T18:00:00Z,2025,Round,9051,5783,Barracas Central,Belgrano,0.0,0.0,0.0,0.0,Ended
+4631612,72,2026-04-20T20:15:00Z,2025,Round,14057,7207,Central Cordoba SdE,Platense,4.0,3.0,4.0,3.0,Ended
+4631607,72,2026-04-20T20:15:00Z,2025,Round,878,7227,Banfield,Independiente Rivadavia,0.0,0.0,0.0,0.0,Ended
+4631613,72,2026-04-20T22:30:00Z,2025,Round,865,872,San Lorenzo,Velez Sarsfield,0.0,0.0,0.0,0.0,Ended
+4631608,72,2026-04-21T00:45:00Z,2025,Round,883,884,Tigre,Huracan,1.0,1.0,1.0,1.0,Ended
+4632134,72,2026-04-21T00:45:00Z,2025,Round,11915,869,Gimnasia Mendoza,Lanus,1.0,0.0,1.0,0.0,Ended
+4631599,72,2026-04-23T23:00:00Z,2025,Round,7217,866,Defensa Y Justicia,Boca Juniors,0.0,4.0,0.0,4.0,Ended
+4631600,72,2026-04-24T20:00:00Z,2025,Round,11940,874,Riestra,Independiente,2.0,0.0,2.0,0.0,Ended
+4631605,72,2026-04-24T22:15:00Z,2025,Round,869,14057,Lanus,Central Cordoba SdE,0.0,0.0,0.0,0.0,Ended
+4632131,72,2026-04-24T22:15:00Z,2025,Round,17405,875,Estudiantes Rio Cuarto,Rosario Central,1.0,2.0,1.0,2.0,Ended
+4631593,72,2026-04-25T00:30:00Z,2025,Round,876,9051,Racing Club,Barracas Central,1.0,1.0,1.0,1.0,Ended
+4631604,72,2026-04-25T00:30:00Z,2025,Round,7207,865,Platense,San Lorenzo,0.0,1.0,0.0,1.0,Ended
+4631601,72,2026-04-25T20:00:00Z,2025,Round,867,9274,Estudiantes de La Plata,Talleres Cordoba,0.0,0.0,0.0,0.0,Ended
+4631596,72,2026-04-25T22:15:00Z,2025,Round,7117,883,Sarmiento Junin,Tigre,1.0,0.0,1.0,0.0,Ended
+4631595,72,2026-04-26T00:30:00Z,2025,Round,868,7223,River Plate,Aldosivi,3.0,1.0,3.0,1.0,Ended
+4632132,72,2026-04-26T18:00:00Z,2025,Round,7227,11915,Independiente Rivadavia,Gimnasia Mendoza,5.0,1.0,5.0,1.0,Ended
+4631602,72,2026-04-26T20:30:00Z,2025,Round,877,7272,Newell's Old Boys,Instituto AC Cordoba,1.0,1.0,1.0,1.0,Ended
+4631594,72,2026-04-26T20:30:00Z,2025,Round,5783,880,Belgrano,Gimnasia La Plata,0.0,1.0,0.0,1.0,Ended
+4631598,72,2026-04-26T23:00:00Z,2025,Round,6152,878,Atletico Tucuman,Banfield,1.0,1.0,1.0,1.0,Ended
+4631603,72,2026-04-27T21:45:00Z,2025,Round,872,7206,Velez Sarsfield,Union Santa Fe,2.0,2.0,2.0,2.0,Ended
+4631597,72,2026-04-28T00:00:00Z,2025,Round,884,871,Huracan,Argentinos Juniors,1.0,2.0,1.0,2.0,Ended
+4631686,72,2026-05-02T17:00:00Z,2025,Round,9051,878,Barracas Central,Banfield,1.0,2.0,1.0,2.0,Ended
+4631693,72,2026-05-02T17:30:00Z,2025,Round,869,11940,Lanus,Riestra,0.0,0.0,0.0,0.0,Ended
+4631694,72,2026-05-02T19:15:00Z,2025,Round,14057,866,Central Cordoba SdE,Boca Juniors,1.0,2.0,1.0,2.0,Ended
+4631695,72,2026-05-02T21:45:00Z,2025,Round,865,874,San Lorenzo,Independiente,1.0,2.0,1.0,2.0,Ended
+4631696,72,2026-05-02T21:45:00Z,2025,Round,7206,9274,Union Santa Fe,Talleres Cordoba,1.0,1.0,1.0,1.0,Ended
+4631692,72,2026-05-03T00:15:00Z,2025,Round,7207,867,Platense,Estudiantes de La Plata,0.0,2.0,0.0,2.0,Ended
+4631687,72,2026-05-03T16:30:00Z,2025,Round,7223,7227,Aldosivi,Independiente Rivadavia,1.0,1.0,1.0,1.0,Ended
+4631684,72,2026-05-03T19:00:00Z,2025,Round,875,883,Rosario Central,Tigre,1.0,1.0,1.0,1.0,Ended
+4631685,72,2026-05-03T19:00:00Z,2025,Round,880,871,Gimnasia La Plata,Argentinos Juniors,2.0,0.0,2.0,0.0,Ended
+4631689,72,2026-05-03T19:00:00Z,2025,Round,876,884,Racing Club,Huracan,0.0,0.0,0.0,0.0,Ended
+4631690,72,2026-05-03T19:00:00Z,2025,Round,5783,7117,Belgrano,Sarmiento Junin,4.0,0.0,4.0,0.0,Ended
+4631688,72,2026-05-03T21:30:00Z,2025,Round,868,6152,River Plate,Atletico Tucuman,0.0,1.0,0.0,1.0,Ended
+4632145,72,2026-05-04T20:00:00Z,2025,Round,11915,7217,Gimnasia Mendoza,Defensa Y Justicia,2.0,1.0,2.0,1.0,Ended
+4631691,72,2026-05-04T22:15:00Z,2025,Round,872,877,Velez Sarsfield,Newell's Old Boys,1.0,1.0,1.0,1.0,Ended
+4632146,72,2026-05-05T00:30:00Z,2025,Round,17405,7272,Estudiantes Rio Cuarto,Instituto AC Cordoba,0.0,2.0,0.0,2.0,Ended
+4710404,72,2026-05-09T19:30:00Z,2025,Round,9274,5783,Talleres Cordoba,Belgrano,0.0,1.0,0.0,1.0,Ended
+4710931,72,2026-05-09T22:00:00Z,2025,Round,866,884,Boca Juniors,Huracan,2.0,3.0,1.0,1.0,After ET
+4710930,72,2026-05-10T00:30:00Z,2025,Round,7227,7206,Independiente Rivadavia,Union Santa Fe,1.0,2.0,1.0,2.0,Ended
+4710402,72,2026-05-10T01:15:00Z,2025,Round,871,869,Argentinos Juniors,Lanus,2.0,0.0,2.0,0.0,Ended
+4710403,72,2026-05-10T18:00:00Z,2025,Round,875,874,Rosario Central,Independiente,3.0,1.0,3.0,1.0,Ended
+4710405,72,2026-05-10T20:00:00Z,2025,Round,867,876,Estudiantes de La Plata,Racing Club,0.0,1.0,0.0,1.0,Ended
+4710928,72,2026-05-10T22:00:00Z,2025,Round,868,865,River Plate,San Lorenzo,2.0,2.0,1.0,1.0,After Penalties
+4710929,72,2026-05-11T00:30:00Z,2025,Round,872,880,Velez Sarsfield,Gimnasia La Plata,0.0,1.0,0.0,1.0,Ended
+4712800,72,2026-05-12T22:00:00Z,2025,Round,5783,7206,Belgrano,Union Santa Fe,2.0,0.0,2.0,0.0,Ended
+4712801,72,2026-05-13T00:30:00Z,2025,Round,871,884,Argentinos Juniors,Huracan,1.0,0.0,1.0,0.0,After ET
+4712860,72,2026-05-13T21:45:00Z,2025,Round,875,876,Rosario Central,Racing Club,2.0,1.0,1.0,1.0,After ET
+4712861,72,2026-05-14T00:45:00Z,2025,Round,868,880,River Plate,Gimnasia La Plata,2.0,0.0,2.0,0.0,Ended
+4714386,72,2026-05-16T22:30:00Z,2025,Round,868,875,River Plate,Rosario Central,1.0,0.0,1.0,0.0,Ended
+4713958,72,2026-05-17T20:00:00Z,2025,Round,871,5783,Argentinos Juniors,Belgrano,1.0,1.0,1.0,1.0,After Penalties
+4715880,72,2026-05-24T18:30:00Z,2025,Round,868,5783,River Plate,Belgrano,2.0,3.0,2.0,3.0,Ended
+4633423,72,2026-07-23T22:30:00Z,2026,Round,7117,871,Sarmiento Junin,Argentinos Juniors,2.0,3.0,2.0,3.0,Ended
+4633424,72,2026-07-23T22:30:00Z,2026,Round,5783,875,Belgrano,Rosario Central,2.0,1.0,2.0,1.0,Ended
+4633434,72,2026-07-24T00:45:00Z,2026,Round,7217,7223,Defensa Y Justicia,Aldosivi,1.0,1.0,1.0,1.0,Ended
+4633427,72,2026-07-24T19:45:00Z,2026,Round,11915,14057,Gimnasia Mendoza,Central Cordoba SdE,1.0,0.0,1.0,0.0,Ended
+4633425,72,2026-07-24T22:00:00Z,2026,Round,876,880,Racing Club,Gimnasia La Plata,2.0,1.0,2.0,1.0,Ended
+4633430,72,2026-07-24T22:00:00Z,2026,Round,872,7272,Velez Sarsfield,Instituto AC Cordoba,1.0,0.0,1.0,0.0,Ended
+4633429,72,2026-07-25T00:15:00Z,2026,Round,7207,7206,Platense,Union Santa Fe,2.0,2.0,2.0,2.0,Ended
+4633437,72,2026-07-25T00:15:00Z,2026,Round,884,878,Huracan,Banfield,1.0,0.0,1.0,0.0,Ended
+4633435,72,2026-07-25T17:45:00Z,2026,Round,17405,883,Estudiantes Rio Cuarto,Tigre,1.0,0.0,1.0,0.0,Ended
+4633431,72,2026-07-25T20:00:00Z,2026,Round,877,9274,Newell's Old Boys,Talleres Cordoba,1.0,0.0,1.0,0.0,Ended
+4633426,72,2026-07-25T22:15:00Z,2026,Round,868,9051,River Plate,Barracas Central,0.0,1.0,0.0,1.0,Ended
+4633428,72,2026-07-26T00:30:00Z,2026,Round,869,865,Lanus,San Lorenzo,1.0,0.0,1.0,0.0,Ended
+4633436,72,2026-07-26T18:00:00Z,2026,Round,6152,7227,Atletico Tucuman,Independiente Rivadavia,0.0,0.0,0.0,0.0,Ended
+4633432,72,2026-07-26T20:15:00Z,2026,Round,867,874,Estudiantes de La Plata,Independiente,0.0,2.0,0.0,2.0,Ended
+4633433,72,2026-07-26T22:30:00Z,2026,Round,11940,866,Riestra,Boca Juniors,3.0,0.0,3.0,0.0,Ended
+4633421,72,2026-07-28T22:00:00Z,2026,Round,865,11915,San Lorenzo,Gimnasia Mendoza,1.0,0.0,1.0,0.0,Ended
+4633413,72,2026-07-28T22:00:00Z,2026,Round,878,7117,Banfield,Sarmiento Junin,3.0,2.0,3.0,2.0,Ended
+4633410,72,2026-07-29T00:15:00Z,2026,Round,875,876,Rosario Central,Racing Club,0.0,0.0,0.0,0.0,Ended
+4633412,72,2026-07-29T00:15:00Z,2026,Round,871,17405,Argentinos Juniors,Estudiantes Rio Cuarto,3.0,0.0,3.0,0.0,Ended
+4633409,72,2026-07-29T17:30:00Z,2026,Round,9051,7223,Barracas Central,Aldosivi,1.0,0.0,1.0,0.0,Ended
+4633415,72,2026-07-29T20:00:00Z,2026,Round,7217,11940,Defensa Y Justicia,Riestra,2.0,1.0,2.0,1.0,Ended
+4633408,72,2026-07-29T22:15:00Z,2026,Round,880,868,Gimnasia La Plata,River Plate,1.0,0.0,1.0,0.0,Ended
+4633419,72,2026-07-30T00:30:00Z,2026,Round,7272,7207,Instituto AC Cordoba,Platense,2.0,1.0,2.0,1.0,Ended
+4633414,72,2026-07-30T22:00:00Z,2026,Round,7227,884,Independiente Rivadavia,Huracan,2.0,1.0,2.0,1.0,Ended
+4633418,72,2026-07-30T22:00:00Z,2026,Round,9274,872,Talleres Cordoba,Velez Sarsfield,1.0,3.0,1.0,3.0,Ended
+4633417,72,2026-07-31T00:15:00Z,2026,Round,874,877,Independiente,Newell's Old Boys,1.0,0.0,1.0,0.0,Ended
+4633422,72,2026-07-31T00:15:00Z,2026,Round,14057,6152,Central Cordoba SdE,Atletico Tucuman,0.0,2.0,0.0,2.0,Ended
+4633395,72,2026-08-01T18:30:00Z,2026,Round,17405,878,Estudiantes Rio Cuarto,Banfield,0.0,0.0,0.0,0.0,Ended
+4633401,72,2026-08-01T18:30:00Z,2026,Round,11915,7206,Gimnasia Mendoza,Union Santa Fe,2.0,0.0,2.0,0.0,Ended
+4633396,72,2026-08-01T21:00:00Z,2026,Round,5783,871,Belgrano,Argentinos Juniors,0.0,1.0,0.0,1.0,Ended
+4633406,72,2026-08-01T21:00:00Z,2026,Round,867,7217,Estudiantes de La Plata,Defensa Y Justicia,3.0,0.0,3.0,0.0,Ended
+4633397,72,2026-08-01T23:30:00Z,2026,Round,876,883,Racing Club,Tigre,1.0,3.0,1.0,3.0,Ended
+4633399,72,2026-08-02T17:30:00Z,2026,Round,7223,880,Aldosivi,Gimnasia La Plata,1.0,2.0,1.0,2.0,Ended
+4633407,72,2026-08-02T17:30:00Z,2026,Round,11940,9051,Riestra,Barracas Central,0.0,1.0,0.0,1.0,Ended
+4633405,72,2026-08-02T20:00:00Z,2026,Round,877,866,Newell's Old Boys,Boca Juniors,2.0,2.0,2.0,2.0,Ended
+4633398,72,2026-08-02T22:15:00Z,2026,Round,868,875,River Plate,Rosario Central,0.0,1.0,0.0,1.0,Ended
+4633402,72,2026-08-03T00:30:00Z,2026,Round,869,7272,Lanus,Instituto AC Cordoba,0.0,1.0,0.0,1.0,Ended
+4633394,72,2026-08-03T19:45:00Z,2026,Round,7117,7227,Sarmiento Junin,Independiente Rivadavia,2.0,1.0,2.0,1.0,Ended
+4633403,72,2026-08-03T22:00:00Z,2026,Round,7207,9274,Platense,Talleres Cordoba,0.0,4.0,0.0,4.0,Ended
+4633404,72,2026-08-03T22:00:00Z,2026,Round,872,874,Velez Sarsfield,Independiente,1.0,0.0,1.0,0.0,Ended
+4633393,72,2026-08-04T00:15:00Z,2026,Round,884,6152,Huracan,Atletico Tucuman,0.0,0.0,0.0,0.0,Ended
+4633400,72,2026-08-04T00:15:00Z,2026,Round,14057,865,Central Cordoba SdE,San Lorenzo,1.0,0.0,1.0,0.0,Ended
+4633416,72,2026-08-05T22:00:00Z,2026,Round,866,867,Boca Juniors,Estudiantes de La Plata,1.0,0.0,1.0,0.0,Ended
+4633411,72,2026-08-06T00:15:00Z,2026,Round,883,5783,Tigre,Belgrano,0.0,0.0,0.0,0.0,Ended
+4633420,72,2026-08-06T22:00:00Z,2026,Round,7206,869,Union Santa Fe,Lanus,2.0,1.0,2.0,1.0,Ended
+4633379,72,2026-08-07T22:30:00Z,2026,Round,875,7223,Rosario Central,Aldosivi,2.0,1.0,2.0,1.0,Ended
+4633383,72,2026-08-08T00:45:00Z,2026,Round,7227,17405,Independiente Rivadavia,Estudiantes Rio Cuarto,2.0,1.0,2.0,1.0,Ended
+4633385,72,2026-08-08T17:45:00Z,2026,Round,11940,867,Riestra,Estudiantes de La Plata,2.0,0.0,2.0,0.0,Ended
+4633384,72,2026-08-08T17:45:00Z,2026,Round,6152,7117,Atletico Tucuman,Sarmiento Junin,1.0,2.0,1.0,2.0,Ended
+4633380,72,2026-08-08T20:00:00Z,2026,Round,883,868,Tigre,River Plate,1.0,0.0,1.0,0.0,Ended
+4633387,72,2026-08-08T22:15:00Z,2026,Round,866,872,Boca Juniors,Velez Sarsfield,1.0,1.0,1.0,1.0,Ended
+4633388,72,2026-08-09T00:30:00Z,2026,Round,874,7207,Independiente,Platense,0.0,1.0,0.0,1.0,Ended
+4633390,72,2026-08-09T00:30:00Z,2026,Round,7272,11915,Instituto AC Cordoba,Gimnasia Mendoza,1.0,0.0,1.0,0.0,Ended
+4633392,72,2026-08-09T18:00:00Z,2026,Round,865,884,San Lorenzo,Huracan,0.0,2.0,0.0,2.0,Ended
+4633378,72,2026-08-09T20:45:00Z,2026,Round,880,9051,Gimnasia La Plata,Barracas Central,2.0,0.0,2.0,0.0,Ended
+4633386,72,2026-08-09T20:45:00Z,2026,Round,7217,877,Defensa Y Justicia,Newell's Old Boys,2.0,1.0,2.0,1.0,Ended
+4633381,72,2026-08-09T23:15:00Z,2026,Round,871,876,Argentinos Juniors,Racing Club,2.0,1.0,2.0,1.0,Ended
+4633382,72,2026-08-10T22:00:00Z,2026,Round,878,5783,Banfield,Belgrano,0.0,2.0,0.0,2.0,Ended
+4633391,72,2026-08-11T00:15:00Z,2026,Round,7206,14057,Union Santa Fe,Central Cordoba SdE,1.0,2.0,1.0,2.0,Ended
+4633389,72,2026-08-12T00:00:00Z,2026,Round,9274,869,Talleres Cordoba,Lanus,0.0,3.0,0.0,3.0,Ended
+4633366,72,2026-08-14T23:30:00Z,2026,Round,876,878,Racing Club,Banfield,0.0,1.0,0.0,1.0,Ended
+4633368,72,2026-08-15T17:30:00Z,2026,Round,7223,883,Aldosivi,Tigre,0.0,0.0,0.0,0.0,Ended
+4633370,72,2026-08-15T17:30:00Z,2026,Round,865,7206,San Lorenzo,Union Santa Fe,1.0,0.0,1.0,0.0,Ended
+4633377,72,2026-08-15T19:45:00Z,2026,Round,867,880,Estudiantes de La Plata,Gimnasia La Plata,4.0,0.0,4.0,0.0,Ended
+4633365,72,2026-08-15T22:00:00Z,2026,Round,5783,7227,Belgrano,Independiente Rivadavia,2.0,0.0,2.0,0.0,Ended
+4633376,72,2026-08-15T22:00:00Z,2026,Round,877,11940,Newell's Old Boys,Riestra,2.0,0.0,2.0,0.0,Ended
+4633374,72,2026-08-16T00:15:00Z,2026,Round,7207,866,Platense,Boca Juniors,1.0,1.0,1.0,1.0,Ended
+4633363,72,2026-08-16T18:00:00Z,2026,Round,7117,884,Sarmiento Junin,Huracan,2.0,0.0,2.0,0.0,Ended
+4633367,72,2026-08-16T21:00:00Z,2026,Round,868,871,River Plate,Argentinos Juniors,2.0,0.0,2.0,0.0,Ended
+4633369,72,2026-08-16T23:15:00Z,2026,Round,9051,875,Barracas Central,Rosario Central,0.0,1.0,0.0,1.0,Ended
+4633371,72,2026-08-16T23:15:00Z,2026,Round,14057,7272,Central Cordoba SdE,Instituto AC Cordoba,0.0,1.0,0.0,1.0,Ended
+4633364,72,2026-08-17T17:45:00Z,2026,Round,17405,6152,Estudiantes Rio Cuarto,Atletico Tucuman,0.0,1.0,0.0,1.0,Ended
+4633373,72,2026-08-17T20:00:00Z,2026,Round,869,874,Lanus,Independiente,1.0,3.0,1.0,3.0,Ended
+4633375,72,2026-08-17T22:15:00Z,2026,Round,872,7217,Velez Sarsfield,Defensa Y Justicia,1.0,1.0,1.0,1.0,Ended
+4633372,72,2026-08-18T00:30:00Z,2026,Round,11915,9274,Gimnasia Mendoza,Talleres Cordoba,3.0,1.0,3.0,1.0,Ended
+4633362,72,2026-08-21T17:30:00Z,2026,Round,7223,7206,Aldosivi,Union Santa Fe,1.0,3.0,1.0,3.0,Ended
+4633360,72,2026-08-21T23:00:00Z,2026,Round,17405,865,Estudiantes Rio Cuarto,San Lorenzo,0.0,0.0,0.0,0.0,Ended
+4633359,72,2026-08-22T19:00:00Z,2026,Round,880,11915,Gimnasia La Plata,Gimnasia Mendoza,2.0,3.0,2.0,3.0,Ended
+4633361,72,2026-08-22T19:00:00Z,2026,Round,6152,7272,Atletico Tucuman,Instituto AC Cordoba,0.0,0.0,0.0,0.0,Ended
+4633348,72,2026-08-22T21:30:00Z,2026,Round,874,7227,Independiente,Independiente Rivadavia,0.0,0.0,0.0,0.0,Ended
+4633356,72,2026-08-23T00:00:00Z,2026,Round,877,878,Newell's Old Boys,Banfield,2.0,1.0,2.0,1.0,Ended
+4633357,72,2026-08-23T00:00:00Z,2026,Round,884,11940,Huracan,Riestra,0.0,0.0,0.0,0.0,Ended
+4633351,72,2026-08-23T17:45:00Z,2026,Round,7117,867,Sarmiento Junin,Estudiantes de La Plata,2.0,0.0,2.0,0.0,Ended
+4633353,72,2026-08-23T17:45:00Z,2026,Round,9051,7207,Barracas Central,Platense,1.0,2.0,1.0,2.0,Ended
+4633352,72,2026-08-23T20:00:00Z,2026,Round,5783,7217,Belgrano,Defensa Y Justicia,1.0,2.0,1.0,2.0,Ended
+4633354,72,2026-08-23T22:15:00Z,2026,Round,868,872,River Plate,Velez Sarsfield,2.0,2.0,2.0,2.0,Ended
+4633349,72,2026-08-24T00:30:00Z,2026,Round,876,866,Racing Club,Boca Juniors,1.0,1.0,1.0,1.0,Ended
+4633358,72,2026-08-24T22:00:00Z,2026,Round,883,14057,Tigre,Central Cordoba SdE,2.0,1.0,2.0,1.0,Ended
+4633350,72,2026-08-25T00:15:00Z,2026,Round,869,871,Lanus,Argentinos Juniors,1.0,1.0,1.0,1.0,Ended
+4633355,72,2026-08-25T00:15:00Z,2026,Round,9274,875,Talleres Cordoba,Rosario Central,2.0,2.0,2.0,2.0,Ended
+4633347,72,2026-08-28T22:00:00Z,2026,Round,7206,7117,Union Santa Fe,Sarmiento Junin,4.0,1.0,4.0,1.0,Ended
+4633343,72,2026-08-29T00:30:00Z,2026,Round,866,869,Boca Juniors,Lanus,1.0,0.0,1.0,0.0,Ended
+4633341,72,2026-08-29T17:45:00Z,2026,Round,11940,872,Riestra,Velez Sarsfield,1.0,1.0,1.0,1.0,Ended
+4633334,72,2026-08-29T20:00:00Z,2026,Round,875,880,Rosario Central,Gimnasia La Plata,1.0,2.0,1.0,2.0,Ended
+4633339,72,2026-08-29T22:00:00Z,2026,Round,884,17405,Huracan,Estudiantes Rio Cuarto,1.0,1.0,1.0,1.0,Ended
+4633345,72,2026-08-30T00:30:00Z,2026,Round,9274,14057,Talleres Cordoba,Central Cordoba SdE,0.0,0.0,0.0,0.0,Ended
+4633338,72,2026-08-30T00:30:00Z,2026,Round,6152,5783,Atletico Tucuman,Belgrano,0.0,0.0,0.0,0.0,Ended
+4633336,72,2026-08-30T18:00:00Z,2026,Round,878,868,Banfield,River Plate,2.0,3.0,2.0,3.0,Ended
+4633335,72,2026-08-30T20:00:00Z,2026,Round,871,7223,Argentinos Juniors,Aldosivi,2.0,1.0,2.0,1.0,Ended
+4633344,72,2026-08-30T22:15:00Z,2026,Round,874,11915,Independiente,Gimnasia Mendoza,0.0,3.0,0.0,3.0,Ended
+4633337,72,2026-08-31T00:30:00Z,2026,Round,7227,876,Independiente Rivadavia,Racing Club,3.0,1.0,3.0,1.0,Ended
+4633340,72,2026-08-31T22:00:00Z,2026,Round,867,877,Estudiantes de La Plata,Newell's Old Boys,0.0,0.0,0.0,0.0,Ended
+4633342,72,2026-08-31T22:00:00Z,2026,Round,7217,7207,Defensa Y Justicia,Platense,1.0,0.0,1.0,0.0,Ended
+4633333,72,2026-09-01T00:15:00Z,2026,Round,883,9051,Tigre,Barracas Central,0.0,0.0,0.0,0.0,Ended
+4633346,72,2026-09-01T00:15:00Z,2026,Round,7272,865,Instituto AC Cordoba,San Lorenzo,1.0,0.0,1.0,0.0,Ended
+4633318,72,2026-09-04T19:45:00Z,2026,Round,17405,7117,Estudiantes Rio Cuarto,Sarmiento Junin,0.0,2.0,0.0,2.0,Ended
+4633319,72,2026-09-04T22:00:00Z,2026,Round,5783,884,Belgrano,Huracan,1.0,1.0,1.0,1.0,Ended
+4633330,72,2026-09-04T22:00:00Z,2026,Round,7207,11940,Platense,Riestra,1.0,1.0,1.0,1.0,Ended
+4633322,72,2026-09-05T16:30:00Z,2026,Round,7223,878,Aldosivi,Banfield,3.0,1.0,3.0,1.0,Ended
+4633324,72,2026-09-05T17:30:00Z,2026,Round,880,883,Gimnasia La Plata,Tigre,2.0,1.0,2.0,1.0,Ended
+4633328,72,2026-09-05T19:30:00Z,2026,Round,11915,866,Gimnasia Mendoza,Boca Juniors,2.0,2.0,2.0,2.0,Ended
+4633326,72,2026-09-05T22:00:00Z,2026,Round,865,9274,San Lorenzo,Talleres Cordoba,1.0,0.0,1.0,0.0,Ended
+4633331,72,2026-09-06T00:15:00Z,2026,Round,872,867,Velez Sarsfield,Estudiantes de La Plata,1.0,0.0,1.0,0.0,Ended
+4633332,72,2026-09-06T17:45:00Z,2026,Round,875,877,Rosario Central,Newell's Old Boys,1.0,1.0,1.0,1.0,Ended
+4633327,72,2026-09-06T20:00:00Z,2026,Round,14057,874,Central Cordoba SdE,Independiente,0.0,1.0,0.0,1.0,Ended
+4633329,72,2026-09-06T20:00:00Z,2026,Round,869,7217,Lanus,Defensa Y Justicia,1.0,0.0,1.0,0.0,Ended
+4633321,72,2026-09-06T22:15:00Z,2026,Round,868,7227,River Plate,Independiente Rivadavia,3.0,1.0,3.0,1.0,Ended
+4633320,72,2026-09-07T00:30:00Z,2026,Round,876,6152,Racing Club,Atletico Tucuman,1.0,2.0,1.0,2.0,Ended
+4633323,72,2026-09-07T22:00:00Z,2026,Round,9051,871,Barracas Central,Argentinos Juniors,0.0,0.0,0.0,0.0,Ended
+4633325,72,2026-09-08T00:15:00Z,2026,Round,7206,7272,Union Santa Fe,Instituto AC Cordoba,3.0,2.0,3.0,2.0,Ended
+4633310,72,2026-09-11T20:00:00Z,2026,Round,877,872,Newell's Old Boys,Velez Sarsfield,1.0,1.0,1.0,1.0,Ended
+4633313,72,2026-09-11T22:15:00Z,2026,Round,7217,11915,Defensa Y Justicia,Gimnasia Mendoza,2.0,0.0,2.0,0.0,Ended
+4633314,72,2026-09-12T00:30:00Z,2026,Round,866,14057,Boca Juniors,Central Cordoba SdE,3.0,1.0,3.0,1.0,Ended
+4633307,72,2026-09-12T17:45:00Z,2026,Round,7227,7223,Independiente Rivadavia,Aldosivi,4.0,3.0,4.0,3.0,Ended
+4633311,72,2026-09-12T17:45:00Z,2026,Round,867,7207,Estudiantes de La Plata,Platense,2.0,1.0,2.0,1.0,Ended
+4633306,72,2026-09-12T20:30:00Z,2026,Round,6152,868,Atletico Tucuman,River Plate,1.0,2.0,1.0,2.0,Ended
+4633316,72,2026-09-12T23:00:00Z,2026,Round,9274,7206,Talleres Cordoba,Union Santa Fe,2.0,1.0,2.0,1.0,Ended
+4633309,72,2026-09-13T17:45:00Z,2026,Round,7117,5783,Sarmiento Junin,Belgrano,1.0,1.0,1.0,1.0,Ended
+4633303,72,2026-09-13T17:45:00Z,2026,Round,883,875,Tigre,Rosario Central,0.0,1.0,0.0,1.0,Ended
+4633304,72,2026-09-13T20:00:00Z,2026,Round,871,880,Argentinos Juniors,Gimnasia La Plata,1.0,1.0,1.0,1.0,Ended
+4633315,72,2026-09-13T22:15:00Z,2026,Round,874,865,Independiente,San Lorenzo,1.0,1.0,1.0,1.0,Ended
+4633308,72,2026-09-14T00:30:00Z,2026,Round,884,876,Huracan,Racing Club,2.0,1.0,2.0,1.0,Ended
+4633305,72,2026-09-14T22:00:00Z,2026,Round,878,9051,Banfield,Barracas Central,1.0,1.0,1.0,1.0,Ended
+4633312,72,2026-09-14T22:00:00Z,2026,Round,11940,869,Riestra,Lanus,0.0,3.0,0.0,3.0,Ended
+4633317,72,2026-09-15T00:15:00Z,2026,Round,7272,17405,Instituto AC Cordoba,Estudiantes Rio Cuarto,2.0,1.0,2.0,1.0,Ended
+4633298,72,2026-09-18T21:00:00Z,2026,Round,14057,7217,Central Cordoba SdE,Defensa Y Justicia,2.0,2.0,2.0,2.0,Ended
+4633290,72,2026-09-19T00:15:00Z,2026,Round,876,7117,Racing Club,Sarmiento Junin,3.0,1.0,3.0,1.0,Ended
+4633293,72,2026-09-19T17:30:00Z,2026,Round,880,878,Gimnasia La Plata,Banfield,2.0,2.0,2.0,2.0,Ended
+4633299,72,2026-09-19T17:30:00Z,2026,Round,11915,11940,Gimnasia Mendoza,Riestra,0.0,0.0,0.0,0.0,Ended
+4633296,72,2026-09-19T19:45:00Z,2026,Round,7206,874,Union Santa Fe,Independiente,1.0,2.0,1.0,2.0,Ended
+4633289,72,2026-09-19T22:00:00Z,2026,Round,868,884,River Plate,Huracan,1.0,2.0,1.0,2.0,Ended
+4633295,72,2026-09-20T00:15:00Z,2026,Round,7272,9274,Instituto AC Cordoba,Talleres Cordoba,3.0,1.0,3.0,1.0,Ended
+4633297,72,2026-09-20T17:45:00Z,2026,Round,865,866,San Lorenzo,Boca Juniors,0.0,2.0,0.0,2.0,Ended
+4633301,72,2026-09-20T20:00:00Z,2026,Round,7207,877,Platense,Newell's Old Boys,0.0,1.0,0.0,1.0,Ended
+4633294,72,2026-09-20T20:00:00Z,2026,Round,875,871,Rosario Central,Argentinos Juniors,1.0,0.0,1.0,0.0,Ended
+4633288,72,2026-09-20T22:15:00Z,2026,Round,5783,17405,Belgrano,Estudiantes Rio Cuarto,2.0,1.0,2.0,1.0,Ended
+4633302,72,2026-09-21T00:30:00Z,2026,Round,872,883,Velez Sarsfield,Tigre,3.0,2.0,3.0,2.0,Ended
+4633291,72,2026-09-21T17:30:00Z,2026,Round,7223,6152,Aldosivi,Atletico Tucuman,1.0,0.0,1.0,0.0,Ended
+4633292,72,2026-09-21T22:00:00Z,2026,Round,9051,7227,Barracas Central,Independiente Rivadavia,0.0,1.0,0.0,1.0,Ended
+4633300,72,2026-09-22T00:15:00Z,2026,Round,869,867,Lanus,Estudiantes de La Plata,2.0,1.0,2.0,1.0,Ended
+4633286,72,2026-10-02T22:15:00Z,2026,Round,874,7272,Independiente,Instituto AC Cordoba,1.0,4.0,1.0,4.0,Ended
+4633275,72,2026-10-03T00:30:00Z,2026,Round,7227,880,Independiente Rivadavia,Gimnasia La Plata,1.0,1.0,1.0,1.0,Ended
+4633285,72,2026-10-03T00:30:00Z,2026,Round,866,7206,Boca Juniors,Union Santa Fe,3.0,0.0,3.0,0.0,Ended
+4633284,72,2026-10-03T17:45:00Z,2026,Round,7217,865,Defensa Y Justicia,San Lorenzo,3.0,0.0,3.0,0.0,Ended
+4633276,72,2026-10-03T20:00:00Z,2026,Round,6152,9051,Atletico Tucuman,Barracas Central,2.0,3.0,2.0,3.0,Ended
+4633281,72,2026-10-03T20:00:00Z,2026,Round,877,869,Newell's Old Boys,Lanus,0.0,0.0,0.0,0.0,Ended
+4633277,72,2026-10-04T17:45:00Z,2026,Round,884,7223,Huracan,Aldosivi,1.0,0.0,1.0,0.0,Ended
+4633287,72,2026-10-04T20:00:00Z,2026,Round,9274,5783,Talleres Cordoba,Belgrano,0.0,1.0,0.0,1.0,Ended
+4633273,72,2026-10-04T22:15:00Z,2026,Round,871,883,Argentinos Juniors,Tigre,2.0,1.0,2.0,1.0,Ended
+4633279,72,2026-10-05T00:30:00Z,2026,Round,17405,876,Estudiantes Rio Cuarto,Racing Club,1.0,2.0,1.0,2.0,Ended
+4633283,72,2026-10-05T19:45:00Z,2026,Round,11940,14057,Riestra,Central Cordoba SdE,1.0,1.0,1.0,1.0,Ended
+4633280,72,2026-10-05T22:00:00Z,2026,Round,872,7207,Velez Sarsfield,Platense,2.0,2.0,2.0,2.0,Ended
+4633282,72,2026-10-05T22:00:00Z,2026,Round,867,11915,Estudiantes de La Plata,Gimnasia Mendoza,3.0,0.0,3.0,0.0,Ended
+4633274,72,2026-10-06T00:15:00Z,2026,Round,878,875,Banfield,Rosario Central,1.0,1.0,1.0,1.0,Ended
+4633260,72,2026-10-09T17:30:00Z,2026,Round,7223,7117,Aldosivi,Sarmiento Junin,1.0,3.0,1.0,3.0,Ended
+4633262,72,2026-10-09T21:00:00Z,2026,Round,880,6152,Gimnasia La Plata,Atletico Tucuman,1.0,1.0,1.0,1.0,Ended
+4633266,72,2026-10-09T22:30:00Z,2026,Round,7272,866,Instituto AC Cordoba,Boca Juniors,2.0,2.0,2.0,2.0,Ended
+4633267,72,2026-10-10T00:45:00Z,2026,Round,7206,7217,Union Santa Fe,Defensa Y Justicia,0.0,2.0,0.0,2.0,Ended
+4633261,72,2026-10-10T18:45:00Z,2026,Round,9051,884,Barracas Central,Huracan,2.0,0.0,2.0,0.0,Ended
+4633269,72,2026-10-10T20:00:00Z,2026,Round,14057,867,Central Cordoba SdE,Estudiantes de La Plata,2.0,2.0,2.0,2.0,Ended
+4633264,72,2026-10-10T22:15:00Z,2026,Round,883,878,Tigre,Banfield,1.0,2.0,1.0,2.0,Ended
+4633259,72,2026-10-11T00:30:00Z,2026,Round,868,17405,River Plate,Estudiantes Rio Cuarto,1.0,0.0,1.0,0.0,Ended
+4633268,72,2026-10-11T17:45:00Z,2026,Round,865,11940,San Lorenzo,Riestra,1.0,0.0,1.0,0.0,Ended
+4633263,72,2026-10-11T20:00:00Z,2026,Round,875,7227,Rosario Central,Independiente Rivadavia,5.0,0.0,5.0,0.0,Ended
+4633272,72,2026-10-11T20:00:00Z,2026,Round,7207,871,Platense,Argentinos Juniors,1.0,1.0,1.0,1.0,Ended
+4633258,72,2026-10-11T22:15:00Z,2026,Round,876,5783,Racing Club,Belgrano,0.0,2.0,0.0,2.0,Ended
+4633265,72,2026-10-12T00:30:00Z,2026,Round,9274,874,Talleres Cordoba,Independiente,0.0,0.0,0.0,0.0,Ended
+4633271,72,2026-10-12T19:00:00Z,2026,Round,869,872,Lanus,Velez Sarsfield,2.0,0.0,2.0,0.0,Ended
+4633270,72,2026-10-12T21:30:00Z,2026,Round,11915,877,Gimnasia Mendoza,Newell's Old Boys,1.0,0.0,1.0,0.0,Ended
+4633278,72,2026-10-14T22:00:00Z,2026,Round,7117,868,Sarmiento Junin,River Plate,1.0,1.0,1.0,1.0,Ended
+4633246,72,2026-10-15T23:00:00Z,2026,Round,884,880,Huracan,Gimnasia La Plata,1.0,2.0,1.0,2.0,Ended
+4633255,72,2026-10-16T22:00:00Z,2026,Round,7217,7272,Defensa Y Justicia,Instituto AC Cordoba,0.0,1.0,0.0,1.0,Ended
+4633256,72,2026-10-17T00:30:00Z,2026,Round,866,9274,Boca Juniors,Talleres Cordoba,2.0,1.0,2.0,1.0,Ended
+4633243,72,2026-10-17T18:00:00Z,2026,Round,878,871,Banfield,Argentinos Juniors,0.0,1.0,0.0,1.0,Ended
+4633244,72,2026-10-17T20:30:00Z,2026,Round,7227,883,Independiente Rivadavia,Tigre,2.0,2.0,2.0,2.0,Ended
+4633250,72,2026-10-17T20:30:00Z,2026,Round,7207,869,Platense,Lanus,0.0,1.0,0.0,1.0,Ended
+4633245,72,2026-10-17T23:00:00Z,2026,Round,6152,875,Atletico Tucuman,Rosario Central,2.0,3.0,2.0,3.0,Ended
+4633251,72,2026-10-17T23:00:00Z,2026,Round,872,11915,Velez Sarsfield,Gimnasia Mendoza,1.0,0.0,1.0,0.0,Ended
+4633257,72,2026-10-18T17:45:00Z,2026,Round,876,874,Racing Club,Independiente,1.0,1.0,1.0,1.0,Ended
+4633248,72,2026-10-18T21:00:00Z,2026,Round,17405,7223,Estudiantes Rio Cuarto,Aldosivi,2.0,1.0,2.0,1.0,Ended
+4633253,72,2026-10-18T21:00:00Z,2026,Round,867,865,Estudiantes de La Plata,San Lorenzo,1.0,2.0,1.0,2.0,Ended
+4633249,72,2026-10-18T23:15:00Z,2026,Round,5783,868,Belgrano,River Plate,0.0,3.0,0.0,3.0,Ended
+4633247,72,2026-10-19T22:00:00Z,2026,Round,7117,9051,Sarmiento Junin,Barracas Central,1.0,1.0,1.0,1.0,Ended
+4633252,72,2026-10-19T22:00:00Z,2026,Round,877,14057,Newell's Old Boys,Central Cordoba SdE,2.0,1.0,2.0,1.0,Ended
+4633254,72,2026-10-20T00:15:00Z,2026,Round,11940,7206,Riestra,Union Santa Fe,1.0,1.0,1.0,1.0,Ended
+4633231,72,2026-10-23T21:00:00Z,2026,Round,880,7117,Gimnasia La Plata,Sarmiento Junin,2.0,0.0,2.0,0.0,Ended
+4633241,72,2026-10-23T21:30:00Z,2026,Round,11915,7207,Gimnasia Mendoza,Platense,1.0,2.0,1.0,2.0,Ended
+4633233,72,2026-10-24T00:15:00Z,2026,Round,883,6152,Tigre,Atletico Tucuman,0.0,1.0,0.0,1.0,Ended
+4633242,72,2026-10-24T17:45:00Z,2026,Round,878,869,Banfield,Lanus,1.0,1.0,1.0,1.0,Ended
+4633236,72,2026-10-24T20:00:00Z,2026,Round,9274,7217,Talleres Cordoba,Defensa Y Justicia,1.0,2.0,1.0,2.0,Ended
+4633240,72,2026-10-24T22:15:00Z,2026,Round,865,877,San Lorenzo,Newell's Old Boys,0.0,0.0,0.0,0.0,Ended
+4633232,72,2026-10-25T00:30:00Z,2026,Round,875,884,Rosario Central,Huracan,2.0,0.0,2.0,0.0,Ended
+4633229,72,2026-10-25T17:45:00Z,2026,Round,7223,5783,Aldosivi,Belgrano,1.0,0.0,1.0,0.0,Ended
+4633235,72,2026-10-25T20:00:00Z,2026,Round,874,866,Independiente,Boca Juniors,0.0,1.0,0.0,1.0,Ended
+4633228,72,2026-10-25T22:15:00Z,2026,Round,868,876,River Plate,Racing Club,1.0,0.0,1.0,0.0,Ended
+4633230,72,2026-10-26T00:30:00Z,2026,Round,9051,17405,Barracas Central,Estudiantes Rio Cuarto,2.0,1.0,2.0,1.0,Ended
+4633239,72,2026-10-26T00:30:00Z,2026,Round,14057,872,Central Cordoba SdE,Velez Sarsfield,0.0,5.0,0.0,5.0,Ended
+4633238,72,2026-10-26T22:00:00Z,2026,Round,7206,867,Union Santa Fe,Estudiantes de La Plata,3.0,1.0,3.0,1.0,Ended
+4633237,72,2026-10-27T00:15:00Z,2026,Round,7272,11940,Instituto AC Cordoba,Riestra,1.0,0.0,1.0,0.0,Ended
+4633234,72,2026-10-27T22:00:00Z,2026,Round,871,7227,Argentinos Juniors,Independiente Rivadavia,1.0,0.0,1.0,0.0,Ended
+4633216,72,2026-10-30T22:00:00Z,2026,Round,884,883,Huracan,Tigre,0.0,2.0,0.0,2.0,Ended
+4633217,72,2026-10-30T22:00:00Z,2026,Round,17405,880,Estudiantes Rio Cuarto,Gimnasia La Plata,1.0,2.0,1.0,2.0,Ended
+4633215,72,2026-10-31T00:15:00Z,2026,Round,7117,875,Sarmiento Junin,Rosario Central,1.0,2.0,1.0,2.0,Ended
+4633219,72,2026-10-31T00:15:00Z,2026,Round,876,7223,Racing Club,Aldosivi,2.0,1.0,2.0,1.0,Ended
+4633225,72,2026-10-31T20:00:00Z,2026,Round,11940,9274,Riestra,Talleres Cordoba,0.0,3.0,0.0,3.0,Ended
+4633222,72,2026-10-31T22:15:00Z,2026,Round,872,865,Velez Sarsfield,San Lorenzo,2.0,2.0,2.0,2.0,Ended
+4633224,72,2026-11-01T00:30:00Z,2026,Round,867,7272,Estudiantes de La Plata,Instituto AC Cordoba,3.0,3.0,3.0,3.0,Ended
+4633227,72,2026-11-01T18:00:00Z,2026,Round,866,868,Boca Juniors,River Plate,1.0,0.0,1.0,0.0,Ended
+4633218,72,2026-11-01T21:30:00Z,2026,Round,5783,9051,Belgrano,Barracas Central,2.0,2.0,2.0,2.0,Ended
+4633223,72,2026-11-01T21:30:00Z,2026,Round,877,7206,Newell's Old Boys,Union Santa Fe,1.0,1.0,1.0,1.0,Ended
+4633220,72,2026-11-01T23:45:00Z,2026,Round,869,11915,Lanus,Gimnasia Mendoza,1.0,1.0,1.0,1.0,Ended
+4633221,72,2026-11-02T22:00:00Z,2026,Round,7207,14057,Platense,Central Cordoba SdE,2.0,0.0,2.0,0.0,Ended
+4633226,72,2026-11-02T22:00:00Z,2026,Round,7217,874,Defensa Y Justicia,Independiente,1.0,1.0,1.0,1.0,Ended
+4633214,72,2026-11-03T00:15:00Z,2026,Round,6152,871,Atletico Tucuman,Argentinos Juniors,1.0,2.0,1.0,2.0,Ended
+4633213,72,2026-11-03T00:15:00Z,2026,Round,7227,878,Independiente Rivadavia,Banfield,3.0,1.0,3.0,1.0,Ended
+4633200,72,2026-11-05T18:00:00Z,2026,Round,7223,868,Aldosivi,River Plate,0.0,2.0,0.0,2.0,Ended
+4633199,72,2026-11-05T22:15:00Z,2026,Round,880,5783,Gimnasia La Plata,Belgrano,2.0,1.0,2.0,1.0,Ended
+4633201,72,2026-11-06T18:00:00Z,2026,Round,9051,876,Barracas Central,Racing Club,2.0,0.0,2.0,0.0,Ended
+4633206,72,2026-11-06T22:15:00Z,2026,Round,874,11940,Independiente,Riestra,2.0,1.0,2.0,1.0,Ended
+4633209,72,2026-11-06T22:15:00Z,2026,Round,7206,872,Union Santa Fe,Velez Sarsfield,2.0,0.0,2.0,0.0,Ended
+4633210,72,2026-11-06T22:15:00Z,2026,Round,865,7207,San Lorenzo,Platense,0.0,2.0,0.0,2.0,Ended
+4633202,72,2026-11-07T01:00:00Z,2026,Round,883,7117,Tigre,Sarmiento Junin,1.0,0.0,1.0,0.0,Ended
+4633204,72,2026-11-07T01:00:00Z,2026,Round,878,6152,Banfield,Atletico Tucuman,2.0,2.0,2.0,2.0,Ended
+4633207,72,2026-11-07T18:00:00Z,2026,Round,9274,867,Talleres Cordoba,Estudiantes de La Plata,1.0,1.0,1.0,1.0,Ended
+4633212,72,2026-11-07T18:00:00Z,2026,Round,11915,7227,Gimnasia Mendoza,Independiente Rivadavia,1.0,1.0,1.0,1.0,Ended
+4633198,72,2026-11-07T20:30:00Z,2026,Round,875,17405,Rosario Central,Estudiantes Rio Cuarto,2.0,0.0,2.0,0.0,Ended
+4633203,72,2026-11-07T20:30:00Z,2026,Round,871,884,Argentinos Juniors,Huracan,0.0,2.0,0.0,2.0,Ended
+4633205,72,2026-11-07T20:30:00Z,2026,Round,866,7217,Boca Juniors,Defensa Y Justicia,1.0,0.0,1.0,0.0,Ended
+4633208,72,2026-11-08T01:00:00Z,2026,Round,7272,877,Instituto AC Cordoba,Newell's Old Boys,2.0,2.0,2.0,2.0,Ended
+4633211,72,2026-11-08T22:30:00Z,2026,Round,14057,869,Central Cordoba SdE,Lanus,1.0,1.0,1.0,1.0,Ended
+4891700,72,2026-11-20T23:00:00Z,2026,Round,872,5783,Velez Sarsfield,Belgrano,2.0,2.0,1.0,1.0,After Penalties
+4891695,72,2026-11-21T18:00:00Z,2026,Round,7217,9051,Defensa Y Justicia,Barracas Central,0.0,1.0,0.0,1.0,Ended
+4891699,72,2026-11-21T20:00:00Z,2026,Round,871,874,Argentinos Juniors,Independiente,1.0,2.0,1.0,2.0,Ended
+4891696,72,2026-11-22T19:00:00Z,2026,Round,875,11915,Rosario Central,Gimnasia Mendoza,3.0,1.0,3.0,1.0,Ended
+4891701,72,2026-11-22T22:00:00Z,2026,Round,868,869,River Plate,Lanus,3.0,1.0,3.0,1.0,Ended
+4891702,72,2026-11-23T01:00:00Z,2026,Round,7272,884,Instituto AC Cordoba,Huracan,2.0,1.0,2.0,1.0,Ended
+4891697,72,2026-11-23T20:00:00Z,2026,Round,880,877,Gimnasia La Plata,Newell's Old Boys,4.0,2.0,2.0,2.0,After ET
+4891698,72,2026-11-26T00:00:00Z,2026,Round,866,7227,Boca Juniors,Independiente Rivadavia,2.0,0.0,2.0,0.0,Ended
+4898845,72,2026-11-28T23:00:00Z,2026,Round,872,874,Velez Sarsfield,Independiente,1.0,1.0,0.0,0.0,After Penalties
+4898938,72,2026-11-29T01:00:00Z,2026,Round,7272,868,Instituto AC Cordoba,River Plate,0.0,1.0,0.0,1.0,Ended
+4898855,72,2026-11-29T20:00:00Z,2026,Round,875,9051,Rosario Central,Barracas Central,2.0,2.0,2.0,2.0,After Penalties
+4901110,72,2026-11-29T23:30:00Z,2026,Round,866,880,Boca Juniors,Gimnasia La Plata,1.0,0.0,0.0,0.0,After ET
+4902897,72,2026-12-06T22:00:00Z,2026,Round,868,874,River Plate,Independiente,6.0,1.0,6.0,1.0,Ended
+4903261,72,2026-12-07T01:00:00Z,2026,Round,875,866,Rosario Central,Boca Juniors,2.0,0.0,2.0,0.0,Ended
+4907616,72,2026-12-12T22:00:00Z,2026,Round,875,868,Rosario Central,River Plate,0.0,0.0,0.0,0.0,After Penalties

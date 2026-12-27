@@ -1,0 +1,575 @@
+game_id,comp_id,fecha,temporada,ronda,home_id,away_id,home,away,hg,ag,hg90,ag90,estado
+4164523,136,2025-01-17T15:00:00Z,2024,Round,12427,21126,Unirea Slobozia,Sepsi,3.0,2.0,3.0,2.0,Ended
+4164524,136,2025-01-18T12:30:00Z,2024,Round,2057,2053,Universitatea Cluj,FC Buzău,2.0,1.0,2.0,1.0,Ended
+4163837,136,2025-01-18T17:30:00Z,2024,Round,2047,7707,Otelul Galati,Petrolul Ploiesti,0.0,0.0,0.0,0.0,Ended
+4163838,136,2025-01-19T16:00:00Z,2024,Round,12365,2040,FC Botosani,CFR Cluj,1.0,1.0,1.0,1.0,Ended
+4163842,136,2025-01-19T18:30:00Z,2024,Round,2048,2043,CS Universitatea Craiova,Dinamo Bucuresti,1.0,1.0,1.0,1.0,Ended
+4163839,136,2025-01-20T15:00:00Z,2024,Round,2052,2056,Farul Constanta,UTA Arad,1.0,1.0,1.0,1.0,Ended
+4163840,136,2025-01-20T18:00:00Z,2024,Round,2042,10004,Rapid Bucuresti,Poli Iasi,2.0,1.0,2.0,1.0,Ended
+4164526,136,2025-01-24T15:00:00Z,2024,Round,2053,12427,FC Buzău,Unirea Slobozia,3.0,0.0,3.0,0.0,Ended
+4163848,136,2025-01-24T18:00:00Z,2024,Round,2043,2057,Dinamo Bucuresti,Universitatea Cluj,0.0,0.0,0.0,0.0,Ended
+4163846,136,2025-01-25T18:00:00Z,2024,Round,2042,2048,Rapid Bucuresti,CS Universitatea Craiova,1.0,0.0,1.0,0.0,Ended
+4163844,136,2025-01-26T15:00:00Z,2024,Round,21126,2047,Sepsi,Otelul Galati,2.0,0.0,2.0,0.0,Ended
+4163847,136,2025-01-26T18:00:00Z,2024,Round,2056,2041,UTA Arad,FCSB,0.0,1.0,0.0,1.0,Ended
+4163843,136,2025-01-27T15:00:00Z,2024,Round,7707,12365,Petrolul Ploiesti,FC Botosani,3.0,1.0,3.0,1.0,Ended
+4163845,136,2025-01-27T18:00:00Z,2024,Round,2040,2052,CFR Cluj,Farul Constanta,3.0,1.0,3.0,1.0,Ended
+4164527,136,2025-01-31T18:00:00Z,2024,Round,12427,2043,Unirea Slobozia,Dinamo Bucuresti,1.0,3.0,1.0,3.0,Ended
+4163850,136,2025-02-01T12:30:00Z,2024,Round,12365,21126,FC Botosani,Sepsi,0.0,0.0,0.0,0.0,Ended
+4164525,136,2025-02-01T15:00:00Z,2024,Round,2047,2053,Otelul Galati,FC Buzău,2.0,1.0,2.0,1.0,Ended
+4163853,136,2025-02-01T18:00:00Z,2024,Round,2057,2042,Universitatea Cluj,Rapid Bucuresti,2.0,1.0,2.0,1.0,Ended
+4163856,136,2025-02-02T15:15:00Z,2024,Round,2048,10004,CS Universitatea Craiova,Poli Iasi,4.0,1.0,4.0,1.0,Ended
+4163852,136,2025-02-02T18:00:00Z,2024,Round,2041,2040,FCSB,CFR Cluj,1.0,1.0,1.0,1.0,Ended
+4163851,136,2025-02-03T18:00:00Z,2024,Round,2052,7707,Farul Constanta,Petrolul Ploiesti,2.0,1.0,2.0,1.0,Ended
+4164528,136,2025-02-04T14:00:00Z,2024,Round,2053,12365,FC Buzău,FC Botosani,0.0,2.0,0.0,2.0,Ended
+4164529,136,2025-02-04T16:00:00Z,2024,Round,2042,12427,Rapid Bucuresti,Unirea Slobozia,2.0,1.0,2.0,1.0,Ended
+4163857,136,2025-02-04T18:30:00Z,2024,Round,2043,2047,Dinamo Bucuresti,Otelul Galati,1.0,0.0,1.0,0.0,Ended
+4163859,136,2025-02-05T18:30:00Z,2024,Round,2048,2057,CS Universitatea Craiova,Universitatea Cluj,1.0,0.0,1.0,0.0,Ended
+4163862,136,2025-02-06T14:00:00Z,2024,Round,10004,2056,Poli Iasi,UTA Arad,0.0,1.0,0.0,1.0,Ended
+4163855,136,2025-02-06T16:00:00Z,2024,Round,21126,2052,Sepsi,Farul Constanta,1.0,0.0,1.0,0.0,Ended
+4163858,136,2025-02-06T18:30:00Z,2024,Round,7707,2041,Petrolul Ploiesti,FCSB,0.0,0.0,0.0,0.0,Ended
+4163863,136,2025-02-07T18:00:00Z,2024,Round,12365,2043,FC Botosani,Dinamo Bucuresti,1.0,1.0,1.0,1.0,Ended
+4164531,136,2025-02-08T14:00:00Z,2024,Round,12427,2048,Unirea Slobozia,CS Universitatea Craiova,0.0,1.0,0.0,1.0,Ended
+4163864,136,2025-02-08T17:00:00Z,2024,Round,2047,2042,Otelul Galati,Rapid Bucuresti,1.0,1.0,1.0,1.0,Ended
+4163867,136,2025-02-09T15:00:00Z,2024,Round,2057,10004,Universitatea Cluj,Poli Iasi,2.0,2.0,2.0,2.0,Ended
+4163861,136,2025-02-09T18:00:00Z,2024,Round,2041,21126,FCSB,Sepsi,3.0,0.0,3.0,0.0,Ended
+4164530,136,2025-02-10T15:00:00Z,2024,Round,2052,2053,Farul Constanta,FC Buzău,1.0,0.0,1.0,0.0,Ended
+4163866,136,2025-02-10T18:00:00Z,2024,Round,2056,2040,UTA Arad,CFR Cluj,1.0,4.0,1.0,4.0,Ended
+4163871,136,2025-02-14T18:00:00Z,2024,Round,2048,2047,CS Universitatea Craiova,Otelul Galati,2.0,1.0,2.0,1.0,Ended
+4163872,136,2025-02-15T13:00:00Z,2024,Round,7707,2056,Petrolul Ploiesti,UTA Arad,0.0,1.0,0.0,1.0,Ended
+4163868,136,2025-02-15T18:00:00Z,2024,Round,2043,2052,Dinamo Bucuresti,Farul Constanta,0.0,2.0,0.0,2.0,Ended
+4163873,136,2025-02-16T14:00:00Z,2024,Round,10004,2040,Poli Iasi,CFR Cluj,1.0,1.0,1.0,1.0,Ended
+4164532,136,2025-02-16T18:45:00Z,2024,Round,2053,2041,FC Buzău,FCSB,0.0,2.0,0.0,2.0,Ended
+4164533,136,2025-02-17T15:00:00Z,2024,Round,2057,12427,Universitatea Cluj,Unirea Slobozia,3.0,2.0,3.0,2.0,Ended
+4163869,136,2025-02-17T18:00:00Z,2024,Round,2042,12365,Rapid Bucuresti,FC Botosani,1.0,0.0,1.0,0.0,Ended
+4163876,136,2025-02-21T18:00:00Z,2024,Round,2047,2057,Otelul Galati,Universitatea Cluj,0.0,1.0,0.0,1.0,Ended
+4163877,136,2025-02-22T16:00:00Z,2024,Round,12365,2048,FC Botosani,CS Universitatea Craiova,2.0,2.0,2.0,2.0,Ended
+4163879,136,2025-02-22T18:30:00Z,2024,Round,2040,7707,CFR Cluj,Petrolul Ploiesti,2.0,0.0,2.0,0.0,Ended
+4164535,136,2025-02-23T13:00:00Z,2024,Round,12427,10004,Unirea Slobozia,Poli Iasi,0.0,0.0,0.0,0.0,Ended
+4163875,136,2025-02-23T18:00:00Z,2024,Round,2041,2043,FCSB,Dinamo Bucuresti,2.0,1.0,2.0,1.0,Ended
+4163874,136,2025-02-24T15:00:00Z,2024,Round,2056,21126,UTA Arad,Sepsi,1.0,2.0,1.0,2.0,Ended
+4163878,136,2025-02-24T18:00:00Z,2024,Round,2052,2042,Farul Constanta,Rapid Bucuresti,1.0,3.0,1.0,3.0,Ended
+4164536,136,2025-02-28T15:00:00Z,2024,Round,12427,2047,Unirea Slobozia,Otelul Galati,0.0,1.0,0.0,1.0,Ended
+4163880,136,2025-02-28T18:00:00Z,2024,Round,21126,2040,Sepsi,CFR Cluj,1.0,1.0,1.0,1.0,Ended
+4163883,136,2025-03-01T14:00:00Z,2024,Round,2057,12365,Universitatea Cluj,FC Botosani,0.0,1.0,0.0,1.0,Ended
+4163884,136,2025-03-01T17:00:00Z,2024,Round,2048,2052,CS Universitatea Craiova,Farul Constanta,1.0,0.0,1.0,0.0,Ended
+4163887,136,2025-03-02T13:00:00Z,2024,Round,10004,7707,Poli Iasi,Petrolul Ploiesti,1.0,0.0,1.0,0.0,Ended
+4163882,136,2025-03-02T18:00:00Z,2024,Round,2042,2041,Rapid Bucuresti,FCSB,0.0,0.0,0.0,0.0,Ended
+4164537,136,2025-03-03T15:00:00Z,2024,Round,2053,2056,FC Buzău,UTA Arad,1.0,1.0,1.0,1.0,Ended
+4163890,136,2025-03-07T15:00:00Z,2024,Round,2047,10004,Otelul Galati,Poli Iasi,2.0,3.0,2.0,3.0,Ended
+4163889,136,2025-03-07T18:00:00Z,2024,Round,2052,2057,Farul Constanta,Universitatea Cluj,1.0,1.0,1.0,1.0,Ended
+4163885,136,2025-03-08T16:00:00Z,2024,Round,7707,21126,Petrolul Ploiesti,Sepsi,1.0,0.0,1.0,0.0,Ended
+4164538,136,2025-03-09T13:00:00Z,2024,Round,2040,2053,CFR Cluj,FC Buzău,6.0,0.0,6.0,0.0,Ended
+4163888,136,2025-03-09T18:00:00Z,2024,Round,2041,2048,FCSB,CS Universitatea Craiova,1.0,0.0,1.0,0.0,Ended
+4164539,136,2025-03-10T15:00:00Z,2024,Round,12365,12427,FC Botosani,Unirea Slobozia,1.0,0.0,1.0,0.0,Ended
+4163886,136,2025-03-10T18:00:00Z,2024,Round,2056,2043,UTA Arad,Dinamo Bucuresti,0.0,2.0,0.0,2.0,Ended
+4395383,136,2025-03-14T15:00:00Z,2024,Round,7707,12365,Petrolul Ploiesti,FC Botosani,0.0,2.0,0.0,2.0,Ended
+4395022,136,2025-03-14T18:00:00Z,2024,Round,2048,2057,CS Universitatea Craiova,Universitatea Cluj,3.0,0.0,3.0,0.0,Ended
+4395382,136,2025-03-15T16:00:00Z,2024,Round,2052,10004,Farul Constanta,Poli Iasi,0.0,0.0,0.0,0.0,Ended
+4395025,136,2025-03-15T19:00:00Z,2024,Round,2040,2043,CFR Cluj,Dinamo Bucuresti,3.0,1.0,3.0,1.0,Ended
+4395380,136,2025-03-16T16:00:00Z,2024,Round,2056,2047,UTA Arad,Otelul Galati,2.0,0.0,2.0,0.0,Ended
+4395021,136,2025-03-16T19:00:00Z,2024,Round,2041,2042,FCSB,Rapid Bucuresti,3.0,3.0,3.0,3.0,Ended
+4395379,136,2025-03-17T18:00:00Z,2024,Round,21126,2053,Sepsi,FC Buzău,1.0,2.0,1.0,2.0,Ended
+4395375,136,2025-03-28T15:30:00Z,2024,Round,12427,7707,Unirea Slobozia,Petrolul Ploiesti,0.0,0.0,0.0,0.0,Ended
+4395377,136,2025-03-29T12:30:00Z,2024,Round,12365,2052,FC Botosani,Farul Constanta,4.0,3.0,4.0,3.0,Ended
+4395026,136,2025-03-29T18:00:00Z,2024,Round,2042,2048,Rapid Bucuresti,CS Universitatea Craiova,1.0,2.0,1.0,2.0,Ended
+4395376,136,2025-03-30T12:00:00Z,2024,Round,10004,2056,Poli Iasi,UTA Arad,4.0,0.0,4.0,0.0,Ended
+4395023,136,2025-03-30T17:30:00Z,2024,Round,2043,2041,Dinamo Bucuresti,FCSB,1.0,2.0,1.0,2.0,Ended
+4395378,136,2025-03-31T14:30:00Z,2024,Round,2053,2047,FC Buzău,Otelul Galati,0.0,2.0,0.0,2.0,Ended
+4395024,136,2025-03-31T17:30:00Z,2024,Round,2057,2040,Universitatea Cluj,CFR Cluj,1.0,0.0,1.0,0.0,Ended
+4395369,136,2025-04-04T14:30:00Z,2024,Round,2047,10004,Otelul Galati,Poli Iasi,1.0,0.0,1.0,0.0,Ended
+4395371,136,2025-04-04T17:30:00Z,2024,Round,7707,21126,Petrolul Ploiesti,Sepsi,2.0,1.0,2.0,1.0,Ended
+4395370,136,2025-04-05T13:45:00Z,2024,Round,2056,12365,UTA Arad,FC Botosani,1.0,0.0,1.0,0.0,Ended
+4395027,136,2025-04-05T18:15:00Z,2024,Round,2041,2057,FCSB,Universitatea Cluj,1.0,0.0,1.0,0.0,Ended
+4395029,136,2025-04-06T18:00:00Z,2024,Round,2042,2043,Rapid Bucuresti,Dinamo Bucuresti,1.0,0.0,1.0,0.0,Ended
+4395372,136,2025-04-07T14:30:00Z,2024,Round,2052,12427,Farul Constanta,Unirea Slobozia,1.0,1.0,1.0,1.0,Ended
+4395028,136,2025-04-07T17:30:00Z,2024,Round,2040,2048,CFR Cluj,CS Universitatea Craiova,2.0,0.0,2.0,0.0,Ended
+4395368,136,2025-04-11T14:30:00Z,2024,Round,2053,10004,FC Buzău,Poli Iasi,0.0,1.0,0.0,1.0,Ended
+4395365,136,2025-04-12T14:00:00Z,2024,Round,21126,2052,Sepsi,Farul Constanta,1.0,4.0,1.0,4.0,Ended
+4395031,136,2025-04-12T17:00:00Z,2024,Round,2057,2043,Universitatea Cluj,Dinamo Bucuresti,2.0,4.0,2.0,4.0,Ended
+4395366,136,2025-04-13T15:15:00Z,2024,Round,12427,2056,Unirea Slobozia,UTA Arad,2.0,1.0,2.0,1.0,Ended
+4395030,136,2025-04-13T18:00:00Z,2024,Round,2048,2041,CS Universitatea Craiova,FCSB,0.0,0.0,0.0,0.0,Ended
+4395367,136,2025-04-14T14:30:00Z,2024,Round,12365,2047,FC Botosani,Otelul Galati,0.0,1.0,0.0,1.0,Ended
+4395032,136,2025-04-14T17:30:00Z,2024,Round,2040,2042,CFR Cluj,Rapid Bucuresti,1.0,1.0,1.0,1.0,Ended
+4395360,136,2025-04-18T14:00:00Z,2024,Round,2047,12427,Otelul Galati,Unirea Slobozia,2.0,0.0,2.0,0.0,Ended
+4395362,136,2025-04-18T17:00:00Z,2024,Round,2056,21126,UTA Arad,Sepsi,1.0,1.0,1.0,1.0,Ended
+4395035,136,2025-04-19T17:00:00Z,2024,Round,2042,2057,Rapid Bucuresti,Universitatea Cluj,0.0,2.0,0.0,2.0,Ended
+4395359,136,2025-04-20T14:00:00Z,2024,Round,10004,12365,Poli Iasi,FC Botosani,3.0,0.0,3.0,0.0,Ended
+4395033,136,2025-04-20T17:00:00Z,2024,Round,2041,2040,FCSB,CFR Cluj,3.0,2.0,3.0,2.0,Ended
+4395363,136,2025-04-21T15:00:00Z,2024,Round,7707,2053,Petrolul Ploiesti,FC Buzău,4.0,0.0,4.0,0.0,Ended
+4395034,136,2025-04-21T18:00:00Z,2024,Round,2043,2048,Dinamo Bucuresti,CS Universitatea Craiova,0.0,2.0,0.0,2.0,Ended
+4395357,136,2025-04-25T15:45:00Z,2024,Round,12427,10004,Unirea Slobozia,Poli Iasi,1.0,1.0,1.0,1.0,Ended
+4395355,136,2025-04-25T18:00:00Z,2024,Round,21126,2047,Sepsi,Otelul Galati,0.0,3.0,0.0,3.0,Ended
+4395351,136,2025-04-26T17:00:00Z,2024,Round,2057,2048,Universitatea Cluj,CS Universitatea Craiova,2.0,1.0,2.0,1.0,Ended
+4395358,136,2025-04-27T11:30:00Z,2024,Round,2053,12365,FC Buzău,FC Botosani,0.0,2.0,0.0,2.0,Ended
+4395353,136,2025-04-27T18:00:00Z,2024,Round,2042,2041,Rapid Bucuresti,FCSB,1.0,2.0,1.0,2.0,Ended
+4395354,136,2025-04-28T15:00:00Z,2024,Round,7707,2052,Petrolul Ploiesti,Farul Constanta,0.0,1.0,0.0,1.0,Ended
+4395352,136,2025-04-28T18:00:00Z,2024,Round,2043,2040,Dinamo Bucuresti,CFR Cluj,1.0,1.0,1.0,1.0,Ended
+4395344,136,2025-05-02T14:30:00Z,2024,Round,10004,21126,Poli Iasi,Sepsi,0.0,0.0,0.0,0.0,Ended
+4395348,136,2025-05-02T17:30:00Z,2024,Round,2048,2042,CS Universitatea Craiova,Rapid Bucuresti,1.0,2.0,1.0,2.0,Ended
+4395343,136,2025-05-03T10:45:00Z,2024,Round,12365,12427,FC Botosani,Unirea Slobozia,1.0,1.0,1.0,1.0,Ended
+4395347,136,2025-05-03T15:15:00Z,2024,Round,2052,2053,Farul Constanta,FC Buzău,1.0,0.0,1.0,0.0,Ended
+4395349,136,2025-05-03T18:00:00Z,2024,Round,2040,2057,CFR Cluj,Universitatea Cluj,1.0,0.0,1.0,0.0,Ended
+4395346,136,2025-05-05T14:30:00Z,2024,Round,2056,7707,UTA Arad,Petrolul Ploiesti,2.0,0.0,2.0,0.0,Ended
+4395350,136,2025-05-05T17:30:00Z,2024,Round,2041,2043,FCSB,Dinamo Bucuresti,3.0,1.0,3.0,1.0,Ended
+4395339,136,2025-05-09T15:00:00Z,2024,Round,2053,12427,FC Buzău,Unirea Slobozia,0.0,3.0,0.0,3.0,Ended
+4395338,136,2025-05-09T18:00:00Z,2024,Round,21126,12365,Sepsi,FC Botosani,2.0,0.0,2.0,0.0,Ended
+4395337,136,2025-05-10T12:00:00Z,2024,Round,2052,2056,Farul Constanta,UTA Arad,1.0,2.0,1.0,2.0,Ended
+4395341,136,2025-05-10T17:30:00Z,2024,Round,2048,2040,CS Universitatea Craiova,CFR Cluj,2.0,2.0,2.0,2.0,Ended
+4395340,136,2025-05-11T17:30:00Z,2024,Round,2057,2041,Universitatea Cluj,FCSB,0.0,2.0,0.0,2.0,Ended
+4395336,136,2025-05-12T15:00:00Z,2024,Round,7707,2047,Petrolul Ploiesti,Otelul Galati,1.0,3.0,1.0,3.0,Ended
+4395342,136,2025-05-12T18:00:00Z,2024,Round,2043,2042,Dinamo Bucuresti,Rapid Bucuresti,0.0,0.0,0.0,0.0,Ended
+4395330,136,2025-05-16T15:00:00Z,2024,Round,2047,2052,Otelul Galati,Farul Constanta,0.0,0.0,0.0,0.0,Ended
+4395333,136,2025-05-16T18:00:00Z,2024,Round,2043,2057,Dinamo Bucuresti,Universitatea Cluj,1.0,3.0,1.0,3.0,Ended
+4395331,136,2025-05-17T11:00:00Z,2024,Round,2056,2053,UTA Arad,FC Buzău,0.0,0.0,0.0,0.0,Ended
+4395334,136,2025-05-17T17:00:00Z,2024,Round,2041,2048,FCSB,CS Universitatea Craiova,1.0,0.0,1.0,0.0,Ended
+4395329,136,2025-05-18T13:00:00Z,2024,Round,10004,7707,Poli Iasi,Petrolul Ploiesti,0.0,2.0,0.0,2.0,Ended
+4395327,136,2025-05-18T13:00:00Z,2024,Round,12427,21126,Unirea Slobozia,Sepsi,2.0,1.0,2.0,1.0,Ended
+4395332,136,2025-05-19T17:30:00Z,2024,Round,2042,2040,Rapid Bucuresti,CFR Cluj,1.0,4.0,1.0,4.0,Ended
+4395326,136,2025-05-23T17:30:00Z,2024,Round,2040,2041,CFR Cluj,FCSB,1.0,1.0,1.0,1.0,Ended
+4395324,136,2025-05-24T15:00:00Z,2024,Round,2057,2042,Universitatea Cluj,Rapid Bucuresti,2.0,2.0,2.0,2.0,Ended
+4395325,136,2025-05-24T18:00:00Z,2024,Round,2048,2043,CS Universitatea Craiova,Dinamo Bucuresti,2.0,1.0,2.0,1.0,Ended
+4433096,136,2025-05-25T12:00:00Z,2024,Round,10004,12932,Poli Iasi,FC Metaloglobus Bucharest,1.0,1.0,1.0,1.0,Ended
+4429587,136,2025-05-26T17:00:00Z,2024,Round,14432,12427,FC Voluntari,Unirea Slobozia,2.0,1.0,2.0,1.0,Ended
+4432985,136,2025-06-01T18:00:00Z,2024,Round,12932,10004,FC Metaloglobus Bucharest,Poli Iasi,1.0,0.0,1.0,0.0,Ended
+4429588,136,2025-06-02T17:00:00Z,2024,Round,12427,14432,Unirea Slobozia,FC Voluntari,1.0,0.0,1.0,0.0,After Penalties
+4460484,136,2025-07-11T16:00:00Z,2025,Round,12932,2057,FC Metaloglobus Bucharest,Universitatea Cluj,1.0,4.0,1.0,4.0,Ended
+4460490,136,2025-07-11T18:30:00Z,2025,Round,2060,2042,FC Arges Pitesti,Rapid Bucuresti,0.0,2.0,0.0,2.0,Ended
+4460485,136,2025-07-12T15:30:00Z,2025,Round,2056,2048,UTA Arad,CS Universitatea Craiova,3.0,3.0,3.0,3.0,Ended
+4460488,136,2025-07-13T15:30:00Z,2025,Round,2047,7707,Otelul Galati,Petrolul Ploiesti,0.0,0.0,0.0,0.0,Ended
+4460489,136,2025-07-13T18:30:00Z,2025,Round,2040,12427,CFR Cluj,Unirea Slobozia,2.0,1.0,2.0,1.0,Ended
+4460487,136,2025-07-14T16:00:00Z,2025,Round,12365,2052,FC Botosani,Farul Constanta,1.0,1.0,1.0,1.0,Ended
+4485883,136,2025-07-14T18:30:00Z,2025,Round,26249,2043,Csíkszereda Miercurea Ciuc,Dinamo Bucuresti,2.0,2.0,2.0,2.0,Ended
+4460497,136,2025-07-18T18:30:00Z,2025,Round,2048,2060,CS Universitatea Craiova,FC Arges Pitesti,3.0,1.0,3.0,1.0,Ended
+4460491,136,2025-07-19T15:30:00Z,2025,Round,2057,2056,Universitatea Cluj,UTA Arad,1.0,1.0,1.0,1.0,Ended
+4460493,136,2025-07-19T18:30:00Z,2025,Round,7707,2041,Petrolul Ploiesti,FCSB,0.0,1.0,0.0,1.0,Ended
+4460494,136,2025-07-20T15:30:00Z,2025,Round,2052,2047,Farul Constanta,Otelul Galati,3.0,2.0,3.0,2.0,Ended
+4460496,136,2025-07-20T18:30:00Z,2025,Round,2042,2040,Rapid Bucuresti,CFR Cluj,1.0,1.0,1.0,1.0,Ended
+4485856,136,2025-07-21T16:00:00Z,2025,Round,12427,26249,Unirea Slobozia,Csíkszereda Miercurea Ciuc,6.0,1.0,6.0,1.0,Ended
+4460495,136,2025-07-21T18:30:00Z,2025,Round,2043,12365,Dinamo Bucuresti,FC Botosani,0.0,0.0,0.0,0.0,Ended
+4460499,136,2025-07-25T16:45:00Z,2025,Round,12932,7707,FC Metaloglobus Bucharest,Petrolul Ploiesti,0.0,3.0,0.0,3.0,Ended
+4485855,136,2025-07-25T19:00:00Z,2025,Round,26249,2042,Csíkszereda Miercurea Ciuc,Rapid Bucuresti,0.0,2.0,0.0,2.0,Ended
+4460500,136,2025-07-26T18:30:00Z,2025,Round,2041,2052,FCSB,Farul Constanta,1.0,2.0,1.0,2.0,Ended
+4460503,136,2025-07-27T15:30:00Z,2025,Round,2040,2060,CFR Cluj,FC Arges Pitesti,0.0,2.0,0.0,2.0,Ended
+4460501,136,2025-07-27T18:30:00Z,2025,Round,2047,2043,Otelul Galati,Dinamo Bucuresti,2.0,1.0,2.0,1.0,Ended
+4460502,136,2025-07-28T16:00:00Z,2025,Round,12365,12427,FC Botosani,Unirea Slobozia,4.0,0.0,4.0,0.0,Ended
+4460504,136,2025-07-28T18:30:00Z,2025,Round,2048,2057,CS Universitatea Craiova,Universitatea Cluj,2.0,1.0,2.0,1.0,Ended
+4460506,136,2025-08-01T16:00:00Z,2025,Round,2052,12932,Farul Constanta,FC Metaloglobus Bucharest,2.0,1.0,2.0,1.0,Ended
+4460505,136,2025-08-01T18:30:00Z,2025,Round,7707,2056,Petrolul Ploiesti,UTA Arad,1.0,2.0,1.0,2.0,Ended
+4485854,136,2025-08-02T15:30:00Z,2025,Round,2060,26249,FC Arges Pitesti,Csíkszereda Miercurea Ciuc,3.0,1.0,3.0,1.0,Ended
+4460507,136,2025-08-02T18:30:00Z,2025,Round,2043,2041,Dinamo Bucuresti,FCSB,4.0,3.0,4.0,3.0,Ended
+4460511,136,2025-08-03T18:30:00Z,2025,Round,2040,2048,CFR Cluj,CS Universitatea Craiova,2.0,3.0,2.0,3.0,Ended
+4460508,136,2025-08-04T16:00:00Z,2025,Round,12427,2047,Unirea Slobozia,Otelul Galati,0.0,0.0,0.0,0.0,Ended
+4460509,136,2025-08-04T18:30:00Z,2025,Round,2042,12365,Rapid Bucuresti,FC Botosani,2.0,1.0,2.0,1.0,Ended
+4461089,136,2025-08-08T18:30:00Z,2025,Round,12932,2043,FC Metaloglobus Bucharest,Dinamo Bucuresti,0.0,1.0,0.0,1.0,Ended
+4461090,136,2025-08-09T15:30:00Z,2025,Round,2056,2052,UTA Arad,Farul Constanta,2.0,1.0,2.0,1.0,Ended
+4461085,136,2025-08-09T18:30:00Z,2025,Round,2057,7707,Universitatea Cluj,Petrolul Ploiesti,1.0,1.0,1.0,1.0,Ended
+4461088,136,2025-08-10T18:30:00Z,2025,Round,2041,12427,FCSB,Unirea Slobozia,0.0,1.0,0.0,1.0,Ended
+4461086,136,2025-08-11T16:00:00Z,2025,Round,12365,2060,FC Botosani,FC Arges Pitesti,3.0,1.0,3.0,1.0,Ended
+4461087,136,2025-08-11T18:30:00Z,2025,Round,2047,2042,Otelul Galati,Rapid Bucuresti,1.0,1.0,1.0,1.0,Ended
+4461082,136,2025-08-15T16:00:00Z,2025,Round,12427,12932,Unirea Slobozia,FC Metaloglobus Bucharest,2.0,1.0,2.0,1.0,Ended
+4461083,136,2025-08-15T18:30:00Z,2025,Round,2043,2056,Dinamo Bucuresti,UTA Arad,1.0,1.0,1.0,1.0,Ended
+4485858,136,2025-08-17T13:15:00Z,2025,Round,26249,2048,Csíkszereda Miercurea Ciuc,CS Universitatea Craiova,1.0,2.0,1.0,2.0,Ended
+4461079,136,2025-08-17T15:30:00Z,2025,Round,2040,12365,CFR Cluj,FC Botosani,3.0,3.0,3.0,3.0,Ended
+4461081,136,2025-08-17T18:30:00Z,2025,Round,2042,2041,Rapid Bucuresti,FCSB,2.0,2.0,2.0,2.0,Ended
+4461080,136,2025-08-18T16:00:00Z,2025,Round,2060,2047,FC Arges Pitesti,Otelul Galati,2.0,0.0,2.0,0.0,Ended
+4461078,136,2025-08-18T18:30:00Z,2025,Round,2052,2057,Farul Constanta,Universitatea Cluj,0.0,1.0,0.0,1.0,Ended
+4461076,136,2025-08-22T16:00:00Z,2025,Round,2056,12427,UTA Arad,Unirea Slobozia,1.0,1.0,1.0,1.0,Ended
+4461075,136,2025-08-22T18:30:00Z,2025,Round,12932,2042,FC Metaloglobus Bucharest,Rapid Bucuresti,1.0,2.0,1.0,2.0,Ended
+4485859,136,2025-08-23T15:45:00Z,2025,Round,12365,26249,FC Botosani,Csíkszereda Miercurea Ciuc,3.0,1.0,3.0,1.0,Ended
+4461073,136,2025-08-23T18:30:00Z,2025,Round,2057,2043,Universitatea Cluj,Dinamo Bucuresti,0.0,1.0,0.0,1.0,Ended
+4461072,136,2025-08-24T13:15:00Z,2025,Round,2047,2040,Otelul Galati,CFR Cluj,4.0,1.0,4.0,1.0,Ended
+4461070,136,2025-08-24T15:30:00Z,2025,Round,2048,7707,CS Universitatea Craiova,Petrolul Ploiesti,2.0,0.0,2.0,0.0,Ended
+4461074,136,2025-08-24T18:30:00Z,2025,Round,2041,2060,FCSB,FC Arges Pitesti,0.0,2.0,0.0,2.0,Ended
+4461069,136,2025-08-29T17:30:00Z,2025,Round,2042,2056,Rapid Bucuresti,UTA Arad,2.0,0.0,2.0,0.0,Ended
+4461067,136,2025-08-30T15:45:00Z,2025,Round,12427,2057,Unirea Slobozia,Universitatea Cluj,0.0,1.0,0.0,1.0,Ended
+4461068,136,2025-08-31T13:00:00Z,2025,Round,2060,12932,FC Arges Pitesti,FC Metaloglobus Bucharest,2.0,1.0,2.0,1.0,Ended
+4461062,136,2025-08-31T15:30:00Z,2025,Round,12365,2048,FC Botosani,CS Universitatea Craiova,1.0,1.0,1.0,1.0,Ended
+4461066,136,2025-08-31T18:30:00Z,2025,Round,2040,2041,CFR Cluj,FCSB,2.0,2.0,2.0,2.0,Ended
+4485860,136,2025-09-01T15:00:00Z,2025,Round,26249,2047,Csíkszereda Miercurea Ciuc,Otelul Galati,1.0,1.0,1.0,1.0,Ended
+4461064,136,2025-09-01T18:00:00Z,2025,Round,2052,7707,Farul Constanta,Petrolul Ploiesti,2.0,1.0,2.0,1.0,Ended
+4461061,136,2025-09-12T18:00:00Z,2025,Round,2057,2042,Universitatea Cluj,Rapid Bucuresti,0.0,0.0,0.0,0.0,Ended
+4461063,136,2025-09-13T13:00:00Z,2025,Round,2056,2060,UTA Arad,FC Arges Pitesti,3.0,3.0,3.0,3.0,Ended
+4461060,136,2025-09-13T18:30:00Z,2025,Round,12932,2040,FC Metaloglobus Bucharest,CFR Cluj,1.0,1.0,1.0,1.0,Ended
+4461057,136,2025-09-14T12:45:00Z,2025,Round,2047,12365,Otelul Galati,FC Botosani,0.0,1.0,0.0,1.0,Ended
+4461056,136,2025-09-14T15:00:00Z,2025,Round,2048,2052,CS Universitatea Craiova,Farul Constanta,2.0,0.0,2.0,0.0,Ended
+4485861,136,2025-09-14T18:00:00Z,2025,Round,26249,2041,Csíkszereda Miercurea Ciuc,FCSB,1.0,1.0,1.0,1.0,Ended
+4461058,136,2025-09-15T18:00:00Z,2025,Round,7707,2043,Petrolul Ploiesti,Dinamo Bucuresti,0.0,3.0,0.0,3.0,Ended
+4461050,136,2025-09-19T17:30:00Z,2025,Round,12365,2041,FC Botosani,FCSB,3.0,1.0,3.0,1.0,Ended
+4461054,136,2025-09-20T15:45:00Z,2025,Round,2060,2057,FC Arges Pitesti,Universitatea Cluj,1.0,0.0,1.0,0.0,Ended
+4461049,136,2025-09-20T18:00:00Z,2025,Round,2047,2048,Otelul Galati,CS Universitatea Craiova,1.0,0.0,1.0,0.0,Ended
+4461052,136,2025-09-21T13:00:00Z,2025,Round,12427,7707,Unirea Slobozia,Petrolul Ploiesti,1.0,0.0,1.0,0.0,Ended
+4461055,136,2025-09-21T15:15:00Z,2025,Round,2040,2056,CFR Cluj,UTA Arad,1.0,1.0,1.0,1.0,Ended
+4485862,136,2025-09-22T15:00:00Z,2025,Round,26249,12932,Csíkszereda Miercurea Ciuc,FC Metaloglobus Bucharest,2.0,2.0,2.0,2.0,Ended
+4461051,136,2025-09-22T18:00:00Z,2025,Round,2043,2052,Dinamo Bucuresti,Farul Constanta,1.0,1.0,1.0,1.0,Ended
+4461042,136,2025-09-26T18:00:00Z,2025,Round,2048,2043,CS Universitatea Craiova,Dinamo Bucuresti,2.0,2.0,2.0,2.0,Ended
+4485863,136,2025-09-27T12:00:00Z,2025,Round,2056,26249,UTA Arad,Csíkszereda Miercurea Ciuc,0.0,0.0,0.0,0.0,Ended
+4461046,136,2025-09-27T17:30:00Z,2025,Round,7707,2042,Petrolul Ploiesti,Rapid Bucuresti,0.0,1.0,0.0,1.0,Ended
+4461044,136,2025-09-28T14:30:00Z,2025,Round,2052,12427,Farul Constanta,Unirea Slobozia,1.0,1.0,1.0,1.0,Ended
+4461043,136,2025-09-28T17:30:00Z,2025,Round,2041,2047,FCSB,Otelul Galati,1.0,0.0,1.0,0.0,Ended
+4461045,136,2025-09-29T15:00:00Z,2025,Round,12932,12365,FC Metaloglobus Bucharest,FC Botosani,0.0,2.0,0.0,2.0,Ended
+4461048,136,2025-09-29T18:00:00Z,2025,Round,2057,2040,Universitatea Cluj,CFR Cluj,2.0,2.0,2.0,2.0,Ended
+4461036,136,2025-10-03T17:30:00Z,2025,Round,12427,2043,Unirea Slobozia,Dinamo Bucuresti,0.0,1.0,0.0,1.0,Ended
+4485864,136,2025-10-04T12:00:00Z,2025,Round,26249,2057,Csíkszereda Miercurea Ciuc,Universitatea Cluj,2.0,1.0,2.0,1.0,Ended
+4461039,136,2025-10-04T14:30:00Z,2025,Round,2060,7707,FC Arges Pitesti,Petrolul Ploiesti,0.0,1.0,0.0,1.0,Ended
+4461038,136,2025-10-04T17:30:00Z,2025,Round,2042,2052,Rapid Bucuresti,Farul Constanta,3.0,1.0,3.0,1.0,Ended
+4461035,136,2025-10-05T17:30:00Z,2025,Round,2041,2048,FCSB,CS Universitatea Craiova,1.0,0.0,1.0,0.0,Ended
+4461037,136,2025-10-06T14:30:00Z,2025,Round,2047,12932,Otelul Galati,FC Metaloglobus Bucharest,4.0,0.0,4.0,0.0,Ended
+4461041,136,2025-10-06T17:30:00Z,2025,Round,12365,2056,FC Botosani,UTA Arad,2.0,1.0,2.0,1.0,Ended
+4485857,136,2025-10-16T17:30:00Z,2025,Round,26249,2040,Csíkszereda Miercurea Ciuc,CFR Cluj,2.0,2.0,2.0,2.0,Ended
+4461031,136,2025-10-17T17:30:00Z,2025,Round,2052,2060,Farul Constanta,FC Arges Pitesti,0.0,0.0,0.0,0.0,Ended
+4461033,136,2025-10-18T12:00:00Z,2025,Round,2057,12365,Universitatea Cluj,FC Botosani,0.0,2.0,0.0,2.0,Ended
+4461028,136,2025-10-18T14:30:00Z,2025,Round,2048,12427,CS Universitatea Craiova,Unirea Slobozia,3.0,1.0,3.0,1.0,Ended
+4461029,136,2025-10-18T17:30:00Z,2025,Round,12932,2041,FC Metaloglobus Bucharest,FCSB,2.0,1.0,2.0,1.0,Ended
+4461034,136,2025-10-19T14:30:00Z,2025,Round,2056,2047,UTA Arad,Otelul Galati,0.0,4.0,0.0,4.0,Ended
+4461030,136,2025-10-19T17:30:00Z,2025,Round,2043,2042,Dinamo Bucuresti,Rapid Bucuresti,0.0,2.0,0.0,2.0,Ended
+4461032,136,2025-10-20T17:30:00Z,2025,Round,7707,2040,Petrolul Ploiesti,CFR Cluj,1.0,0.0,1.0,0.0,Ended
+4485866,136,2025-10-24T14:30:00Z,2025,Round,26249,7707,Csíkszereda Miercurea Ciuc,Petrolul Ploiesti,1.0,1.0,1.0,1.0,Ended
+4461023,136,2025-10-24T17:30:00Z,2025,Round,2060,2043,FC Arges Pitesti,Dinamo Bucuresti,1.0,1.0,1.0,1.0,Ended
+4461026,136,2025-10-25T13:00:00Z,2025,Round,2047,2057,Otelul Galati,Universitatea Cluj,1.0,2.0,1.0,2.0,Ended
+4461024,136,2025-10-25T18:00:00Z,2025,Round,2040,2052,CFR Cluj,Farul Constanta,0.0,2.0,0.0,2.0,Ended
+4461021,136,2025-10-26T12:00:00Z,2025,Round,12932,2048,FC Metaloglobus Bucharest,CS Universitatea Craiova,0.0,0.0,0.0,0.0,Ended
+4461027,136,2025-10-26T18:30:00Z,2025,Round,2041,2056,FCSB,UTA Arad,4.0,0.0,4.0,0.0,Ended
+4461022,136,2025-10-27T18:30:00Z,2025,Round,2042,12427,Rapid Bucuresti,Unirea Slobozia,4.0,1.0,4.0,1.0,Ended
+4461016,136,2025-10-31T18:30:00Z,2025,Round,2043,2040,Dinamo Bucuresti,CFR Cluj,2.0,1.0,2.0,1.0,Ended
+4461015,136,2025-11-01T15:30:00Z,2025,Round,12427,2060,Unirea Slobozia,FC Arges Pitesti,0.0,1.0,0.0,1.0,Ended
+4461019,136,2025-11-01T18:30:00Z,2025,Round,2057,2041,Universitatea Cluj,FCSB,0.0,2.0,0.0,2.0,Ended
+4461020,136,2025-11-02T13:30:00Z,2025,Round,2056,12932,UTA Arad,FC Metaloglobus Bucharest,2.0,0.0,2.0,0.0,Ended
+4461014,136,2025-11-02T18:30:00Z,2025,Round,2048,2042,CS Universitatea Craiova,Rapid Bucuresti,2.0,2.0,2.0,2.0,Ended
+4485867,136,2025-11-03T15:30:00Z,2025,Round,2052,26249,Farul Constanta,Csíkszereda Miercurea Ciuc,3.0,0.0,3.0,0.0,Ended
+4478726,136,2025-11-03T18:30:00Z,2025,Round,7707,12365,Petrolul Ploiesti,FC Botosani,0.0,0.0,0.0,0.0,Ended
+4461012,136,2025-11-07T16:00:00Z,2025,Round,2057,12932,Universitatea Cluj,FC Metaloglobus Bucharest,3.0,1.0,3.0,1.0,Ended
+4461009,136,2025-11-07T18:30:00Z,2025,Round,2052,12365,Farul Constanta,FC Botosani,2.0,0.0,2.0,0.0,Ended
+4461010,136,2025-11-08T12:30:00Z,2025,Round,7707,2047,Petrolul Ploiesti,Otelul Galati,0.0,0.0,0.0,0.0,Ended
+4485868,136,2025-11-08T15:30:00Z,2025,Round,2043,26249,Dinamo Bucuresti,Csíkszereda Miercurea Ciuc,4.0,0.0,4.0,0.0,Ended
+4461007,136,2025-11-08T18:30:00Z,2025,Round,2042,2060,Rapid Bucuresti,FC Arges Pitesti,2.0,0.0,2.0,0.0,Ended
+4461008,136,2025-11-09T12:30:00Z,2025,Round,12427,2040,Unirea Slobozia,CFR Cluj,0.0,1.0,0.0,1.0,Ended
+4461013,136,2025-11-09T15:30:00Z,2025,Round,2048,2056,CS Universitatea Craiova,UTA Arad,1.0,2.0,1.0,2.0,Ended
+4485869,136,2025-11-21T15:30:00Z,2025,Round,26249,12427,Csíkszereda Miercurea Ciuc,Unirea Slobozia,2.0,1.0,2.0,1.0,Ended
+4461000,136,2025-11-21T18:30:00Z,2025,Round,2060,2048,FC Arges Pitesti,CS Universitatea Craiova,1.0,2.0,1.0,2.0,Ended
+4461006,136,2025-11-22T13:00:00Z,2025,Round,2056,2057,UTA Arad,Universitatea Cluj,0.0,2.0,0.0,2.0,Ended
+4461004,136,2025-11-22T18:30:00Z,2025,Round,2041,7707,FCSB,Petrolul Ploiesti,1.0,1.0,1.0,1.0,Ended
+4461002,136,2025-11-23T15:30:00Z,2025,Round,2047,2052,Otelul Galati,Farul Constanta,2.0,2.0,2.0,2.0,Ended
+4461001,136,2025-11-23T18:30:00Z,2025,Round,2040,2042,CFR Cluj,Rapid Bucuresti,3.0,0.0,3.0,0.0,Ended
+4461003,136,2025-11-24T18:30:00Z,2025,Round,12365,2043,FC Botosani,Dinamo Bucuresti,1.0,1.0,1.0,1.0,Ended
+4485870,136,2025-11-28T18:30:00Z,2025,Round,2042,26249,Rapid Bucuresti,Csíkszereda Miercurea Ciuc,4.0,1.0,4.0,1.0,Ended
+4460994,136,2025-11-29T14:30:00Z,2025,Round,2060,2040,FC Arges Pitesti,CFR Cluj,3.0,0.0,3.0,0.0,Ended
+4460996,136,2025-11-29T18:45:00Z,2025,Round,2043,2047,Dinamo Bucuresti,Otelul Galati,1.0,0.0,1.0,0.0,Ended
+4460995,136,2025-11-30T15:30:00Z,2025,Round,12427,12365,Unirea Slobozia,FC Botosani,0.0,1.0,0.0,1.0,Ended
+4460997,136,2025-11-30T18:30:00Z,2025,Round,2052,2041,Farul Constanta,FCSB,1.0,2.0,1.0,2.0,Ended
+4460998,136,2025-12-01T14:00:00Z,2025,Round,7707,12932,Petrolul Ploiesti,FC Metaloglobus Bucharest,4.0,1.0,4.0,1.0,Ended
+4460993,136,2025-12-01T17:00:00Z,2025,Round,2057,2048,Universitatea Cluj,CS Universitatea Craiova,0.0,0.0,0.0,0.0,Ended
+4460989,136,2025-12-05T18:30:00Z,2025,Round,2047,12427,Otelul Galati,Unirea Slobozia,3.0,0.0,3.0,0.0,Ended
+4485871,136,2025-12-06T15:00:00Z,2025,Round,26249,2060,Csíkszereda Miercurea Ciuc,FC Arges Pitesti,0.0,2.0,0.0,2.0,Ended
+4460990,136,2025-12-06T18:30:00Z,2025,Round,2041,2043,FCSB,Dinamo Bucuresti,0.0,0.0,0.0,0.0,Ended
+4460991,136,2025-12-07T15:30:00Z,2025,Round,12932,2052,FC Metaloglobus Bucharest,Farul Constanta,2.0,1.0,2.0,1.0,Ended
+4460986,136,2025-12-07T18:30:00Z,2025,Round,2048,2040,CS Universitatea Craiova,CFR Cluj,1.0,1.0,1.0,1.0,Ended
+4460992,136,2025-12-08T15:30:00Z,2025,Round,2056,7707,UTA Arad,Petrolul Ploiesti,1.0,0.0,1.0,0.0,Ended
+4460988,136,2025-12-08T18:30:00Z,2025,Round,12365,2042,FC Botosani,Rapid Bucuresti,0.0,0.0,0.0,0.0,Ended
+4485872,136,2025-12-12T18:30:00Z,2025,Round,2040,26249,CFR Cluj,Csíkszereda Miercurea Ciuc,3.0,1.0,3.0,1.0,Ended
+4460981,136,2025-12-13T15:00:00Z,2025,Round,2060,12365,FC Arges Pitesti,FC Botosani,0.0,0.0,0.0,0.0,Ended
+4460982,136,2025-12-13T18:30:00Z,2025,Round,2042,2047,Rapid Bucuresti,Otelul Galati,0.0,2.0,0.0,2.0,Ended
+4460980,136,2025-12-14T13:30:00Z,2025,Round,7707,2057,Petrolul Ploiesti,Universitatea Cluj,0.0,1.0,0.0,1.0,Ended
+4460984,136,2025-12-14T15:45:00Z,2025,Round,2043,12932,Dinamo Bucuresti,FC Metaloglobus Bucharest,4.0,0.0,4.0,0.0,Ended
+4460985,136,2025-12-15T15:30:00Z,2025,Round,2052,2056,Farul Constanta,UTA Arad,1.0,1.0,1.0,1.0,Ended
+4460983,136,2025-12-15T18:30:00Z,2025,Round,12427,2041,Unirea Slobozia,FCSB,0.0,2.0,0.0,2.0,Ended
+4460973,136,2025-12-19T18:00:00Z,2025,Round,12365,2040,FC Botosani,CFR Cluj,0.0,1.0,0.0,1.0,Ended
+4460977,136,2025-12-20T12:30:00Z,2025,Round,12932,12427,FC Metaloglobus Bucharest,Unirea Slobozia,2.0,3.0,2.0,3.0,Ended
+4460975,136,2025-12-20T15:00:00Z,2025,Round,2047,2060,Otelul Galati,FC Arges Pitesti,2.0,1.0,2.0,1.0,Ended
+4460978,136,2025-12-20T18:00:00Z,2025,Round,2056,2043,UTA Arad,Dinamo Bucuresti,2.0,0.0,2.0,0.0,Ended
+4460974,136,2025-12-21T14:30:00Z,2025,Round,2057,2052,Universitatea Cluj,Farul Constanta,1.0,0.0,1.0,0.0,Ended
+4460976,136,2025-12-21T18:00:00Z,2025,Round,2041,2042,FCSB,Rapid Bucuresti,2.0,1.0,2.0,1.0,Ended
+4485873,136,2025-12-22T18:00:00Z,2025,Round,2048,26249,CS Universitatea Craiova,Csíkszereda Miercurea Ciuc,5.0,0.0,5.0,0.0,Ended
+4460969,136,2026-01-16T18:00:00Z,2025,Round,2060,2041,FC Arges Pitesti,FCSB,1.0,0.0,1.0,0.0,Ended
+4460971,136,2026-01-17T11:00:00Z,2025,Round,12427,2056,Unirea Slobozia,UTA Arad,1.0,3.0,1.0,3.0,Ended
+4460970,136,2026-01-17T18:00:00Z,2025,Round,2042,12932,Rapid Bucuresti,FC Metaloglobus Bucharest,1.0,0.0,1.0,0.0,Ended
+4485874,136,2026-01-18T13:30:00Z,2025,Round,26249,12365,Csíkszereda Miercurea Ciuc,FC Botosani,1.0,0.0,1.0,0.0,Ended
+4460967,136,2026-01-18T15:45:00Z,2025,Round,2040,2047,CFR Cluj,Otelul Galati,1.0,0.0,1.0,0.0,Ended
+4460968,136,2026-01-18T18:30:00Z,2025,Round,2043,2057,Dinamo Bucuresti,Universitatea Cluj,1.0,0.0,1.0,0.0,Ended
+4460965,136,2026-01-19T18:00:00Z,2025,Round,7707,2048,Petrolul Ploiesti,CS Universitatea Craiova,0.0,4.0,0.0,4.0,Ended
+4460963,136,2026-01-23T15:00:00Z,2025,Round,12932,2060,FC Metaloglobus Bucharest,FC Arges Pitesti,0.0,2.0,0.0,2.0,Ended
+4460962,136,2026-01-24T15:00:00Z,2025,Round,2057,12427,Universitatea Cluj,Unirea Slobozia,1.0,0.0,1.0,0.0,Ended
+4460958,136,2026-01-24T18:00:00Z,2025,Round,2048,12365,CS Universitatea Craiova,FC Botosani,2.0,0.0,2.0,0.0,Ended
+4460959,136,2026-01-25T12:30:00Z,2025,Round,7707,2052,Petrolul Ploiesti,Farul Constanta,0.0,1.0,0.0,1.0,Ended
+4460961,136,2026-01-25T18:00:00Z,2025,Round,2041,2040,FCSB,CFR Cluj,1.0,4.0,1.0,4.0,Ended
+4485875,136,2026-01-26T15:00:00Z,2025,Round,2047,26249,Otelul Galati,Csíkszereda Miercurea Ciuc,3.0,0.0,3.0,0.0,Ended
+4460964,136,2026-01-26T18:00:00Z,2025,Round,2056,2042,UTA Arad,Rapid Bucuresti,1.0,2.0,1.0,2.0,Ended
+4460955,136,2026-01-30T15:00:00Z,2025,Round,2040,12932,CFR Cluj,FC Metaloglobus Bucharest,4.0,2.0,4.0,2.0,Ended
+4460953,136,2026-01-30T18:00:00Z,2025,Round,2043,7707,Dinamo Bucuresti,Petrolul Ploiesti,1.0,1.0,1.0,1.0,Ended
+4460957,136,2026-01-31T15:00:00Z,2025,Round,2060,2056,FC Arges Pitesti,UTA Arad,0.0,1.0,0.0,1.0,Ended
+4460956,136,2026-01-31T18:00:00Z,2025,Round,2042,2057,Rapid Bucuresti,Universitatea Cluj,0.0,2.0,0.0,2.0,Ended
+4460951,136,2026-02-01T15:15:00Z,2025,Round,2052,2048,Farul Constanta,CS Universitatea Craiova,4.0,1.0,4.0,1.0,Ended
+4485876,136,2026-02-01T18:00:00Z,2025,Round,2041,26249,FCSB,Csíkszereda Miercurea Ciuc,1.0,0.0,1.0,0.0,Ended
+4460952,136,2026-02-02T18:00:00Z,2025,Round,12365,2047,FC Botosani,Otelul Galati,0.0,0.0,0.0,0.0,Ended
+4460947,136,2026-02-03T14:00:00Z,2025,Round,7707,12427,Petrolul Ploiesti,Unirea Slobozia,1.0,0.0,1.0,0.0,Ended
+4460948,136,2026-02-03T16:00:00Z,2025,Round,2057,2060,Universitatea Cluj,FC Arges Pitesti,3.0,1.0,3.0,1.0,Ended
+4485877,136,2026-02-04T14:00:00Z,2025,Round,12932,26249,FC Metaloglobus Bucharest,Csíkszereda Miercurea Ciuc,0.0,1.0,0.0,1.0,Ended
+4460950,136,2026-02-04T16:00:00Z,2025,Round,2056,2040,UTA Arad,CFR Cluj,0.0,1.0,0.0,1.0,Ended
+4460945,136,2026-02-04T18:30:00Z,2025,Round,2052,2043,Farul Constanta,Dinamo Bucuresti,2.0,3.0,2.0,3.0,Ended
+4460944,136,2026-02-05T16:00:00Z,2025,Round,2048,2047,CS Universitatea Craiova,Otelul Galati,1.0,0.0,1.0,0.0,Ended
+4460946,136,2026-02-05T18:30:00Z,2025,Round,2041,12365,FCSB,FC Botosani,2.0,1.0,2.0,1.0,Ended
+4460941,136,2026-02-06T18:00:00Z,2025,Round,2042,7707,Rapid Bucuresti,Petrolul Ploiesti,1.0,1.0,1.0,1.0,Ended
+4460939,136,2026-02-07T11:00:00Z,2025,Round,12427,2052,Unirea Slobozia,Farul Constanta,2.0,1.0,2.0,1.0,Ended
+4485878,136,2026-02-07T13:00:00Z,2025,Round,26249,2056,Csíkszereda Miercurea Ciuc,UTA Arad,2.0,0.0,2.0,0.0,Ended
+4460943,136,2026-02-07T18:00:00Z,2025,Round,2040,2057,CFR Cluj,Universitatea Cluj,3.0,2.0,3.0,2.0,Ended
+4460940,136,2026-02-08T15:00:00Z,2025,Round,12365,12932,FC Botosani,FC Metaloglobus Bucharest,3.0,0.0,3.0,0.0,Ended
+4460938,136,2026-02-08T18:00:00Z,2025,Round,2047,2041,Otelul Galati,FCSB,1.0,4.0,1.0,4.0,Ended
+4460937,136,2026-02-09T18:00:00Z,2025,Round,2043,2048,Dinamo Bucuresti,CS Universitatea Craiova,1.0,1.0,1.0,1.0,Ended
+4460934,136,2026-02-13T18:00:00Z,2025,Round,7707,2060,Petrolul Ploiesti,FC Arges Pitesti,2.0,1.0,2.0,1.0,Ended
+4460932,136,2026-02-14T12:30:00Z,2025,Round,12932,2047,FC Metaloglobus Bucharest,Otelul Galati,0.0,1.0,0.0,1.0,Ended
+4485879,136,2026-02-14T17:00:00Z,2025,Round,2057,26249,Universitatea Cluj,Csíkszereda Miercurea Ciuc,4.0,1.0,4.0,1.0,Ended
+4460936,136,2026-02-15T12:00:00Z,2025,Round,2056,12365,UTA Arad,FC Botosani,2.0,1.0,2.0,1.0,Ended
+4460933,136,2026-02-15T15:00:00Z,2025,Round,2052,2042,Farul Constanta,Rapid Bucuresti,3.0,1.0,3.0,1.0,Ended
+4460930,136,2026-02-15T18:00:00Z,2025,Round,2048,2041,CS Universitatea Craiova,FCSB,1.0,0.0,1.0,0.0,Ended
+4460931,136,2026-02-16T18:00:00Z,2025,Round,2043,12427,Dinamo Bucuresti,Unirea Slobozia,1.0,0.0,1.0,0.0,Ended
+4460929,136,2026-02-20T15:00:00Z,2025,Round,2047,2056,Otelul Galati,UTA Arad,2.0,2.0,2.0,2.0,Ended
+4460928,136,2026-02-20T18:00:00Z,2025,Round,12365,2057,FC Botosani,Universitatea Cluj,1.0,3.0,1.0,3.0,Ended
+4460925,136,2026-02-21T16:00:00Z,2025,Round,2040,7707,CFR Cluj,Petrolul Ploiesti,2.0,1.0,2.0,1.0,Ended
+4460926,136,2026-02-21T18:30:00Z,2025,Round,2042,2043,Rapid Bucuresti,Dinamo Bucuresti,2.0,1.0,2.0,1.0,Ended
+4460927,136,2026-02-22T13:00:00Z,2025,Round,2060,2052,FC Arges Pitesti,Farul Constanta,1.0,0.0,1.0,0.0,Ended
+4460923,136,2026-02-22T18:00:00Z,2025,Round,12427,2048,Unirea Slobozia,CS Universitatea Craiova,0.0,3.0,0.0,3.0,Ended
+4460924,136,2026-02-23T18:00:00Z,2025,Round,2041,12932,FCSB,FC Metaloglobus Bucharest,4.0,1.0,4.0,1.0,Ended
+4460921,136,2026-02-27T18:00:00Z,2025,Round,2057,2047,Universitatea Cluj,Otelul Galati,4.0,0.0,4.0,0.0,Ended
+4460916,136,2026-02-28T13:00:00Z,2025,Round,2048,12932,CS Universitatea Craiova,FC Metaloglobus Bucharest,2.0,1.0,2.0,1.0,Ended
+4460919,136,2026-02-28T18:00:00Z,2025,Round,2052,2040,Farul Constanta,CFR Cluj,1.0,2.0,1.0,2.0,Ended
+4485881,136,2026-03-01T13:45:00Z,2025,Round,7707,26249,Petrolul Ploiesti,Csíkszereda Miercurea Ciuc,1.0,1.0,1.0,1.0,Ended
+4460918,136,2026-03-01T16:00:00Z,2025,Round,2043,2060,Dinamo Bucuresti,FC Arges Pitesti,0.0,1.0,0.0,1.0,Ended
+4460922,136,2026-03-01T19:00:00Z,2025,Round,2056,2041,UTA Arad,FCSB,2.0,4.0,2.0,4.0,Ended
+4460917,136,2026-03-02T17:30:00Z,2025,Round,12427,2042,Unirea Slobozia,Rapid Bucuresti,1.0,2.0,1.0,2.0,Ended
+4485882,136,2026-03-06T17:30:00Z,2025,Round,26249,2052,Csíkszereda Miercurea Ciuc,Farul Constanta,1.0,0.0,1.0,0.0,Ended
+4460915,136,2026-03-07T12:30:00Z,2025,Round,12932,2056,FC Metaloglobus Bucharest,UTA Arad,2.0,2.0,2.0,2.0,Ended
+4460912,136,2026-03-07T15:00:00Z,2025,Round,12365,7707,FC Botosani,Petrolul Ploiesti,0.0,1.0,0.0,1.0,Ended
+4460914,136,2026-03-07T18:00:00Z,2025,Round,2041,2057,FCSB,Universitatea Cluj,1.0,3.0,1.0,3.0,Ended
+4460911,136,2026-03-08T15:00:00Z,2025,Round,2060,12427,FC Arges Pitesti,Unirea Slobozia,0.0,0.0,0.0,0.0,Ended
+4460910,136,2026-03-08T18:00:00Z,2025,Round,2042,2048,Rapid Bucuresti,CS Universitatea Craiova,1.0,1.0,1.0,1.0,Ended
+4460909,136,2026-03-09T18:00:00Z,2025,Round,2040,2043,CFR Cluj,Dinamo Bucuresti,2.0,0.0,2.0,0.0,Ended
+4685333,136,2026-03-13T18:30:00Z,2025,Round,2048,2060,CS Universitatea Craiova,FC Arges Pitesti,0.0,1.0,0.0,1.0,Ended
+4685334,136,2026-03-14T16:15:00Z,2025,Round,2047,26249,Otelul Galati,Csíkszereda Miercurea Ciuc,2.0,3.0,2.0,3.0,Ended
+4685337,136,2026-03-14T19:00:00Z,2025,Round,2042,2043,Rapid Bucuresti,Dinamo Bucuresti,3.0,2.0,3.0,2.0,Ended
+4685335,136,2026-03-15T13:00:00Z,2025,Round,2052,7707,Farul Constanta,Petrolul Ploiesti,2.0,0.0,2.0,0.0,Ended
+4685332,136,2026-03-15T18:30:00Z,2025,Round,2041,12932,FCSB,FC Metaloglobus Bucharest,0.0,0.0,0.0,0.0,Ended
+4685338,136,2026-03-16T15:30:00Z,2025,Round,12365,12427,FC Botosani,Unirea Slobozia,3.0,2.0,3.0,2.0,Ended
+4685339,136,2026-03-16T18:30:00Z,2025,Round,2057,2040,Universitatea Cluj,CFR Cluj,2.0,1.0,2.0,1.0,Ended
+4685340,136,2026-03-19T18:30:00Z,2025,Round,2043,2048,Dinamo Bucuresti,CS Universitatea Craiova,0.0,1.0,0.0,1.0,Ended
+4685342,136,2026-03-20T17:00:00Z,2025,Round,2041,2056,FCSB,UTA Arad,1.0,0.0,1.0,0.0,Ended
+4685341,136,2026-03-20T19:45:00Z,2025,Round,2040,2042,CFR Cluj,Rapid Bucuresti,1.0,0.0,1.0,0.0,Ended
+4685347,136,2026-03-21T13:00:00Z,2025,Round,12932,7707,FC Metaloglobus Bucharest,Petrolul Ploiesti,1.0,0.0,1.0,0.0,Ended
+4685346,136,2026-03-21T15:30:00Z,2025,Round,26249,2052,Csíkszereda Miercurea Ciuc,Farul Constanta,1.0,1.0,1.0,1.0,Ended
+4685343,136,2026-03-21T18:30:00Z,2025,Round,2060,2057,FC Arges Pitesti,Universitatea Cluj,0.0,1.0,0.0,1.0,Ended
+4685345,136,2026-03-23T18:30:00Z,2025,Round,12427,2047,Unirea Slobozia,Otelul Galati,2.0,1.0,2.0,1.0,Ended
+4685351,136,2026-04-03T17:30:00Z,2025,Round,12365,2041,FC Botosani,FCSB,3.0,2.0,3.0,2.0,Ended
+4685350,136,2026-04-04T16:30:00Z,2025,Round,2060,2043,FC Arges Pitesti,Dinamo Bucuresti,1.0,1.0,1.0,1.0,Ended
+4685352,136,2026-04-05T12:00:00Z,2025,Round,2056,12932,UTA Arad,FC Metaloglobus Bucharest,5.0,1.0,5.0,1.0,Ended
+4685355,136,2026-04-05T14:30:00Z,2025,Round,2052,12427,Farul Constanta,Unirea Slobozia,0.0,1.0,0.0,1.0,Ended
+4685349,136,2026-04-05T17:30:00Z,2025,Round,2042,2057,Rapid Bucuresti,Universitatea Cluj,1.0,2.0,1.0,2.0,Ended
+4685354,136,2026-04-06T14:30:00Z,2025,Round,7707,26249,Petrolul Ploiesti,Csíkszereda Miercurea Ciuc,2.0,0.0,2.0,0.0,Ended
+4685348,136,2026-04-06T17:30:00Z,2025,Round,2048,2040,CS Universitatea Craiova,CFR Cluj,2.0,0.0,2.0,0.0,Ended
+4685360,136,2026-04-11T14:15:00Z,2025,Round,2056,12365,UTA Arad,FC Botosani,3.0,1.0,3.0,1.0,Ended
+4685359,136,2026-04-11T17:00:00Z,2025,Round,2041,2047,FCSB,Otelul Galati,4.0,0.0,4.0,0.0,Ended
+4685362,136,2026-04-12T15:15:00Z,2025,Round,12427,7707,Unirea Slobozia,Petrolul Ploiesti,1.0,2.0,1.0,2.0,Ended
+4685357,136,2026-04-12T18:00:00Z,2025,Round,2040,2043,CFR Cluj,Dinamo Bucuresti,1.0,1.0,1.0,1.0,Ended
+4685363,136,2026-04-13T12:30:00Z,2025,Round,12932,26249,FC Metaloglobus Bucharest,Csíkszereda Miercurea Ciuc,0.0,1.0,0.0,1.0,Ended
+4685358,136,2026-04-13T15:30:00Z,2025,Round,2042,2060,Rapid Bucuresti,FC Arges Pitesti,0.0,0.0,0.0,0.0,Ended
+4685356,136,2026-04-13T18:30:00Z,2025,Round,2057,2048,Universitatea Cluj,CS Universitatea Craiova,4.0,0.0,4.0,0.0,Ended
+4685368,136,2026-04-17T14:30:00Z,2025,Round,2047,2056,Otelul Galati,UTA Arad,1.0,0.0,1.0,0.0,Ended
+4685366,136,2026-04-17T17:30:00Z,2025,Round,2060,2040,FC Arges Pitesti,CFR Cluj,0.0,1.0,0.0,1.0,Ended
+4685371,136,2026-04-18T11:30:00Z,2025,Round,26249,12427,Csíkszereda Miercurea Ciuc,Unirea Slobozia,3.0,2.0,3.0,2.0,Ended
+4685365,136,2026-04-18T18:00:00Z,2025,Round,2043,2057,Dinamo Bucuresti,Universitatea Cluj,2.0,1.0,2.0,1.0,Ended
+4685364,136,2026-04-19T18:00:00Z,2025,Round,2048,2042,CS Universitatea Craiova,Rapid Bucuresti,1.0,0.0,1.0,0.0,Ended
+4685369,136,2026-04-20T14:30:00Z,2025,Round,12365,12932,FC Botosani,FC Metaloglobus Bucharest,3.0,2.0,3.0,2.0,Ended
+4685367,136,2026-04-20T17:30:00Z,2025,Round,2052,2041,Farul Constanta,FCSB,2.0,3.0,2.0,3.0,Ended
+4685428,136,2026-04-24T17:30:00Z,2025,Round,2041,7707,FCSB,Petrolul Ploiesti,3.0,1.0,3.0,1.0,Ended
+4685427,136,2026-04-25T12:00:00Z,2025,Round,12365,2047,FC Botosani,Otelul Galati,1.0,1.0,1.0,1.0,Ended
+4685429,136,2026-04-25T17:30:00Z,2025,Round,2040,2057,CFR Cluj,Universitatea Cluj,1.0,0.0,1.0,0.0,Ended
+4685426,136,2026-04-26T11:00:00Z,2025,Round,2056,2052,UTA Arad,Farul Constanta,0.0,0.0,0.0,0.0,Ended
+4685430,136,2026-04-26T18:00:00Z,2025,Round,2043,2042,Dinamo Bucuresti,Rapid Bucuresti,3.0,1.0,3.0,1.0,Ended
+4685424,136,2026-04-27T14:30:00Z,2025,Round,12932,12427,FC Metaloglobus Bucharest,Unirea Slobozia,1.0,1.0,1.0,1.0,Ended
+4685431,136,2026-04-27T17:30:00Z,2025,Round,2060,2048,FC Arges Pitesti,CS Universitatea Craiova,0.0,1.0,0.0,1.0,Ended
+4685419,136,2026-05-01T17:30:00Z,2025,Round,26249,2041,Csíkszereda Miercurea Ciuc,FCSB,1.0,0.0,1.0,0.0,Ended
+4685416,136,2026-05-02T12:00:00Z,2025,Round,2047,12932,Otelul Galati,FC Metaloglobus Bucharest,2.0,2.0,2.0,2.0,Ended
+4685418,136,2026-05-02T14:30:00Z,2025,Round,2052,12365,Farul Constanta,FC Botosani,1.0,1.0,1.0,1.0,Ended
+4685421,136,2026-05-02T17:30:00Z,2025,Round,2057,2060,Universitatea Cluj,FC Arges Pitesti,1.0,0.0,1.0,0.0,Ended
+4685420,136,2026-05-03T15:15:00Z,2025,Round,7707,2056,Petrolul Ploiesti,UTA Arad,1.0,1.0,1.0,1.0,Ended
+4685423,136,2026-05-03T18:00:00Z,2025,Round,2048,2043,CS Universitatea Craiova,Dinamo Bucuresti,2.0,1.0,2.0,1.0,Ended
+4685422,136,2026-05-04T17:30:00Z,2025,Round,2042,2040,Rapid Bucuresti,CFR Cluj,1.0,2.0,1.0,2.0,Ended
+4685411,136,2026-05-08T15:00:00Z,2025,Round,2056,26249,UTA Arad,Csíkszereda Miercurea Ciuc,1.0,0.0,1.0,0.0,Ended
+4685417,136,2026-05-08T18:00:00Z,2025,Round,2040,2048,CFR Cluj,CS Universitatea Craiova,0.0,0.0,0.0,0.0,Ended
+4685410,136,2026-05-09T15:00:00Z,2025,Round,2047,2052,Otelul Galati,Farul Constanta,3.0,2.0,3.0,2.0,Ended
+4685414,136,2026-05-09T18:00:00Z,2025,Round,2057,2042,Universitatea Cluj,Rapid Bucuresti,1.0,0.0,1.0,0.0,Ended
+4685409,136,2026-05-10T13:00:00Z,2025,Round,12365,7707,FC Botosani,Petrolul Ploiesti,1.0,1.0,1.0,1.0,Ended
+4685413,136,2026-05-10T16:00:00Z,2025,Round,2043,2060,Dinamo Bucuresti,FC Arges Pitesti,2.0,1.0,2.0,1.0,Ended
+4685412,136,2026-05-11T18:00:00Z,2025,Round,2041,12427,FCSB,Unirea Slobozia,0.0,0.0,0.0,0.0,Ended
+4685404,136,2026-05-15T17:30:00Z,2025,Round,2060,2042,FC Arges Pitesti,Rapid Bucuresti,2.0,2.0,2.0,2.0,Ended
+4685400,136,2026-05-16T15:30:00Z,2025,Round,26249,12365,Csíkszereda Miercurea Ciuc,FC Botosani,2.0,0.0,2.0,0.0,Ended
+4685405,136,2026-05-16T18:00:00Z,2025,Round,2043,2040,Dinamo Bucuresti,CFR Cluj,0.0,0.0,0.0,0.0,Ended
+4685407,136,2026-05-17T17:30:00Z,2025,Round,2048,2057,CS Universitatea Craiova,Universitatea Cluj,5.0,0.0,5.0,0.0,Ended
+4685403,136,2026-05-18T17:30:00Z,2025,Round,12427,2056,Unirea Slobozia,UTA Arad,0.0,1.0,0.0,1.0,Ended
+4685194,136,2026-05-18T17:30:00Z,2025,Round,2052,12932,Farul Constanta,FC Metaloglobus Bucharest,0.0,1.0,0.0,1.0,Ended
+4685399,136,2026-05-18T17:30:00Z,2025,Round,7707,2047,Petrolul Ploiesti,Otelul Galati,1.0,5.0,1.0,5.0,Ended
+4685402,136,2026-05-22T17:30:00Z,2025,Round,2040,2060,CFR Cluj,FC Arges Pitesti,1.0,1.0,1.0,1.0,Ended
+4718981,136,2026-05-23T14:30:00Z,2025,Round,12581,2052,CF Chindia Targoviste,Farul Constanta,3.0,3.0,3.0,3.0,Ended
+4685398,136,2026-05-23T17:30:00Z,2025,Round,2057,2043,Universitatea Cluj,Dinamo Bucuresti,1.0,1.0,1.0,1.0,Ended
+4885806,136,2026-05-24T14:30:00Z,2025,Round,12364,14432,CSM Satu Mare,FC Voluntari,,,,,Ended
+4716335,136,2026-05-24T17:30:00Z,2025,Round,2041,12365,FCSB,FC Botosani,4.0,3.0,3.0,3.0,After ET
+4685401,136,2026-05-25T17:30:00Z,2025,Round,2042,2048,Rapid Bucuresti,CS Universitatea Craiova,0.0,0.0,0.0,0.0,Ended
+4726611,136,2026-05-29T17:30:00Z,2025,Round,2043,2041,Dinamo Bucuresti,FCSB,1.0,2.0,1.0,1.0,After ET
+4718980,136,2026-05-31T17:30:00Z,2025,Round,2052,12581,Farul Constanta,CF Chindia Targoviste,1.0,1.0,1.0,1.0,After Penalties
+4885805,136,2026-06-01T17:30:00Z,2025,Round,14432,12364,FC Voluntari,CSM Satu Mare,,,,,Ended
+4748506,136,2026-07-17T15:30:00Z,2026,Round,14432,12365,FC Voluntari,FC Botosani,2.0,2.0,2.0,2.0,Ended
+4748510,136,2026-07-17T18:30:00Z,2026,Round,2041,2060,FCSB,FC Arges Pitesti,2.0,0.0,2.0,0.0,Ended
+4748511,136,2026-07-18T15:30:00Z,2026,Round,2047,2040,Otelul Galati,CFR Cluj,2.0,1.0,2.0,1.0,Ended
+4748505,136,2026-07-18T18:15:00Z,2026,Round,2048,2056,CS Universitatea Craiova,UTA Arad,4.0,0.0,4.0,0.0,Ended
+4748508,136,2026-07-19T14:00:00Z,2026,Round,2057,2052,Universitatea Cluj,Farul Constanta,2.0,1.0,2.0,1.0,Ended
+4748512,136,2026-07-19T16:30:00Z,2026,Round,7707,2043,Petrolul Ploiesti,Dinamo Bucuresti,1.0,0.0,1.0,0.0,Ended
+4748509,136,2026-07-20T15:30:00Z,2026,Round,21109,26249,Hunedoara,Csíkszereda Miercurea Ciuc,3.0,0.0,3.0,0.0,Ended
+4748507,136,2026-07-20T18:30:00Z,2026,Round,2042,21126,Rapid Bucuresti,Sepsi,1.0,0.0,1.0,0.0,Ended
+4748499,136,2026-07-24T15:30:00Z,2026,Round,2056,2047,UTA Arad,Otelul Galati,2.0,2.0,2.0,2.0,Ended
+4748497,136,2026-07-24T18:30:00Z,2026,Round,2060,7707,FC Arges Pitesti,Petrolul Ploiesti,1.0,0.0,1.0,0.0,Ended
+4748503,136,2026-07-25T14:30:00Z,2026,Round,2052,21109,Farul Constanta,Hunedoara,2.0,0.0,2.0,0.0,Ended
+4748498,136,2026-07-25T17:30:00Z,2026,Round,2043,2048,Dinamo Bucuresti,CS Universitatea Craiova,5.0,1.0,5.0,1.0,Ended
+4748502,136,2026-07-26T14:30:00Z,2026,Round,21126,2057,Sepsi,Universitatea Cluj,1.0,0.0,1.0,0.0,Ended
+4748504,136,2026-07-26T17:30:00Z,2026,Round,26249,2041,Csíkszereda Miercurea Ciuc,FCSB,0.0,2.0,0.0,2.0,Ended
+4748500,136,2026-07-27T15:30:00Z,2026,Round,2040,14432,CFR Cluj,FC Voluntari,5.0,0.0,5.0,0.0,Ended
+4748501,136,2026-07-27T18:30:00Z,2026,Round,12365,2042,FC Botosani,Rapid Bucuresti,1.0,1.0,1.0,1.0,Ended
+4748489,136,2026-07-31T15:30:00Z,2026,Round,2060,26249,FC Arges Pitesti,Csíkszereda Miercurea Ciuc,1.0,0.0,1.0,0.0,Ended
+4748491,136,2026-07-31T18:30:00Z,2026,Round,2047,2043,Otelul Galati,Dinamo Bucuresti,1.0,1.0,1.0,1.0,Ended
+4748492,136,2026-08-01T15:30:00Z,2026,Round,14432,2056,FC Voluntari,UTA Arad,1.0,0.0,1.0,0.0,Ended
+4748490,136,2026-08-01T18:30:00Z,2026,Round,2048,7707,CS Universitatea Craiova,Petrolul Ploiesti,4.0,0.0,4.0,0.0,Ended
+4748495,136,2026-08-02T15:30:00Z,2026,Round,21109,21126,Hunedoara,Sepsi,1.0,1.0,1.0,1.0,Ended
+4748493,136,2026-08-02T18:30:00Z,2026,Round,2042,2040,Rapid Bucuresti,CFR Cluj,3.0,1.0,3.0,1.0,Ended
+4748494,136,2026-08-03T15:30:00Z,2026,Round,2057,12365,Universitatea Cluj,FC Botosani,2.0,1.0,2.0,1.0,Ended
+4748496,136,2026-08-03T18:30:00Z,2026,Round,2041,2052,FCSB,Farul Constanta,2.0,2.0,2.0,2.0,Ended
+4748485,136,2026-08-07T18:00:00Z,2026,Round,2056,2042,UTA Arad,Rapid Bucuresti,0.0,0.0,0.0,0.0,Ended
+4748482,136,2026-08-08T15:30:00Z,2026,Round,2052,26249,Farul Constanta,Csíkszereda Miercurea Ciuc,3.0,2.0,3.0,2.0,Ended
+4748484,136,2026-08-08T18:30:00Z,2026,Round,2043,14432,Dinamo Bucuresti,FC Voluntari,4.0,0.0,4.0,0.0,Ended
+4748483,136,2026-08-09T15:30:00Z,2026,Round,7707,2047,Petrolul Ploiesti,Otelul Galati,1.0,0.0,1.0,0.0,Ended
+4748481,136,2026-08-09T18:30:00Z,2026,Round,2048,2060,CS Universitatea Craiova,FC Arges Pitesti,0.0,1.0,0.0,1.0,Ended
+4748487,136,2026-08-10T15:30:00Z,2026,Round,12365,21109,FC Botosani,Hunedoara,0.0,0.0,0.0,0.0,Ended
+4748488,136,2026-08-10T18:30:00Z,2026,Round,21126,2041,Sepsi,FCSB,0.0,0.0,0.0,0.0,Ended
+4748475,136,2026-08-14T15:30:00Z,2026,Round,14432,7707,FC Voluntari,Petrolul Ploiesti,1.0,2.0,1.0,2.0,Ended
+4748472,136,2026-08-14T18:30:00Z,2026,Round,2060,2052,FC Arges Pitesti,Farul Constanta,1.0,1.0,1.0,1.0,Ended
+4748474,136,2026-08-15T15:30:00Z,2026,Round,26249,21126,Csíkszereda Miercurea Ciuc,Sepsi,0.0,0.0,0.0,0.0,Ended
+4748476,136,2026-08-15T18:30:00Z,2026,Round,2042,2043,Rapid Bucuresti,Dinamo Bucuresti,0.0,1.0,0.0,1.0,Ended
+4748473,136,2026-08-16T15:30:00Z,2026,Round,2047,2048,Otelul Galati,CS Universitatea Craiova,1.0,1.0,1.0,1.0,Ended
+4748478,136,2026-08-16T18:30:00Z,2026,Round,21109,2040,Hunedoara,CFR Cluj,3.0,0.0,3.0,0.0,Ended
+4748477,136,2026-08-17T15:30:00Z,2026,Round,2057,2056,Universitatea Cluj,UTA Arad,2.0,1.0,2.0,1.0,Ended
+4748480,136,2026-08-17T18:30:00Z,2026,Round,2041,12365,FCSB,FC Botosani,3.0,2.0,3.0,2.0,Ended
+4748479,136,2026-08-21T17:30:00Z,2026,Round,7707,2042,Petrolul Ploiesti,Rapid Bucuresti,0.0,2.0,0.0,2.0,Ended
+4748470,136,2026-08-22T15:30:00Z,2026,Round,2056,21109,UTA Arad,Hunedoara,0.0,0.0,0.0,0.0,Ended
+4748469,136,2026-08-22T18:30:00Z,2026,Round,2043,2057,Dinamo Bucuresti,Universitatea Cluj,2.0,1.0,2.0,1.0,Ended
+4748466,136,2026-08-23T13:00:00Z,2026,Round,21126,2052,Sepsi,Farul Constanta,1.0,1.0,1.0,1.0,Ended
+4748467,136,2026-08-23T15:30:00Z,2026,Round,2048,14432,CS Universitatea Craiova,FC Voluntari,3.0,1.0,3.0,1.0,Ended
+4748471,136,2026-08-23T18:30:00Z,2026,Round,2040,2041,CFR Cluj,FCSB,1.0,0.0,1.0,0.0,Ended
+4748468,136,2026-08-24T15:30:00Z,2026,Round,12365,26249,FC Botosani,Csíkszereda Miercurea Ciuc,1.0,0.0,1.0,0.0,Ended
+4748465,136,2026-08-24T18:30:00Z,2026,Round,2047,2060,Otelul Galati,FC Arges Pitesti,1.0,0.0,1.0,0.0,Ended
+4748458,136,2026-08-28T15:00:00Z,2026,Round,14432,2047,FC Voluntari,Otelul Galati,2.0,2.0,2.0,2.0,Ended
+4748462,136,2026-08-28T18:00:00Z,2026,Round,2057,7707,Universitatea Cluj,Petrolul Ploiesti,2.0,3.0,2.0,3.0,Ended
+4748461,136,2026-08-29T13:00:00Z,2026,Round,26249,2040,Csíkszereda Miercurea Ciuc,CFR Cluj,2.0,3.0,2.0,3.0,Ended
+4748457,136,2026-08-29T15:30:00Z,2026,Round,2060,21126,FC Arges Pitesti,Sepsi,0.0,1.0,0.0,1.0,Ended
+4748463,136,2026-08-29T18:30:00Z,2026,Round,21109,2043,Hunedoara,Dinamo Bucuresti,1.0,1.0,1.0,1.0,Ended
+4748459,136,2026-08-30T13:00:00Z,2026,Round,2052,12365,Farul Constanta,FC Botosani,0.0,0.0,0.0,0.0,Ended
+4748464,136,2026-08-30T18:00:00Z,2026,Round,2041,2056,FCSB,UTA Arad,1.0,3.0,1.0,3.0,Ended
+4748460,136,2026-08-31T17:30:00Z,2026,Round,2042,2048,Rapid Bucuresti,CS Universitatea Craiova,1.0,1.0,1.0,1.0,Ended
+4748452,136,2026-09-04T17:30:00Z,2026,Round,2040,2052,CFR Cluj,Farul Constanta,0.0,0.0,0.0,0.0,Ended
+4748450,136,2026-09-05T12:00:00Z,2026,Round,12365,21126,FC Botosani,Sepsi,5.0,0.0,5.0,0.0,Ended
+4748454,136,2026-09-05T14:30:00Z,2026,Round,2056,26249,UTA Arad,Csíkszereda Miercurea Ciuc,5.0,1.0,5.0,1.0,Ended
+4748456,136,2026-09-05T17:30:00Z,2026,Round,2043,2041,Dinamo Bucuresti,FCSB,2.0,1.0,2.0,1.0,Ended
+4748455,136,2026-09-06T12:00:00Z,2026,Round,7707,21109,Petrolul Ploiesti,Hunedoara,2.0,0.0,2.0,0.0,Ended
+4748451,136,2026-09-06T17:30:00Z,2026,Round,2047,2042,Otelul Galati,Rapid Bucuresti,0.0,1.0,0.0,1.0,Ended
+4748449,136,2026-09-07T14:30:00Z,2026,Round,14432,2060,FC Voluntari,FC Arges Pitesti,1.0,0.0,1.0,0.0,Ended
+4748453,136,2026-09-07T17:30:00Z,2026,Round,2048,2057,CS Universitatea Craiova,Universitatea Cluj,4.0,0.0,4.0,0.0,Ended
+4748445,136,2026-09-11T15:00:00Z,2026,Round,2052,2056,Farul Constanta,UTA Arad,4.0,2.0,4.0,2.0,Ended
+4748447,136,2026-09-11T18:00:00Z,2026,Round,26249,2043,Csíkszereda Miercurea Ciuc,Dinamo Bucuresti,1.0,3.0,1.0,3.0,Ended
+4748443,136,2026-09-12T15:30:00Z,2026,Round,21126,2040,Sepsi,CFR Cluj,3.0,1.0,3.0,1.0,Ended
+4748442,136,2026-09-12T18:30:00Z,2026,Round,2042,14432,Rapid Bucuresti,FC Voluntari,2.0,1.0,2.0,1.0,Ended
+4748441,136,2026-09-13T12:00:00Z,2026,Round,2060,12365,FC Arges Pitesti,FC Botosani,1.0,1.0,1.0,1.0,Ended
+4748446,136,2026-09-13T17:30:00Z,2026,Round,21109,2048,Hunedoara,CS Universitatea Craiova,0.0,1.0,0.0,1.0,Ended
+4748444,136,2026-09-14T15:00:00Z,2026,Round,2057,2047,Universitatea Cluj,Otelul Galati,3.0,0.0,3.0,0.0,Ended
+4748448,136,2026-09-14T18:00:00Z,2026,Round,2041,7707,FCSB,Petrolul Ploiesti,2.0,2.0,2.0,2.0,Ended
+4748436,136,2026-09-18T15:00:00Z,2026,Round,2056,21126,UTA Arad,Sepsi,1.0,0.0,1.0,0.0,Ended
+4748433,136,2026-09-18T18:00:00Z,2026,Round,2042,2060,Rapid Bucuresti,FC Arges Pitesti,3.0,1.0,3.0,1.0,Ended
+4748434,136,2026-09-19T14:30:00Z,2026,Round,2040,12365,CFR Cluj,FC Botosani,3.0,1.0,3.0,1.0,Ended
+4748440,136,2026-09-19T17:30:00Z,2026,Round,2048,2041,CS Universitatea Craiova,FCSB,5.0,0.0,5.0,0.0,Ended
+4748435,136,2026-09-20T11:00:00Z,2026,Round,14432,2057,FC Voluntari,Universitatea Cluj,0.0,2.0,0.0,2.0,Ended
+4748437,136,2026-09-20T17:30:00Z,2026,Round,2043,2052,Dinamo Bucuresti,Farul Constanta,4.0,0.0,4.0,0.0,Ended
+4748438,136,2026-09-21T15:00:00Z,2026,Round,2047,21109,Otelul Galati,Hunedoara,2.0,3.0,2.0,3.0,Ended
+4748439,136,2026-09-21T18:00:00Z,2026,Round,7707,26249,Petrolul Ploiesti,Csíkszereda Miercurea Ciuc,2.0,0.0,2.0,0.0,Ended
+4748486,136,2026-10-08T17:30:00Z,2026,Round,2040,2057,CFR Cluj,Universitatea Cluj,1.0,3.0,1.0,3.0,Ended
+4748428,136,2026-10-09T15:00:00Z,2026,Round,21109,14432,Hunedoara,FC Voluntari,3.0,2.0,3.0,2.0,Ended
+4748429,136,2026-10-09T18:00:00Z,2026,Round,21126,2043,Sepsi,Dinamo Bucuresti,0.0,2.0,0.0,2.0,Ended
+4748427,136,2026-10-10T14:15:00Z,2026,Round,12365,2056,FC Botosani,UTA Arad,2.0,0.0,2.0,0.0,Ended
+4748432,136,2026-10-10T18:30:00Z,2026,Round,2041,2047,FCSB,Otelul Galati,1.0,0.0,1.0,0.0,Ended
+4748431,136,2026-10-11T15:00:00Z,2026,Round,26249,2048,Csíkszereda Miercurea Ciuc,CS Universitatea Craiova,0.0,1.0,0.0,1.0,Ended
+4748430,136,2026-10-11T18:00:00Z,2026,Round,2052,7707,Farul Constanta,Petrolul Ploiesti,3.0,1.0,3.0,1.0,Ended
+4748425,136,2026-10-12T15:00:00Z,2026,Round,2060,2040,FC Arges Pitesti,CFR Cluj,0.0,1.0,0.0,1.0,Ended
+4748426,136,2026-10-12T18:00:00Z,2026,Round,2057,2042,Universitatea Cluj,Rapid Bucuresti,3.0,4.0,3.0,4.0,Ended
+4748423,136,2026-10-16T15:00:00Z,2026,Round,2047,26249,Otelul Galati,Csíkszereda Miercurea Ciuc,1.0,1.0,1.0,1.0,Ended
+4748420,136,2026-10-16T18:00:00Z,2026,Round,2043,12365,Dinamo Bucuresti,FC Botosani,2.0,0.0,2.0,0.0,Ended
+4748421,136,2026-10-17T14:15:00Z,2026,Round,7707,21126,Petrolul Ploiesti,Sepsi,1.0,1.0,1.0,1.0,Ended
+4748419,136,2026-10-17T18:30:00Z,2026,Round,2042,21109,Rapid Bucuresti,Hunedoara,2.0,0.0,2.0,0.0,Ended
+4748418,136,2026-10-18T15:15:00Z,2026,Round,2056,2040,UTA Arad,CFR Cluj,1.0,0.0,1.0,0.0,Ended
+4748422,136,2026-10-18T18:00:00Z,2026,Round,2048,2052,CS Universitatea Craiova,Farul Constanta,2.0,0.0,2.0,0.0,Ended
+4748417,136,2026-10-19T15:00:00Z,2026,Round,2057,2060,Universitatea Cluj,FC Arges Pitesti,2.0,2.0,2.0,2.0,Ended
+4748424,136,2026-10-19T18:00:00Z,2026,Round,14432,2041,FC Voluntari,FCSB,1.0,2.0,1.0,2.0,Ended
+4748412,136,2026-10-23T15:00:00Z,2026,Round,12365,7707,FC Botosani,Petrolul Ploiesti,1.0,3.0,1.0,3.0,Ended
+4748410,136,2026-10-23T18:00:00Z,2026,Round,21109,2057,Hunedoara,Universitatea Cluj,0.0,3.0,0.0,3.0,Ended
+4748415,136,2026-10-24T12:30:00Z,2026,Round,26249,14432,Csíkszereda Miercurea Ciuc,FC Voluntari,2.0,1.0,2.0,1.0,Ended
+4748409,136,2026-10-24T15:00:00Z,2026,Round,2060,2056,FC Arges Pitesti,UTA Arad,0.0,1.0,0.0,1.0,Ended
+4748416,136,2026-10-24T18:00:00Z,2026,Round,2041,2042,FCSB,Rapid Bucuresti,4.0,1.0,4.0,1.0,Ended
+4748414,136,2026-10-25T14:00:00Z,2026,Round,2052,2047,Farul Constanta,Otelul Galati,4.0,3.0,4.0,3.0,Ended
+4748411,136,2026-10-25T17:00:00Z,2026,Round,2040,2043,CFR Cluj,Dinamo Bucuresti,2.0,2.0,2.0,2.0,Ended
+4748413,136,2026-10-26T18:00:00Z,2026,Round,21126,2048,Sepsi,CS Universitatea Craiova,0.0,5.0,0.0,5.0,Ended
+4748407,136,2026-10-30T18:30:00Z,2026,Round,2042,26249,Rapid Bucuresti,Csíkszereda Miercurea Ciuc,2.0,0.0,2.0,0.0,Ended
+4748401,136,2026-10-31T14:00:00Z,2026,Round,21109,2060,Hunedoara,FC Arges Pitesti,2.0,0.0,2.0,0.0,Ended
+4748403,136,2026-10-31T17:00:00Z,2026,Round,7707,2040,Petrolul Ploiesti,CFR Cluj,1.0,1.0,1.0,1.0,Ended
+4748405,136,2026-11-01T13:00:00Z,2026,Round,2047,21126,Otelul Galati,Sepsi,1.0,1.0,1.0,1.0,Ended
+4748404,136,2026-11-01T15:30:00Z,2026,Round,2048,12365,CS Universitatea Craiova,FC Botosani,2.0,1.0,2.0,1.0,Ended
+4748402,136,2026-11-01T18:30:00Z,2026,Round,2043,2056,Dinamo Bucuresti,UTA Arad,2.0,0.0,2.0,0.0,Ended
+4748406,136,2026-11-02T15:30:00Z,2026,Round,14432,2052,FC Voluntari,Farul Constanta,1.0,2.0,1.0,2.0,Ended
+4748408,136,2026-11-02T18:30:00Z,2026,Round,2057,2041,Universitatea Cluj,FCSB,1.0,0.0,1.0,0.0,Ended
+4748394,136,2026-11-06T15:30:00Z,2026,Round,2056,7707,UTA Arad,Petrolul Ploiesti,0.0,1.0,0.0,1.0,Ended
+4748393,136,2026-11-06T18:30:00Z,2026,Round,2060,2043,FC Arges Pitesti,Dinamo Bucuresti,2.0,1.0,2.0,1.0,Ended
+4748399,136,2026-11-07T13:00:00Z,2026,Round,26249,2057,Csíkszereda Miercurea Ciuc,Universitatea Cluj,0.0,0.0,0.0,0.0,Ended
+4748398,136,2026-11-07T15:30:00Z,2026,Round,2052,2042,Farul Constanta,Rapid Bucuresti,1.0,1.0,1.0,1.0,Ended
+4748400,136,2026-11-07T18:30:00Z,2026,Round,2041,21109,FCSB,Hunedoara,0.0,1.0,0.0,1.0,Ended
+4748397,136,2026-11-08T14:00:00Z,2026,Round,21126,14432,Sepsi,FC Voluntari,2.0,1.0,2.0,1.0,Ended
+4748395,136,2026-11-08T17:00:00Z,2026,Round,2040,2048,CFR Cluj,CS Universitatea Craiova,0.0,0.0,0.0,0.0,Ended
+4748396,136,2026-11-09T18:00:00Z,2026,Round,12365,2047,FC Botosani,Otelul Galati,1.0,1.0,1.0,1.0,Ended
+4748388,136,2026-11-20T15:30:00Z,2026,Round,12365,14432,FC Botosani,FC Voluntari,3.0,3.0,3.0,3.0,Ended
+4748390,136,2026-11-20T18:30:00Z,2026,Round,2052,2057,Farul Constanta,Universitatea Cluj,2.0,3.0,2.0,3.0,Ended
+4748391,136,2026-11-21T13:00:00Z,2026,Round,26249,21109,Csíkszereda Miercurea Ciuc,Hunedoara,0.0,4.0,0.0,4.0,Ended
+4748387,136,2026-11-21T15:30:00Z,2026,Round,2040,2047,CFR Cluj,Otelul Galati,3.0,2.0,3.0,2.0,Ended
+4748385,136,2026-11-21T18:30:00Z,2026,Round,2043,7707,Dinamo Bucuresti,Petrolul Ploiesti,0.0,1.0,0.0,1.0,Ended
+4748386,136,2026-11-22T15:30:00Z,2026,Round,2056,2048,UTA Arad,CS Universitatea Craiova,2.0,6.0,2.0,6.0,Ended
+4748392,136,2026-11-22T18:30:00Z,2026,Round,2060,2041,FC Arges Pitesti,FCSB,0.0,0.0,0.0,0.0,Ended
+4748389,136,2026-11-23T18:00:00Z,2026,Round,21126,2042,Sepsi,Rapid Bucuresti,1.0,3.0,1.0,3.0,Ended
+4748382,136,2026-11-27T15:30:00Z,2026,Round,2057,21126,Universitatea Cluj,Sepsi,0.0,1.0,0.0,1.0,Ended
+4748377,136,2026-11-27T18:30:00Z,2026,Round,7707,2060,Petrolul Ploiesti,FC Arges Pitesti,0.0,1.0,0.0,1.0,Ended
+4748380,136,2026-11-28T12:30:00Z,2026,Round,14432,2040,FC Voluntari,CFR Cluj,0.0,0.0,0.0,0.0,Ended
+4748383,136,2026-11-28T15:00:00Z,2026,Round,21109,2052,Hunedoara,Farul Constanta,2.0,1.0,2.0,1.0,Ended
+4748384,136,2026-11-28T18:00:00Z,2026,Round,2041,26249,FCSB,Csíkszereda Miercurea Ciuc,2.0,0.0,2.0,0.0,Ended
+4748379,136,2026-11-29T13:00:00Z,2026,Round,2047,2056,Otelul Galati,UTA Arad,1.0,0.0,1.0,0.0,Ended
+4748381,136,2026-11-29T18:00:00Z,2026,Round,2042,12365,Rapid Bucuresti,FC Botosani,5.0,0.0,5.0,0.0,Ended
+4748378,136,2026-11-30T18:00:00Z,2026,Round,2048,2043,CS Universitatea Craiova,Dinamo Bucuresti,3.0,1.0,3.0,1.0,Ended
+4748376,136,2026-12-04T18:00:00Z,2026,Round,2052,2041,Farul Constanta,FCSB,0.0,2.0,0.0,2.0,Ended
+4748369,136,2026-12-05T15:00:00Z,2026,Round,26249,2060,Csíkszereda Miercurea Ciuc,FC Arges Pitesti,0.0,0.0,0.0,0.0,Ended
+4748372,136,2026-12-05T18:00:00Z,2026,Round,2040,2042,CFR Cluj,Rapid Bucuresti,0.0,1.0,0.0,1.0,Ended
+4748373,136,2026-12-06T12:30:00Z,2026,Round,2056,14432,UTA Arad,FC Voluntari,1.0,0.0,1.0,0.0,Ended
+4748374,136,2026-12-06T15:00:00Z,2026,Round,12365,2057,FC Botosani,Universitatea Cluj,1.0,4.0,1.0,4.0,Ended
+4748370,136,2026-12-06T18:00:00Z,2026,Round,7707,2048,Petrolul Ploiesti,CS Universitatea Craiova,0.0,1.0,0.0,1.0,Ended
+4748375,136,2026-12-07T15:00:00Z,2026,Round,21126,21109,Sepsi,Hunedoara,0.0,2.0,0.0,2.0,Ended
+4748371,136,2026-12-07T18:00:00Z,2026,Round,2043,2047,Dinamo Bucuresti,Otelul Galati,3.0,0.0,3.0,0.0,Ended
+4748366,136,2026-12-11T18:00:00Z,2026,Round,2057,2040,Universitatea Cluj,CFR Cluj,2.0,0.0,2.0,0.0,Ended
+4748362,136,2026-12-12T12:30:00Z,2026,Round,26249,2052,Csíkszereda Miercurea Ciuc,Farul Constanta,2.0,1.0,2.0,1.0,Ended
+4748367,136,2026-12-12T15:00:00Z,2026,Round,21109,12365,Hunedoara,FC Botosani,2.0,1.0,2.0,1.0,Ended
+4748368,136,2026-12-12T18:00:00Z,2026,Round,2041,21126,FCSB,Sepsi,3.0,0.0,3.0,0.0,Ended
+4748364,136,2026-12-13T15:45:00Z,2026,Round,14432,2043,FC Voluntari,Dinamo Bucuresti,0.0,2.0,0.0,2.0,Ended
+4748365,136,2026-12-13T18:30:00Z,2026,Round,2042,2056,Rapid Bucuresti,UTA Arad,2.0,2.0,2.0,2.0,Ended
+4748363,136,2026-12-14T17:30:00Z,2026,Round,2047,7707,Otelul Galati,Petrolul Ploiesti,1.0,0.0,1.0,0.0,Ended
+4748353,136,2026-12-18T15:00:00Z,2026,Round,2052,2060,Farul Constanta,FC Arges Pitesti,3.0,1.0,3.0,1.0,Ended
+4748359,136,2026-12-18T18:00:00Z,2026,Round,2040,21109,CFR Cluj,Hunedoara,1.0,1.0,1.0,1.0,Ended
+4748355,136,2026-12-19T11:30:00Z,2026,Round,21126,26249,Sepsi,Csíkszereda Miercurea Ciuc,4.0,1.0,4.0,1.0,Ended
+4748356,136,2026-12-19T14:00:00Z,2026,Round,7707,14432,Petrolul Ploiesti,FC Voluntari,4.0,1.0,4.0,1.0,Ended
+4748360,136,2026-12-19T17:00:00Z,2026,Round,12365,2041,FC Botosani,FCSB,0.0,0.0,0.0,0.0,Ended
+4748358,136,2026-12-20T15:00:00Z,2026,Round,2056,2057,UTA Arad,Universitatea Cluj,2.0,3.0,2.0,3.0,Ended
+4748357,136,2026-12-20T18:00:00Z,2026,Round,2043,2042,Dinamo Bucuresti,Rapid Bucuresti,1.0,2.0,1.0,2.0,Ended
+4748354,136,2026-12-21T18:00:00Z,2026,Round,2048,2047,CS Universitatea Craiova,Otelul Galati,6.0,0.0,6.0,0.0,Ended

@@ -86,6 +86,8 @@ jobs:
           # cuotas (~3 min). Si falla, la app sigue con la calibración anterior.
           if [ "$(date -u +%u)" = "1" ]; then python -m src.odds_calibration --guardar || true; fi
           if [ "$(date -u +%u)" = "1" ]; then (python -m src.domestic_cups && python -m src.cup_model --guardar && python -m src.cup_stats --guardar) || true; fi
+          # Lunes: resultados y fortalezas de las ligas poco conocidas (tabla de Tips).
+          if [ "$(date -u +%u)" = "1" ]; then python -m src.plan_leagues || true; fi
 
       - name: Identidad para el commit
         run: |

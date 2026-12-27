@@ -1,0 +1,485 @@
+game_id,comp_id,fecha,temporada,ronda,home_id,away_id,home,away,hg,ag,hg90,ag90,estado
+4402731,5055,2025-03-28T19:00:00Z,2024,Round,49843,9066,Universitario de Vinto,Guabira,4.0,2.0,4.0,2.0,Ended
+4402730,5055,2025-03-28T21:30:00Z,2024,Round,9065,45832,Nacional Potosi,Always Ready,0.0,1.0,0.0,1.0,Ended
+4402728,5055,2025-03-29T00:00:00Z,2024,Round,7278,72056,Bolívar,Real Oruro,3.0,1.0,3.0,1.0,Ended
+4402729,5055,2025-03-29T19:00:00Z,2024,Round,72058,69041,Academia del Balompie,San Antonio,2.0,0.0,2.0,0.0,Ended
+4402727,5055,2025-03-29T21:30:00Z,2024,Round,8373,53984,Jorge Wilstermann,Independiente Petrolero,0.0,1.0,0.0,1.0,Ended
+4402726,5055,2025-03-30T19:00:00Z,2024,Round,74521,56887,GV San Jose,Real Tomayapo,3.0,1.0,3.0,1.0,Ended
+4402725,5055,2025-03-30T21:15:00Z,2024,Round,1299,7641,Club Aurora,Oriente Petrolero,5.0,1.0,5.0,1.0,Ended
+4402724,5055,2025-03-30T23:30:00Z,2024,Round,7302,8543,Blooming,The Strongest,3.0,1.0,3.0,1.0,Ended
+4402716,5055,2025-04-04T00:00:00Z,2024,Round,7641,49843,Oriente Petrolero,Universitario de Vinto,0.0,0.0,0.0,0.0,Ended
+4402723,5055,2025-04-04T21:30:00Z,2024,Round,72056,72058,Real Oruro,Academia del Balompie,0.0,1.0,0.0,1.0,Ended
+4402722,5055,2025-04-05T00:00:00Z,2024,Round,9066,1299,Guabira,Club Aurora,5.0,2.0,5.0,2.0,Ended
+4402721,5055,2025-04-05T19:00:00Z,2024,Round,69041,8373,San Antonio,Jorge Wilstermann,2.0,0.0,2.0,0.0,Ended
+4402720,5055,2025-04-05T21:30:00Z,2024,Round,45832,7302,Always Ready,Blooming,2.0,1.0,2.0,1.0,Ended
+4402719,5055,2025-04-06T00:00:00Z,2024,Round,56887,7278,Real Tomayapo,Bolívar,2.0,1.0,2.0,1.0,Ended
+4402718,5055,2025-04-06T19:00:00Z,2024,Round,53984,74521,Independiente Petrolero,GV San Jose,0.0,2.0,0.0,2.0,Ended
+4402717,5055,2025-04-06T21:15:00Z,2024,Round,8543,9065,The Strongest,Nacional Potosi,2.0,0.0,2.0,0.0,Ended
+4402715,5055,2025-04-11T19:00:00Z,2024,Round,72058,56887,Academia del Balompie,Real Tomayapo,0.0,0.0,0.0,0.0,Ended
+4402714,5055,2025-04-11T23:00:00Z,2024,Round,53984,72056,Independiente Petrolero,Real Oruro,0.0,0.0,0.0,0.0,Ended
+4402713,5055,2025-04-12T19:00:00Z,2024,Round,49843,7302,Universitario de Vinto,Blooming,1.0,2.0,1.0,2.0,Ended
+4402710,5055,2025-04-12T21:30:00Z,2024,Round,7278,8373,Bolívar,Jorge Wilstermann,5.0,1.0,5.0,1.0,Ended
+4402711,5055,2025-04-13T00:00:00Z,2024,Round,1299,69041,Club Aurora,San Antonio,2.0,0.0,2.0,0.0,Ended
+4402712,5055,2025-04-13T19:00:00Z,2024,Round,74521,8543,GV San Jose,The Strongest,0.0,4.0,0.0,4.0,Ended
+4402708,5055,2025-04-13T23:30:00Z,2024,Round,7641,45832,Oriente Petrolero,Always Ready,1.0,2.0,1.0,2.0,Ended
+4402709,5055,2025-04-14T21:30:00Z,2024,Round,9065,9066,Nacional Potosi,Guabira,3.0,0.0,3.0,0.0,Ended
+4411859,5055,2025-04-18T19:00:00Z,2024,Round,69041,9065,San Antonio,Nacional Potosi,2.0,2.0,2.0,2.0,Ended
+4411858,5055,2025-04-18T21:30:00Z,2024,Round,8543,1299,The Strongest,Club Aurora,3.0,2.0,3.0,2.0,Ended
+4411857,5055,2025-04-19T00:00:00Z,2024,Round,56887,49843,Real Tomayapo,Universitario de Vinto,1.0,1.0,1.0,1.0,Ended
+4411853,5055,2025-04-19T21:30:00Z,2024,Round,45832,74521,Always Ready,GV San Jose,2.0,0.0,2.0,0.0,Ended
+4411852,5055,2025-04-20T00:00:00Z,2024,Round,7302,53984,Blooming,Independiente Petrolero,3.0,1.0,3.0,1.0,Ended
+4411855,5055,2025-04-20T19:00:00Z,2024,Round,9066,7278,Guabira,Bolívar,2.0,4.0,2.0,4.0,Ended
+4411854,5055,2025-04-20T21:15:00Z,2024,Round,72056,7641,Real Oruro,Oriente Petrolero,1.0,1.0,1.0,1.0,Ended
+4411856,5055,2025-04-20T23:30:00Z,2024,Round,8373,72058,Jorge Wilstermann,Academia del Balompie,0.0,1.0,0.0,1.0,Ended
+4411923,5055,2025-04-25T22:00:00Z,2024,Round,1299,72056,Club Aurora,Real Oruro,2.0,2.0,2.0,2.0,Ended
+4411921,5055,2025-04-26T00:30:00Z,2024,Round,9066,56887,Guabira,Real Tomayapo,1.0,0.0,1.0,0.0,Ended
+4411922,5055,2025-04-26T19:00:00Z,2024,Round,74521,72058,GV San Jose,Academia del Balompie,1.0,1.0,1.0,1.0,Ended
+4411920,5055,2025-04-26T21:30:00Z,2024,Round,7641,69041,Oriente Petrolero,San Antonio,1.0,1.0,1.0,1.0,Ended
+4411924,5055,2025-04-27T00:00:00Z,2024,Round,53984,8543,Independiente Petrolero,The Strongest,1.0,1.0,1.0,1.0,Ended
+4411925,5055,2025-04-27T19:00:00Z,2024,Round,9065,8373,Nacional Potosi,Jorge Wilstermann,1.0,2.0,1.0,2.0,Ended
+4411926,5055,2025-04-27T21:15:00Z,2024,Round,49843,45832,Universitario de Vinto,Always Ready,0.0,7.0,0.0,7.0,Ended
+4411927,5055,2025-04-27T23:30:00Z,2024,Round,7278,7302,Bolívar,Blooming,5.0,1.0,5.0,1.0,Ended
+4411928,5055,2025-05-02T19:00:00Z,2024,Round,69041,53984,San Antonio,Independiente Petrolero,4.0,2.0,4.0,2.0,Ended
+4411931,5055,2025-05-03T21:30:00Z,2024,Round,8543,9066,The Strongest,Guabira,5.0,1.0,5.0,1.0,Ended
+4411930,5055,2025-05-04T00:30:00Z,2024,Round,56887,1299,Real Tomayapo,Club Aurora,0.0,0.0,0.0,0.0,Ended
+4411932,5055,2025-05-04T19:00:00Z,2024,Round,72058,7278,Academia del Balompie,Bolívar,0.0,3.0,0.0,3.0,Ended
+4411933,5055,2025-05-04T21:15:00Z,2024,Round,8373,45832,Jorge Wilstermann,Always Ready,2.0,7.0,2.0,7.0,Ended
+4411934,5055,2025-05-05T00:15:00Z,2024,Round,7302,74521,Blooming,GV San Jose,5.0,1.0,5.0,1.0,Ended
+4411935,5055,2025-05-05T19:00:00Z,2024,Round,72056,49843,Real Oruro,Universitario de Vinto,2.0,0.0,2.0,0.0,Ended
+4411936,5055,2025-05-10T00:00:00Z,2024,Round,7302,8373,Blooming,Jorge Wilstermann,3.0,1.0,3.0,1.0,Ended
+4411937,5055,2025-05-10T19:00:00Z,2024,Round,49843,72058,Universitario de Vinto,Academia del Balompie,2.0,0.0,2.0,0.0,Ended
+4411938,5055,2025-05-10T21:15:00Z,2024,Round,9066,72056,Guabira,Real Oruro,3.0,1.0,3.0,1.0,Ended
+4411939,5055,2025-05-11T00:00:00Z,2024,Round,53984,7641,Independiente Petrolero,Oriente Petrolero,5.0,2.0,5.0,2.0,Ended
+4411940,5055,2025-05-11T19:00:00Z,2024,Round,45832,56887,Always Ready,Real Tomayapo,1.0,1.0,1.0,1.0,Ended
+4411941,5055,2025-05-11T21:15:00Z,2024,Round,8543,69041,The Strongest,San Antonio,6.0,3.0,6.0,3.0,Ended
+4411944,5055,2025-05-11T23:30:00Z,2024,Round,1299,7278,Club Aurora,Bolívar,0.0,2.0,0.0,2.0,Ended
+4411942,5055,2025-05-16T19:00:00Z,2024,Round,72058,9066,Academia del Balompie,Guabira,1.0,1.0,1.0,1.0,Ended
+4411943,5055,2025-05-16T22:00:00Z,2024,Round,9065,1299,Nacional Potosi,Club Aurora,3.0,1.0,3.0,1.0,Ended
+4411945,5055,2025-05-17T00:30:00Z,2024,Round,56887,53984,Real Tomayapo,Independiente Petrolero,3.0,3.0,3.0,3.0,Ended
+4411946,5055,2025-05-17T19:00:00Z,2024,Round,72056,45832,Real Oruro,Always Ready,2.0,2.0,2.0,2.0,Ended
+4411947,5055,2025-05-17T21:30:00Z,2024,Round,8373,49843,Jorge Wilstermann,Universitario de Vinto,0.0,2.0,0.0,2.0,Ended
+4411948,5055,2025-05-18T19:00:00Z,2024,Round,69041,7302,San Antonio,Blooming,2.0,2.0,2.0,2.0,Ended
+4411950,5055,2025-05-18T23:30:00Z,2024,Round,7641,8543,Oriente Petrolero,The Strongest,3.0,2.0,3.0,2.0,Ended
+4412408,5055,2025-05-24T19:00:00Z,2024,Round,49843,7278,Universitario de Vinto,Bolívar,1.0,1.0,1.0,1.0,Ended
+4412409,5055,2025-05-24T23:00:00Z,2024,Round,7302,9065,Blooming,Nacional Potosi,0.0,0.0,0.0,0.0,Ended
+4412407,5055,2025-05-25T19:00:00Z,2024,Round,45832,69041,Always Ready,San Antonio,5.0,2.0,5.0,2.0,Ended
+4412406,5055,2025-05-25T21:15:00Z,2024,Round,74521,72056,GV San Jose,Real Oruro,0.0,0.0,0.0,0.0,Ended
+4412403,5055,2025-05-25T23:30:00Z,2024,Round,9066,7641,Guabira,Oriente Petrolero,1.0,3.0,1.0,3.0,Ended
+4412405,5055,2025-05-26T22:00:00Z,2024,Round,8543,72058,The Strongest,Academia del Balompie,3.0,2.0,3.0,2.0,Ended
+4412402,5055,2025-05-27T00:30:00Z,2024,Round,53984,1299,Independiente Petrolero,Club Aurora,2.0,4.0,2.0,4.0,Ended
+4412404,5055,2025-05-27T23:00:00Z,2024,Round,8373,56887,Jorge Wilstermann,Real Tomayapo,0.0,0.0,0.0,0.0,Ended
+4412401,5055,2025-06-01T20:00:00Z,2024,Round,74521,9065,GV San Jose,Nacional Potosi,1.0,0.0,1.0,0.0,Ended
+4411949,5055,2025-06-08T21:15:00Z,2024,Round,7278,74521,Bolívar,GV San Jose,1.0,3.0,1.0,3.0,Ended
+4445084,5055,2025-06-14T19:00:00Z,2024,Round,69041,9066,San Antonio,Guabira,1.0,1.0,1.0,1.0,Ended
+4445083,5055,2025-06-14T21:30:00Z,2024,Round,72056,8543,Real Oruro,The Strongest,1.0,2.0,1.0,2.0,Ended
+4445082,5055,2025-06-15T00:00:00Z,2024,Round,56887,7302,Real Tomayapo,Blooming,2.0,2.0,2.0,2.0,Ended
+4445085,5055,2025-06-15T00:30:00Z,2024,Round,1299,74521,Club Aurora,GV San Jose,3.0,1.0,3.0,1.0,Ended
+4445080,5055,2025-06-15T21:15:00Z,2024,Round,7278,45832,Bolívar,Always Ready,2.0,2.0,2.0,2.0,Ended
+4445079,5055,2025-06-15T23:30:00Z,2024,Round,7641,8373,Oriente Petrolero,Jorge Wilstermann,2.0,0.0,2.0,0.0,Ended
+4445078,5055,2025-06-20T22:00:00Z,2024,Round,74521,9066,GV San Jose,Guabira,4.0,1.0,4.0,1.0,Ended
+4445077,5055,2025-06-21T00:30:00Z,2024,Round,56887,72056,Real Tomayapo,Real Oruro,3.0,2.0,3.0,2.0,Ended
+4445076,5055,2025-06-21T19:00:00Z,2024,Round,45832,72058,Always Ready,Academia del Balompie,5.0,1.0,5.0,1.0,Ended
+4445075,5055,2025-06-21T21:30:00Z,2024,Round,49843,69041,Universitario de Vinto,San Antonio,1.0,1.0,1.0,1.0,Ended
+4445074,5055,2025-06-22T00:00:00Z,2024,Round,53984,9065,Independiente Petrolero,Nacional Potosi,1.0,1.0,1.0,1.0,Ended
+4445073,5055,2025-06-22T19:00:00Z,2024,Round,7278,8543,Bolívar,The Strongest,1.0,2.0,1.0,2.0,Ended
+4445072,5055,2025-06-22T21:15:00Z,2024,Round,7302,7641,Blooming,Oriente Petrolero,2.0,1.0,2.0,1.0,Ended
+4445071,5055,2025-06-22T23:30:00Z,2024,Round,8373,1299,Jorge Wilstermann,Club Aurora,1.0,1.0,1.0,1.0,Ended
+4445070,5055,2025-06-28T19:00:00Z,2024,Round,69041,74521,San Antonio,GV San Jose,2.0,0.0,2.0,0.0,Ended
+4445069,5055,2025-06-28T21:30:00Z,2024,Round,7641,56887,Oriente Petrolero,Real Tomayapo,2.0,1.0,2.0,1.0,Ended
+4445068,5055,2025-06-29T19:00:00Z,2024,Round,9065,7278,Nacional Potosi,Bolívar,1.0,1.0,1.0,1.0,Ended
+4445067,5055,2025-06-29T21:15:00Z,2024,Round,1299,45832,Club Aurora,Always Ready,1.0,1.0,1.0,1.0,Ended
+4445066,5055,2025-06-29T23:30:00Z,2024,Round,8543,49843,The Strongest,Universitario de Vinto,3.0,2.0,3.0,2.0,Ended
+4445065,5055,2025-06-30T19:00:00Z,2024,Round,72058,7302,Academia del Balompie,Blooming,1.0,1.0,1.0,1.0,Ended
+4445064,5055,2025-06-30T21:30:00Z,2024,Round,72056,8373,Real Oruro,Jorge Wilstermann,3.0,1.0,3.0,1.0,Ended
+4445062,5055,2025-07-01T00:00:00Z,2025,Round,9066,53984,Guabira,Independiente Petrolero,1.0,1.0,1.0,1.0,Ended
+4445063,5055,2025-07-05T21:30:00Z,2025,Round,56887,69041,Real Tomayapo,San Antonio,1.0,1.0,1.0,1.0,Ended
+4445061,5055,2025-07-06T00:00:00Z,2025,Round,49843,1299,Universitario de Vinto,Club Aurora,1.0,2.0,1.0,2.0,Ended
+4445059,5055,2025-07-06T19:00:00Z,2025,Round,45832,8543,Always Ready,The Strongest,7.0,2.0,7.0,2.0,Ended
+4445060,5055,2025-07-06T21:30:00Z,2025,Round,74521,7641,GV San Jose,Oriente Petrolero,5.0,1.0,5.0,1.0,Ended
+4445058,5055,2025-07-06T23:30:00Z,2025,Round,7302,72056,Blooming,Real Oruro,4.0,2.0,4.0,2.0,Ended
+4445057,5055,2025-07-07T19:00:00Z,2025,Round,72058,9065,Academia del Balompie,Nacional Potosi,2.0,2.0,2.0,2.0,Ended
+4445055,5055,2025-07-07T22:00:00Z,2025,Round,7278,53984,Bolívar,Independiente Petrolero,4.0,0.0,4.0,0.0,Ended
+4445056,5055,2025-07-08T00:00:00Z,2025,Round,8373,9066,Jorge Wilstermann,Guabira,1.0,1.0,1.0,1.0,Ended
+4445054,5055,2025-07-11T23:00:00Z,2025,Round,9066,45832,Guabira,Always Ready,5.0,0.0,5.0,0.0,Ended
+4445053,5055,2025-07-12T19:00:00Z,2025,Round,53984,49843,Independiente Petrolero,Universitario de Vinto,1.0,1.0,1.0,1.0,Ended
+4445052,5055,2025-07-12T21:30:00Z,2025,Round,8543,56887,The Strongest,Real Tomayapo,6.0,0.0,6.0,0.0,Ended
+4445050,5055,2025-07-13T21:15:00Z,2025,Round,74521,8373,GV San Jose,Jorge Wilstermann,2.0,1.0,2.0,1.0,Ended
+4445049,5055,2025-07-13T23:30:00Z,2025,Round,7641,72058,Oriente Petrolero,Academia del Balompie,3.0,3.0,3.0,3.0,Ended
+4445048,5055,2025-07-14T22:00:00Z,2025,Round,9065,72056,Nacional Potosi,Real Oruro,2.0,3.0,2.0,3.0,Ended
+4445045,5055,2025-07-19T19:00:00Z,2025,Round,72058,1299,Academia del Balompie,Club Aurora,2.0,1.0,2.0,1.0,Ended
+4445046,5055,2025-07-19T21:30:00Z,2025,Round,7278,7641,Bolívar,Oriente Petrolero,1.0,0.0,1.0,0.0,Ended
+4445044,5055,2025-07-20T00:00:00Z,2025,Round,49843,74521,Universitario de Vinto,GV San Jose,4.0,0.0,4.0,0.0,Ended
+4445042,5055,2025-07-20T19:00:00Z,2025,Round,72056,69041,Real Oruro,San Antonio,0.0,2.0,0.0,2.0,Ended
+4445043,5055,2025-07-20T21:15:00Z,2025,Round,45832,53984,Always Ready,Independiente Petrolero,5.0,0.0,5.0,0.0,Ended
+4445040,5055,2025-07-20T23:30:00Z,2025,Round,8373,8543,Jorge Wilstermann,The Strongest,1.0,2.0,1.0,2.0,Ended
+4445041,5055,2025-07-21T23:00:00Z,2025,Round,7302,9066,Blooming,Guabira,2.0,1.0,2.0,1.0,Ended
+4445039,5055,2025-07-22T23:00:00Z,2025,Round,56887,9065,Real Tomayapo,Nacional Potosi,0.0,1.0,0.0,1.0,Ended
+4445081,5055,2025-07-29T21:30:00Z,2025,Round,72058,53984,Academia del Balompie,Independiente Petrolero,1.0,2.0,1.0,2.0,Ended
+4411929,5055,2025-07-30T00:00:00Z,2025,Round,9065,7641,Nacional Potosi,Oriente Petrolero,4.0,1.0,4.0,1.0,Ended
+4489076,5055,2025-08-02T19:00:00Z,2025,Round,69041,72058,San Antonio,Academia del Balompie,4.0,0.0,4.0,0.0,Ended
+4489080,5055,2025-08-02T21:30:00Z,2025,Round,72056,7278,Real Oruro,Bolívar,3.0,1.0,3.0,1.0,Ended
+4489079,5055,2025-08-03T00:00:00Z,2025,Round,56887,74521,Real Tomayapo,GV San Jose,2.0,1.0,2.0,1.0,Ended
+4489077,5055,2025-08-03T19:00:00Z,2025,Round,9066,49843,Guabira,Universitario de Vinto,3.0,0.0,3.0,0.0,Ended
+4489078,5055,2025-08-03T21:15:00Z,2025,Round,8543,7302,The Strongest,Blooming,3.0,2.0,3.0,2.0,Ended
+4489082,5055,2025-08-04T19:30:00Z,2025,Round,7641,1299,Oriente Petrolero,Club Aurora,3.0,0.0,3.0,0.0,Ended
+4489083,5055,2025-08-04T21:30:00Z,2025,Round,45832,9065,Always Ready,Nacional Potosi,1.0,0.0,1.0,0.0,Ended
+4445051,5055,2025-08-06T19:00:00Z,2025,Round,69041,7278,San Antonio,Bolívar,0.0,1.0,0.0,1.0,Ended
+4489084,5055,2025-08-08T19:00:00Z,2025,Round,49843,7641,Universitario de Vinto,Oriente Petrolero,2.0,1.0,2.0,1.0,Ended
+4489085,5055,2025-08-08T22:00:00Z,2025,Round,72058,72056,Academia del Balompie,Real Oruro,1.0,2.0,1.0,2.0,Ended
+4489087,5055,2025-08-09T21:30:00Z,2025,Round,9065,8543,Nacional Potosi,The Strongest,0.0,2.0,0.0,2.0,Ended
+4489088,5055,2025-08-10T00:00:00Z,2025,Round,7278,56887,Bolívar,Real Tomayapo,5.0,0.0,5.0,0.0,Ended
+4489090,5055,2025-08-10T19:00:00Z,2025,Round,74521,53984,GV San Jose,Independiente Petrolero,2.0,1.0,2.0,1.0,Ended
+4489089,5055,2025-08-10T21:15:00Z,2025,Round,7302,45832,Blooming,Always Ready,1.0,0.0,1.0,0.0,Ended
+4489091,5055,2025-08-10T23:30:00Z,2025,Round,1299,9066,Club Aurora,Guabira,0.0,2.0,0.0,2.0,Ended
+4445086,5055,2025-08-12T22:00:00Z,2025,Round,9065,49843,Nacional Potosi,Universitario de Vinto,5.0,1.0,5.0,1.0,Ended
+4489086,5055,2025-08-13T00:30:00Z,2025,Round,8373,69041,Jorge Wilstermann,San Antonio,0.0,3.0,0.0,3.0,Ended
+4445047,5055,2025-08-13T22:00:00Z,2025,Round,1299,7302,Club Aurora,Blooming,4.0,1.0,4.0,1.0,Ended
+4489081,5055,2025-08-20T23:30:00Z,2025,Round,53984,8373,Independiente Petrolero,Jorge Wilstermann,2.0,1.0,2.0,1.0,Ended
+4511016,5055,2025-08-22T19:00:00Z,2025,Round,45832,7641,Always Ready,Oriente Petrolero,2.0,0.0,2.0,0.0,Ended
+4511021,5055,2025-08-22T23:00:00Z,2025,Round,56887,72058,Real Tomayapo,Academia del Balompie,2.0,1.0,2.0,1.0,Ended
+4511014,5055,2025-08-23T15:00:00Z,2025,Round,8543,74521,The Strongest,GV San Jose,2.0,1.0,2.0,1.0,Ended
+4511017,5055,2025-08-23T19:00:00Z,2025,Round,69041,1299,San Antonio,Club Aurora,1.0,2.0,1.0,2.0,Ended
+4511015,5055,2025-08-24T00:00:00Z,2025,Round,9066,9065,Guabira,Nacional Potosi,1.0,0.0,1.0,0.0,Ended
+4511018,5055,2025-08-24T19:00:00Z,2025,Round,7302,49843,Blooming,Universitario de Vinto,1.0,0.0,1.0,0.0,Ended
+4511020,5055,2025-08-24T21:15:00Z,2025,Round,72056,53984,Real Oruro,Independiente Petrolero,3.0,4.0,3.0,4.0,Ended
+4511019,5055,2025-08-24T23:30:00Z,2025,Round,8373,7278,Jorge Wilstermann,Bolívar,2.0,2.0,2.0,2.0,Ended
+4511187,5055,2025-09-12T19:00:00Z,2025,Round,49843,56887,Universitario de Vinto,Real Tomayapo,1.0,0.0,1.0,0.0,Ended
+4511186,5055,2025-09-13T00:00:00Z,2025,Round,7278,9066,Bolívar,Guabira,4.0,0.0,4.0,0.0,Ended
+4511185,5055,2025-09-13T19:00:00Z,2025,Round,7641,72056,Oriente Petrolero,Real Oruro,3.0,0.0,3.0,0.0,Ended
+4511183,5055,2025-09-13T21:30:00Z,2025,Round,9065,69041,Nacional Potosi,San Antonio,2.0,3.0,2.0,3.0,Ended
+4511182,5055,2025-09-13T23:30:00Z,2025,Round,1299,8543,Club Aurora,The Strongest,2.0,1.0,2.0,1.0,Ended
+4511181,5055,2025-09-14T19:00:00Z,2025,Round,72058,8373,Academia del Balompie,Jorge Wilstermann,0.0,0.0,0.0,0.0,Ended
+4511184,5055,2025-09-14T21:15:00Z,2025,Round,74521,45832,GV San Jose,Always Ready,0.0,1.0,0.0,1.0,Ended
+4511180,5055,2025-09-15T23:30:00Z,2025,Round,53984,7302,Independiente Petrolero,Blooming,3.0,0.0,3.0,0.0,Ended
+4547391,5055,2025-09-16T19:00:00Z,2025,Round,69041,7641,San Antonio,Oriente Petrolero,1.0,1.0,1.0,1.0,Ended
+4547394,5055,2025-09-17T00:00:00Z,2025,Round,72056,1299,Real Oruro,Club Aurora,5.0,3.0,5.0,3.0,Ended
+4547397,5055,2025-09-17T19:00:00Z,2025,Round,72058,74521,Academia del Balompie,GV San Jose,0.0,0.0,0.0,0.0,Ended
+4547392,5055,2025-09-17T22:00:00Z,2025,Round,8373,9065,Jorge Wilstermann,Nacional Potosi,2.0,5.0,2.0,5.0,Ended
+4547401,5055,2025-09-18T19:00:00Z,2025,Round,45832,49843,Always Ready,Universitario de Vinto,5.0,1.0,5.0,1.0,Ended
+4547399,5055,2025-09-19T23:00:00Z,2025,Round,1299,56887,Club Aurora,Real Tomayapo,1.0,2.0,1.0,2.0,Ended
+4547398,5055,2025-09-20T15:00:00Z,2025,Round,7278,72058,Bolívar,Academia del Balompie,3.0,2.0,3.0,2.0,Ended
+4547400,5055,2025-09-20T19:00:00Z,2025,Round,7641,9065,Oriente Petrolero,Nacional Potosi,2.0,2.0,2.0,2.0,Ended
+4547402,5055,2025-09-20T21:30:00Z,2025,Round,53984,69041,Independiente Petrolero,San Antonio,4.0,2.0,4.0,2.0,Ended
+4547404,5055,2025-09-21T19:00:00Z,2025,Round,9066,8543,Guabira,The Strongest,2.0,1.0,2.0,1.0,Ended
+4547406,5055,2025-09-21T21:15:00Z,2025,Round,45832,8373,Always Ready,Jorge Wilstermann,2.0,0.0,2.0,0.0,Ended
+4547405,5055,2025-09-21T23:30:00Z,2025,Round,74521,7302,GV San Jose,Blooming,1.0,4.0,1.0,4.0,Ended
+4547403,5055,2025-09-22T19:00:00Z,2025,Round,49843,72056,Universitario de Vinto,Real Oruro,2.0,2.0,2.0,2.0,Ended
+4547407,5055,2025-09-23T19:00:00Z,2025,Round,7641,53984,Oriente Petrolero,Independiente Petrolero,2.0,1.0,2.0,1.0,Ended
+4547409,5055,2025-09-24T19:00:00Z,2025,Round,9065,74521,Nacional Potosi,GV San Jose,1.0,2.0,1.0,2.0,Ended
+4547410,5055,2025-09-24T22:30:00Z,2025,Round,8373,7302,Jorge Wilstermann,Blooming,1.0,0.0,1.0,0.0,Ended
+4547408,5055,2025-09-25T00:30:00Z,2025,Round,56887,45832,Real Tomayapo,Always Ready,1.0,2.0,1.0,2.0,Ended
+4547411,5055,2025-09-25T19:00:00Z,2025,Round,69041,8543,San Antonio,The Strongest,3.0,4.0,3.0,4.0,Ended
+4547412,5055,2025-09-25T21:30:00Z,2025,Round,72058,49843,Academia del Balompie,Universitario de Vinto,2.0,0.0,2.0,0.0,Ended
+4547414,5055,2025-09-26T00:00:00Z,2025,Round,72056,9066,Real Oruro,Guabira,3.0,6.0,3.0,6.0,Ended
+4547413,5055,2025-09-27T19:00:00Z,2025,Round,53984,56887,Independiente Petrolero,Real Tomayapo,2.0,1.0,2.0,1.0,Ended
+4547415,5055,2025-09-27T21:30:00Z,2025,Round,1299,9065,Club Aurora,Nacional Potosi,1.0,2.0,1.0,2.0,Ended
+4547416,5055,2025-09-28T19:00:00Z,2025,Round,74521,7278,GV San Jose,Bolívar,0.0,2.0,0.0,2.0,Ended
+4547417,5055,2025-09-28T21:15:00Z,2025,Round,49843,8373,Universitario de Vinto,Jorge Wilstermann,1.0,1.0,1.0,1.0,Ended
+4547418,5055,2025-09-28T23:30:00Z,2025,Round,7302,69041,Blooming,San Antonio,0.0,3.0,0.0,3.0,Ended
+4547420,5055,2025-09-29T19:00:00Z,2025,Round,8543,7641,The Strongest,Oriente Petrolero,2.0,0.0,2.0,0.0,Ended
+4547419,5055,2025-09-29T21:30:00Z,2025,Round,45832,72056,Always Ready,Real Oruro,4.0,0.0,4.0,0.0,Ended
+4547421,5055,2025-09-30T00:00:00Z,2025,Round,9066,72058,Guabira,Academia del Balompie,5.0,1.0,5.0,1.0,Ended
+4547395,5055,2025-10-17T21:30:00Z,2025,Round,56887,9066,Real Tomayapo,Guabira,3.0,2.0,3.0,2.0,Ended
+4547393,5055,2025-10-18T00:00:00Z,2025,Round,8543,53984,The Strongest,Independiente Petrolero,3.0,1.0,3.0,1.0,Ended
+4547422,5055,2025-10-18T19:00:00Z,2025,Round,7302,7278,Blooming,Bolívar,1.0,2.0,1.0,2.0,Ended
+4605257,5055,2025-11-01T19:00:00Z,2025,Round,72056,74521,Real Oruro,GV San Jose,1.0,1.0,1.0,1.0,Ended
+4605255,5055,2025-11-02T19:00:00Z,2025,Round,72058,8543,Academia del Balompie,The Strongest,1.0,2.0,1.0,2.0,Ended
+4605258,5055,2025-11-02T21:15:00Z,2025,Round,56887,8373,Real Tomayapo,Jorge Wilstermann,6.0,1.0,6.0,1.0,Ended
+4605256,5055,2025-11-03T19:00:00Z,2025,Round,7641,9066,Oriente Petrolero,Guabira,4.0,0.0,4.0,0.0,Ended
+4605259,5055,2025-11-03T21:15:00Z,2025,Round,7278,49843,Bolívar,Universitario de Vinto,3.0,0.0,3.0,0.0,Ended
+4605260,5055,2025-11-03T23:30:00Z,2025,Round,1299,53984,Club Aurora,Independiente Petrolero,2.0,3.0,2.0,3.0,Ended
+4605261,5055,2025-11-04T19:00:00Z,2025,Round,69041,45832,San Antonio,Always Ready,0.0,1.0,0.0,1.0,Ended
+4605263,5055,2025-11-04T23:00:00Z,2025,Round,9065,7302,Nacional Potosi,Blooming,3.0,0.0,3.0,0.0,Ended
+4547442,5055,2025-11-06T23:00:00Z,2025,Round,7278,1299,Bolívar,Club Aurora,6.0,1.0,6.0,1.0,Ended
+4605262,5055,2025-11-21T21:30:00Z,2025,Round,74521,1299,GV San Jose,Club Aurora,4.0,1.0,4.0,1.0,Ended
+4605264,5055,2025-11-21T23:30:00Z,2025,Round,53984,72058,Independiente Petrolero,Academia del Balompie,2.0,0.0,2.0,0.0,Ended
+4605265,5055,2025-11-22T19:00:00Z,2025,Round,7302,56887,Blooming,Real Tomayapo,2.0,0.0,2.0,0.0,Ended
+4605266,5055,2025-11-22T21:30:00Z,2025,Round,8543,72056,The Strongest,Real Oruro,2.0,1.0,2.0,1.0,Ended
+4605267,5055,2025-11-23T00:00:00Z,2025,Round,8373,7641,Jorge Wilstermann,Oriente Petrolero,3.0,1.0,3.0,1.0,Ended
+4605269,5055,2025-11-23T19:00:00Z,2025,Round,45832,7278,Always Ready,Bolívar,1.0,1.0,1.0,1.0,Ended
+4605270,5055,2025-11-23T21:45:00Z,2025,Round,49843,9065,Universitario de Vinto,Nacional Potosi,2.0,2.0,2.0,2.0,Ended
+4605268,5055,2025-11-23T23:30:00Z,2025,Round,9066,69041,Guabira,San Antonio,1.0,2.0,1.0,2.0,Ended
+4605271,5055,2025-11-28T22:00:00Z,2025,Round,72056,56887,Real Oruro,Real Tomayapo,5.0,2.0,5.0,2.0,Ended
+4605275,5055,2025-11-29T00:00:00Z,2025,Round,72058,45832,Academia del Balompie,Always Ready,0.0,7.0,0.0,7.0,Ended
+4605273,5055,2025-11-29T19:00:00Z,2025,Round,69041,49843,San Antonio,Universitario de Vinto,2.0,0.0,2.0,0.0,Ended
+4605272,5055,2025-11-29T21:30:00Z,2025,Round,9066,74521,Guabira,GV San Jose,2.0,1.0,2.0,1.0,Ended
+4605274,5055,2025-11-30T00:00:00Z,2025,Round,9065,53984,Nacional Potosi,Independiente Petrolero,2.0,1.0,2.0,1.0,Ended
+4605276,5055,2025-11-30T19:00:00Z,2025,Round,7641,7302,Oriente Petrolero,Blooming,3.0,1.0,3.0,1.0,Ended
+4605278,5055,2025-11-30T21:15:00Z,2025,Round,8543,7278,The Strongest,Bolívar,2.0,3.0,2.0,3.0,Ended
+4605277,5055,2025-11-30T23:30:00Z,2025,Round,1299,8373,Club Aurora,Jorge Wilstermann,1.0,0.0,1.0,0.0,Ended
+4605334,5055,2025-12-02T21:30:00Z,2025,Round,74521,69041,GV San Jose,San Antonio,1.0,5.0,1.0,5.0,Ended
+4605335,5055,2025-12-02T23:30:00Z,2025,Round,53984,9066,Independiente Petrolero,Guabira,3.0,1.0,3.0,1.0,Ended
+4605332,5055,2025-12-03T19:00:00Z,2025,Round,7302,72058,Blooming,Academia del Balompie,6.0,0.0,6.0,0.0,Ended
+4605333,5055,2025-12-03T22:00:00Z,2025,Round,56887,7641,Real Tomayapo,Oriente Petrolero,1.0,0.0,1.0,0.0,Ended
+4605336,5055,2025-12-04T00:00:00Z,2025,Round,8373,72056,Jorge Wilstermann,Real Oruro,3.0,1.0,3.0,1.0,Ended
+4605337,5055,2025-12-04T19:00:00Z,2025,Round,45832,1299,Always Ready,Club Aurora,5.0,3.0,5.0,3.0,Ended
+4605339,5055,2025-12-04T22:00:00Z,2025,Round,49843,8543,Universitario de Vinto,The Strongest,0.0,1.0,0.0,1.0,Ended
+4605338,5055,2025-12-05T00:00:00Z,2025,Round,7278,9065,Bolívar,Nacional Potosi,5.0,2.0,5.0,2.0,Ended
+4605341,5055,2025-12-06T19:00:00Z,2025,Round,7641,74521,Oriente Petrolero,GV San Jose,0.0,2.0,0.0,2.0,Ended
+4605340,5055,2025-12-06T21:30:00Z,2025,Round,72056,7302,Real Oruro,Blooming,10.0,1.0,10.0,1.0,Ended
+4605342,5055,2025-12-07T00:00:00Z,2025,Round,9066,8373,Guabira,Jorge Wilstermann,6.0,3.0,6.0,3.0,Ended
+4605344,5055,2025-12-07T19:00:00Z,2025,Round,53984,7278,Independiente Petrolero,Bolívar,1.0,2.0,1.0,2.0,Ended
+4605343,5055,2025-12-07T21:15:00Z,2025,Round,8543,45832,The Strongest,Always Ready,2.0,3.0,2.0,3.0,Ended
+4605345,5055,2025-12-08T00:00:00Z,2025,Round,1299,49843,Club Aurora,Universitario de Vinto,2.0,0.0,2.0,0.0,Ended
+4605346,5055,2025-12-08T19:00:00Z,2025,Round,69041,56887,San Antonio,Real Tomayapo,5.0,4.0,5.0,4.0,Ended
+4605347,5055,2025-12-08T23:00:00Z,2025,Round,9065,72058,Nacional Potosi,Academia del Balompie,2.0,0.0,2.0,0.0,Ended
+4628261,5055,2025-12-09T23:00:00Z,2025,Round,8373,74521,Jorge Wilstermann,GV San Jose,2.0,2.0,2.0,2.0,Ended
+4628262,5055,2025-12-10T19:00:00Z,2025,Round,7302,1299,Blooming,Club Aurora,2.0,1.0,2.0,1.0,Ended
+4628260,5055,2025-12-10T21:30:00Z,2025,Round,49843,53984,Universitario de Vinto,Independiente Petrolero,2.0,3.0,2.0,3.0,Ended
+4628256,5055,2025-12-11T19:00:00Z,2025,Round,72058,7641,Academia del Balompie,Oriente Petrolero,5.0,2.0,5.0,2.0,Ended
+4628259,5055,2025-12-11T21:30:00Z,2025,Round,72056,9065,Real Oruro,Nacional Potosi,1.0,2.0,1.0,2.0,Ended
+4628255,5055,2025-12-12T00:15:00Z,2025,Round,56887,8543,Real Tomayapo,The Strongest,1.0,0.0,1.0,0.0,Ended
+4628257,5055,2025-12-12T00:15:00Z,2025,Round,45832,9066,Always Ready,Guabira,6.0,0.0,6.0,0.0,Ended
+4628258,5055,2025-12-12T00:15:00Z,2025,Round,7278,69041,Bolívar,San Antonio,5.0,0.0,5.0,0.0,Ended
+4629212,5055,2025-12-13T21:30:00Z,2025,Round,74521,49843,GV San Jose,Universitario de Vinto,5.0,0.0,5.0,0.0,Ended
+4629213,5055,2025-12-14T19:00:00Z,2025,Round,7641,7278,Oriente Petrolero,Bolívar,1.0,3.0,1.0,3.0,Ended
+4629214,5055,2025-12-14T19:00:00Z,2025,Round,53984,45832,Independiente Petrolero,Always Ready,5.0,2.0,5.0,2.0,Ended
+4629215,5055,2025-12-14T19:00:00Z,2025,Round,8543,8373,The Strongest,Jorge Wilstermann,6.0,0.0,6.0,0.0,Ended
+4629216,5055,2025-12-14T21:30:00Z,2025,Round,9066,7302,Guabira,Blooming,1.0,0.0,1.0,0.0,Ended
+4629217,5055,2025-12-14T21:30:00Z,2025,Round,9065,56887,Nacional Potosi,Real Tomayapo,1.0,0.0,1.0,0.0,Ended
+4629218,5055,2025-12-15T19:00:00Z,2025,Round,69041,72056,San Antonio,Real Oruro,5.0,3.0,5.0,3.0,Ended
+4629219,5055,2025-12-15T23:00:00Z,2025,Round,1299,72058,Club Aurora,Academia del Balompie,3.0,2.0,3.0,2.0,Ended
+4637002,5055,2025-12-21T20:00:00Z,2025,Round,88240,72058,I.N. San Juan FC,Academia del Balompie,3.0,1.0,3.0,1.0,Ended
+4637003,5055,2025-12-23T19:00:00Z,2025,Round,72058,88240,Academia del Balompie,I.N. San Juan FC,2.0,0.0,2.0,0.0,After Penalties
+4696379,5055,2026-04-03T19:00:00Z,2025,Round,7278,72056,Bolívar,Real Oruro,5.0,2.0,5.0,2.0,Ended
+4696378,5055,2026-04-03T21:15:00Z,2025,Round,53984,9065,Independiente Petrolero,Nacional Potosi,0.0,3.0,0.0,3.0,Ended
+4696377,5055,2026-04-03T23:30:00Z,2025,Round,7302,9066,Blooming,Guabira,5.0,0.0,5.0,0.0,Ended
+4696376,5055,2026-04-04T19:00:00Z,2025,Round,45832,56887,Always Ready,Real Tomayapo,4.0,0.0,4.0,0.0,Ended
+4696375,5055,2026-04-04T21:15:00Z,2025,Round,1285,1299,Real Potosi,Club Aurora,0.0,0.0,0.0,0.0,Ended
+4696374,5055,2026-04-04T23:30:00Z,2025,Round,69041,7641,San Antonio,Oriente Petrolero,2.0,0.0,2.0,0.0,Ended
+4696373,5055,2026-04-05T19:00:00Z,2025,Round,74521,72058,GV San Jose,Academia del Balompie,1.0,2.0,1.0,2.0,Ended
+4696372,5055,2026-04-05T21:15:00Z,2025,Round,49843,8543,Universitario de Vinto,The Strongest,1.0,2.0,1.0,2.0,Ended
+4696371,5055,2026-04-11T00:00:00Z,2025,Round,9066,53984,Guabira,Independiente Petrolero,2.0,2.0,2.0,2.0,Ended
+4696370,5055,2026-04-11T19:00:00Z,2025,Round,72058,7278,Academia del Balompie,Bolívar,0.0,2.0,0.0,2.0,Ended
+4696369,5055,2026-04-11T21:15:00Z,2025,Round,9065,49843,Nacional Potosi,Universitario de Vinto,1.0,0.0,1.0,0.0,Ended
+4696368,5055,2026-04-11T23:30:00Z,2025,Round,1299,45832,Club Aurora,Always Ready,1.0,1.0,1.0,1.0,Ended
+4696367,5055,2026-04-12T19:00:00Z,2025,Round,72056,7302,Real Oruro,Blooming,2.0,2.0,2.0,2.0,Ended
+4696366,5055,2026-04-12T21:15:00Z,2025,Round,8543,69041,The Strongest,San Antonio,3.0,2.0,3.0,2.0,Ended
+4696365,5055,2026-04-12T23:30:00Z,2025,Round,7641,74521,Oriente Petrolero,GV San Jose,2.0,1.0,2.0,1.0,Ended
+4696364,5055,2026-04-14T00:00:00Z,2025,Round,56887,1285,Real Tomayapo,Real Potosi,1.0,1.0,1.0,1.0,Ended
+4696363,5055,2026-04-21T19:00:00Z,2025,Round,49843,72058,Universitario de Vinto,Academia del Balompie,5.0,2.0,5.0,2.0,Ended
+4696362,5055,2026-04-21T22:00:00Z,2025,Round,74521,1299,GV San Jose,Club Aurora,1.0,1.0,1.0,1.0,Ended
+4696361,5055,2026-04-22T00:00:00Z,2025,Round,7278,53984,Bolívar,Independiente Petrolero,1.0,2.0,1.0,2.0,Ended
+4696360,5055,2026-04-22T19:00:00Z,2025,Round,45832,7641,Always Ready,Oriente Petrolero,1.0,0.0,1.0,0.0,Ended
+4702627,5055,2026-04-22T22:00:00Z,2025,Round,1285,9066,Real Potosi,Guabira,3.0,0.0,3.0,0.0,Ended
+4696357,5055,2026-04-23T00:00:00Z,2025,Round,7302,9065,Blooming,Nacional Potosi,2.0,1.0,2.0,1.0,Ended
+4696358,5055,2026-04-23T19:00:00Z,2025,Round,69041,72056,San Antonio,Real Oruro,2.0,1.0,2.0,1.0,Ended
+4696356,5055,2026-04-24T00:00:00Z,2025,Round,56887,8543,Real Tomayapo,The Strongest,0.0,0.0,0.0,0.0,Ended
+4696355,5055,2026-04-25T00:00:00Z,2025,Round,53984,49843,Independiente Petrolero,Universitario de Vinto,2.0,1.0,2.0,1.0,Ended
+4696354,5055,2026-04-25T19:00:00Z,2025,Round,9065,74521,Nacional Potosi,GV San Jose,1.0,1.0,1.0,1.0,Ended
+4696352,5055,2026-04-25T21:15:00Z,2025,Round,72058,7302,Academia del Balompie,Blooming,3.0,2.0,3.0,2.0,Ended
+4696353,5055,2026-04-25T23:30:00Z,2025,Round,9066,45832,Guabira,Always Ready,1.0,2.0,1.0,2.0,Ended
+4696351,5055,2026-04-26T19:00:00Z,2025,Round,72056,8543,Real Oruro,The Strongest,2.0,3.0,2.0,3.0,Ended
+4696350,5055,2026-04-26T21:15:00Z,2025,Round,7278,56887,Bolívar,Real Tomayapo,6.0,0.0,6.0,0.0,Ended
+4696349,5055,2026-04-26T23:30:00Z,2025,Round,7641,1285,Oriente Petrolero,Real Potosi,2.0,0.0,2.0,0.0,Ended
+4696348,5055,2026-04-28T00:00:00Z,2025,Round,1299,69041,Club Aurora,San Antonio,3.0,1.0,3.0,1.0,Ended
+4696347,5055,2026-05-01T19:00:00Z,2025,Round,69041,53984,San Antonio,Independiente Petrolero,2.0,2.0,2.0,2.0,Ended
+4696346,5055,2026-05-01T21:15:00Z,2025,Round,1285,72056,Real Potosi,Real Oruro,1.0,2.0,1.0,2.0,Ended
+4696345,5055,2026-05-02T19:00:00Z,2025,Round,45832,9065,Always Ready,Nacional Potosi,3.0,1.0,3.0,1.0,Ended
+4696344,5055,2026-05-02T21:15:00Z,2025,Round,1299,9066,Club Aurora,Guabira,4.0,2.0,4.0,2.0,Ended
+4696343,5055,2026-05-02T23:30:00Z,2025,Round,7641,56887,Oriente Petrolero,Real Tomayapo,3.0,1.0,3.0,1.0,Ended
+4696342,5055,2026-05-03T19:00:00Z,2025,Round,74521,7278,GV San Jose,Bolívar,1.0,2.0,1.0,2.0,Ended
+4696340,5055,2026-05-03T21:15:00Z,2025,Round,8543,72058,The Strongest,Academia del Balompie,3.0,1.0,3.0,1.0,Ended
+4696339,5055,2026-05-05T00:00:00Z,2025,Round,49843,7302,Universitario de Vinto,Blooming,1.0,1.0,1.0,1.0,Ended
+4696337,5055,2026-05-09T21:15:00Z,2025,Round,9066,74521,Guabira,GV San Jose,3.0,0.0,3.0,0.0,Ended
+4696336,5055,2026-05-09T23:30:00Z,2025,Round,56887,69041,Real Tomayapo,San Antonio,1.0,0.0,1.0,0.0,Ended
+4696335,5055,2026-05-10T19:00:00Z,2025,Round,53984,45832,Independiente Petrolero,Always Ready,0.0,0.0,0.0,0.0,Ended
+4696333,5055,2026-05-10T21:15:00Z,2025,Round,8543,1285,The Strongest,Real Potosi,0.0,0.0,0.0,0.0,Ended
+4696334,5055,2026-05-10T23:30:00Z,2025,Round,7302,7278,Blooming,Bolívar,0.0,0.0,0.0,0.0,Ended
+4696332,5055,2026-05-11T19:00:00Z,2025,Round,72058,7641,Academia del Balompie,Oriente Petrolero,3.0,1.0,3.0,1.0,Ended
+4697740,5055,2026-05-12T19:00:00Z,2025,Round,69041,49843,San Antonio,Universitario de Vinto,0.0,2.0,0.0,2.0,Ended
+4697743,5055,2026-05-13T00:00:00Z,2025,Round,1299,72056,Club Aurora,Real Oruro,1.0,1.0,1.0,1.0,Ended
+4697744,5055,2026-05-13T22:00:00Z,2025,Round,53984,7302,Independiente Petrolero,Blooming,3.0,1.0,3.0,1.0,Ended
+4697746,5055,2026-05-14T00:00:00Z,2025,Round,7278,9065,Bolívar,Nacional Potosi,1.0,1.0,1.0,1.0,Ended
+4697742,5055,2026-05-14T19:00:00Z,2025,Round,45832,8543,Always Ready,The Strongest,0.0,1.0,0.0,1.0,Ended
+4697747,5055,2026-05-15T00:00:00Z,2025,Round,7641,9066,Oriente Petrolero,Guabira,2.0,2.0,2.0,2.0,Ended
+4697748,5055,2026-05-16T00:00:00Z,2025,Round,56887,1299,Real Tomayapo,Club Aurora,0.0,2.0,0.0,2.0,Ended
+4697749,5055,2026-05-16T19:00:00Z,2025,Round,49843,7278,Universitario de Vinto,Bolívar,3.0,2.0,3.0,2.0,Ended
+4697754,5055,2026-05-17T23:30:00Z,2025,Round,9066,9065,Guabira,Nacional Potosi,2.0,1.0,2.0,1.0,Ended
+4697764,5055,2026-05-29T19:00:00Z,2025,Round,69041,9066,San Antonio,Guabira,1.0,2.0,1.0,2.0,Ended
+4697765,5055,2026-05-30T19:00:00Z,2025,Round,72058,45832,Academia del Balompie,Always Ready,1.0,3.0,1.0,3.0,Ended
+4697770,5055,2026-05-31T20:00:00Z,2025,Round,7641,7302,Oriente Petrolero,Blooming,0.0,1.0,0.0,1.0,Ended
+4697771,5055,2026-06-02T00:00:00Z,2025,Round,49843,1299,Universitario de Vinto,Club Aurora,1.0,2.0,1.0,2.0,Ended
+4697741,5055,2026-07-07T23:00:00Z,2026,Round,74521,56887,GV San Jose,Real Tomayapo,3.0,2.0,3.0,2.0,Ended
+4696338,5055,2026-07-08T22:00:00Z,2026,Round,72056,49843,Real Oruro,Universitario de Vinto,4.0,1.0,4.0,1.0,Ended
+4697745,5055,2026-07-09T00:00:00Z,2026,Round,1285,72058,Real Potosi,Academia del Balompie,3.0,1.0,3.0,1.0,Ended
+4696341,5055,2026-07-10T00:00:00Z,2026,Round,9065,1299,Nacional Potosi,Club Aurora,2.0,0.0,2.0,0.0,Ended
+4697766,5055,2026-07-11T19:00:00Z,2026,Round,72056,74521,Real Oruro,GV San Jose,3.0,1.0,3.0,1.0,Ended
+4697769,5055,2026-07-12T19:00:00Z,2026,Round,1285,9065,Real Potosi,Nacional Potosi,1.0,1.0,1.0,1.0,Ended
+4697768,5055,2026-07-12T21:15:00Z,2026,Round,8543,7278,The Strongest,Bolívar,1.0,1.0,1.0,1.0,Ended
+4697767,5055,2026-07-12T23:30:00Z,2026,Round,56887,53984,Real Tomayapo,Independiente Petrolero,2.0,1.0,2.0,1.0,Ended
+4697750,5055,2026-07-14T22:00:00Z,2026,Round,72056,45832,Real Oruro,Always Ready,0.0,6.0,0.0,6.0,Ended
+4697751,5055,2026-07-15T00:30:00Z,2026,Round,7302,74521,Blooming,GV San Jose,1.0,1.0,1.0,1.0,Ended
+4697755,5055,2026-07-15T22:00:00Z,2026,Round,1285,69041,Real Potosi,San Antonio,5.0,0.0,5.0,0.0,Ended
+4697753,5055,2026-07-16T00:00:00Z,2026,Round,8543,7641,The Strongest,Oriente Petrolero,2.0,1.0,2.0,1.0,Ended
+4697752,5055,2026-07-16T19:00:00Z,2026,Round,72058,53984,Academia del Balompie,Independiente Petrolero,3.0,1.0,3.0,1.0,Ended
+4697761,5055,2026-07-18T00:00:00Z,2026,Round,7278,9066,Bolívar,Guabira,4.0,0.0,4.0,0.0,Ended
+4697757,5055,2026-07-18T19:00:00Z,2026,Round,45832,49843,Always Ready,Universitario de Vinto,4.0,0.0,4.0,0.0,Ended
+4697763,5055,2026-07-19T00:30:00Z,2026,Round,1299,7641,Club Aurora,Oriente Petrolero,2.0,2.0,2.0,2.0,Ended
+4697756,5055,2026-07-19T15:00:00Z,2026,Round,74521,8543,GV San Jose,The Strongest,0.0,0.0,0.0,0.0,Ended
+4697762,5055,2026-07-20T00:30:00Z,2026,Round,7302,56887,Blooming,Real Tomayapo,1.0,0.0,1.0,0.0,Ended
+4697758,5055,2026-07-20T19:00:00Z,2026,Round,69041,72058,San Antonio,Academia del Balompie,2.0,1.0,2.0,1.0,Ended
+4697760,5055,2026-07-20T23:00:00Z,2026,Round,9065,72056,Nacional Potosi,Real Oruro,1.0,4.0,1.0,4.0,Ended
+4697759,5055,2026-07-21T23:00:00Z,2026,Round,53984,1285,Independiente Petrolero,Real Potosi,1.0,2.0,1.0,2.0,Ended
+4715374,5055,2026-07-24T23:00:00Z,2026,Round,1299,72058,Club Aurora,Academia del Balompie,3.0,2.0,3.0,2.0,Ended
+4715371,5055,2026-07-25T19:00:00Z,2026,Round,45832,69041,Always Ready,San Antonio,3.0,1.0,3.0,1.0,Ended
+4715373,5055,2026-07-25T21:15:00Z,2026,Round,9066,72056,Guabira,Real Oruro,4.0,1.0,4.0,1.0,Ended
+4715372,5055,2026-07-25T23:30:00Z,2026,Round,53984,7641,Independiente Petrolero,Oriente Petrolero,1.0,2.0,1.0,2.0,Ended
+4715369,5055,2026-07-26T19:00:00Z,2026,Round,7302,8543,Blooming,The Strongest,1.0,1.0,1.0,1.0,Ended
+4715370,5055,2026-07-26T21:15:00Z,2026,Round,7278,1285,Bolívar,Real Potosi,2.0,1.0,2.0,1.0,Ended
+4715376,5055,2026-07-26T23:30:00Z,2026,Round,9065,56887,Nacional Potosi,Real Tomayapo,4.0,1.0,4.0,1.0,Ended
+4715375,5055,2026-07-27T19:00:00Z,2026,Round,74521,49843,GV San Jose,Universitario de Vinto,2.0,1.0,2.0,1.0,Ended
+4715367,5055,2026-07-31T19:00:00Z,2026,Round,49843,9066,Universitario de Vinto,Guabira,1.0,1.0,1.0,1.0,Ended
+4715365,5055,2026-07-31T21:30:00Z,2026,Round,8543,1299,The Strongest,Club Aurora,1.0,1.0,1.0,1.0,Ended
+4715364,5055,2026-07-31T23:00:00Z,2026,Round,56887,72058,Real Tomayapo,Academia del Balompie,1.0,1.0,1.0,1.0,Ended
+4715362,5055,2026-08-01T19:00:00Z,2026,Round,72056,53984,Real Oruro,Independiente Petrolero,0.0,3.0,0.0,3.0,Ended
+4715366,5055,2026-08-01T21:15:00Z,2026,Round,69041,7302,San Antonio,Blooming,2.0,0.0,2.0,0.0,Ended
+4715368,5055,2026-08-02T19:00:00Z,2026,Round,1285,74521,Real Potosi,GV San Jose,0.0,0.0,0.0,0.0,Ended
+4715363,5055,2026-08-02T21:15:00Z,2026,Round,45832,7278,Always Ready,Bolívar,1.0,0.0,1.0,0.0,Ended
+4715361,5055,2026-08-02T23:30:00Z,2026,Round,7641,9065,Oriente Petrolero,Nacional Potosi,1.0,0.0,1.0,0.0,Ended
+4715360,5055,2026-08-04T19:00:00Z,2026,Round,72058,72056,Academia del Balompie,Real Oruro,4.0,1.0,4.0,1.0,Ended
+4715357,5055,2026-08-04T22:00:00Z,2026,Round,53984,1299,Independiente Petrolero,Club Aurora,1.0,1.0,1.0,1.0,Ended
+4715354,5055,2026-08-05T00:00:00Z,2026,Round,9066,56887,Guabira,Real Tomayapo,3.0,0.0,3.0,0.0,Ended
+4715356,5055,2026-08-05T19:00:00Z,2026,Round,74521,69041,GV San Jose,San Antonio,0.0,0.0,0.0,0.0,Ended
+4715359,5055,2026-08-05T22:00:00Z,2026,Round,9065,8543,Nacional Potosi,The Strongest,2.0,3.0,2.0,3.0,Ended
+4715358,5055,2026-08-06T00:00:00Z,2026,Round,7278,7641,Bolívar,Oriente Petrolero,2.0,1.0,2.0,1.0,Ended
+4715355,5055,2026-08-06T19:00:00Z,2026,Round,49843,1285,Universitario de Vinto,Real Potosi,0.0,2.0,0.0,2.0,Ended
+4715353,5055,2026-08-06T23:30:00Z,2026,Round,7302,45832,Blooming,Always Ready,0.0,0.0,0.0,0.0,Ended
+4746281,5055,2026-08-07T21:15:00Z,2026,Round,72058,9066,Academia del Balompie,Guabira,0.0,1.0,0.0,1.0,Ended
+4746280,5055,2026-08-07T23:30:00Z,2026,Round,56887,72056,Real Tomayapo,Real Oruro,1.0,2.0,1.0,2.0,Ended
+4746279,5055,2026-08-08T19:00:00Z,2026,Round,69041,9065,San Antonio,Nacional Potosi,2.0,1.0,2.0,1.0,Ended
+4746275,5055,2026-08-08T21:15:00Z,2026,Round,8543,53984,The Strongest,Independiente Petrolero,1.0,2.0,1.0,2.0,Ended
+4746277,5055,2026-08-08T23:30:00Z,2026,Round,1299,7278,Club Aurora,Bolívar,2.0,4.0,2.0,4.0,Ended
+4746276,5055,2026-08-09T19:00:00Z,2026,Round,74521,45832,GV San Jose,Always Ready,2.0,3.0,2.0,3.0,Ended
+4746278,5055,2026-08-09T21:15:00Z,2026,Round,1285,7302,Real Potosi,Blooming,2.0,0.0,2.0,0.0,Ended
+4746274,5055,2026-08-09T23:30:00Z,2026,Round,7641,49843,Oriente Petrolero,Universitario de Vinto,5.0,0.0,5.0,0.0,Ended
+4806274,5055,2026-08-14T19:00:00Z,2026,Round,49843,56887,Universitario de Vinto,Real Tomayapo,0.0,1.0,0.0,1.0,Ended
+4806275,5055,2026-08-15T00:00:00Z,2026,Round,7278,69041,Bolívar,San Antonio,4.0,1.0,4.0,1.0,Ended
+4806273,5055,2026-08-15T19:00:00Z,2026,Round,72056,7641,Real Oruro,Oriente Petrolero,2.0,3.0,2.0,3.0,Ended
+4806272,5055,2026-08-15T21:15:00Z,2026,Round,9066,8543,Guabira,The Strongest,3.0,1.0,3.0,1.0,Ended
+4806271,5055,2026-08-15T23:30:00Z,2026,Round,7302,1299,Blooming,Club Aurora,3.0,0.0,3.0,0.0,Ended
+4806270,5055,2026-08-16T19:00:00Z,2026,Round,45832,1285,Always Ready,Real Potosi,1.0,1.0,1.0,1.0,Ended
+4806269,5055,2026-08-16T21:15:00Z,2026,Round,9065,72058,Nacional Potosi,Academia del Balompie,2.0,0.0,2.0,0.0,Ended
+4806268,5055,2026-08-17T00:00:00Z,2026,Round,53984,74521,Independiente Petrolero,GV San Jose,1.0,0.0,1.0,0.0,Ended
+4806267,5055,2026-08-21T22:30:00Z,2026,Round,8543,49843,The Strongest,Universitario de Vinto,4.0,3.0,4.0,3.0,Ended
+4806265,5055,2026-08-22T00:30:00Z,2026,Round,7641,69041,Oriente Petrolero,San Antonio,4.0,0.0,4.0,0.0,Ended
+4806266,5055,2026-08-22T19:00:00Z,2026,Round,72058,74521,Academia del Balompie,GV San Jose,2.0,2.0,2.0,2.0,Ended
+4806264,5055,2026-08-22T21:15:00Z,2026,Round,1299,1285,Club Aurora,Real Potosi,0.0,0.0,0.0,0.0,Ended
+4806263,5055,2026-08-22T23:30:00Z,2026,Round,9065,53984,Nacional Potosi,Independiente Petrolero,3.0,0.0,3.0,0.0,Ended
+4806262,5055,2026-08-23T19:00:00Z,2026,Round,72056,7278,Real Oruro,Bolívar,2.0,4.0,2.0,4.0,Ended
+4806260,5055,2026-08-23T21:15:00Z,2026,Round,9066,7302,Guabira,Blooming,1.0,1.0,1.0,1.0,Ended
+4806261,5055,2026-08-23T23:30:00Z,2026,Round,56887,45832,Real Tomayapo,Always Ready,1.0,1.0,1.0,1.0,Ended
+4806259,5055,2026-08-25T19:00:00Z,2026,Round,74521,7641,GV San Jose,Oriente Petrolero,3.0,3.0,3.0,3.0,Ended
+4806258,5055,2026-08-25T23:00:00Z,2026,Round,49843,9065,Universitario de Vinto,Nacional Potosi,2.0,0.0,2.0,0.0,Ended
+4806257,5055,2026-08-26T19:00:00Z,2026,Round,69041,8543,San Antonio,The Strongest,0.0,3.0,0.0,3.0,Ended
+4806256,5055,2026-08-26T22:30:00Z,2026,Round,1285,56887,Real Potosi,Real Tomayapo,0.0,1.0,0.0,1.0,Ended
+4806255,5055,2026-08-27T00:30:00Z,2026,Round,7302,72056,Blooming,Real Oruro,1.0,1.0,1.0,1.0,Ended
+4806254,5055,2026-08-27T19:00:00Z,2026,Round,45832,1299,Always Ready,Club Aurora,2.0,2.0,2.0,2.0,Ended
+4806253,5055,2026-08-27T22:30:00Z,2026,Round,53984,9066,Independiente Petrolero,Guabira,3.0,1.0,3.0,1.0,Ended
+4806251,5055,2026-08-28T00:30:00Z,2026,Round,7278,72058,Bolívar,Academia del Balompie,4.0,1.0,4.0,1.0,Ended
+4806252,5055,2026-09-04T19:00:00Z,2026,Round,72056,69041,Real Oruro,San Antonio,2.0,0.0,2.0,0.0,Ended
+4806250,5055,2026-09-04T21:15:00Z,2026,Round,72058,49843,Academia del Balompie,Universitario de Vinto,2.0,0.0,2.0,0.0,Ended
+4806249,5055,2026-09-05T19:00:00Z,2026,Round,9066,1285,Guabira,Real Potosi,1.0,1.0,1.0,1.0,Ended
+4806248,5055,2026-09-05T21:15:00Z,2026,Round,1299,74521,Club Aurora,GV San Jose,3.0,0.0,3.0,0.0,Ended
+4806247,5055,2026-09-05T23:30:00Z,2026,Round,7641,45832,Oriente Petrolero,Always Ready,1.0,2.0,1.0,2.0,Ended
+4806246,5055,2026-09-06T19:00:00Z,2026,Round,53984,7278,Independiente Petrolero,Bolívar,0.0,4.0,0.0,4.0,Ended
+4806245,5055,2026-09-06T22:00:00Z,2026,Round,8543,56887,The Strongest,Real Tomayapo,3.0,1.0,3.0,1.0,Ended
+4806244,5055,2026-09-07T00:00:00Z,2026,Round,9065,7302,Nacional Potosi,Blooming,2.0,1.0,2.0,1.0,Ended
+4806243,5055,2026-09-11T22:00:00Z,2026,Round,69041,1299,San Antonio,Club Aurora,0.0,2.0,0.0,2.0,Ended
+4806241,5055,2026-09-12T00:00:00Z,2026,Round,1285,7641,Real Potosi,Oriente Petrolero,2.0,1.0,2.0,1.0,Ended
+4806242,5055,2026-09-12T19:00:00Z,2026,Round,74521,9065,GV San Jose,Nacional Potosi,0.0,3.0,0.0,3.0,Ended
+4806240,5055,2026-09-12T21:30:00Z,2026,Round,8543,72056,The Strongest,Real Oruro,5.0,0.0,5.0,0.0,Ended
+4806239,5055,2026-09-13T00:00:00Z,2026,Round,7302,72058,Blooming,Academia del Balompie,6.0,1.0,6.0,1.0,Ended
+4806238,5055,2026-09-13T19:00:00Z,2026,Round,45832,9066,Always Ready,Guabira,6.0,0.0,6.0,0.0,Ended
+4806237,5055,2026-09-13T21:30:00Z,2026,Round,49843,53984,Universitario de Vinto,Independiente Petrolero,3.0,1.0,3.0,1.0,Ended
+4806236,5055,2026-09-14T00:00:00Z,2026,Round,56887,7278,Real Tomayapo,Bolívar,1.0,2.0,1.0,2.0,Ended
+4806235,5055,2026-09-15T19:00:00Z,2026,Round,72056,1285,Real Oruro,Real Potosi,0.0,2.0,0.0,2.0,Ended
+4806234,5055,2026-09-15T21:30:00Z,2026,Round,72058,8543,Academia del Balompie,The Strongest,1.0,2.0,1.0,2.0,Ended
+4806233,5055,2026-09-16T19:00:00Z,2026,Round,9066,1299,Guabira,Club Aurora,3.0,1.0,3.0,1.0,Ended
+4806232,5055,2026-09-16T22:00:00Z,2026,Round,9065,45832,Nacional Potosi,Always Ready,0.0,4.0,0.0,4.0,Ended
+4806231,5055,2026-09-17T00:30:00Z,2026,Round,7302,49843,Blooming,Universitario de Vinto,1.0,1.0,1.0,1.0,Ended
+4806230,5055,2026-09-17T22:00:00Z,2026,Round,56887,7641,Real Tomayapo,Oriente Petrolero,0.0,2.0,0.0,2.0,Ended
+4806229,5055,2026-09-18T00:30:00Z,2026,Round,7278,74521,Bolívar,GV San Jose,4.0,2.0,4.0,2.0,Ended
+4806228,5055,2026-09-18T23:15:00Z,2026,Round,53984,69041,Independiente Petrolero,San Antonio,1.0,3.0,1.0,3.0,Ended
+4806227,5055,2026-10-09T19:00:00Z,2026,Round,69041,56887,San Antonio,Real Tomayapo,0.0,0.0,0.0,0.0,Ended
+4806226,5055,2026-10-10T19:00:00Z,2026,Round,49843,72056,Universitario de Vinto,Real Oruro,1.0,3.0,1.0,3.0,Ended
+4806225,5055,2026-10-10T23:30:00Z,2026,Round,7641,72058,Oriente Petrolero,Academia del Balompie,1.0,0.0,1.0,0.0,Ended
+4806223,5055,2026-10-11T19:00:00Z,2026,Round,1285,8543,Real Potosi,The Strongest,1.0,0.0,1.0,0.0,Ended
+4806224,5055,2026-10-11T21:15:00Z,2026,Round,1299,9065,Club Aurora,Nacional Potosi,2.0,2.0,2.0,2.0,Ended
+4806222,5055,2026-10-11T23:30:00Z,2026,Round,7278,7302,Bolívar,Blooming,1.0,0.0,1.0,0.0,Ended
+4806221,5055,2026-10-12T19:00:00Z,2026,Round,74521,9066,GV San Jose,Guabira,4.0,1.0,4.0,1.0,Ended
+4806219,5055,2026-10-12T21:15:00Z,2026,Round,45832,53984,Always Ready,Independiente Petrolero,2.0,0.0,2.0,0.0,Ended
+4806220,5055,2026-10-16T19:00:00Z,2026,Round,72058,1285,Academia del Balompie,Real Potosi,0.0,1.0,0.0,1.0,Ended
+4806218,5055,2026-10-17T00:00:00Z,2026,Round,56887,74521,Real Tomayapo,GV San Jose,1.0,0.0,1.0,0.0,Ended
+4806217,5055,2026-10-17T19:00:00Z,2026,Round,72056,1299,Real Oruro,Club Aurora,1.0,0.0,1.0,0.0,Ended
+4806214,5055,2026-10-17T21:15:00Z,2026,Round,49843,69041,Universitario de Vinto,San Antonio,2.0,1.0,2.0,1.0,Ended
+4806213,5055,2026-10-17T23:30:00Z,2026,Round,7302,53984,Blooming,Independiente Petrolero,0.0,0.0,0.0,0.0,Ended
+4806212,5055,2026-10-18T19:00:00Z,2026,Round,9065,7278,Nacional Potosi,Bolívar,0.0,1.0,0.0,1.0,Ended
+4806215,5055,2026-10-18T21:15:00Z,2026,Round,8543,45832,The Strongest,Always Ready,2.0,1.0,2.0,1.0,Ended
+4806216,5055,2026-10-18T23:30:00Z,2026,Round,9066,7641,Guabira,Oriente Petrolero,1.0,1.0,1.0,1.0,Ended
+4874867,5055,2026-10-24T20:20:00Z,2026,Round,74521,7302,GV San Jose,Blooming,2.0,1.0,2.0,1.0,Ended
+4874866,5055,2026-10-24T21:15:00Z,2026,Round,69041,1285,San Antonio,Real Potosi,2.0,1.0,2.0,1.0,Ended
+4874865,5055,2026-10-24T23:30:00Z,2026,Round,53984,72058,Independiente Petrolero,Academia del Balompie,4.0,2.0,4.0,2.0,Ended
+4874864,5055,2026-10-25T19:00:00Z,2026,Round,45832,72056,Always Ready,Real Oruro,5.0,1.0,5.0,1.0,Ended
+4874863,5055,2026-10-25T21:15:00Z,2026,Round,1299,56887,Club Aurora,Real Tomayapo,1.0,0.0,1.0,0.0,Ended
+4874862,5055,2026-10-25T23:30:00Z,2026,Round,7641,8543,Oriente Petrolero,The Strongest,2.0,1.0,2.0,1.0,Ended
+4874861,5055,2026-10-26T22:00:00Z,2026,Round,9065,9066,Nacional Potosi,Guabira,3.0,0.0,3.0,0.0,Ended
+4874860,5055,2026-10-27T00:00:00Z,2026,Round,7278,49843,Bolívar,Universitario de Vinto,2.0,1.0,2.0,1.0,Ended
+4874859,5055,2026-10-30T22:00:00Z,2026,Round,1285,53984,Real Potosi,Independiente Petrolero,1.0,1.0,1.0,1.0,Ended
+4874858,5055,2026-10-31T00:00:00Z,2026,Round,7641,1299,Oriente Petrolero,Club Aurora,1.0,1.0,1.0,1.0,Ended
+4874857,5055,2026-10-31T19:00:00Z,2026,Round,72056,9065,Real Oruro,Nacional Potosi,1.0,1.0,1.0,1.0,Ended
+4874856,5055,2026-10-31T21:15:00Z,2026,Round,72058,69041,Academia del Balompie,San Antonio,2.0,3.0,2.0,3.0,Ended
+4874855,5055,2026-11-01T19:00:00Z,2026,Round,8543,74521,The Strongest,GV San Jose,4.0,2.0,4.0,2.0,Ended
+4874854,5055,2026-11-01T21:15:00Z,2026,Round,9066,7278,Guabira,Bolívar,1.0,2.0,1.0,2.0,Ended
+4874853,5055,2026-11-01T23:30:00Z,2026,Round,49843,45832,Universitario de Vinto,Always Ready,1.0,3.0,1.0,3.0,Ended
+4874852,5055,2026-11-02T21:15:00Z,2026,Round,56887,7302,Real Tomayapo,Blooming,1.0,2.0,1.0,2.0,Ended
+4874851,5055,2026-11-06T23:00:00Z,2026,Round,53984,56887,Independiente Petrolero,Real Tomayapo,0.0,2.0,0.0,2.0,Ended
+4874850,5055,2026-11-07T19:00:00Z,2026,Round,74521,72056,GV San Jose,Real Oruro,1.0,3.0,1.0,3.0,Ended
+4874849,5055,2026-11-07T21:15:00Z,2026,Round,45832,72058,Always Ready,Academia del Balompie,3.0,2.0,3.0,2.0,Ended
+4874848,5055,2026-11-07T23:30:00Z,2026,Round,9066,69041,Guabira,San Antonio,5.0,1.0,5.0,1.0,Ended
+4874847,5055,2026-11-08T19:00:00Z,2026,Round,9065,1285,Nacional Potosi,Real Potosi,1.0,1.0,1.0,1.0,Ended
+4874846,5055,2026-11-08T21:15:00Z,2026,Round,7278,8543,Bolívar,The Strongest,1.0,0.0,1.0,0.0,Ended
+4874845,5055,2026-11-08T23:30:00Z,2026,Round,7302,7641,Blooming,Oriente Petrolero,0.0,1.0,0.0,1.0,Ended
+4874844,5055,2026-11-10T00:30:00Z,2026,Round,1299,49843,Club Aurora,Universitario de Vinto,1.0,1.0,1.0,1.0,Ended
+4874843,5055,2026-11-21T19:00:00Z,2026,Round,56887,9065,Real Tomayapo,Nacional Potosi,1.0,5.0,1.0,5.0,Ended
+4874842,5055,2026-11-21T21:15:00Z,2026,Round,72058,1299,Academia del Balompie,Club Aurora,1.0,2.0,1.0,2.0,Ended
+4874841,5055,2026-11-21T23:30:00Z,2026,Round,7641,53984,Oriente Petrolero,Independiente Petrolero,2.0,2.0,2.0,2.0,Ended
+4874840,5055,2026-11-22T19:00:00Z,2026,Round,1285,7278,Real Potosi,Bolívar,1.0,0.0,1.0,0.0,Ended
+4874839,5055,2026-11-22T21:15:00Z,2026,Round,8543,7302,The Strongest,Blooming,4.0,0.0,4.0,0.0,Ended
+4874838,5055,2026-11-22T23:30:00Z,2026,Round,69041,45832,San Antonio,Always Ready,0.0,3.0,0.0,3.0,Ended
+4874837,5055,2026-11-23T19:00:00Z,2026,Round,72056,9066,Real Oruro,Guabira,0.0,3.0,0.0,3.0,Ended
+4874836,5055,2026-11-23T21:15:00Z,2026,Round,49843,74521,Universitario de Vinto,GV San Jose,3.0,0.0,3.0,0.0,Ended
+4874834,5055,2026-11-27T23:00:00Z,2026,Round,53984,72056,Independiente Petrolero,Real Oruro,4.0,1.0,4.0,1.0,Ended
+4874835,5055,2026-11-28T02:00:00Z,2026,Round,72058,56887,Academia del Balompie,Real Tomayapo,1.0,0.0,1.0,0.0,Ended
+4874833,5055,2026-11-28T19:00:00Z,2026,Round,74521,1285,GV San Jose,Real Potosi,2.0,3.0,2.0,3.0,Ended
+4874832,5055,2026-11-28T21:15:00Z,2026,Round,9066,49843,Guabira,Universitario de Vinto,0.0,2.0,0.0,2.0,Ended
+4874831,5055,2026-11-28T23:30:00Z,2026,Round,9065,7641,Nacional Potosi,Oriente Petrolero,5.0,0.0,5.0,0.0,Ended
+4874830,5055,2026-11-29T19:00:00Z,2026,Round,1299,8543,Club Aurora,The Strongest,2.0,1.0,2.0,1.0,Ended
+4874828,5055,2026-11-29T21:15:00Z,2026,Round,7278,45832,Bolívar,Always Ready,2.0,2.0,2.0,2.0,Ended
+4874829,5055,2026-11-29T23:30:00Z,2026,Round,7302,69041,Blooming,San Antonio,2.0,0.0,2.0,0.0,Ended
+4874826,5055,2026-12-01T19:00:00Z,2026,Round,72056,72058,Real Oruro,Academia del Balompie,1.0,5.0,1.0,5.0,Ended
+4874827,5055,2026-12-01T21:15:00Z,2026,Round,56887,9066,Real Tomayapo,Guabira,0.0,0.0,0.0,0.0,Ended
+4874825,5055,2026-12-02T00:30:00Z,2026,Round,1285,49843,Real Potosi,Universitario de Vinto,0.0,1.0,0.0,1.0,Ended
+4874822,5055,2026-12-02T19:00:00Z,2026,Round,45832,7302,Always Ready,Blooming,6.0,0.0,6.0,0.0,Ended
+4874821,5055,2026-12-02T22:30:00Z,2026,Round,8543,9065,The Strongest,Nacional Potosi,2.0,2.0,2.0,2.0,Ended
+4874823,5055,2026-12-03T00:30:00Z,2026,Round,7641,7278,Oriente Petrolero,Bolívar,1.0,3.0,1.0,3.0,Ended
+4874824,5055,2026-12-03T19:00:00Z,2026,Round,69041,74521,San Antonio,GV San Jose,2.0,1.0,2.0,1.0,Ended
+4874820,5055,2026-12-04T00:00:00Z,2026,Round,1299,53984,Club Aurora,Independiente Petrolero,1.0,1.0,1.0,1.0,Ended
+4901793,5055,2026-12-05T19:30:00Z,2026,Round,49843,7641,Universitario de Vinto,Oriente Petrolero,0.0,0.0,0.0,0.0,Ended
+4901794,5055,2026-12-05T19:30:00Z,2026,Round,72056,56887,Real Oruro,Real Tomayapo,0.0,1.0,0.0,1.0,Ended
+4901792,5055,2026-12-06T20:00:00Z,2026,Round,45832,74521,Always Ready,GV San Jose,5.0,0.0,5.0,0.0,Ended
+4901788,5055,2026-12-06T20:00:00Z,2026,Round,9066,72058,Guabira,Academia del Balompie,2.0,0.0,2.0,0.0,Ended
+4901791,5055,2026-12-06T20:00:00Z,2026,Round,7278,1299,Bolívar,Club Aurora,2.0,1.0,2.0,1.0,Ended
+4901787,5055,2026-12-07T23:00:00Z,2026,Round,53984,8543,Independiente Petrolero,The Strongest,3.0,5.0,3.0,5.0,Ended
+4901789,5055,2026-12-07T23:00:00Z,2026,Round,9065,69041,Nacional Potosi,San Antonio,3.0,0.0,3.0,0.0,Ended
+4901790,5055,2026-12-07T23:00:00Z,2026,Round,7302,1285,Blooming,Real Potosi,0.0,2.0,0.0,2.0,Ended
+4905708,5055,2026-12-11T22:30:00Z,2026,Round,1299,7302,Club Aurora,Blooming,2.0,1.0,2.0,1.0,Ended
+4905709,5055,2026-12-11T22:30:00Z,2026,Round,8543,9066,The Strongest,Guabira,1.0,2.0,1.0,2.0,Ended
+4905707,5055,2026-12-12T00:30:00Z,2026,Round,7641,72056,Oriente Petrolero,Real Oruro,2.0,1.0,2.0,1.0,Ended
+4905702,5055,2026-12-12T19:00:00Z,2026,Round,56887,49843,Real Tomayapo,Universitario de Vinto,2.0,1.0,2.0,1.0,Ended
+4905705,5055,2026-12-12T19:00:00Z,2026,Round,74521,53984,GV San Jose,Independiente Petrolero,3.0,6.0,3.0,6.0,Ended
+4905706,5055,2026-12-12T19:00:00Z,2026,Round,72058,9065,Academia del Balompie,Nacional Potosi,1.0,0.0,1.0,0.0,Ended
+4905703,5055,2026-12-13T20:00:00Z,2026,Round,1285,45832,Real Potosi,Always Ready,1.0,3.0,1.0,3.0,Ended
+4905704,5055,2026-12-13T20:00:00Z,2026,Round,69041,7278,San Antonio,Bolívar,1.0,1.0,1.0,1.0,Ended
+4924042,5055,2026-12-16T23:00:00Z,2026,Round,94919,72058,Mineros Potosí,Academia del Balompie,1.0,4.0,1.0,4.0,Ended
+4924043,5055,2026-12-20T19:00:00Z,2026,Round,72058,94919,Academia del Balompie,Mineros Potosí,3.0,0.0,3.0,0.0,Ended

@@ -1,0 +1,1112 @@
+game_id,comp_id,fecha,temporada,ronda,home_id,away_id,home,away,hg,ag,hg90,ag90,estado
+4158339,2,2024-12-29T12:30:00Z,2024,Round,8,58,Charlton,Wycombe Wanderers,2.0,1.0,2.0,1.0,Ended
+4158345,2,2024-12-29T12:30:00Z,2024,Round,57,55,Rotherham,Stockport,1.0,1.0,1.0,1.0,Ended
+4158348,2,2024-12-29T15:00:00Z,2024,Round,75,119,Wrexham,Wigan,2.0,1.0,2.0,1.0,Ended
+4158346,2,2024-12-29T15:00:00Z,2024,Round,80,42,Stevenage,Bristol Rovers,3.0,0.0,3.0,0.0,Ended
+4158337,2,2024-12-29T15:00:00Z,2024,Round,1,19,Birmingham,Blackpool,0.0,0.0,0.0,0.0,Ended
+4158344,2,2024-12-29T15:00:00Z,2024,Round,2,74,Reading,Mansfield,2.0,1.0,2.0,1.0,Ended
+4158347,2,2024-12-29T15:00:00Z,2024,Round,65,37,Shrewsbury,Northampton,1.0,1.0,1.0,1.0,Ended
+4158342,2,2024-12-29T15:00:00Z,2024,Round,35,79,Leyton Orient,Cambridge United,2.0,0.0,2.0,0.0,Ended
+4158341,2,2024-12-29T15:00:00Z,2024,Round,41,81,Huddersfield,Burton Albion,1.0,1.0,1.0,1.0,Ended
+4158340,2,2024-12-29T15:00:00Z,2024,Round,77,91,Exeter,Crawley Town,4.0,4.0,4.0,4.0,Ended
+4158338,2,2024-12-29T15:00:00Z,2024,Round,118,67,Bolton,Lincoln,3.0,0.0,3.0,0.0,Ended
+4158343,2,2024-12-29T15:00:00Z,2024,Round,54,17,Peterborough,Barnsley,1.0,3.0,1.0,3.0,Ended
+4158356,2,2025-01-01T15:00:00Z,2024,Round,37,80,Northampton,Stevenage,0.0,0.0,0.0,0.0,Ended
+4158360,2,2025-01-01T15:00:00Z,2024,Round,58,77,Wycombe Wanderers,Exeter,2.0,1.0,2.0,1.0,Ended
+4158358,2,2025-01-01T15:00:00Z,2024,Round,55,1,Stockport,Birmingham,1.0,1.0,1.0,1.0,Ended
+4158357,2,2025-01-01T15:00:00Z,2024,Round,74,118,Mansfield,Bolton,2.0,1.0,2.0,1.0,Ended
+4158355,2,2025-01-01T15:00:00Z,2024,Round,67,57,Lincoln,Rotherham,0.0,1.0,0.0,1.0,Ended
+4158350,2,2025-01-01T15:00:00Z,2024,Round,19,65,Blackpool,Shrewsbury,1.0,1.0,1.0,1.0,Ended
+4158352,2,2025-01-01T15:00:00Z,2024,Round,81,54,Burton Albion,Peterborough,2.0,2.0,2.0,2.0,Ended
+4158351,2,2025-01-01T15:00:00Z,2024,Round,42,35,Bristol Rovers,Leyton Orient,2.0,3.0,2.0,3.0,Ended
+4158349,2,2025-01-01T15:00:00Z,2024,Round,17,75,Barnsley,Wrexham,2.0,1.0,2.0,1.0,Ended
+4158353,2,2025-01-01T15:00:00Z,2024,Round,79,2,Cambridge United,Reading,1.0,3.0,1.0,3.0,Ended
+4158362,2,2025-01-04T12:30:00Z,2024,Round,81,37,Burton Albion,Northampton,0.0,1.0,0.0,1.0,Ended
+4158363,2,2025-01-04T12:30:00Z,2024,Round,79,42,Cambridge United,Bristol Rovers,0.0,1.0,0.0,1.0,Ended
+4158369,2,2025-01-04T15:00:00Z,2024,Round,55,74,Stockport,Mansfield,1.0,2.0,1.0,2.0,Ended
+4158371,2,2025-01-04T15:00:00Z,2024,Round,58,19,Wycombe Wanderers,Blackpool,1.0,1.0,1.0,1.0,Ended
+4158370,2,2025-01-04T15:00:00Z,2024,Round,119,1,Wigan,Birmingham,0.0,3.0,0.0,3.0,Ended
+4158368,2,2025-01-04T15:00:00Z,2024,Round,67,80,Lincoln,Stevenage,0.0,0.0,0.0,0.0,Ended
+4158372,2,2025-01-04T15:00:00Z,2024,Round,75,54,Wrexham,Peterborough,1.0,0.0,1.0,0.0,Ended
+4158366,2,2025-01-04T15:00:00Z,2024,Round,41,57,Huddersfield,Rotherham,0.0,0.0,0.0,0.0,Ended
+4158361,2,2025-01-04T15:00:00Z,2024,Round,17,91,Barnsley,Crawley Town,3.0,0.0,3.0,0.0,Ended
+4158367,2,2025-01-04T15:00:00Z,2024,Round,35,65,Leyton Orient,Shrewsbury,1.0,0.0,1.0,0.0,Ended
+4158365,2,2025-01-04T15:00:00Z,2024,Round,8,2,Charlton,Reading,0.0,0.0,0.0,0.0,Ended
+4158364,2,2025-01-04T15:00:00Z,2024,Round,77,118,Exeter,Bolton,1.0,2.0,1.0,2.0,Ended
+4158264,2,2025-01-07T19:45:00Z,2024,Round,58,41,Wycombe Wanderers,Huddersfield,0.0,1.0,0.0,1.0,Ended
+4158262,2,2025-01-11T12:30:00Z,2024,Round,57,118,Rotherham,Bolton,3.0,1.0,3.0,1.0,Ended
+4158395,2,2025-01-16T20:00:00Z,2024,Round,65,75,Shrewsbury,Wrexham,2.0,1.0,2.0,1.0,Ended
+4158394,2,2025-01-18T12:30:00Z,2024,Round,54,35,Peterborough,Leyton Orient,0.0,0.0,0.0,0.0,Ended
+4158386,2,2025-01-18T12:30:00Z,2024,Round,19,41,Blackpool,Huddersfield,2.0,2.0,2.0,2.0,Ended
+4158391,2,2025-01-18T14:00:00Z,2024,Round,37,67,Northampton,Lincoln,0.0,1.0,0.0,1.0,Ended
+4158397,2,2025-01-18T15:00:00Z,2024,Round,80,119,Stevenage,Wigan,1.0,2.0,1.0,2.0,Ended
+4158387,2,2025-01-18T15:00:00Z,2024,Round,118,79,Bolton,Cambridge United,2.0,2.0,2.0,2.0,Ended
+4158388,2,2025-01-18T15:00:00Z,2024,Round,91,81,Crawley Town,Burton Albion,1.0,1.0,1.0,1.0,Ended
+4158389,2,2025-01-18T15:00:00Z,2024,Round,42,17,Bristol Rovers,Barnsley,3.0,1.0,3.0,1.0,Ended
+4158390,2,2025-01-18T15:00:00Z,2024,Round,74,58,Mansfield,Wycombe Wanderers,1.0,2.0,1.0,2.0,Ended
+4158392,2,2025-01-18T15:00:00Z,2024,Round,2,55,Reading,Stockport,1.0,3.0,1.0,3.0,Ended
+4158393,2,2025-01-18T15:00:00Z,2024,Round,57,8,Rotherham,Charlton,4.0,2.0,4.0,2.0,Ended
+4158385,2,2025-01-18T15:00:00Z,2024,Round,1,77,Birmingham,Exeter,1.0,0.0,1.0,0.0,Ended
+4158380,2,2025-01-21T19:45:00Z,2024,Round,54,77,Peterborough,Exeter,1.0,1.0,1.0,1.0,Ended
+4158263,2,2025-01-21T19:45:00Z,2024,Round,119,81,Wigan,Burton Albion,1.0,2.0,1.0,2.0,Ended
+4158375,2,2025-01-21T19:45:00Z,2024,Round,118,8,Bolton,Charlton,1.0,2.0,1.0,2.0,Ended
+4158407,2,2025-01-23T20:00:00Z,2024,Round,75,1,Wrexham,Birmingham,1.0,1.0,1.0,1.0,Ended
+4158399,2,2025-01-25T12:30:00Z,2024,Round,79,74,Cambridge United,Mansfield,3.0,2.0,3.0,2.0,Ended
+4158402,2,2025-01-25T12:30:00Z,2024,Round,41,118,Huddersfield,Bolton,0.0,1.0,0.0,1.0,Ended
+4158403,2,2025-01-25T15:00:00Z,2024,Round,35,2,Leyton Orient,Reading,2.0,0.0,2.0,0.0,Ended
+4158396,2,2025-01-25T15:00:00Z,2024,Round,81,57,Burton Albion,Rotherham,4.0,2.0,4.0,2.0,Ended
+4158398,2,2025-01-25T15:00:00Z,2024,Round,17,80,Barnsley,Stevenage,0.0,1.0,0.0,1.0,Ended
+4158400,2,2025-01-25T15:00:00Z,2024,Round,8,65,Charlton,Shrewsbury,1.0,0.0,1.0,0.0,Ended
+4158401,2,2025-01-25T15:00:00Z,2024,Round,77,19,Exeter,Blackpool,1.0,3.0,1.0,3.0,Ended
+4158404,2,2025-01-25T15:00:00Z,2024,Round,67,54,Lincoln,Peterborough,5.0,1.0,5.0,1.0,Ended
+4158405,2,2025-01-25T15:00:00Z,2024,Round,119,42,Wigan,Bristol Rovers,2.0,0.0,2.0,0.0,Ended
+4158406,2,2025-01-25T15:00:00Z,2024,Round,55,91,Stockport,Crawley Town,2.0,0.0,2.0,0.0,Ended
+4158408,2,2025-01-25T15:00:00Z,2024,Round,58,37,Wycombe Wanderers,Northampton,0.0,0.0,0.0,0.0,Ended
+4158418,2,2025-01-28T19:45:00Z,2024,Round,55,65,Stockport,Shrewsbury,1.0,0.0,1.0,0.0,Ended
+4158416,2,2025-01-28T19:45:00Z,2024,Round,54,119,Peterborough,Wigan,1.0,0.0,1.0,0.0,Ended
+4158420,2,2025-01-28T19:45:00Z,2024,Round,58,17,Wycombe Wanderers,Barnsley,2.0,1.0,2.0,1.0,Ended
+4158419,2,2025-01-28T19:45:00Z,2024,Round,75,80,Wrexham,Stevenage,2.0,3.0,2.0,3.0,Ended
+4158415,2,2025-01-28T19:45:00Z,2024,Round,74,91,Mansfield,Crawley Town,0.0,1.0,0.0,1.0,Ended
+4158417,2,2025-01-28T19:45:00Z,2024,Round,57,79,Rotherham,Cambridge United,2.0,1.0,2.0,1.0,Ended
+4158412,2,2025-01-28T19:45:00Z,2024,Round,77,35,Exeter,Leyton Orient,2.0,6.0,2.0,6.0,Ended
+4158414,2,2025-01-28T19:45:00Z,2024,Round,67,19,Lincoln,Blackpool,0.0,2.0,0.0,2.0,Ended
+4158411,2,2025-01-28T19:45:00Z,2024,Round,8,42,Charlton,Bristol Rovers,2.0,0.0,2.0,0.0,Ended
+4158410,2,2025-01-28T19:45:00Z,2024,Round,81,2,Burton Albion,Reading,3.0,2.0,3.0,2.0,Ended
+4158409,2,2025-01-28T19:45:00Z,2024,Round,118,37,Bolton,Northampton,3.0,1.0,3.0,1.0,Ended
+4158413,2,2025-01-28T20:00:00Z,2024,Round,41,1,Huddersfield,Birmingham,0.0,1.0,0.0,1.0,Ended
+4158421,2,2025-02-01T12:30:00Z,2024,Round,17,81,Barnsley,Burton Albion,0.0,0.0,0.0,0.0,Ended
+4158431,2,2025-02-01T12:30:00Z,2024,Round,80,77,Stevenage,Exeter,4.0,1.0,4.0,1.0,Ended
+4158433,2,2025-02-01T15:00:00Z,2024,Round,119,67,Wigan,Lincoln,1.0,1.0,1.0,1.0,Ended
+4158430,2,2025-02-01T15:00:00Z,2024,Round,65,74,Shrewsbury,Mansfield,2.0,1.0,2.0,1.0,Ended
+4158429,2,2025-02-01T15:00:00Z,2024,Round,2,118,Reading,Bolton,1.0,0.0,1.0,0.0,Ended
+4158428,2,2025-02-01T15:00:00Z,2024,Round,35,55,Leyton Orient,Stockport,0.0,1.0,0.0,1.0,Ended
+4158423,2,2025-02-01T15:00:00Z,2024,Round,19,8,Blackpool,Charlton,2.0,2.0,2.0,2.0,Ended
+4158426,2,2025-02-01T15:00:00Z,2024,Round,91,75,Crawley Town,Wrexham,1.0,2.0,1.0,2.0,Ended
+4158425,2,2025-02-01T15:00:00Z,2024,Round,79,58,Cambridge United,Wycombe Wanderers,1.0,1.0,1.0,1.0,Ended
+4158422,2,2025-02-01T15:00:00Z,2024,Round,1,57,Birmingham,Rotherham,2.0,1.0,2.0,1.0,Ended
+4158427,2,2025-02-01T15:00:00Z,2024,Round,37,41,Northampton,Huddersfield,3.0,2.0,3.0,2.0,Ended
+4158424,2,2025-02-02T15:00:00Z,2024,Round,42,54,Bristol Rovers,Peterborough,3.0,1.0,3.0,1.0,Ended
+4158438,2,2025-02-07T19:45:00Z,2024,Round,74,37,Mansfield,Northampton,0.0,1.0,0.0,1.0,Ended
+4158442,2,2025-02-08T12:30:00Z,2024,Round,55,17,Stockport,Barnsley,2.0,1.0,2.0,1.0,Ended
+4158435,2,2025-02-08T12:30:00Z,2024,Round,8,80,Charlton,Stevenage,2.0,0.0,2.0,0.0,Ended
+4158432,2,2025-02-08T15:00:00Z,2024,Round,118,91,Bolton,Crawley Town,4.0,3.0,4.0,3.0,Ended
+4158434,2,2025-02-08T15:00:00Z,2024,Round,81,19,Burton Albion,Blackpool,1.0,1.0,1.0,1.0,Ended
+4158437,2,2025-02-08T15:00:00Z,2024,Round,67,79,Lincoln,Cambridge United,1.0,1.0,1.0,1.0,Ended
+4158439,2,2025-02-08T15:00:00Z,2024,Round,41,2,Huddersfield,Reading,0.0,0.0,0.0,0.0,Ended
+4158441,2,2025-02-08T15:00:00Z,2024,Round,57,65,Rotherham,Shrewsbury,1.0,2.0,1.0,2.0,Ended
+4158376,2,2025-02-11T19:45:00Z,2024,Round,42,55,Bristol Rovers,Stockport,1.0,1.0,1.0,1.0,Ended
+4158289,2,2025-02-11T19:45:00Z,2024,Round,19,57,Blackpool,Rotherham,0.0,0.0,0.0,0.0,Ended
+4158294,2,2025-02-11T19:45:00Z,2024,Round,91,80,Crawley Town,Stevenage,3.0,1.0,3.0,1.0,Ended
+4158257,2,2025-02-11T19:45:00Z,2024,Round,8,54,Charlton,Peterborough,2.0,1.0,2.0,1.0,Ended
+4158194,2,2025-02-11T19:45:00Z,2024,Round,1,79,Birmingham,Cambridge United,4.0,0.0,4.0,0.0,Ended
+4158259,2,2025-02-11T19:45:00Z,2024,Round,35,74,Leyton Orient,Mansfield,3.0,0.0,3.0,0.0,Ended
+4158260,2,2025-02-11T20:00:00Z,2024,Round,2,65,Reading,Shrewsbury,1.0,1.0,1.0,1.0,Ended
+4158449,2,2025-02-15T12:30:00Z,2024,Round,79,77,Cambridge United,Exeter,0.0,1.0,0.0,1.0,Ended
+4158452,2,2025-02-15T12:30:00Z,2024,Round,37,75,Northampton,Wrexham,0.0,2.0,0.0,2.0,Ended
+4158453,2,2025-02-15T15:00:00Z,2024,Round,2,57,Reading,Rotherham,2.0,1.0,2.0,1.0,Ended
+4158455,2,2025-02-15T15:00:00Z,2024,Round,80,54,Stevenage,Peterborough,1.0,1.0,1.0,1.0,Ended
+4158456,2,2025-02-15T15:00:00Z,2024,Round,119,55,Wigan,Stockport,0.0,2.0,0.0,2.0,Ended
+4158454,2,2025-02-15T15:00:00Z,2024,Round,65,118,Shrewsbury,Bolton,2.0,3.0,2.0,3.0,Ended
+4158451,2,2025-02-15T15:00:00Z,2024,Round,35,67,Leyton Orient,Lincoln,3.0,2.0,3.0,2.0,Ended
+4158446,2,2025-02-15T15:00:00Z,2024,Round,1,8,Birmingham,Charlton,1.0,0.0,1.0,0.0,Ended
+4158448,2,2025-02-15T15:00:00Z,2024,Round,42,81,Bristol Rovers,Burton Albion,3.0,1.0,3.0,1.0,Ended
+4158447,2,2025-02-15T15:00:00Z,2024,Round,19,74,Blackpool,Mansfield,3.0,3.0,3.0,3.0,Ended
+4158445,2,2025-02-15T15:00:00Z,2024,Round,17,41,Barnsley,Huddersfield,1.0,2.0,1.0,2.0,Ended
+4158450,2,2025-02-15T15:00:00Z,2024,Round,91,58,Crawley Town,Wycombe Wanderers,1.0,1.0,1.0,1.0,Ended
+4158377,2,2025-02-18T19:45:00Z,2024,Round,91,119,Crawley Town,Wigan,1.0,1.0,1.0,1.0,Ended
+4158378,2,2025-02-18T19:45:00Z,2024,Round,74,67,Mansfield,Lincoln,0.0,3.0,0.0,3.0,Ended
+4158383,2,2025-02-18T19:45:00Z,2024,Round,65,41,Shrewsbury,Huddersfield,0.0,1.0,0.0,1.0,Ended
+4158384,2,2025-02-18T19:45:00Z,2024,Round,80,81,Stevenage,Burton Albion,0.0,1.0,0.0,1.0,Ended
+4158443,2,2025-02-18T19:45:00Z,2024,Round,75,35,Wrexham,Leyton Orient,1.0,2.0,1.0,2.0,Ended
+4158444,2,2025-02-18T19:45:00Z,2024,Round,58,42,Wycombe Wanderers,Bristol Rovers,2.0,0.0,2.0,0.0,Ended
+4158465,2,2025-02-22T12:30:00Z,2024,Round,2,1,Reading,Birmingham,0.0,0.0,0.0,0.0,Ended
+4158467,2,2025-02-22T12:30:00Z,2024,Round,57,17,Rotherham,Barnsley,0.0,1.0,0.0,1.0,Ended
+4158468,2,2025-02-22T15:00:00Z,2024,Round,58,119,Wycombe Wanderers,Wigan,0.0,0.0,0.0,0.0,Ended
+4158466,2,2025-02-22T15:00:00Z,2024,Round,65,80,Shrewsbury,Stevenage,0.0,1.0,0.0,1.0,Ended
+4158464,2,2025-02-22T15:00:00Z,2024,Round,37,42,Northampton,Bristol Rovers,2.0,1.0,2.0,1.0,Ended
+4158462,2,2025-02-22T15:00:00Z,2024,Round,67,81,Lincoln,Burton Albion,0.0,1.0,0.0,1.0,Ended
+4158460,2,2025-02-22T15:00:00Z,2024,Round,8,77,Charlton,Exeter,3.0,0.0,3.0,0.0,Ended
+4158459,2,2025-02-22T15:00:00Z,2024,Round,79,55,Cambridge United,Stockport,2.0,0.0,2.0,0.0,Ended
+4158458,2,2025-02-22T15:00:00Z,2024,Round,118,35,Bolton,Leyton Orient,2.0,1.0,2.0,1.0,Ended
+4158457,2,2025-02-22T15:00:00Z,2024,Round,19,91,Blackpool,Crawley Town,3.0,1.0,3.0,1.0,Ended
+4158461,2,2025-02-22T15:00:00Z,2024,Round,41,54,Huddersfield,Peterborough,0.0,1.0,0.0,1.0,Ended
+4158463,2,2025-02-23T15:00:00Z,2024,Round,74,75,Mansfield,Wrexham,1.0,2.0,1.0,2.0,Ended
+4158359,2,2025-02-25T19:45:00Z,2024,Round,119,41,Wigan,Huddersfield,2.0,1.0,2.0,1.0,Ended
+4158373,2,2025-02-25T19:45:00Z,2024,Round,1,35,Birmingham,Leyton Orient,2.0,0.0,2.0,0.0,Ended
+4158379,2,2025-02-25T19:45:00Z,2024,Round,37,17,Northampton,Barnsley,1.0,2.0,1.0,2.0,Ended
+4158470,2,2025-03-01T12:30:00Z,2024,Round,1,58,Birmingham,Wycombe Wanderers,1.0,0.0,1.0,0.0,Ended
+4158479,2,2025-03-01T12:30:00Z,2024,Round,75,118,Wrexham,Bolton,0.0,0.0,0.0,0.0,Ended
+4158476,2,2025-03-01T15:00:00Z,2024,Round,54,65,Peterborough,Shrewsbury,3.0,1.0,3.0,1.0,Ended
+4158480,2,2025-03-01T15:00:00Z,2024,Round,119,2,Wigan,Reading,1.0,2.0,1.0,2.0,Ended
+4158478,2,2025-03-01T15:00:00Z,2024,Round,55,19,Stockport,Blackpool,2.0,1.0,2.0,1.0,Ended
+4158477,2,2025-03-01T15:00:00Z,2024,Round,80,41,Stevenage,Huddersfield,1.0,2.0,1.0,2.0,Ended
+4158475,2,2025-03-01T15:00:00Z,2024,Round,77,37,Exeter,Northampton,1.0,1.0,1.0,1.0,Ended
+4158471,2,2025-03-01T15:00:00Z,2024,Round,42,57,Bristol Rovers,Rotherham,2.0,3.0,2.0,3.0,Ended
+4158473,2,2025-03-01T15:00:00Z,2024,Round,91,79,Crawley Town,Cambridge United,0.0,2.0,0.0,2.0,Ended
+4158472,2,2025-03-01T15:00:00Z,2024,Round,81,74,Burton Albion,Mansfield,1.0,1.0,1.0,1.0,Ended
+4158474,2,2025-03-01T15:00:00Z,2024,Round,35,8,Leyton Orient,Charlton,1.0,2.0,1.0,2.0,Ended
+4158469,2,2025-03-01T15:00:00Z,2024,Round,17,67,Barnsley,Lincoln,4.0,3.0,4.0,3.0,Ended
+4158481,2,2025-03-04T19:45:00Z,2024,Round,19,54,Blackpool,Peterborough,0.0,0.0,0.0,0.0,Ended
+4158482,2,2025-03-04T19:45:00Z,2024,Round,118,1,Bolton,Birmingham,3.0,1.0,3.0,1.0,Ended
+4158483,2,2025-03-04T19:45:00Z,2024,Round,79,80,Cambridge United,Stevenage,0.0,1.0,0.0,1.0,Ended
+4158484,2,2025-03-04T19:45:00Z,2024,Round,8,17,Charlton,Barnsley,1.0,0.0,1.0,0.0,Ended
+4158485,2,2025-03-04T19:45:00Z,2024,Round,41,75,Huddersfield,Wrexham,0.0,1.0,0.0,1.0,Ended
+4158486,2,2025-03-04T19:45:00Z,2024,Round,67,91,Lincoln,Crawley Town,4.0,1.0,4.0,1.0,Ended
+4158487,2,2025-03-04T19:45:00Z,2024,Round,74,119,Mansfield,Wigan,0.0,0.0,0.0,0.0,Ended
+4158488,2,2025-03-04T19:45:00Z,2024,Round,37,55,Northampton,Stockport,1.0,1.0,1.0,1.0,Ended
+4158489,2,2025-03-04T19:45:00Z,2024,Round,57,35,Rotherham,Leyton Orient,1.0,0.0,1.0,0.0,Ended
+4158490,2,2025-03-04T19:45:00Z,2024,Round,65,42,Shrewsbury,Bristol Rovers,0.0,0.0,0.0,0.0,Ended
+4158491,2,2025-03-04T20:00:00Z,2024,Round,58,81,Wycombe Wanderers,Burton Albion,2.0,0.0,2.0,0.0,Ended
+4158492,2,2025-03-04T20:00:00Z,2024,Round,2,77,Reading,Exeter,0.0,0.0,0.0,0.0,Ended
+4158502,2,2025-03-08T12:30:00Z,2024,Round,55,8,Stockport,Charlton,0.0,0.0,0.0,0.0,Ended
+4158497,2,2025-03-08T12:30:00Z,2024,Round,91,2,Crawley Town,Reading,1.0,1.0,1.0,1.0,Ended
+4158501,2,2025-03-08T15:00:00Z,2024,Round,80,74,Stevenage,Mansfield,1.0,1.0,1.0,1.0,Ended
+4158493,2,2025-03-08T15:00:00Z,2024,Round,17,19,Barnsley,Blackpool,0.0,3.0,0.0,3.0,Ended
+4158494,2,2025-03-08T15:00:00Z,2024,Round,1,67,Birmingham,Lincoln,1.0,0.0,1.0,0.0,Ended
+4158495,2,2025-03-08T15:00:00Z,2024,Round,42,41,Bristol Rovers,Huddersfield,1.0,0.0,1.0,0.0,Ended
+4158496,2,2025-03-08T15:00:00Z,2024,Round,81,118,Burton Albion,Bolton,1.0,2.0,1.0,2.0,Ended
+4158498,2,2025-03-08T15:00:00Z,2024,Round,35,37,Leyton Orient,Northampton,1.0,2.0,1.0,2.0,Ended
+4158499,2,2025-03-08T15:00:00Z,2024,Round,77,65,Exeter,Shrewsbury,2.0,0.0,2.0,0.0,Ended
+4158500,2,2025-03-08T15:00:00Z,2024,Round,54,58,Peterborough,Wycombe Wanderers,1.0,1.0,1.0,1.0,Ended
+4158503,2,2025-03-08T15:00:00Z,2024,Round,119,79,Wigan,Cambridge United,1.0,0.0,1.0,0.0,Ended
+4158504,2,2025-03-08T15:00:00Z,2024,Round,75,57,Wrexham,Rotherham,1.0,0.0,1.0,0.0,Ended
+4158198,2,2025-03-11T19:45:00Z,2024,Round,77,74,Exeter,Mansfield,2.0,0.0,2.0,0.0,Ended
+4158253,2,2025-03-11T19:45:00Z,2024,Round,1,80,Birmingham,Stevenage,2.0,1.0,2.0,1.0,Ended
+4158291,2,2025-03-11T19:45:00Z,2024,Round,42,118,Bristol Rovers,Bolton,3.0,2.0,3.0,2.0,Ended
+4158354,2,2025-03-11T19:45:00Z,2024,Round,91,8,Crawley Town,Charlton,0.0,1.0,0.0,1.0,Ended
+4158374,2,2025-03-11T19:45:00Z,2024,Round,19,79,Blackpool,Cambridge United,2.0,1.0,2.0,1.0,Ended
+4158381,2,2025-03-11T20:00:00Z,2024,Round,2,75,Reading,Wrexham,2.0,0.0,2.0,0.0,Ended
+4158507,2,2025-03-15T12:30:00Z,2024,Round,79,54,Cambridge United,Peterborough,0.0,1.0,0.0,1.0,Ended
+4158506,2,2025-03-15T12:30:00Z,2024,Round,118,55,Bolton,Stockport,0.0,1.0,0.0,1.0,Ended
+4158505,2,2025-03-15T15:00:00Z,2024,Round,19,35,Blackpool,Leyton Orient,1.0,2.0,1.0,2.0,Ended
+4158508,2,2025-03-15T15:00:00Z,2024,Round,8,119,Charlton,Wigan,2.0,1.0,2.0,1.0,Ended
+4158509,2,2025-03-15T15:00:00Z,2024,Round,41,91,Huddersfield,Crawley Town,5.0,1.0,5.0,1.0,Ended
+4158510,2,2025-03-15T15:00:00Z,2024,Round,67,42,Lincoln,Bristol Rovers,5.0,0.0,5.0,0.0,Ended
+4158511,2,2025-03-15T15:00:00Z,2024,Round,74,17,Mansfield,Barnsley,2.0,1.0,2.0,1.0,Ended
+4158512,2,2025-03-15T15:00:00Z,2024,Round,2,80,Reading,Stevenage,1.0,1.0,1.0,1.0,Ended
+4158513,2,2025-03-15T15:00:00Z,2024,Round,57,77,Rotherham,Exeter,1.0,1.0,1.0,1.0,Ended
+4158514,2,2025-03-15T15:00:00Z,2024,Round,37,1,Northampton,Birmingham,1.0,1.0,1.0,1.0,Ended
+4158515,2,2025-03-15T15:00:00Z,2024,Round,65,81,Shrewsbury,Burton Albion,0.0,2.0,0.0,2.0,Ended
+4158516,2,2025-03-15T15:00:00Z,2024,Round,58,75,Wycombe Wanderers,Wrexham,0.0,1.0,0.0,1.0,Ended
+4158382,2,2025-03-18T19:45:00Z,2024,Round,57,58,Rotherham,Wycombe Wanderers,2.0,3.0,2.0,3.0,Ended
+4158525,2,2025-03-22T15:00:00Z,2024,Round,54,8,Peterborough,Charlton,3.0,0.0,3.0,0.0,Ended
+4158524,2,2025-03-22T15:00:00Z,2024,Round,37,19,Northampton,Blackpool,0.0,2.0,0.0,2.0,Ended
+4158527,2,2025-03-22T15:00:00Z,2024,Round,75,55,Wrexham,Stockport,1.0,0.0,1.0,0.0,Ended
+4158520,2,2025-03-22T15:00:00Z,2024,Round,91,42,Crawley Town,Bristol Rovers,1.0,0.0,1.0,0.0,Ended
+4158518,2,2025-03-22T15:00:00Z,2024,Round,17,79,Barnsley,Cambridge United,1.0,1.0,1.0,1.0,Ended
+4158522,2,2025-03-22T15:00:00Z,2024,Round,67,77,Lincoln,Exeter,0.0,0.0,0.0,0.0,Ended
+4158535,2,2025-03-27T20:00:00Z,2024,Round,35,80,Leyton Orient,Stevenage,1.0,0.0,1.0,0.0,Ended
+4158533,2,2025-03-29T12:30:00Z,2024,Round,8,41,Charlton,Huddersfield,4.0,0.0,4.0,0.0,Ended
+4158538,2,2025-03-29T12:30:00Z,2024,Round,55,81,Stockport,Burton Albion,2.0,1.0,2.0,1.0,Ended
+4158541,2,2025-03-29T15:00:00Z,2024,Round,58,67,Wycombe Wanderers,Lincoln,1.0,0.0,1.0,0.0,Ended
+4158539,2,2025-03-29T15:00:00Z,2024,Round,119,17,Wigan,Barnsley,1.0,1.0,1.0,1.0,Ended
+4158537,2,2025-03-29T15:00:00Z,2024,Round,57,91,Rotherham,Crawley Town,0.0,4.0,0.0,4.0,Ended
+4158536,2,2025-03-29T15:00:00Z,2024,Round,2,54,Reading,Peterborough,3.0,1.0,3.0,1.0,Ended
+4158532,2,2025-03-29T15:00:00Z,2024,Round,79,37,Cambridge United,Northampton,1.0,1.0,1.0,1.0,Ended
+4158531,2,2025-03-29T15:00:00Z,2024,Round,42,74,Bristol Rovers,Mansfield,1.0,2.0,1.0,2.0,Ended
+4158530,2,2025-03-29T15:00:00Z,2024,Round,19,118,Blackpool,Bolton,2.0,1.0,2.0,1.0,Ended
+4158528,2,2025-03-29T15:00:00Z,2024,Round,1,65,Birmingham,Shrewsbury,4.0,1.0,4.0,1.0,Ended
+4158534,2,2025-03-29T15:00:00Z,2024,Round,77,75,Exeter,Wrexham,0.0,2.0,0.0,2.0,Ended
+4158549,2,2025-04-01T18:45:00Z,2024,Round,55,80,Stockport,Stevenage,3.0,0.0,3.0,0.0,Ended
+4158551,2,2025-04-01T18:45:00Z,2024,Round,119,118,Wigan,Bolton,0.0,1.0,0.0,1.0,Ended
+4158550,2,2025-04-01T18:45:00Z,2024,Round,37,57,Northampton,Rotherham,0.0,2.0,0.0,2.0,Ended
+4158552,2,2025-04-01T18:45:00Z,2024,Round,58,65,Wycombe Wanderers,Shrewsbury,0.0,0.0,0.0,0.0,Ended
+4158548,2,2025-04-01T18:45:00Z,2024,Round,74,8,Mansfield,Charlton,1.0,2.0,1.0,2.0,Ended
+4158544,2,2025-04-01T18:45:00Z,2024,Round,81,35,Burton Albion,Leyton Orient,2.0,1.0,2.0,1.0,Ended
+4158546,2,2025-04-01T18:45:00Z,2024,Round,91,54,Crawley Town,Peterborough,3.0,4.0,3.0,4.0,Ended
+4158545,2,2025-04-01T18:45:00Z,2024,Round,79,75,Cambridge United,Wrexham,2.0,2.0,2.0,2.0,Ended
+4158542,2,2025-04-01T18:45:00Z,2024,Round,19,2,Blackpool,Reading,3.0,0.0,3.0,0.0,Ended
+4158540,2,2025-04-01T18:45:00Z,2024,Round,17,77,Barnsley,Exeter,1.0,2.0,1.0,2.0,Ended
+4158547,2,2025-04-01T18:45:00Z,2024,Round,67,41,Lincoln,Huddersfield,1.0,0.0,1.0,0.0,Ended
+4158543,2,2025-04-01T19:00:00Z,2024,Round,42,1,Bristol Rovers,Birmingham,1.0,2.0,1.0,2.0,Ended
+4158560,2,2025-04-05T11:30:00Z,2024,Round,2,58,Reading,Wycombe Wanderers,1.0,0.0,1.0,0.0,Ended
+4158563,2,2025-04-05T11:30:00Z,2024,Round,75,81,Wrexham,Burton Albion,3.0,0.0,3.0,0.0,Ended
+4158565,2,2025-04-05T14:00:00Z,2024,Round,80,91,Stevenage,Crawley Town,3.0,1.0,3.0,1.0,Ended
+4158562,2,2025-04-05T14:00:00Z,2024,Round,65,79,Shrewsbury,Cambridge United,0.0,1.0,0.0,1.0,Ended
+4158561,2,2025-04-05T14:00:00Z,2024,Round,57,19,Rotherham,Blackpool,2.0,1.0,2.0,1.0,Ended
+4158558,2,2025-04-05T14:00:00Z,2024,Round,35,119,Leyton Orient,Wigan,0.0,0.0,0.0,0.0,Ended
+4158559,2,2025-04-05T14:00:00Z,2024,Round,54,37,Peterborough,Northampton,0.0,4.0,0.0,4.0,Ended
+4158556,2,2025-04-05T14:00:00Z,2024,Round,77,55,Exeter,Stockport,0.0,2.0,0.0,2.0,Ended
+4158555,2,2025-04-05T14:00:00Z,2024,Round,8,67,Charlton,Lincoln,2.0,2.0,2.0,2.0,Ended
+4158554,2,2025-04-05T14:00:00Z,2024,Round,118,42,Bolton,Bristol Rovers,1.0,0.0,1.0,0.0,Ended
+4158553,2,2025-04-05T14:00:00Z,2024,Round,1,17,Birmingham,Barnsley,6.0,2.0,6.0,2.0,Ended
+4158557,2,2025-04-05T14:00:00Z,2024,Round,41,74,Huddersfield,Mansfield,2.0,1.0,2.0,1.0,Ended
+4158436,2,2025-04-08T18:45:00Z,2024,Round,77,119,Exeter,Wigan,1.0,1.0,1.0,1.0,Ended
+4158440,2,2025-04-08T18:45:00Z,2024,Round,54,1,Peterborough,Birmingham,1.0,2.0,1.0,2.0,Ended
+4158517,2,2025-04-08T18:45:00Z,2024,Round,118,57,Bolton,Rotherham,0.0,1.0,0.0,1.0,Ended
+4158521,2,2025-04-08T18:45:00Z,2024,Round,41,58,Huddersfield,Wycombe Wanderers,0.0,1.0,0.0,1.0,Ended
+4158523,2,2025-04-08T18:45:00Z,2024,Round,74,35,Mansfield,Leyton Orient,2.0,3.0,2.0,3.0,Ended
+4158526,2,2025-04-08T18:45:00Z,2024,Round,65,2,Shrewsbury,Reading,1.0,3.0,1.0,3.0,Ended
+4158575,2,2025-04-12T11:30:00Z,2024,Round,119,75,Wigan,Wrexham,0.0,0.0,0.0,0.0,Ended
+4158576,2,2025-04-12T11:30:00Z,2024,Round,58,80,Wycombe Wanderers,Stevenage,1.0,0.0,1.0,0.0,Ended
+4158574,2,2025-04-12T14:00:00Z,2024,Round,55,57,Stockport,Rotherham,3.0,1.0,3.0,1.0,Ended
+4158573,2,2025-04-12T14:00:00Z,2024,Round,37,2,Northampton,Reading,0.0,0.0,0.0,0.0,Ended
+4158570,2,2025-04-12T14:00:00Z,2024,Round,79,8,Cambridge United,Charlton,0.0,1.0,0.0,1.0,Ended
+4158572,2,2025-04-12T14:00:00Z,2024,Round,91,35,Crawley Town,Leyton Orient,1.0,3.0,1.0,3.0,Ended
+4158568,2,2025-04-12T14:00:00Z,2024,Round,81,41,Burton Albion,Huddersfield,3.0,0.0,3.0,0.0,Ended
+4158567,2,2025-04-12T14:00:00Z,2024,Round,42,77,Bristol Rovers,Exeter,1.0,2.0,1.0,2.0,Ended
+4158564,2,2025-04-12T14:00:00Z,2024,Round,17,118,Barnsley,Bolton,4.0,1.0,4.0,1.0,Ended
+4158569,2,2025-04-12T14:00:00Z,2024,Round,67,65,Lincoln,Shrewsbury,1.0,1.0,1.0,1.0,Ended
+4158580,2,2025-04-18T12:00:00Z,2024,Round,77,81,Exeter,Burton Albion,0.0,0.0,0.0,0.0,Ended
+4158588,2,2025-04-18T14:00:00Z,2024,Round,75,42,Wrexham,Bristol Rovers,1.0,1.0,1.0,1.0,Ended
+4158587,2,2025-04-18T14:00:00Z,2024,Round,80,19,Stevenage,Blackpool,1.0,3.0,1.0,3.0,Ended
+4158586,2,2025-04-18T14:00:00Z,2024,Round,65,119,Shrewsbury,Wigan,0.0,1.0,0.0,1.0,Ended
+4158585,2,2025-04-18T14:00:00Z,2024,Round,57,74,Rotherham,Mansfield,3.0,3.0,3.0,3.0,Ended
+4158584,2,2025-04-18T14:00:00Z,2024,Round,2,67,Reading,Lincoln,0.0,1.0,0.0,1.0,Ended
+4158583,2,2025-04-18T14:00:00Z,2024,Round,54,55,Peterborough,Stockport,1.0,1.0,1.0,1.0,Ended
+4158582,2,2025-04-18T14:00:00Z,2024,Round,35,17,Leyton Orient,Barnsley,4.0,3.0,4.0,3.0,Ended
+4158581,2,2025-04-18T14:00:00Z,2024,Round,41,79,Huddersfield,Cambridge United,1.0,2.0,1.0,2.0,Ended
+4158579,2,2025-04-18T14:00:00Z,2024,Round,8,37,Charlton,Northampton,2.0,1.0,2.0,1.0,Ended
+4158578,2,2025-04-18T14:00:00Z,2024,Round,118,58,Bolton,Wycombe Wanderers,0.0,2.0,0.0,2.0,Ended
+4158577,2,2025-04-18T14:00:00Z,2024,Round,1,91,Birmingham,Crawley Town,0.0,0.0,0.0,0.0,Ended
+4158600,2,2025-04-21T14:00:00Z,2024,Round,58,8,Wycombe Wanderers,Charlton,0.0,4.0,0.0,4.0,Ended
+4158599,2,2025-04-21T14:00:00Z,2024,Round,119,57,Wigan,Rotherham,1.0,0.0,1.0,0.0,Ended
+4158598,2,2025-04-21T14:00:00Z,2024,Round,55,41,Stockport,Huddersfield,2.0,1.0,2.0,1.0,Ended
+4158597,2,2025-04-21T14:00:00Z,2024,Round,37,65,Northampton,Shrewsbury,4.0,1.0,4.0,1.0,Ended
+4158596,2,2025-04-21T14:00:00Z,2024,Round,74,2,Mansfield,Reading,1.0,5.0,1.0,5.0,Ended
+4158595,2,2025-04-21T14:00:00Z,2024,Round,67,118,Lincoln,Bolton,4.0,2.0,4.0,2.0,Ended
+4158589,2,2025-04-21T14:00:00Z,2024,Round,17,54,Barnsley,Peterborough,1.0,1.0,1.0,1.0,Ended
+4158593,2,2025-04-21T14:00:00Z,2024,Round,79,35,Cambridge United,Leyton Orient,1.0,2.0,1.0,2.0,Ended
+4158592,2,2025-04-21T14:00:00Z,2024,Round,81,1,Burton Albion,Birmingham,1.0,2.0,1.0,2.0,Ended
+4158591,2,2025-04-21T14:00:00Z,2024,Round,42,80,Bristol Rovers,Stevenage,0.0,1.0,0.0,1.0,Ended
+4158590,2,2025-04-21T14:00:00Z,2024,Round,19,75,Blackpool,Wrexham,1.0,2.0,1.0,2.0,Ended
+4158594,2,2025-04-21T14:00:00Z,2024,Round,91,77,Crawley Town,Exeter,3.0,1.0,3.0,1.0,Ended
+4158529,2,2025-04-24T18:45:00Z,2024,Round,80,1,Stevenage,Birmingham,0.0,1.0,0.0,1.0,Ended
+4158603,2,2025-04-26T11:30:00Z,2024,Round,42,2,Bristol Rovers,Reading,0.0,2.0,0.0,2.0,Ended
+4158607,2,2025-04-26T11:30:00Z,2024,Round,35,58,Leyton Orient,Wycombe Wanderers,1.0,0.0,1.0,0.0,Ended
+4158610,2,2025-04-26T14:00:00Z,2024,Round,119,19,Wigan,Blackpool,1.0,1.0,1.0,1.0,Ended
+4158611,2,2025-04-26T14:00:00Z,2024,Round,55,67,Stockport,Lincoln,3.0,2.0,3.0,2.0,Ended
+4158608,2,2025-04-26T14:00:00Z,2024,Round,54,118,Peterborough,Bolton,1.0,1.0,1.0,1.0,Ended
+4158604,2,2025-04-26T14:00:00Z,2024,Round,81,79,Burton Albion,Cambridge United,2.0,1.0,2.0,1.0,Ended
+4158605,2,2025-04-26T14:00:00Z,2024,Round,91,37,Crawley Town,Northampton,3.0,0.0,3.0,0.0,Ended
+4158601,2,2025-04-26T14:00:00Z,2024,Round,17,65,Barnsley,Shrewsbury,1.0,2.0,1.0,2.0,Ended
+4158606,2,2025-04-26T14:00:00Z,2024,Round,77,41,Exeter,Huddersfield,3.0,1.0,3.0,1.0,Ended
+4158612,2,2025-04-26T16:30:00Z,2024,Round,75,8,Wrexham,Charlton,3.0,0.0,3.0,0.0,Ended
+4158609,2,2025-04-27T13:00:00Z,2024,Round,80,57,Stevenage,Rotherham,1.0,1.0,1.0,1.0,Ended
+4158602,2,2025-04-27T14:00:00Z,2024,Round,1,74,Birmingham,Mansfield,4.0,0.0,4.0,0.0,Ended
+4158519,2,2025-04-29T18:45:00Z,2024,Round,81,119,Burton Albion,Wigan,1.0,1.0,1.0,1.0,Ended
+4158566,2,2025-04-30T18:45:00Z,2024,Round,19,1,Blackpool,Birmingham,0.0,2.0,0.0,2.0,Ended
+4158571,2,2025-04-30T18:45:00Z,2024,Round,74,54,Mansfield,Peterborough,4.0,2.0,4.0,2.0,Ended
+4158624,2,2025-05-03T14:00:00Z,2024,Round,58,55,Wycombe Wanderers,Stockport,1.0,3.0,1.0,3.0,Ended
+4158623,2,2025-05-03T14:00:00Z,2024,Round,65,91,Shrewsbury,Crawley Town,1.0,2.0,1.0,2.0,Ended
+4158622,2,2025-05-03T14:00:00Z,2024,Round,57,54,Rotherham,Peterborough,2.0,1.0,2.0,1.0,Ended
+4158620,2,2025-05-03T14:00:00Z,2024,Round,37,119,Northampton,Wigan,1.0,1.0,1.0,1.0,Ended
+4158619,2,2025-05-03T14:00:00Z,2024,Round,74,77,Mansfield,Exeter,3.0,0.0,3.0,0.0,Ended
+4158621,2,2025-05-03T14:00:00Z,2024,Round,2,17,Reading,Barnsley,2.0,4.0,2.0,4.0,Ended
+4158617,2,2025-05-03T14:00:00Z,2024,Round,41,35,Huddersfield,Leyton Orient,1.0,4.0,1.0,4.0,Ended
+4158616,2,2025-05-03T14:00:00Z,2024,Round,8,81,Charlton,Burton Albion,3.0,1.0,3.0,1.0,Ended
+4158618,2,2025-05-03T14:00:00Z,2024,Round,67,75,Lincoln,Wrexham,0.0,2.0,0.0,2.0,Ended
+4158615,2,2025-05-03T14:00:00Z,2024,Round,79,1,Cambridge United,Birmingham,1.0,2.0,1.0,2.0,Ended
+4158614,2,2025-05-03T14:00:00Z,2024,Round,118,80,Bolton,Stevenage,1.0,1.0,1.0,1.0,Ended
+4158613,2,2025-05-03T14:00:00Z,2024,Round,19,42,Blackpool,Bristol Rovers,4.0,1.0,4.0,1.0,Ended
+4423753,2,2025-05-10T11:30:00Z,2024,Round,35,55,Leyton Orient,Stockport,2.0,2.0,2.0,2.0,Ended
+4423751,2,2025-05-11T17:30:00Z,2024,Round,58,8,Wycombe Wanderers,Charlton,0.0,0.0,0.0,0.0,Ended
+4423752,2,2025-05-14T19:00:00Z,2024,Round,55,35,Stockport,Leyton Orient,1.0,1.0,1.0,1.0,After Penalties
+4423750,2,2025-05-15T19:00:00Z,2024,Round,8,58,Charlton,Wycombe Wanderers,1.0,0.0,1.0,0.0,Ended
+4427902,2,2025-05-25T12:01:00Z,2024,Round,8,35,Charlton,Leyton Orient,1.0,0.0,1.0,0.0,Ended
+4462589,2,2025-08-01T19:00:00Z,2025,Round,49,6054,Luton,AFC Wimbledon,1.0,0.0,1.0,0.0,Ended
+4462588,2,2025-08-02T11:30:00Z,2025,Round,14,54,Cardiff,Peterborough,2.0,1.0,2.0,1.0,Ended
+4462587,2,2025-08-02T14:00:00Z,2025,Round,19,80,Blackpool,Stevenage,2.0,3.0,2.0,3.0,Ended
+4462586,2,2025-08-02T14:00:00Z,2025,Round,64,58,Bradford,Wycombe Wanderers,2.0,1.0,2.0,1.0,Ended
+4462584,2,2025-08-02T14:00:00Z,2025,Round,30,77,Doncaster,Exeter,1.0,0.0,1.0,0.0,Ended
+4462583,2,2025-08-02T14:00:00Z,2025,Round,41,35,Huddersfield,Leyton Orient,3.0,0.0,3.0,0.0,Ended
+4462585,2,2025-08-02T14:00:00Z,2025,Round,81,74,Burton Albion,Mansfield,2.0,1.0,2.0,1.0,Ended
+4462581,2,2025-08-02T14:00:00Z,2025,Round,13,17,Plymouth,Barnsley,1.0,3.0,1.0,3.0,Ended
+4462582,2,2025-08-02T14:00:00Z,2025,Round,67,2,Lincoln,Reading,2.0,0.0,2.0,0.0,Ended
+4462580,2,2025-08-02T14:00:00Z,2025,Round,57,51,Rotherham,Port Vale,2.0,1.0,2.0,1.0,Ended
+4462579,2,2025-08-02T14:00:00Z,2025,Round,119,37,Wigan,Northampton,3.0,1.0,3.0,1.0,Ended
+4462578,2,2025-08-03T11:00:00Z,2025,Round,55,118,Stockport,Bolton,2.0,0.0,2.0,0.0,Ended
+4462569,2,2025-08-07T19:00:00Z,2025,Round,51,14,Port Vale,Cardiff,0.0,0.0,0.0,0.0,Ended
+4462568,2,2025-08-09T11:30:00Z,2025,Round,2,41,Reading,Huddersfield,0.0,2.0,0.0,2.0,Ended
+4462570,2,2025-08-09T11:30:00Z,2025,Round,54,49,Peterborough,Luton,0.0,2.0,0.0,2.0,Ended
+4462576,2,2025-08-09T14:00:00Z,2025,Round,17,81,Barnsley,Burton Albion,3.0,2.0,3.0,2.0,Ended
+4462575,2,2025-08-09T14:00:00Z,2025,Round,118,13,Bolton,Plymouth,2.0,0.0,2.0,0.0,Ended
+4462574,2,2025-08-09T14:00:00Z,2025,Round,77,19,Exeter,Blackpool,4.0,1.0,4.0,1.0,Ended
+4462573,2,2025-08-09T14:00:00Z,2025,Round,35,119,Leyton Orient,Wigan,2.0,0.0,2.0,0.0,Ended
+4462577,2,2025-08-09T14:00:00Z,2025,Round,6054,67,AFC Wimbledon,Lincoln,2.0,0.0,2.0,0.0,Ended
+4462571,2,2025-08-09T14:00:00Z,2025,Round,37,64,Northampton,Bradford,0.0,0.0,0.0,0.0,Ended
+4462567,2,2025-08-09T14:00:00Z,2025,Round,80,57,Stevenage,Rotherham,1.0,0.0,1.0,0.0,Ended
+4462566,2,2025-08-09T14:00:00Z,2025,Round,58,55,Wycombe Wanderers,Stockport,1.0,2.0,1.0,2.0,Ended
+4462572,2,2025-08-09T14:00:00Z,2025,Round,74,30,Mansfield,Doncaster,1.0,2.0,1.0,2.0,Ended
+4462559,2,2025-08-16T11:30:00Z,2025,Round,77,74,Exeter,Mansfield,1.0,2.0,1.0,2.0,Ended
+4462562,2,2025-08-16T11:30:00Z,2025,Round,81,51,Burton Albion,Port Vale,0.0,0.0,0.0,0.0,Ended
+4462565,2,2025-08-16T14:00:00Z,2025,Round,17,118,Barnsley,Bolton,1.0,1.0,1.0,1.0,Ended
+4462564,2,2025-08-16T14:00:00Z,2025,Round,19,41,Blackpool,Huddersfield,3.0,2.0,3.0,2.0,Ended
+4462563,2,2025-08-16T14:00:00Z,2025,Round,64,49,Bradford,Luton,2.0,1.0,2.0,1.0,Ended
+4462561,2,2025-08-16T14:00:00Z,2025,Round,14,57,Cardiff,Rotherham,3.0,0.0,3.0,0.0,Ended
+4462560,2,2025-08-16T14:00:00Z,2025,Round,30,58,Doncaster,Wycombe Wanderers,1.0,1.0,1.0,1.0,Ended
+4462557,2,2025-08-16T14:00:00Z,2025,Round,67,13,Lincoln,Plymouth,3.0,2.0,3.0,2.0,Ended
+4462556,2,2025-08-16T14:00:00Z,2025,Round,2,6054,Reading,AFC Wimbledon,1.0,2.0,1.0,2.0,Ended
+4462555,2,2025-08-16T14:00:00Z,2025,Round,80,37,Stevenage,Northampton,2.0,0.0,2.0,0.0,Ended
+4462554,2,2025-08-16T14:00:00Z,2025,Round,119,54,Wigan,Peterborough,2.0,0.0,2.0,0.0,Ended
+4462558,2,2025-08-16T14:00:00Z,2025,Round,35,55,Leyton Orient,Stockport,2.0,2.0,2.0,2.0,Ended
+4462550,2,2025-08-19T18:45:00Z,2025,Round,49,119,Luton,Wigan,1.0,0.0,1.0,0.0,Ended
+4462553,2,2025-08-19T18:45:00Z,2025,Round,6054,14,AFC Wimbledon,Cardiff,0.0,1.0,0.0,1.0,Ended
+4462551,2,2025-08-19T18:45:00Z,2025,Round,41,30,Huddersfield,Doncaster,2.0,0.0,2.0,0.0,Ended
+4462547,2,2025-08-19T18:45:00Z,2025,Round,54,17,Peterborough,Barnsley,0.0,1.0,0.0,1.0,Ended
+4462549,2,2025-08-19T18:45:00Z,2025,Round,74,19,Mansfield,Blackpool,2.0,0.0,2.0,0.0,Ended
+4462548,2,2025-08-19T18:45:00Z,2025,Round,37,67,Northampton,Lincoln,0.0,1.0,0.0,1.0,Ended
+4462542,2,2025-08-19T18:45:00Z,2025,Round,58,77,Wycombe Wanderers,Exeter,0.0,1.0,0.0,1.0,Ended
+4462543,2,2025-08-19T18:45:00Z,2025,Round,55,64,Stockport,Bradford,1.0,2.0,1.0,2.0,Ended
+4462546,2,2025-08-19T18:45:00Z,2025,Round,13,35,Plymouth,Leyton Orient,0.0,1.0,0.0,1.0,Ended
+4462545,2,2025-08-19T18:45:00Z,2025,Round,51,80,Port Vale,Stevenage,1.0,2.0,1.0,2.0,Ended
+4462552,2,2025-08-20T19:00:00Z,2025,Round,118,2,Bolton,Reading,1.0,1.0,1.0,1.0,Ended
+4462532,2,2025-08-23T11:30:00Z,2025,Round,57,119,Rotherham,Wigan,2.0,2.0,2.0,2.0,Ended
+4462538,2,2025-08-23T11:30:00Z,2025,Round,49,14,Luton,Cardiff,0.0,1.0,0.0,1.0,Ended
+4462540,2,2025-08-23T14:00:00Z,2025,Round,118,67,Bolton,Lincoln,1.0,1.0,1.0,1.0,Ended
+4462530,2,2025-08-23T14:00:00Z,2025,Round,58,2,Wycombe Wanderers,Reading,2.0,2.0,2.0,2.0,Ended
+4462531,2,2025-08-23T14:00:00Z,2025,Round,55,81,Stockport,Burton Albion,2.0,1.0,2.0,1.0,Ended
+4462533,2,2025-08-23T14:00:00Z,2025,Round,51,30,Port Vale,Doncaster,0.0,1.0,0.0,1.0,Ended
+4462534,2,2025-08-23T14:00:00Z,2025,Round,13,19,Plymouth,Blackpool,1.0,0.0,1.0,0.0,Ended
+4462535,2,2025-08-23T14:00:00Z,2025,Round,54,64,Peterborough,Bradford,1.0,1.0,1.0,1.0,Ended
+4462536,2,2025-08-23T14:00:00Z,2025,Round,37,77,Northampton,Exeter,2.0,0.0,2.0,0.0,Ended
+4462537,2,2025-08-23T14:00:00Z,2025,Round,74,35,Mansfield,Leyton Orient,4.0,1.0,4.0,1.0,Ended
+4462539,2,2025-08-23T14:00:00Z,2025,Round,41,80,Huddersfield,Stevenage,1.0,0.0,1.0,0.0,Ended
+4462541,2,2025-08-23T14:00:00Z,2025,Round,6054,17,AFC Wimbledon,Barnsley,2.0,0.0,2.0,0.0,Ended
+4462525,2,2025-08-30T11:30:00Z,2025,Round,14,13,Cardiff,Plymouth,4.0,0.0,4.0,0.0,Ended
+4462524,2,2025-08-30T11:30:00Z,2025,Round,30,57,Doncaster,Rotherham,1.0,0.0,1.0,0.0,Ended
+4462518,2,2025-08-30T14:00:00Z,2025,Round,119,55,Wigan,Stockport,1.0,1.0,1.0,1.0,Ended
+4462519,2,2025-08-30T14:00:00Z,2025,Round,80,58,Stevenage,Wycombe Wanderers,1.0,0.0,1.0,0.0,Ended
+4462520,2,2025-08-30T14:00:00Z,2025,Round,2,51,Reading,Port Vale,1.0,0.0,1.0,0.0,Ended
+4462521,2,2025-08-30T14:00:00Z,2025,Round,67,74,Lincoln,Mansfield,1.0,1.0,1.0,1.0,Ended
+4462522,2,2025-08-30T14:00:00Z,2025,Round,35,37,Leyton Orient,Northampton,0.0,1.0,0.0,1.0,Ended
+4462523,2,2025-08-30T14:00:00Z,2025,Round,77,54,Exeter,Peterborough,3.0,0.0,3.0,0.0,Ended
+4462526,2,2025-08-30T14:00:00Z,2025,Round,81,49,Burton Albion,Luton,0.0,3.0,0.0,3.0,Ended
+4462527,2,2025-08-30T14:00:00Z,2025,Round,64,6054,Bradford,AFC Wimbledon,3.0,2.0,3.0,2.0,Ended
+4462528,2,2025-08-30T14:00:00Z,2025,Round,19,118,Blackpool,Bolton,1.0,1.0,1.0,1.0,Ended
+4462529,2,2025-08-30T14:00:00Z,2025,Round,17,41,Barnsley,Huddersfield,3.0,1.0,3.0,1.0,Ended
+4462516,2,2025-09-06T14:00:00Z,2025,Round,118,6054,Bolton,AFC Wimbledon,3.0,0.0,3.0,0.0,Ended
+4462514,2,2025-09-06T14:00:00Z,2025,Round,30,64,Doncaster,Bradford,3.0,1.0,3.0,1.0,Ended
+4462513,2,2025-09-06T14:00:00Z,2025,Round,41,54,Huddersfield,Peterborough,3.0,2.0,3.0,2.0,Ended
+4462512,2,2025-09-06T14:00:00Z,2025,Round,67,119,Lincoln,Wigan,2.0,2.0,2.0,2.0,Ended
+4462511,2,2025-09-06T14:00:00Z,2025,Round,13,55,Plymouth,Stockport,4.0,2.0,4.0,2.0,Ended
+4462508,2,2025-09-06T14:00:00Z,2025,Round,57,77,Rotherham,Exeter,1.0,0.0,1.0,0.0,Ended
+4462506,2,2025-09-06T14:00:00Z,2025,Round,58,74,Wycombe Wanderers,Mansfield,2.0,0.0,2.0,0.0,Ended
+4462510,2,2025-09-06T14:00:00Z,2025,Round,51,35,Port Vale,Leyton Orient,2.0,3.0,2.0,3.0,Ended
+4462503,2,2025-09-13T11:30:00Z,2025,Round,64,41,Bradford,Huddersfield,3.0,1.0,3.0,1.0,Ended
+4462497,2,2025-09-13T11:30:00Z,2025,Round,37,19,Northampton,Blackpool,1.0,0.0,1.0,0.0,Ended
+4462494,2,2025-09-13T14:00:00Z,2025,Round,119,30,Wigan,Doncaster,3.0,0.0,3.0,0.0,Ended
+4462495,2,2025-09-13T14:00:00Z,2025,Round,55,14,Stockport,Cardiff,1.0,1.0,1.0,1.0,Ended
+4462496,2,2025-09-13T14:00:00Z,2025,Round,54,58,Peterborough,Wycombe Wanderers,2.0,1.0,2.0,1.0,Ended
+4462498,2,2025-09-13T14:00:00Z,2025,Round,74,80,Mansfield,Stevenage,1.0,1.0,1.0,1.0,Ended
+4462499,2,2025-09-13T14:00:00Z,2025,Round,49,13,Luton,Plymouth,2.0,3.0,2.0,3.0,Ended
+4462500,2,2025-09-13T14:00:00Z,2025,Round,35,118,Leyton Orient,Bolton,1.0,1.0,1.0,1.0,Ended
+4462501,2,2025-09-13T14:00:00Z,2025,Round,77,51,Exeter,Port Vale,0.0,2.0,0.0,2.0,Ended
+4462502,2,2025-09-13T14:00:00Z,2025,Round,81,67,Burton Albion,Lincoln,0.0,1.0,0.0,1.0,Ended
+4462504,2,2025-09-13T14:00:00Z,2025,Round,17,2,Barnsley,Reading,3.0,2.0,3.0,2.0,Ended
+4462505,2,2025-09-13T14:00:00Z,2025,Round,6054,57,AFC Wimbledon,Rotherham,2.0,1.0,2.0,1.0,Ended
+4462488,2,2025-09-20T11:30:00Z,2025,Round,67,49,Lincoln,Luton,3.0,1.0,3.0,1.0,Ended
+4462493,2,2025-09-20T11:30:00Z,2025,Round,19,17,Blackpool,Barnsley,1.0,0.0,1.0,0.0,Ended
+4462492,2,2025-09-20T11:30:00Z,2025,Round,118,119,Bolton,Wigan,4.0,1.0,4.0,1.0,Ended
+4462483,2,2025-09-20T14:00:00Z,2025,Round,80,77,Stevenage,Exeter,2.0,1.0,2.0,1.0,Ended
+4462485,2,2025-09-20T14:00:00Z,2025,Round,51,74,Port Vale,Mansfield,2.0,1.0,2.0,1.0,Ended
+4462486,2,2025-09-20T14:00:00Z,2025,Round,2,35,Reading,Leyton Orient,2.0,1.0,2.0,1.0,Ended
+4462487,2,2025-09-20T14:00:00Z,2025,Round,13,54,Plymouth,Peterborough,0.0,1.0,0.0,1.0,Ended
+4462489,2,2025-09-20T14:00:00Z,2025,Round,41,81,Huddersfield,Burton Albion,0.0,0.0,0.0,0.0,Ended
+4462490,2,2025-09-20T14:00:00Z,2025,Round,30,6054,Doncaster,AFC Wimbledon,1.0,2.0,1.0,2.0,Ended
+4462482,2,2025-09-20T14:00:00Z,2025,Round,58,37,Wycombe Wanderers,Northampton,2.0,0.0,2.0,0.0,Ended
+4462484,2,2025-09-20T14:00:00Z,2025,Round,57,55,Rotherham,Stockport,0.0,1.0,0.0,1.0,Ended
+4462491,2,2025-09-20T14:00:00Z,2025,Round,14,64,Cardiff,Bradford,1.0,3.0,1.0,3.0,Ended
+4462476,2,2025-09-27T11:30:00Z,2025,Round,35,80,Leyton Orient,Stevenage,2.0,3.0,2.0,3.0,Ended
+4462481,2,2025-09-27T11:30:00Z,2025,Round,6054,58,AFC Wimbledon,Wycombe Wanderers,2.0,1.0,2.0,1.0,Ended
+4462478,2,2025-09-27T14:00:00Z,2025,Round,77,41,Exeter,Huddersfield,0.0,1.0,0.0,1.0,Ended
+4462474,2,2025-09-27T14:00:00Z,2025,Round,74,57,Mansfield,Rotherham,2.0,1.0,2.0,1.0,Ended
+4462473,2,2025-09-27T14:00:00Z,2025,Round,37,118,Northampton,Bolton,2.0,0.0,2.0,0.0,Ended
+4462471,2,2025-09-27T14:00:00Z,2025,Round,54,67,Peterborough,Lincoln,0.0,3.0,0.0,3.0,Ended
+4462470,2,2025-09-27T14:00:00Z,2025,Round,119,14,Wigan,Cardiff,0.0,2.0,0.0,2.0,Ended
+4462479,2,2025-09-27T14:00:00Z,2025,Round,64,19,Bradford,Blackpool,1.0,0.0,1.0,0.0,Ended
+4462472,2,2025-09-27T14:00:00Z,2025,Round,55,2,Stockport,Reading,1.0,1.0,1.0,1.0,Ended
+4462480,2,2025-09-27T14:00:00Z,2025,Round,17,51,Barnsley,Port Vale,0.0,2.0,0.0,2.0,Ended
+4462477,2,2025-09-27T14:00:00Z,2025,Round,81,13,Burton Albion,Plymouth,0.0,4.0,0.0,4.0,Ended
+4462475,2,2025-09-27T14:00:00Z,2025,Round,49,30,Luton,Doncaster,1.0,0.0,1.0,0.0,Ended
+4462517,2,2025-09-30T18:45:00Z,2025,Round,19,49,Blackpool,Luton,2.0,2.0,2.0,2.0,Ended
+4462515,2,2025-09-30T18:45:00Z,2025,Round,14,81,Cardiff,Burton Albion,0.0,1.0,0.0,1.0,Ended
+4462460,2,2025-10-02T19:00:00Z,2025,Round,57,64,Rotherham,Bradford,2.0,2.0,2.0,2.0,Ended
+4462458,2,2025-10-04T11:30:00Z,2025,Round,58,17,Wycombe Wanderers,Barnsley,2.0,2.0,2.0,2.0,Ended
+4462466,2,2025-10-04T11:30:00Z,2025,Round,30,81,Doncaster,Burton Albion,1.0,1.0,1.0,1.0,Ended
+4462468,2,2025-10-04T14:00:00Z,2025,Round,118,54,Bolton,Peterborough,2.0,1.0,2.0,1.0,Ended
+4462467,2,2025-10-04T14:00:00Z,2025,Round,14,35,Cardiff,Leyton Orient,4.0,3.0,4.0,3.0,Ended
+4462465,2,2025-10-04T14:00:00Z,2025,Round,41,55,Huddersfield,Stockport,1.0,2.0,1.0,2.0,Ended
+4462464,2,2025-10-04T14:00:00Z,2025,Round,67,77,Lincoln,Exeter,0.0,1.0,0.0,1.0,Ended
+4462469,2,2025-10-04T14:00:00Z,2025,Round,19,6054,Blackpool,AFC Wimbledon,0.0,2.0,0.0,2.0,Ended
+4462462,2,2025-10-04T14:00:00Z,2025,Round,51,37,Port Vale,Northampton,0.0,0.0,0.0,0.0,Ended
+4462461,2,2025-10-04T14:00:00Z,2025,Round,2,74,Reading,Mansfield,1.0,1.0,1.0,1.0,Ended
+4462459,2,2025-10-04T14:00:00Z,2025,Round,80,49,Stevenage,Luton,2.0,0.0,2.0,0.0,Ended
+4462463,2,2025-10-04T14:00:00Z,2025,Round,13,119,Plymouth,Wigan,1.0,1.0,1.0,1.0,Ended
+4462449,2,2025-10-11T13:00:00Z,2025,Round,37,57,Northampton,Rotherham,1.0,2.0,1.0,2.0,Ended
+4462457,2,2025-10-11T14:00:00Z,2025,Round,6054,51,AFC Wimbledon,Port Vale,1.0,1.0,1.0,1.0,Ended
+4462454,2,2025-10-11T14:00:00Z,2025,Round,81,118,Burton Albion,Bolton,3.0,0.0,3.0,0.0,Ended
+4462453,2,2025-10-11T14:00:00Z,2025,Round,77,2,Exeter,Reading,1.0,1.0,1.0,1.0,Ended
+4462447,2,2025-10-11T14:00:00Z,2025,Round,55,19,Stockport,Blackpool,1.0,0.0,1.0,0.0,Ended
+4462446,2,2025-10-11T14:00:00Z,2025,Round,119,58,Wigan,Wycombe Wanderers,0.0,1.0,0.0,1.0,Ended
+4462452,2,2025-10-11T14:00:00Z,2025,Round,35,30,Leyton Orient,Doncaster,4.0,0.0,4.0,0.0,Ended
+4462440,2,2025-10-16T19:00:00Z,2025,Round,41,118,Huddersfield,Bolton,1.0,2.0,1.0,2.0,Ended
+4462439,2,2025-10-18T11:30:00Z,2025,Round,67,80,Lincoln,Stevenage,1.0,0.0,1.0,0.0,Ended
+4462443,2,2025-10-18T11:30:00Z,2025,Round,81,54,Burton Albion,Peterborough,0.0,1.0,0.0,1.0,Ended
+4462441,2,2025-10-18T14:00:00Z,2025,Round,30,37,Doncaster,Northampton,1.0,2.0,1.0,2.0,Ended
+4462436,2,2025-10-18T14:00:00Z,2025,Round,57,35,Rotherham,Leyton Orient,1.0,0.0,1.0,0.0,Ended
+4462434,2,2025-10-18T14:00:00Z,2025,Round,119,51,Wigan,Port Vale,1.0,0.0,1.0,0.0,Ended
+4462435,2,2025-10-18T14:00:00Z,2025,Round,55,77,Stockport,Exeter,1.0,0.0,1.0,0.0,Ended
+4462445,2,2025-10-18T14:00:00Z,2025,Round,19,58,Blackpool,Wycombe Wanderers,1.0,1.0,1.0,1.0,Ended
+4462442,2,2025-10-18T14:00:00Z,2025,Round,14,2,Cardiff,Reading,2.0,1.0,2.0,1.0,Ended
+4462438,2,2025-10-18T14:00:00Z,2025,Round,49,74,Luton,Mansfield,0.0,2.0,0.0,2.0,Ended
+4462437,2,2025-10-18T14:00:00Z,2025,Round,13,6054,Plymouth,AFC Wimbledon,1.0,2.0,1.0,2.0,Ended
+4462444,2,2025-10-18T14:00:00Z,2025,Round,64,17,Bradford,Barnsley,2.0,2.0,2.0,2.0,Ended
+4462509,2,2025-10-21T19:00:00Z,2025,Round,2,37,Reading,Northampton,1.0,0.0,1.0,0.0,Ended
+4462430,2,2025-10-23T19:00:00Z,2025,Round,77,13,Exeter,Plymouth,2.0,0.0,2.0,0.0,Ended
+4462431,2,2025-10-25T11:30:00Z,2025,Round,118,14,Bolton,Cardiff,1.0,0.0,1.0,0.0,Ended
+4462428,2,2025-10-25T11:30:00Z,2025,Round,74,119,Mansfield,Wigan,1.0,1.0,1.0,1.0,Ended
+4462432,2,2025-10-25T14:00:00Z,2025,Round,17,57,Barnsley,Rotherham,0.0,1.0,0.0,1.0,Ended
+4462422,2,2025-10-25T14:00:00Z,2025,Round,58,41,Wycombe Wanderers,Huddersfield,3.0,0.0,3.0,0.0,Ended
+4462423,2,2025-10-25T14:00:00Z,2025,Round,80,64,Stevenage,Bradford,1.0,1.0,1.0,1.0,Ended
+4462424,2,2025-10-25T14:00:00Z,2025,Round,2,30,Reading,Doncaster,1.0,1.0,1.0,1.0,Ended
+4462425,2,2025-10-25T14:00:00Z,2025,Round,54,19,Peterborough,Blackpool,1.0,2.0,1.0,2.0,Ended
+4462427,2,2025-10-25T14:00:00Z,2025,Round,37,49,Northampton,Luton,0.0,1.0,0.0,1.0,Ended
+4462429,2,2025-10-25T14:00:00Z,2025,Round,35,67,Leyton Orient,Lincoln,1.0,0.0,1.0,0.0,Ended
+4462433,2,2025-10-25T14:00:00Z,2025,Round,6054,81,AFC Wimbledon,Burton Albion,0.0,1.0,0.0,1.0,Ended
+4462426,2,2025-10-27T20:00:00Z,2025,Round,51,55,Port Vale,Stockport,0.0,3.0,0.0,3.0,Ended
+4462450,2,2025-10-28T19:45:00Z,2025,Round,74,13,Mansfield,Plymouth,2.0,0.0,2.0,0.0,Ended
+4462455,2,2025-10-28T19:45:00Z,2025,Round,64,67,Bradford,Lincoln,0.0,0.0,0.0,0.0,Ended
+4462544,2,2025-11-04T19:45:00Z,2025,Round,57,81,Rotherham,Burton Albion,2.0,2.0,2.0,2.0,Ended
+4462413,2,2025-11-06T20:00:00Z,2025,Round,2,80,Reading,Stevenage,1.0,0.0,1.0,0.0,Ended
+4462410,2,2025-11-08T12:30:00Z,2025,Round,58,35,Wycombe Wanderers,Leyton Orient,4.0,1.0,4.0,1.0,Ended
+4462415,2,2025-11-08T12:30:00Z,2025,Round,37,74,Northampton,Mansfield,2.0,1.0,2.0,1.0,Ended
+4462421,2,2025-11-08T15:00:00Z,2025,Round,19,14,Blackpool,Cardiff,3.0,1.0,3.0,1.0,Ended
+4462420,2,2025-11-08T15:00:00Z,2025,Round,118,51,Bolton,Port Vale,4.0,0.0,4.0,0.0,Ended
+4462419,2,2025-11-08T15:00:00Z,2025,Round,64,81,Bradford,Burton Albion,1.0,2.0,1.0,2.0,Ended
+4462418,2,2025-11-08T15:00:00Z,2025,Round,30,17,Doncaster,Barnsley,1.0,2.0,1.0,2.0,Ended
+4462414,2,2025-11-08T15:00:00Z,2025,Round,54,6054,Peterborough,AFC Wimbledon,5.0,0.0,5.0,0.0,Ended
+4462416,2,2025-11-08T15:00:00Z,2025,Round,41,13,Huddersfield,Plymouth,3.0,1.0,3.0,1.0,Ended
+4462412,2,2025-11-08T15:00:00Z,2025,Round,57,67,Rotherham,Lincoln,3.0,0.0,3.0,0.0,Ended
+4462411,2,2025-11-08T15:00:00Z,2025,Round,55,49,Stockport,Luton,0.0,3.0,0.0,3.0,Ended
+4462417,2,2025-11-08T15:00:00Z,2025,Round,77,119,Exeter,Wigan,1.0,1.0,1.0,1.0,Ended
+4462407,2,2025-11-15T15:00:00Z,2025,Round,81,19,Burton Albion,Blackpool,1.0,0.0,1.0,0.0,Ended
+4462405,2,2025-11-15T15:00:00Z,2025,Round,35,77,Leyton Orient,Exeter,2.0,1.0,2.0,1.0,Ended
+4462404,2,2025-11-15T15:00:00Z,2025,Round,67,30,Lincoln,Doncaster,2.0,1.0,2.0,1.0,Ended
+4462400,2,2025-11-15T15:00:00Z,2025,Round,51,58,Port Vale,Wycombe Wanderers,0.0,0.0,0.0,0.0,Ended
+4462403,2,2025-11-15T15:00:00Z,2025,Round,49,57,Luton,Rotherham,0.0,0.0,0.0,0.0,Ended
+4462389,2,2025-11-20T20:00:00Z,2025,Round,54,55,Peterborough,Stockport,3.0,0.0,3.0,0.0,Ended
+4462390,2,2025-11-22T12:30:00Z,2025,Round,51,13,Port Vale,Plymouth,0.0,1.0,0.0,1.0,Ended
+4462386,2,2025-11-22T15:00:00Z,2025,Round,58,67,Wycombe Wanderers,Lincoln,3.0,2.0,3.0,2.0,Ended
+4462387,2,2025-11-22T15:00:00Z,2025,Round,80,30,Stevenage,Doncaster,0.0,0.0,0.0,0.0,Ended
+4462388,2,2025-11-22T15:00:00Z,2025,Round,2,57,Reading,Rotherham,1.0,1.0,1.0,1.0,Ended
+4462391,2,2025-11-22T15:00:00Z,2025,Round,37,14,Northampton,Cardiff,1.0,3.0,1.0,3.0,Ended
+4462392,2,2025-11-22T15:00:00Z,2025,Round,74,41,Mansfield,Huddersfield,1.0,3.0,1.0,3.0,Ended
+4462393,2,2025-11-22T15:00:00Z,2025,Round,35,19,Leyton Orient,Blackpool,1.0,1.0,1.0,1.0,Ended
+4462395,2,2025-11-22T15:00:00Z,2025,Round,118,64,Bolton,Bradford,0.0,0.0,0.0,0.0,Ended
+4462396,2,2025-11-22T15:00:00Z,2025,Round,17,49,Barnsley,Luton,5.0,0.0,5.0,0.0,Ended
+4462397,2,2025-11-22T15:00:00Z,2025,Round,6054,119,AFC Wimbledon,Wigan,1.0,2.0,1.0,2.0,Ended
+4462448,2,2025-11-25T19:45:00Z,2025,Round,54,80,Peterborough,Stevenage,0.0,1.0,0.0,1.0,Ended
+4462451,2,2025-11-25T19:45:00Z,2025,Round,49,41,Luton,Huddersfield,2.0,1.0,2.0,1.0,Ended
+4462385,2,2025-11-29T12:30:00Z,2025,Round,19,2,Blackpool,Reading,0.0,3.0,0.0,3.0,Ended
+4462375,2,2025-11-29T12:30:00Z,2025,Round,55,17,Stockport,Barnsley,1.0,1.0,1.0,1.0,Ended
+4462382,2,2025-11-29T15:00:00Z,2025,Round,14,74,Cardiff,Mansfield,3.0,0.0,3.0,0.0,Ended
+4462374,2,2025-11-29T15:00:00Z,2025,Round,119,80,Wigan,Stevenage,0.0,0.0,0.0,0.0,Ended
+4462376,2,2025-11-29T15:00:00Z,2025,Round,57,58,Rotherham,Wycombe Wanderers,1.0,1.0,1.0,1.0,Ended
+4462377,2,2025-11-29T15:00:00Z,2025,Round,13,37,Plymouth,Northampton,0.0,3.0,0.0,3.0,Ended
+4462378,2,2025-11-29T15:00:00Z,2025,Round,49,118,Luton,Bolton,1.0,1.0,1.0,1.0,Ended
+4462379,2,2025-11-29T15:00:00Z,2025,Round,67,51,Lincoln,Port Vale,1.0,0.0,1.0,0.0,Ended
+4462380,2,2025-11-29T15:00:00Z,2025,Round,41,6054,Huddersfield,AFC Wimbledon,3.0,3.0,3.0,3.0,Ended
+4462381,2,2025-11-29T15:00:00Z,2025,Round,30,54,Doncaster,Peterborough,2.0,1.0,2.0,1.0,Ended
+4462383,2,2025-11-29T15:00:00Z,2025,Round,81,35,Burton Albion,Leyton Orient,0.0,4.0,0.0,4.0,Ended
+4462384,2,2025-11-29T15:00:00Z,2025,Round,64,77,Bradford,Exeter,1.0,0.0,1.0,0.0,Ended
+4462364,2,2025-12-02T19:45:00Z,2025,Round,119,81,Wigan,Burton Albion,1.0,0.0,1.0,0.0,Ended
+4462401,2,2025-12-06T12:30:00Z,2025,Round,13,64,Plymouth,Bradford,0.0,1.0,0.0,1.0,Ended
+4462406,2,2025-12-06T12:30:00Z,2025,Round,14,41,Cardiff,Huddersfield,3.0,2.0,3.0,2.0,Ended
+4462373,2,2025-12-09T19:45:00Z,2025,Round,30,55,Doncaster,Stockport,0.0,2.0,0.0,2.0,Ended
+4462372,2,2025-12-09T19:45:00Z,2025,Round,77,6054,Exeter,AFC Wimbledon,1.0,0.0,1.0,0.0,Ended
+4462370,2,2025-12-09T19:45:00Z,2025,Round,67,17,Lincoln,Barnsley,3.0,1.0,3.0,1.0,Ended
+4462371,2,2025-12-09T19:45:00Z,2025,Round,35,49,Leyton Orient,Luton,1.0,1.0,1.0,1.0,Ended
+4462368,2,2025-12-09T19:45:00Z,2025,Round,37,41,Northampton,Huddersfield,1.0,1.0,1.0,1.0,Ended
+4462363,2,2025-12-09T19:45:00Z,2025,Round,58,13,Wycombe Wanderers,Plymouth,0.0,1.0,0.0,1.0,Ended
+4462369,2,2025-12-09T19:45:00Z,2025,Round,74,118,Mansfield,Bolton,0.0,1.0,0.0,1.0,Ended
+4462362,2,2025-12-09T20:00:00Z,2025,Round,2,54,Reading,Peterborough,1.0,2.0,1.0,2.0,Ended
+4462365,2,2025-12-09T20:00:00Z,2025,Round,80,14,Stevenage,Cardiff,0.0,1.0,0.0,1.0,Ended
+4462366,2,2025-12-10T19:45:00Z,2025,Round,57,19,Rotherham,Blackpool,0.0,3.0,0.0,3.0,Ended
+4462354,2,2025-12-13T12:30:00Z,2025,Round,41,119,Huddersfield,Wigan,1.0,1.0,1.0,1.0,Ended
+4462361,2,2025-12-13T12:30:00Z,2025,Round,6054,74,AFC Wimbledon,Mansfield,0.0,0.0,0.0,0.0,Ended
+4462359,2,2025-12-13T15:00:00Z,2025,Round,19,67,Blackpool,Lincoln,2.0,2.0,2.0,2.0,Ended
+4462358,2,2025-12-13T15:00:00Z,2025,Round,118,77,Bolton,Exeter,2.0,1.0,2.0,1.0,Ended
+4462357,2,2025-12-13T15:00:00Z,2025,Round,64,2,Bradford,Reading,2.0,0.0,2.0,0.0,Ended
+4462356,2,2025-12-13T15:00:00Z,2025,Round,81,58,Burton Albion,Wycombe Wanderers,0.0,0.0,0.0,0.0,Ended
+4462360,2,2025-12-13T15:00:00Z,2025,Round,17,35,Barnsley,Leyton Orient,3.0,2.0,3.0,2.0,Ended
+4462353,2,2025-12-13T15:00:00Z,2025,Round,49,51,Luton,Port Vale,2.0,2.0,2.0,2.0,Ended
+4462352,2,2025-12-13T15:00:00Z,2025,Round,54,37,Peterborough,Northampton,2.0,1.0,2.0,1.0,Ended
+4462351,2,2025-12-13T15:00:00Z,2025,Round,13,57,Plymouth,Rotherham,1.0,0.0,1.0,0.0,Ended
+4462350,2,2025-12-13T15:00:00Z,2025,Round,55,80,Stockport,Stevenage,1.0,3.0,1.0,3.0,Ended
+4462355,2,2025-12-13T15:00:00Z,2025,Round,14,30,Cardiff,Doncaster,4.0,3.0,4.0,3.0,Ended
+4462342,2,2025-12-18T20:00:00Z,2025,Round,2,49,Reading,Luton,3.0,2.0,3.0,2.0,Ended
+4462344,2,2025-12-19T19:45:00Z,2025,Round,37,6054,Northampton,AFC Wimbledon,3.0,1.0,3.0,1.0,Ended
+4462339,2,2025-12-20T12:30:00Z,2025,Round,119,19,Wigan,Blackpool,0.0,2.0,0.0,2.0,Ended
+4462340,2,2025-12-20T12:30:00Z,2025,Round,80,81,Stevenage,Burton Albion,2.0,2.0,2.0,2.0,Ended
+4462349,2,2025-12-20T15:00:00Z,2025,Round,30,13,Doncaster,Plymouth,1.0,5.0,1.0,5.0,Ended
+4462348,2,2025-12-20T15:00:00Z,2025,Round,77,17,Exeter,Barnsley,3.0,0.0,3.0,0.0,Ended
+4462347,2,2025-12-20T15:00:00Z,2025,Round,35,64,Leyton Orient,Bradford,2.0,1.0,2.0,1.0,Ended
+4462346,2,2025-12-20T15:00:00Z,2025,Round,67,14,Lincoln,Cardiff,2.0,1.0,2.0,1.0,Ended
+4462341,2,2025-12-20T15:00:00Z,2025,Round,57,41,Rotherham,Huddersfield,1.0,3.0,1.0,3.0,Ended
+4462343,2,2025-12-20T15:00:00Z,2025,Round,51,54,Port Vale,Peterborough,0.0,1.0,0.0,1.0,Ended
+4462338,2,2025-12-20T15:00:00Z,2025,Round,58,118,Wycombe Wanderers,Bolton,2.0,1.0,2.0,1.0,Ended
+4462345,2,2025-12-20T15:00:00Z,2025,Round,74,55,Mansfield,Stockport,1.0,2.0,1.0,2.0,Ended
+4462334,2,2025-12-26T15:00:00Z,2025,Round,118,57,Bolton,Rotherham,2.0,1.0,2.0,1.0,Ended
+4462337,2,2025-12-26T15:00:00Z,2025,Round,6054,80,AFC Wimbledon,Stevenage,0.0,0.0,0.0,0.0,Ended
+4462336,2,2025-12-26T15:00:00Z,2025,Round,17,74,Barnsley,Mansfield,2.0,3.0,2.0,3.0,Ended
+4462335,2,2025-12-26T15:00:00Z,2025,Round,19,30,Blackpool,Doncaster,1.0,0.0,1.0,0.0,Ended
+4462332,2,2025-12-26T15:00:00Z,2025,Round,81,37,Burton Albion,Northampton,5.0,1.0,5.0,1.0,Ended
+4462333,2,2025-12-26T15:00:00Z,2025,Round,64,119,Bradford,Wigan,2.0,1.0,2.0,1.0,Ended
+4462330,2,2025-12-26T15:00:00Z,2025,Round,54,35,Peterborough,Leyton Orient,1.0,0.0,1.0,0.0,Ended
+4462331,2,2025-12-26T15:00:00Z,2025,Round,14,77,Cardiff,Exeter,1.0,0.0,1.0,0.0,Ended
+4462329,2,2025-12-26T15:00:00Z,2025,Round,41,51,Huddersfield,Port Vale,5.0,0.0,5.0,0.0,Ended
+4462328,2,2025-12-26T15:00:00Z,2025,Round,49,58,Luton,Wycombe Wanderers,4.0,0.0,4.0,0.0,Ended
+4462327,2,2025-12-26T15:00:00Z,2025,Round,13,2,Plymouth,Reading,1.0,4.0,1.0,4.0,Ended
+4462326,2,2025-12-26T15:00:00Z,2025,Round,55,67,Stockport,Lincoln,1.0,2.0,1.0,2.0,Ended
+4462325,2,2025-12-29T19:45:00Z,2025,Round,6054,77,AFC Wimbledon,Exeter,0.0,1.0,0.0,1.0,Ended
+4462323,2,2025-12-29T19:45:00Z,2025,Round,64,51,Bradford,Port Vale,1.0,0.0,1.0,0.0,Ended
+4462322,2,2025-12-29T19:45:00Z,2025,Round,118,74,Bolton,Mansfield,0.0,1.0,0.0,1.0,Ended
+4462321,2,2025-12-29T19:45:00Z,2025,Round,19,57,Blackpool,Rotherham,4.0,0.0,4.0,0.0,Ended
+4462320,2,2025-12-29T19:45:00Z,2025,Round,81,119,Burton Albion,Wigan,0.0,2.0,0.0,2.0,Ended
+4462324,2,2025-12-29T19:45:00Z,2025,Round,17,67,Barnsley,Lincoln,0.0,2.0,0.0,2.0,Ended
+4462318,2,2025-12-29T19:45:00Z,2025,Round,14,80,Cardiff,Stevenage,2.0,1.0,2.0,1.0,Ended
+4462317,2,2025-12-29T19:45:00Z,2025,Round,49,35,Luton,Leyton Orient,3.0,0.0,3.0,0.0,Ended
+4462316,2,2025-12-29T19:45:00Z,2025,Round,41,37,Huddersfield,Northampton,2.0,0.0,2.0,0.0,Ended
+4462315,2,2025-12-29T19:45:00Z,2025,Round,13,58,Plymouth,Wycombe Wanderers,1.0,1.0,1.0,1.0,Ended
+4462314,2,2025-12-29T19:45:00Z,2025,Round,55,30,Stockport,Doncaster,4.0,2.0,4.0,2.0,Ended
+4462319,2,2025-12-29T19:45:00Z,2025,Round,54,2,Peterborough,Reading,1.0,1.0,1.0,1.0,Ended
+4462313,2,2026-01-01T15:00:00Z,2025,Round,30,118,Doncaster,Bolton,1.0,1.0,1.0,1.0,Ended
+4462312,2,2026-01-01T15:00:00Z,2025,Round,77,49,Exeter,Luton,1.0,0.0,1.0,0.0,Ended
+4462311,2,2026-01-01T15:00:00Z,2025,Round,35,6054,Leyton Orient,AFC Wimbledon,1.0,3.0,1.0,3.0,Ended
+4462310,2,2026-01-01T15:00:00Z,2025,Round,67,41,Lincoln,Huddersfield,1.0,1.0,1.0,1.0,Ended
+4462309,2,2026-01-01T15:00:00Z,2025,Round,74,64,Mansfield,Bradford,3.0,0.0,3.0,0.0,Ended
+4462308,2,2026-01-01T15:00:00Z,2025,Round,37,55,Northampton,Stockport,0.0,0.0,0.0,0.0,Ended
+4462306,2,2026-01-01T15:00:00Z,2025,Round,2,81,Reading,Burton Albion,2.0,0.0,2.0,0.0,Ended
+4462305,2,2026-01-01T15:00:00Z,2025,Round,57,54,Rotherham,Peterborough,0.0,2.0,0.0,2.0,Ended
+4462304,2,2026-01-01T15:00:00Z,2025,Round,80,13,Stevenage,Plymouth,1.0,1.0,1.0,1.0,Ended
+4462303,2,2026-01-01T15:00:00Z,2025,Round,119,17,Wigan,Barnsley,1.0,1.0,1.0,1.0,Ended
+4462302,2,2026-01-01T15:00:00Z,2025,Round,58,14,Wycombe Wanderers,Cardiff,1.0,1.0,1.0,1.0,Ended
+4462307,2,2026-01-01T15:00:00Z,2025,Round,51,19,Port Vale,Blackpool,5.0,1.0,5.0,1.0,Ended
+4462296,2,2026-01-04T12:00:00Z,2025,Round,67,54,Lincoln,Peterborough,5.0,2.0,5.0,2.0,Ended
+4462300,2,2026-01-04T12:00:00Z,2025,Round,118,37,Bolton,Northampton,0.0,0.0,0.0,0.0,Ended
+4462301,2,2026-01-04T15:00:00Z,2025,Round,19,64,Blackpool,Bradford,1.0,2.0,1.0,2.0,Ended
+4462299,2,2026-01-04T15:00:00Z,2025,Round,14,119,Cardiff,Wigan,1.0,0.0,1.0,0.0,Ended
+4462298,2,2026-01-04T15:00:00Z,2025,Round,41,77,Huddersfield,Exeter,2.0,2.0,2.0,2.0,Ended
+4462293,2,2026-01-04T15:00:00Z,2025,Round,2,55,Reading,Stockport,1.0,0.0,1.0,0.0,Ended
+4462290,2,2026-01-04T15:00:00Z,2025,Round,58,6054,Wycombe Wanderers,AFC Wimbledon,2.0,0.0,2.0,0.0,Ended
+4462295,2,2026-01-04T15:00:00Z,2025,Round,13,81,Plymouth,Burton Albion,3.0,0.0,3.0,0.0,Ended
+4462279,2,2026-01-10T12:30:00Z,2025,Round,55,41,Stockport,Huddersfield,1.0,0.0,1.0,0.0,Ended
+4462283,2,2026-01-10T12:30:00Z,2025,Round,49,80,Luton,Stevenage,2.0,1.0,2.0,1.0,Ended
+4462280,2,2026-01-10T15:00:00Z,2025,Round,54,118,Peterborough,Bolton,3.0,1.0,3.0,1.0,Ended
+4462284,2,2026-01-10T15:00:00Z,2025,Round,35,14,Leyton Orient,Cardiff,1.0,1.0,1.0,1.0,Ended
+4462266,2,2026-01-17T12:30:00Z,2025,Round,119,118,Wigan,Bolton,0.0,1.0,0.0,1.0,Ended
+4462275,2,2026-01-17T12:30:00Z,2025,Round,64,14,Bradford,Cardiff,1.0,2.0,1.0,2.0,Ended
+4462276,2,2026-01-17T15:00:00Z,2025,Round,17,19,Barnsley,Blackpool,2.0,1.0,2.0,1.0,Ended
+4462277,2,2026-01-17T15:00:00Z,2025,Round,6054,30,AFC Wimbledon,Doncaster,0.0,1.0,0.0,1.0,Ended
+4462273,2,2026-01-17T15:00:00Z,2025,Round,77,80,Exeter,Stevenage,3.0,0.0,3.0,0.0,Ended
+4462272,2,2026-01-17T15:00:00Z,2025,Round,35,2,Leyton Orient,Reading,3.0,1.0,3.0,1.0,Ended
+4462274,2,2026-01-17T15:00:00Z,2025,Round,81,41,Burton Albion,Huddersfield,3.0,1.0,3.0,1.0,Ended
+4462270,2,2026-01-17T15:00:00Z,2025,Round,74,51,Mansfield,Port Vale,3.0,0.0,3.0,0.0,Ended
+4462269,2,2026-01-17T15:00:00Z,2025,Round,37,58,Northampton,Wycombe Wanderers,1.0,2.0,1.0,2.0,Ended
+4462271,2,2026-01-17T15:00:00Z,2025,Round,49,67,Luton,Lincoln,2.0,2.0,2.0,2.0,Ended
+4462268,2,2026-01-17T15:00:00Z,2025,Round,54,13,Peterborough,Plymouth,0.0,1.0,0.0,1.0,Ended
+4462267,2,2026-01-17T15:00:00Z,2025,Round,55,57,Stockport,Rotherham,3.0,2.0,3.0,2.0,Ended
+4462399,2,2026-01-20T19:45:00Z,2025,Round,80,118,Stevenage,Bolton,0.0,0.0,0.0,0.0,Ended
+4462260,2,2026-01-22T20:00:00Z,2025,Round,67,81,Lincoln,Burton Albion,2.0,1.0,2.0,1.0,Ended
+4462261,2,2026-01-24T12:30:00Z,2025,Round,41,64,Huddersfield,Bradford,1.0,0.0,1.0,0.0,Ended
+4462264,2,2026-01-24T12:30:00Z,2025,Round,14,55,Cardiff,Stockport,1.0,1.0,1.0,1.0,Ended
+4462259,2,2026-01-24T12:30:00Z,2025,Round,13,49,Plymouth,Luton,1.0,0.0,1.0,0.0,Ended
+4462265,2,2026-01-24T15:00:00Z,2025,Round,19,37,Blackpool,Northampton,2.0,0.0,2.0,0.0,Ended
+4462254,2,2026-01-24T15:00:00Z,2025,Round,58,54,Wycombe Wanderers,Peterborough,0.0,2.0,0.0,2.0,Ended
+4462255,2,2026-01-24T15:00:00Z,2025,Round,80,74,Stevenage,Mansfield,1.0,1.0,1.0,1.0,Ended
+4462256,2,2026-01-24T15:00:00Z,2025,Round,57,6054,Rotherham,AFC Wimbledon,1.0,1.0,1.0,1.0,Ended
+4462257,2,2026-01-24T15:00:00Z,2025,Round,2,17,Reading,Barnsley,2.0,2.0,2.0,2.0,Ended
+4462258,2,2026-01-24T15:00:00Z,2025,Round,51,77,Port Vale,Exeter,1.0,3.0,1.0,3.0,Ended
+4462262,2,2026-01-24T15:00:00Z,2025,Round,30,119,Doncaster,Wigan,3.0,3.0,3.0,3.0,Ended
+4462263,2,2026-01-24T15:00:00Z,2025,Round,118,35,Bolton,Leyton Orient,2.0,1.0,2.0,1.0,Ended
+4462252,2,2026-01-27T19:45:00Z,2025,Round,118,81,Bolton,Burton Albion,2.0,1.0,2.0,1.0,Ended
+4462251,2,2026-01-27T19:45:00Z,2025,Round,14,17,Cardiff,Barnsley,4.0,0.0,4.0,0.0,Ended
+4462253,2,2026-01-27T19:45:00Z,2025,Round,19,55,Blackpool,Stockport,1.0,2.0,1.0,2.0,Ended
+4462249,2,2026-01-27T19:45:00Z,2025,Round,41,49,Huddersfield,Luton,1.0,0.0,1.0,0.0,Ended
+4462245,2,2026-01-27T19:45:00Z,2025,Round,57,37,Rotherham,Northampton,2.0,1.0,2.0,1.0,Ended
+4462247,2,2026-01-27T19:45:00Z,2025,Round,13,74,Plymouth,Mansfield,1.0,1.0,1.0,1.0,Ended
+4462243,2,2026-01-27T19:45:00Z,2025,Round,58,119,Wycombe Wanderers,Wigan,2.0,0.0,2.0,0.0,Ended
+4462248,2,2026-01-27T19:45:00Z,2025,Round,67,64,Lincoln,Bradford,3.0,0.0,3.0,0.0,Ended
+4462244,2,2026-01-27T19:45:00Z,2025,Round,80,54,Stevenage,Peterborough,1.0,0.0,1.0,0.0,Ended
+4462242,2,2026-01-27T20:00:00Z,2025,Round,2,77,Reading,Exeter,2.0,2.0,2.0,2.0,Ended
+4462250,2,2026-01-27T20:00:00Z,2025,Round,30,35,Doncaster,Leyton Orient,3.0,0.0,3.0,0.0,Ended
+4462239,2,2026-01-31T12:30:00Z,2025,Round,64,30,Bradford,Doncaster,1.0,0.0,1.0,0.0,Ended
+4462241,2,2026-01-31T12:30:00Z,2025,Round,6054,118,AFC Wimbledon,Bolton,0.0,1.0,0.0,1.0,Ended
+4462233,2,2026-01-31T14:00:00Z,2025,Round,37,2,Northampton,Reading,0.0,2.0,0.0,2.0,Ended
+4462238,2,2026-01-31T15:00:00Z,2025,Round,81,14,Burton Albion,Cardiff,2.0,2.0,2.0,2.0,Ended
+4462230,2,2026-01-31T15:00:00Z,2025,Round,119,67,Wigan,Lincoln,0.0,1.0,0.0,1.0,Ended
+4462231,2,2026-01-31T15:00:00Z,2025,Round,55,13,Stockport,Plymouth,2.0,1.0,2.0,1.0,Ended
+4462232,2,2026-01-31T15:00:00Z,2025,Round,54,41,Peterborough,Huddersfield,2.0,3.0,2.0,3.0,Ended
+4462234,2,2026-01-31T15:00:00Z,2025,Round,35,51,Leyton Orient,Port Vale,0.0,1.0,0.0,1.0,Ended
+4462235,2,2026-01-31T15:00:00Z,2025,Round,74,58,Mansfield,Wycombe Wanderers,0.0,0.0,0.0,0.0,Ended
+4462236,2,2026-01-31T15:00:00Z,2025,Round,49,19,Luton,Blackpool,1.0,0.0,1.0,0.0,Ended
+4462237,2,2026-01-31T15:00:00Z,2025,Round,77,57,Exeter,Rotherham,0.0,4.0,0.0,4.0,Ended
+4462240,2,2026-01-31T15:00:00Z,2025,Round,17,80,Barnsley,Stevenage,3.0,1.0,3.0,1.0,Ended
+4661964,2,2026-02-03T19:00:00Z,2025,Round,51,6054,Port Vale,AFC Wimbledon,0.0,1.0,0.0,1.0,Ended
+4462286,2,2026-02-03T19:45:00Z,2025,Round,81,30,Burton Albion,Doncaster,1.0,2.0,1.0,2.0,Ended
+4462408,2,2026-02-03T19:45:00Z,2025,Round,17,37,Barnsley,Northampton,2.0,2.0,2.0,2.0,Ended
+4462221,2,2026-02-07T12:31:00Z,2025,Round,51,81,Port Vale,Burton Albion,2.0,2.0,2.0,2.0,Ended
+4462226,2,2026-02-07T12:31:00Z,2025,Round,49,64,Luton,Bradford,2.0,1.0,2.0,1.0,Ended
+4462218,2,2026-02-07T15:01:00Z,2025,Round,58,30,Wycombe Wanderers,Doncaster,4.0,0.0,4.0,0.0,Ended
+4462219,2,2026-02-07T15:01:00Z,2025,Round,55,35,Stockport,Leyton Orient,0.0,0.0,0.0,0.0,Ended
+4462220,2,2026-02-07T15:01:00Z,2025,Round,57,14,Rotherham,Cardiff,0.0,3.0,0.0,3.0,Ended
+4462222,2,2026-02-07T15:01:00Z,2025,Round,13,67,Plymouth,Lincoln,1.0,4.0,1.0,4.0,Ended
+4462223,2,2026-02-07T15:01:00Z,2025,Round,54,119,Peterborough,Wigan,6.0,1.0,6.0,1.0,Ended
+4462224,2,2026-02-07T15:01:00Z,2025,Round,37,80,Northampton,Stevenage,3.0,1.0,3.0,1.0,Ended
+4462225,2,2026-02-07T15:01:00Z,2025,Round,74,77,Mansfield,Exeter,0.0,0.0,0.0,0.0,Ended
+4462227,2,2026-02-07T15:01:00Z,2025,Round,41,19,Huddersfield,Blackpool,2.0,2.0,2.0,2.0,Ended
+4462228,2,2026-02-07T15:01:00Z,2025,Round,118,17,Bolton,Barnsley,3.0,2.0,3.0,2.0,Ended
+4462229,2,2026-02-07T15:01:00Z,2025,Round,6054,2,AFC Wimbledon,Reading,3.0,2.0,3.0,2.0,Ended
+4462402,2,2026-02-10T19:45:00Z,2025,Round,74,54,Mansfield,Peterborough,1.0,2.0,1.0,2.0,Ended
+4462398,2,2026-02-10T19:45:00Z,2025,Round,119,2,Wigan,Reading,1.0,2.0,1.0,2.0,Ended
+4462207,2,2026-02-14T12:30:00Z,2025,Round,80,41,Stevenage,Huddersfield,1.0,0.0,1.0,0.0,Ended
+4462208,2,2026-02-14T12:30:00Z,2025,Round,2,58,Reading,Wycombe Wanderers,3.0,2.0,3.0,2.0,Ended
+4462209,2,2026-02-14T15:00:00Z,2025,Round,67,118,Lincoln,Bolton,1.0,1.0,1.0,1.0,Ended
+4462211,2,2026-02-14T15:00:00Z,2025,Round,77,37,Exeter,Northampton,0.0,0.0,0.0,0.0,Ended
+4462213,2,2026-02-14T15:00:00Z,2025,Round,14,49,Cardiff,Luton,3.0,1.0,3.0,1.0,Ended
+4462215,2,2026-02-14T15:00:00Z,2025,Round,64,54,Bradford,Peterborough,2.0,0.0,2.0,0.0,Ended
+4462216,2,2026-02-14T15:00:00Z,2025,Round,19,13,Blackpool,Plymouth,0.0,4.0,0.0,4.0,Ended
+4462217,2,2026-02-14T15:00:00Z,2025,Round,17,6054,Barnsley,AFC Wimbledon,3.0,3.0,3.0,3.0,Ended
+4462203,2,2026-02-17T19:45:00Z,2025,Round,64,55,Bradford,Stockport,1.0,0.0,1.0,0.0,Ended
+4462202,2,2026-02-17T19:45:00Z,2025,Round,81,57,Burton Albion,Rotherham,1.0,0.0,1.0,0.0,Ended
+4462201,2,2026-02-17T19:45:00Z,2025,Round,14,6054,Cardiff,AFC Wimbledon,4.0,1.0,4.0,1.0,Ended
+4462200,2,2026-02-17T19:45:00Z,2025,Round,30,41,Doncaster,Huddersfield,1.0,0.0,1.0,0.0,Ended
+4462205,2,2026-02-17T19:45:00Z,2025,Round,17,54,Barnsley,Peterborough,2.0,1.0,2.0,1.0,Ended
+4462198,2,2026-02-17T19:45:00Z,2025,Round,35,13,Leyton Orient,Plymouth,1.0,3.0,1.0,3.0,Ended
+4462197,2,2026-02-17T19:45:00Z,2025,Round,67,37,Lincoln,Northampton,4.0,0.0,4.0,0.0,Ended
+4462196,2,2026-02-17T19:45:00Z,2025,Round,80,51,Stevenage,Port Vale,2.0,1.0,2.0,1.0,Ended
+4462199,2,2026-02-17T19:45:00Z,2025,Round,77,58,Exeter,Wycombe Wanderers,1.0,1.0,1.0,1.0,Ended
+4462194,2,2026-02-17T20:00:00Z,2025,Round,2,118,Reading,Bolton,1.0,1.0,1.0,1.0,Ended
+4462204,2,2026-02-17T20:00:00Z,2025,Round,19,74,Blackpool,Mansfield,1.0,0.0,1.0,0.0,Ended
+4462195,2,2026-02-18T19:45:00Z,2025,Round,119,49,Wigan,Luton,1.0,0.0,1.0,0.0,Ended
+4462184,2,2026-02-21T12:30:00Z,2025,Round,57,30,Rotherham,Doncaster,1.0,2.0,1.0,2.0,Ended
+4462186,2,2026-02-21T12:30:00Z,2025,Round,13,14,Plymouth,Cardiff,5.0,2.0,5.0,2.0,Ended
+4462182,2,2026-02-21T12:30:00Z,2025,Round,58,80,Wycombe Wanderers,Stevenage,3.0,1.0,3.0,1.0,Ended
+4462183,2,2026-02-21T15:00:00Z,2025,Round,55,119,Stockport,Wigan,4.0,2.0,4.0,2.0,Ended
+4462185,2,2026-02-21T15:00:00Z,2025,Round,51,2,Port Vale,Reading,1.0,1.0,1.0,1.0,Ended
+4462187,2,2026-02-21T15:00:00Z,2025,Round,54,77,Peterborough,Exeter,3.0,3.0,3.0,3.0,Ended
+4462188,2,2026-02-21T15:00:00Z,2025,Round,37,35,Northampton,Leyton Orient,1.0,2.0,1.0,2.0,Ended
+4462189,2,2026-02-21T15:00:00Z,2025,Round,74,67,Mansfield,Lincoln,0.0,2.0,0.0,2.0,Ended
+4462190,2,2026-02-21T15:00:00Z,2025,Round,49,81,Luton,Burton Albion,1.0,1.0,1.0,1.0,Ended
+4462191,2,2026-02-21T15:00:00Z,2025,Round,41,17,Huddersfield,Barnsley,2.0,1.0,2.0,1.0,Ended
+4462192,2,2026-02-21T15:00:00Z,2025,Round,118,19,Bolton,Blackpool,2.0,2.0,2.0,2.0,Ended
+4462193,2,2026-02-21T15:30:00Z,2025,Round,6054,64,AFC Wimbledon,Bradford,3.0,1.0,3.0,1.0,Ended
+4462281,2,2026-02-24T19:45:00Z,2025,Round,37,51,Northampton,Port Vale,0.0,1.0,0.0,1.0,Ended
+4462287,2,2026-02-24T19:45:00Z,2025,Round,64,57,Bradford,Rotherham,1.0,0.0,1.0,0.0,Ended
+4462214,2,2026-02-24T19:45:00Z,2025,Round,81,55,Burton Albion,Stockport,3.0,0.0,3.0,0.0,Ended
+4462176,2,2026-02-28T12:30:00Z,2025,Round,37,54,Northampton,Peterborough,1.0,1.0,1.0,1.0,Ended
+4462179,2,2026-02-28T12:30:00Z,2025,Round,35,17,Leyton Orient,Barnsley,1.0,3.0,1.0,3.0,Ended
+4462170,2,2026-02-28T15:00:00Z,2025,Round,58,81,Wycombe Wanderers,Burton Albion,3.0,0.0,3.0,0.0,Ended
+4462171,2,2026-02-28T15:00:00Z,2025,Round,119,41,Wigan,Huddersfield,1.0,0.0,1.0,0.0,Ended
+4462172,2,2026-02-28T15:00:00Z,2025,Round,80,55,Stevenage,Stockport,2.0,1.0,2.0,1.0,Ended
+4462173,2,2026-02-28T15:00:00Z,2025,Round,57,13,Rotherham,Plymouth,1.0,0.0,1.0,0.0,Ended
+4462174,2,2026-02-28T15:00:00Z,2025,Round,2,64,Reading,Bradford,2.0,1.0,2.0,1.0,Ended
+4462175,2,2026-02-28T15:00:00Z,2025,Round,51,49,Port Vale,Luton,1.0,1.0,1.0,1.0,Ended
+4462177,2,2026-02-28T15:00:00Z,2025,Round,74,6054,Mansfield,AFC Wimbledon,2.0,2.0,2.0,2.0,Ended
+4462178,2,2026-02-28T15:00:00Z,2025,Round,67,19,Lincoln,Blackpool,4.0,0.0,4.0,0.0,Ended
+4462180,2,2026-02-28T15:00:00Z,2025,Round,77,118,Exeter,Bolton,1.0,5.0,1.0,5.0,Ended
+4462181,2,2026-02-28T15:00:00Z,2025,Round,30,14,Doncaster,Cardiff,0.0,4.0,0.0,4.0,Ended
+4462288,2,2026-03-03T19:45:00Z,2025,Round,17,58,Barnsley,Wycombe Wanderers,0.0,1.0,0.0,1.0,Ended
+4462292,2,2026-03-03T19:45:00Z,2025,Round,57,74,Rotherham,Mansfield,0.0,0.0,0.0,0.0,Ended
+4462394,2,2026-03-03T19:45:00Z,2025,Round,77,81,Exeter,Burton Albion,1.0,1.0,1.0,1.0,Ended
+4462163,2,2026-03-07T12:30:00Z,2025,Round,14,67,Cardiff,Lincoln,0.0,2.0,0.0,2.0,Ended
+4462162,2,2026-03-07T12:30:00Z,2025,Round,41,57,Huddersfield,Rotherham,1.0,0.0,1.0,0.0,Ended
+4462159,2,2026-03-07T15:00:00Z,2025,Round,13,30,Plymouth,Doncaster,2.0,1.0,2.0,1.0,Ended
+4462161,2,2026-03-07T15:00:00Z,2025,Round,49,2,Luton,Reading,2.0,3.0,2.0,3.0,Ended
+4462164,2,2026-03-07T15:00:00Z,2025,Round,81,80,Burton Albion,Stevenage,0.0,1.0,0.0,1.0,Ended
+4462165,2,2026-03-07T15:00:00Z,2025,Round,64,35,Bradford,Leyton Orient,2.0,1.0,2.0,1.0,Ended
+4462166,2,2026-03-07T15:00:00Z,2025,Round,118,58,Bolton,Wycombe Wanderers,3.0,2.0,3.0,2.0,Ended
+4462167,2,2026-03-07T15:00:00Z,2025,Round,19,119,Blackpool,Wigan,1.0,1.0,1.0,1.0,Ended
+4462168,2,2026-03-07T15:00:00Z,2025,Round,17,77,Barnsley,Exeter,2.0,1.0,2.0,1.0,Ended
+4462169,2,2026-03-08T12:00:00Z,2025,Round,6054,37,AFC Wimbledon,Northampton,1.0,0.0,1.0,0.0,Ended
+4462297,2,2026-03-10T19:45:00Z,2025,Round,30,49,Doncaster,Luton,1.0,1.0,1.0,1.0,Ended
+4462291,2,2026-03-10T19:45:00Z,2025,Round,80,35,Stevenage,Leyton Orient,1.0,2.0,1.0,2.0,Ended
+4462456,2,2026-03-10T19:45:00Z,2025,Round,17,14,Barnsley,Cardiff,1.0,1.0,1.0,1.0,Ended
+4462282,2,2026-03-10T19:45:00Z,2025,Round,74,2,Mansfield,Reading,1.0,0.0,1.0,0.0,Ended
+4462278,2,2026-03-10T19:45:00Z,2025,Round,119,13,Wigan,Plymouth,0.0,3.0,0.0,3.0,Ended
+4462285,2,2026-03-10T19:45:00Z,2025,Round,77,67,Exeter,Lincoln,0.0,1.0,0.0,1.0,Ended
+4462289,2,2026-03-11T19:45:00Z,2025,Round,6054,19,AFC Wimbledon,Blackpool,4.0,1.0,4.0,1.0,Ended
+4462367,2,2026-03-11T19:45:00Z,2025,Round,51,64,Port Vale,Bradford,0.0,2.0,0.0,2.0,Ended
+4462154,2,2026-03-14T12:30:00Z,2025,Round,67,55,Lincoln,Stockport,3.0,1.0,3.0,1.0,Ended
+4462149,2,2026-03-14T12:30:00Z,2025,Round,57,118,Rotherham,Bolton,2.0,2.0,2.0,2.0,Ended
+4462146,2,2026-03-14T15:00:00Z,2025,Round,58,49,Wycombe Wanderers,Luton,1.0,2.0,1.0,2.0,Ended
+4462147,2,2026-03-14T15:00:00Z,2025,Round,119,64,Wigan,Bradford,2.0,0.0,2.0,0.0,Ended
+4462148,2,2026-03-14T15:00:00Z,2025,Round,80,6054,Stevenage,AFC Wimbledon,1.0,0.0,1.0,0.0,Ended
+4462150,2,2026-03-14T15:00:00Z,2025,Round,2,13,Reading,Plymouth,2.0,2.0,2.0,2.0,Ended
+4462151,2,2026-03-14T15:00:00Z,2025,Round,51,41,Port Vale,Huddersfield,0.0,0.0,0.0,0.0,Ended
+4462152,2,2026-03-14T15:00:00Z,2025,Round,37,81,Northampton,Burton Albion,0.0,2.0,0.0,2.0,Ended
+4462153,2,2026-03-14T15:00:00Z,2025,Round,74,17,Mansfield,Barnsley,2.0,2.0,2.0,2.0,Ended
+4462155,2,2026-03-14T15:00:00Z,2025,Round,35,54,Leyton Orient,Peterborough,2.0,1.0,2.0,1.0,Ended
+4462156,2,2026-03-14T15:00:00Z,2025,Round,77,14,Exeter,Cardiff,0.0,4.0,0.0,4.0,Ended
+4462157,2,2026-03-14T15:00:00Z,2025,Round,30,19,Doncaster,Blackpool,2.0,1.0,2.0,1.0,Ended
+4462145,2,2026-03-17T19:45:00Z,2025,Round,6054,35,AFC Wimbledon,Leyton Orient,2.0,4.0,2.0,4.0,Ended
+4462143,2,2026-03-17T19:45:00Z,2025,Round,19,51,Blackpool,Port Vale,3.0,2.0,3.0,2.0,Ended
+4462142,2,2026-03-17T19:45:00Z,2025,Round,118,30,Bolton,Doncaster,0.0,0.0,0.0,0.0,Ended
+4462141,2,2026-03-17T19:45:00Z,2025,Round,64,74,Bradford,Mansfield,1.0,1.0,1.0,1.0,Ended
+4462140,2,2026-03-17T19:45:00Z,2025,Round,81,2,Burton Albion,Reading,1.0,2.0,1.0,2.0,Ended
+4462137,2,2026-03-17T19:45:00Z,2025,Round,49,77,Luton,Exeter,3.0,2.0,3.0,2.0,Ended
+4462138,2,2026-03-17T19:45:00Z,2025,Round,41,67,Huddersfield,Lincoln,2.0,2.0,2.0,2.0,Ended
+4462136,2,2026-03-17T19:45:00Z,2025,Round,54,57,Peterborough,Rotherham,5.0,0.0,5.0,0.0,Ended
+4462135,2,2026-03-17T19:45:00Z,2025,Round,13,80,Plymouth,Stevenage,1.0,0.0,1.0,0.0,Ended
+4462134,2,2026-03-17T19:45:00Z,2025,Round,55,37,Stockport,Northampton,2.0,1.0,2.0,1.0,Ended
+4462139,2,2026-03-17T19:45:00Z,2025,Round,14,58,Cardiff,Wycombe Wanderers,0.0,2.0,0.0,2.0,Ended
+4462144,2,2026-03-17T20:00:00Z,2025,Round,17,119,Barnsley,Wigan,1.0,1.0,1.0,1.0,Ended
+4462127,2,2026-03-21T12:30:00Z,2025,Round,49,55,Luton,Stockport,1.0,1.0,1.0,1.0,Ended
+4462130,2,2026-03-21T12:30:00Z,2025,Round,14,19,Cardiff,Blackpool,0.0,0.0,0.0,0.0,Ended
+4462128,2,2026-03-21T15:00:00Z,2025,Round,67,57,Lincoln,Rotherham,3.0,0.0,3.0,0.0,Ended
+4462131,2,2026-03-21T15:00:00Z,2025,Round,81,64,Burton Albion,Bradford,2.0,1.0,2.0,1.0,Ended
+4462129,2,2026-03-21T15:00:00Z,2025,Round,35,58,Leyton Orient,Wycombe Wanderers,2.0,0.0,2.0,0.0,Ended
+4462126,2,2026-03-21T15:00:00Z,2025,Round,74,37,Mansfield,Northampton,4.0,1.0,4.0,1.0,Ended
+4462132,2,2026-03-21T15:00:00Z,2025,Round,17,30,Barnsley,Doncaster,0.0,1.0,0.0,1.0,Ended
+4462124,2,2026-03-21T15:00:00Z,2025,Round,51,118,Port Vale,Bolton,1.0,0.0,1.0,0.0,Ended
+4462123,2,2026-03-21T15:00:00Z,2025,Round,80,2,Stevenage,Reading,1.0,0.0,1.0,0.0,Ended
+4462122,2,2026-03-21T15:00:00Z,2025,Round,119,77,Wigan,Exeter,2.0,0.0,2.0,0.0,Ended
+4462125,2,2026-03-21T15:00:00Z,2025,Round,13,41,Plymouth,Huddersfield,3.0,1.0,3.0,1.0,Ended
+4462133,2,2026-03-21T15:00:00Z,2025,Round,6054,54,AFC Wimbledon,Peterborough,1.0,1.0,1.0,1.0,Ended
+4462212,2,2026-03-24T19:45:00Z,2025,Round,30,51,Doncaster,Port Vale,1.0,0.0,1.0,0.0,Ended
+4462110,2,2026-03-28T15:00:00Z,2025,Round,58,51,Wycombe Wanderers,Port Vale,4.0,0.0,4.0,0.0,Ended
+4462111,2,2026-03-28T15:00:00Z,2025,Round,55,6054,Stockport,AFC Wimbledon,3.0,0.0,3.0,0.0,Ended
+4462113,2,2026-03-28T15:00:00Z,2025,Round,2,119,Reading,Wigan,3.0,0.0,3.0,0.0,Ended
+4462116,2,2026-03-28T15:00:00Z,2025,Round,77,35,Exeter,Leyton Orient,0.0,0.0,0.0,0.0,Ended
+4462121,2,2026-03-28T15:00:00Z,2025,Round,19,81,Blackpool,Burton Albion,1.0,0.0,1.0,0.0,Ended
+4462098,2,2026-04-02T18:45:00Z,2025,Round,119,35,Wigan,Leyton Orient,0.0,0.0,0.0,0.0,Ended
+4462105,2,2026-04-03T11:30:00Z,2025,Round,30,74,Doncaster,Mansfield,0.0,2.0,0.0,2.0,Ended
+4462109,2,2026-04-03T14:00:00Z,2025,Round,19,77,Blackpool,Exeter,1.0,0.0,1.0,0.0,Ended
+4462108,2,2026-04-03T14:00:00Z,2025,Round,64,37,Bradford,Northampton,1.0,0.0,1.0,0.0,Ended
+4462107,2,2026-04-03T14:00:00Z,2025,Round,81,17,Burton Albion,Barnsley,1.0,1.0,1.0,1.0,Ended
+4462104,2,2026-04-03T14:00:00Z,2025,Round,41,2,Huddersfield,Reading,1.0,1.0,1.0,1.0,Ended
+4462102,2,2026-04-03T14:00:00Z,2025,Round,49,54,Luton,Peterborough,2.0,1.0,2.0,1.0,Ended
+4462101,2,2026-04-03T14:00:00Z,2025,Round,13,118,Plymouth,Bolton,1.0,2.0,1.0,2.0,Ended
+4462100,2,2026-04-03T14:00:00Z,2025,Round,57,80,Rotherham,Stevenage,0.0,0.0,0.0,0.0,Ended
+4462099,2,2026-04-03T14:00:00Z,2025,Round,55,58,Stockport,Wycombe Wanderers,3.0,0.0,3.0,0.0,Ended
+4462103,2,2026-04-03T14:00:00Z,2025,Round,67,6054,Lincoln,AFC Wimbledon,1.0,0.0,1.0,0.0,Ended
+4462094,2,2026-04-06T14:00:00Z,2025,Round,77,30,Exeter,Doncaster,3.0,0.0,3.0,0.0,Ended
+4462097,2,2026-04-06T14:00:00Z,2025,Round,6054,49,AFC Wimbledon,Luton,0.0,3.0,0.0,3.0,Ended
+4462096,2,2026-04-06T14:00:00Z,2025,Round,17,13,Barnsley,Plymouth,0.0,3.0,0.0,3.0,Ended
+4462095,2,2026-04-06T14:00:00Z,2025,Round,118,55,Bolton,Stockport,2.0,2.0,2.0,2.0,Ended
+4462093,2,2026-04-06T14:00:00Z,2025,Round,35,41,Leyton Orient,Huddersfield,1.0,2.0,1.0,2.0,Ended
+4462086,2,2026-04-06T14:00:00Z,2025,Round,58,64,Wycombe Wanderers,Bradford,1.0,2.0,1.0,2.0,Ended
+4462091,2,2026-04-06T14:00:00Z,2025,Round,37,119,Northampton,Wigan,1.0,3.0,1.0,3.0,Ended
+4462090,2,2026-04-06T14:00:00Z,2025,Round,54,14,Peterborough,Cardiff,1.0,1.0,1.0,1.0,Ended
+4462088,2,2026-04-06T14:00:00Z,2025,Round,2,67,Reading,Lincoln,1.0,2.0,1.0,2.0,Ended
+4462087,2,2026-04-06T14:00:00Z,2025,Round,80,19,Stevenage,Blackpool,1.0,0.0,1.0,0.0,Ended
+4462092,2,2026-04-06T14:00:00Z,2025,Round,74,81,Mansfield,Burton Albion,0.0,0.0,0.0,0.0,Ended
+4462089,2,2026-04-07T18:45:00Z,2025,Round,51,57,Port Vale,Rotherham,1.0,0.0,1.0,0.0,Ended
+4462077,2,2026-04-11T11:30:00Z,2025,Round,13,77,Plymouth,Exeter,2.0,2.0,2.0,2.0,Ended
+4462079,2,2026-04-11T11:30:00Z,2025,Round,67,35,Lincoln,Leyton Orient,2.0,1.0,2.0,1.0,Ended
+4462082,2,2026-04-11T11:30:00Z,2025,Round,14,118,Cardiff,Bolton,2.0,0.0,2.0,0.0,Ended
+4462084,2,2026-04-11T14:00:00Z,2025,Round,64,80,Bradford,Stevenage,0.0,1.0,0.0,1.0,Ended
+4462085,2,2026-04-11T14:00:00Z,2025,Round,19,54,Blackpool,Peterborough,3.0,1.0,3.0,1.0,Ended
+4462083,2,2026-04-11T14:00:00Z,2025,Round,81,6054,Burton Albion,AFC Wimbledon,1.0,0.0,1.0,0.0,Ended
+4462080,2,2026-04-11T14:00:00Z,2025,Round,41,58,Huddersfield,Wycombe Wanderers,3.0,3.0,3.0,3.0,Ended
+4462076,2,2026-04-11T14:00:00Z,2025,Round,57,17,Rotherham,Barnsley,1.0,3.0,1.0,3.0,Ended
+4462074,2,2026-04-11T14:00:00Z,2025,Round,119,74,Wigan,Mansfield,2.0,1.0,2.0,1.0,Ended
+4462081,2,2026-04-11T14:00:00Z,2025,Round,30,2,Doncaster,Reading,1.0,0.0,1.0,0.0,Ended
+4462115,2,2026-04-14T18:45:00Z,2025,Round,41,14,Huddersfield,Cardiff,1.0,1.0,1.0,1.0,Ended
+4462120,2,2026-04-14T18:45:00Z,2025,Round,118,80,Bolton,Stevenage,5.0,1.0,5.0,1.0,Ended
+4462206,2,2026-04-14T18:45:00Z,2025,Round,119,57,Wigan,Rotherham,3.0,0.0,3.0,0.0,Ended
+4462210,2,2026-04-14T18:45:00Z,2025,Round,35,74,Leyton Orient,Mansfield,0.0,0.0,0.0,0.0,Ended
+4462294,2,2026-04-14T18:45:00Z,2025,Round,51,17,Port Vale,Barnsley,0.0,0.0,0.0,0.0,Ended
+4462078,2,2026-04-15T18:45:00Z,2025,Round,49,37,Luton,Northampton,2.0,1.0,2.0,1.0,Ended
+4462409,2,2026-04-15T18:45:00Z,2025,Round,6054,55,AFC Wimbledon,Stockport,0.0,2.0,0.0,2.0,Ended
+4462160,2,2026-04-16T18:45:00Z,2025,Round,54,51,Peterborough,Port Vale,1.0,3.0,1.0,3.0,Ended
+4462071,2,2026-04-18T11:30:00Z,2025,Round,118,41,Bolton,Huddersfield,3.0,3.0,3.0,3.0,Ended
+4462072,2,2026-04-18T11:30:00Z,2025,Round,17,64,Barnsley,Bradford,2.0,2.0,2.0,2.0,Ended
+4462070,2,2026-04-18T14:00:00Z,2025,Round,77,55,Exeter,Stockport,3.0,3.0,3.0,3.0,Ended
+4462064,2,2026-04-18T14:00:00Z,2025,Round,2,14,Reading,Cardiff,1.0,3.0,1.0,3.0,Ended
+4462073,2,2026-04-18T14:00:00Z,2025,Round,6054,13,AFC Wimbledon,Plymouth,1.0,3.0,1.0,3.0,Ended
+4462069,2,2026-04-18T14:00:00Z,2025,Round,35,57,Leyton Orient,Rotherham,0.0,2.0,0.0,2.0,Ended
+4462063,2,2026-04-18T14:00:00Z,2025,Round,80,67,Stevenage,Lincoln,2.0,2.0,2.0,2.0,Ended
+4462067,2,2026-04-18T14:00:00Z,2025,Round,37,30,Northampton,Doncaster,1.0,3.0,1.0,3.0,Ended
+4462062,2,2026-04-18T14:00:00Z,2025,Round,58,19,Wycombe Wanderers,Blackpool,0.0,1.0,0.0,1.0,Ended
+4462068,2,2026-04-18T14:00:00Z,2025,Round,74,49,Mansfield,Luton,2.0,2.0,2.0,2.0,Ended
+4462066,2,2026-04-19T12:00:00Z,2025,Round,54,81,Peterborough,Burton Albion,1.0,1.0,1.0,1.0,Ended
+4462065,2,2026-04-19T14:00:00Z,2025,Round,51,119,Port Vale,Wigan,0.0,0.0,0.0,0.0,Ended
+4462507,2,2026-04-21T18:45:00Z,2025,Round,80,17,Stevenage,Barnsley,1.0,0.0,1.0,0.0,Ended
+4462112,2,2026-04-21T18:45:00Z,2025,Round,57,49,Rotherham,Luton,0.0,2.0,0.0,2.0,Ended
+4462118,2,2026-04-21T18:45:00Z,2025,Round,30,67,Doncaster,Lincoln,0.0,2.0,0.0,2.0,Ended
+4462119,2,2026-04-21T18:45:00Z,2025,Round,64,13,Bradford,Plymouth,1.0,1.0,1.0,1.0,Ended
+4462158,2,2026-04-21T18:45:00Z,2025,Round,55,74,Stockport,Mansfield,0.0,1.0,0.0,1.0,Ended
+4462106,2,2026-04-22T18:45:00Z,2025,Round,14,51,Cardiff,Port Vale,1.0,0.0,1.0,0.0,Ended
+4462057,2,2026-04-25T11:30:00Z,2025,Round,30,80,Doncaster,Stevenage,1.0,1.0,1.0,1.0,Ended
+4462051,2,2026-04-25T11:30:00Z,2025,Round,55,54,Stockport,Peterborough,3.0,1.0,3.0,1.0,Ended
+4462059,2,2026-04-25T14:00:00Z,2025,Round,81,77,Burton Albion,Exeter,1.0,1.0,1.0,1.0,Ended
+4462058,2,2026-04-25T14:00:00Z,2025,Round,14,37,Cardiff,Northampton,5.0,1.0,5.0,1.0,Ended
+4462061,2,2026-04-25T14:00:00Z,2025,Round,19,35,Blackpool,Leyton Orient,1.0,0.0,1.0,0.0,Ended
+4462060,2,2026-04-25T14:00:00Z,2025,Round,64,118,Bradford,Bolton,1.0,1.0,1.0,1.0,Ended
+4462056,2,2026-04-25T14:00:00Z,2025,Round,67,58,Lincoln,Wycombe Wanderers,4.0,3.0,4.0,3.0,Ended
+4462050,2,2026-04-25T14:00:00Z,2025,Round,119,6054,Wigan,AFC Wimbledon,0.0,1.0,0.0,1.0,Ended
+4462054,2,2026-04-25T14:00:00Z,2025,Round,49,17,Luton,Barnsley,2.0,1.0,2.0,1.0,Ended
+4462053,2,2026-04-25T14:00:00Z,2025,Round,13,51,Plymouth,Port Vale,2.0,1.0,2.0,1.0,Ended
+4462052,2,2026-04-25T14:00:00Z,2025,Round,57,2,Rotherham,Reading,1.0,1.0,1.0,1.0,Ended
+4462055,2,2026-04-25T14:00:00Z,2025,Round,41,74,Huddersfield,Mansfield,1.0,4.0,1.0,4.0,Ended
+4462075,2,2026-04-28T18:45:00Z,2025,Round,55,51,Stockport,Port Vale,1.0,2.0,1.0,2.0,Ended
+4462114,2,2026-04-28T18:45:00Z,2025,Round,54,74,Peterborough,Mansfield,0.0,0.0,0.0,0.0,Ended
+4462117,2,2026-04-28T18:45:00Z,2025,Round,37,17,Northampton,Barnsley,0.0,1.0,0.0,1.0,Ended
+4462049,2,2026-05-02T14:00:00Z,2025,Round,6054,41,AFC Wimbledon,Huddersfield,0.0,4.0,0.0,4.0,Ended
+4462048,2,2026-05-02T14:00:00Z,2025,Round,17,55,Barnsley,Stockport,1.0,3.0,1.0,3.0,Ended
+4462047,2,2026-05-02T14:00:00Z,2025,Round,118,49,Bolton,Luton,2.0,3.0,2.0,3.0,Ended
+4462045,2,2026-05-02T14:00:00Z,2025,Round,35,81,Leyton Orient,Burton Albion,2.0,2.0,2.0,2.0,Ended
+4462044,2,2026-05-02T14:00:00Z,2025,Round,74,14,Mansfield,Cardiff,5.0,4.0,5.0,4.0,Ended
+4462046,2,2026-05-02T14:00:00Z,2025,Round,77,64,Exeter,Bradford,1.0,2.0,1.0,2.0,Ended
+4462042,2,2026-05-02T14:00:00Z,2025,Round,58,57,Wycombe Wanderers,Rotherham,3.0,2.0,3.0,2.0,Ended
+4462041,2,2026-05-02T14:00:00Z,2025,Round,2,19,Reading,Blackpool,0.0,1.0,0.0,1.0,Ended
+4462043,2,2026-05-02T14:00:00Z,2025,Round,37,13,Northampton,Plymouth,2.0,3.0,2.0,3.0,Ended
+4462040,2,2026-05-02T14:00:00Z,2025,Round,54,30,Peterborough,Doncaster,1.0,3.0,1.0,3.0,Ended
+4462039,2,2026-05-02T14:00:00Z,2025,Round,51,67,Port Vale,Lincoln,0.0,2.0,0.0,2.0,Ended
+4462038,2,2026-05-02T14:00:00Z,2025,Round,80,119,Stevenage,Wigan,1.0,0.0,1.0,0.0,Ended
+4709954,2,2026-05-09T14:00:00Z,2025,Round,80,55,Stevenage,Stockport,0.0,1.0,0.0,1.0,Ended
+4709952,2,2026-05-09T19:00:00Z,2025,Round,118,64,Bolton,Bradford,1.0,0.0,1.0,0.0,Ended
+4709955,2,2026-05-13T19:00:00Z,2025,Round,55,80,Stockport,Stevenage,2.0,0.0,2.0,0.0,Ended
+4709953,2,2026-05-14T19:00:00Z,2025,Round,64,118,Bradford,Bolton,0.0,1.0,0.0,1.0,Ended
+4714775,2,2026-05-24T12:00:00Z,2025,Round,118,55,Bolton,Stockport,4.0,1.0,4.0,1.0,Ended
+4746869,2,2026-08-15T11:30:00Z,2026,Round,2,49,Reading,Luton,3.0,4.0,3.0,4.0,Ended
+4746870,2,2026-08-15T11:30:00Z,2026,Round,87,52,Oxford United,MK Dons,2.0,2.0,2.0,2.0,Ended
+4746871,2,2026-08-15T11:30:00Z,2026,Round,71,22,Notts County,Leicester City,1.0,1.0,1.0,1.0,Ended
+4746868,2,2026-08-15T14:00:00Z,2026,Round,17,5998,Barnsley,Bromley,0.0,1.0,0.0,1.0,Ended
+4746867,2,2026-08-15T14:00:00Z,2026,Round,19,58,Blackpool,Wycombe Wanderers,1.0,1.0,1.0,1.0,Ended
+4746865,2,2026-08-15T14:00:00Z,2026,Round,81,80,Burton Albion,Stevenage,1.0,1.0,1.0,1.0,Ended
+4746864,2,2026-08-15T14:00:00Z,2026,Round,79,119,Cambridge United,Wigan,3.0,2.0,3.0,2.0,Ended
+4746866,2,2026-08-15T14:00:00Z,2026,Round,64,54,Bradford,Peterborough,2.0,0.0,2.0,0.0,Ended
+4746862,2,2026-08-15T14:00:00Z,2026,Round,35,25,Leyton Orient,Sheffield Wed,1.0,2.0,1.0,2.0,Ended
+4746863,2,2026-08-15T14:00:00Z,2026,Round,41,6054,Huddersfield,AFC Wimbledon,3.0,0.0,3.0,0.0,Ended
+4746861,2,2026-08-15T14:00:00Z,2026,Round,74,30,Mansfield,Doncaster,2.0,1.0,2.0,1.0,Ended
+4746860,2,2026-08-15T14:00:00Z,2026,Round,13,55,Plymouth,Stockport,1.0,3.0,1.0,3.0,Ended
+4746852,2,2026-08-20T19:00:00Z,2026,Round,25,64,Sheffield Wed,Bradford,0.0,1.0,0.0,1.0,Ended
+4746855,2,2026-08-22T11:30:00Z,2026,Round,49,71,Luton,Notts County,2.0,2.0,2.0,2.0,Ended
+4746857,2,2026-08-22T11:30:00Z,2026,Round,30,17,Doncaster,Barnsley,0.0,0.0,0.0,0.0,Ended
+4746848,2,2026-08-22T14:00:00Z,2026,Round,58,13,Wycombe Wanderers,Plymouth,1.0,1.0,1.0,1.0,Ended
+4746849,2,2026-08-22T14:00:00Z,2026,Round,119,35,Wigan,Leyton Orient,0.0,2.0,0.0,2.0,Ended
+4746850,2,2026-08-22T14:00:00Z,2026,Round,55,19,Stockport,Blackpool,1.0,2.0,1.0,2.0,Ended
+4746851,2,2026-08-22T14:00:00Z,2026,Round,80,87,Stevenage,Oxford United,1.0,2.0,1.0,2.0,Ended
+4746853,2,2026-08-22T14:00:00Z,2026,Round,54,74,Peterborough,Mansfield,2.0,1.0,2.0,1.0,Ended
+4746854,2,2026-08-22T14:00:00Z,2026,Round,52,41,MK Dons,Huddersfield,1.0,1.0,1.0,1.0,Ended
+4746856,2,2026-08-22T14:00:00Z,2026,Round,22,81,Leicester City,Burton Albion,1.0,2.0,1.0,2.0,Ended
+4746858,2,2026-08-22T14:00:00Z,2026,Round,5998,79,Bromley,Cambridge United,1.0,1.0,1.0,1.0,Ended
+4746859,2,2026-08-22T14:00:00Z,2026,Round,6054,2,AFC Wimbledon,Reading,0.0,0.0,0.0,0.0,Ended
+4746846,2,2026-08-29T11:30:00Z,2026,Round,19,54,Blackpool,Peterborough,4.0,0.0,4.0,0.0,Ended
+4746842,2,2026-08-29T11:30:00Z,2026,Round,52,22,MK Dons,Leicester City,0.0,0.0,0.0,0.0,Ended
+4746836,2,2026-08-29T14:00:00Z,2026,Round,55,58,Stockport,Wycombe Wanderers,5.0,1.0,5.0,1.0,Ended
+4746837,2,2026-08-29T14:00:00Z,2026,Round,80,30,Stevenage,Doncaster,2.0,2.0,2.0,2.0,Ended
+4746838,2,2026-08-29T14:00:00Z,2026,Round,25,5998,Sheffield Wed,Bromley,7.0,2.0,7.0,2.0,Ended
+4746839,2,2026-08-29T14:00:00Z,2026,Round,13,64,Plymouth,Bradford,2.0,0.0,2.0,0.0,Ended
+4746841,2,2026-08-29T14:00:00Z,2026,Round,71,81,Notts County,Burton Albion,2.0,1.0,2.0,1.0,Ended
+4746844,2,2026-08-29T14:00:00Z,2026,Round,35,17,Leyton Orient,Barnsley,1.0,3.0,1.0,3.0,Ended
+4746845,2,2026-08-29T14:00:00Z,2026,Round,79,41,Cambridge United,Huddersfield,1.0,2.0,1.0,2.0,Ended
+4746847,2,2026-08-30T13:00:00Z,2026,Round,6054,119,AFC Wimbledon,Wigan,1.0,0.0,1.0,0.0,Ended
+4746843,2,2026-08-30T14:00:00Z,2026,Round,74,49,Mansfield,Luton,5.0,2.0,5.0,2.0,Ended
+4746825,2,2026-09-01T18:45:00Z,2026,Round,58,25,Wycombe Wanderers,Sheffield Wed,1.0,2.0,1.0,2.0,Ended
+4746826,2,2026-09-01T18:45:00Z,2026,Round,54,80,Peterborough,Stevenage,0.0,0.0,0.0,0.0,Ended
+4746829,2,2026-09-01T18:45:00Z,2026,Round,22,13,Leicester City,Plymouth,2.0,0.0,2.0,0.0,Ended
+4746830,2,2026-09-01T18:45:00Z,2026,Round,30,71,Doncaster,Notts County,1.0,1.0,1.0,1.0,Ended
+4746832,2,2026-09-01T18:45:00Z,2026,Round,41,87,Huddersfield,Oxford United,3.0,1.0,3.0,1.0,Ended
+4746833,2,2026-09-01T18:45:00Z,2026,Round,5998,35,Bromley,Leyton Orient,0.0,5.0,0.0,5.0,Ended
+4746834,2,2026-09-01T18:45:00Z,2026,Round,64,79,Bradford,Cambridge United,1.0,2.0,1.0,2.0,Ended
+4746835,2,2026-09-02T18:45:00Z,2026,Round,17,19,Barnsley,Blackpool,2.0,1.0,2.0,1.0,Ended
+4746831,2,2026-09-02T18:45:00Z,2026,Round,81,6054,Burton Albion,AFC Wimbledon,4.0,1.0,4.0,1.0,Ended
+4746827,2,2026-09-02T18:45:00Z,2026,Round,119,52,Wigan,MK Dons,3.0,1.0,3.0,1.0,Ended
+4746828,2,2026-09-02T18:45:00Z,2026,Round,49,55,Luton,Stockport,2.0,0.0,2.0,0.0,Ended
+4746824,2,2026-09-02T19:00:00Z,2026,Round,2,74,Reading,Mansfield,5.0,0.0,5.0,0.0,Ended
+4746813,2,2026-09-05T11:30:00Z,2026,Round,119,55,Wigan,Stockport,0.0,4.0,0.0,4.0,Ended
+4746815,2,2026-09-05T11:30:00Z,2026,Round,54,25,Peterborough,Sheffield Wed,1.0,2.0,1.0,2.0,Ended
+4746812,2,2026-09-05T14:00:00Z,2026,Round,58,52,Wycombe Wanderers,MK Dons,3.0,3.0,3.0,3.0,Ended
+4746814,2,2026-09-05T14:00:00Z,2026,Round,2,19,Reading,Blackpool,3.0,1.0,3.0,1.0,Ended
+4746816,2,2026-09-05T14:00:00Z,2026,Round,49,35,Luton,Leyton Orient,1.0,1.0,1.0,1.0,Ended
+4746817,2,2026-09-05T14:00:00Z,2026,Round,22,87,Leicester City,Oxford United,0.0,4.0,0.0,4.0,Ended
+4746818,2,2026-09-05T14:00:00Z,2026,Round,41,71,Huddersfield,Notts County,1.0,1.0,1.0,1.0,Ended
+4746819,2,2026-09-05T14:00:00Z,2026,Round,30,13,Doncaster,Plymouth,2.0,3.0,2.0,3.0,Ended
+4746820,2,2026-09-05T14:00:00Z,2026,Round,81,79,Burton Albion,Cambridge United,2.0,2.0,2.0,2.0,Ended
+4746822,2,2026-09-05T14:00:00Z,2026,Round,64,74,Bradford,Mansfield,1.0,0.0,1.0,0.0,Ended
+4746823,2,2026-09-05T14:00:00Z,2026,Round,17,80,Barnsley,Stevenage,1.0,5.0,1.0,5.0,Ended
+4746821,2,2026-09-07T19:00:00Z,2026,Round,5998,6054,Bromley,AFC Wimbledon,0.0,2.0,0.0,2.0,Ended
+4746807,2,2026-09-10T19:00:00Z,2026,Round,80,49,Stevenage,Luton,2.0,1.0,2.0,1.0,Ended
+4746809,2,2026-09-12T11:30:00Z,2026,Round,71,64,Notts County,Bradford,0.0,1.0,0.0,1.0,Ended
+4746800,2,2026-09-12T11:30:00Z,2026,Round,35,58,Leyton Orient,Wycombe Wanderers,2.0,3.0,2.0,3.0,Ended
+4746801,2,2026-09-12T14:00:00Z,2026,Round,79,2,Cambridge United,Reading,2.0,1.0,2.0,1.0,Ended
+4746802,2,2026-09-12T14:00:00Z,2026,Round,19,5998,Blackpool,Bromley,2.0,2.0,2.0,2.0,Ended
+4746803,2,2026-09-12T14:00:00Z,2026,Round,6054,30,AFC Wimbledon,Doncaster,1.0,0.0,1.0,0.0,Ended
+4746804,2,2026-09-12T14:00:00Z,2026,Round,55,22,Stockport,Leicester City,3.0,4.0,3.0,4.0,Ended
+4746805,2,2026-09-12T14:00:00Z,2026,Round,13,17,Plymouth,Barnsley,3.0,0.0,3.0,0.0,Ended
+4746806,2,2026-09-12T14:00:00Z,2026,Round,25,119,Sheffield Wed,Wigan,0.0,0.0,0.0,0.0,Ended
+4746808,2,2026-09-12T14:00:00Z,2026,Round,87,81,Oxford United,Burton Albion,3.0,0.0,3.0,0.0,Ended
+4746810,2,2026-09-12T14:00:00Z,2026,Round,52,54,MK Dons,Peterborough,1.0,1.0,1.0,1.0,Ended
+4746811,2,2026-09-12T14:00:00Z,2026,Round,74,41,Mansfield,Huddersfield,0.0,0.0,0.0,0.0,Ended
+4746799,2,2026-09-17T19:00:00Z,2026,Round,6054,52,AFC Wimbledon,MK Dons,0.0,0.0,0.0,0.0,Ended
+4746798,2,2026-09-19T11:30:00Z,2026,Round,17,22,Barnsley,Leicester City,1.0,1.0,1.0,1.0,Ended
+4746796,2,2026-09-19T11:30:00Z,2026,Round,81,74,Burton Albion,Mansfield,2.0,2.0,2.0,2.0,Ended
+4746795,2,2026-09-19T14:00:00Z,2026,Round,5998,41,Bromley,Huddersfield,2.0,1.0,2.0,1.0,Ended
+4746790,2,2026-09-19T14:00:00Z,2026,Round,2,71,Reading,Notts County,2.0,0.0,2.0,0.0,Ended
+4746794,2,2026-09-19T14:00:00Z,2026,Round,35,80,Leyton Orient,Stevenage,1.0,0.0,1.0,0.0,Ended
+4746797,2,2026-09-19T14:00:00Z,2026,Round,19,13,Blackpool,Plymouth,2.0,4.0,2.0,4.0,Ended
+4746793,2,2026-09-19T14:00:00Z,2026,Round,49,64,Luton,Bradford,0.0,1.0,0.0,1.0,Ended
+4746789,2,2026-09-19T14:00:00Z,2026,Round,25,55,Sheffield Wed,Stockport,0.0,0.0,0.0,0.0,Ended
+4746791,2,2026-09-19T14:00:00Z,2026,Round,54,30,Peterborough,Doncaster,0.0,2.0,0.0,2.0,Ended
+4746788,2,2026-09-19T14:00:00Z,2026,Round,119,58,Wigan,Wycombe Wanderers,0.0,1.0,0.0,1.0,Ended
+4746792,2,2026-09-19T14:00:00Z,2026,Round,87,79,Oxford United,Cambridge United,1.0,1.0,1.0,1.0,Ended
+4746776,2,2026-09-26T14:00:00Z,2026,Round,58,2,Wycombe Wanderers,Reading,2.0,2.0,2.0,2.0,Ended
+4746777,2,2026-09-26T14:00:00Z,2026,Round,55,54,Stockport,Peterborough,1.0,0.0,1.0,0.0,Ended
+4746779,2,2026-09-26T14:00:00Z,2026,Round,13,81,Plymouth,Burton Albion,0.0,1.0,0.0,1.0,Ended
+4746786,2,2026-09-26T14:00:00Z,2026,Round,79,6054,Cambridge United,AFC Wimbledon,1.0,1.0,1.0,1.0,Ended
+4746765,2,2026-10-03T14:00:00Z,2026,Round,2,64,Reading,Bradford,1.0,1.0,1.0,1.0,Ended
+4746770,2,2026-10-03T14:00:00Z,2026,Round,35,13,Leyton Orient,Plymouth,0.0,2.0,0.0,2.0,Ended
+4746771,2,2026-10-03T14:00:00Z,2026,Round,81,41,Burton Albion,Huddersfield,1.0,3.0,1.0,3.0,Ended
+4746755,2,2026-10-10T11:30:00Z,2026,Round,13,6054,Plymouth,AFC Wimbledon,2.0,1.0,2.0,1.0,Ended
+4746756,2,2026-10-10T11:30:00Z,2026,Round,71,87,Notts County,Oxford United,1.0,2.0,1.0,2.0,Ended
+4746766,2,2026-10-10T14:00:00Z,2026,Round,64,35,Bradford,Leyton Orient,0.0,0.0,0.0,0.0,Ended
+4746761,2,2026-10-10T14:00:00Z,2026,Round,30,81,Doncaster,Burton Albion,1.0,0.0,1.0,0.0,Ended
+4746760,2,2026-10-10T14:00:00Z,2026,Round,22,54,Leicester City,Peterborough,1.0,3.0,1.0,3.0,Ended
+4746759,2,2026-10-10T14:00:00Z,2026,Round,41,25,Huddersfield,Sheffield Wed,2.0,2.0,2.0,2.0,Ended
+4746752,2,2026-10-10T14:00:00Z,2026,Round,58,49,Wycombe Wanderers,Luton,1.0,4.0,1.0,4.0,Ended
+4746757,2,2026-10-10T14:00:00Z,2026,Round,52,2,MK Dons,Reading,1.0,5.0,1.0,5.0,Ended
+4746754,2,2026-10-10T14:00:00Z,2026,Round,80,119,Stevenage,Wigan,1.0,0.0,1.0,0.0,Ended
+4746753,2,2026-10-10T14:00:00Z,2026,Round,55,17,Stockport,Barnsley,3.0,1.0,3.0,1.0,Ended
+4746758,2,2026-10-10T14:00:00Z,2026,Round,74,5998,Mansfield,Bromley,2.0,1.0,2.0,1.0,Ended
+4746762,2,2026-10-10T14:15:00Z,2026,Round,79,19,Cambridge United,Blackpool,1.0,0.0,1.0,0.0,Ended
+4746747,2,2026-10-15T19:00:00Z,2026,Round,74,87,Mansfield,Oxford United,1.0,1.0,1.0,1.0,Ended
+4746746,2,2026-10-17T11:30:00Z,2026,Round,52,49,MK Dons,Luton,2.0,1.0,2.0,1.0,Ended
+4746745,2,2026-10-17T11:30:00Z,2026,Round,54,81,Peterborough,Burton Albion,2.0,2.0,2.0,2.0,Ended
+4746749,2,2026-10-17T14:00:00Z,2026,Round,22,30,Leicester City,Doncaster,2.0,1.0,2.0,1.0,Ended
+4746748,2,2026-10-17T14:00:00Z,2026,Round,35,19,Leyton Orient,Blackpool,2.0,0.0,2.0,0.0,Ended
+4746751,2,2026-10-17T14:00:00Z,2026,Round,17,79,Barnsley,Cambridge United,1.0,2.0,1.0,2.0,Ended
+4746744,2,2026-10-17T14:00:00Z,2026,Round,13,41,Plymouth,Huddersfield,0.0,2.0,0.0,2.0,Ended
+4746750,2,2026-10-17T14:00:00Z,2026,Round,64,80,Bradford,Stevenage,2.0,0.0,2.0,0.0,Ended
+4746742,2,2026-10-17T14:00:00Z,2026,Round,55,5998,Stockport,Bromley,1.0,0.0,1.0,0.0,Ended
+4746741,2,2026-10-17T14:00:00Z,2026,Round,119,2,Wigan,Reading,1.0,0.0,1.0,0.0,Ended
+4746740,2,2026-10-17T14:00:00Z,2026,Round,58,71,Wycombe Wanderers,Notts County,2.0,0.0,2.0,0.0,Ended
+4746743,2,2026-10-17T14:00:00Z,2026,Round,25,6054,Sheffield Wed,AFC Wimbledon,5.0,0.0,5.0,0.0,Ended
+4746738,2,2026-10-20T18:45:00Z,2026,Round,19,52,Blackpool,MK Dons,2.0,0.0,2.0,0.0,Ended
+4746737,2,2026-10-20T18:45:00Z,2026,Round,5998,22,Bromley,Leicester City,0.0,4.0,0.0,4.0,Ended
+4746736,2,2026-10-20T18:45:00Z,2026,Round,81,64,Burton Albion,Bradford,0.0,0.0,0.0,0.0,Ended
+4746735,2,2026-10-20T18:45:00Z,2026,Round,79,58,Cambridge United,Wycombe Wanderers,2.0,2.0,2.0,2.0,Ended
+4746734,2,2026-10-20T18:45:00Z,2026,Round,41,54,Huddersfield,Peterborough,4.0,1.0,4.0,1.0,Ended
+4746739,2,2026-10-20T18:45:00Z,2026,Round,6054,74,AFC Wimbledon,Mansfield,0.0,3.0,0.0,3.0,Ended
+4746732,2,2026-10-20T18:45:00Z,2026,Round,49,17,Luton,Barnsley,2.0,1.0,2.0,1.0,Ended
+4746731,2,2026-10-20T18:45:00Z,2026,Round,71,25,Notts County,Sheffield Wed,2.0,0.0,2.0,0.0,Ended
+4746730,2,2026-10-20T18:45:00Z,2026,Round,87,119,Oxford United,Wigan,2.0,1.0,2.0,1.0,Ended
+4746729,2,2026-10-20T18:45:00Z,2026,Round,80,13,Stevenage,Plymouth,3.0,0.0,3.0,0.0,Ended
+4746733,2,2026-10-20T18:45:00Z,2026,Round,30,55,Doncaster,Stockport,0.0,2.0,0.0,2.0,Ended
+4746728,2,2026-10-21T19:00:00Z,2026,Round,2,35,Reading,Leyton Orient,1.0,0.0,1.0,0.0,Ended
+4746720,2,2026-10-24T11:30:00Z,2026,Round,49,22,Luton,Leicester City,2.0,1.0,2.0,1.0,Ended
+4746721,2,2026-10-24T11:30:00Z,2026,Round,41,119,Huddersfield,Wigan,2.0,1.0,2.0,1.0,Ended
+4746727,2,2026-10-24T14:00:00Z,2026,Round,19,74,Blackpool,Mansfield,1.0,4.0,1.0,4.0,Ended
+4746726,2,2026-10-24T14:00:00Z,2026,Round,6054,58,AFC Wimbledon,Wycombe Wanderers,1.0,1.0,1.0,1.0,Ended
+4746725,2,2026-10-24T14:00:00Z,2026,Round,5998,54,Bromley,Peterborough,1.0,1.0,1.0,1.0,Ended
+4746724,2,2026-10-24T14:00:00Z,2026,Round,81,35,Burton Albion,Leyton Orient,2.0,1.0,2.0,1.0,Ended
+4746723,2,2026-10-24T14:00:00Z,2026,Round,79,13,Cambridge United,Plymouth,2.0,3.0,2.0,3.0,Ended
+4746717,2,2026-10-24T14:00:00Z,2026,Round,2,17,Reading,Barnsley,2.0,1.0,2.0,1.0,Ended
+4746719,2,2026-10-24T14:00:00Z,2026,Round,71,55,Notts County,Stockport,1.0,1.0,1.0,1.0,Ended
+4746718,2,2026-10-24T14:00:00Z,2026,Round,87,64,Oxford United,Bradford,0.0,0.0,0.0,0.0,Ended
+4746716,2,2026-10-24T14:00:00Z,2026,Round,80,52,Stevenage,MK Dons,0.0,1.0,0.0,1.0,Ended
+4746722,2,2026-10-24T14:00:00Z,2026,Round,30,25,Doncaster,Sheffield Wed,2.0,0.0,2.0,0.0,Ended
+4746781,2,2026-10-27T19:45:00Z,2026,Round,52,5998,MK Dons,Bromley,4.0,1.0,4.0,1.0,Ended
+4746769,2,2026-10-27T19:45:00Z,2026,Round,49,30,Luton,Doncaster,3.0,1.0,3.0,1.0,Ended
+4746783,2,2026-10-27T19:45:00Z,2026,Round,22,119,Leicester City,Wigan,3.0,0.0,3.0,0.0,Ended
+4746763,2,2026-10-27T19:45:00Z,2026,Round,25,79,Sheffield Wed,Cambridge United,1.0,1.0,1.0,1.0,Ended
+4746768,2,2026-10-27T19:45:00Z,2026,Round,87,55,Oxford United,Stockport,1.0,0.0,1.0,0.0,Ended
+4746708,2,2026-10-31T12:30:00Z,2026,Round,13,2,Plymouth,Reading,0.0,0.0,0.0,0.0,Ended
+4746712,2,2026-10-31T12:30:00Z,2026,Round,35,79,Leyton Orient,Cambridge United,3.0,0.0,3.0,0.0,Ended
+4746714,2,2026-10-31T12:30:00Z,2026,Round,64,41,Bradford,Huddersfield,0.0,3.0,0.0,3.0,Ended
+4746704,2,2026-10-31T15:00:00Z,2026,Round,58,81,Wycombe Wanderers,Burton Albion,2.0,0.0,2.0,0.0,Ended
+4746705,2,2026-10-31T15:00:00Z,2026,Round,119,5998,Wigan,Bromley,3.0,2.0,3.0,2.0,Ended
+4746706,2,2026-10-31T15:00:00Z,2026,Round,55,6054,Stockport,AFC Wimbledon,2.0,1.0,2.0,1.0,Ended
+4746709,2,2026-10-31T15:00:00Z,2026,Round,54,49,Peterborough,Luton,0.0,2.0,0.0,2.0,Ended
+4746710,2,2026-10-31T15:00:00Z,2026,Round,74,71,Mansfield,Notts County,0.0,2.0,0.0,2.0,Ended
+4746711,2,2026-10-31T15:00:00Z,2026,Round,52,30,MK Dons,Doncaster,6.0,1.0,6.0,1.0,Ended
+4746713,2,2026-10-31T15:00:00Z,2026,Round,22,80,Leicester City,Stevenage,2.0,2.0,2.0,2.0,Ended
+4746715,2,2026-10-31T15:00:00Z,2026,Round,17,87,Barnsley,Oxford United,1.0,1.0,1.0,1.0,Ended
+4746707,2,2026-11-01T14:00:00Z,2026,Round,25,19,Sheffield Wed,Blackpool,1.0,1.0,1.0,1.0,Ended
+4746764,2,2026-11-03T19:45:00Z,2026,Round,119,74,Wigan,Mansfield,0.0,0.0,0.0,0.0,Ended
+4746784,2,2026-11-03T19:45:00Z,2026,Round,41,49,Huddersfield,Luton,1.0,1.0,1.0,1.0,Ended
+4746840,2,2026-11-04T19:45:00Z,2026,Round,87,2,Oxford United,Reading,2.0,0.0,2.0,0.0,Ended
+4746691,2,2026-11-14T15:00:00Z,2026,Round,58,41,Wycombe Wanderers,Huddersfield,,,,,Post.
+4746703,2,2026-11-14T15:00:00Z,2026,Round,6054,19,AFC Wimbledon,Blackpool,1.0,0.0,1.0,0.0,Ended
+4746701,2,2026-11-14T15:00:00Z,2026,Round,30,35,Doncaster,Leyton Orient,,,,,Post.
+4746700,2,2026-11-14T15:00:00Z,2026,Round,22,64,Leicester City,Bradford,,,,,Post.
+4746698,2,2026-11-14T15:00:00Z,2026,Round,52,81,MK Dons,Burton Albion,6.0,2.0,6.0,2.0,Ended
+4746702,2,2026-11-14T15:00:00Z,2026,Round,5998,71,Bromley,Notts County,,,,,Post.
+4746695,2,2026-11-14T15:00:00Z,2026,Round,80,74,Stevenage,Mansfield,,,,,Post.
+4746694,2,2026-11-14T15:00:00Z,2026,Round,55,2,Stockport,Reading,3.0,1.0,3.0,1.0,Ended
+4746693,2,2026-11-14T15:00:00Z,2026,Round,119,17,Wigan,Barnsley,2.0,1.0,2.0,1.0,Ended
+4746696,2,2026-11-14T15:00:00Z,2026,Round,25,13,Sheffield Wed,Plymouth,3.0,0.0,3.0,0.0,Ended
+4746692,2,2026-11-20T20:00:00Z,2026,Round,17,25,Barnsley,Sheffield Wed,1.0,2.0,1.0,2.0,Ended
+4746680,2,2026-11-21T12:30:00Z,2026,Round,2,5998,Reading,Bromley,0.0,1.0,0.0,1.0,Ended
+4746690,2,2026-11-21T12:30:00Z,2026,Round,19,119,Blackpool,Wigan,1.0,2.0,1.0,2.0,Ended
+4746686,2,2026-11-21T15:00:00Z,2026,Round,41,22,Huddersfield,Leicester City,0.0,1.0,0.0,1.0,Ended
+4746688,2,2026-11-21T15:00:00Z,2026,Round,81,49,Burton Albion,Luton,1.0,2.0,1.0,2.0,Ended
+4746687,2,2026-11-21T15:00:00Z,2026,Round,79,55,Cambridge United,Stockport,0.0,3.0,0.0,3.0,Ended
+4746685,2,2026-11-21T15:00:00Z,2026,Round,35,6054,Leyton Orient,AFC Wimbledon,4.0,1.0,4.0,1.0,Ended
+4746689,2,2026-11-21T15:00:00Z,2026,Round,64,30,Bradford,Doncaster,2.0,2.0,2.0,2.0,Ended
+4746683,2,2026-11-21T15:00:00Z,2026,Round,71,80,Notts County,Stevenage,0.0,1.0,0.0,1.0,Ended
+4746682,2,2026-11-21T15:00:00Z,2026,Round,87,58,Oxford United,Wycombe Wanderers,4.0,3.0,4.0,3.0,Ended
+4746681,2,2026-11-21T15:00:00Z,2026,Round,13,54,Plymouth,Peterborough,0.0,2.0,0.0,2.0,Ended
+4746684,2,2026-11-21T15:00:00Z,2026,Round,74,52,Mansfield,MK Dons,1.0,1.0,1.0,1.0,Ended
+4746772,2,2026-11-24T19:45:00Z,2026,Round,5998,58,Bromley,Wycombe Wanderers,1.0,1.0,1.0,1.0,Ended
+4746774,2,2026-11-24T19:45:00Z,2026,Round,19,22,Blackpool,Leicester City,1.0,1.0,1.0,1.0,Ended
+4746778,2,2026-11-24T19:45:00Z,2026,Round,80,25,Stevenage,Sheffield Wed,0.0,0.0,0.0,0.0,Ended
+4746787,2,2026-11-24T19:45:00Z,2026,Round,64,17,Bradford,Barnsley,3.0,0.0,3.0,0.0,Ended
+4746677,2,2026-11-26T20:00:00Z,2026,Round,30,41,Doncaster,Huddersfield,2.0,3.0,2.0,3.0,Ended
+4746673,2,2026-11-28T12:30:00Z,2026,Round,54,79,Peterborough,Cambridge United,1.0,2.0,1.0,2.0,Ended
+4746674,2,2026-11-28T12:30:00Z,2026,Round,52,71,MK Dons,Notts County,0.0,0.0,0.0,0.0,Ended
+4746678,2,2026-11-28T15:00:00Z,2026,Round,5998,81,Bromley,Burton Albion,0.0,3.0,0.0,3.0,Ended
+4746676,2,2026-11-28T15:00:00Z,2026,Round,22,74,Leicester City,Mansfield,1.0,0.0,1.0,0.0,Ended
+4746675,2,2026-11-28T15:00:00Z,2026,Round,49,87,Luton,Oxford United,2.0,2.0,2.0,2.0,Ended
+4746672,2,2026-11-28T15:00:00Z,2026,Round,25,2,Sheffield Wed,Reading,1.0,4.0,1.0,4.0,Ended
+4746679,2,2026-11-28T15:00:00Z,2026,Round,6054,17,AFC Wimbledon,Barnsley,2.0,0.0,2.0,0.0,Ended
+4746670,2,2026-11-28T15:00:00Z,2026,Round,55,35,Stockport,Leyton Orient,1.0,2.0,1.0,2.0,Ended
+4746669,2,2026-11-28T15:00:00Z,2026,Round,119,13,Wigan,Plymouth,1.0,1.0,1.0,1.0,Ended
+4746668,2,2026-11-28T15:00:00Z,2026,Round,58,64,Wycombe Wanderers,Bradford,2.0,2.0,2.0,2.0,Ended
+4746671,2,2026-11-28T15:00:00Z,2026,Round,80,19,Stevenage,Blackpool,0.0,0.0,0.0,0.0,Ended
+4746661,2,2026-12-01T19:00:00Z,2026,Round,35,54,Leyton Orient,Peterborough,2.0,1.0,2.0,1.0,Ended
+4746667,2,2026-12-01T19:45:00Z,2026,Round,17,58,Barnsley,Wycombe Wanderers,2.0,2.0,2.0,2.0,Ended
+4746666,2,2026-12-01T19:45:00Z,2026,Round,19,49,Blackpool,Luton,0.0,2.0,0.0,2.0,Ended
+4746665,2,2026-12-01T19:45:00Z,2026,Round,64,52,Bradford,MK Dons,1.0,1.0,1.0,1.0,Ended
+4746663,2,2026-12-01T19:45:00Z,2026,Round,79,22,Cambridge United,Leicester City,3.0,0.0,3.0,0.0,Ended
+4746664,2,2026-12-01T19:45:00Z,2026,Round,81,119,Burton Albion,Wigan,1.0,1.0,1.0,1.0,Ended
+4746660,2,2026-12-01T19:45:00Z,2026,Round,74,55,Mansfield,Stockport,0.0,2.0,0.0,2.0,Ended
+4746659,2,2026-12-01T19:45:00Z,2026,Round,71,6054,Notts County,AFC Wimbledon,1.0,1.0,1.0,1.0,Ended
+4746658,2,2026-12-01T19:45:00Z,2026,Round,87,25,Oxford United,Sheffield Wed,2.0,1.0,2.0,1.0,Ended
+4746657,2,2026-12-01T19:45:00Z,2026,Round,13,5998,Plymouth,Bromley,2.0,2.0,2.0,2.0,Ended
+4746662,2,2026-12-01T19:45:00Z,2026,Round,41,80,Huddersfield,Stevenage,1.0,0.0,1.0,0.0,Ended
+4746656,2,2026-12-01T20:00:00Z,2026,Round,2,30,Reading,Doncaster,1.0,2.0,1.0,2.0,Ended
+4746697,2,2026-12-05T15:00:00Z,2026,Round,54,87,Peterborough,Oxford United,1.0,1.0,1.0,1.0,Ended
+4746651,2,2026-12-10T20:00:00Z,2026,Round,22,25,Leicester City,Sheffield Wed,2.0,0.0,2.0,0.0,Ended
+4746644,2,2026-12-12T12:30:00Z,2026,Round,80,55,Stevenage,Stockport,1.0,1.0,1.0,1.0,Ended
+4746655,2,2026-12-12T12:30:00Z,2026,Round,81,2,Burton Albion,Reading,2.0,5.0,2.0,5.0,Ended
+4746652,2,2026-12-12T15:00:00Z,2026,Round,41,35,Huddersfield,Leyton Orient,1.0,0.0,1.0,0.0,Ended
+4746654,2,2026-12-12T15:00:00Z,2026,Round,64,6054,Bradford,AFC Wimbledon,2.0,1.0,2.0,1.0,Ended
+4746653,2,2026-12-12T15:00:00Z,2026,Round,30,5998,Doncaster,Bromley,1.0,1.0,1.0,1.0,Ended
+4746650,2,2026-12-12T15:00:00Z,2026,Round,49,119,Luton,Wigan,1.0,3.0,1.0,3.0,Ended
+4746645,2,2026-12-12T15:00:00Z,2026,Round,54,17,Peterborough,Barnsley,0.0,0.0,0.0,0.0,Ended
+4746648,2,2026-12-12T15:00:00Z,2026,Round,52,79,MK Dons,Cambridge United,4.0,1.0,4.0,1.0,Ended
+4746647,2,2026-12-12T15:00:00Z,2026,Round,71,13,Notts County,Plymouth,1.0,0.0,1.0,0.0,Ended
+4746646,2,2026-12-12T15:00:00Z,2026,Round,87,19,Oxford United,Blackpool,3.0,1.0,3.0,1.0,Ended
+4746649,2,2026-12-12T15:00:00Z,2026,Round,74,58,Mansfield,Wycombe Wanderers,0.0,1.0,0.0,1.0,Ended
+4746767,2,2026-12-15T19:45:00Z,2026,Round,54,71,Peterborough,Notts County,1.0,4.0,1.0,4.0,Ended
+4746773,2,2026-12-15T19:45:00Z,2026,Round,17,52,Barnsley,MK Dons,1.0,1.0,1.0,1.0,Ended
+4746785,2,2026-12-15T19:45:00Z,2026,Round,30,87,Doncaster,Oxford United,1.0,0.0,1.0,0.0,Ended
+4746639,2,2026-12-18T19:45:00Z,2026,Round,79,80,Cambridge United,Stevenage,1.0,0.0,1.0,0.0,Ended
+4746635,2,2026-12-19T12:30:00Z,2026,Round,25,49,Sheffield Wed,Luton,1.0,1.0,1.0,1.0,Ended
+4746642,2,2026-12-19T12:30:00Z,2026,Round,17,41,Barnsley,Huddersfield,3.0,4.0,3.0,4.0,Ended
+4746643,2,2026-12-19T15:00:00Z,2026,Round,6054,87,AFC Wimbledon,Oxford United,0.0,1.0,0.0,1.0,Ended
+4746641,2,2026-12-19T15:00:00Z,2026,Round,19,81,Blackpool,Burton Albion,0.0,1.0,0.0,1.0,Ended
+4746640,2,2026-12-19T15:00:00Z,2026,Round,5998,64,Bromley,Bradford,0.0,1.0,0.0,1.0,Ended
+4746637,2,2026-12-19T15:00:00Z,2026,Round,13,74,Plymouth,Mansfield,2.0,2.0,2.0,2.0,Ended
+4746638,2,2026-12-19T15:00:00Z,2026,Round,35,71,Leyton Orient,Notts County,0.0,1.0,0.0,1.0,Ended
+4746634,2,2026-12-19T15:00:00Z,2026,Round,55,52,Stockport,MK Dons,2.0,0.0,2.0,0.0,Ended
+4746633,2,2026-12-19T15:00:00Z,2026,Round,119,54,Wigan,Peterborough,1.0,1.0,1.0,1.0,Ended
+4746632,2,2026-12-19T15:00:00Z,2026,Round,58,30,Wycombe Wanderers,Doncaster,0.0,1.0,0.0,1.0,Ended
+4746636,2,2026-12-19T15:00:00Z,2026,Round,2,22,Reading,Leicester City,2.0,1.0,2.0,1.0,Ended
+4746782,2,2026-12-22T19:45:00Z,2026,Round,74,35,Mansfield,Leyton Orient,1.0,1.0,1.0,1.0,Ended
+4746629,2,2026-12-26T15:00:00Z,2026,Round,30,119,Doncaster,Wigan,2.0,0.0,2.0,0.0,Ended
+4746628,2,2026-12-26T15:00:00Z,2026,Round,41,19,Huddersfield,Blackpool,1.0,1.0,1.0,1.0,Ended
+4746627,2,2026-12-26T15:00:00Z,2026,Round,22,6054,Leicester City,AFC Wimbledon,4.0,1.0,4.0,1.0,Ended
+4746626,2,2026-12-26T15:00:00Z,2026,Round,49,5998,Luton,Bromley,5.0,0.0,5.0,0.0,Ended
+4746625,2,2026-12-26T15:00:00Z,2026,Round,74,17,Mansfield,Barnsley,1.0,3.0,1.0,3.0,Ended
+4746623,2,2026-12-26T15:00:00Z,2026,Round,71,79,Notts County,Cambridge United,2.0,0.0,2.0,0.0,Ended
+4746622,2,2026-12-26T15:00:00Z,2026,Round,87,13,Oxford United,Plymouth,0.0,2.0,0.0,2.0,Ended
+4746621,2,2026-12-26T15:00:00Z,2026,Round,54,58,Peterborough,Wycombe Wanderers,2.0,1.0,2.0,1.0,Ended
+4746620,2,2026-12-26T15:00:00Z,2026,Round,80,2,Stevenage,Reading,0.0,3.0,0.0,3.0,Ended
+4746630,2,2026-12-26T15:00:00Z,2026,Round,81,25,Burton Albion,Sheffield Wed,1.0,1.0,1.0,1.0,Ended
+4746624,2,2026-12-26T15:00:00Z,2026,Round,52,35,MK Dons,Leyton Orient,3.0,1.0,3.0,1.0,Ended
+4746631,2,2026-12-26T15:00:00Z,2026,Round,64,55,Bradford,Stockport,0.0,2.0,0.0,2.0,Ended
