@@ -11,6 +11,7 @@ Se guarda en el repo (el usuario lo pidió así, para no volver a pedirlo):
   data/tracking/events_365/games.csv        un renglón por partido descargado
   data/tracking/events_365/events.csv       un renglón por evento (sin cambios)
   data/tracking/events_365/special_odds.csv una opción de cuota por renglón
+  data/tracking/events_365/referees.csv     árbitro de cada partido (src/referees.py)
 
 Ojo con las cuotas: 365scores borra los mercados especiales ~10 días después
 del partido (quedan solo 1X2 y goles). Por eso la captura de GitHub Actions
@@ -29,7 +30,7 @@ from datetime import datetime, timedelta, timezone
 
 import pandas as pd
 
-from . import config, scores365
+from . import config, referees, scores365
 
 DIR = config.ROOT_DIR / "data" / "tracking" / "events_365"
 GAMES_PATH = DIR / "games.csv"
@@ -81,6 +82,7 @@ def _game_detail(game_id: int) -> tuple[dict | None, list[dict], list[dict]]:
         "home_goals": scores365._score(local), "away_goals": scores365._score(visita),
         "ht_home_goals": ht.get("homeCompetitorScore"), "ht_away_goals": ht.get("awayCompetitorScore"),
     }
+    partido["referee_id"], partido["referee"] = referees.from_game(g)
     eventos = []
     for e in g.get("events") or []:
         tipo = (e.get("eventType") or {})
@@ -166,11 +168,11 @@ def fetch(pendientes: list[tuple[int, str]], workers: int = 4) -> int:
             guardados += 1
             if len(lote_p) >= 100:  # se guarda por tandas: si se corta, no se pierde todo
                 _append(GAMES_PATH, GAME_COLUMNS, lote_p); _append(EVENTS_PATH, EVENT_COLUMNS, lote_e)
-                _append(ODDS_PATH, ODDS_COLUMNS, lote_o)
+                _append(ODDS_PATH, ODDS_COLUMNS, lote_o); referees.append(lote_p)
                 print(f"  {guardados} partidos guardados", flush=True)
                 lote_p, lote_e, lote_o = [], [], []
         _append(GAMES_PATH, GAME_COLUMNS, lote_p); _append(EVENTS_PATH, EVENT_COLUMNS, lote_e)
-        _append(ODDS_PATH, ODDS_COLUMNS, lote_o)
+        _append(ODDS_PATH, ODDS_COLUMNS, lote_o); referees.append(lote_p)
     return guardados
 
 

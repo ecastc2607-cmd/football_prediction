@@ -485,6 +485,23 @@ def load_pregame_stats(code: str, partidos: tuple) -> tuple[dict, pd.DataFrame]:
     return ids, (pd.concat(partes, ignore_index=True) if partes else pd.DataFrame(columns=pregame_stats.COLUMNS))
 
 
+# Árbitro (columna informativa de la Jornada, src/referees.py). El designado se pide en
+# vivo; su historial sale de los archivos de events_365.
+@st.cache_data(ttl=3600, show_spinner=False)
+def load_referees(ids: tuple) -> dict:
+    """{game_id de 365: (id del árbitro, nombre)} de los partidos pedidos."""
+    from concurrent.futures import ThreadPoolExecutor
+    from src import referees
+    with ThreadPoolExecutor(max_workers=5) as pool:
+        return dict(zip(ids, pool.map(referees.fetch, ids)))
+
+
+@st.cache_data(ttl=6 * 3600, show_spinner=False)
+def load_referee_profiles() -> pd.DataFrame:
+    from src import events365, referees
+    return referees.profiles(events365.load_games(), events365.load_events(), referees.load())
+
+
 # Líneas de BWIN de un partido (mercados especiales; Tips y vista Avanzada).
 @st.cache_data(ttl=600, show_spinner=False)
 def load_bwin_special_lines(code: str, home: str, away: str, utc_date: str):
@@ -1475,6 +1492,26 @@ with tab_jornada:
                      for i, r in zip(show.index, show.itertuples())}
         show["Estadísticas 365"] = [pregame_stats.compact(filas_365[i]) for i in show.index]
         columnas_tabla += ["Estadísticas 365"]
+
+        # --- Árbitro, justo después de Tarjetas (pedido del usuario, dic-2026) ---
+        try:
+            from src import referees
+            ids_partido = [ids_365.get((r.home_team, r.away_team, r.utc_date)) for r in show.itertuples()]
+            arbitros = load_referees(tuple(sorted({i for i in ids_partido if i})))
+            perfiles_arb = load_referee_profiles()
+            show["Árbitro"] = [referees.describe(*arbitros.get(i, (None, "")), perfiles_arb) for i in ids_partido]
+            pos = next((i for i, c in enumerate(columnas_tabla) if c.startswith("Tarjetas (")), len(columnas_tabla) - 1)
+            columnas_tabla.insert(pos + 1, "Árbitro")
+            ayuda(titulo="ℹ️ Cómo leer esto · árbitro", texto=
+                "🧑‍⚖️ **Árbitro**: el designado según 365scores, sus tarjetas por partido (amarillas + rojas, los dos "
+                "equipos) y si saca más (**estricto**) o menos (**suave**) de lo esperado para los equipos que pitó. "
+                "'Sin designar' = 365scores todavía no lo publica: en unas ligas sale días antes y en otras cerca del partido. "
+                "Es información, **no una señal para apostar**: en 385 partidos, apostar 'más' con estrictos y 'menos' "
+                "con suaves perdió 7% (±6) — la cuota de BWIN ya parece tenerlo en cuenta. No entra en el pronóstico "
+                "de tarjetas ni en Tips."
+            )
+        except Exception as e:  # informativo: nunca debe tumbar la Jornada
+            st.caption(f"No se pudo consultar el árbitro: {e}")
         ayuda(titulo="ℹ️ Cómo leer esto · Más tarjetas, corners, tiros, fueras de juego y faltas", texto=
             "🟨 **Más tarjetas**: probabilidad de que cada equipo reciba MÁS tarjetas que el otro (o empate), "
             "con las tarjetas esperadas de cada uno; recalibrada, ventaja chica sobre la frecuencia de la liga. "
@@ -1585,6 +1622,9 @@ with tab_jornada:
                            "Fuerza (mayor → menor)": st.column_config.Column(
                                width="large", help="Mercados de este partido ordenados de más fuerte a más débil "
                                                    "según Reportes (puntos de acierto real − esperado)."),
+                           "Árbitro": st.column_config.Column(
+                               width="large", help="Tarjetas por partido del árbitro y si saca más (estricto) o menos "
+                                                   "(suave) de lo esperado. Solo informativo."),
                            "Estadísticas 365": st.column_config.Column(
                                width="large", help="De 365scores, local/visitante, en sus últimos partidos de todas "
                                                    "las competiciones: Gan = partidos ganados, Ambos = ambos marcaron, "
