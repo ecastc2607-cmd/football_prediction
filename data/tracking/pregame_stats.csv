@@ -10743,3 +10743,37 @@ fetched_at,competition,game_id,utc_date,home_team,away_team,side,stat_id,group,n
 2026-12-27T13:30:34Z,PL,4741934,2026-12-27T16:30:00Z,Manchester United,Nottingham Forest,away,171,2,Saques de Esquina,3.82,Últimos 17 partidos
 2026-12-27T13:30:34Z,PL,4741934,2026-12-27T16:30:00Z,Manchester United,Nottingham Forest,away,174,2,Tarjetas,2.35,Últimos 17 partidos
 2026-12-27T13:30:34Z,PL,4741934,2026-12-27T16:30:00Z,Manchester United,Nottingham Forest,away,175,2,Penales convertidos/penales ejecutados,2/2,Últimos 17 partidos
+2026-12-27T16:00:31Z,PL,4741939,2026-12-27T19:00:00Z,Crystal Palace,Arsenal,home,141,1,Partidos ganados,8 (33%),Últimos 24 partidos
+2026-12-27T16:00:31Z,PL,4741939,2026-12-27T19:00:00Z,Crystal Palace,Arsenal,home,142,1,Ambos equipos marcaron,16 (67%),Últimos 24 partidos
+2026-12-27T16:00:31Z,PL,4741939,2026-12-27T19:00:00Z,Crystal Palace,Arsenal,home,143,1,Más de 2.5 goles,17 (71%),Últimos 24 partidos
+2026-12-27T16:00:31Z,PL,4741939,2026-12-27T19:00:00Z,Crystal Palace,Arsenal,home,144,1,Marcó primero,10 (42%),Últimos 24 partidos
+2026-12-27T16:00:31Z,PL,4741939,2026-12-27T19:00:00Z,Crystal Palace,Arsenal,home,146,1,Recibió gol primero,13 (54%),Últimos 24 partidos
+2026-12-27T16:00:31Z,PL,4741939,2026-12-27T19:00:00Z,Crystal Palace,Arsenal,home,148,1,Empató o Ganó,14 (58%),Últimos 24 partidos
+2026-12-27T16:00:31Z,PL,4741939,2026-12-27T19:00:00Z,Crystal Palace,Arsenal,home,149,1,Vencedor al entretiempo,8 (33%),Últimos 24 partidos
+2026-12-27T16:00:31Z,PL,4741939,2026-12-27T19:00:00Z,Crystal Palace,Arsenal,home,150,1,Valla invicta,5 (21%),Últimos 24 partidos
+2026-12-27T16:00:31Z,PL,4741939,2026-12-27T19:00:00Z,Crystal Palace,Arsenal,home,153,2,Goles convertidos,1.67,Últimos 24 partidos
+2026-12-27T16:00:31Z,PL,4741939,2026-12-27T19:00:00Z,Crystal Palace,Arsenal,home,156,2,Goles recibidos,1.75,Últimos 24 partidos
+2026-12-27T16:00:31Z,PL,4741939,2026-12-27T19:00:00Z,Crystal Palace,Arsenal,home,159,2,Goles esperados,1.28,Últimos 24 partidos
+2026-12-27T16:00:31Z,PL,4741939,2026-12-27T19:00:00Z,Crystal Palace,Arsenal,home,162,2,Goles esperados recibidos,1.69,Últimos 24 partidos
+2026-12-27T16:00:31Z,PL,4741939,2026-12-27T19:00:00Z,Crystal Palace,Arsenal,home,165,2,Remates,10.38,Últimos 24 partidos
+2026-12-27T16:00:31Z,PL,4741939,2026-12-27T19:00:00Z,Crystal Palace,Arsenal,home,168,2,Remates al arco,4.08,Últimos 24 partidos
+2026-12-27T16:00:31Z,PL,4741939,2026-12-27T19:00:00Z,Crystal Palace,Arsenal,home,171,2,Saques de Esquina,2.96,Últimos 24 partidos
+2026-12-27T16:00:31Z,PL,4741939,2026-12-27T19:00:00Z,Crystal Palace,Arsenal,home,174,2,Tarjetas,2.12,Últimos 24 partidos
+2026-12-27T16:00:31Z,PL,4741939,2026-12-27T19:00:00Z,Crystal Palace,Arsenal,home,175,2,Penales convertidos/penales ejecutados,3/4,Últimos 24 partidos
+2026-12-27T16:00:31Z,PL,4741939,2026-12-27T19:00:00Z,Crystal Palace,Arsenal,away,141,1,Partidos ganados,15 (62%),Últimos 24 partidos
+2026-12-27T16:00:31Z,PL,4741939,2026-12-27T19:00:00Z,Crystal Palace,Arsenal,away,142,1,Ambos equipos marcaron,15 (62%),Últimos 24 partidos
+2026-12-27T16:00:31Z,PL,4741939,2026-12-27T19:00:00Z,Crystal Palace,Arsenal,away,143,1,Más de 2.5 goles,14 (58%),Últimos 24 partidos
+2026-12-27T16:00:31Z,PL,4741939,2026-12-27T19:00:00Z,Crystal Palace,Arsenal,away,144,1,Marcó primero,17 (71%),Últimos 24 partidos
+2026-12-27T16:00:31Z,PL,4741939,2026-12-27T19:00:00Z,Crystal Palace,Arsenal,away,146,1,Recibió gol primero,7 (29%),Últimos 24 partidos
+2026-12-27T16:00:31Z,PL,4741939,2026-12-27T19:00:00Z,Crystal Palace,Arsenal,away,148,1,Empató o Ganó,22 (92%),Últimos 24 partidos
+2026-12-27T16:00:31Z,PL,4741939,2026-12-27T19:00:00Z,Crystal Palace,Arsenal,away,149,1,Vencedor al entretiempo,10 (42%),Últimos 24 partidos
+2026-12-27T16:00:31Z,PL,4741939,2026-12-27T19:00:00Z,Crystal Palace,Arsenal,away,150,1,Valla invicta,9 (38%),Últimos 24 partidos
+2026-12-27T16:00:31Z,PL,4741939,2026-12-27T19:00:00Z,Crystal Palace,Arsenal,away,153,2,Goles convertidos,2,Últimos 24 partidos
+2026-12-27T16:00:31Z,PL,4741939,2026-12-27T19:00:00Z,Crystal Palace,Arsenal,away,156,2,Goles recibidos,1.04,Últimos 24 partidos
+2026-12-27T16:00:31Z,PL,4741939,2026-12-27T19:00:00Z,Crystal Palace,Arsenal,away,159,2,Goles esperados,1.73,Últimos 24 partidos
+2026-12-27T16:00:31Z,PL,4741939,2026-12-27T19:00:00Z,Crystal Palace,Arsenal,away,162,2,Goles esperados recibidos,1.1,Últimos 24 partidos
+2026-12-27T16:00:31Z,PL,4741939,2026-12-27T19:00:00Z,Crystal Palace,Arsenal,away,165,2,Remates,14.54,Últimos 24 partidos
+2026-12-27T16:00:31Z,PL,4741939,2026-12-27T19:00:00Z,Crystal Palace,Arsenal,away,168,2,Remates al arco,5.29,Últimos 24 partidos
+2026-12-27T16:00:31Z,PL,4741939,2026-12-27T19:00:00Z,Crystal Palace,Arsenal,away,171,2,Saques de Esquina,5.08,Últimos 24 partidos
+2026-12-27T16:00:31Z,PL,4741939,2026-12-27T19:00:00Z,Crystal Palace,Arsenal,away,174,2,Tarjetas,1.54,Últimos 24 partidos
+2026-12-27T16:00:31Z,PL,4741939,2026-12-27T19:00:00Z,Crystal Palace,Arsenal,away,175,2,Penales convertidos/penales ejecutados,4/4,Últimos 24 partidos
