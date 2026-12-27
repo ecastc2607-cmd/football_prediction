@@ -1,7 +1,7 @@
 """
 Árbitro de cada partido (365scores) y qué tan estricto es con las tarjetas.
-Pedido del usuario, dic-2026: SOLO información en la Jornada, no entra en el
-modelo, en Tips ni en el plan del día.
+TARJETAS: solo información en la Jornada (no entra en el modelo). FALTAS: el
+árbitro SÍ ajusta lo esperado en FOUL_LEAGUES (ver el bloque de faltas abajo).
 
 Medido antes de agregarlo (27-dic-2026, cada árbitro solo con sus partidos
 anteriores): entre árbitros suaves y estrictos hay ~0.5 tarjetas por partido,
@@ -20,7 +20,10 @@ Descarga inicial de los partidos ya guardados:
 """
 from __future__ import annotations
 
+import threading
+import time
 from concurrent.futures import ThreadPoolExecutor
+from datetime import datetime, timedelta, timezone
 
 import pandas as pd
 
@@ -99,6 +102,123 @@ def describe(referee_id: int | None, name: str, perfiles: pd.DataFrame) -> str:
     p = perfiles.loc[referee_id]
     n = int(p["partidos"])
     return f"{name} · {label(p['factor'], n)} · {p['promedio']:.1f} tarj. en {n} partido{'s' if n != 1 else ''}"
+
+
+# --- Faltas: el árbitro entra en el modelo (dic-2026) ------------------------------
+# Medido con el modelo de la app en 1.667 partidos (cada árbitro solo con sus
+# partidos anteriores): log-loss del total de faltas +0.0132 ±0.0023, y barajando
+# los árbitros 100 veces nunca se acerca. Por liga: COL +0.021, SA +0.022, PD
+# +0.010; Premier dudosa, Francia no concluyente y Alemania nada: por eso solo
+# estas tres. No hay cuotas de faltas guardadas: no se sabe si le gana a la casa.
+FOUL_LEAGUES = ("COL", "SA", "PD")
+DESIGNATED_DAYS = 8           # hasta cuántos días antes se busca el designado
+_DESIGNATED: dict = {}        # liga -> (vence, [{home_team, away_team, commence_time, referee_id, referee}])
+_FOULS: dict = {}             # liga -> (versión de los archivos, perfiles)
+_LOCK = threading.Lock()
+
+
+def _designated(competition: str) -> list[dict]:
+    """Partidos próximos (o en juego) de la liga con su árbitro. Se recuerda 1
+    hora; si 365 no respondió, solo 5 minutos."""
+    with _LOCK:
+        vence, partidos = _DESIGNATED.get(competition, (0, []))
+        if time.time() < vence:
+            return partidos
+        ahora = datetime.now(timezone.utc)
+        desde, hasta = ((ahora + d).strftime("%Y-%m-%dT%H:%M:%SZ")
+                        for d in (timedelta(hours=-4), timedelta(days=DESIGNATED_DAYS)))
+        juegos = scores365.games(competition, desde, hasta)
+        with ThreadPoolExecutor(max_workers=5) as pool:
+            arbitros = list(pool.map(lambda g: fetch(g["id"]), juegos))
+        partidos = [{"home_team": (g.get("homeCompetitor") or {}).get("name") or "",
+                     "away_team": (g.get("awayCompetitor") or {}).get("name") or "",
+                     "commence_time": scores365._utc(g.get("startTime")), "referee_id": i, "referee": n}
+                    for g, (i, n) in zip(juegos, arbitros)]
+        _DESIGNATED[competition] = (time.time() + (3600 if partidos else 300), partidos)
+        return partidos
+
+
+def foul_table(matches: pd.DataFrame, expected: list[float]) -> pd.DataFrame:
+    """Por árbitro: partidos, promedio de faltas y factor = reales / esperadas,
+    acercado a 1 con pocos partidos. `matches`: referee_id y t (faltas del partido)."""
+    d = matches.assign(mu=expected).dropna(subset=["referee_id", "t"])
+    r = d.groupby("referee_id").agg(partidos=("t", "size"), promedio=("t", "mean"), t=("t", "sum"),
+                                    mu=("mu", "sum"), media=("mu", "mean"))
+    fantasma = PRIOR_GAMES * r["media"]
+    r["factor"] = (r["t"] + fantasma) / (r["mu"] + fantasma)
+    r.index = r.index.astype(int)
+    return r[["partidos", "promedio", "factor"]]
+
+
+def foul_profiles(competition: str) -> pd.DataFrame:
+    """foul_table de la liga con todo su historial guardado."""
+    from . import events365, match_stats_log, odds_api
+    from . import special_markets as sm
+    from . import totals_model as tm
+
+    version = tuple(p.stat().st_mtime if p.exists() else 0
+                    for p in (match_stats_log.LOG_PATH, _path(), events365.GAMES_PATH))
+    if _FOULS.get(competition, (None,))[0] == version:
+        return _FOULS[competition][1]
+    d = sm.stat_totals_frame()
+    d = d[d["competition"] == competition].dropna(subset=["fal_home", "fal_away"]).copy() if not d.empty else d
+    s = tm.fit(d, "fal") if not d.empty else None
+    tabla = pd.DataFrame(columns=["partidos", "promedio", "factor"])
+    if s is not None:
+        g = events365.load_games()
+        g = g[g["competition"] == competition].merge(load().dropna(subset=["referee_id"]), on="game_id")
+        por_dia = {dia: x.rename(columns={"start_utc": "commence_time"}).to_dict("records")
+                   for dia, x in g.groupby(g["start_utc"].str[:10])}
+        enlaces = [odds_api.find_event(por_dia.get(u[:10], []), h, a, u)
+                   for u, h, a in zip(d["utc_date"], d["home_team"], d["away_team"])]
+        d["referee_id"] = [e["referee_id"] if e else None for e in enlaces]
+        d["t"] = d["fal_home"] + d["fal_away"]
+        d = d[d["t"] >= 8]  # menos de 8 faltas en un partido es un dato incompleto
+        tabla = foul_table(d, [tm.expected_total(s, h, a) for h, a in zip(d["home_team"], d["away_team"])])
+    _FOULS[competition] = (version, tabla)
+    return tabla
+
+
+def _find(partidos: list[dict], home: str, away: str) -> dict | None:
+    """El partido por nombres, sin la fecha. Si el nombre de un equipo es muy
+    distinto en 365 ('Athletic Club' / 'Athletic Bilbao', 'Deportivo Alavés' /
+    'Alaves'), vale el del rival, pero solo si apunta a un único partido."""
+    from . import odds_api
+
+    ev = odds_api.find_event(partidos, home, away, "")
+    if ev:
+        return ev
+    posibles = [p for p in partidos if odds_api._match_score(p, home, away, home, away) >= 0.9]
+    return posibles[0] if len(posibles) == 1 else None
+
+
+def foul_factor(competition: str, home: str, away: str) -> float:
+    """Por cuánto multiplicar las faltas esperadas del partido por jugar según su
+    árbitro. 1.0 si la liga no está en FOUL_LEAGUES, no hay designado, tiene
+    menos de MIN_GAMES partidos o 365 no responde."""
+    if competition not in FOUL_LEAGUES:
+        return 1.0
+    try:
+        ev = _find(_designated(competition), home, away)
+        if not ev or ev["referee_id"] is None:
+            return 1.0
+        perfiles = foul_profiles(competition)
+        if ev["referee_id"] not in perfiles.index:
+            return 1.0
+        p = perfiles.loc[ev["referee_id"]]
+        return float(p["factor"]) if p["partidos"] >= MIN_GAMES else 1.0
+    except Exception:  # sin árbitro el modelo queda como antes; nunca debe tumbar Tips
+        return 1.0
+
+
+def describe_fouls(referee_id: int | None, perfiles: pd.DataFrame) -> str:
+    """' · faltas: pita mucho, 26.9 en 41' para agregar a describe(); '' sin historial."""
+    if referee_id is None or perfiles.empty or referee_id not in perfiles.index:
+        return ""
+    p = perfiles.loc[referee_id]
+    n = int(p["partidos"])
+    tipo = {"estricto": "pita mucho", "suave": "deja jugar"}.get(label(p["factor"], n), label(p["factor"], n))
+    return f" · faltas: {tipo}, {p['promedio']:.1f} por partido en {n}"
 
 
 def backfill(workers: int = 6) -> int:

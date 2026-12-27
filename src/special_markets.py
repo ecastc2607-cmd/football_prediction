@@ -853,6 +853,14 @@ def stat_totals_frame() -> pd.DataFrame:
                   rsuffix="_away", how="inner").reset_index())
 
 
+def _referee_factor(competition: str, home: str, away: str, col: str) -> float:
+    """Ajuste por el árbitro designado: solo faltas, y solo en las ligas donde se midió que ayuda."""
+    if col != "fal":
+        return 1.0
+    from . import referees
+    return referees.foul_factor(competition, home, away)
+
+
 def stat_prediction(competition: str, home: str, away: str, col: str, linea: float | None = None) -> dict | None:
     """{"esperado", "linea", "lado" ('Más'/'Menos'), "prob", "p_mas"} para tiros
     al arco ('sot') o fueras de juego ('off') en `linea` (por defecto la
@@ -869,7 +877,7 @@ def stat_prediction(competition: str, home: str, away: str, col: str, linea: flo
     if s is None:
         return None
     linea = STAT_DISPLAY_LINES[col] if linea is None else linea
-    mu = tm.expected_total(s, home, away)
+    mu = tm.expected_total(s, home, away) * _referee_factor(competition, home, away, col)
     p_mas = 0.5 + tm.CALIBRATION_SLOPE * (tm.prob_over(s, mu, linea) - 0.5)
     lado, prob = ("Más", p_mas) if p_mas >= 0.5 else ("Menos", 1 - p_mas)
     return {"esperado": mu, "linea": linea, "lado": lado, "prob": prob, "p_mas": p_mas}
@@ -885,7 +893,7 @@ def stat_prediction_side(competition: str, home: str, away: str, col: str, side:
     path = match_stats_log.LOG_PATH
     s = _STAT_FIT_CACHE[(competition, col, path.stat().st_mtime if path.exists() else 0)]
     mu_h, mu_a = tm.expected_sides(s, home, away)
-    mu = mu_h if side == "home" else mu_a
+    mu = (mu_h if side == "home" else mu_a) * _referee_factor(competition, home, away, col)
     p_mas = 0.5 + tm.CALIBRATION_SLOPE * (tm.prob_over_side(s, mu, linea, side) - 0.5)
     return {"esperado": mu, "linea": linea, "p_mas": p_mas}
 

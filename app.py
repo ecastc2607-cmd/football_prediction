@@ -1547,7 +1547,11 @@ with tab_jornada:
             ids_partido = [ids_365.get((r.home_team, r.away_team, r.utc_date)) for r in show.itertuples()]
             arbitros = load_referees(tuple(sorted({i for i in ids_partido if i})))
             perfiles_arb = load_referee_profiles()
-            show["Árbitro"] = [referees.describe(*arbitros.get(i, (None, "")), perfiles_arb) for i in ids_partido]
+            liga_arb = config.strength_code(comp_code)
+            perfiles_fal = referees.foul_profiles(liga_arb)
+            show["Árbitro"] = [referees.describe(*arbitros.get(i, (None, "")), perfiles_arb)
+                               + referees.describe_fouls(arbitros.get(i, (None, ""))[0], perfiles_fal)
+                               for i in ids_partido]
             pos = next((i for i, c in enumerate(columnas_tabla) if c.startswith("Tarjetas (")), len(columnas_tabla) - 1)
             columnas_tabla.insert(pos + 1, "Árbitro")
             ayuda(titulo="ℹ️ Cómo leer esto · árbitro", texto=
@@ -1556,7 +1560,12 @@ with tab_jornada:
                 "'Sin designar' = 365scores todavía no lo publica: en unas ligas sale días antes y en otras cerca del partido. "
                 "Es información, **no una señal para apostar**: en 385 partidos, apostar 'más' con estrictos y 'menos' "
                 "con suaves perdió 7% (±6) — la cuota de BWIN ya parece tenerlo en cuenta. No entra en el pronóstico "
-                "de tarjetas ni en Tips."
+                "de tarjetas ni en Tips.\n\n"
+                "✋ **Faltas del árbitro**: 'pita mucho' o 'deja jugar' frente a lo esperado para los equipos que pitó, y su "
+                "promedio de faltas por partido. En **Liga BetPlay, Serie A y LaLiga** sí ajusta las faltas esperadas "
+                "(total y por equipo, también en Tips), porque ahí mejoró el acierto; en las demás es solo información. "
+                "Si no está designado o tiene menos de 8 partidos, no cambia nada. No sabemos si le gana a la cuota: "
+                "compara siempre con la de tu casa."
             )
         except Exception as e:  # informativo: nunca debe tumbar la Jornada
             st.caption(f"No se pudo consultar el árbitro: {e}")
@@ -1671,8 +1680,9 @@ with tab_jornada:
                                width="large", help="Mercados de este partido ordenados de más fuerte a más débil "
                                                    "según Reportes (puntos de acierto real − esperado)."),
                            "Árbitro": st.column_config.Column(
-                               width="large", help="Tarjetas por partido del árbitro y si saca más (estricto) o menos "
-                                                   "(suave) de lo esperado. Solo informativo."),
+                               width="large", help="Tarjetas y faltas por partido del árbitro frente a lo esperado. Las "
+                                                   "tarjetas son solo informativas; las faltas ajustan el pronóstico "
+                                                   "en Liga BetPlay, Serie A y LaLiga."),
                            "Estadísticas 365": st.column_config.Column(
                                width="large", help="De 365scores, local/visitante, en sus últimos partidos de todas "
                                                    "las competiciones: Gan = partidos ganados, Ambos = ambos marcaron, "

@@ -134,7 +134,8 @@ def fetch_odds(competition_code: str, date_from_utc: str, date_to_utc: str,
 
 
 # Nombres que ni normalizando se parecen entre fuentes (nuestro -> casa de apuestas).
-TEAM_ALIASES = {"AGF": "Aarhus"}
+TEAM_ALIASES = {"AGF": "Aarhus", "Athletic Club": "Athletic Bilbao", "Deportivo Alavés": "Alaves",
+                "RCD Espanyol de Barcelona": "Espanyol"}
 
 
 def _match_score(event: dict, home: str, away: str, home_short: str, away_short: str) -> float:
