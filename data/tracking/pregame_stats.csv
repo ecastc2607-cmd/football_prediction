@@ -10845,3 +10845,37 @@ fetched_at,competition,game_id,utc_date,home_team,away_team,side,stat_id,group,n
 2026-12-28T15:45:30Z,PPL,4757242,2026-12-28T18:45:00Z,Gil Vicente FC,Arouca,away,171,2,Saques de Esquina,4.25,Últimos 17 partidos
 2026-12-28T15:45:30Z,PPL,4757242,2026-12-28T18:45:00Z,Gil Vicente FC,Arouca,away,174,2,Tarjetas,2.56,Últimos 17 partidos
 2026-12-28T15:45:30Z,PPL,4757242,2026-12-28T18:45:00Z,Gil Vicente FC,Arouca,away,175,2,Penales convertidos/penales ejecutados,4/4,Últimos 17 partidos
+2026-12-28T17:45:31Z,PPL,4757246,2026-12-28T20:45:00Z,FC Porto,Nacional Madeira,home,141,1,Partidos ganados,20 (83%),Últimos 24 partidos
+2026-12-28T17:45:31Z,PPL,4757246,2026-12-28T20:45:00Z,FC Porto,Nacional Madeira,home,142,1,Ambos equipos marcaron,12 (50%),Últimos 24 partidos
+2026-12-28T17:45:31Z,PPL,4757246,2026-12-28T20:45:00Z,FC Porto,Nacional Madeira,home,143,1,Más de 2.5 goles,14 (58%),Últimos 24 partidos
+2026-12-28T17:45:31Z,PPL,4757246,2026-12-28T20:45:00Z,FC Porto,Nacional Madeira,home,144,1,Marcó primero,17 (71%),Últimos 24 partidos
+2026-12-28T17:45:31Z,PPL,4757246,2026-12-28T20:45:00Z,FC Porto,Nacional Madeira,home,146,1,Recibió gol primero,7 (29%),Últimos 24 partidos
+2026-12-28T17:45:31Z,PPL,4757246,2026-12-28T20:45:00Z,FC Porto,Nacional Madeira,home,148,1,Empató o Ganó,22 (92%),Últimos 24 partidos
+2026-12-28T17:45:31Z,PPL,4757246,2026-12-28T20:45:00Z,FC Porto,Nacional Madeira,home,149,1,Vencedor al entretiempo,12 (50%),Últimos 24 partidos
+2026-12-28T17:45:31Z,PPL,4757246,2026-12-28T20:45:00Z,FC Porto,Nacional Madeira,home,150,1,Valla invicta,11 (46%),Últimos 24 partidos
+2026-12-28T17:45:31Z,PPL,4757246,2026-12-28T20:45:00Z,FC Porto,Nacional Madeira,home,153,2,Goles convertidos,2.17,Últimos 24 partidos
+2026-12-28T17:45:31Z,PPL,4757246,2026-12-28T20:45:00Z,FC Porto,Nacional Madeira,home,156,2,Goles recibidos,0.79,Últimos 24 partidos
+2026-12-28T17:45:31Z,PPL,4757246,2026-12-28T20:45:00Z,FC Porto,Nacional Madeira,home,159,2,Goles esperados,1.96,Últimos 24 partidos
+2026-12-28T17:45:31Z,PPL,4757246,2026-12-28T20:45:00Z,FC Porto,Nacional Madeira,home,162,2,Goles esperados recibidos,0.96,Últimos 24 partidos
+2026-12-28T17:45:31Z,PPL,4757246,2026-12-28T20:45:00Z,FC Porto,Nacional Madeira,home,165,2,Remates,15.52,Últimos 24 partidos
+2026-12-28T17:45:31Z,PPL,4757246,2026-12-28T20:45:00Z,FC Porto,Nacional Madeira,home,168,2,Remates al arco,5.87,Últimos 24 partidos
+2026-12-28T17:45:31Z,PPL,4757246,2026-12-28T20:45:00Z,FC Porto,Nacional Madeira,home,171,2,Saques de Esquina,6,Últimos 24 partidos
+2026-12-28T17:45:31Z,PPL,4757246,2026-12-28T20:45:00Z,FC Porto,Nacional Madeira,home,174,2,Tarjetas,2.09,Últimos 24 partidos
+2026-12-28T17:45:31Z,PPL,4757246,2026-12-28T20:45:00Z,FC Porto,Nacional Madeira,home,175,2,Penales convertidos/penales ejecutados,5/5,Últimos 24 partidos
+2026-12-28T17:45:31Z,PPL,4757246,2026-12-28T20:45:00Z,FC Porto,Nacional Madeira,away,141,1,Partidos ganados,5 (31%),Últimos 16 partidos
+2026-12-28T17:45:31Z,PPL,4757246,2026-12-28T20:45:00Z,FC Porto,Nacional Madeira,away,142,1,Ambos equipos marcaron,6 (38%),Últimos 16 partidos
+2026-12-28T17:45:31Z,PPL,4757246,2026-12-28T20:45:00Z,FC Porto,Nacional Madeira,away,143,1,Más de 2.5 goles,7 (44%),Últimos 16 partidos
+2026-12-28T17:45:31Z,PPL,4757246,2026-12-28T20:45:00Z,FC Porto,Nacional Madeira,away,144,1,Marcó primero,7 (44%),Últimos 16 partidos
+2026-12-28T17:45:31Z,PPL,4757246,2026-12-28T20:45:00Z,FC Porto,Nacional Madeira,away,146,1,Recibió gol primero,9 (56%),Últimos 16 partidos
+2026-12-28T17:45:31Z,PPL,4757246,2026-12-28T20:45:00Z,FC Porto,Nacional Madeira,away,148,1,Empató o Ganó,7 (44%),Últimos 16 partidos
+2026-12-28T17:45:31Z,PPL,4757246,2026-12-28T20:45:00Z,FC Porto,Nacional Madeira,away,149,1,Vencedor al entretiempo,3 (19%),Últimos 16 partidos
+2026-12-28T17:45:31Z,PPL,4757246,2026-12-28T20:45:00Z,FC Porto,Nacional Madeira,away,150,1,Valla invicta,4 (25%),Últimos 16 partidos
+2026-12-28T17:45:31Z,PPL,4757246,2026-12-28T20:45:00Z,FC Porto,Nacional Madeira,away,153,2,Goles convertidos,0.94,Últimos 16 partidos
+2026-12-28T17:45:31Z,PPL,4757246,2026-12-28T20:45:00Z,FC Porto,Nacional Madeira,away,156,2,Goles recibidos,1.62,Últimos 16 partidos
+2026-12-28T17:45:31Z,PPL,4757246,2026-12-28T20:45:00Z,FC Porto,Nacional Madeira,away,159,2,Goles esperados,0.94,Últimos 16 partidos
+2026-12-28T17:45:31Z,PPL,4757246,2026-12-28T20:45:00Z,FC Porto,Nacional Madeira,away,162,2,Goles esperados recibidos,1.39,Últimos 16 partidos
+2026-12-28T17:45:31Z,PPL,4757246,2026-12-28T20:45:00Z,FC Porto,Nacional Madeira,away,165,2,Remates,10.62,Últimos 16 partidos
+2026-12-28T17:45:31Z,PPL,4757246,2026-12-28T20:45:00Z,FC Porto,Nacional Madeira,away,168,2,Remates al arco,3.12,Últimos 16 partidos
+2026-12-28T17:45:31Z,PPL,4757246,2026-12-28T20:45:00Z,FC Porto,Nacional Madeira,away,171,2,Saques de Esquina,4.31,Últimos 16 partidos
+2026-12-28T17:45:31Z,PPL,4757246,2026-12-28T20:45:00Z,FC Porto,Nacional Madeira,away,174,2,Tarjetas,2.19,Últimos 16 partidos
+2026-12-28T17:45:31Z,PPL,4757246,2026-12-28T20:45:00Z,FC Porto,Nacional Madeira,away,175,2,Penales convertidos/penales ejecutados,1/1,Últimos 16 partidos
