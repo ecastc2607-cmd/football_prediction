@@ -62,6 +62,15 @@ ECU,,Fueras de juego,447,0.5682,0.5227,4.56
 ECU,,Over 2.5 %,592,0.5236,0.5357,-1.2
 ECU,,Tarjetas,447,0.5548,0.5144,4.05
 ECU,,Tiros al arco,447,0.5369,0.5169,2.0
+EGY,,1X2,583,0.434,0.418,1.6
+EGY,,BTTS %,583,0.5489,0.5283,2.06
+EGY,,Corners,414,0.529,0.5232,0.57
+EGY,,Disparos totales,414,0.5242,0.4967,2.74
+EGY,,Faltas,414,0.4928,0.5009,-0.81
+EGY,,Fueras de juego,414,0.5411,0.5027,3.83
+EGY,,Over 2.5 %,583,0.6175,0.5842,3.32
+EGY,,Tarjetas,414,0.5652,0.5313,3.39
+EGY,,Tiros al arco,414,0.5725,0.52,5.24
 EL1,,1X2,1072,0.4534,0.4315,2.19
 EL1,,BTTS %,1072,0.5448,0.5397,0.51
 EL1,,Corners,765,0.5255,0.5093,1.62
@@ -151,6 +160,15 @@ RUM,,Fueras de juego,408,0.5613,0.5403,2.09
 RUM,,Over 2.5 %,541,0.525,0.5378,-1.28
 RUM,,Tarjetas,408,0.5907,0.5558,3.49
 RUM,,Tiros al arco,408,0.5417,0.5012,4.05
+SAU,,1X2,605,0.5587,0.4839,7.48
+SAU,,BTTS %,605,0.5785,0.5715,0.7
+SAU,,Corners,420,0.531,0.5065,2.44
+SAU,,Disparos totales,420,0.5429,0.503,3.98
+SAU,,Faltas,420,0.5643,0.5048,5.95
+SAU,,Fueras de juego,420,0.619,0.5175,10.15
+SAU,,Over 2.5 %,605,0.5603,0.571,-1.06
+SAU,,Tarjetas,420,0.5452,0.5342,1.1
+SAU,,Tiros al arco,420,0.5381,0.5037,3.43
 SB,,1X2,769,0.4356,0.4358,-0.02
 SB,,BTTS %,769,0.5423,0.5313,1.09
 SB,,Corners,739,0.5372,0.5144,2.28
@@ -1494,6 +1512,222 @@ ECU,Vinotinto del Ecuador FC,Fueras de juego,14,0.6429,0.5395,10.34
 ECU,Vinotinto del Ecuador FC,Over 2.5 %,32,0.4375,0.5254,-8.79
 ECU,Vinotinto del Ecuador FC,Tarjetas,14,0.7857,0.56,22.57
 ECU,Vinotinto del Ecuador FC,Tiros al arco,14,0.4286,0.4995,-7.1
+EGY,Abo Qir Semad,1X2,12,0.3333,0.4518,-11.85
+EGY,Abo Qir Semad,BTTS %,12,0.8333,0.5234,30.99
+EGY,Abo Qir Semad,Corners,12,0.5,0.5234,-2.34
+EGY,Abo Qir Semad,Disparos totales,12,0.5,0.5145,-1.45
+EGY,Abo Qir Semad,Faltas,12,0.5,0.5007,-0.07
+EGY,Abo Qir Semad,Fueras de juego,12,0.5833,0.4982,8.51
+EGY,Abo Qir Semad,Over 2.5 %,12,0.8333,0.5832,25.02
+EGY,Abo Qir Semad,Tarjetas,12,0.75,0.5569,19.31
+EGY,Abo Qir Semad,Tiros al arco,12,0.5,0.5356,-3.56
+EGY,Al Ahly SC,1X2,52,0.5962,0.4881,10.81
+EGY,Al Ahly SC,BTTS %,52,0.4423,0.5225,-8.02
+EGY,Al Ahly SC,Corners,36,0.6389,0.533,10.59
+EGY,Al Ahly SC,Disparos totales,36,0.4722,0.507,-3.48
+EGY,Al Ahly SC,Faltas,36,0.5556,0.4976,5.79
+EGY,Al Ahly SC,Fueras de juego,36,0.3611,0.5002,-13.9
+EGY,Al Ahly SC,Over 2.5 %,52,0.4615,0.5464,-8.48
+EGY,Al Ahly SC,Tarjetas,36,0.4167,0.5324,-11.57
+EGY,Al Ahly SC,Tiros al arco,36,0.5278,0.5389,-1.12
+EGY,Al Ittehad,1X2,60,0.3833,0.4048,-2.14
+EGY,Al Ittehad,BTTS %,60,0.6167,0.5333,8.34
+EGY,Al Ittehad,Corners,42,0.4048,0.5204,-11.56
+EGY,Al Ittehad,Disparos totales,42,0.5238,0.491,3.28
+EGY,Al Ittehad,Faltas,42,0.5,0.4984,0.16
+EGY,Al Ittehad,Fueras de juego,42,0.5714,0.5038,6.76
+EGY,Al Ittehad,Over 2.5 %,60,0.6333,0.6087,2.47
+EGY,Al Ittehad,Tarjetas,42,0.5714,0.5382,3.33
+EGY,Al Ittehad,Tiros al arco,42,0.6429,0.5346,10.82
+EGY,Al Masry,1X2,54,0.3704,0.4213,-5.09
+EGY,Al Masry,BTTS %,54,0.463,0.5254,-6.24
+EGY,Al Masry,Corners,35,0.5429,0.5109,3.2
+EGY,Al Masry,Disparos totales,35,0.4857,0.4952,-0.95
+EGY,Al Masry,Faltas,35,0.5429,0.4983,4.46
+EGY,Al Masry,Fueras de juego,35,0.4857,0.506,-2.03
+EGY,Al Masry,Over 2.5 %,54,0.5,0.5631,-6.31
+EGY,Al Masry,Tarjetas,35,0.5714,0.5311,4.04
+EGY,Al Masry,Tiros al arco,35,0.5714,0.5286,4.28
+EGY,Al Mokawloon Al Arab,1X2,45,0.4,0.3899,1.01
+EGY,Al Mokawloon Al Arab,BTTS %,45,0.4444,0.5322,-8.78
+EGY,Al Mokawloon Al Arab,Corners,42,0.5952,0.535,6.03
+EGY,Al Mokawloon Al Arab,Disparos totales,42,0.5952,0.4975,9.77
+EGY,Al Mokawloon Al Arab,Faltas,42,0.5,0.4978,0.22
+EGY,Al Mokawloon Al Arab,Fueras de juego,42,0.4524,0.5034,-5.1
+EGY,Al Mokawloon Al Arab,Over 2.5 %,45,0.7111,0.6075,10.36
+EGY,Al Mokawloon Al Arab,Tarjetas,42,0.4762,0.534,-5.78
+EGY,Al Mokawloon Al Arab,Tiros al arco,42,0.5,0.5016,-0.16
+EGY,Ceramica Cleopatra,1X2,53,0.4906,0.4117,7.89
+EGY,Ceramica Cleopatra,BTTS %,53,0.5472,0.5328,1.44
+EGY,Ceramica Cleopatra,Corners,35,0.4571,0.5266,-6.94
+EGY,Ceramica Cleopatra,Disparos totales,35,0.5714,0.4914,8.0
+EGY,Ceramica Cleopatra,Faltas,35,0.4857,0.5004,-1.47
+EGY,Ceramica Cleopatra,Fueras de juego,35,0.4286,0.5007,-7.21
+EGY,Ceramica Cleopatra,Over 2.5 %,53,0.5283,0.5659,-3.76
+EGY,Ceramica Cleopatra,Tarjetas,35,0.6286,0.5325,9.6
+EGY,Ceramica Cleopatra,Tiros al arco,35,0.5143,0.5351,-2.08
+EGY,ENPPI,1X2,55,0.4364,0.3964,3.99
+EGY,ENPPI,BTTS %,55,0.5636,0.5317,3.19
+EGY,ENPPI,Corners,36,0.5278,0.5246,0.32
+EGY,ENPPI,Disparos totales,36,0.3889,0.4998,-11.09
+EGY,ENPPI,Faltas,36,0.4444,0.5006,-5.62
+EGY,ENPPI,Fueras de juego,36,0.6389,0.506,13.29
+EGY,ENPPI,Over 2.5 %,55,0.6,0.6039,-0.39
+EGY,ENPPI,Tarjetas,36,0.4444,0.5258,-8.13
+EGY,ENPPI,Tiros al arco,36,0.5278,0.5257,0.21
+EGY,El Geish,1X2,60,0.4167,0.4014,1.53
+EGY,El Geish,BTTS %,60,0.6833,0.5376,14.58
+EGY,El Geish,Corners,42,0.5238,0.5231,0.07
+EGY,El Geish,Disparos totales,42,0.5238,0.5035,2.04
+EGY,El Geish,Faltas,42,0.3571,0.5038,-14.67
+EGY,El Geish,Fueras de juego,42,0.5952,0.5039,9.13
+EGY,El Geish,Over 2.5 %,60,0.7333,0.6167,11.67
+EGY,El Geish,Tarjetas,42,0.619,0.5288,9.03
+EGY,El Geish,Tiros al arco,42,0.6667,0.5041,16.25
+EGY,El Gounah,1X2,61,0.377,0.4002,-2.32
+EGY,El Gounah,BTTS %,61,0.5246,0.5314,-0.68
+EGY,El Gounah,Corners,43,0.5349,0.5204,1.45
+EGY,El Gounah,Disparos totales,43,0.4884,0.492,-0.36
+EGY,El Gounah,Faltas,43,0.4884,0.4976,-0.92
+EGY,El Gounah,Fueras de juego,43,0.6512,0.5054,14.58
+EGY,El Gounah,Over 2.5 %,61,0.7377,0.6057,13.2
+EGY,El Gounah,Tarjetas,43,0.5581,0.5319,2.63
+EGY,El Gounah,Tiros al arco,43,0.5814,0.5172,6.42
+EGY,El Qanah FC,1X2,12,0.0833,0.3925,-30.92
+EGY,El Qanah FC,BTTS %,12,0.5,0.5185,-1.85
+EGY,El Qanah FC,Corners,12,0.4167,0.5169,-10.02
+EGY,El Qanah FC,Disparos totales,12,0.5833,0.4999,8.34
+EGY,El Qanah FC,Faltas,12,0.5833,0.4975,8.58
+EGY,El Qanah FC,Fueras de juego,12,0.75,0.5167,23.33
+EGY,El Qanah FC,Over 2.5 %,12,0.5,0.5609,-6.09
+EGY,El Qanah FC,Tarjetas,12,0.5,0.5674,-6.74
+EGY,El Qanah FC,Tiros al arco,12,0.4167,0.5603,-14.36
+EGY,Ghazl El-Mehalla,1X2,60,0.5333,0.4086,12.48
+EGY,Ghazl El-Mehalla,BTTS %,60,0.65,0.5335,11.65
+EGY,Ghazl El-Mehalla,Corners,42,0.5,0.5107,-1.07
+EGY,Ghazl El-Mehalla,Disparos totales,42,0.5,0.4949,0.51
+EGY,Ghazl El-Mehalla,Faltas,42,0.4524,0.5009,-4.85
+EGY,Ghazl El-Mehalla,Fueras de juego,42,0.619,0.505,11.41
+EGY,Ghazl El-Mehalla,Over 2.5 %,60,0.6667,0.6038,6.29
+EGY,Ghazl El-Mehalla,Tarjetas,42,0.5714,0.5247,4.67
+EGY,Ghazl El-Mehalla,Tiros al arco,42,0.6905,0.4862,20.42
+EGY,Haras El Hodood,1X2,49,0.5306,0.4227,10.79
+EGY,Haras El Hodood,BTTS %,49,0.4694,0.5241,-5.48
+EGY,Haras El Hodood,Corners,31,0.5161,0.5178,-0.17
+EGY,Haras El Hodood,Disparos totales,31,0.3548,0.4957,-14.09
+EGY,Haras El Hodood,Faltas,31,0.4516,0.5007,-4.91
+EGY,Haras El Hodood,Fueras de juego,31,0.6774,0.4999,17.75
+EGY,Haras El Hodood,Over 2.5 %,49,0.551,0.5764,-2.53
+EGY,Haras El Hodood,Tarjetas,31,0.6129,0.5323,8.06
+EGY,Haras El Hodood,Tiros al arco,31,0.5806,0.519,6.16
+EGY,Ismaily,1X2,48,0.4167,0.421,-0.43
+EGY,Ismaily,BTTS %,48,0.6667,0.5354,13.13
+EGY,Ismaily,Corners,30,0.3667,0.5261,-15.94
+EGY,Ismaily,Disparos totales,30,0.6,0.4844,11.56
+EGY,Ismaily,Faltas,30,0.3667,0.5027,-13.6
+EGY,Ismaily,Fueras de juego,30,0.6,0.5005,9.95
+EGY,Ismaily,Over 2.5 %,48,0.6875,0.6057,8.18
+EGY,Ismaily,Tarjetas,30,0.6,0.5308,6.92
+EGY,Ismaily,Tiros al arco,30,0.5667,0.4789,8.78
+EGY,Kahrbaa Alasmalia,1X2,33,0.3333,0.4108,-7.75
+EGY,Kahrbaa Alasmalia,BTTS %,33,0.6061,0.5219,8.41
+EGY,Kahrbaa Alasmalia,Corners,30,0.5333,0.5126,2.08
+EGY,Kahrbaa Alasmalia,Disparos totales,30,0.4667,0.5049,-3.82
+EGY,Kahrbaa Alasmalia,Faltas,30,0.3,0.5037,-20.37
+EGY,Kahrbaa Alasmalia,Fueras de juego,30,0.5667,0.4986,6.8
+EGY,Kahrbaa Alasmalia,Over 2.5 %,33,0.4848,0.5562,-7.13
+EGY,Kahrbaa Alasmalia,Tarjetas,30,0.5333,0.5214,1.2
+EGY,Kahrbaa Alasmalia,Tiros al arco,30,0.6667,0.5355,13.11
+EGY,Modern Sport FC,1X2,61,0.4426,0.3963,4.63
+EGY,Modern Sport FC,BTTS %,61,0.5082,0.5226,-1.44
+EGY,Modern Sport FC,Corners,42,0.619,0.5316,8.75
+EGY,Modern Sport FC,Disparos totales,42,0.4048,0.4949,-9.01
+EGY,Modern Sport FC,Faltas,42,0.5952,0.5039,9.14
+EGY,Modern Sport FC,Fueras de juego,42,0.5238,0.5015,2.24
+EGY,Modern Sport FC,Over 2.5 %,61,0.5738,0.5795,-0.58
+EGY,Modern Sport FC,Tarjetas,42,0.5714,0.5228,4.87
+EGY,Modern Sport FC,Tiros al arco,42,0.5238,0.5004,2.34
+EGY,National Bank Of Egypt,1X2,62,0.3548,0.4176,-6.27
+EGY,National Bank Of Egypt,BTTS %,62,0.5484,0.527,2.14
+EGY,National Bank Of Egypt,Corners,43,0.5581,0.5373,2.09
+EGY,National Bank Of Egypt,Disparos totales,43,0.6977,0.4986,19.91
+EGY,National Bank Of Egypt,Faltas,43,0.6279,0.496,13.19
+EGY,National Bank Of Egypt,Fueras de juego,43,0.6047,0.5049,9.97
+EGY,National Bank Of Egypt,Over 2.5 %,62,0.5806,0.5642,1.64
+EGY,National Bank Of Egypt,Tarjetas,43,0.5581,0.5368,2.14
+EGY,National Bank Of Egypt,Tiros al arco,43,0.5116,0.5167,-0.51
+EGY,Petrojet,1X2,61,0.3607,0.4124,-5.18
+EGY,Petrojet,BTTS %,61,0.459,0.5208,-6.18
+EGY,Petrojet,Corners,42,0.5714,0.5272,4.43
+EGY,Petrojet,Disparos totales,42,0.5952,0.5058,8.95
+EGY,Petrojet,Faltas,42,0.5238,0.5047,1.91
+EGY,Petrojet,Fueras de juego,42,0.4762,0.5033,-2.71
+EGY,Petrojet,Over 2.5 %,61,0.4754,0.5628,-8.74
+EGY,Petrojet,Tarjetas,42,0.5238,0.5359,-1.21
+EGY,Petrojet,Tiros al arco,42,0.6905,0.5214,16.91
+EGY,Petrol Asyut,1X2,12,0.5,0.4093,9.07
+EGY,Petrol Asyut,BTTS %,12,0.5833,0.5178,6.56
+EGY,Petrol Asyut,Corners,12,0.6667,0.5384,12.83
+EGY,Petrol Asyut,Disparos totales,12,0.8333,0.5079,32.55
+EGY,Petrol Asyut,Faltas,12,0.5833,0.5006,8.27
+EGY,Petrol Asyut,Fueras de juego,12,0.4167,0.5089,-9.22
+EGY,Petrol Asyut,Over 2.5 %,12,0.75,0.5741,17.59
+EGY,Petrol Asyut,Tarjetas,12,0.5833,0.566,1.73
+EGY,Petrol Asyut,Tiros al arco,12,0.6667,0.5607,10.6
+EGY,Pharco,1X2,48,0.3958,0.4289,-3.3
+EGY,Pharco,BTTS %,48,0.6042,0.5263,7.79
+EGY,Pharco,Corners,30,0.4333,0.5306,-9.72
+EGY,Pharco,Disparos totales,30,0.4,0.4936,-9.36
+EGY,Pharco,Faltas,30,0.5667,0.5011,6.56
+EGY,Pharco,Fueras de juego,30,0.4333,0.5016,-6.82
+EGY,Pharco,Over 2.5 %,48,0.7917,0.585,20.67
+EGY,Pharco,Tarjetas,30,0.5667,0.5155,5.12
+EGY,Pharco,Tiros al arco,30,0.5333,0.5049,2.84
+EGY,Pyramids,1X2,54,0.6296,0.4698,15.99
+EGY,Pyramids,BTTS %,54,0.463,0.528,-6.5
+EGY,Pyramids,Corners,36,0.6111,0.5353,7.58
+EGY,Pyramids,Disparos totales,36,0.3333,0.4977,-16.44
+EGY,Pyramids,Faltas,36,0.5556,0.5016,5.4
+EGY,Pyramids,Fueras de juego,36,0.4444,0.4979,-5.34
+EGY,Pyramids,Over 2.5 %,54,0.4444,0.5588,-11.44
+EGY,Pyramids,Tarjetas,36,0.5,0.5083,-0.83
+EGY,Pyramids,Tiros al arco,36,0.5556,0.532,2.36
+EGY,Smouha,1X2,54,0.4444,0.4071,3.73
+EGY,Smouha,BTTS %,54,0.6852,0.5357,14.95
+EGY,Smouha,Corners,35,0.4571,0.5169,-5.98
+EGY,Smouha,Disparos totales,35,0.6286,0.4869,14.17
+EGY,Smouha,Faltas,35,0.5143,0.5075,0.68
+EGY,Smouha,Fueras de juego,35,0.6,0.5014,9.86
+EGY,Smouha,Over 2.5 %,54,0.8148,0.6127,20.21
+EGY,Smouha,Tarjetas,35,0.4857,0.5294,-4.37
+EGY,Smouha,Tiros al arco,35,0.5714,0.5261,4.54
+EGY,Wadi Degla,1X2,45,0.2889,0.4007,-11.19
+EGY,Wadi Degla,BTTS %,45,0.4667,0.525,-5.84
+EGY,Wadi Degla,Corners,42,0.5952,0.5226,7.27
+EGY,Wadi Degla,Disparos totales,42,0.5476,0.4847,6.29
+EGY,Wadi Degla,Faltas,42,0.4048,0.5041,-9.93
+EGY,Wadi Degla,Fueras de juego,42,0.5,0.4998,0.02
+EGY,Wadi Degla,Over 2.5 %,45,0.6,0.5861,1.39
+EGY,Wadi Degla,Tarjetas,42,0.6429,0.5391,10.38
+EGY,Wadi Degla,Tiros al arco,42,0.5238,0.5084,1.54
+EGY,Zamalek SC,1X2,54,0.5556,0.4718,8.38
+EGY,Zamalek SC,BTTS %,54,0.5185,0.5247,-0.62
+EGY,Zamalek SC,Corners,36,0.4722,0.5072,-3.5
+EGY,Zamalek SC,Disparos totales,36,0.5833,0.5011,8.22
+EGY,Zamalek SC,Faltas,36,0.4444,0.5004,-5.59
+EGY,Zamalek SC,Fueras de juego,36,0.5833,0.5015,8.18
+EGY,Zamalek SC,Over 2.5 %,54,0.6852,0.5606,12.46
+EGY,Zamalek SC,Tarjetas,36,0.6389,0.5331,10.58
+EGY,Zamalek SC,Tiros al arco,36,0.5556,0.543,1.26
+EGY,Zed FC,1X2,61,0.4098,0.4029,0.69
+EGY,Zed FC,BTTS %,61,0.5246,0.5255,-0.09
+EGY,Zed FC,Corners,42,0.5714,0.5127,5.88
+EGY,Zed FC,Disparos totales,42,0.6429,0.4989,14.4
+EGY,Zed FC,Faltas,42,0.5476,0.4992,4.84
+EGY,Zed FC,Fueras de juego,42,0.5,0.5038,-0.38
+EGY,Zed FC,Over 2.5 %,61,0.623,0.5941,2.89
+EGY,Zed FC,Tarjetas,42,0.7143,0.5336,18.07
+EGY,Zed FC,Tiros al arco,42,0.5476,0.5365,1.11
 EL1,AFC Wimbledon,1X2,66,0.4848,0.4428,4.21
 EL1,AFC Wimbledon,BTTS %,66,0.5,0.5403,-4.03
 EL1,AFC Wimbledon,Corners,63,0.5238,0.5128,1.1
@@ -3603,6 +3837,204 @@ RUM,Universitatea Cluj,Fueras de juego,54,0.537,0.5146,2.25
 RUM,Universitatea Cluj,Over 2.5 %,73,0.3973,0.5362,-13.89
 RUM,Universitatea Cluj,Tarjetas,54,0.6111,0.557,5.41
 RUM,Universitatea Cluj,Tiros al arco,54,0.4259,0.497,-7.11
+SAU,Abha Club,1X2,16,0.5625,0.4922,7.03
+SAU,Abha Club,BTTS %,16,0.5,0.5622,-6.22
+SAU,Abha Club,Corners,16,0.5625,0.4998,6.27
+SAU,Abha Club,Disparos totales,16,0.6875,0.5076,17.99
+SAU,Abha Club,Faltas,16,0.6875,0.5116,17.59
+SAU,Abha Club,Fueras de juego,16,0.6875,0.5139,17.36
+SAU,Abha Club,Over 2.5 %,16,0.375,0.5584,-18.34
+SAU,Abha Club,Tarjetas,16,0.6875,0.5685,11.9
+SAU,Abha Club,Tiros al arco,16,0.625,0.4939,13.11
+SAU,Al Ahli Jeddah,1X2,67,0.7313,0.5163,21.51
+SAU,Al Ahli Jeddah,BTTS %,67,0.5373,0.5697,-3.24
+SAU,Al Ahli Jeddah,Corners,47,0.4681,0.4951,-2.71
+SAU,Al Ahli Jeddah,Disparos totales,47,0.4894,0.5027,-1.33
+SAU,Al Ahli Jeddah,Faltas,47,0.617,0.515,10.2
+SAU,Al Ahli Jeddah,Fueras de juego,47,0.5532,0.5244,2.88
+SAU,Al Ahli Jeddah,Over 2.5 %,67,0.597,0.5788,1.82
+SAU,Al Ahli Jeddah,Tarjetas,47,0.4468,0.5343,-8.75
+SAU,Al Ahli Jeddah,Tiros al arco,47,0.5957,0.5041,9.16
+SAU,Al Ettifaq,1X2,67,0.5075,0.4527,5.48
+SAU,Al Ettifaq,BTTS %,67,0.5821,0.5767,0.54
+SAU,Al Ettifaq,Corners,47,0.4894,0.4983,-0.9
+SAU,Al Ettifaq,Disparos totales,47,0.617,0.507,11.0
+SAU,Al Ettifaq,Faltas,47,0.6596,0.5035,15.61
+SAU,Al Ettifaq,Fueras de juego,47,0.6383,0.5345,10.38
+SAU,Al Ettifaq,Over 2.5 %,67,0.6119,0.568,4.39
+SAU,Al Ettifaq,Tarjetas,47,0.5957,0.5338,6.19
+SAU,Al Ettifaq,Tiros al arco,47,0.5957,0.5078,8.79
+SAU,Al Fateh,1X2,67,0.4478,0.4802,-3.24
+SAU,Al Fateh,BTTS %,67,0.6269,0.5801,4.68
+SAU,Al Fateh,Corners,47,0.6383,0.5141,12.42
+SAU,Al Fateh,Disparos totales,47,0.6596,0.5016,15.8
+SAU,Al Fateh,Faltas,47,0.5957,0.5109,8.49
+SAU,Al Fateh,Fueras de juego,47,0.5745,0.5185,5.59
+SAU,Al Fateh,Over 2.5 %,67,0.5224,0.5803,-5.79
+SAU,Al Fateh,Tarjetas,47,0.5745,0.5193,5.52
+SAU,Al Fateh,Tiros al arco,47,0.5957,0.5029,9.28
+SAU,Al Faysaly,1X2,16,0.5625,0.4812,8.13
+SAU,Al Faysaly,BTTS %,16,0.6875,0.5732,11.43
+SAU,Al Faysaly,Corners,16,0.1875,0.4994,-31.19
+SAU,Al Faysaly,Disparos totales,16,0.375,0.5081,-13.31
+SAU,Al Faysaly,Faltas,16,0.5,0.5082,-0.82
+SAU,Al Faysaly,Fueras de juego,16,0.5625,0.5298,3.27
+SAU,Al Faysaly,Over 2.5 %,16,0.625,0.5703,5.47
+SAU,Al Faysaly,Tarjetas,16,0.4375,0.5691,-13.16
+SAU,Al Faysaly,Tiros al arco,16,0.4375,0.501,-6.35
+SAU,Al Feiha,1X2,68,0.5735,0.4593,11.42
+SAU,Al Feiha,BTTS %,68,0.4706,0.5488,-7.82
+SAU,Al Feiha,Corners,47,0.5106,0.5068,0.38
+SAU,Al Feiha,Disparos totales,47,0.5745,0.5074,6.7
+SAU,Al Feiha,Faltas,47,0.5532,0.4916,6.16
+SAU,Al Feiha,Fueras de juego,47,0.7447,0.5184,22.63
+SAU,Al Feiha,Over 2.5 %,68,0.5,0.5474,-4.74
+SAU,Al Feiha,Tarjetas,47,0.6596,0.5226,13.69
+SAU,Al Feiha,Tiros al arco,47,0.5106,0.5066,0.4
+SAU,Al Hazm,1X2,50,0.54,0.465,7.5
+SAU,Al Hazm,BTTS %,50,0.62,0.5652,5.48
+SAU,Al Hazm,Corners,47,0.5319,0.5046,2.73
+SAU,Al Hazm,Disparos totales,47,0.4894,0.5084,-1.91
+SAU,Al Hazm,Faltas,47,0.6596,0.5114,14.81
+SAU,Al Hazm,Fueras de juego,47,0.5532,0.5314,2.18
+SAU,Al Hazm,Over 2.5 %,50,0.56,0.5558,0.42
+SAU,Al Hazm,Tarjetas,47,0.3191,0.5352,-21.6
+SAU,Al Hazm,Tiros al arco,47,0.5106,0.5076,0.3
+SAU,Al Hilal Riyadh,1X2,68,0.6618,0.5692,9.26
+SAU,Al Hilal Riyadh,BTTS %,68,0.5294,0.5891,-5.96
+SAU,Al Hilal Riyadh,Corners,46,0.4565,0.5082,-5.16
+SAU,Al Hilal Riyadh,Disparos totales,46,0.6087,0.4979,11.08
+SAU,Al Hilal Riyadh,Faltas,46,0.6087,0.4886,12.01
+SAU,Al Hilal Riyadh,Fueras de juego,46,0.5,0.5033,-0.33
+SAU,Al Hilal Riyadh,Over 2.5 %,68,0.6324,0.6158,1.65
+SAU,Al Hilal Riyadh,Tarjetas,46,0.5217,0.5283,-0.66
+SAU,Al Hilal Riyadh,Tiros al arco,46,0.6087,0.5021,10.66
+SAU,Al Khaleej Club,1X2,67,0.5075,0.4622,4.53
+SAU,Al Khaleej Club,BTTS %,67,0.6716,0.5806,9.1
+SAU,Al Khaleej Club,Corners,46,0.5217,0.5037,1.8
+SAU,Al Khaleej Club,Disparos totales,46,0.4565,0.5013,-4.47
+SAU,Al Khaleej Club,Faltas,46,0.7391,0.5069,23.22
+SAU,Al Khaleej Club,Fueras de juego,46,0.6087,0.5028,10.59
+SAU,Al Khaleej Club,Over 2.5 %,67,0.597,0.5758,2.13
+SAU,Al Khaleej Club,Tarjetas,46,0.5435,0.541,0.25
+SAU,Al Khaleej Club,Tiros al arco,46,0.5217,0.5039,1.78
+SAU,Al Nassr FC Riyadh,1X2,66,0.7727,0.5495,22.32
+SAU,Al Nassr FC Riyadh,BTTS %,66,0.5909,0.586,0.49
+SAU,Al Nassr FC Riyadh,Corners,47,0.5319,0.509,2.29
+SAU,Al Nassr FC Riyadh,Disparos totales,47,0.5319,0.4961,3.59
+SAU,Al Nassr FC Riyadh,Faltas,47,0.4468,0.5053,-5.85
+SAU,Al Nassr FC Riyadh,Fueras de juego,47,0.8085,0.5403,26.83
+SAU,Al Nassr FC Riyadh,Over 2.5 %,66,0.7121,0.604,10.81
+SAU,Al Nassr FC Riyadh,Tarjetas,47,0.5319,0.5272,0.47
+SAU,Al Nassr FC Riyadh,Tiros al arco,47,0.5319,0.5005,3.14
+SAU,Al Oruba,1X2,16,0.5,0.4668,3.32
+SAU,Al Oruba,BTTS %,16,0.5,0.5739,-7.39
+SAU,Al Oruba,Over 2.5 %,16,0.625,0.5675,5.75
+SAU,Al Raed,1X2,17,0.5294,0.4345,9.5
+SAU,Al Raed,BTTS %,17,0.6471,0.5828,6.43
+SAU,Al Raed,Over 2.5 %,17,0.6471,0.5722,7.48
+SAU,Al Riyadh SC,1X2,67,0.597,0.5036,9.34
+SAU,Al Riyadh SC,BTTS %,67,0.5672,0.5622,0.49
+SAU,Al Riyadh SC,Corners,47,0.617,0.5121,10.49
+SAU,Al Riyadh SC,Disparos totales,47,0.5957,0.5033,9.24
+SAU,Al Riyadh SC,Faltas,47,0.4255,0.5085,-8.3
+SAU,Al Riyadh SC,Fueras de juego,47,0.5745,0.5091,6.54
+SAU,Al Riyadh SC,Over 2.5 %,67,0.5075,0.5631,-5.56
+SAU,Al Riyadh SC,Tarjetas,47,0.5532,0.5391,1.41
+SAU,Al Riyadh SC,Tiros al arco,47,0.5532,0.4998,5.34
+SAU,Al Shabab Riyadh,1X2,68,0.4412,0.4743,-3.31
+SAU,Al Shabab Riyadh,BTTS %,68,0.6471,0.584,6.3
+SAU,Al Shabab Riyadh,Corners,46,0.587,0.5102,7.67
+SAU,Al Shabab Riyadh,Disparos totales,46,0.587,0.5078,7.91
+SAU,Al Shabab Riyadh,Faltas,46,0.4783,0.5035,-2.52
+SAU,Al Shabab Riyadh,Fueras de juego,46,0.6304,0.5022,12.82
+SAU,Al Shabab Riyadh,Over 2.5 %,68,0.5735,0.5827,-0.92
+SAU,Al Shabab Riyadh,Tarjetas,46,0.6957,0.5302,16.54
+SAU,Al Shabab Riyadh,Tiros al arco,46,0.587,0.5048,8.22
+SAU,Al Taawoun,1X2,67,0.4179,0.4497,-3.18
+SAU,Al Taawoun,BTTS %,67,0.5373,0.5626,-2.53
+SAU,Al Taawoun,Corners,46,0.4565,0.5065,-5.0
+SAU,Al Taawoun,Disparos totales,46,0.6087,0.5026,10.61
+SAU,Al Taawoun,Faltas,46,0.6087,0.5101,9.86
+SAU,Al Taawoun,Fueras de juego,46,0.6087,0.4912,11.74
+SAU,Al Taawoun,Over 2.5 %,67,0.4627,0.5499,-8.72
+SAU,Al Taawoun,Tarjetas,46,0.5652,0.5365,2.88
+SAU,Al Taawoun,Tiros al arco,46,0.587,0.5031,8.39
+SAU,Al Wehda Mecca,1X2,17,0.4706,0.4316,3.89
+SAU,Al Wehda Mecca,BTTS %,17,0.5294,0.5789,-4.95
+SAU,Al Wehda Mecca,Over 2.5 %,17,0.4706,0.5655,-9.49
+SAU,Al-Akhdoud,1X2,51,0.5882,0.4919,9.64
+SAU,Al-Akhdoud,BTTS %,51,0.4902,0.5591,-6.89
+SAU,Al-Akhdoud,Corners,30,0.4,0.5083,-10.83
+SAU,Al-Akhdoud,Disparos totales,30,0.5,0.5065,-0.65
+SAU,Al-Akhdoud,Faltas,30,0.5667,0.5065,6.02
+SAU,Al-Akhdoud,Fueras de juego,30,0.5667,0.5256,4.1
+SAU,Al-Akhdoud,Over 2.5 %,51,0.5882,0.5604,2.79
+SAU,Al-Akhdoud,Tarjetas,30,0.6667,0.5258,14.08
+SAU,Al-Akhdoud,Tiros al arco,30,0.6,0.502,9.8
+SAU,Al-Kholood,1X2,67,0.4776,0.4923,-1.47
+SAU,Al-Kholood,BTTS %,67,0.597,0.5742,2.28
+SAU,Al-Kholood,Corners,46,0.5652,0.5074,5.78
+SAU,Al-Kholood,Disparos totales,46,0.4565,0.4962,-3.97
+SAU,Al-Kholood,Faltas,46,0.6304,0.5039,12.66
+SAU,Al-Kholood,Fueras de juego,46,0.5652,0.4954,6.98
+SAU,Al-Kholood,Over 2.5 %,67,0.6269,0.5754,5.15
+SAU,Al-Kholood,Tarjetas,46,0.6304,0.5394,9.11
+SAU,Al-Kholood,Tiros al arco,46,0.5435,0.502,4.15
+SAU,Al-Najma,1X2,34,0.6176,0.4922,12.55
+SAU,Al-Najma,BTTS %,34,0.6471,0.5731,7.39
+SAU,Al-Najma,Corners,31,0.5161,0.5126,0.35
+SAU,Al-Najma,Disparos totales,31,0.4839,0.5019,-1.8
+SAU,Al-Najma,Faltas,31,0.5161,0.5038,1.23
+SAU,Al-Najma,Fueras de juego,31,0.6129,0.5295,8.34
+SAU,Al-Najma,Over 2.5 %,34,0.6471,0.5749,7.21
+SAU,Al-Najma,Tarjetas,31,0.5806,0.522,5.86
+SAU,Al-Najma,Tiros al arco,31,0.3871,0.5,-11.29
+SAU,Damac,1X2,52,0.5192,0.4474,7.19
+SAU,Damac,BTTS %,52,0.4808,0.5503,-6.95
+SAU,Damac,Corners,31,0.6452,0.518,12.71
+SAU,Damac,Disparos totales,31,0.5161,0.5035,1.26
+SAU,Damac,Faltas,31,0.6129,0.5088,10.41
+SAU,Damac,Fueras de juego,31,0.5806,0.5345,4.62
+SAU,Damac,Over 2.5 %,52,0.4038,0.5436,-13.98
+SAU,Damac,Tarjetas,31,0.5161,0.5196,-0.35
+SAU,Damac,Tiros al arco,31,0.5806,0.51,7.06
+SAU,Diriyah,1X2,16,0.625,0.4467,17.83
+SAU,Diriyah,BTTS %,16,0.4375,0.5595,-12.2
+SAU,Diriyah,Corners,16,0.5625,0.5017,6.08
+SAU,Diriyah,Disparos totales,16,0.5,0.5069,-0.69
+SAU,Diriyah,Faltas,16,0.4375,0.4974,-5.99
+SAU,Diriyah,Fueras de juego,16,0.5625,0.5363,2.62
+SAU,Diriyah,Over 2.5 %,16,0.5,0.5496,-4.96
+SAU,Diriyah,Tarjetas,16,0.5625,0.5687,-0.62
+SAU,Diriyah,Tiros al arco,16,0.3125,0.504,-19.15
+SAU,Ittihad Jeddah,1X2,68,0.5588,0.4849,7.39
+SAU,Ittihad Jeddah,BTTS %,68,0.6618,0.5816,8.02
+SAU,Ittihad Jeddah,Corners,47,0.5106,0.5111,-0.05
+SAU,Ittihad Jeddah,Disparos totales,47,0.5106,0.4992,1.14
+SAU,Ittihad Jeddah,Faltas,47,0.5106,0.5002,1.05
+SAU,Ittihad Jeddah,Fueras de juego,47,0.5106,0.5187,-0.81
+SAU,Ittihad Jeddah,Over 2.5 %,68,0.5441,0.5805,-3.63
+SAU,Ittihad Jeddah,Tarjetas,47,0.5532,0.5378,1.54
+SAU,Ittihad Jeddah,Tiros al arco,47,0.4894,0.5025,-1.31
+SAU,NEOM SC,1X2,50,0.54,0.4471,9.29
+SAU,NEOM SC,BTTS %,50,0.56,0.5649,-0.49
+SAU,NEOM SC,Corners,47,0.5957,0.4963,9.94
+SAU,NEOM SC,Disparos totales,47,0.4468,0.5063,-5.95
+SAU,NEOM SC,Faltas,47,0.5957,0.504,9.18
+SAU,NEOM SC,Fueras de juego,47,0.766,0.4901,27.58
+SAU,NEOM SC,Over 2.5 %,50,0.44,0.552,-11.2
+SAU,NEOM SC,Tarjetas,47,0.4468,0.5366,-8.98
+SAU,NEOM SC,Tiros al arco,47,0.4681,0.5061,-3.8
+SAU,Qadisiya,1X2,68,0.6029,0.4933,10.96
+SAU,Qadisiya,BTTS %,68,0.6324,0.5676,6.47
+SAU,Qadisiya,Corners,47,0.5957,0.5076,8.81
+SAU,Qadisiya,Disparos totales,47,0.617,0.5012,11.59
+SAU,Qadisiya,Faltas,47,0.3617,0.5045,-14.28
+SAU,Qadisiya,Fueras de juego,47,0.7234,0.5466,17.68
+SAU,Qadisiya,Over 2.5 %,68,0.5735,0.5638,0.97
+SAU,Qadisiya,Tarjetas,47,0.4468,0.5399,-9.31
+SAU,Qadisiya,Tiros al arco,47,0.4894,0.5059,-1.66
 SB,Arezzo,1X2,19,0.3158,0.4294,-11.36
 SB,Arezzo,BTTS %,19,0.4737,0.5382,-6.45
 SB,Arezzo,Corners,19,0.5263,0.5243,0.2

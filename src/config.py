@@ -67,6 +67,7 @@ PLAN_LEAGUES = {
     "ECU": "Ecuador", "PER": "Perú", "URU": "Uruguay", "BOL": "Bolivia", "SUE": "Suecia", "NOR": "Noruega",
     "FIN": "Finlandia", "IRL": "Irlanda", "POL": "Polonia", "CRO": "Croacia", "RUM": "Rumania",
     "KOR": "Corea del Sur", "JP2": "Japón 2",
+    "EGY": "Egipto", "SAU": "Arabia Saudita (Saudi Pro League)",
 }
 
 

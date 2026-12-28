@@ -56,7 +56,7 @@ MARKETS = GOAL_MARKETS + [n for n, _ in STATS.values()]
 # 0.686 (más de 2.5) y de 0.693 a 0.689 (ambos anotan), y dice 57% cuando acierta 56%.
 GOAL_RECAL = {"over": (0.069, 0.585), "btts": (0.105, 0.468)}  # p' = sigmoide(a + b·logit p)
 
-HELP = """Partidos del día de las 22 ligas que solo usa el plan de banca, con lo que el modelo espera en cada mercado.
+HELP = """Partidos del día de {n} ligas poco conocidas, con lo que el modelo espera en cada mercado.
 
 🎨 **Color y columna Fuerza** (en puntos): cuánto acierta el modelo en ese mercado por encima (azul, ▲) o por debajo (rojo, ▼) \
 de lo esperado, mezclando la liga y los dos equipos. En córners, tarjetas, faltas, tiros y fueras de juego, lo esperado es lo \
@@ -72,7 +72,7 @@ fueras de juego**; en **córners y tarjetas** la ayuda es chica. En **goles, amb
 con cuotas. Las apuestas con ventaja medida son las del plan de arriba.
 
 Los resultados se actualizan cada lunes. "Sin datos" = 365scores no publica esa estadística en la liga (p. ej. faltas en \
-Irlanda y Uruguay)."""
+Irlanda y Uruguay).""".replace("{n}", str(len(scores365.PLAN_COMPETITION_IDS)))
 
 
 def league_frame(code: str) -> pd.DataFrame:
