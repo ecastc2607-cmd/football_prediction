@@ -92998,3 +92998,48 @@ game_id,line_type_id,market,line,option,odds,opening_odds,won
 4741939,140,Total Offsides,3.5,Over,2.21,2.01,True
 4741939,13,Both Teams To Score 2nd Half,,Yes,3.4,3.1,True
 4741939,13,Both Teams To Score 2nd Half,,No,1.28,1.32,False
+4757244,1,Full Time Result,,1,5.0,6.0,False
+4757244,1,Full Time Result,,X,3.8,3.93,False
+4757244,1,Full Time Result,,2,1.65,1.5,True
+4757244,14,Double Chance,,1X,2.15,2.38,False
+4757244,14,Double Chance,,12,1.25,1.25,True
+4757244,14,Double Chance,,X2,1.17,1.13,True
+4757244,3,Total Goals In Match,2.5,Under,1.95,1.96,True
+4757244,3,Total Goals In Match,2.5,Over,1.75,1.86,False
+4757244,3,Total Goals In Match,3.5,Under,1.36,1.32,True
+4757244,3,Total Goals In Match,3.5,Over,2.87,3.22,False
+4757244,3,Total Goals In Match,1.5,Under,3.75,3.74,False
+4757244,3,Total Goals In Match,1.5,Over,1.23,1.25,True
+4757244,12,Both Teams To Score,,Yes,1.77,1.96,False
+4757244,12,Both Teams To Score,,No,1.93,1.8,True
+4757244,7,First To Score,,Home,2.77,3.02,False
+4757244,7,First To Score,,No Goal,12.0,11.0,False
+4757244,7,First To Score,,Away,1.51,1.45,True
+4757244,11,Asian Handicap,1,Home,1.8,1.92,False
+4757244,11,Asian Handicap,1,Away,2.04,1.92,True
+4757244,11,Asian Handicap,0.75,Home,2.06,2.21,False
+4757244,11,Asian Handicap,0.75,Away,1.76,1.66,True
+4757244,11,Asian Handicap,1.25,Home,1.59,1.64,False
+4757244,11,Asian Handicap,1.25,Away,2.29,2.19,True
+4757244,15,Draw No Bet,,Home,3.6,4.5,False
+4757244,15,Draw No Bet,,Away,1.25,1.18,True
+4757244,5,1st Half Result,,1,4.6,6.0,False
+4757244,5,1st Half Result,,X,2.35,2.31,True
+4757244,5,1st Half Result,,2,2.05,2.06,False
+4757244,6,2nd Half Result,,1,4.4,5.25,False
+4757244,6,2nd Half Result,,X,2.55,2.6,False
+4757244,6,2nd Half Result,,2,1.98,1.85,True
+4757244,9,1st Half Goals,1.5,Under,1.5,1.44,True
+4757244,9,1st Half Goals,1.5,Over,2.49,2.62,False
+4757244,9,1st Half Goals,0.5,Under,3.25,3.0,True
+4757244,9,1st Half Goals,0.5,Over,1.33,1.36,False
+4757244,9,1st Half Goals,2.5,Under,1.12,1.11,True
+4757244,9,1st Half Goals,2.5,Over,6.5,7.0,False
+4757244,137,Total Corners,8.5,Under,2.0,1.73,True
+4757244,137,Total Corners,8.5,Over,1.73,2.0,False
+4757244,144,Home Team - Clean Sheet,,Yes,6.0,6.0,False
+4757244,144,Home Team - Clean Sheet,,No,1.12,1.12,True
+4757244,145,Away Team - Clean Sheet,,Yes,2.39,2.11,True
+4757244,145,Away Team - Clean Sheet,,No,1.54,1.67,False
+4757244,13,Both Teams To Score 2nd Half,,Yes,3.25,3.6,False
+4757244,13,Both Teams To Score 2nd Half,,No,1.29,1.25,True
