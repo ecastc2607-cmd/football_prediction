@@ -35,8 +35,8 @@ TOURNAMENTS = {"PL": 17, "PD": 8, "SA": 23, "BL1": 35, "FL1": 34, "PPL": 238, "C
 MAIN_LEAGUES = tuple(TOURNAMENTS)
 # Ligas de config.PLAN_LEAGUES: solo los días con menos de FEW_MATCHES partidos en las principales.
 # Solo entran las que pasaron la medición (30 apuestas o más y valor al cierre menos su error > 0).
-TOURNAMENTS.update({"ELC": 18, "EL1": 24, "BEL": 38, "SCO": 36, "SB": 53, "TUR": 52,
-                    "BRA": 325, "ECU": 240, "SUE": 40, "NOR": 20, "FIN": 41, "POL": 202, "CRO": 170, "RUM": 152, "KOR": 410})
+TOURNAMENTS.update({"ELC": 18, "BEL": 38, "SCO": 36, "SB": 53, "TUR": 52,
+                    "BRA": 325, "ECU": 240, "SUE": 40, "NOR": 20, "FIN": 41, "POL": 202, "CRO": 170, "RUM": 152, "KOR": 410, "SAU": 955})
 FEW_MATCHES = 10
 MAX_EXTRA = 5  # una consulta más por casa: las que tengan más partidos ese día
 PER_CALL = 5  # torneos por consulta (límite del API)
@@ -352,7 +352,7 @@ def options(df: pd.DataFrame, desde: str, hasta: str, other_price=None, strength
     if df.empty:
         return []
     d = df[df["start_utc"].notna() & (df["start_utc"] >= desde) & (df["start_utc"] < hasta) & df["home_team"].notna()
-           & df["away_team"].notna()]
+           & df["away_team"].notna() & df["competition"].isin(TOURNAMENTS)]  # una liga retirada puede seguir en el archivo
     salida = []
     for r in d.itertuples():
         linea = None if pd.isna(r.line) else float(r.line)

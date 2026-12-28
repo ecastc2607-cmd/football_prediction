@@ -141,5 +141,22 @@ Las 16 ligas poco comunes de la primera medición, ahora con 1.929 partidos de 2
 | Japón 2 | 21 | -1,4% ±1,7 | No |
 
 Egipto, Emiratos, Marruecos, Tailandia y Copa de Turquía, medidas como grupo aparte (380 partidos, 82 apuestas):
-+0,8% ±0,6, no pasa la regla de grupo y no entra ninguna. Egipto sola daba +2,3% ±1,0 con 30 apuestas: se puede
-repetir con más partidos.
++0,8% ±0,6, no pasa la regla de grupo y no entra ninguna. Egipto sola daba +2,3% ±1,0 con 30 apuestas: se
+repitió con más partidos (abajo).
+
+### Egipto y Arabia Saudita (27-dic-2026)
+
+596 partidos de 2026, con la misma regla. A Egipto se le exigió además cumplirla solo con los partidos nuevos, porque los
+87 ya vistos fueron el motivo para repetirla.
+
+| Liga | Apuestas | Valor al cierre | ¿Entra? |
+|---|---|---|---|
+| Arabia Saudita | 160 | +1,5% ±0,6 | Sí |
+| Egipto, todos | 134 | +1,1% ±0,8 | |
+| Egipto, solo partidos nuevos | 104 | +0,8% ±1,0 | No |
+
+Resultado real: Arabia +12,7% ±7,5; Egipto +2,1% ±9,1. En Arabia la app espera menos: sin córners ni tarjetas de BWIN,
+que no consulta, queda en +0,9% ±0,6 (144 apuestas), y solo con Rushbet en +0,4% ±0,7 (128).
+
+**League One sale del plan** (27-dic-2026): medida como trabaja la app queda en +0,4% ±0,7 (45 apuestas) y no cumple la
+regla. Finlandia (+6,0% ±1,3, 27 apuestas) y Noruega (+2,2% ±0,6, 29) se mantienen: les falta muestra, no ventaja.

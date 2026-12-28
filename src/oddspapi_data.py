@@ -161,7 +161,7 @@ LEAGUES = {**TOURNAMENTS, "Colombia": 241, "Argentina": 155, "Brasil": 325, "Chi
            "Finlandia": 41, "Irlanda": 192, "Polonia": 202, "Croacia": 170, "Rumania": 152,
            "Corea del Sur": 410, "Japón 2": 402,
            "Championship": 18, "League One": 24, "Bélgica": 38, "Escocia": 36, "Serie B": 53, "Turquía": 52,
-           "Egipto": 808, "Emiratos": 971, "Marruecos": 937, "Tailandia": 1032, "Copa de Turquía": 96}
+           "Egipto": 808, "Arabia Saudita": 955, "Emiratos": 971, "Marruecos": 937, "Tailandia": 1032, "Copa de Turquía": 96}
 PREMATCH_DIR = DATA_DIR / "prepartido"
 PREMATCH_BOOKS = ("pinnacle", "rushbet.co", "bwin")
 PREMATCH_SAMPLE = 35  # partidos por liga poco común
