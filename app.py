@@ -1172,6 +1172,37 @@ def load_odds_photos(code: str, mtime: float) -> dict:
     return {k: g.to_dict("records") for k, g in h.groupby("event_id")}
 
 
+@st.cache_data(ttl=1800, show_spinner=False, max_entries=4)
+def load_last_photos(code: str, _mtime: float) -> list:
+    """Última cuota BWIN guardada antes del inicio de cada partido de la liga."""
+    from src import top_score
+    return top_score.last_photos(code)
+
+
+def _marcadores_top(show: pd.DataFrame, comp: str) -> list[tuple[str, float, bool]]:
+    """Marcador top de cada partido: con la cuota de ahora si está por jugar, con la última de antes
+    del inicio si ya empezó, y con el modelo si no hay cuota (src/top_score.py)."""
+    from src import top_score
+
+    pend = show[show["_estado"] == "pendiente"]
+    actuales = []
+    if comp in scores365.COMPETITION_IDS and not pend.empty:
+        try:  # misma consulta (y misma caché) que la alerta de movimiento de cuotas
+            actuales = load_odds_movement_table(comp, *odds_window(pend), odds_movement.needs_fresh(pend["utc_date"]))
+        except Exception:
+            actuales = []
+    ruta = odds_api.SNAPSHOT_PATH
+    fotos = load_last_photos(comp, ruta.stat().st_mtime if ruta.exists() else 0.0)
+    eventos = []
+    for x, estado in zip(show.itertuples(), show["_estado"]):  # itertuples cambia los nombres con "_"
+        datos = (x.home_team, x.away_team, x.utc_date, x.home_team_short or "", x.away_team_short or "")
+        ev = odds_api.find_event(actuales, *datos) if estado == "pendiente" else None
+        # Ida y vuelta: la foto tiene que ser de este partido, no de otro cruce de los mismos equipos.
+        del_dia = [e for e in fotos if abs((pd.Timestamp(e["commence_time"]) - pd.Timestamp(x.utc_date)).days) <= 1]
+        eventos.append(ev or odds_api.find_event(del_dia, *datos))
+    return top_score.top_scores(show["home_xg"], show["away_xg"], eventos)
+
+
 def _cuotas_quietas(ev: dict, pred: dict, comp: str) -> list[dict]:
     """Opciones que elige el modelo, en un mercado con fortaleza (la misma de la tabla de Jornada; en
     córners y tarjetas, la de esa línea) y con la cuota quieta (odds_movement.steady)."""
@@ -1640,6 +1671,11 @@ with tab_jornada:
         show["Fuerza (mayor → menor)"] = orden_fuerza
         columnas_tabla += ["Fuerza (mayor → menor)"]
         # Por tiempo y marcador más probable, justo antes de Contexto (pedido del usuario).
+        # Marcador top con las cuotas de BWIN (pedido del usuario, dic-2026): acierta más que el del modelo.
+        from src import top_score
+        marcadores = _marcadores_top(show, comp_code)
+        show["top_score"] = [top_score.label(*m) for m in marcadores]
+        fuerza_marcador = pd.Series([top_score.strength(m[1]) for m in marcadores], index=show.index, dtype=float)
         columnas_tabla += ["1er tiempo", "2do tiempo", "top_score"]
         columnas_tabla += ["Contexto", "⚠"]  # al final: son avisos/contexto, no el pronóstico en sí
 
@@ -1705,6 +1741,8 @@ with tab_jornada:
             destino = renombre.get(col, col)
             if destino in colores_j.columns:
                 colores_j[destino] = fuerza[col].map(lambda v: _diverging_cell_css(v, 25.0))
+        # Fuera de `fuerza`: su escala es otra y descuadraría la columna que ordena los mercados.
+        colores_j[renombre["top_score"]] = fuerza_marcador.map(lambda v: _diverging_cell_css(v, top_score.COLOR_RANGE))
         # Over 2.5 y Ambos anotan sin decimales (pedido del usuario, oct-2026).
         formato_j = {c: "{:.0f}%" for c in ("Over 2.5 %", "BTTS %") if c in tabla_j.columns}
         st.dataframe(
@@ -1748,6 +1786,7 @@ with tab_jornada:
                 st.dataframe(pregame_stats.detail_table(d, local_lbl, visita_lbl), hide_index=True, width="stretch")
                 st.caption(f"Foto tomada {format_bogota(d['fetched_at'].iloc[0])} (hora Colombia). Las cifras cambian "
                            "cada vez que el equipo juega; la captura automática guarda una por partido antes del inicio.")
+        ayuda(titulo="ℹ️ Cómo leer esto · marcador top", texto=top_score.HELP)
         ayuda(titulo="ℹ️ Cómo leer esto · colores de fuerza", texto=
             "🎨 **Color = fuerza del modelo en ese mercado según Reportes**: azul = acierta más de lo que "
             "espera (fortaleza), rojo = acierta menos (debilidad), gris = según lo esperado, sin color = sin "
