@@ -43457,3 +43457,11 @@ game_id,side,minute,added_time,half,type,subtype,player
 4757246,home,49.0,0,2,Goal,Field Goal,Jan Bednarek
 4757246,away,70.0,0,2,Yellow Card,,Min-kyu Song
 4757246,away,90.0,0,2,Woodwork,,Allen Obando
+4757241,away,4.0,0,1,Goal,Field Goal,Óscar Aranda
+4757241,home,27.0,0,1,Goal,Field Goal,Mohamed Salah
+4757241,home,34.0,0,1,Woodwork,,Selvi Clua
+4757241,away,53.0,0,2,Goal,Penalty,Georgios Koutsias
+4757241,home,83.0,0,2,Woodwork,,Mohamed Salah
+4757241,away,86.0,0,2,Yellow Card,,Umar Abubakar
+4757241,away,90.0,1,2,Yellow Card,,Pedro Bondo
+4757241,home,90.0,5,2,Goal,Field Goal,Benjamin Pauwels
