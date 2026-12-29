@@ -10981,3 +10981,37 @@ fetched_at,competition,game_id,utc_date,home_team,away_team,side,stat_id,group,n
 2026-12-29T16:30:45Z,PL,4741926,2026-12-29T19:30:00Z,Hull City,Leeds United,away,171,2,Saques de Esquina,4.26,Últimos 19 partidos
 2026-12-29T16:30:45Z,PL,4741926,2026-12-29T19:30:00Z,Hull City,Leeds United,away,174,2,Tarjetas,1.74,Últimos 19 partidos
 2026-12-29T16:30:45Z,PL,4741926,2026-12-29T19:30:00Z,Hull City,Leeds United,away,175,2,Penales convertidos/penales ejecutados,1/2,Últimos 19 partidos
+2026-12-29T17:15:28Z,PL,4741928,2026-12-29T20:15:00Z,Everton,Manchester City,home,141,1,Partidos ganados,8 (38%),Últimos 21 partidos
+2026-12-29T17:15:28Z,PL,4741928,2026-12-29T20:15:00Z,Everton,Manchester City,home,142,1,Ambos equipos marcaron,10 (48%),Últimos 21 partidos
+2026-12-29T17:15:28Z,PL,4741928,2026-12-29T20:15:00Z,Everton,Manchester City,home,143,1,Más de 2.5 goles,11 (52%),Últimos 21 partidos
+2026-12-29T17:15:28Z,PL,4741928,2026-12-29T20:15:00Z,Everton,Manchester City,home,144,1,Marcó primero,9 (43%),Últimos 21 partidos
+2026-12-29T17:15:28Z,PL,4741928,2026-12-29T20:15:00Z,Everton,Manchester City,home,146,1,Recibió gol primero,11 (52%),Últimos 21 partidos
+2026-12-29T17:15:28Z,PL,4741928,2026-12-29T20:15:00Z,Everton,Manchester City,home,148,1,Empató o Ganó,14 (67%),Últimos 21 partidos
+2026-12-29T17:15:28Z,PL,4741928,2026-12-29T20:15:00Z,Everton,Manchester City,home,149,1,Vencedor al entretiempo,6 (29%),Últimos 21 partidos
+2026-12-29T17:15:28Z,PL,4741928,2026-12-29T20:15:00Z,Everton,Manchester City,home,150,1,Valla invicta,7 (33%),Últimos 21 partidos
+2026-12-29T17:15:28Z,PL,4741928,2026-12-29T20:15:00Z,Everton,Manchester City,home,153,2,Goles convertidos,1.43,Últimos 21 partidos
+2026-12-29T17:15:28Z,PL,4741928,2026-12-29T20:15:00Z,Everton,Manchester City,home,156,2,Goles recibidos,1.24,Últimos 21 partidos
+2026-12-29T17:15:28Z,PL,4741928,2026-12-29T20:15:00Z,Everton,Manchester City,home,159,2,Goles esperados,1.59,Últimos 21 partidos
+2026-12-29T17:15:28Z,PL,4741928,2026-12-29T20:15:00Z,Everton,Manchester City,home,162,2,Goles esperados recibidos,1.43,Últimos 21 partidos
+2026-12-29T17:15:28Z,PL,4741928,2026-12-29T20:15:00Z,Everton,Manchester City,home,165,2,Remates,14.57,Últimos 21 partidos
+2026-12-29T17:15:28Z,PL,4741928,2026-12-29T20:15:00Z,Everton,Manchester City,home,168,2,Remates al arco,4.76,Últimos 21 partidos
+2026-12-29T17:15:28Z,PL,4741928,2026-12-29T20:15:00Z,Everton,Manchester City,home,171,2,Saques de Esquina,5.29,Últimos 21 partidos
+2026-12-29T17:15:28Z,PL,4741928,2026-12-29T20:15:00Z,Everton,Manchester City,home,174,2,Tarjetas,1.95,Últimos 21 partidos
+2026-12-29T17:15:28Z,PL,4741928,2026-12-29T20:15:00Z,Everton,Manchester City,home,175,2,Penales convertidos/penales ejecutados,0/0,Últimos 21 partidos
+2026-12-29T17:15:28Z,PL,4741928,2026-12-29T20:15:00Z,Everton,Manchester City,away,141,1,Partidos ganados,14 (56%),Últimos 25 partidos
+2026-12-29T17:15:28Z,PL,4741928,2026-12-29T20:15:00Z,Everton,Manchester City,away,142,1,Ambos equipos marcaron,17 (68%),Últimos 25 partidos
+2026-12-29T17:15:28Z,PL,4741928,2026-12-29T20:15:00Z,Everton,Manchester City,away,143,1,Más de 2.5 goles,19 (76%),Últimos 25 partidos
+2026-12-29T17:15:28Z,PL,4741928,2026-12-29T20:15:00Z,Everton,Manchester City,away,144,1,Marcó primero,15 (60%),Últimos 25 partidos
+2026-12-29T17:15:28Z,PL,4741928,2026-12-29T20:15:00Z,Everton,Manchester City,away,146,1,Recibió gol primero,10 (40%),Últimos 25 partidos
+2026-12-29T17:15:28Z,PL,4741928,2026-12-29T20:15:00Z,Everton,Manchester City,away,148,1,Empató o Ganó,20 (80%),Últimos 25 partidos
+2026-12-29T17:15:28Z,PL,4741928,2026-12-29T20:15:00Z,Everton,Manchester City,away,149,1,Vencedor al entretiempo,12 (48%),Últimos 25 partidos
+2026-12-29T17:15:28Z,PL,4741928,2026-12-29T20:15:00Z,Everton,Manchester City,away,150,1,Valla invicta,6 (24%),Últimos 25 partidos
+2026-12-29T17:15:28Z,PL,4741928,2026-12-29T20:15:00Z,Everton,Manchester City,away,153,2,Goles convertidos,2.28,Últimos 25 partidos
+2026-12-29T17:15:28Z,PL,4741928,2026-12-29T20:15:00Z,Everton,Manchester City,away,156,2,Goles recibidos,1.36,Últimos 25 partidos
+2026-12-29T17:15:28Z,PL,4741928,2026-12-29T20:15:00Z,Everton,Manchester City,away,159,2,Goles esperados,1.76,Últimos 25 partidos
+2026-12-29T17:15:28Z,PL,4741928,2026-12-29T20:15:00Z,Everton,Manchester City,away,162,2,Goles esperados recibidos,1.13,Últimos 25 partidos
+2026-12-29T17:15:28Z,PL,4741928,2026-12-29T20:15:00Z,Everton,Manchester City,away,165,2,Remates,14.88,Últimos 25 partidos
+2026-12-29T17:15:28Z,PL,4741928,2026-12-29T20:15:00Z,Everton,Manchester City,away,168,2,Remates al arco,5.32,Últimos 25 partidos
+2026-12-29T17:15:28Z,PL,4741928,2026-12-29T20:15:00Z,Everton,Manchester City,away,171,2,Saques de Esquina,5.68,Últimos 25 partidos
+2026-12-29T17:15:28Z,PL,4741928,2026-12-29T20:15:00Z,Everton,Manchester City,away,174,2,Tarjetas,1.32,Últimos 25 partidos
+2026-12-29T17:15:28Z,PL,4741928,2026-12-29T20:15:00Z,Everton,Manchester City,away,175,2,Penales convertidos/penales ejecutados,1/1,Últimos 25 partidos
