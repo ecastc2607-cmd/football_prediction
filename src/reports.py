@@ -94,7 +94,7 @@ def stat_base_rate(r: pd.DataFrame, m: str) -> pd.Series:
 # Tipo de predicción (segmento de Reportes): las del modelo, o los picks que
 # entraron en boletos de Tips según su plan.
 TIPO_MODELO = "Modelo"
-TIPOS = [TIPO_MODELO, "Plan de banca", "Conservador", "Equilibrado", "Agresivo", "Combinadas del día", "En vivo"]
+TIPOS = [TIPO_MODELO, "Plan de banca", "Plan de banca · sencillas", "Conservador", "Equilibrado", "Agresivo", "Combinadas del día", "En vivo"]
 # Nombre del mercado en tips_log -> el mismo nombre que usan las del modelo.
 TIPS_MARKET_NAMES = {"Resultado": "Resultado (1X2)", "Goles": "Goles +/-2.5"}
 DAY_MARKET_NAMES = {"Resultado": "1X2", "Goles": "Goles 2.5"}
@@ -246,6 +246,7 @@ def tips_by_plan(tickets: pd.DataFrame) -> pd.DataFrame:
         apostado=("monto", lambda s: pd.to_numeric(s, errors="coerce").sum()),
         ganancia=("ganancia", lambda s: pd.to_numeric(s, errors="coerce").sum()),
     )
+    t.insert(2, "perdidos", t["boletos"] - t["ganados"])
     t["ganados_pct"] = t["ganados"] / t["boletos"] * 100
     t["roi_pct"] = (t["ganancia"] / t["apostado"] * 100).where(t["apostado"] > 0)
     return t.reset_index()

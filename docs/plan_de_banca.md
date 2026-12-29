@@ -2,6 +2,12 @@
 
 Medición del 22 de diciembre de 2026. Se repite con `python -m src.value_backtest`.
 
+> **Corrección del 29 de diciembre de 2026.** En 107 de 6.399 partidos, casi todos de enero a agosto, OddsPapi traía en
+> Rushbet o BWIN las cuotas de otro partido (Real Madrid–Levante a 2.25). Se detectan porque cubrir todos los lados entre
+> las dos casas daría más de 5% de ganancia segura, y ya no entran en la medición. Las cifras de abajo son las originales;
+> con más partidos y sin esos, la ventaja es **+2,1% ±0,1** al cierre en 2.790 apuestas (+2,2% en enero–agosto y +2,0% en
+> septiembre–diciembre) y el resultado real, +5,8% ±2,1.
+
 ## Resumen
 
 - **Ninguna forma de repartir la banca gana con apuestas que pagan de menos.** Con los tips del modelo (−5,1% por
@@ -100,6 +106,29 @@ umbral, hora, sencillas o dobles, apuestas por día) también salieron positivas
 
 La captura diaria guarda el plan con una banca de referencia. Cuando tenga 100 apuestas, Reportes → Valor de los tips dirá
 si la ventaja se mantiene fuera de esta muestra.
+
+## Con dobles o solo sencillas (29-dic-2026)
+
+La opción "Sencillas con cuota menor de 2" no junta selecciones y deja fuera las cuotas de 2 o más. Las dos formas,
+repetidas día por día como trabaja la app (una revisión 3 horas antes, partidos de 2026):
+
+| Forma | Boletos | Cuota típica | Ganados | Perdidos | Valor al cierre | Resultado real |
+|---|---|---|---|---|---|---|
+| Con dobles | 425 | 2,23 | 167 | 173 | +4,7% ±0,4 | +1,0% ±6,1 |
+| Sencillas con cuota menor de 2 | 421 | 1,60 | 227 | 112 | +3,3% ±0,3 | +3,0% ±3,9 |
+
+Ganados y perdidos solo cuentan los boletos que se pudieron liquidar. Un año simulado (180 días, con septiembre–diciembre):
+
+| Forma | Ganados / perdidos | Año típico | Año en ganancia | 1 de cada 10 peor | Peor racha |
+|---|---|---|---|---|---|
+| Con dobles | 159 / 173 | +13% | 71% | −15% | 8 fallos |
+| Sencillas con cuota menor de 2 | 244 / 128 | +13% | 73% | −14% | 5 fallos |
+
+Si la ventaja real fuera la mitad, las dos dan cerca de +5%; si fuera cero, −2%. **Las sencillas no ganan más: aciertan más
+seguido y con rachas malas más cortas.** Las dos se guardan cada día y se comparan en Tips y en Reportes.
+
+**Combinaciones a ciegas.** Se buscaron 1.588 combinaciones de una a tres apuestas (resultado, goles, ambos marcan, marcador
+exacto) en enero–agosto y se confirmaron en septiembre–diciembre: 30 ganaban en la primera parte y ninguna en la segunda.
 
 ## Ligas para días con pocos partidos (24-dic-2026)
 

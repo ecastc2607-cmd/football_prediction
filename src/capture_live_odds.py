@@ -380,8 +380,10 @@ def capture_value_plan(fecha: str, games: list[dict]) -> int:
     def bwin(r, clave):
         return value_feed.table_price(tablas, r, clave)
 
-    plan = bank_plan.plan(value_feed.options(datos, desde, hasta, bwin, market_strength), bank_plan.REFERENCE_BANK)
-    return tips_log.record(fecha, bank_plan.PLAN_NAME, bank_plan.tickets(plan), "capture_task")
+    opciones = value_feed.options(datos, desde, hasta, bwin, market_strength)
+    return sum(tips_log.record(fecha, nombre, bank_plan.tickets(
+        bank_plan.plan(opciones, bank_plan.REFERENCE_BANK, singles=solas)), "capture_task")
+        for nombre, solas in ((bank_plan.PLAN_NAME, False), (bank_plan.SINGLES_NAME, True)))
 
 
 def capture_prematch(games: list[dict]) -> int:

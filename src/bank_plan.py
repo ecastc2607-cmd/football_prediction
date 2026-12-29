@@ -29,6 +29,10 @@ ROUND_TO = 100
 TARGET_ODDS = (1.9, 4.0)  # cuota total buscada al juntar selecciones en un doble
 LEG_ODDS = (1.20, 4.0)
 PLAN_NAME = "Plan de banca"  # como queda en tips_log y Reportes
+# Otra forma de armarlo (pedido del usuario, 29-dic-2026): sin dobles y solo con cuota baja, para
+# acertar más seguido con la misma ventaja. Se guarda aparte: así Reportes compara las dos.
+SINGLES_NAME = "Plan de banca · sencillas"
+SINGLES_MAX_ODDS = 2.0  # la cuota debe ser MENOR
 REFERENCE_BANK = 100_000  # el historial es público: se guarda con esta banca, no con la del usuario
 
 
@@ -88,10 +92,11 @@ def stake_fraction(prob: float, odds: float) -> float:
     return 0.0 if ventaja <= 0 or odds <= 1 else min(KELLY * ventaja / (odds - 1), MAX_PER_BET)
 
 
-def best_per_match(options: list[Option]) -> list[Option]:
+def best_per_match(options: list[Option], singles: bool = False) -> list[Option]:
     """Una por partido (dos del mismo partido repiten el riesgo): la que más hace crecer la
     banca (ventaja² / (cuota − 1)), que castiga las cuotas altas con ventaja incierta."""
-    validas = [o for o in options if o.edge >= MIN_EDGE and LEG_ODDS[0] <= o.odds <= LEG_ODDS[1]]
+    validas = [o for o in options if o.edge >= MIN_EDGE and LEG_ODDS[0] <= o.odds <= LEG_ODDS[1]
+               and (not singles or o.odds < SINGLES_MAX_ODDS)]
     mejores: dict = {}
     for o in sorted(validas, key=lambda o: -o.edge ** 2 / (o.odds - 1)):
         mejores.setdefault(o.match, o)
@@ -114,9 +119,11 @@ def _pair_up(legs: list[Option], n_bets: int) -> list[list[Option]]:
     return grupos
 
 
-def plan(options: list[Option], bank: float, max_bets: int = MAX_BETS) -> list[Bet]:
-    """Apuestas del día con su monto. Lista vacía = hoy no se apuesta."""
-    apuestas = [Bet(g) for g in _pair_up(best_per_match(options), max_bets)]
+def plan(options: list[Option], bank: float, max_bets: int = MAX_BETS, singles: bool = False) -> list[Bet]:
+    """Apuestas del día con su monto. Lista vacía = hoy no se apuesta. `singles`: solo sencillas
+    con cuota menor de SINGLES_MAX_ODDS, sin juntarlas en dobles."""
+    mejores = best_per_match(options, singles)
+    apuestas = [Bet(g) for g in ([[o] for o in mejores[:max_bets]] if singles else _pair_up(mejores, max_bets))]
     fr = [stake_fraction(b.prob, b.odds) for b in apuestas]
     total = sum(fr)
     escala = min(1.0, MAX_PER_DAY / total) if total else 0.0
@@ -161,7 +168,16 @@ marcan, hándicap, empate no válido, córners y tarjetas.
 hasta {MAX_BETS} apuestas. Si la banca baja, el monto baja solo; si sube, sube solo.
 
 **Cómo se arman.** Una selección por partido. Las de cuota baja se juntan de a dos
-si son de la misma casa; las demás van solas.
+si son de la misma casa; las demás van solas. Con **"Sencillas con cuota menor de 2"** (en ⚙️ Opciones) no se juntan y las
+cuotas de {SINGLES_MAX_ODDS:.0f} o más no entran.
+
+| En un año típico | Ganadas | Perdidas | Banca | Fallos seguidos |
+|---|---|---|---|---|
+| Con dobles | 159 | 173 | +13% | 8 |
+| Sencillas con cuota menor de {SINGLES_MAX_ODDS:.0f} | 244 | 128 | +13% | 5 |
+
+La ganancia esperada es la misma: las sencillas aciertan más seguido, pero cada acierto paga menos. Los fallos seguidos son la
+peor racha típica del año.
 
 **Reglas para que funcione**
 1. Consulta el mismo día, unas 3 horas antes del primer partido: antes casi no hay cuotas de tarjetas ni córners.
@@ -172,7 +188,7 @@ si son de la misma casa; las demás van solas.
 6. Si la banca cae a la mitad, para: con la ventaja medida eso casi no pasa, así que algo cambió. Revisa en
 Reportes → Valor de los tips si la ventaja sigue siendo positiva.
 
-**Qué esperar.** Medido con partidos de 2026, un año típico cierra cerca de +14%, y 7 de cada 10 cierran en ganancia. Si
-la ventaja real fuera la mitad, sería cerca de +6%. Casi la mitad de los meses cierran en rojo, y es normal fallar
-9 apuestas seguidas o ver la banca 20% abajo. No hay ganancia asegurada: juega solo dinero que puedas perder.
+**Qué esperar.** Medido con partidos de 2026, un año típico cierra cerca de +13%, y 7 de cada 10 cierran en ganancia. Si
+la ventaja real fuera la mitad, sería cerca de +5%. Casi la mitad de los meses cierran en rojo, y es normal fallar
+8 dobles seguidos o ver la banca 20% abajo. No hay ganancia asegurada: juega solo dinero que puedas perder.
 """

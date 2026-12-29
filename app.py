@@ -540,6 +540,32 @@ def _guardar_banca() -> None:
     st.query_params["banca"] = str(int(st.session_state["tips_banca"]))
 
 
+def _guardar_forma() -> None:
+    """Igual que la banca: la forma de armar el plan queda en la dirección de la página."""
+    if st.session_state["tips_forma"]:
+        st.query_params["forma"] = "sencillas"
+    else:
+        st.query_params.pop("forma", None)
+
+
+def _conteo_planes() -> None:
+    """Ganadas, perdidas y plata de las dos formas de armar el plan, con lo ya guardado y resuelto."""
+    from src import bank_plan
+
+    boletos = reports.tips_tickets(tips_log.load())
+    filas = []
+    for nombre, plan in (("Con dobles", bank_plan.PLAN_NAME), ("Sencillas con cuota menor de 2", bank_plan.SINGLES_NAME)):
+        x = boletos[(boletos["plan"] == plan) & boletos["resultado"].isin(["ganada", "perdida"])] if not boletos.empty else boletos
+        g, n = int((x["resultado"] == "ganada").sum()) if len(x) else 0, len(x)
+        plata = float(pd.to_numeric(x["ganancia"], errors="coerce").sum()) if n else 0.0
+        filas.append({"Forma": nombre, "Ganadas": g, "Perdidas": n - g, "Diferencia": f"{2 * g - n:+d}",
+                      "Plata": _pesos(plata), "Desde": str(x["fecha"].min()) if n else "sin resultados todavía"})
+    st.markdown("**Cómo va cada forma**")
+    st.dataframe(pd.DataFrame(filas), hide_index=True, width="stretch")
+    st.caption(_md(f"Con una banca de referencia de {_pesos(bank_plan.REFERENCE_BANK)}, no con la tuya. Los resultados se completan "
+                   "al abrir Reportes. Con menos de 100 apuestas, casi todo es suerte."))
+
+
 @st.cache_data(ttl=1800, show_spinner=False)
 def _ligas_del_dia(desde: str, hasta: str) -> tuple:
     """Ligas del plan con partidos por jugar entre esas horas UTC."""
@@ -2297,6 +2323,11 @@ with tab_tips:
             "Solo casas que operan en Colombia", value=True, key="tips_solo_co",
             help="Betsson, Codere, 1xBet, bwin, Betway, Stake... — cuotas de sus sitios europeos, "
                  "parecidas pero no idénticas a las de Colombia.")
+        if "tips_forma" not in st.session_state:
+            st.session_state["tips_forma"] = st.query_params.get("forma") == "sencillas"
+        sencillas = st.toggle(
+            "Sencillas con cuota menor de 2", key="tips_forma", on_change=_guardar_forma,
+            help="No junta apuestas en dobles y deja solo cuotas menores de 2: aciertas más seguido, pero cada acierto paga menos.")
     expuesto_prepartido = 0.0  # fracción de la banca ya sugerida antes del inicio (tope diario compartido)
 
     # Reunir todas las ligas del día es pesado la primera vez (varias APIs con
@@ -2324,17 +2355,23 @@ with tab_tips:
         if guardado["aviso"]:
             st.caption(f"⚠ {guardado['aviso']}")
         if guardado["hora"]:
-            apuestas_plan = bank_plan.plan(guardado["opciones"], float(banca))
+            apuestas_plan = bank_plan.plan(guardado["opciones"], float(banca), singles=sencillas)
             expuesto_prepartido = sum(b.stake for b in apuestas_plan) / banca
-            render_bank_plan(apuestas_plan, float(banca), guardado["hora"], bool(bank_plan.best_per_match(guardado["opciones"])))
+            if sencillas:
+                st.caption("Modo: **sencillas con cuota menor de 2**. Se cambia en ⚙️ Opciones.")
+            render_bank_plan(apuestas_plan, float(banca), guardado["hora"],
+                             bool(bank_plan.best_per_match(guardado["opciones"], sencillas)))
             if fecha_tips >= hoy_col:
                 # Con una banca de referencia: el historial es público y la del usuario no debe verse.
-                tips_log.record(fecha_tips.isoformat(), bank_plan.PLAN_NAME,
-                                bank_plan.tickets(bank_plan.plan(guardado["opciones"], bank_plan.REFERENCE_BANK)), "app")
+                # Las dos formas, sin importar cuál mira: así se pueden comparar.
+                for nombre_, solas_ in ((bank_plan.PLAN_NAME, False), (bank_plan.SINGLES_NAME, True)):
+                    tips_log.record(fecha_tips.isoformat(), nombre_, bank_plan.tickets(
+                        bank_plan.plan(guardado["opciones"], bank_plan.REFERENCE_BANK, singles=solas_)), "app")
         elif not oddspapi.api_key():
             st.warning("Falta la clave de OddsPapi (ODDSPAPI_KEY) para comparar casas y armar el plan.")
         elif not guardado["aviso"]:
             st.caption("Pulsa el botón y te digo cuánto apostar y en qué. Si no hay ventaja, la respuesta es $0. Hazlo el mismo día, unas 3 horas antes del primer partido: las cuotas de tarjetas y córners salen tarde.")
+        _conteo_planes()
         ayuda(titulo="ℹ️ Cómo funciona el plan de banca", texto=_md(bank_plan.HELP))
         st.divider()
         st.subheader("📊 Combinadas por estadística y tabla para armar la tuya")
@@ -3238,7 +3275,7 @@ def _render_tips_report(boletos: pd.DataFrame, cerrados: pd.DataFrame, mostrar_p
     if not por_plan.empty:
         st.markdown("**Resultado por plan**")
         st.dataframe(por_plan, hide_index=True, width="stretch", column_config={
-            "plan": "Plan", "boletos": "Boletos resueltos", "ganados": "Ganados",
+            "plan": "Plan", "boletos": "Boletos resueltos", "ganados": "Ganados", "perdidos": "Perdidos",
             "ganados_pct": st.column_config.NumberColumn("% ganados", format="%.0f%%"),
             "apostado": st.column_config.NumberColumn("Apostado", format="$%d"),
             "ganancia": st.column_config.NumberColumn("Ganancia neta", format="$%d"),

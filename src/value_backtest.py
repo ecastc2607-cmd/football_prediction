@@ -20,16 +20,21 @@ import gzip
 import json
 import lzma
 import sys
+from concurrent.futures import ProcessPoolExecutor
+from functools import lru_cache
+from pathlib import Path
 
 import numpy as np
 import pandas as pd
 
-from . import bank_plan, tips_log, value_feed
+from . import bank_plan, config, tips_log, value_feed
 from .oddspapi_data import DATA_DIR, GRID, PREMATCH_DIR
+from .timezones import to_bogota
 
 # minuto en que se detecta -> minuto en que se apuesta
 CHECKS = {720: 690, 360: 330, 180: 150, 90: 60}
 BOOKS = {"rushbet.co": "Rushbet", "bwin": "BWIN"}
+WRONG_GAIN = 0.05
 
 
 def pack(real: dict[str, dict], solo: list[str] | None = None) -> None:
@@ -51,10 +56,14 @@ def pack(real: dict[str, dict], solo: list[str] | None = None) -> None:
         (DATA_DIR / f"prepartido_{liga}.jsonl.xz").write_bytes(lzma.compress("\n".join(filas).encode("utf-8")))
 
 
+def _read(ruta: Path):
+    for linea in lzma.decompress(ruta.read_bytes()).decode("utf-8").splitlines():
+        yield json.loads(linea)
+
+
 def matches():
     for ruta in sorted(DATA_DIR.glob("prepartido_*.jsonl.xz")):
-        for linea in lzma.decompress(ruta.read_bytes()).decode("utf-8").splitlines():
-            yield json.loads(linea)
+        yield from _read(ruta)
 
 
 def _at(precios: dict, i: int) -> dict[int, dict[int, dict]]:
@@ -67,12 +76,31 @@ def _at(precios: dict, i: int) -> dict[int, dict[int, dict]]:
     return salida
 
 
-def detections(m: dict, catalog: dict) -> list[dict]:
+def wrong_match(m: dict, catalog: dict) -> bool:
+    """¿Rushbet o BWIN traen las cuotas de OTRO partido? Pasa en ~2% de la descarga, casi todo antes de
+    septiembre (Real Madrid-Levante a 2.25). Se nota porque cubrir todos los lados entre las dos casas
+    daría más de WRONG_GAIN de ganancia segura, algo que con cuotas reales no ocurre."""
+    a, b = (m["odds"].get(x, {}) for x in BOOKS)
+    lados: dict = {}
+    for k in a.keys() & b.keys():
+        lados.setdefault(int(k.split(":")[0]), []).append(k)
+    for mid, ks in lados.items():
+        if len(ks) != len(catalog[mid]["outcomes"]) or value_feed.MARKETS[catalog[mid]["marketName"]] == "Doble oportunidad":
+            continue
+        for t in CHECKS:
+            i = GRID.index(t)
+            q = [(a[k][i], b[k][i]) for k in ks]
+            if min(min(x) for x in q) > 1 and sum(1 / max(x) for x in q) <= 1 / (1 + WRONG_GAIN):
+                return True
+    return False
+
+
+def detections(m: dict, catalog: dict, checks: dict[int, int] = CHECKS) -> list[dict]:
     """Opciones con ventaja de un partido en cada revisión (antes de elegir una)."""
     pin = m["odds"]["pinnacle"]
     cierre = value_feed.fair_table(_at(pin, GRID.index(1)), catalog)
     filas = []
-    for t, t2 in CHECKS.items():
+    for t, t2 in checks.items():
         justas = value_feed.fair_table(_at(pin, GRID.index(t)), catalog)
         for book, casa in BOOKS.items():
             for k, serie in m["odds"].get(book, {}).items():
@@ -117,7 +145,7 @@ def bets(since: str = "") -> tuple[pd.DataFrame, int]:
     """(una apuesta por partido: la mejor opción de la primera revisión que sirva, partidos mirados)."""
     catalog, filas, n = value_feed._catalog(), [], 0
     for m in matches():
-        if m["kickoff"] >= since:
+        if m["kickoff"] >= since and not wrong_match(m, catalog):
             n += 1
             filas += detections(m, catalog)
     d = pd.DataFrame(filas)
@@ -128,6 +156,67 @@ def bets(since: str = "") -> tuple[pd.DataFrame, int]:
     d["valor"] = d["cuota"] * d["prob_cierre"] - 1
     d["ganancia"] = [settle(r) for r in d.itertuples()]
     return d, n
+
+
+def _league_days(ruta: Path, since: str, review: int) -> list[tuple[str, str, list[dict]]]:
+    """[(día en Colombia, liga, opciones con ventaja)] de cada partido de un archivo."""
+    codigo = {v.split(" (")[0]: k for k, v in config.PLAN_LEAGUES.items()}
+    nombre = ruta.name[len("prepartido_"):-len(".jsonl.xz")]
+    liga = codigo.get(nombre, nombre)
+    if liga not in value_feed.TOURNAMENTS:
+        return []
+    catalog = value_feed._catalog()
+    return [(to_bogota(m["kickoff"][:19] + "Z").date().isoformat(), liga,
+             [r for r in detections(m, catalog, {review: CHECKS[review]})
+              if not (r["casa"] == "BWIN" and r["mercado"] in ("Corners", "Tarjetas"))])
+            for m in _read(ruta) if m["kickoff"] >= since and not wrong_match(m, catalog)]
+
+
+@lru_cache(maxsize=1)
+def _days(since: str = "", review: int = 180) -> dict[str, list[dict]]:
+    """{día: opciones con ventaja} como las ve la app: las ligas que cubre y sin córners ni tarjetas de BWIN."""
+    rutas, dias = sorted(DATA_DIR.glob("prepartido_*.jsonl.xz")), {}
+    with ProcessPoolExecutor(4) as ex:  # una liga por proceso: tarda ~2 minutos en vez de 4
+        for filas in ex.map(_league_days, rutas, [since] * len(rutas), [review] * len(rutas)):
+            for dia, liga, opciones in filas:
+                dias.setdefault(dia, {}).setdefault(liga, []).append(opciones)
+    salida = {}
+    for dia, ligas in sorted(dias.items()):
+        usa = [x for x in ligas if x in value_feed.MAIN_LEAGUES]
+        if sum(len(ligas[x]) for x in usa) < value_feed.FEW_MATCHES:
+            usa += sorted((x for x in ligas if x not in usa), key=lambda x: -len(ligas[x]))[:value_feed.MAX_EXTRA]
+        salida[dia] = [r for x in usa for opciones in ligas[x] for r in opciones]
+    return salida
+
+
+def replay(singles: bool = False, since: str = "", review: int = 180) -> pd.DataFrame:
+    """El plan de la app día por día, con una revisión `review` minutos antes. Una fila por boleto."""
+    filas = []
+    for dia, vistas in _days(since, review).items():
+        opciones, dato = [], {}
+        for r in vistas:
+            o = bank_plan.Option(r["liga"], r["inicio"], r["home"], r["away"], r["mercado"],
+                                 f"{r['lado']} {r['linea']}", r["prob"], r["cuota_vista"], r["casa"])
+            opciones.append(o)
+            dato[id(o)] = pd.Series(r)
+        for b in bank_plan.plan(opciones, 1_000_000, singles=singles):
+            legs = [dato[id(o)] for o in b.legs]
+            if any(l["cuota"] * l["prob"] - 1 < bank_plan.MIN_EDGE for l in legs):
+                continue  # a la media hora ya no paga lo mínimo: no se apuesta
+            pagos = [settle(l) + 1 for l in legs]
+            filas.append({"dia": dia, "tipo": b.kind, "parte": b.stake / 1_000_000,
+                          "cuota": float(np.prod([l["cuota"] for l in legs])),
+                          "prob": float(np.prod([l["prob_cierre"] for l in legs])), "ganancia": float(np.prod(pagos)) - 1})
+    return pd.DataFrame(filas)
+
+
+def replay_summary(d: pd.DataFrame) -> dict:
+    z = d["ganancia"].dropna()
+    v = d["cuota"] * d["prob"] - 1
+    return {"boletos": len(d), "días": d["dia"].nunique(), "cuota": round(d["cuota"].median(), 2),
+            "acierto esperado %": round(100 * d["prob"].mean(), 1), "ganados": int((z > 0).sum()), "perdidos": int((z < 0).sum()),
+            "valor al cierre %": round(100 * v.mean(), 1), "±": round(100 * v.sem(), 1),
+            "real %": round(100 * z.mean(), 1), "± ": round(100 * z.sem(), 1)}
 
 
 def summary(d: pd.DataFrame, by: str) -> pd.DataFrame:
@@ -146,3 +235,6 @@ if __name__ == "__main__":
     print(f"{partidos} partidos, {len(datos)} con apuesta")
     for por in ("total", "periodo", "casa", "mercado", "liga"):
         print(summary(datos, por).to_string(), "\n")
+    print("El plan de la app, día por día (boletos):")
+    print(pd.DataFrame({n: replay_summary(replay(s, sys.argv[1] if len(sys.argv) > 1 else ""))
+                        for n, s in ((bank_plan.PLAN_NAME, False), (bank_plan.SINGLES_NAME, True))}).T.to_string())
