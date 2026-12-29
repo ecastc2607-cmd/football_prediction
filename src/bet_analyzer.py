@@ -366,6 +366,47 @@ def cover_options(matriz: np.ndarray, bets: list[Bet], cat: dict[str, Market], l
     return pd.DataFrame(filas)
 
 
+# --- Prueba de contraoferta -------------------------------------------------------------
+# Pedido del usuario (29-dic-2026): más de 1.5 goles + el 1-0 del favorito. Medida en 2.000 partidos
+# de 2026 con más de 1.5 entre 1.15 y 1.30 y las cuotas reales de Rushbet y BWIN (la mejor de las
+# dos, 3 horas antes): acierta 87.2%, deja +6.7% y necesita 93.8%: retorno -7.0% ±0.8. Cubrir además
+# el 0-0 o el otro 1-0 pierde más (-8.1%), y los tres, -9.0% fijo. Por eso la app no la recomienda:
+# solo deja probar cuotas y muestra lo que tendría que acertar.
+
+@dataclass
+class CoverTest:
+    stakes: list[float]
+    win_prob: float      # probabilidad de terminar ganando plata
+    need_prob: float     # la que haría falta para quedar en cero a la larga (1 = ni acertando)
+    net: float           # ganancia si acierta (la menor)
+    average: float       # resultado promedio
+    uncovered: pd.DataFrame  # marcadores donde se pierde plata, del más probable al menos
+
+
+def favorite_score(matriz: np.ndarray) -> str:
+    """El 1-0 del favorito según las cuotas; del local si están parejos."""
+    return score_label(1, 0) if np.tril(matriz, -1).sum() >= np.triu(matriz, 1).sum() else score_label(0, 1)
+
+
+def cover_test(matriz: np.ndarray, cat: dict[str, Market], etiquetas: list[str], cuotas: list[float],
+               total: float) -> CoverTest:
+    """Reparte `total` entre las apuestas para ganar lo mismo con cualquiera y dice qué queda por fuera."""
+    montos = _split(total, cuotas, 0.0)
+    esc = scenarios(matriz, [Bet(e, cat[e].mask, q, s, cat[e].push) for e, q, s in zip(etiquetas, cuotas, montos)])
+    gana, pierde = esc[esc.neto > 0], esc[esc.neto < 0]
+    p = float(gana.prob.sum())
+    if gana.empty:
+        falta = 1.0
+    elif pierde.empty:
+        falta = 0.0
+    else:
+        g = float((gana.prob * gana.neto).sum()) / p
+        c = -float((pierde.prob * pierde.neto).sum() / pierde.prob.sum())
+        falta = c / (g + c)
+    return CoverTest(montos, p, falta, float(gana.neto.min()) if len(gana) else float(esc.neto.max()),
+                     float((esc.prob * esc.neto).sum()), pierde)
+
+
 # --- Jugada recomendada ---------------------------------------------------------------
 # Pedido del usuario (dic-2026): la oferta y contraoferta con menos riesgo. Se
 # reparte la plata para que gane lo mismo salga la que salga y, entre los grupos de

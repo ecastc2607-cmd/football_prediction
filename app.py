@@ -4297,6 +4297,80 @@ def _jugada_recomendada(p: dict, gid: int, partidos: list[dict]) -> None:
         st.caption(f"{sin} partido(s) sin cuotas suficientes en BWIN o sin ninguna jugada que deje esa ganancia.")
 
 
+AYUDA_PRUEBA = """Eliges dos apuestas del mismo partido y escribes las cuotas de tu casa. La plata se reparte sola para que \
+ganes lo mismo con cualquiera de las dos.
+
+- **Aciertas:** la probabilidad de ganar alguna, según las cuotas de BWIN sin el margen de la casa.
+- **Necesitas acertar:** lo mínimo para no perder plata a la larga con esas cuotas. Si es más alto que "Aciertas", la jugada \
+pierde aunque gane seguido.
+- **Marcadores por fuera:** en esos pierdes lo apostado.
+
+**La idea de más de 1.5 goles + el 1-0 del favorito ya se midió** en 2.000 partidos de 2026 (más de 1.5 entre 1,15 y 1,30, cuotas \
+reales de Rushbet y BWIN): ganó 87 de cada 100, pero necesitaba 94. **Perdió $7 por cada $100 apostados.** Cubrir más marcadores \
+pierde más: el marcador exacto es el mercado donde la casa cobra más margen."""
+
+
+def _prueba_contraoferta(p: dict, gid: int, matriz, cat: dict, lineas: pd.DataFrame) -> None:
+    """Dos cuotas escritas a mano: cuánto poner en cada una, qué queda por fuera y si alcanza
+    (pedido del usuario, dic-2026)."""
+    from src import bet_analyzer as ba
+
+    st.subheader("🧪 Prueba de contraoferta")
+    plata = st.number_input("Plata total (COP)", min_value=1000, value=7200, step=100, key=f"pc_{gid}_plata")
+    opciones, elegidas, cuotas = list(cat), [], []
+    for i, (nombre, inicial) in enumerate((("Oferta", "Más de 1.5 goles"), ("Contraoferta", ba.favorite_score(matriz)))):
+        c1, c2 = st.columns([3, 1])
+        e = c1.selectbox(nombre, opciones, index=opciones.index(inicial), key=f"pc_{gid}_{i}")
+        q, origen = ba.suggested_odds(cat, [e], matriz, lineas)
+        # La key lleva el mercado: al cambiarlo, la cuota vuelve a la sugerida.
+        cuotas.append(float(c2.number_input("Cuota", min_value=1.01, value=float(q), step=0.05, format="%.2f",
+                                            key=f"pc_{gid}_{i}_{e}_q",
+                                            help="Escribe la de tu casa. La que aparece es "
+                                                 + ("la de BWIN." if origen == "BWIN" else "una estimación: BWIN no la publica."))))
+        if origen != "BWIN" and abs(cuotas[-1] - q) < 0.005:
+            st.caption(f"⚠ {e}: BWIN no publica esta cuota y {q:.2f} es una estimación. Escribe la de tu casa.")
+        elegidas.append(e)
+    if elegidas[0] == elegidas[1]:
+        st.info("Elige dos apuestas distintas.")
+        return
+    r = ba.cover_test(matriz, cat, elegidas, cuotas, float(plata))
+    st.dataframe(pd.DataFrame({
+        "": ["Oferta", "Contraoferta"], "Apuesta": elegidas, "Cuota": [f"{q:.2f}" for q in cuotas],
+        "Apostar": [_pesos(s) for s in r.stakes], "Cobras": [_pesos(s * q) for s, q in zip(r.stakes, cuotas)]}),
+        hide_index=True, width="stretch")
+    if r.net <= 0:
+        st.error(_md(f"**Pierdes plata aunque aciertes** ({_pesos(r.net)} en el mejor caso): con estas cuotas, ganar una no "
+                     "alcanza a cubrir lo apostado en las dos."))
+        return
+    m1, m2, m3, m4 = st.columns(4)
+    m1.metric("Ganas al menos", _pesos(r.net))
+    m1.caption(f"{r.net / plata:+.1%} de lo apostado")
+    m2.metric("Aciertas", f"{r.win_prob:.1%}")
+    m3.metric("Necesitas acertar", f"{r.need_prob:.1%}", help="Para no perder plata a la larga con estas cuotas.")
+    m4.metric("Resultado promedio", _pesos(r.average))
+    m4.caption(f"{r.average / plata:+.1%} de lo apostado")
+    if r.average < 0:
+        st.warning(_md(f"**No alcanza.** Aciertas {r.win_prob:.0%} de las veces y necesitas {r.need_prob:.0%}: en promedio pierdes "
+                   f"{_pesos(-r.average)} por jugada. Un fallo se lleva la ganancia de unas "
+                   f"{-float(r.uncovered['neto'].min()) / r.net:.0f} jugadas acertadas."))
+    else:
+        st.success(f"**Con estas cuotas sí alcanza:** aciertas {r.win_prob:.0%} y necesitas {r.need_prob:.0%}. Es raro que pase: revisa "
+                   "que las cuotas estén bien escritas y sigan vigentes.")
+    if not r.uncovered.empty:
+        st.markdown(f"**Marcadores por fuera: {r.uncovered['prob'].sum():.1%} de probabilidad**")
+        ver, resto = r.uncovered.head(6), r.uncovered.iloc[6:]
+        filas = [{"Marcador": f"{p['home']} {x.local} - {x.visita} {p['away']}", "Probabilidad": f"{x.prob:.1%}",
+                  "Sale 1 de cada": f"{1 / x.prob:.0f}", "Pierdes": _pesos(-x.neto), "% de lo apostado": f"{x.neto / plata:.0%}"}
+                 for x in ver.itertuples()]
+        if resto["prob"].sum() >= 0.0005:
+            peor = float(resto["neto"].min())
+            filas.append({"Marcador": f"Otros {len(resto)} marcadores", "Probabilidad": f"{resto['prob'].sum():.1%}",
+                          "Sale 1 de cada": f"{1 / resto['prob'].sum():.0f}", "Pierdes": f"hasta {_pesos(-peor)}",
+                          "% de lo apostado": f"{peor / plata:.0%}"})
+        st.dataframe(pd.DataFrame(filas), hide_index=True, width="stretch")
+    ayuda(titulo="ℹ️ Cómo leer esto · prueba de contraoferta", texto=_md(AYUDA_PRUEBA))
+
+
 def _mapa_marcadores(matriz, esc: pd.DataFrame, home: str, away: str, hasta: int = 6):
     """Cuadrícula local x visitante: probabilidad y si ese marcador deja plata."""
     e = esc[(esc["local"] <= hasta) & (esc["visita"] <= hasta)]
@@ -4664,6 +4738,7 @@ def _render_analyzer_main() -> None:
     st.caption(f"Goles esperados según las cuotas: {p['home']} **{hx:.2f}** · {p['away']} **{ax:.2f}**")
 
     _jugada_recomendada(p, gid, partidos)
+    _prueba_contraoferta(p, gid, matriz, cat, lineas)
 
     st.subheader("Arma tu jugada")
     c_modo, c_n = st.columns([3, 1])
