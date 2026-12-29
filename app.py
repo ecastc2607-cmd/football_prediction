@@ -675,6 +675,10 @@ def render_plan_leagues(fecha_iso: str) -> None:
                        "Fuerza (mayor → menor)": st.column_config.Column(
                            width="large", help="Mercados del partido, del más fuerte al más débil: puntos de acierto real − esperado "
                                                "(▲ fortaleza, ▼ debilidad)."),
+                       "Últimos 10 partidos": st.column_config.Column(
+                           width="large", help="Local/visitante, en sus últimos 10 partidos de esta liga: Gan = partidos ganados, "
+                                               "Ambos = ambos marcaron, +2.5 = más de 2.5 goles, Invicta = valla invicta (en %); "
+                                               "A puerta (disparos a puerta), Corners y Tarj = promedio del equipo por partido."),
                        "⚠": st.column_config.Column(help="Alguno de los dos equipos tiene menos de "
                                                          f"{plan_leagues.MIN_TEAM_GAMES} partidos guardados en la liga.")})
     ayuda(titulo="ℹ️ Cómo leer esto · ligas poco conocidas", texto=_md(plan_leagues.HELP))

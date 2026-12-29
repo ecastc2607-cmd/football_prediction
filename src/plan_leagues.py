@@ -273,19 +273,30 @@ def match_strength(fuerzas: pd.DataFrame, code: str, home: str, away: str) -> di
     return {m: mezcla(liga, equipo, code, home, away, m) for m in MARKETS}
 
 
-def _form(d: pd.DataFrame, team: str) -> str:
-    """Últimos partidos del equipo en su liga, en una línea."""
+def _form(d: pd.DataFrame, team: str) -> dict[str, str]:
+    """{cifra: valor} de los últimos partidos del equipo en su liga; vacío sin historial."""
+    if d.empty:
+        return {}
     x = d[(d["home_team"] == team) | (d["away_team"] == team)].tail(FORM_GAMES)
     if x.empty:
-        return "sin historial"
+        return {}
     local = x["home_team"] == team
     gf, gc = x["gol_home"].where(local, x["gol_away"]), x["gol_away"].where(local, x["gol_home"])
-    partes = [f"Gan {(gf > gc).mean():.0%}", f"Ambos {((gf > 0) & (gc > 0)).mean():.0%}", f"+2.5 {(gf + gc > 2.5).mean():.0%}"]
-    for col, corto in (("cor", "Corners"), ("tar", "Tarj")):
+    salida = {"Gan": f"{(gf > gc).mean():.0%}", "Ambos": f"{((gf > 0) & (gc > 0)).mean():.0%}",
+              "+2.5": f"{(gf + gc > 2.5).mean():.0%}", "Invicta": f"{(gc == 0).mean():.0%}"}
+    for col, corto in (("sot", "A puerta"), ("cor", "Corners"), ("tar", "Tarj")):
         v = x[f"{col}_home"].where(local, x[f"{col}_away"]).dropna()
         if len(v):
-            partes.append(f"{corto} {v.mean():.1f}")
-    return " · ".join(partes)
+            salida[corto] = f"{v.mean():.1f}"
+    return salida
+
+
+def _form_pair(d: pd.DataFrame, home: str, away: str) -> str:
+    """'Gan 60%/48% · Ambos 47%/24% ...' (local/visitante), como 'Estadísticas 365' de la Jornada."""
+    a, b = _form(d, home), _form(d, away)
+    partes = [f"{k} {a.get(k, '-')}/{b.get(k, '-')}" for k in ("Gan", "Ambos", "+2.5", "Invicta", "A puerta", "Corners", "Tarj")
+              if k in a or k in b]
+    return " · ".join(partes) or "Sin datos"
 
 
 def day_games(fecha_iso: str) -> list[dict]:
@@ -327,11 +338,10 @@ def day_table(fecha_iso: str) -> tuple[pd.DataFrame, pd.DataFrame]:
         f = {m: (v if m in pr else None) for m, (v, _) in match_strength(fuerzas, code, home, away).items()}
         orden = sorted(((m, v) for m, v in f.items() if v is not None), key=lambda t: -t[1])
         corto = {"Over 2.5 %": "Goles", "BTTS %": "Ambos anotan"}
+        fila["Últimos 10 partidos"] = _form_pair(d, home, away)
         fila["Fuerza (mayor → menor)"] = " · ".join(
             f"{corto.get(m, m)} {'▲' if v >= 3 else '▼' if v <= -3 else '='}{abs(v):.0f}" for m, v in orden) or "Sin datos"
         fila["Marcador top"] = pr["1X2"]["marcador"] if "1X2" in pr else "-"
-        fila["Últimos 10 · local"], fila["Últimos 10 · visitante"] = (
-            (_form(d, home), _form(d, away)) if not d.empty else ("sin historial",) * 2)
         n = [int(((d["home_team"] == t) | (d["away_team"] == t)).sum()) if not d.empty else 0 for t in (home, away)]
         fila["⚠"] = f"Pocos partidos ({min(n)})" if min(n) < MIN_TEAM_GAMES else ""
         filas.append(fila)
