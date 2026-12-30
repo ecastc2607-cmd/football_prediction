@@ -43529,3 +43529,21 @@ game_id,side,minute,added_time,half,type,subtype,player
 4741930,away,83.0,0,2,Yellow Card,,Michael  Kayode
 4741930,away,87.0,0,2,Woodwork,,Igor Thiago
 4741930,away,87.0,0,2,Goal,Field Goal,Fabio Carvalho
+4741923,home,10.0,0,1,Goal,Field Goal,Harvey Barnes
+4741923,home,20.0,0,1,Goal,Field Goal,Harvey Barnes
+4741923,away,23.0,0,1,Yellow Card,,Liam Delap
+4741923,home,39.0,0,1,Yellow Card,,Malick Thiaw
+4741923,away,49.0,0,2,Goal,Field Goal,Liam Delap
+4741923,away,62.0,0,2,Goal,Field Goal,Morgan Gibbs-White
+4741923,away,72.0,0,2,Yellow Card,,Nikola Milenkovic
+4741923,home,90.0,3,2,Yellow Card,,Joelinton
+4741923,home,90.0,3,2,Red Card,,Dan Burn
+4741929,away,5.0,0,1,Yellow Card,,James Hill
+4741929,home,13.0,0,1,Yellow Card,,Axel Disasi
+4741929,home,26.0,0,1,Yellow Card,,Daichi Kamada
+4741929,away,45.0,4,1,Yellow Card,,Ryan Christie
+4741929,away,56.0,0,2,Goal Disallowed,Var,Goal Disallowed
+4741929,away,72.0,0,2,Goal,Field Goal,David Brooks
+4741929,away,90.0,2,2,Goal,Penalty,Justin Kluivert
+4741929,home,90.0,3,2,Yellow Card,,Dean Henderson
+4741929,home,90.0,5,2,Yellow Card,,Chris Richards
