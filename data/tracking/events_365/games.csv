@@ -5286,3 +5286,6 @@ game_id,competition,start_utc,home_team,away_team,home_goals,away_goals,ht_home_
 4741926,PL,2026-12-29T19:30:00Z,Hull City,Leeds United,0,5,0.0,3.0,True,2026-12-29T21:25:33Z
 4741928,PL,2026-12-29T20:15:00Z,Everton,Manchester City,0,0,0.0,0.0,True,2026-12-29T22:10:28Z
 4757247,PPL,2026-12-29T20:45:00Z,Benfica,Sporting CP,3,1,2.0,1.0,True,2026-12-29T22:45:26Z
+4741924,PL,2026-12-30T19:30:00Z,Manchester United,Sunderland,2,0,1.0,0.0,True,2026-12-30T21:25:43Z
+4741927,PL,2026-12-30T19:30:00Z,Fulham,Arsenal,1,2,1.0,2.0,True,2026-12-30T21:25:43Z
+4741930,PL,2026-12-30T19:30:00Z,Coventry,Brentford,1,3,1.0,2.0,True,2026-12-30T21:25:43Z
