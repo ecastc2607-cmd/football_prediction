@@ -348,7 +348,7 @@ def capture_daily_tips(fecha: str) -> int:
 
 # Plan de banca (dic-2026): una revisión por día, VALUE_HOURS antes de los partidos. La captura
 # deja de gastar consultas de OddsPapi cuando quedan VALUE_RESERVE, para que alcancen en la app.
-VALUE_HOURS, VALUE_MAX_AGE_H, VALUE_RESERVE = 3, 10, 80
+VALUE_HOURS, VALUE_MAX_AGE_H, VALUE_RESERVE = 3, 1, 80
 
 
 def capture_value_plan(fecha: str, games: list[dict]) -> int:
@@ -375,12 +375,7 @@ def capture_value_plan(fecha: str, games: list[dict]) -> int:
     # Solo con cuotas de esta misma revisión: con las de hace horas la ventaja ya no existe.
     if datos.empty or str(datos["fetched_at"].max()) < (ahora - timedelta(minutes=30)).strftime(fmt):
         return 0
-    tablas = {c: odds_api.get_odds_table(c, desde, hasta, paid_fallback=False)[0] for c in {c for c, _ in inicios}}
-
-    def bwin(r, clave):
-        return value_feed.table_price(tablas, r, clave)
-
-    opciones = value_feed.options(datos, desde, hasta, bwin, market_strength)
+    opciones = value_feed.options(datos, desde, hasta, strength_of=market_strength)
     return sum(tips_log.record(fecha, nombre, bank_plan.tickets(
         bank_plan.plan(opciones, bank_plan.REFERENCE_BANK, singles=solas)), "capture_task")
         for nombre, solas in ((bank_plan.PLAN_NAME, False), (bank_plan.SINGLES_NAME, True)))

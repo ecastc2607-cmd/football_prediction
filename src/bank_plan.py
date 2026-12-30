@@ -24,6 +24,8 @@ KELLY = 0.5
 MAX_PER_BET = 0.02  # de la banca
 MAX_PER_DAY = 0.05
 MAX_BETS = 3
+SHORTLIST = 12  # selecciones que se muestran como reemplazo
+NEAR_EDGE = -0.03  # las que casi alcanzan también se muestran: otra casa puede pagar lo que falta
 MIN_STAKE = 500  # COP; el usuario ha hecho cupones desde ~$900
 ROUND_TO = 100
 TARGET_ODDS = (1.9, 4.0)  # cuota total buscada al juntar selecciones en un doble
@@ -134,6 +136,20 @@ def plan(options: list[Option], bank: float, max_bets: int = MAX_BETS, singles: 
     return [b for b in apuestas if b.stake > 0]
 
 
+def shortlist(options: list[Option], singles: bool = False) -> list[Option]:
+    """Para cuando tu casa no paga el mínimo (pedido del usuario, 30-dic-2026): hasta SHORTLIST selecciones,
+    primero las que ya tienen ventaja y luego las que están cerca de tenerla. Máximo una por mercado y dos por partido."""
+    cerca = [o for o in options if o.edge >= NEAR_EDGE and LEG_ODDS[0] <= o.odds <= LEG_ODDS[1]
+             and (not singles or max(o.odds, o.min_odds) < SINGLES_MAX_ODDS)]
+    cerca.sort(key=lambda o: (0, -o.edge ** 2 / (o.odds - 1)) if o.edge >= MIN_EDGE else (1, -o.edge))
+    salida: list[Option] = []
+    for o in cerca:
+        mismo = [x for x in salida if x.match == o.match]
+        if len(mismo) < 2 and all(x.market != o.market for x in mismo):
+            salida.append(o)
+    return salida[:SHORTLIST]
+
+
 def outcomes(bets: list[Bet]) -> dict:
     """Total, prob. de cerrar el día en ganancia y peor caso. Las apuestas no comparten partido."""
     from itertools import product
@@ -173,14 +189,18 @@ cuotas de {SINGLES_MAX_ODDS:.0f} o más no entran.
 
 | En un año típico | Ganadas | Perdidas | Banca | Fallos seguidos |
 |---|---|---|---|---|
-| Con dobles | 159 | 173 | +13% | 8 |
-| Sencillas con cuota menor de {SINGLES_MAX_ODDS:.0f} | 244 | 128 | +13% | 5 |
+| Con dobles | 174 | 200 | +26% | 8 |
+| Sencillas con cuota menor de {SINGLES_MAX_ODDS:.0f} | 256 | 138 | +23% | 5 |
 
-La ganancia esperada es la misma: las sencillas aciertan más seguido, pero cada acierto paga menos. Los fallos seguidos son la
+La ganancia esperada es parecida: las sencillas aciertan más seguido, pero cada acierto paga menos. Los fallos seguidos son la
 peor racha típica del año.
 
+**Si tu casa no paga el mínimo.** Pasa seguido: de cada 10 apuestas con ventaja vistas 3 horas antes, a la hora y media
+siguen pagando 8, y a la hora del partido menos de la mitad. Abre **"¿Tu casa paga otra cosa?"**, escribe las cuotas que ves
+y la app elige las que sí valen la pena, en la casa que sea.
+
 **Reglas para que funcione**
-1. Consulta el mismo día, unas 3 horas antes del primer partido: antes casi no hay cuotas de tarjetas ni córners.
+1. Consulta el mismo día, unas 3 horas antes del primer partido, y apuesta en la siguiente media hora.
 2. No apuestes por debajo de la cuota mínima indicada: ahí la ventaja ya no existe.
 3. No subas el monto para recuperar una pérdida ni por estar en buena racha.
 4. Si el plan dice $0, ese día no se apuesta.
@@ -188,7 +208,7 @@ peor racha típica del año.
 6. Si la banca cae a la mitad, para: con la ventaja medida eso casi no pasa, así que algo cambió. Revisa en
 Reportes → Valor de los tips si la ventaja sigue siendo positiva.
 
-**Qué esperar.** Medido con partidos de 2026, un año típico cierra cerca de +13%, y 7 de cada 10 cierran en ganancia. Si
-la ventaja real fuera la mitad, sería cerca de +5%. Casi la mitad de los meses cierran en rojo, y es normal fallar
+**Qué esperar.** Medido con partidos de 2026, un año típico cierra cerca de +23% y 8 de cada 10 cierran en ganancia. Si
+la ventaja real fuera la mitad, sería cerca de +8%; si fuera cero, −3%. Lo prudente es contar con la mitad. Casi la mitad de los meses cierran en rojo, y es normal fallar
 8 dobles seguidos o ver la banca 20% abajo. No hay ganancia asegurada: juega solo dinero que puedas perder.
 """

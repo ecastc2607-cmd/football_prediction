@@ -576,7 +576,7 @@ def _ligas_del_dia(desde: str, hasta: str) -> tuple:
 
 def _opciones_con_ventaja(dia_iso: str, solo_colombia: bool, buscar: bool) -> tuple[list, str, str]:
     """(selecciones del día, hora de las cuotas, aviso). `buscar`: pide cuotas frescas a OddsPapi
-    (2 consultas por cada 5 ligas); si no, usa lo último guardado."""
+    (3 consultas por cada 5 ligas); si no, usa lo último guardado, si todavía sirve."""
     from src import value_feed
     from src.value_tips import market_strength
 
@@ -600,18 +600,71 @@ def _opciones_con_ventaja(dia_iso: str, solo_colombia: bool, buscar: bool) -> tu
     d = datos[(datos["start_utc"] >= desde) & (datos["start_utc"] < hasta)] if not datos.empty else datos
     if d.empty:
         return [], "", aviso or ("Todavía no hay cuotas de las dos casas para comparar en los partidos de ese día." if buscar else "")
+    vigentes = value_feed.fresh(d, ahora)
+    if vigentes.empty:
+        return [], "", aviso or (f"Las últimas cuotas guardadas son de {format_bogota(str(d['fetched_at'].max()))} y ya no sirven "
+                                 "para saber si hay ventaja. Pulsa el botón para traer las de ahora.")
     tablas = {}
-    for code in d["competition"].unique():  # BWIN, gratis
+    for code in vigentes["competition"].unique() if not solo_colombia else ():  # casas de afuera
         try:
             tablas[code] = load_odds_table(code, ini.astimezone(timezone.utc).strftime(fmt), hasta, False)[0]
         except Exception:
             tablas[code] = []
 
     def otra_casa(r, clave):
-        return value_feed.table_price(tablas, r, clave, solo_colombia)
+        return value_feed.table_price(tablas, r, clave)
 
-    op = value_feed.options(d, desde, hasta, otra_casa, market_strength)
-    return op, str(d["fetched_at"].max()), aviso
+    op = value_feed.options(d, desde, hasta, None if solo_colombia else otra_casa, market_strength, ahora)
+    return op, str(vigentes["fetched_at"].min()), aviso
+
+
+@st.fragment
+def _reemplazos(opciones: list, banca: float, sencillas: bool, hora: str) -> None:
+    """Las apuestas del día y las que siguen, con una columna para escribir lo que paga tu casa: el plan se
+    rehace con esas cuotas (pedido del usuario, 30-dic-2026: ninguna casa pagaba lo sugerido)."""
+    from dataclasses import replace
+
+    from src import bank_plan, value_feed
+
+    lista = bank_plan.shortlist(opciones, sencillas)
+    if not lista:
+        return
+    st.markdown("**¿Tu casa paga otra cosa?**")
+    st.caption("Escribe en **Tu casa paga** la cuota que ves; sirve cualquier casa. Con esas cuotas te digo cuáles valen la pena "
+               "y cuánto apostar. 🟢 ya paga lo suficiente en Rushbet o BWIN · 🟡 le falta poco.")
+    nombre = [value_feed.pick_label(o.market, o.pick, o.home, o.away) for o in lista]
+    tabla = st.data_editor(pd.DataFrame({
+        " ": ["🟢" if o.edge >= bank_plan.MIN_EDGE else "🟡" for o in lista],
+        "Apuesta": nombre, "Partido": [f"{o.home} vs {o.away}" for o in lista],
+        "Hora": [format_bogota(o.start_utc) for o in lista],
+        "Paga al menos": [o.min_odds for o in lista], "Tu casa paga": [""] * len(lista),
+        "La mejor que vi": [f"{o.odds:.2f} {o.house}" for o in lista]}),
+        hide_index=True, width="stretch", height=35 * (len(lista) + 1) + 3, disabled=[" ", "Apuesta", "Partido", "Hora", "Paga al menos", "La mejor que vi"],
+        key=f"tips_reemplazos_{hora}_{sencillas}", column_config={
+            "Paga al menos": st.column_config.NumberColumn(format="%.2f", help="Por debajo de esta cuota no hay ventaja."),
+            # Texto y no número: con el navegador en español, la celda numérica lee 1.72 como 172.
+            "Tu casa paga": st.column_config.TextColumn(help="Con punto o con coma: 1.72 o 1,72.", max_chars=6)})
+    cuotas = pd.to_numeric(tabla["Tu casa paga"].fillna("").astype(str).str.strip().str.replace(",", "."), errors="coerce")
+    suyas = [replace(o, odds=float(q), house="tu casa", link="") for o, q in zip(lista, cuotas) if q > 1]
+    if not suyas:
+        return
+    raras = [o for o in suyas if o.edge > value_feed.MAX_EDGE]
+    if raras:
+        st.warning("Revisa " + ", ".join(f"**{value_feed.pick_label(o.market, o.pick, o.home, o.away)}** ({o.odds:.2f})" for o in raras)
+                   + ": paga demasiado para ser cierto. Puede ser otra línea u otro partido, y no la cuento.")
+    apuestas = bank_plan.plan([o for o in suyas if o not in raras], banca, singles=sencillas)
+    if not apuestas:
+        st.info("**Ninguna de esas cuotas alcanza el mínimo.** Prueba otra de la lista; si ninguna llega, hoy no se apuesta."
+                if not any(o.edge >= bank_plan.MIN_EDGE for o in suyas if o not in raras)
+                else "Hay cuotas que alcanzan, pero con esta banca el monto queda por debajo del mínimo de la casa.")
+        return
+    st.dataframe(pd.DataFrame([{
+        "Apuesta": " + ".join(value_feed.pick_label(l.market, l.pick, l.home, l.away) for l in b.legs),
+        "Partido": " + ".join(f"{l.home} vs {l.away}" for l in b.legs), "Cuota": f"{b.odds:.2f}", "Apostar": _pesos(b.stake),
+        "Recibes": _pesos(b.stake * b.odds), "Gana": f"{100 * b.prob:.0f} de cada 100", "Ventaja": f"{b.edge:+.1%}"}
+        for b in apuestas]), hide_index=True, width="stretch")
+    st.caption(_md(f"Total: {_pesos(sum(b.stake for b in apuestas))}. **Haz estas en lugar de las de arriba**, no además."
+                   + ("" if sencillas else " Un doble solo sirve si las dos cuotas son de la misma casa.")))
 
 
 def _pierna(partido: str, hora: str, pick: str, cuota: str, detalle: str) -> str:
@@ -849,13 +902,14 @@ def _con_precio_justo(combinadas: list, df: pd.DataFrame) -> list:
     """Agrega a cada selección su hora y, si está guardado, el precio justo de Pinnacle."""
     from src import value_feed
 
-    justo = value_feed.fair_lookup(value_feed.load())
+    justo = value_feed.fair_lookup(value_feed.fresh(value_feed.load()))
     filas = {(r.home_team, r.away_team): r for r in df.itertuples()}
     for l in (l for p in combinadas for l in p.legs):
         r = filas.get((l.home_team, l.away_team))
         if r is not None:
             l.start_utc = str(r.utc_date)
-            l.sharp_prob = justo(r.competition, l.home_team, l.away_team, r.utc_date, l.market, l.pick)
+            # Córners y tarjetas: la cuota de 365scores casi nunca es la de BWIN, así que el valor sería falso.
+            l.sharp_prob = None if l.market in value_feed.STATS else justo(r.competition, l.home_team, l.away_team, r.utc_date, l.market, l.pick)
     return combinadas
 
 
@@ -2339,7 +2393,7 @@ with tab_tips:
     # En vivo no depende del botón de análisis.
     sub_90, sub_1t, sub_vivo = st.tabs(["⚽ 90 minutos", "⏱️ 1er tiempo", "🔴 En vivo"])
     with sub_90:
-        from src import bank_plan, oddspapi
+        from src import bank_plan, oddspapi, value_feed
 
         # El plan no depende del análisis pesado de abajo: sale de comparar casas.
         buscar = st.button("🎯 Buscar las apuestas del día", type="primary", key="tips_buscar",
@@ -2347,7 +2401,9 @@ with tab_tips:
                                 "de los partidos, y otra vez cerca del inicio.")
         clave_plan = (fecha_tips.isoformat(), bool(solo_colombia))
         guardado = st.session_state.get("tips_plan_cache")
-        if buscar or not guardado or guardado["clave"] != clave_plan:
+        vencido = bool(guardado and guardado["hora"]) and (
+            datetime.now(timezone.utc) - to_bogota(guardado["hora"]) > pd.Timedelta(hours=value_feed.MAX_FAIR_AGE_HOURS))
+        if buscar or not guardado or guardado["clave"] != clave_plan or vencido:
             with st.spinner("Comparando casas..."):
                 op_, hora_, aviso_ = _opciones_con_ventaja(*clave_plan, buscar=buscar)
             guardado = {"clave": clave_plan, "opciones": op_, "hora": hora_, "aviso": aviso_}
@@ -2361,6 +2417,7 @@ with tab_tips:
                 st.caption("Modo: **sencillas con cuota menor de 2**. Se cambia en ⚙️ Opciones.")
             render_bank_plan(apuestas_plan, float(banca), guardado["hora"],
                              bool(bank_plan.best_per_match(guardado["opciones"], sencillas)))
+            _reemplazos(guardado["opciones"], float(banca), sencillas, guardado["hora"])
             if fecha_tips >= hoy_col:
                 # Con una banca de referencia: el historial es público y la del usuario no debe verse.
                 # Las dos formas, sin importar cuál mira: así se pueden comparar.
@@ -2492,7 +2549,7 @@ with tab_tips:
                 detalle = candidatos.loc[hijos[abierto]] if abierto is not None else candidatos.iloc[0:0]
 
                 from src import value_feed
-                justo_ = value_feed.fair_lookup(value_feed.load())
+                justo_ = value_feed.fair_lookup(value_feed.fresh(value_feed.load()))
                 prob_justa = pd.Series([justo_(r.competition, r.home_team, r.away_team, r.utc_date, r.mercado, r.pick)
                                         for r in candidatos.itertuples()], index=candidatos.index, dtype="float")
 
@@ -2503,6 +2560,7 @@ with tab_tips:
 
                 def _tabla_picks(d: pd.DataFrame, con_flechas: bool) -> pd.DataFrame:
                     cuota_ = pd.Series([estado_tips["manual"].get(pick_id[i]) for i in d.index], index=d.index, dtype="float")
+                    cuota_manual_ = cuota_.notna()
                     cuota_ = cuota_.fillna(pd.to_numeric(d["cuota_auto"], errors="coerce"))
                     return pd.DataFrame({
                         "Partido": d["partido"],
@@ -2523,7 +2581,8 @@ with tab_tips:
                         "Cuota justa": d["cuota_justa"],
                         "Mejor cuota": pd.to_numeric(d["cuota_auto"], errors="coerce").astype(float),
                         "Casa": d["casa"],
-                        "A la larga": ((cuota_ * prob_justa.reindex(d.index) - 1) * 100).round(1),
+                        # Córners y tarjetas, solo con cuota manual: la de 365scores casi nunca es la de BWIN.
+                        "A la larga": ((cuota_.where(~d["mercado"].isin(value_feed.STATS) | cuota_manual_) * prob_justa.reindex(d.index) - 1) * 100).round(1),
                         "Cuota manual": [f"{estado_tips['manual'][pick_id[i]]:.2f}" if pick_id[i] in estado_tips["manual"]
                                          else "✎" for i in d.index],
                         "Qué significa": (d["explicacion"].fillna("") if "explicacion" in d
@@ -2551,7 +2610,8 @@ with tab_tips:
                     "Mejor cuota": st.column_config.NumberColumn(format="%.2f"),
                     "A la larga": st.column_config.NumberColumn(
                         format="%+.1f%%", help="Lo que ganas o pierdes en promedio por peso apostado a esa cuota (la tuya si la "
-                                               "escribiste), contra el precio justo de Pinnacle. Vacío = sin precio para comparar."),
+                                               "escribiste), contra el precio justo de Pinnacle. Vacío = sin precio reciente para comparar; "
+                                               "en córners y tarjetas hace falta escribir tu cuota."),
                     "Cuota manual": st.column_config.Column(
                         help="Clic en esta celda para escribir la cuota de tu casa (aparece una casilla debajo)."),
                 }

@@ -127,8 +127,63 @@ Ganados y perdidos solo cuentan los boletos que se pudieron liquidar. Un año si
 Si la ventaja real fuera la mitad, las dos dan cerca de +5%; si fuera cero, −2%. **Las sencillas no ganan más: aciertan más
 seguido y con rachas malas más cortas.** Las dos se guardan cada día y se comparan en Tips y en Reportes.
 
+> **Actualización del 30 de diciembre de 2026.** Las dos tablas de arriba no incluyen tarjetas ni córners de BWIN, que la app
+> no consultaba. Con ellos (sección siguiente): dobles 174/200, año típico +26%; sencillas 256/138, +23%.
+
 **Combinaciones a ciegas.** Se buscaron 1.588 combinaciones de una a tres apuestas (resultado, goles, ambos marcan, marcador
 exacto) en enero–agosto y se confirmaron en septiembre–diciembre: 30 ganaban en la primera parte y ninguna en la segunda.
+
+## Por qué las casas no pagaban lo sugerido (30-dic-2026)
+
+El usuario buscó las tres apuestas del día y ninguna casa las pagaba. Había dos errores en la app:
+
+1. **Precio justo vencido.** Sin pulsar el botón, la app comparaba la cuota de ahora con el precio de Pinnacle guardado, que podía
+   tener un día o más. Cuotas de 3 horas antes del partido, contra un precio justo de distinta edad:
+
+   | Edad del precio justo | Ventaja que prometía | Valor al cierre | Tenían ventaja de verdad |
+   |---|---|---|---|
+   | Al momento | +3,4% | +3,0% ±0,1 | 100% |
+   | 3 horas | +3,4% | +1,2% ±0,2 | 63% |
+   | 9 horas | +3,8% | −1,8% ±0,2 | 31% |
+   | 21 horas | +4,5% | −3,6% ±0,2 | 17% |
+
+   Ahora un precio con más de 2 horas no se usa.
+2. **BWIN de 365scores no es el BWIN real en tarjetas y córners.** Octubre–diciembre, contra el BWIN de OddsPapi (±1%): coincide en
+   resultado 87%, goles 85%, córners 16% y tarjetas 11%. Cuando 365scores mostraba ventaja en tarjetas, BWIN la pagaba en 20% de los
+   casos; en córners, en 9%. Ahora BWIN sale de OddsPapi: 3 consultas por cada 5 ligas en vez de 2.
+
+**Cuánto dura una ventaja.** Vista 3 horas antes, la casa sigue pagando el mínimo: a los 30 minutos 91%, a la hora y media 79%, a las
+2 horas 73%, a las 2 horas y media 63%.
+
+**Más opciones.** Regla escrita antes de mirar: cuota tomada 30 minutos después, valor al cierre menos 1,65 errores por encima de
+cero en enero–agosto y en septiembre–diciembre, con 50 apuestas o más en cada parte.
+
+| Grupo | Enero–agosto | Septiembre–diciembre | ¿Pasa? |
+|---|---|---|---|
+| Puestos 1 a 3 del día | +4,5% ±0,3 (346) | +4,3% ±0,3 (207) | Sí |
+| Puestos 4 a 6 | +2,0% ±0,4 (157) | +2,2% ±0,3 (158) | Sí |
+| Puestos 7 a 10 | +2,6% ±0,5 (90) | +1,6% ±0,4 (135) | Sí |
+| Segunda opción del mismo partido, en otro mercado | +3,6% ±0,4 (267) | +1,2% ±0,5 (137) | Sí |
+| Doble con las mejores del día | +8,3% ±0,7 (210) | +5,9% ±0,4 (230) | Sí |
+| Triple | +13,6% ±1,3 (102) | +8,7% ±0,8 (132) | Sí |
+
+De ahí sale la lista "¿Tu casa paga otra cosa?". Los dobles y triples no crean ventaja: suman la de sus selecciones, y si una ya no
+paga, se cae toda la combinada. Con las mismas selecciones, la banca crece más y con menos sobresaltos por separado.
+
+**El plan con BWIN real, día por día** (una revisión 3 horas antes, 2026):
+
+| Forma | Boletos | Ganados / perdidos | Valor al cierre | Resultado real |
+|---|---|---|---|---|
+| Con dobles | 498 | 192 / 206 | +5,2% ±0,3 | +3,7% ±5,7 |
+| Sencillas con cuota menor de 2 | 467 | 244 / 137 | +3,9% ±0,2 | +1,7% ±3,9 |
+
+| Año simulado | Ventaja medida | La mitad | Cero |
+|---|---|---|---|
+| Con dobles | +26% (78% en ganancia) | +9% (63%) | −5% (43%) |
+| Sencillas con cuota menor de 2 | +23% (81%) | +8% (64%) | −3% (45%) |
+
+El resultado real sigue sin demostrar la ventaja por sí solo. Los boletos guardados antes del 30 de diciembre con tarjetas o córners de
+BWIN usaron cuotas de 365scores: su ganancia puede estar inflada.
 
 ## Ligas para días con pocos partidos (24-dic-2026)
 

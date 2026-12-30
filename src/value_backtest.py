@@ -167,14 +167,13 @@ def _league_days(ruta: Path, since: str, review: int) -> list[tuple[str, str, li
         return []
     catalog = value_feed._catalog()
     return [(to_bogota(m["kickoff"][:19] + "Z").date().isoformat(), liga,
-             [r for r in detections(m, catalog, {review: CHECKS[review]})
-              if not (r["casa"] == "BWIN" and r["mercado"] in ("Corners", "Tarjetas"))])
+             detections(m, catalog, {review: CHECKS[review]}))
             for m in _read(ruta) if m["kickoff"] >= since and not wrong_match(m, catalog)]
 
 
 @lru_cache(maxsize=1)
 def _days(since: str = "", review: int = 180) -> dict[str, list[dict]]:
-    """{día: opciones con ventaja} como las ve la app: las ligas que cubre y sin córners ni tarjetas de BWIN."""
+    """{día: opciones con ventaja} como las ve la app: solo las ligas que cubre."""
     rutas, dias = sorted(DATA_DIR.glob("prepartido_*.jsonl.xz")), {}
     with ProcessPoolExecutor(4) as ex:  # una liga por proceso: tarda ~2 minutos en vez de 4
         for filas in ex.map(_league_days, rutas, [since] * len(rutas), [review] * len(rutas)):

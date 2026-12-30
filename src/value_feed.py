@@ -1,5 +1,5 @@
 """
-Cuotas con ventaja real: lo que paga Rushbet contra el precio justo de Pinnacle
+Cuotas con ventaja real: lo que pagan Rushbet y BWIN contra el precio justo de Pinnacle
 (dic-2026, pedido del usuario: "generar ganancia a largo plazo").
 
 Pinnacle es la casa de margen bajo y límites altos cuyas cuotas mejor aciertan la
@@ -27,8 +27,11 @@ from . import config
 from .oddspapi_data import OddsPapiError, get
 
 PATH = config.ROOT_DIR / "data" / "tracking" / "value_feed.csv.gz"
-SHARP, SOFT = "pinnacle", "rushbet.co"
-SOFT_NAME = "Rushbet"
+SHARP = "pinnacle"
+# BWIN también sale de aquí (30-dic-2026) y no de 365scores: sus tarjetas y córners de 365scores solo coinciden
+# con los de BWIN en 11% y 16% de los casos, y cuando parecían tener ventaja, BWIN casi nunca la pagaba.
+BOOKS = {"rushbet.co": "Rushbet", "bwin": "BWIN"}
+STATS = ("Corners", "Tarjetas")
 # Código del proyecto -> torneo de OddsPapi.
 TOURNAMENTS = {"PL": 17, "PD": 8, "SA": 23, "BL1": 35, "FL1": 34, "PPL": 238, "CL": 7, "EL": 679, "ECL": 34480,
                "COL": 241, "NT": 23755, "CDR": 329, "FAC": 19, "EFL": 21, "CIT": 328, "DFB": 217, "CDF": 335}
@@ -41,6 +44,9 @@ FEW_MATCHES = 10
 MAX_EXTRA = 5  # una consulta más por casa: las que tengan más partidos ese día
 PER_CALL = 5  # torneos por consulta (límite del API)
 MAX_AGE_HOURS = 3.0
+# Con más horas, el precio justo ya no sirve para comparar. Cuotas de 3 horas antes del partido contra el precio
+# justo de 0, 3, 9 y 21 horas atrás: valor al cierre +3.0%, +1.2%, -1.8% y -3.6% (docs/plan_de_banca.md).
+MAX_FAIR_AGE_HOURS = 2.0
 QUOTA_RESERVE = 10  # consultas del mes que no se tocan
 HORIZON_DAYS = 8  # días hacia adelante que se guardan (el archivo crece con cada uno)
 MAX_SHARP_MARGIN = 0.085  # con más margen, quitarlo deja un precio justo poco fiable
@@ -54,7 +60,7 @@ MARKETS = {"Full Time Result": "Resultado", "Double Chance Full Time": "Doble op
            "Corners - Over Under Full Time": "Corners", "Bookings - Over Under Full Time": "Tarjetas"}
 TOTALS = ("Goles", "Corners", "Tarjetas")  # mercados de más/menos
 COLUMNS = ["fetched_at", "competition", "fixture", "start_utc", "home_team", "away_team", "market", "line", "side",
-           "prob", "odds", "edge", "link", "odds_seen_at"]
+           "prob", "odds", "edge", "link", "odds_seen_at", "house"]
 
 
 def quota() -> tuple[int, int] | None:
@@ -127,8 +133,8 @@ def _line(market: str, m: dict) -> float | None:
 
 
 def rows(sharp: list[dict], soft: list[dict], catalog: dict[int, dict], competition_of: dict[int, str],
-         fetched_at: str) -> list[dict]:
-    """Una fila por opción que ofrecen las dos casas, con su ventaja (positiva o no)."""
+         fetched_at: str, book: str = "rushbet.co") -> list[dict]:
+    """Una fila por opción que ofrecen Pinnacle y `book`, con su ventaja (positiva o no)."""
     ref = {f["fixtureId"]: f for f in sharp}
     filas = []
     for f in soft:
@@ -136,7 +142,7 @@ def rows(sharp: list[dict], soft: list[dict], catalog: dict[int, dict], competit
         if not s:
             continue
         justas = fair_table(_prices(s, SHARP), catalog)
-        for mid, precios in _prices(f, SOFT).items():
+        for mid, precios in _prices(f, book).items():
             m = catalog.get(mid)
             nombre = MARKETS.get(m["marketName"]) if m else None
             if not nombre:
@@ -152,7 +158,8 @@ def rows(sharp: list[dict], soft: list[dict], catalog: dict[int, dict], competit
                               "home_team": f.get("participant1Name"), "away_team": f.get("participant2Name"),
                               "market": nombre, "line": clave[1], "side": clave[2], "prob": round(p, 5),
                               "odds": float(x["price"]), "edge": round(x["price"] * p - 1, 5),
-                              "link": _event_link(x.get("betslip")), "odds_seen_at": str(x.get("changedAt") or "")[:19]})
+                              "link": _event_link(x.get("betslip")), "odds_seen_at": str(x.get("changedAt") or "")[:19],
+                              "house": BOOKS[book]})
     return filas
 
 
@@ -184,9 +191,15 @@ def _catalog() -> dict[int, dict]:
 def load() -> pd.DataFrame:
     """Última respuesta guardada de cada liga (todas las opciones, con o sin ventaja)."""
     try:
-        return pd.read_csv(PATH)
+        return pd.read_csv(PATH).reindex(columns=COLUMNS)
     except (OSError, ValueError):
         return pd.DataFrame(columns=COLUMNS)
+
+
+def fresh(df: pd.DataFrame, ahora: datetime | None = None) -> pd.DataFrame:
+    """Solo las filas cuyo precio justo todavía sirve (MAX_FAIR_AGE_HOURS)."""
+    limite = (ahora or datetime.now(timezone.utc)) - timedelta(hours=MAX_FAIR_AGE_HOURS)
+    return df[df["fetched_at"].astype(str) >= limite.strftime("%Y-%m-%dT%H:%M:%SZ")]
 
 
 def _save(df: pd.DataFrame) -> None:
@@ -233,7 +246,7 @@ def stale(codes: list[str], df: pd.DataFrame, ahora: datetime, max_age_h: float 
 
 def refresh(codes: list[str], max_age_h: float = MAX_AGE_HOURS, ahora: datetime | None = None,
             reserve: int = QUOTA_RESERVE) -> tuple[pd.DataFrame, str]:
-    """(cuotas guardadas, aviso). Gasta 2 consultas por cada 5 ligas vencidas, nunca por debajo
+    """(cuotas guardadas, aviso). Gasta 3 consultas por cada 5 ligas vencidas, nunca por debajo
     de la reserva. Si el servicio falla, devuelve lo que había: Tips no debe caerse por esto."""
     ahora = ahora or datetime.now(timezone.utc)
     df = load()
@@ -244,7 +257,7 @@ def refresh(codes: list[str], max_age_h: float = MAX_AGE_HOURS, ahora: datetime 
     if q is None:
         return df, "No se pudo consultar OddsPapi: se usan las últimas cuotas guardadas."
     grupos = [faltan[i:i + PER_CALL] for i in range(0, len(faltan), PER_CALL)]
-    if q[0] + 2 * len(grupos) > q[1] - reserve:
+    if q[0] + (1 + len(BOOKS)) * len(grupos) > q[1] - reserve:
         return df, f"Se acabaron las consultas de OddsPapi de este mes ({q[0]} de {q[1]})."
     sello, nuevas, codigo = ahora.strftime("%Y-%m-%dT%H:%M:%SZ"), [], {t: c for c, t in TOURNAMENTS.items()}
     try:
@@ -252,7 +265,7 @@ def refresh(codes: list[str], max_age_h: float = MAX_AGE_HOURS, ahora: datetime 
         for g in grupos:
             ids = ",".join(str(TOURNAMENTS[c]) for c in g)
             resp = []
-            for casa in (SHARP, SOFT):
+            for casa in (SHARP, *BOOKS):
                 try:
                     resp.append(get("/odds-by-tournaments", bookmaker=casa, tournamentIds=ids))
                 except OddsPapiError as e:
@@ -264,13 +277,15 @@ def refresh(codes: list[str], max_age_h: float = MAX_AGE_HOURS, ahora: datetime 
                 f["participant1Name"] = nombres.get(int(f["participant1Id"]))
                 f["participant2Name"] = nombres.get(int(f["participant2Id"]))
             # Además, una fila vacía por liga: marca que ya se consultó aunque no traiga cuotas.
-            nuevas += rows(resp[0], resp[1], catalogo, codigo, sello) + [{"fetched_at": sello, "competition": c} for c in g]
+            for casa, r in zip(BOOKS, resp[1:]):
+                nuevas += rows(resp[0], r, catalogo, codigo, sello, casa)
+            nuevas += [{"fetched_at": sello, "competition": c} for c in g]
     except OddsPapiError as e:
         if not nuevas:
             return df, f"OddsPapi falló ({str(e)[:80]}): se usan las últimas cuotas guardadas."
     n = pd.DataFrame(nuevas, columns=COLUMNS)
     limite = (ahora + timedelta(days=HORIZON_DAYS)).strftime("%Y-%m-%dT%H:%M:%SZ")
-    n = n[n["start_utc"].isna() | (n["start_utc"] <= limite)]
+    n = n[n["start_utc"].isna() | (n["start_utc"].astype(str) <= limite)]
     viejas = df[~df["competition"].isin(set(n["competition"]))]
     df = pd.concat([viejas, n], ignore_index=True) if len(viejas) else n.reset_index(drop=True)
     _save(df)
@@ -279,7 +294,7 @@ def refresh(codes: list[str], max_age_h: float = MAX_AGE_HOURS, ahora: datetime 
 
 # --- De cuotas a selecciones apostables -------------------------------------------------
 
-# (mercado, lado) -> clave de odds_api.PRICE_KEYS, para comparar también con BWIN (365scores)
+# (mercado, lado) -> clave de odds_api.PRICE_KEYS, para comparar también con las casas de afuera
 _PRICE_KEY = {("Resultado", "home"): "home", ("Resultado", "draw"): "draw", ("Resultado", "away"): "away",
               ("Doble oportunidad", "1x"): "dc_1x", ("Doble oportunidad", "x2"): "dc_x2",
               ("Ambos anotan", "yes"): "btts_yes", ("Ambos anotan", "no"): "btts_no"}
@@ -293,21 +308,16 @@ def price_key(market: str, side: str, line) -> str | None:
     return _PRICE_KEY.get((market, side))
 
 
-def table_price(tables: dict, r, key: str, only_colombia: bool = True) -> tuple[float, str] | None:
-    """(cuota, casa) de la misma selección en las tablas de 365scores ({liga: filas}). De córners y
-    tarjetas solo traen la línea principal: si es otra, no hay cuota que comparar."""
+def table_price(tables: dict, r, key: str) -> tuple[float, str] | None:
+    """(cuota, casa) de la misma selección en odds_api.get_odds_table ({liga: filas}), para las casas que no
+    operan en Colombia. Sin BWIN ni córners ni tarjetas: ver BOOKS."""
     from .odds_api import find_event, row_price
 
-    ev = find_event(tables.get(r.competition) or [], r.home_team, r.away_team, r.start_utc)
-    if not ev:
+    if r.market in STATS:
         return None
-    if r.market in ("Corners", "Tarjetas"):
-        try:
-            if float(ev.get(f"{key.split('_')[0]}_line")) != float(r.line):
-                return None
-        except (TypeError, ValueError):
-            return None
-    return row_price(ev, key, only_colombia=only_colombia)
+    ev = find_event(tables.get(r.competition) or [], r.home_team, r.away_team, r.start_utc)
+    precio = row_price(ev, key, only_colombia=False) if ev else None
+    return None if not precio or "bwin" in precio[1].lower() else precio
 
 
 def log_pick(market: str, side: str, line, home: str, away: str) -> tuple[str, str]:
@@ -343,22 +353,26 @@ def pick_label(market: str, pick: str, home: str, away: str) -> str:
     return f"{pick} (si empatan, te devuelven)" if market == "Empate no válido" else f"{pick} (hándicap asiático)"
 
 
-def options(df: pd.DataFrame, desde: str, hasta: str, other_price=None, strength_of=None) -> list:
+def options(df: pd.DataFrame, desde: str, hasta: str, other_price=None, strength_of=None,
+            ahora: datetime | None = None) -> list:
     """Selecciones (bank_plan.Option) de los partidos que empiezan entre `desde` y `hasta` (UTC),
-    con la mejor cuota entre Rushbet y `other_price(fila, clave) -> (cuota, casa) | None`.
+    con la mejor cuota entre BOOKS y `other_price(fila, clave) -> (cuota, casa) | None`. Descarta las que
+    tienen el precio justo vencido: compararlas con la cuota de ahora inventa ventajas.
     Solo líneas enteras o de medio gol: las de cuarto (2.25) se pagan a medias y confunden."""
     from .bank_plan import Option
 
     if df.empty:
         return []
+    df = fresh(df, ahora)
     d = df[df["start_utc"].notna() & (df["start_utc"] >= desde) & (df["start_utc"] < hasta) & df["home_team"].notna()
            & df["away_team"].notna() & df["competition"].isin(TOURNAMENTS)]  # una liga retirada puede seguir en el archivo
+    d = d.sort_values("odds", ascending=False).drop_duplicates(["fixture", "market", "line", "side"])  # la casa que más paga
     salida = []
     for r in d.itertuples():
         linea = None if pd.isna(r.line) else float(r.line)
         if linea is not None and (linea * 2 != int(linea * 2) or (r.market in TOTALS and linea == int(linea))):
             continue
-        cuota, casa, link = float(r.odds), SOFT_NAME, r.link if isinstance(r.link, str) else ""
+        cuota, casa, link = float(r.odds), r.house, r.link if isinstance(r.link, str) else ""
         clave = price_key(r.market, r.side, linea)
         if other_price and clave:
             otra = other_price(r, clave)
