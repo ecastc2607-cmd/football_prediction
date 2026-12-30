@@ -11219,3 +11219,105 @@ fetched_at,competition,game_id,utc_date,home_team,away_team,side,stat_id,group,n
 2026-12-30T16:30:37Z,PL,4741930,2026-12-30T19:30:00Z,Coventry,Brentford,away,171,2,Saques de Esquina,4.3,Últimos 20 partidos
 2026-12-30T16:30:37Z,PL,4741930,2026-12-30T19:30:00Z,Coventry,Brentford,away,174,2,Tarjetas,1.75,Últimos 20 partidos
 2026-12-30T16:30:37Z,PL,4741930,2026-12-30T19:30:00Z,Coventry,Brentford,away,175,2,Penales convertidos/penales ejecutados,0/1,Últimos 20 partidos
+2026-12-30T17:15:32Z,PL,4741925,2026-12-30T20:15:00Z,Ipswich,Chelsea,home,141,1,Partidos ganados,4 (21%),Últimos 19 partidos
+2026-12-30T17:15:32Z,PL,4741925,2026-12-30T20:15:00Z,Ipswich,Chelsea,home,142,1,Ambos equipos marcaron,12 (63%),Últimos 19 partidos
+2026-12-30T17:15:32Z,PL,4741925,2026-12-30T20:15:00Z,Ipswich,Chelsea,home,143,1,Más de 2.5 goles,13 (68%),Últimos 19 partidos
+2026-12-30T17:15:32Z,PL,4741925,2026-12-30T20:15:00Z,Ipswich,Chelsea,home,144,1,Marcó primero,4 (21%),Últimos 19 partidos
+2026-12-30T17:15:32Z,PL,4741925,2026-12-30T20:15:00Z,Ipswich,Chelsea,home,146,1,Recibió gol primero,14 (74%),Últimos 19 partidos
+2026-12-30T17:15:32Z,PL,4741925,2026-12-30T20:15:00Z,Ipswich,Chelsea,home,148,1,Empató o Ganó,8 (42%),Últimos 19 partidos
+2026-12-30T17:15:32Z,PL,4741925,2026-12-30T20:15:00Z,Ipswich,Chelsea,home,149,1,Vencedor al entretiempo,2 (11%),Últimos 19 partidos
+2026-12-30T17:15:32Z,PL,4741925,2026-12-30T20:15:00Z,Ipswich,Chelsea,home,150,1,Valla invicta,1 (5%),Últimos 19 partidos
+2026-12-30T17:15:32Z,PL,4741925,2026-12-30T20:15:00Z,Ipswich,Chelsea,home,153,2,Goles convertidos,1.21,Últimos 19 partidos
+2026-12-30T17:15:32Z,PL,4741925,2026-12-30T20:15:00Z,Ipswich,Chelsea,home,156,2,Goles recibidos,2.11,Últimos 19 partidos
+2026-12-30T17:15:32Z,PL,4741925,2026-12-30T20:15:00Z,Ipswich,Chelsea,home,159,2,Goles esperados,1.11,Últimos 19 partidos
+2026-12-30T17:15:32Z,PL,4741925,2026-12-30T20:15:00Z,Ipswich,Chelsea,home,162,2,Goles esperados recibidos,1.88,Últimos 19 partidos
+2026-12-30T17:15:32Z,PL,4741925,2026-12-30T20:15:00Z,Ipswich,Chelsea,home,165,2,Remates,10.79,Últimos 19 partidos
+2026-12-30T17:15:32Z,PL,4741925,2026-12-30T20:15:00Z,Ipswich,Chelsea,home,168,2,Remates al arco,3.63,Últimos 19 partidos
+2026-12-30T17:15:32Z,PL,4741925,2026-12-30T20:15:00Z,Ipswich,Chelsea,home,171,2,Saques de Esquina,3.32,Últimos 19 partidos
+2026-12-30T17:15:32Z,PL,4741925,2026-12-30T20:15:00Z,Ipswich,Chelsea,home,174,2,Tarjetas,2.05,Últimos 19 partidos
+2026-12-30T17:15:32Z,PL,4741925,2026-12-30T20:15:00Z,Ipswich,Chelsea,home,175,2,Penales convertidos/penales ejecutados,2/2,Últimos 19 partidos
+2026-12-30T17:15:32Z,PL,4741925,2026-12-30T20:15:00Z,Ipswich,Chelsea,away,141,1,Partidos ganados,10 (50%),Últimos 20 partidos
+2026-12-30T17:15:32Z,PL,4741925,2026-12-30T20:15:00Z,Ipswich,Chelsea,away,142,1,Ambos equipos marcaron,12 (60%),Últimos 20 partidos
+2026-12-30T17:15:32Z,PL,4741925,2026-12-30T20:15:00Z,Ipswich,Chelsea,away,143,1,Más de 2.5 goles,13 (65%),Últimos 20 partidos
+2026-12-30T17:15:32Z,PL,4741925,2026-12-30T20:15:00Z,Ipswich,Chelsea,away,144,1,Marcó primero,13 (65%),Últimos 20 partidos
+2026-12-30T17:15:32Z,PL,4741925,2026-12-30T20:15:00Z,Ipswich,Chelsea,away,146,1,Recibió gol primero,7 (35%),Últimos 20 partidos
+2026-12-30T17:15:32Z,PL,4741925,2026-12-30T20:15:00Z,Ipswich,Chelsea,away,148,1,Empató o Ganó,13 (65%),Últimos 20 partidos
+2026-12-30T17:15:32Z,PL,4741925,2026-12-30T20:15:00Z,Ipswich,Chelsea,away,149,1,Vencedor al entretiempo,6 (30%),Últimos 20 partidos
+2026-12-30T17:15:32Z,PL,4741925,2026-12-30T20:15:00Z,Ipswich,Chelsea,away,150,1,Valla invicta,4 (20%),Últimos 20 partidos
+2026-12-30T17:15:32Z,PL,4741925,2026-12-30T20:15:00Z,Ipswich,Chelsea,away,153,2,Goles convertidos,2.1,Últimos 20 partidos
+2026-12-30T17:15:32Z,PL,4741925,2026-12-30T20:15:00Z,Ipswich,Chelsea,away,156,2,Goles recibidos,1.7,Últimos 20 partidos
+2026-12-30T17:15:32Z,PL,4741925,2026-12-30T20:15:00Z,Ipswich,Chelsea,away,159,2,Goles esperados,1.52,Últimos 20 partidos
+2026-12-30T17:15:32Z,PL,4741925,2026-12-30T20:15:00Z,Ipswich,Chelsea,away,162,2,Goles esperados recibidos,1.58,Últimos 20 partidos
+2026-12-30T17:15:32Z,PL,4741925,2026-12-30T20:15:00Z,Ipswich,Chelsea,away,165,2,Remates,14.8,Últimos 20 partidos
+2026-12-30T17:15:32Z,PL,4741925,2026-12-30T20:15:00Z,Ipswich,Chelsea,away,168,2,Remates al arco,5.65,Últimos 20 partidos
+2026-12-30T17:15:32Z,PL,4741925,2026-12-30T20:15:00Z,Ipswich,Chelsea,away,171,2,Saques de Esquina,5.5,Últimos 20 partidos
+2026-12-30T17:15:32Z,PL,4741925,2026-12-30T20:15:00Z,Ipswich,Chelsea,away,174,2,Tarjetas,2.15,Últimos 20 partidos
+2026-12-30T17:15:32Z,PL,4741925,2026-12-30T20:15:00Z,Ipswich,Chelsea,away,175,2,Penales convertidos/penales ejecutados,3/3,Últimos 20 partidos
+2026-12-30T17:15:32Z,PL,4741931,2026-12-30T20:15:00Z,Aston Villa,Liverpool,home,141,1,Partidos ganados,9 (38%),Últimos 24 partidos
+2026-12-30T17:15:32Z,PL,4741931,2026-12-30T20:15:00Z,Aston Villa,Liverpool,home,142,1,Ambos equipos marcaron,13 (54%),Últimos 24 partidos
+2026-12-30T17:15:32Z,PL,4741931,2026-12-30T20:15:00Z,Aston Villa,Liverpool,home,143,1,Más de 2.5 goles,16 (67%),Últimos 24 partidos
+2026-12-30T17:15:32Z,PL,4741931,2026-12-30T20:15:00Z,Aston Villa,Liverpool,home,144,1,Marcó primero,12/24 (50%),Últimos 24 partidos
+2026-12-30T17:15:32Z,PL,4741931,2026-12-30T20:15:00Z,Aston Villa,Liverpool,home,146,1,Recibió gol primero,10/24 (42%),Últimos 24 partidos
+2026-12-30T17:15:32Z,PL,4741931,2026-12-30T20:15:00Z,Aston Villa,Liverpool,home,148,1,Empató o Ganó,17 (71%),Últimos 24 partidos
+2026-12-30T17:15:32Z,PL,4741931,2026-12-30T20:15:00Z,Aston Villa,Liverpool,home,149,1,Vencedor al entretiempo,11 (46%),Últimos 24 partidos
+2026-12-30T17:15:32Z,PL,4741931,2026-12-30T20:15:00Z,Aston Villa,Liverpool,home,150,1,Valla invicta,6 (25%),Últimos 24 partidos
+2026-12-30T17:15:32Z,PL,4741931,2026-12-30T20:15:00Z,Aston Villa,Liverpool,home,153,2,Goles convertidos,1.83,Últimos 24 partidos
+2026-12-30T17:15:32Z,PL,4741931,2026-12-30T20:15:00Z,Aston Villa,Liverpool,home,156,2,Goles recibidos,1.46,Últimos 24 partidos
+2026-12-30T17:15:32Z,PL,4741931,2026-12-30T20:15:00Z,Aston Villa,Liverpool,home,159,2,Goles esperados,1.65,Últimos 24 partidos
+2026-12-30T17:15:32Z,PL,4741931,2026-12-30T20:15:00Z,Aston Villa,Liverpool,home,162,2,Goles esperados recibidos,1.42,Últimos 24 partidos
+2026-12-30T17:15:32Z,PL,4741931,2026-12-30T20:15:00Z,Aston Villa,Liverpool,home,165,2,Remates,14.38,Últimos 24 partidos
+2026-12-30T17:15:32Z,PL,4741931,2026-12-30T20:15:00Z,Aston Villa,Liverpool,home,168,2,Remates al arco,5,Últimos 24 partidos
+2026-12-30T17:15:32Z,PL,4741931,2026-12-30T20:15:00Z,Aston Villa,Liverpool,home,171,2,Saques de Esquina,4.92,Últimos 24 partidos
+2026-12-30T17:15:32Z,PL,4741931,2026-12-30T20:15:00Z,Aston Villa,Liverpool,home,174,2,Tarjetas,2.42,Últimos 24 partidos
+2026-12-30T17:15:32Z,PL,4741931,2026-12-30T20:15:00Z,Aston Villa,Liverpool,home,175,2,Penales convertidos/penales ejecutados,3/4,Últimos 24 partidos
+2026-12-30T17:15:32Z,PL,4741931,2026-12-30T20:15:00Z,Aston Villa,Liverpool,away,141,1,Partidos ganados,13 (52%),Últimos 25 partidos
+2026-12-30T17:15:32Z,PL,4741931,2026-12-30T20:15:00Z,Aston Villa,Liverpool,away,142,1,Ambos equipos marcaron,15 (60%),Últimos 25 partidos
+2026-12-30T17:15:32Z,PL,4741931,2026-12-30T20:15:00Z,Aston Villa,Liverpool,away,143,1,Más de 2.5 goles,16 (64%),Últimos 25 partidos
+2026-12-30T17:15:32Z,PL,4741931,2026-12-30T20:15:00Z,Aston Villa,Liverpool,away,144,1,Marcó primero,15/24 (62%),Últimos 25 partidos
+2026-12-30T17:15:32Z,PL,4741931,2026-12-30T20:15:00Z,Aston Villa,Liverpool,away,146,1,Recibió gol primero,7/24 (29%),Últimos 25 partidos
+2026-12-30T17:15:32Z,PL,4741931,2026-12-30T20:15:00Z,Aston Villa,Liverpool,away,148,1,Empató o Ganó,20 (80%),Últimos 25 partidos
+2026-12-30T17:15:32Z,PL,4741931,2026-12-30T20:15:00Z,Aston Villa,Liverpool,away,149,1,Vencedor al entretiempo,10 (40%),Últimos 25 partidos
+2026-12-30T17:15:32Z,PL,4741931,2026-12-30T20:15:00Z,Aston Villa,Liverpool,away,150,1,Valla invicta,7 (28%),Últimos 25 partidos
+2026-12-30T17:15:32Z,PL,4741931,2026-12-30T20:15:00Z,Aston Villa,Liverpool,away,153,2,Goles convertidos,2,Últimos 25 partidos
+2026-12-30T17:15:32Z,PL,4741931,2026-12-30T20:15:00Z,Aston Villa,Liverpool,away,156,2,Goles recibidos,1.32,Últimos 25 partidos
+2026-12-30T17:15:32Z,PL,4741931,2026-12-30T20:15:00Z,Aston Villa,Liverpool,away,159,2,Goles esperados,1.86,Últimos 25 partidos
+2026-12-30T17:15:32Z,PL,4741931,2026-12-30T20:15:00Z,Aston Villa,Liverpool,away,162,2,Goles esperados recibidos,1.42,Últimos 25 partidos
+2026-12-30T17:15:32Z,PL,4741931,2026-12-30T20:15:00Z,Aston Villa,Liverpool,away,165,2,Remates,17.68,Últimos 25 partidos
+2026-12-30T17:15:32Z,PL,4741931,2026-12-30T20:15:00Z,Aston Villa,Liverpool,away,168,2,Remates al arco,5.6,Últimos 25 partidos
+2026-12-30T17:15:32Z,PL,4741931,2026-12-30T20:15:00Z,Aston Villa,Liverpool,away,171,2,Saques de Esquina,6.56,Últimos 25 partidos
+2026-12-30T17:15:32Z,PL,4741931,2026-12-30T20:15:00Z,Aston Villa,Liverpool,away,174,2,Tarjetas,1.96,Últimos 25 partidos
+2026-12-30T17:15:32Z,PL,4741931,2026-12-30T20:15:00Z,Aston Villa,Liverpool,away,175,2,Penales convertidos/penales ejecutados,2/2,Últimos 25 partidos
+2026-12-30T17:15:32Z,PPL,4757243,2026-12-30T20:15:00Z,Estoril,Alverca,home,141,1,Partidos ganados,1 (6%),Últimos 16 partidos
+2026-12-30T17:15:32Z,PPL,4757243,2026-12-30T20:15:00Z,Estoril,Alverca,home,142,1,Ambos equipos marcaron,9 (56%),Últimos 16 partidos
+2026-12-30T17:15:32Z,PPL,4757243,2026-12-30T20:15:00Z,Estoril,Alverca,home,143,1,Más de 2.5 goles,8 (50%),Últimos 16 partidos
+2026-12-30T17:15:32Z,PPL,4757243,2026-12-30T20:15:00Z,Estoril,Alverca,home,144,1,Marcó primero,3 (19%),Últimos 16 partidos
+2026-12-30T17:15:32Z,PPL,4757243,2026-12-30T20:15:00Z,Estoril,Alverca,home,146,1,Recibió gol primero,11 (69%),Últimos 16 partidos
+2026-12-30T17:15:32Z,PPL,4757243,2026-12-30T20:15:00Z,Estoril,Alverca,home,148,1,Empató o Ganó,5 (31%),Últimos 16 partidos
+2026-12-30T17:15:32Z,PPL,4757243,2026-12-30T20:15:00Z,Estoril,Alverca,home,149,1,Vencedor al entretiempo,2 (12%),Últimos 16 partidos
+2026-12-30T17:15:32Z,PPL,4757243,2026-12-30T20:15:00Z,Estoril,Alverca,home,150,1,Valla invicta,3 (19%),Últimos 16 partidos
+2026-12-30T17:15:32Z,PPL,4757243,2026-12-30T20:15:00Z,Estoril,Alverca,home,153,2,Goles convertidos,0.75,Últimos 16 partidos
+2026-12-30T17:15:32Z,PPL,4757243,2026-12-30T20:15:00Z,Estoril,Alverca,home,156,2,Goles recibidos,1.88,Últimos 16 partidos
+2026-12-30T17:15:32Z,PPL,4757243,2026-12-30T20:15:00Z,Estoril,Alverca,home,159,2,Goles esperados,0.98,Últimos 16 partidos
+2026-12-30T17:15:32Z,PPL,4757243,2026-12-30T20:15:00Z,Estoril,Alverca,home,162,2,Goles esperados recibidos,1.6,Últimos 16 partidos
+2026-12-30T17:15:32Z,PPL,4757243,2026-12-30T20:15:00Z,Estoril,Alverca,home,165,2,Remates,11.6,Últimos 16 partidos
+2026-12-30T17:15:32Z,PPL,4757243,2026-12-30T20:15:00Z,Estoril,Alverca,home,168,2,Remates al arco,4.07,Últimos 16 partidos
+2026-12-30T17:15:32Z,PPL,4757243,2026-12-30T20:15:00Z,Estoril,Alverca,home,171,2,Saques de Esquina,4.47,Últimos 16 partidos
+2026-12-30T17:15:32Z,PPL,4757243,2026-12-30T20:15:00Z,Estoril,Alverca,home,174,2,Tarjetas,2.27,Últimos 16 partidos
+2026-12-30T17:15:32Z,PPL,4757243,2026-12-30T20:15:00Z,Estoril,Alverca,home,175,2,Penales convertidos/penales ejecutados,1/1,Últimos 16 partidos
+2026-12-30T17:15:32Z,PPL,4757243,2026-12-30T20:15:00Z,Estoril,Alverca,away,141,1,Partidos ganados,5 (31%),Últimos 16 partidos
+2026-12-30T17:15:32Z,PPL,4757243,2026-12-30T20:15:00Z,Estoril,Alverca,away,142,1,Ambos equipos marcaron,10 (62%),Últimos 16 partidos
+2026-12-30T17:15:32Z,PPL,4757243,2026-12-30T20:15:00Z,Estoril,Alverca,away,143,1,Más de 2.5 goles,8 (50%),Últimos 16 partidos
+2026-12-30T17:15:32Z,PPL,4757243,2026-12-30T20:15:00Z,Estoril,Alverca,away,144,1,Marcó primero,7 (44%),Últimos 16 partidos
+2026-12-30T17:15:32Z,PPL,4757243,2026-12-30T20:15:00Z,Estoril,Alverca,away,146,1,Recibió gol primero,8 (50%),Últimos 16 partidos
+2026-12-30T17:15:32Z,PPL,4757243,2026-12-30T20:15:00Z,Estoril,Alverca,away,148,1,Empató o Ganó,9 (56%),Últimos 16 partidos
+2026-12-30T17:15:32Z,PPL,4757243,2026-12-30T20:15:00Z,Estoril,Alverca,away,149,1,Vencedor al entretiempo,5 (31%),Últimos 16 partidos
+2026-12-30T17:15:32Z,PPL,4757243,2026-12-30T20:15:00Z,Estoril,Alverca,away,150,1,Valla invicta,2 (12%),Últimos 16 partidos
+2026-12-30T17:15:32Z,PPL,4757243,2026-12-30T20:15:00Z,Estoril,Alverca,away,153,2,Goles convertidos,1.31,Últimos 16 partidos
+2026-12-30T17:15:32Z,PPL,4757243,2026-12-30T20:15:00Z,Estoril,Alverca,away,156,2,Goles recibidos,1.31,Últimos 16 partidos
+2026-12-30T17:15:32Z,PPL,4757243,2026-12-30T20:15:00Z,Estoril,Alverca,away,159,2,Goles esperados,1.32,Últimos 16 partidos
+2026-12-30T17:15:32Z,PPL,4757243,2026-12-30T20:15:00Z,Estoril,Alverca,away,162,2,Goles esperados recibidos,1.36,Últimos 16 partidos
+2026-12-30T17:15:32Z,PPL,4757243,2026-12-30T20:15:00Z,Estoril,Alverca,away,165,2,Remates,12.27,Últimos 16 partidos
+2026-12-30T17:15:32Z,PPL,4757243,2026-12-30T20:15:00Z,Estoril,Alverca,away,168,2,Remates al arco,4,Últimos 16 partidos
+2026-12-30T17:15:32Z,PPL,4757243,2026-12-30T20:15:00Z,Estoril,Alverca,away,171,2,Saques de Esquina,4.4,Últimos 16 partidos
+2026-12-30T17:15:32Z,PPL,4757243,2026-12-30T20:15:00Z,Estoril,Alverca,away,174,2,Tarjetas,2.47,Últimos 16 partidos
+2026-12-30T17:15:32Z,PPL,4757243,2026-12-30T20:15:00Z,Estoril,Alverca,away,175,2,Penales convertidos/penales ejecutados,2/2,Últimos 16 partidos
