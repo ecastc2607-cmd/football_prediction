@@ -4371,10 +4371,17 @@ def _prueba_contraoferta(p: dict, gid: int, matriz, cat: dict, lineas: pd.DataFr
         st.info("Elige dos apuestas distintas.")
         return
     r = ba.cover_test(matriz, cat, elegidas, cuotas, float(plata))
-    st.dataframe(pd.DataFrame({
-        "": ["Oferta", "Contraoferta"], "Apuesta": elegidas, "Cuota": [f"{q:.2f}" for q in cuotas],
-        "Apostar": [_pesos(s) for s in r.stakes], "Cobras": [_pesos(s * q) for s, q in zip(r.stakes, cuotas)]}),
-        hide_index=True, width="stretch")
+    puesto = sum(r.stakes)
+    filas = [{"": n, "Apuesta": e, "Cuota": f"{q:.2f}", "Apostar": _pesos(s), "Cobras": _pesos(s * q),
+              "Ganancia esperada": _pesos(s * q - puesto)}
+             for n, e, q, s in zip(("Oferta", "Contraoferta"), elegidas, cuotas, r.stakes)]
+    if not r.uncovered.empty and r.net > 0:
+        filas.append({"": "Si falla", "Apuesta": "Marcadores por fuera", "Cuota": "-", "Apostar": "-", "Cobras": "-",
+                      "Ganancia esperada": _pesos(float(r.uncovered["neto"].min()))})
+    st.dataframe(pd.DataFrame(filas), hide_index=True, width="stretch", column_config={
+        "Ganancia esperada": st.column_config.TextColumn(
+            help="Lo que te queda si sale solo esa apuesta: lo que cobras menos lo apostado en las dos. Cambia con la plata total. "
+                 "No es el promedio a la larga: ese es \"Resultado promedio\".")})
     if r.net <= 0:
         st.error(_md(f"**Pierdes plata aunque aciertes** ({_pesos(r.net)} en el mejor caso): con estas cuotas, ganar una no "
                      "alcanza a cubrir lo apostado en las dos."))
