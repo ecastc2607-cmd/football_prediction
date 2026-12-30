@@ -185,6 +185,27 @@ paga, se cae toda la combinada. Con las mismas selecciones, la banca crece más 
 El resultado real sigue sin demostrar la ventaja por sí solo. Los boletos guardados antes del 30 de diciembre con tarjetas o córners de
 BWIN usaron cuotas de 365scores: su ganancia puede estar inflada.
 
+## BetPlay en lugar de Rushbet (30-dic-2026, medido y sin aplicar)
+
+Datos: `data/external/oddspapi/betplay_muestra.jsonl.xz`, 700 partidos de septiembre–diciembre, uno por línea: `fixtureId`, `liga`,
+`kickoff`, `muestra` y `odds` (`mercado:opción` → cuota en cada minuto de `GRID`, de `src/oddspapi_data.py`). Se cruza por `fixtureId`
+con `prepartido_*.jsonl.xz`, que trae Pinnacle, Rushbet y BWIN.
+
+Cuota tomada 30 minutos después de una revisión 3 horas antes. Reglas escritas antes de mirar los 400 partidos nuevos:
+
+| Casas (400 partidos nuevos) | Partidos con apuesta | Valor al cierre | Valor sumado | Consultas por 5 ligas |
+|---|---|---|---|---|
+| Rushbet y BWIN (actual) | 128 | +2,3% ±0,4 | 297 | 3 |
+| Las tres | 171 | +1,9% ±0,4 | 325 | 4 |
+| BetPlay y BWIN | 168 | +2,0% ±0,4 | 327 | 3 |
+
+- **Agregar BetPlay no pasa:** las apuestas que suma valen +0,5% ±1,0 y cuestan 33% más consultas.
+- **Cambiar Rushbet por BetPlay pasa,** pero el valor sumado sube solo 10% (5% con cuota menor de 2): da más opciones, no mucha más
+  ganancia.
+- BetPlay paga igual que Rushbet en cerca del 72% de las opciones, más en el 23% y menos en el 5%. En quién gana paga más el 73%.
+
+El usuario decidió guardar solo los datos. La app sigue con Rushbet y BWIN.
+
 ## Ligas para días con pocos partidos (24-dic-2026)
 
 Si las ligas principales suman menos de 10 partidos, el plan agrega hasta 5 ligas más. Regla escrita antes de medir:
