@@ -43560,3 +43560,16 @@ game_id,side,minute,added_time,half,type,subtype,player
 4757243,away,25.0,0,1,Yellow Card,,Ian Luccas
 4757243,away,60.0,0,2,Goal,Field Goal,Steven Baseya
 4757243,away,83.0,0,2,Woodwork,,Matheus França
+4741931,home,21.0,0,1,Goal,Field Goal,Pau Torres
+4741931,home,26.0,0,1,Goal,Penalty,John McGinn
+4741931,home,40.0,0,1,Red Card,,Tyrone Mings
+4741931,away,42.0,0,1,Woodwork,,Dominik Szoboszlai
+4741931,home,45.0,5,1,Yellow Card,,Johan Manzambi
+4741931,away,45.0,8,1,Goal,Field Goal,Trey Nyoni
+4741931,away,56.0,0,2,Yellow Card,,Ronald Araujo
+4741931,away,62.0,0,2,Goal,Field Goal,Alexis Mac Allister
+4741931,away,71.0,0,2,Goal,Field Goal,Federico Chiesa
+4741931,away,71.0,0,2,Yellow Card,,Alexis Mac Allister
+4741931,home,85.0,0,2,Yellow Card,,Taylor Harwood-Bellis
+4741931,away,87.0,0,2,Goal,Field Goal,Lewis Koumas
+4741931,away,89.0,0,2,Goal,Field Goal,Florian Wirtz
