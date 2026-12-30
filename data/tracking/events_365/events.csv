@@ -43547,3 +43547,16 @@ game_id,side,minute,added_time,half,type,subtype,player
 4741929,away,90.0,2,2,Goal,Penalty,Justin Kluivert
 4741929,home,90.0,3,2,Yellow Card,,Dean Henderson
 4741929,home,90.0,5,2,Yellow Card,,Chris Richards
+4741925,away,31.0,0,1,Yellow Card,,Pep Chavarría
+4741925,away,37.0,0,1,Goal,Field Goal,Moises Caicedo
+4741925,away,50.0,0,2,Goal,Field Goal,Moises Caicedo
+4741925,away,53.0,0,2,Yellow Card,,Moises Caicedo
+4741925,away,78.0,0,2,Goal,Field Goal,Morgan Rogers
+4741925,home,82.0,0,2,Yellow Card,,Issahaku Fatawu
+4741925,away,83.0,0,2,Goal,Field Goal,João Pedro
+4741925,home,90.0,0,2,Yellow Card,,Marcelino Núñez
+4757243,home,3.0,0,1,Goal,Field Goal,Yanis Begraoui
+4757243,home,10.0,0,1,Yellow Card,,Antef Tsoungui
+4757243,away,25.0,0,1,Yellow Card,,Ian Luccas
+4757243,away,60.0,0,2,Goal,Field Goal,Steven Baseya
+4757243,away,83.0,0,2,Woodwork,,Matheus França
