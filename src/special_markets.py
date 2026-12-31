@@ -546,12 +546,12 @@ def _stat_columns(log: pd.DataFrame) -> pd.DataFrame:
     """match_stats_log con una columna numérica por clave de STAT_LINES."""
     nuevas = {}
     for col, fuentes in STAT_SOURCE.items():
-        partes = [pd.to_numeric(log[f], errors="coerce") for f in fuentes if f in log]
+        partes = [pd.to_numeric(log[f], errors="coerce") * config.STAT_WEIGHT.get(f, 1) for f in fuentes if f in log]
         if not partes:
             nuevas[col] = float("nan")
         elif len(partes) == 1:
             nuevas[col] = partes[0]
-        else:  # tarjetas: amarillas + rojas (las rojas faltantes valen 0)
+        else:  # tarjetas: amarillas + 2 por roja (las rojas faltantes valen 0)
             nuevas[col] = partes[0] + sum(p.fillna(0) for p in partes[1:])
     return log.assign(**nuevas)
 MIN_LEAGUE_PRIOR = 30  # partidos previos de la liga para estimar su frecuencia
@@ -815,7 +815,8 @@ STAT_HELP = {
     "Tiros al arco del visitante": "Tiros al arco SOLO del equipo visitante, más o menos que la línea. BWIN no "
                                    "publica esta línea: escribe la cuota de tu casa.",
     "Corners": "Tiros de esquina de los dos equipos sumados, más o menos que la línea.",
-    "Tarjetas": "Tarjetas (amarillas + rojas) de los dos equipos sumadas, más o menos que la línea.",
+    "Tarjetas": "Tarjetas de los dos equipos sumadas, más o menos que la línea. Como en la casa: amarilla 1, roja 2 y "
+                "máximo 3 por jugador.",
     "Faltas": "Faltas cometidas por los dos equipos sumadas. BWIN no publica esta línea: escribe la cuota de tu casa.",
     "Remates totales": "Todos los remates (al arco, desviados y bloqueados) de los dos equipos. BWIN no publica "
                        "esta línea: escribe la cuota de tu casa.",
@@ -926,7 +927,7 @@ MORE_FOULS_RECAL = {"home": (-0.027, 1.025), "away": (0.033, 1.01)}
 
 def more_cards_prediction(competition: str, home: str, away: str) -> dict | None:
     """{"home", "draw", "away"}: prob. de que el local / ninguno / el visitante
-    reciba más tarjetas (amarillas + rojas), recalibradas; más "esp_home" /
+    reciba más tarjetas (la roja cuenta 2), recalibradas; más "esp_home" /
     "esp_away" (tarjetas esperadas de cada uno). None sin historial de la liga."""
     return _more_prediction(competition, home, away, "tar", MORE_CARDS_RECAL, 21)
 

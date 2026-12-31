@@ -47,10 +47,8 @@ def _resolve_stat_markets(code: str, home_team: str, away_team: str, utc_date: s
     totales = {
         "corners": (home_s.get("corners") or 0) + (away_s.get("corners") or 0),
         "faltas": (home_s.get("faltas") or 0) + (away_s.get("faltas") or 0),
-        "tarjetas": (
-            (home_s.get("tarjetas_amarillas") or 0) + (home_s.get("tarjetas_rojas") or 0)
-            + (away_s.get("tarjetas_amarillas") or 0) + (away_s.get("tarjetas_rojas") or 0)
-        ),
+        "tarjetas": sum(config.card_total(s.get("tarjetas_amarillas") or 0, s.get("tarjetas_rojas") or 0)
+                        for s in (home_s, away_s)),
     }
 
     resultado = {}

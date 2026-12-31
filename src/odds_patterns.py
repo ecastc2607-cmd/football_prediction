@@ -66,7 +66,7 @@ def load() -> pd.DataFrame:
     df["gc"] = np.where(local_fav, df["FTAG"], df["FTHG"])
     df["goles"] = df["FTHG"] + df["FTAG"]
     df["corners"] = df["HC"] + df["AC"]
-    df["tarjetas"] = df["HY"] + df["AY"] + df["HR"].fillna(0) + df["AR"].fillna(0)
+    df["tarjetas"] = config.card_total(df["HY"] + df["AY"], df["HR"].fillna(0) + df["AR"].fillna(0))
     df["al_arco"] = df["HST"] + df["AST"]
     df["al_arco_rival"] = np.where(local_fav, df["AST"], df["HST"])
     return df

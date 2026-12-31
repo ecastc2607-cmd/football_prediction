@@ -205,7 +205,8 @@ y la app elige las que sí valen la pena, en la casa que sea.
 3. No subas el monto para recuperar una pérdida ni por estar en buena racha.
 4. Si el plan dice $0, ese día no se apuesta.
 5. Actualiza tu banca aquí después de cada jornada.
-6. Si la banca cae a la mitad, para: con la ventaja medida eso casi no pasa, así que algo cambió. Revisa en
+6. En el total de tarjetas la roja cuenta 2 (máximo 3 por jugador): una sola expulsión puede tumbar un "Menos de".
+7. Si la banca cae a la mitad, para: con la ventaja medida eso casi no pasa, así que algo cambió. Revisa en
 Reportes → Valor de los tips si la ventaja sigue siendo positiva.
 
 **Qué esperar.** Medido con partidos de 2026, un año típico cierra cerca de +23% y 8 de cada 10 cierran en ganancia. Si

@@ -346,7 +346,7 @@ MORE_FOULS_MARKET = "Más faltas"
 MORE_FOULS_MIN_PROB = 0.55
 # (mercado, función de special_markets, umbral, qué se cuenta, acierto y base del backtest)
 MORE_MARKETS = [
-    (MORE_CARDS_MARKET, "more_cards_prediction", MORE_CARDS_MIN_PROB, "tarjetas (amarillas + rojas)",
+    (MORE_CARDS_MARKET, "more_cards_prediction", MORE_CARDS_MIN_PROB, "tarjetas (la roja cuenta 2)",
      "recibe", "acierta ~49% cuando dice ≥48%, contra ~45% sin modelo"),
     (MORE_CORNERS_MARKET, "more_corners_prediction", MORE_CORNERS_MIN_PROB, "corners", "saca",
      "acierta ~64% cuando dice ≥60%, contra ~56% sin modelo"),

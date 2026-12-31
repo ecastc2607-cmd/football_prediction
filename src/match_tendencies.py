@@ -25,11 +25,12 @@ from dataclasses import dataclass
 
 import pandas as pd
 
+from . import config
 from .match_stats_log import MIN_SAMPLE_FOR_CONFIDENCE, team_averages
 
 CORNERS_LINE = 8.5
 FALTAS_LINE = 22.5
-TARJETAS_LINE = 3.5  # amarillas + rojas de ambos equipos
+TARJETAS_LINE = 3.5  # de ambos equipos; la roja cuenta 2
 
 
 @dataclass
@@ -68,7 +69,6 @@ def _model_pick(competition: str, home_team: str, away_team: str, label: str, li
                 h_n: int, a_n: int) -> TendencyPick | None:
     """El pick con el modelo de Tips (special_markets.stat_prediction), o None
     si la liga no tiene historial suficiente."""
-    from . import config
     from . import special_markets as sm
 
     col = {"Corners": "cor", "Faltas": "fal", "Tarjetas": "tar"}[label]
@@ -113,7 +113,7 @@ def pick_tendencies(averages_by_team: pd.DataFrame, home_team: str, away_team: s
             h_n, a_n,
         ))
 
-    # Tarjetas = amarillas + rojas de ambos equipos combinadas.
+    # Tarjetas de ambos equipos, como las cuenta la casa (la roja vale 2).
     h_am, h_n = _lookup(averages_by_team, home_team, "tarjetas_amarillas_prom")
     h_ro, _ = _lookup(averages_by_team, home_team, "tarjetas_rojas_prom")
     a_am, a_n = _lookup(averages_by_team, away_team, "tarjetas_amarillas_prom")
@@ -121,7 +121,7 @@ def pick_tendencies(averages_by_team: pd.DataFrame, home_team: str, away_team: s
     if h_am is None or a_am is None:
         picks.append(TendencyPick("Tarjetas", TARJETAS_LINE, None, None, True, h_n, a_n))
     else:
-        expected = round((h_am or 0) + (h_ro or 0) + (a_am or 0) + (a_ro or 0), 1)
+        expected = round(config.card_total(h_am + a_am, (h_ro or 0) + (a_ro or 0)), 1)
         picks.append(TendencyPick(
             "Tarjetas", TARJETAS_LINE, expected, "Sí" if expected >= TARJETAS_LINE else "No",
             h_n < MIN_SAMPLE_FOR_CONFIDENCE or a_n < MIN_SAMPLE_FOR_CONFIDENCE,

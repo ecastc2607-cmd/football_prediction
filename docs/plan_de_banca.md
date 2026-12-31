@@ -102,7 +102,8 @@ umbral, hora, sencillas o dobles, apuestas por día) también salieron positivas
   expectativa usa solo septiembre–diciembre.
 - **Copas nacionales y Liga BetPlay** están en la app, pero no en esta medición.
 - **Las casas pueden limitar** a quien gana de forma constante.
-- **Cada casa tiene sus reglas** para contar tarjetas; conviene leerlas antes de apostar en ese mercado.
+- **La roja cuenta 2 en el total de tarjetas** (ver la sección del 30 de diciembre). Las tablas de este documento anteriores a esa
+  fecha la contaron como 1: el resultado real de tarjetas sale algo inflado. El valor al cierre no cambia.
 
 La captura diaria guarda el plan con una banca de referencia. Cuando tenga 100 apuestas, Reportes → Valor de los tips dirá
 si la ventaja se mantiene fuera de esta muestra.
@@ -132,6 +133,22 @@ seguido y con rachas malas más cortas.** Las dos se guardan cada día y se comp
 
 **Combinaciones a ciegas.** Se buscaron 1.588 combinaciones de una a tres apuestas (resultado, goles, ambos marcan, marcador
 exacto) en enero–agosto y se confirmaron en septiembre–diciembre: 30 ganaban en la primera parte y ninguna en la segunda.
+
+## Cómo cuentan las casas las tarjetas (30-dic-2026)
+
+Amarilla 1, roja directa 2, amarilla y roja 3, doble amarilla y expulsión 3; máximo 3 por jugador. No cuentan las tarjetas al banco, al
+técnico ni después del final. Confirmado en el reglamento de Rushbet; BetPlay liquidó así un cupón (Aston Villa–Liverpool, 4 amarillas y
+1 roja: más de 5.5). De BWIN y Pinnacle solo se vieron copias antiguas de sus reglas, con el mismo conteo.
+
+La app sumaba la roja como 1. Ahora todo usa `config.card_total` (amarillas + 2 × rojas). Las fuentes guardan un expulsado por doble
+amarilla como 1 amarilla y 1 roja, así que da 3 sin casos especiales.
+
+- Hay roja en 1 de cada 5 partidos. "Menos de 5.5" se cumple 66% de las veces, no 69% (4.363 partidos).
+- **Plan de banca:** no cambia lo que sugiere, porque el precio justo es el de Pinnacle. Repitiendo 676 apuestas de tarjetas de 2026, el
+  resultado real baja de +7,7% a +5,8% ±3,5.
+- **Modelo propio:** en 1.340 partidos la probabilidad queda más cerca de lo real en 3.5, 4.5 y 5.5, y más lejos en 6.5. El log-loss no
+  mejora de forma medible.
+- **Más tarjetas:** la recalibración anterior sigue sirviendo con el conteo nuevo (dice 49,7% y acierta 49,8% en 225 casos).
 
 ## Por qué las casas no pagaban lo sugerido (30-dic-2026)
 

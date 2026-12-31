@@ -378,8 +378,8 @@ def settle_leg(mercado: str, lado, linea, hg: int, ag: int, game_id: int) -> tup
         if mercado == "Corners":
             total = sum((st.get(s) or {}).get("corners", 0) for s in ("home", "away"))
         else:
-            total = sum((st.get(s) or {}).get("tarjetas_amarillas", 0) + (st.get(s) or {}).get("tarjetas_rojas", 0)
-                        for s in ("home", "away"))
+            total = sum(config.card_total((st.get(s) or {}).get("tarjetas_amarillas", 0),
+                                          (st.get(s) or {}).get("tarjetas_rojas", 0)) for s in ("home", "away"))
     else:
         return SIN_DATO, ""
     ok = total > linea if lado == "Más" else total < linea

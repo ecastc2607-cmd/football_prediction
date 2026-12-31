@@ -16,8 +16,8 @@ dispersión), así que se usa una binomial negativa cuyo parámetro se estima de
 los partidos previos de la misma liga.
 
 Datos: data/tracking/match_stats_log.csv (estadísticas finales por partido).
-Tarjetas = amarillas + rojas (como cuentan las casas el "total de tarjetas",
-una por tarjeta).
+Tarjetas = amarillas + 2 por cada roja, como cuentan las casas el "total de
+tarjetas" (config.card_total). Hasta dic-2026 la roja contaba 1.
 """
 from __future__ import annotations
 
@@ -27,7 +27,7 @@ import numpy as np
 import pandas as pd
 from scipy.stats import nbinom, poisson
 
-from . import match_stats_log
+from . import config, match_stats_log
 
 # Partidos "fantasma" al promedio de liga en cada factor. Backtest walk-forward
 # (oct-2026, 283 partidos, totals_backtest.py): con 5 el modelo era peor que la
@@ -46,8 +46,8 @@ def match_totals(log: pd.DataFrame | None = None) -> pd.DataFrame:
     log = match_stats_log.load_log() if log is None else log
     if log.empty:
         return pd.DataFrame()
-    log = log.assign(tarjetas=pd.to_numeric(log["tarjetas_amarillas"], errors="coerce")
-                     + pd.to_numeric(log["tarjetas_rojas"], errors="coerce").fillna(0),
+    log = log.assign(tarjetas=config.card_total(pd.to_numeric(log["tarjetas_amarillas"], errors="coerce"),
+                                                pd.to_numeric(log["tarjetas_rojas"], errors="coerce").fillna(0)),
                      corners=pd.to_numeric(log["corners"], errors="coerce"))
     es_local = log["is_home"].astype(str).str.lower().isin(["true", "1"])
     clave = ["competition", "utc_date", "home_team", "away_team"]

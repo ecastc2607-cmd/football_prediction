@@ -152,5 +152,15 @@ def matches_path(code: str, season: int) -> Path:
 # (de dónde vienen los partidos vs. qué hacer si falta la fuerza de un equipo).
 CUP_STYLE_COMPETITIONS = {"EL", "ECL"}
 
+# Total de tarjetas como lo cuentan Rushbet, BetPlay, BWIN y Pinnacle (dic-2026): amarilla 1, roja 2 y máximo
+# 3 por jugador. Las fuentes no suman la segunda amarilla de un expulsado, así que doble amarilla = 1 + 2 = 3.
+STAT_WEIGHT = {"tarjetas_rojas": 2}
+
+
+def card_total(yellow, red):
+    """Tarjetas como las cuenta la casa. Sirve para números y columnas."""
+    return yellow + STAT_WEIGHT["tarjetas_rojas"] * red
+
+
 # Plan gratuito de football-data.org: 10 peticiones/minuto.
 REQUESTS_PER_MINUTE = 10

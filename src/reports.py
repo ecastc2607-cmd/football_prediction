@@ -20,6 +20,7 @@ from __future__ import annotations
 import numpy as np
 import pandas as pd
 
+from . import config
 from .timezones import to_bogota
 
 # (mercado, columna de acierto en predictions_log)
@@ -51,8 +52,8 @@ def _stat_match_totals() -> pd.DataFrame:
         if s.empty:
             tot = pd.DataFrame(columns=["competition", "t", "corners", "faltas", "tarjetas"])
         else:
-            s = s.assign(tarjetas=pd.to_numeric(s["tarjetas_amarillas"], errors="coerce").fillna(0)
-                         + pd.to_numeric(s["tarjetas_rojas"], errors="coerce").fillna(0),
+            s = s.assign(tarjetas=config.card_total(pd.to_numeric(s["tarjetas_amarillas"], errors="coerce").fillna(0),
+                                                    pd.to_numeric(s["tarjetas_rojas"], errors="coerce").fillna(0)),
                          corners=pd.to_numeric(s["corners"], errors="coerce"),
                          faltas=pd.to_numeric(s["faltas"], errors="coerce"))
             k = ["competition", "utc_date", "home_team", "away_team"]

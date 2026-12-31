@@ -44,7 +44,7 @@ DETAIL_MARKETS = ("Primer gol", "1er tiempo")
 STAT_MARKETS = ("Corners", "Tarjetas", "Fueras de juego", "Tiros al arco", "Faltas", "Remates totales",
                 "Tiros al arco por equipo", "Faltas por equipo", "Paradas", "Paradas por equipo", "Más tarjetas", "Más corners",
                 "Más tiros al arco", "Más fueras de juego", "Más faltas")
-# Campo de las estadísticas de 365 (scores365.live_stats) de cada mercado; tarjetas suma amarillas + rojas.
+# Campo de las estadísticas de 365 (scores365.live_stats) de cada mercado; tarjetas: config.card_total.
 STAT_FIELDS = {"Corners": "corners", "Fueras de juego": "fueras_de_juego", "Tiros al arco": "remates_a_puerta",
                "Faltas": "faltas", "Remates totales": "remates_totales", "Tiros al arco por equipo": "remates_a_puerta",
                "Faltas por equipo": "faltas", "Paradas": "atajadas", "Paradas por equipo": "atajadas"}
@@ -180,6 +180,12 @@ def _team_margin(pick_team: str, home: str | None, away: str | None, hg: int, ag
     return None
 
 
+def _cards(lado: dict | None) -> float:
+    """Tarjetas de un equipo como las cuenta la casa (la roja vale 2)."""
+    lado = lado or {}
+    return config.card_total(lado.get("tarjetas_amarillas") or 0, lado.get("tarjetas_rojas") or 0)
+
+
 def leg_outcome(market: str, pick: str, hg: int, ag: int, stats: dict | None = None,
                 home_team: str | None = None, away_team: str | None = None,
                 detail: dict | None = None) -> bool | str | None:
@@ -233,8 +239,7 @@ def leg_outcome(market: str, pick: str, hg: int, ag: int, stats: dict | None = N
             if None in cuenta.values():
                 return None
         else:
-            cuenta = {l: ((stats.get(l) or {}).get("tarjetas_amarillas") or 0)
-                      + ((stats.get(l) or {}).get("tarjetas_rojas") or 0) for l in ("home", "away")}
+            cuenta = {l: _cards(stats.get(l)) for l in ("home", "away")}
         return cuenta[lado] > cuenta["away" if lado == "home" else "home"]
     if market in STAT_MARKETS:
         lados = ("home", "away")
@@ -249,8 +254,7 @@ def leg_outcome(market: str, pick: str, hg: int, ag: int, stats: dict | None = N
         if market in STAT_FIELDS:
             total = sum((stats.get(l) or {}).get(STAT_FIELDS[market]) or 0 for l in lados)
         else:
-            total = sum(((stats.get(l) or {}).get("tarjetas_amarillas") or 0) + ((stats.get(l) or {}).get("tarjetas_rojas") or 0)
-                        for l in ("home", "away"))
+            total = sum(_cards(stats.get(l)) for l in ("home", "away"))
         return total > lp[1] if lp[0] == "Más" else total < lp[1]
     pick = str(pick or "").strip()
     if market == "Resultado":

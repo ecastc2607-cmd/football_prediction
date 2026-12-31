@@ -27,7 +27,7 @@ from datetime import datetime, timedelta, timezone
 
 import pandas as pd
 
-from . import scores365
+from . import config, scores365
 
 COLUMNS = ["game_id", "referee_id", "referee"]
 MIN_GAMES = 8       # con menos partidos no se le pone etiqueta
@@ -67,7 +67,9 @@ def profiles(games: pd.DataFrame, events: pd.DataFrame, refs: pd.DataFrame) -> p
         return pd.DataFrame(columns=columnas)
     # Un partido sin ningún evento es falta de datos, no un partido sin tarjetas.
     g = games[games["game_id"].isin(events["game_id"])].copy()
-    tarjetas = events[events["type"].isin(["Yellow Card", "Red Card"])].groupby("game_id").size()
+    # Como las cuenta la casa: la roja vale 2 (la segunda amarilla de un expulsado no viene aparte).
+    valor = events["type"].map({"Yellow Card": 1, "Red Card": config.STAT_WEIGHT["tarjetas_rojas"]}).dropna()
+    tarjetas = valor.groupby(events["game_id"]).sum()
     g["t"] = g["game_id"].map(tarjetas).fillna(0)
     media = g.groupby("competition")["t"].transform("mean")
     # Cuántas tarjetas hay en los partidos de cada equipo frente a su liga (encogido).

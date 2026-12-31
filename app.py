@@ -1614,7 +1614,7 @@ with tab_jornada:
             ayuda(titulo="ℹ️ Cómo leer esto · corners, faltas y tarjetas", texto=
                 "📐 Corners/faltas/tarjetas: total esperado de los dos equipos con el mismo modelo de "
                 "Tips (lo que genera cada equipo y lo que le generan sus rivales, no el modelo de goles); "
-                "Sí/No = más o menos probable que la línea. ⚠ = alguno de los dos equipos tiene menos de "
+                "Sí/No = más o menos probable que la línea. En tarjetas la roja cuenta 2, como en las casas. ⚠ = alguno de los dos equipos tiene menos de "
                 "5 partidos registrados todavía — el número es orientativo, no confiable aún."
             )
 
@@ -1714,7 +1714,7 @@ with tab_jornada:
             pos = next((i for i, c in enumerate(columnas_tabla) if c.startswith("Tarjetas (")), len(columnas_tabla) - 1)
             columnas_tabla.insert(pos + 1, "Árbitro")
             ayuda(titulo="ℹ️ Cómo leer esto · árbitro", texto=
-                "🧑‍⚖️ **Árbitro**: el designado según 365scores, sus tarjetas por partido (amarillas + rojas, los dos "
+                "🧑‍⚖️ **Árbitro**: el designado según 365scores, sus tarjetas por partido (la roja cuenta 2; suma los dos "
                 "equipos) y si saca más (**estricto**) o menos (**suave**) de lo esperado para los equipos que pitó. "
                 "'Sin designar' = 365scores todavía no lo publica: en unas ligas sale días antes y en otras cerca del partido. "
                 "Es información, **no una señal para apostar**: en 385 partidos, apostar 'más' con estrictos y 'menos' "

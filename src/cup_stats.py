@@ -38,6 +38,7 @@ import pandas as pd
 from scipy.optimize import minimize
 from scipy.stats import nbinom, poisson
 
+from . import config
 from . import cup_model as cm
 from . import domestic_cups as dc
 
@@ -63,7 +64,8 @@ SIDE_NAMES = {"home": "del local", "away": "del visitante"}
 
 def _stat(df: pd.DataFrame, key: str, lado: str) -> pd.Series:
     cols = [f"{c}_{lado}" for c in STATS[key][1]]
-    return df[cols].sum(axis=1, min_count=len(cols))
+    pesos = [config.STAT_WEIGHT.get(c, 1) for c in STATS[key][1]]  # la roja cuenta 2
+    return (df[cols] * pesos).sum(axis=1, min_count=len(cols))
 
 
 @lru_cache(maxsize=None)

@@ -86,7 +86,7 @@ def league_frame(code: str) -> pd.DataFrame:
                       "gol_home": g["hg90"], "gol_away": g["ag90"]})
     for col, (_, fuentes) in STATS.items():
         for lado in ("home", "away"):
-            partes = [pd.to_numeric(g[f"{f}_{lado}"], errors="coerce") for f in fuentes]
+            partes = [pd.to_numeric(g[f"{f}_{lado}"], errors="coerce") * config.STAT_WEIGHT.get(f, 1) for f in fuentes]
             d[f"{col}_{lado}"] = partes[0] + sum(p.fillna(0) for p in partes[1:])
     # 0 faltas o 0 disparos entre los dos equipos es falta de datos, no un partido así.
     for col in ("fal", "sho"):
