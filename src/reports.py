@@ -238,6 +238,33 @@ def tips_tickets(tlog: pd.DataFrame) -> pd.DataFrame:
     return pd.DataFrame(filas)
 
 
+def plan_detail(tlog: pd.DataFrame, plan: str, resultado: str) -> pd.DataFrame:
+    """Un renglón por partido de los boletos de `plan` que terminaron en `resultado` (ganada o perdida),
+    del más reciente al más viejo. La cuota total, el monto y la plata son del boleto: van una sola vez,
+    en su primer partido, para que no se sumen doble."""
+    if tlog.empty:
+        return pd.DataFrame()
+    d = tlog[(tlog["plan"] == plan) & (tlog["ticket_result"] == resultado)]
+    marca = {"acierto": "✅ acertó", "fallo": "❌ falló", "devuelto": "↺ devuelta"}
+    boletos = sorted((legs for _, legs in d.groupby("ticket_id", sort=False)),
+                     key=lambda t: (str(t["fecha"].iloc[0]), -float(t["boleto"].iloc[0])), reverse=True)
+    filas = []
+    for legs in boletos:
+        for i, l in enumerate(legs.sort_values("utc_date").itertuples()):
+            inicio = pd.to_datetime(l.utc_date, utc=True, errors="coerce")
+            filas.append({
+                "Fecha": inicio.tz_convert("America/Bogota").strftime("%Y-%m-%d %H:%M") if pd.notna(inicio) else str(l.fecha),
+                "Boleto": f"{l.tipo} {int(l.boleto)}",
+                "Partido": f"{l.home_team} vs {l.away_team}",
+                "Apuesta": f"{l.market}: {l.pick}", "Cuota": l.cuota,
+                "Resultado": marca.get(l.leg_result, "⏳ sin resultado"),
+                "Marcador": f"{int(l.home_goals)}-{int(l.away_goals)}" if pd.notna(l.home_goals) and pd.notna(l.away_goals) else "",
+                "Cuota total": l.ticket_odds if i == 0 else None,
+                "Apostado": l.stake if i == 0 else None, "Plata": l.ticket_profit if i == 0 else None,
+                "Liga": l.competition_name})
+    return pd.DataFrame(filas)
+
+
 def tips_by_plan(tickets: pd.DataFrame) -> pd.DataFrame:
     res = tickets[tickets["resultado"].isin(["ganada", "perdida"])] if not tickets.empty else tickets
     if res.empty:

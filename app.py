@@ -548,20 +548,49 @@ def _guardar_forma() -> None:
         st.query_params.pop("forma", None)
 
 
+@st.fragment
 def _conteo_planes() -> None:
-    """Ganadas, perdidas y plata de las dos formas de armar el plan, con lo ya guardado y resuelto."""
+    """Ganadas, perdidas y plata de las dos formas de armar el plan, con lo ya guardado y resuelto.
+    Clic en Ganadas o Perdidas = sus partidos (pedido del usuario, dic-2026)."""
     from src import bank_plan
 
-    boletos = reports.tips_tickets(tips_log.load())
+    registro = tips_log.load()
+    # Un renglón por boleto, sin pasar por reports.tips_tickets: con todo el historial tarda ~6 s por clic.
+    boletos = registro.drop_duplicates("ticket_id")
+    formas = (("Con dobles", bank_plan.PLAN_NAME), ("Sencillas con cuota menor de 2", bank_plan.SINGLES_NAME))
     filas = []
-    for nombre, plan in (("Con dobles", bank_plan.PLAN_NAME), ("Sencillas con cuota menor de 2", bank_plan.SINGLES_NAME)):
-        x = boletos[(boletos["plan"] == plan) & boletos["resultado"].isin(["ganada", "perdida"])] if not boletos.empty else boletos
-        g, n = int((x["resultado"] == "ganada").sum()) if len(x) else 0, len(x)
-        plata = float(pd.to_numeric(x["ganancia"], errors="coerce").sum()) if n else 0.0
+    for nombre, plan in formas:
+        x = boletos[(boletos["plan"] == plan) & boletos["ticket_result"].isin(["ganada", "perdida"])]
+        g, n = int((x["ticket_result"] == "ganada").sum()), len(x)
+        plata = float(pd.to_numeric(x["ticket_profit"], errors="coerce").sum())
         filas.append({"Forma": nombre, "Ganadas": g, "Perdidas": n - g, "Diferencia": f"{2 * g - n:+d}",
                       "Plata": _pesos(plata), "Desde": str(x["fecha"].min()) if n else "sin resultados todavía"})
     st.markdown("**Cómo va cada forma**")
-    st.dataframe(pd.DataFrame(filas), hide_index=True, width="stretch")
+    evento = st.dataframe(pd.DataFrame(filas), hide_index=True, width="stretch", key="tips_conteo_sel",
+                          on_select="rerun", selection_mode="single-cell")
+    celdas = list(evento.selection.cells)
+    if celdas and celdas[0][1] in ("Ganadas", "Perdidas") and int(celdas[0][0]) < len(formas):
+        fila, columna = int(celdas[0][0]), celdas[0][1]
+        nombre, plan = formas[fila]
+        det = reports.plan_detail(registro, plan, "ganada" if columna == "Ganadas" else "perdida")
+        st.markdown(f"**↳ {nombre} · {columna.lower()} ({filas[fila][columna]})**")
+        if det.empty:
+            st.caption("Todavía no hay ninguna.")
+        else:
+            # Como texto: vacío en el segundo partido de un doble (un número sin dato se ve "None").
+            for col, texto in (("Cuota total", "{:.2f}".format), ("Apostado", _pesos), ("Plata", _pesos)):
+                det[col] = [texto(v) if pd.notna(v) else "" for v in det[col]]
+            st.dataframe(det, hide_index=True, width="stretch", column_config={
+                "Fecha": st.column_config.Column("Fecha (Colombia)"),
+                "Partido": st.column_config.Column(width=290),
+                "Cuota": st.column_config.NumberColumn(format="%.2f"),
+                "Cuota total": st.column_config.Column(help="La de la apuesta completa."),
+                "Plata": st.column_config.Column(help="Lo que ganó o perdió la apuesta completa.")})
+            if det["Boleto"].str.startswith("Doble").any():
+                st.caption("Un doble ocupa dos renglones seguidos; su cuota total, lo apostado y su plata salen "
+                           "solo en el primero.")
+    else:
+        st.caption("👆 Haz clic en un número de **Ganadas** o **Perdidas** para ver los partidos y la apuesta.")
     st.caption(_md(f"Con una banca de referencia de {_pesos(bank_plan.REFERENCE_BANK)}, no con la tuya. Los resultados se completan "
                    "al abrir Reportes. Con menos de 100 apuestas, casi todo es suerte."))
 
