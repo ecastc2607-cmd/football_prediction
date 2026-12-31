@@ -202,6 +202,23 @@ paga, se cae toda la combinada. Con las mismas selecciones, la banca crece más 
 El resultado real sigue sin demostrar la ventaja por sí solo. Los boletos guardados antes del 30 de diciembre con tarjetas o córners de
 BWIN usaron cuotas de 365scores: su ganancia puede estar inflada.
 
+## De menor a mayor riesgo (31-dic-2026)
+
+El plan se mostraba según cuánto hace crecer la banca, y la apuesta más probable salía primera solo en la mitad de los días
+con sencillas y en 1 de cada 3 con dobles. Quien solo hacía la primera, hacía la que más fallaba. Ahora se eligen las mismas
+apuestas, con los mismos montos, y se ordenan por probabilidad. Días de 2026 con dos o más apuestas:
+
+| Si solo se hace la primera | Ganadas / perdidas | Acierto | Valor al cierre | Resultado real |
+|---|---|---|---|---|
+| Sencillas, orden anterior | 72 / 51 | 59% | +5,7% ±0,4 | −9,8% ±6,9 |
+| Sencillas, por probabilidad | 92 / 35 | 72% | +3,6% ±0,4 | +3,6% ±5,7 |
+| Dobles, orden anterior | 51 / 72 | 41% | +8,4% ±0,7 | −6,0% ±10,6 |
+| Dobles, por probabilidad | 76 / 56 | 58% | +4,2% ±0,5 | +3,1% ±8,0 |
+
+La primera acierta más, pero paga menos; el resultado real no alcanza a mostrar cuál deja más plata. **También se probó elegir
+las tres más probables, y no se aplicó:** con sencillas el acierto sube de 63,5% a 65,8%, pero el valor al cierre baja de +3,9% a
++2,8%; con dobles no acierta más.
+
 ## BetPlay en lugar de Rushbet (30-dic-2026, medido y sin aplicar)
 
 Datos: `data/external/oddspapi/betplay_muestra.jsonl.xz`, 700 partidos de septiembre–diciembre, uno por línea: `fixtureId`, `liga`,

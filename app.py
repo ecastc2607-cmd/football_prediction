@@ -660,15 +660,16 @@ def _reemplazos(opciones: list, banca: float, sencillas: bool, hora: str) -> Non
         return
     st.markdown("**¿Tu casa paga otra cosa?**")
     st.caption("Escribe en **Tu casa paga** la cuota que ves; sirve cualquier casa. Con esas cuotas te digo cuáles valen la pena "
-               "y cuánto apostar. 🟢 ya paga lo suficiente en Rushbet o BWIN · 🟡 le falta poco.")
+               "y cuánto apostar. 🟢 ya paga lo suficiente en Rushbet o BWIN · 🟡 le falta poco. "
+               "En cada color, de menor a mayor riesgo.")
     nombre = [value_feed.pick_label(o.market, o.pick, o.home, o.away) for o in lista]
     tabla = st.data_editor(pd.DataFrame({
         " ": ["🟢" if o.edge >= bank_plan.MIN_EDGE else "🟡" for o in lista],
         "Apuesta": nombre, "Partido": [f"{o.home} vs {o.away}" for o in lista],
-        "Hora": [format_bogota(o.start_utc) for o in lista],
+        "Hora": [format_bogota(o.start_utc) for o in lista], "Gana": [f"{o.prob:.0%}" for o in lista],
         "Paga al menos": [o.min_odds for o in lista], "Tu casa paga": [""] * len(lista),
         "La mejor que vi": [f"{o.odds:.2f} {o.house}" for o in lista]}),
-        hide_index=True, width="stretch", height=35 * (len(lista) + 1) + 3, disabled=[" ", "Apuesta", "Partido", "Hora", "Paga al menos", "La mejor que vi"],
+        hide_index=True, width="stretch", height=35 * (len(lista) + 1) + 3, disabled=[" ", "Apuesta", "Partido", "Hora", "Gana", "Paga al menos", "La mejor que vi"],
         key=f"tips_reemplazos_{hora}_{sencillas}", column_config={
             "Paga al menos": st.column_config.NumberColumn(format="%.2f", help="Por debajo de esta cuota no hay ventaja."),
             # Texto y no número: con el navegador en español, la celda numérica lee 1.72 como 172.
@@ -721,9 +722,11 @@ def render_bank_plan(apuestas: list, banca: float, hora: str, hay_ventaja: bool 
         st.info("**Hoy no apuestes.** Ninguna casa está pagando más del precio justo en los partidos del día. "
                 "Guardar la banca también es parte del plan.")
         return
+    if len(apuestas) > 1:
+        st.caption("De menor a mayor riesgo: la primera es la que más veces acierta.")
     for i, (col, b) in enumerate(zip(st.columns(max(len(apuestas), 2)), apuestas), 1):
         with col.container(border=True):
-            st.markdown(f"##### {i}. {b.kind} · cuota {b.odds:.2f}")
+            st.markdown(f"##### {i}. {b.kind} · gana {100 * b.prob:.0f} de cada 100")
             for l in b.legs:
                 detalle = f"{l.house}, no menos de {l.min_odds:.2f}"
                 if l.competition in config.PLAN_LEAGUES:
@@ -734,8 +737,7 @@ def render_bank_plan(apuestas: list, banca: float, hora: str, hay_ventaja: bool 
                                     value_feed.pick_label(l.market, l.pick, l.home, l.away), f"{l.odds:.2f}", detalle),
                             unsafe_allow_html=True)
             st.markdown(_md(f"### Apuesta {_pesos(b.stake)}"))
-            st.caption(_md(f"Recibes {_pesos(b.stake * b.odds)} si acierta · gana {100 * b.prob:.0f} de cada 100 · "
-                           f"ventaja {b.edge:+.1%}"))
+            st.caption(_md(f"Cuota {b.odds:.2f} · recibes {_pesos(b.stake * b.odds)} si acierta · ventaja {b.edge:+.1%}"))
             for l in b.legs:
                 if l.link:
                     st.link_button(f"Abrir {l.home} en {l.house} ↗", l.link, width="stretch")

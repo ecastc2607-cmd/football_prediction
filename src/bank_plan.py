@@ -123,7 +123,8 @@ def _pair_up(legs: list[Option], n_bets: int) -> list[list[Option]]:
 
 def plan(options: list[Option], bank: float, max_bets: int = MAX_BETS, singles: bool = False) -> list[Bet]:
     """Apuestas del día con su monto. Lista vacía = hoy no se apuesta. `singles`: solo sencillas
-    con cuota menor de SINGLES_MAX_ODDS, sin juntarlas en dobles."""
+    con cuota menor de SINGLES_MAX_ODDS, sin juntarlas en dobles. Se eligen por ventaja y salen de la más a la
+    menos probable (pedido del usuario, 31-dic-2026): elegirlas por probabilidad acierta más pero rinde menos."""
     mejores = best_per_match(options, singles)
     apuestas = [Bet(g) for g in ([[o] for o in mejores[:max_bets]] if singles else _pair_up(mejores, max_bets))]
     fr = [stake_fraction(b.prob, b.odds) for b in apuestas]
@@ -133,12 +134,13 @@ def plan(options: list[Option], bank: float, max_bets: int = MAX_BETS, singles: 
         b.stake = int(bank * f * escala // ROUND_TO * ROUND_TO)
         if b.stake < MIN_STAKE:  # la casa no acepta menos: se sube solo si sigue bajo el tope
             b.stake = MIN_STAKE if MIN_STAKE <= bank * MAX_PER_BET else 0
-    return [b for b in apuestas if b.stake > 0]
+    return sorted((b for b in apuestas if b.stake > 0), key=lambda b: -b.prob)
 
 
 def shortlist(options: list[Option], singles: bool = False) -> list[Option]:
     """Para cuando tu casa no paga el mínimo (pedido del usuario, 30-dic-2026): hasta SHORTLIST selecciones,
-    primero las que ya tienen ventaja y luego las que están cerca de tenerla. Máximo una por mercado y dos por partido."""
+    primero las que ya tienen ventaja y luego las que están cerca de tenerla; en cada grupo, de la más a la menos
+    probable. Máximo una por mercado y dos por partido."""
     cerca = [o for o in options if o.edge >= NEAR_EDGE and LEG_ODDS[0] <= o.odds <= LEG_ODDS[1]
              and (not singles or max(o.odds, o.min_odds) < SINGLES_MAX_ODDS)]
     cerca.sort(key=lambda o: (0, -o.edge ** 2 / (o.odds - 1)) if o.edge >= MIN_EDGE else (1, -o.edge))
@@ -147,7 +149,7 @@ def shortlist(options: list[Option], singles: bool = False) -> list[Option]:
         mismo = [x for x in salida if x.match == o.match]
         if len(mismo) < 2 and all(x.market != o.market for x in mismo):
             salida.append(o)
-    return salida[:SHORTLIST]
+    return sorted(salida[:SHORTLIST], key=lambda o: (o.edge < MIN_EDGE, -o.prob))
 
 
 def outcomes(bets: list[Bet]) -> dict:
@@ -185,7 +187,7 @@ hasta {MAX_BETS} apuestas. Si la banca baja, el monto baja solo; si sube, sube s
 
 **Cómo se arman.** Una selección por partido. Las de cuota baja se juntan de a dos
 si son de la misma casa; las demás van solas. Con **"Sencillas con cuota menor de 2"** (en ⚙️ Opciones) no se juntan y las
-cuotas de {SINGLES_MAX_ODDS:.0f} o más no entran.
+cuotas de {SINGLES_MAX_ODDS:.0f} o más no entran. Se muestran de menor a mayor riesgo: la primera es la que más veces acierta.
 
 | En un año típico | Ganadas | Perdidas | Banca | Fallos seguidos |
 |---|---|---|---|---|
