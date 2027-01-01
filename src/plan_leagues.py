@@ -282,9 +282,9 @@ def _form(d: pd.DataFrame, team: str) -> dict[str, str]:
         return {}
     local = x["home_team"] == team
     gf, gc = x["gol_home"].where(local, x["gol_away"]), x["gol_away"].where(local, x["gol_home"])
-    salida = {"Gan": f"{(gf > gc).mean():.0%}", "Amb": f"{((gf > 0) & (gc > 0)).mean():.0%}",
-              "+2.5": f"{(gf + gc > 2.5).mean():.0%}", "Inv": f"{(gc == 0).mean():.0%}"}
-    for col, corto in (("sot", "Puerta"), ("cor", "Cor"), ("tar", "Tar")):
+    salida = {"Win": f"{(gf > gc).mean():.0%}", "BTTS": f"{((gf > 0) & (gc > 0)).mean():.0%}",
+              "+2.5": f"{(gf + gc > 2.5).mean():.0%}", "CS": f"{(gc == 0).mean():.0%}"}
+    for col, corto in (("sot", "SoT"), ("cor", "Corners"), ("tar", "Cards")):
         v = x[f"{col}_home"].where(local, x[f"{col}_away"]).dropna()
         if len(v):
             salida[corto] = f"{v.mean():.1f}"
@@ -292,10 +292,10 @@ def _form(d: pd.DataFrame, team: str) -> dict[str, str]:
 
 
 def _form_pair(d: pd.DataFrame, home: str, away: str) -> str:
-    """'Gan 60/48 · Amb 47/24 ...' (local/visitante). Abreviado y sin '%' para que se lea entero en la celda."""
+    """'Win 60/48 · BTTS 47/24 ...' (local/visitante). Abreviado y sin '%' para que se lea entero en la celda."""
     a, b = _form(d, home), _form(d, away)
     a, b = ({k: v.rstrip("%") for k, v in x.items()} for x in (a, b))
-    partes = [f"{k} {a.get(k, '-')}/{b.get(k, '-')}" for k in ("Gan", "Amb", "+2.5", "Inv", "Puerta", "Cor", "Tar")
+    partes = [f"{k} {a.get(k, '-')}/{b.get(k, '-')}" for k in ("Win", "BTTS", "+2.5", "CS", "SoT", "Corners", "Cards")
               if k in a or k in b]
     return " · ".join(partes) or "Sin datos"
 

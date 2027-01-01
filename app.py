@@ -18,7 +18,7 @@ import altair as alt
 import pandas as pd
 import streamlit as st
 
-from src import (config, half_backtest, my_bets, special_markets, national_teams, odds_api, odds_movement, reports,
+from src import (config, half_backtest, market_names, my_bets, special_markets, national_teams, odds_api, odds_movement, reports,
                  same_day, scores365, season_store, tips_log)
 from src.live_odds import record as record_live_odds
 from src.competition_status import resolve_current_season_and_matchday
@@ -60,6 +60,7 @@ from src.value_tips import (GAP_STATE, LIVE_MODEL_WEIGHT, MAX_DAILY_EXPOSURE, MI
                              drop_redundant, market_strength, strength_marks, strength_values, team_form_columns,
                              evaluate, live_candidate_picks, special_candidates, totals_candidates)
 
+market_names.install(st)  # mercados en inglés al mostrar; los datos siguen igual
 st.set_page_config(page_title="Football Analytics · Jornada", page_icon="⚽", layout="wide")
 
 # --- API key: variable de entorno / .env local, o st.secrets en Streamlit Cloud ---
@@ -783,12 +784,12 @@ def render_plan_leagues(fecha_iso: str) -> None:
         width="stretch", hide_index=True, key="tabla_ligas_menores",
         column_config={"Partido": st.column_config.Column(pinned=True),
                        "Fuerza (mayor → menor)": st.column_config.Column(
-                           width=490, help=reports.STRENGTH_HELP + "."),
+                           width=570, help=reports.STRENGTH_HELP + "."),
                        "Últimos 10 partidos": st.column_config.Column(
                            # En píxeles: "large" (400) cortaba el texto desde los disparos a puerta.
-                           width=530, help="Local/visitante, en sus últimos 10 partidos de esta liga. En %: Gan = partidos ganados, "
-                                           "Amb = ambos marcaron, +2.5 = más de 2.5 goles, Inv = valla invicta. Promedio del equipo "
-                                           "por partido: Puerta = disparos a puerta, Cor = corners, Tar = tarjetas."),
+                           width=570, help="Local/visitante, en sus últimos 10 partidos de esta liga. En %: Win = partidos ganados, "
+                                           "BTTS = los dos anotaron, +2.5 = más de 2.5 goles, CS = sin recibir gol. Promedio del equipo "
+                                           "por partido: SoT = tiros al arco, Corners y Cards."),
                        "⚠": st.column_config.Column(help="Alguno de los dos equipos tiene menos de "
                                                          f"{plan_leagues.MIN_TEAM_GAMES} partidos guardados en la liga.")})
     ayuda(titulo="ℹ️ Cómo leer esto · ligas poco conocidas", texto=_md(plan_leagues.HELP))
@@ -1496,6 +1497,7 @@ FORMA_TIPS_AYUDA = (
     "partidos el rival no perdió por 2 o más. '–' = sin historial suficiente o mercado que no se mide así "
     "(1er tiempo, primer gol).")
 
+ayuda(titulo="ℹ️ Nombres de los mercados", texto=market_names.GLOSSARY)
 tab_jornada, tab_vivo, tab_amistosos, tab_tips, tab_reportes, tab_cuotas, tab_analizador, tab_avanzada = st.tabs(
     ["📅 Jornada", "🔴 En vivo", "🌍 Amistosos", "💡 Tips", "📊 Reportes", "📈 Cuotas", "🧮 Analizador de cuotas",
      "🧪 Avanzada"]
@@ -1756,7 +1758,7 @@ with tab_jornada:
             )
         except Exception as e:  # informativo: nunca debe tumbar la Jornada
             st.caption(f"No se pudo consultar el árbitro: {e}")
-        ayuda(titulo="ℹ️ Cómo leer esto · Más tarjetas, corners, tiros, fueras de juego y faltas", texto=
+        ayuda(titulo="ℹ️ Cómo leer esto · +Cards, +Corners, +SoT, +Offsides y +Fouls", texto=
             "🟨 **Más tarjetas**: probabilidad de que cada equipo reciba MÁS tarjetas que el otro (o empate), "
             "con las tarjetas esperadas de cada uno; recalibrada, ventaja chica sobre la frecuencia de la liga. "
             "🚩 **Más corners**: lo mismo con corners (acá el modelo tiene más ventaja: ~64% de acierto cuando dice "
@@ -1837,7 +1839,7 @@ with tab_jornada:
         # Flecha AL INICIO del encabezado (▸ se puede desplegar, ▾ ya está
         # desplegado): el menú ⋮ de la columna aparece a la derecha al pasar el
         # mouse y tapaba la flecha cuando iba al final.
-        st.caption("👆 Clic en un encabezado con ▸ para desplegar 'Más …' a su lado (▾ = desplegado).",
+        st.caption("👆 Clic en un encabezado con ▸ para desplegar '+ …' a su lado (▾ = desplegado).",
                    help="▸ Tarjetas, ▸ Corners, ▸ Faltas, ▸ Fueras de juego y ▸ Tiros al arco despliegan a su lado "
                         "qué equipo supera al rival en ese mercado; otro clic en el mismo encabezado lo pliega. El "
                         "menú ⋮ de la derecha del encabezado es solo para ordenar.")
@@ -1865,16 +1867,16 @@ with tab_jornada:
                                                     f"'{grupos_mas[g][1]}' a su lado.")
                               for c, g in principal_de.items()},
                            "Fuerza (mayor → menor)": st.column_config.Column(
-                               width=530, help=reports.STRENGTH_HELP + ", Esp = especial de Avanzada. Según Reportes."),
+                               width=620, help=reports.STRENGTH_HELP + ", Spec = especial de Avanzada. Según Reportes."),
                            "Árbitro": st.column_config.Column(
                                width="large", help="Tarjetas y faltas por partido del árbitro frente a lo esperado. Las "
                                                    "tarjetas son solo informativas; las faltas ajustan el pronóstico "
                                                    "en Liga BetPlay, Serie A y LaLiga."),
                            "Estadísticas 365": st.column_config.Column(
-                               width=560, help="De 365scores, local/visitante, en sus últimos partidos de todas las "
-                                               "competiciones. En %: Gan = partidos ganados, Amb = ambos marcaron, +2.5 = más "
-                                               "de 2.5 goles, Inv = valla invicta. Promedio por partido: Puerta = disparos "
-                                               "a puerta, Cor = corners, Tar = tarjetas. Detalle debajo de la tabla.")},
+                               width=620, help="De 365scores, local/visitante, en sus últimos partidos de todas las "
+                                               "competiciones. En %: Win = partidos ganados, BTTS = los dos anotaron, +2.5 = más "
+                                               "de 2.5 goles, CS = sin recibir gol. Promedio por partido: SoT = tiros "
+                                               "al arco, Corners y Cards. Detalle debajo de la tabla.")},
         )
         mantener_scroll(f"tabla_jornada_{comp_code}_", n_tabla)
         with st.expander("📊 Estadísticas de 365scores por partido (últimos partidos, todas las competiciones)"):
@@ -2613,7 +2615,7 @@ with tab_tips:
                 config_picks = {
                     "Partido": st.column_config.Column(pinned=True),
                     "Mercado": st.column_config.Column(
-                        help="▸ = tiene un pick 'Más …' (qué equipo supera al rival): clic en esta celda para verlo en "
+                        help="▸ = tiene un pick '+ …' (qué equipo supera al rival): clic en esta celda para verlo en "
                              "una tabla debajo; otro clic (▾) la cierra."),
                     "Fuerza en la liga": st.column_config.Column(help=FUERZA_TIPS_AYUDA),
                     "Fuerza (pts)": st.column_config.NumberColumn(
@@ -2640,7 +2642,7 @@ with tab_tips:
                 if hijos:
                     st.caption("👆 Clic en una celda **▸** de 'Mercado' para ver debajo su detalle (▾ = abierto).",
                                help="Las filas de Tarjetas, Corners, Faltas, Tiros al arco y Fueras de juego con ▸ "
-                                    "tienen un pick 'Más …' (qué equipo supera al rival); otro clic en la misma celda "
+                                    "tienen un pick '+ …' (qué equipo supera al rival); otro clic en la misma celda "
                                     "cierra el detalle.")
                 # Detalle de la alerta 365 del pick elegido (clic en su ⚠).
                 alerta_i = next((i for i in candidatos.index if pick_id[i] == estado_tips.get("alerta")), None)
