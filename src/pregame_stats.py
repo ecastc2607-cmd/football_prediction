@@ -26,7 +26,7 @@ COLUMNS = ["fetched_at", "competition", "game_id", "utc_date", "home_team", "awa
 LANG_ES = 29  # nombres de las estadísticas en español, como en la web de 365
 
 # Lo que va en la columna compacta de la Jornada: (stat_id, etiqueta corta).
-COMPACT = [(141, "Gan"), (142, "Ambos"), (143, "+2.5"), (150, "Invicta"), (171, "Corners"), (174, "Tarj")]
+COMPACT = [(141, "Gan"), (142, "Amb"), (143, "+2.5"), (150, "Inv"), (171, "Cor"), (174, "Tar")]
 
 
 def fetch(game_id: int, competition: str = "", utc_date: str = "", home: str = "", away: str = "") -> pd.DataFrame:
@@ -99,7 +99,7 @@ def for_match(stats: pd.DataFrame, game_id: int | None) -> pd.DataFrame:
 
 
 def compact(d: pd.DataFrame) -> str:
-    """'Gan 60%/48% · Ambos 47%/24% · +2.5 47%/29% · Corners 7.2/5.2 ...' (local/visitante)."""
+    """'Gan 60/48 · Amb 47/24 · +2.5 47/29 · Cor 7.2/5.2 ...' (local/visitante); sin '%' para que quepa en la celda."""
     if d.empty:
         return "Sin datos"
     partes = []
@@ -108,9 +108,9 @@ def compact(d: pd.DataFrame) -> str:
         if "home" not in v or "away" not in v:
             continue
 
-        def corto(x):  # "9 (60%)" -> "60%"
+        def corto(x):  # "9 (60%)" -> "60"
             x = str(x)
-            return x[x.find("(") + 1:x.find(")")] if "(" in x else x
+            return (x[x.find("(") + 1:x.find(")")] if "(" in x else x).rstrip("%")
         partes.append(f"{etiqueta} {corto(v['home'])}/{corto(v['away'])}")
     return " · ".join(partes) if partes else "Sin datos"
 

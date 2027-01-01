@@ -1871,10 +1871,10 @@ with tab_jornada:
                                                    "tarjetas son solo informativas; las faltas ajustan el pronóstico "
                                                    "en Liga BetPlay, Serie A y LaLiga."),
                            "Estadísticas 365": st.column_config.Column(
-                               width="large", help="De 365scores, local/visitante, en sus últimos partidos de todas "
-                                                   "las competiciones: Gan = partidos ganados, Ambos = ambos marcaron, "
-                                                   "+2.5 = más de 2.5 goles, Invicta = valla invicta (en %); "
-                                                   "Corners y Tarj = promedio por partido. Detalle debajo de la tabla.")},
+                               width=460, help="De 365scores, local/visitante, en sus últimos partidos de todas las "
+                                               "competiciones. En %: Gan = partidos ganados, Amb = ambos marcaron, +2.5 = más "
+                                               "de 2.5 goles, Inv = valla invicta. Promedio por partido: Cor = corners, "
+                                               "Tar = tarjetas. Detalle debajo de la tabla.")},
         )
         mantener_scroll(f"tabla_jornada_{comp_code}_", n_tabla)
         with st.expander("📊 Estadísticas de 365scores por partido (últimos partidos, todas las competiciones)"):
