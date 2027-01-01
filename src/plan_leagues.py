@@ -318,6 +318,8 @@ def day_games(fecha_iso: str) -> list[dict]:
 
 def day_table(fecha_iso: str) -> tuple[pd.DataFrame, pd.DataFrame]:
     """(tabla para mostrar, fuerza por mercado con el mismo índice) de los partidos del día."""
+    from .reports import strength_text
+
     fuerzas, ligas, filas, colores = load_strength(), {}, [], []
     for g in sorted(day_games(fecha_iso), key=lambda x: (x["utc_date"], x["competition"])):
         code, home, away = g["competition"], g["home_team"], g["away_team"]
@@ -337,11 +339,8 @@ def day_table(fecha_iso: str) -> tuple[pd.DataFrame, pd.DataFrame]:
             fila[nombre] = (f"{x['pick'].capitalize()} de {x['linea']:g} · {x['esperado']:.1f} esp. ({x['prob']:.0%})"
                             if x else "Sin datos")
         f = {m: (v if m in pr else None) for m, (v, _) in match_strength(fuerzas, code, home, away).items()}
-        orden = sorted(((m, v) for m, v in f.items() if v is not None), key=lambda t: -t[1])
-        corto = {"Over 2.5 %": "Goles", "BTTS %": "Ambos anotan"}
         fila["Últimos 10 partidos"] = _form_pair(d, home, away)
-        fila["Fuerza (mayor → menor)"] = " · ".join(
-            f"{corto.get(m, m)} {'▲' if v >= 3 else '▼' if v <= -3 else '='}{abs(v):.0f}" for m, v in orden) or "Sin datos"
+        fila["Fuerza (mayor → menor)"] = strength_text(f)
         fila["Marcador top"] = pr["1X2"]["marcador"] if "1X2" in pr else "-"
         n = [int(((d["home_team"] == t) | (d["away_team"] == t)).sum()) if not d.empty else 0 for t in (home, away)]
         fila["⚠"] = f"Pocos partidos ({min(n)})" if min(n) < MIN_TEAM_GAMES else ""

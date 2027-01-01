@@ -379,6 +379,22 @@ def team_detail(long: pd.DataFrame, equipo: str) -> pd.DataFrame:
 
 
 # --- Fuerza por mercado para resaltar la vista Jornada ---
+# Abreviaturas de la columna Fuerza (Jornada y ligas poco conocidas), para que se lea entera en la celda.
+STRENGTH_SHORT = {"over_2_5": "Gol", "Over 2.5 %": "Gol", "btts": "Amb", "BTTS %": "Amb", "Corners": "Cor", "Faltas": "Fal",
+                  "Tarjetas": "Tar", "Tiros al arco": "Puerta", "Disparos totales": "Disp", "Fueras de juego": "FJ",
+                  "Especial (Avanzada)": "Esp"}
+STRENGTH_HELP = ("Mercados del partido, del más fuerte al más débil: puntos de acierto real − esperado (▲ fortaleza, ▼ debilidad, "
+                 "= parejo). Gol = más/menos de 2.5 goles, Amb = ambos anotan, Cor = corners, Fal = faltas, Tar = tarjetas, "
+                 "Puerta = tiros al arco, Disp = disparos totales, FJ = fueras de juego")
+
+
+def strength_text(fuerzas: dict) -> str:
+    """'FJ ▲11 · Fal ▲8 · Cor =2 ...' de {mercado: puntos}, de mayor a menor; los vacíos no salen."""
+    orden = sorted(((m, v) for m, v in fuerzas.items() if pd.notna(v)), key=lambda t: -t[1])
+    return " · ".join(f"{STRENGTH_SHORT.get(m, STRENGTH_SHORT.get(m.split(' (')[0], m))} "
+                      f"{'▲' if v >= 3 else '▼' if v <= -3 else '='}{abs(v):.0f}" for m, v in orden) or "Sin datos"
+
+
 STRENGTH_PRIOR = 10  # "predicciones fantasma" en 0: con poca muestra la fuerza se acerca a neutra
 
 

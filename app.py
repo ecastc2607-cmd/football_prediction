@@ -783,8 +783,7 @@ def render_plan_leagues(fecha_iso: str) -> None:
         width="stretch", hide_index=True, key="tabla_ligas_menores",
         column_config={"Partido": st.column_config.Column(pinned=True),
                        "Fuerza (mayor → menor)": st.column_config.Column(
-                           width="large", help="Mercados del partido, del más fuerte al más débil: puntos de acierto real − esperado "
-                                               "(▲ fortaleza, ▼ debilidad)."),
+                           width=490, help=reports.STRENGTH_HELP + "."),
                        "Últimos 10 partidos": st.column_config.Column(
                            # En píxeles: "large" (400) cortaba el texto desde los disparos a puerta.
                            width=530, help="Local/visitante, en sus últimos 10 partidos de esta liga. En %: Gan = partidos ganados, "
@@ -1244,9 +1243,6 @@ st.sidebar.caption(
 # en el punto medio de la escala divergente.
 COLOR_REAL, COLOR_ESPERADO = "#3987e5", "#eb6834"
 COLOR_FUERTE, COLOR_NEUTRO, COLOR_DEBIL = "#3987e5", "#8a8a86", "#e66767"
-
-
-_FUERZA_CORTO = {"1X2": "1X2", "over_2_5": "Goles", "btts": "Ambos anotan", "Especial (Avanzada)": "Especial"}
 
 
 @st.cache_data(ttl=1800, show_spinner=False)
@@ -1778,13 +1774,7 @@ with tab_jornada:
 
         # --- Fuerza de cada mercado según Reportes (liga × mercado y equipos) ---
         fuerza = _jornada_strength(show, comp_code)
-        orden_fuerza = []
-        for i in show.index:
-            fila = fuerza.loc[i].dropna().sort_values(ascending=False)
-            orden_fuerza.append(" · ".join(
-                f"{_FUERZA_CORTO.get(c, c.split(' (')[0])} {'▲' if v >= 3 else '▼' if v <= -3 else '='}{abs(v):.0f}"
-                for c, v in fila.items()) or "Sin datos")
-        show["Fuerza (mayor → menor)"] = orden_fuerza
+        show["Fuerza (mayor → menor)"] = [reports.strength_text(fuerza.loc[i].to_dict()) for i in show.index]
         columnas_tabla += ["Fuerza (mayor → menor)"]
         # Por tiempo y marcador más probable, justo antes de Contexto (pedido del usuario).
         # Marcador top con las cuotas de BWIN (pedido del usuario, dic-2026): acierta más que el del modelo.
@@ -1875,8 +1865,7 @@ with tab_jornada:
                                                     f"'{grupos_mas[g][1]}' a su lado.")
                               for c, g in principal_de.items()},
                            "Fuerza (mayor → menor)": st.column_config.Column(
-                               width="large", help="Mercados de este partido ordenados de más fuerte a más débil "
-                                                   "según Reportes (puntos de acierto real − esperado)."),
+                               width=530, help=reports.STRENGTH_HELP + ", Esp = especial de Avanzada. Según Reportes."),
                            "Árbitro": st.column_config.Column(
                                width="large", help="Tarjetas y faltas por partido del árbitro frente a lo esperado. Las "
                                                    "tarjetas son solo informativas; las faltas ajustan el pronóstico "
