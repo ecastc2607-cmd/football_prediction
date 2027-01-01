@@ -1,0 +1,1124 @@
+game_id,comp_id,fecha,temporada,ronda,home_id,away_id,home,away,hg,ag,hg90,ag90,estado
+4158901,3,2025-01-01T15:00:00Z,2024,Round,68,62,Accrington,Grimsby,3.0,2.0,3.0,2.0,Ended
+4158902,3,2025-01-01T15:00:00Z,2024,Round,101,64,Barrow,Bradford,2.0,2.0,2.0,2.0,Ended
+4158903,3,2025-01-01T15:00:00Z,2024,Round,59,52,Chesterfield,MK Dons,1.0,2.0,1.0,2.0,Ended
+4158904,3,2025-01-01T15:00:00Z,2024,Round,48,31,Crewe,Carlisle Utd,3.0,2.0,3.0,2.0,Ended
+4158905,3,2025-01-01T15:00:00Z,2024,Round,30,126,Doncaster,Fleetwood Town,2.0,1.0,2.0,1.0,Ended
+4158907,3,2025-01-01T15:00:00Z,2024,Round,10026,22047,Harrogate Town,Salford City,0.0,2.0,0.0,2.0,Ended
+4158908,3,2025-01-01T15:00:00Z,2024,Round,61,33,Morecambe,Tranmere,2.0,0.0,2.0,0.0,Ended
+4158910,3,2025-01-01T15:00:00Z,2024,Round,71,32,Notts County,Walsall,1.0,2.0,1.0,2.0,Ended
+4158911,3,2025-01-01T15:00:00Z,2024,Round,51,46,Port Vale,Cheltenham,0.0,0.0,0.0,0.0,Ended
+4158912,3,2025-01-01T15:00:00Z,2024,Round,40,27,Swindon,Colchester,3.0,2.0,3.0,2.0,Ended
+4158906,3,2025-01-02T19:45:00Z,2024,Round,47,5998,Gillingham,Bromley,0.0,3.0,0.0,3.0,Ended
+4158909,3,2025-01-02T19:45:00Z,2024,Round,7196,6054,Newport County,AFC Wimbledon,1.0,2.0,1.0,2.0,Ended
+4158923,3,2025-01-04T12:30:00Z,2024,Round,71,40,Notts County,Swindon,2.0,0.0,2.0,0.0,Ended
+4158914,3,2025-01-04T13:00:00Z,2024,Round,64,62,Bradford,Grimsby,3.0,1.0,3.0,1.0,Ended
+4158926,3,2025-01-04T15:00:00Z,2024,Round,33,31,Tranmere,Carlisle Utd,1.0,0.0,1.0,0.0,Ended
+4158921,3,2025-01-04T15:00:00Z,2024,Round,52,22047,MK Dons,Salford City,0.0,1.0,0.0,1.0,Ended
+4158913,3,2025-01-04T15:00:00Z,2024,Round,101,10026,Barrow,Harrogate Town,0.0,2.0,0.0,2.0,Ended
+4158917,3,2025-01-04T15:00:00Z,2024,Round,27,68,Colchester,Accrington,0.0,2.0,0.0,2.0,Ended
+4158919,3,2025-01-04T15:00:00Z,2024,Round,30,51,Doncaster,Port Vale,1.0,2.0,1.0,2.0,Ended
+4158918,3,2025-01-05T15:00:00Z,2024,Round,48,5998,Crewe,Bromley,4.0,1.0,4.0,1.0,Ended
+4158936,3,2025-01-11T12:30:00Z,2024,Round,32,33,Walsall,Tranmere,5.0,1.0,5.0,1.0,Ended
+4158935,3,2025-01-11T15:00:00Z,2024,Round,40,48,Swindon,Crewe,0.0,0.0,0.0,0.0,Ended
+4158943,3,2025-01-17T19:45:00Z,2024,Round,10026,46,Harrogate Town,Cheltenham,2.0,0.0,2.0,0.0,Ended
+4158940,3,2025-01-18T12:30:00Z,2024,Round,31,64,Carlisle Utd,Bradford,0.0,1.0,0.0,1.0,Ended
+4158941,3,2025-01-18T12:30:00Z,2024,Round,47,30,Gillingham,Doncaster,0.0,1.0,0.0,1.0,Ended
+4158945,3,2025-01-18T15:00:00Z,2024,Round,51,7196,Port Vale,Newport County,3.0,2.0,3.0,2.0,Ended
+4158948,3,2025-01-18T15:00:00Z,2024,Round,32,52,Walsall,MK Dons,4.0,2.0,4.0,2.0,Ended
+4158946,3,2025-01-18T15:00:00Z,2024,Round,22047,126,Salford City,Fleetwood Town,0.0,2.0,0.0,2.0,Ended
+4158944,3,2025-01-18T15:00:00Z,2024,Round,61,48,Morecambe,Crewe,0.0,1.0,0.0,1.0,Ended
+4158947,3,2025-01-18T15:00:00Z,2024,Round,40,101,Swindon,Barrow,2.0,0.0,2.0,0.0,Ended
+4158939,3,2025-01-18T15:00:00Z,2024,Round,5998,27,Bromley,Colchester,0.0,1.0,0.0,1.0,Ended
+4158938,3,2025-01-18T15:00:00Z,2024,Round,68,71,Accrington,Notts County,0.0,3.0,0.0,3.0,Ended
+4158942,3,2025-01-18T15:00:00Z,2024,Round,62,59,Grimsby,Chesterfield,1.0,1.0,1.0,1.0,Ended
+4158937,3,2025-01-18T15:00:00Z,2024,Round,6054,33,AFC Wimbledon,Tranmere,2.0,0.0,2.0,0.0,Ended
+4158822,3,2025-01-21T19:45:00Z,2024,Round,126,52,Fleetwood Town,MK Dons,2.0,1.0,2.0,1.0,Ended
+4158931,3,2025-01-21T19:45:00Z,2024,Round,10026,27,Harrogate Town,Colchester,0.0,0.0,0.0,0.0,Ended
+4158958,3,2025-01-24T19:45:00Z,2024,Round,7196,40,Newport County,Swindon,1.0,2.0,1.0,2.0,Ended
+4158950,3,2025-01-25T12:30:00Z,2024,Round,64,32,Bradford,Walsall,3.0,0.0,3.0,0.0,Ended
+4158957,3,2025-01-25T12:30:00Z,2024,Round,52,6054,MK Dons,AFC Wimbledon,0.0,0.0,0.0,0.0,Ended
+4158959,3,2025-01-25T15:00:00Z,2024,Round,71,5998,Notts County,Bromley,1.0,1.0,1.0,1.0,Ended
+4158956,3,2025-01-25T15:00:00Z,2024,Round,126,31,Fleetwood Town,Carlisle Utd,1.0,2.0,1.0,2.0,Ended
+4158955,3,2025-01-25T15:00:00Z,2024,Round,30,10026,Doncaster,Harrogate Town,1.0,0.0,1.0,0.0,Ended
+4158954,3,2025-01-25T15:00:00Z,2024,Round,48,68,Crewe,Accrington,0.0,1.0,0.0,1.0,Ended
+4158961,3,2025-01-25T15:00:00Z,2024,Round,33,47,Tranmere,Gillingham,1.0,1.0,1.0,1.0,Ended
+4158952,3,2025-01-25T15:00:00Z,2024,Round,59,51,Chesterfield,Port Vale,1.0,1.0,1.0,1.0,Ended
+4158951,3,2025-01-25T15:00:00Z,2024,Round,46,22047,Cheltenham,Salford City,2.0,1.0,2.0,1.0,Ended
+4158949,3,2025-01-25T15:00:00Z,2024,Round,101,62,Barrow,Grimsby,3.0,0.0,3.0,0.0,Ended
+4158953,3,2025-01-25T15:00:00Z,2024,Round,27,61,Colchester,Morecambe,1.0,0.0,1.0,0.0,Ended
+4158972,3,2025-01-28T19:45:00Z,2024,Round,40,33,Swindon,Tranmere,3.0,1.0,3.0,1.0,Ended
+4158971,3,2025-01-28T19:45:00Z,2024,Round,22047,7196,Salford City,Newport County,1.0,1.0,1.0,1.0,Ended
+4158970,3,2025-01-28T19:45:00Z,2024,Round,71,31,Notts County,Carlisle Utd,1.0,0.0,1.0,0.0,Ended
+4158968,3,2025-01-28T19:45:00Z,2024,Round,62,47,Grimsby,Gillingham,1.0,1.0,1.0,1.0,Ended
+4158969,3,2025-01-28T19:45:00Z,2024,Round,52,10026,MK Dons,Harrogate Town,2.0,1.0,2.0,1.0,Ended
+4158965,3,2025-01-28T19:45:00Z,2024,Round,48,6054,Crewe,AFC Wimbledon,1.0,1.0,1.0,1.0,Ended
+4158964,3,2025-01-28T19:45:00Z,2024,Round,59,5998,Chesterfield,Bromley,3.0,0.0,3.0,0.0,Ended
+4158963,3,2025-01-28T19:45:00Z,2024,Round,64,61,Bradford,Morecambe,1.0,0.0,1.0,0.0,Ended
+4158960,3,2025-01-28T19:45:00Z,2024,Round,68,46,Accrington,Cheltenham,0.0,0.0,0.0,0.0,Ended
+4158967,3,2025-01-28T19:45:00Z,2024,Round,126,32,Fleetwood Town,Walsall,2.0,0.0,2.0,0.0,Ended
+4158962,3,2025-01-29T20:00:00Z,2024,Round,101,30,Barrow,Doncaster,1.0,3.0,1.0,3.0,Ended
+4158976,3,2025-02-01T12:30:00Z,2024,Round,46,59,Cheltenham,Chesterfield,1.0,0.0,1.0,0.0,Ended
+4158977,3,2025-02-01T12:30:00Z,2024,Round,47,71,Gillingham,Notts County,1.0,2.0,1.0,2.0,Ended
+4158984,3,2025-02-01T15:00:00Z,2024,Round,32,22047,Walsall,Salford City,2.0,2.0,2.0,2.0,Ended
+4158979,3,2025-02-01T15:00:00Z,2024,Round,61,126,Morecambe,Fleetwood Town,4.0,2.0,4.0,2.0,Ended
+4158974,3,2025-02-01T15:00:00Z,2024,Round,5998,62,Bromley,Grimsby,0.0,2.0,0.0,2.0,Ended
+4158983,3,2025-02-01T15:00:00Z,2024,Round,33,27,Tranmere,Colchester,1.0,3.0,1.0,3.0,Ended
+4158975,3,2025-02-01T15:00:00Z,2024,Round,31,40,Carlisle Utd,Swindon,1.0,5.0,1.0,5.0,Ended
+4158981,3,2025-02-01T15:00:00Z,2024,Round,7196,101,Newport County,Barrow,1.0,0.0,1.0,0.0,Ended
+4158980,3,2025-02-01T15:00:00Z,2024,Round,10026,48,Harrogate Town,Crewe,1.0,1.0,1.0,1.0,Ended
+4158978,3,2025-02-01T15:00:00Z,2024,Round,30,52,Doncaster,MK Dons,2.0,1.0,2.0,1.0,Ended
+4158982,3,2025-02-01T15:00:00Z,2024,Round,51,68,Port Vale,Accrington,2.0,1.0,2.0,1.0,Ended
+4158973,3,2025-02-01T15:00:00Z,2024,Round,6054,64,AFC Wimbledon,Bradford,1.0,0.0,1.0,0.0,Ended
+4158827,3,2025-02-04T19:45:00Z,2024,Round,22047,5998,Salford City,Bromley,3.0,3.0,3.0,3.0,Ended
+4158922,3,2025-02-04T19:45:00Z,2024,Round,7196,61,Newport County,Morecambe,2.0,1.0,2.0,1.0,Ended
+4158988,3,2025-02-06T19:45:00Z,2024,Round,59,30,Chesterfield,Doncaster,5.0,2.0,5.0,2.0,Ended
+4158996,3,2025-02-08T12:30:00Z,2024,Round,40,51,Swindon,Port Vale,3.0,3.0,3.0,3.0,Ended
+4158987,3,2025-02-08T12:30:00Z,2024,Round,64,10026,Bradford,Harrogate Town,1.0,0.0,1.0,0.0,Ended
+4158995,3,2025-02-08T15:00:00Z,2024,Round,71,61,Notts County,Morecambe,2.0,0.0,2.0,0.0,Ended
+4158992,3,2025-02-08T15:00:00Z,2024,Round,62,31,Grimsby,Carlisle Utd,2.0,1.0,2.0,1.0,Ended
+4158985,3,2025-02-08T15:00:00Z,2024,Round,68,6054,Accrington,AFC Wimbledon,0.0,0.0,0.0,0.0,Ended
+4158993,3,2025-02-08T15:00:00Z,2024,Round,52,5998,MK Dons,Bromley,0.0,1.0,0.0,1.0,Ended
+4158994,3,2025-02-08T15:00:00Z,2024,Round,22047,33,Salford City,Tranmere,2.0,0.0,2.0,0.0,Ended
+4158990,3,2025-02-08T15:00:00Z,2024,Round,48,7196,Crewe,Newport County,0.0,3.0,0.0,3.0,Ended
+4158989,3,2025-02-08T15:00:00Z,2024,Round,27,32,Colchester,Walsall,2.0,1.0,2.0,1.0,Ended
+4158986,3,2025-02-08T15:00:00Z,2024,Round,101,47,Barrow,Gillingham,3.0,0.0,3.0,0.0,Ended
+4158991,3,2025-02-08T15:00:00Z,2024,Round,126,46,Fleetwood Town,Cheltenham,2.0,0.0,2.0,0.0,Ended
+4158842,3,2025-02-11T19:45:00Z,2024,Round,101,52,Barrow,MK Dons,2.0,1.0,2.0,1.0,Ended
+4158814,3,2025-02-11T19:45:00Z,2024,Round,33,126,Tranmere,Fleetwood Town,0.0,0.0,0.0,0.0,Ended
+4158816,3,2025-02-11T19:45:00Z,2024,Round,32,47,Walsall,Gillingham,1.0,1.0,1.0,1.0,Ended
+4158818,3,2025-02-11T19:45:00Z,2024,Round,64,68,Bradford,Accrington,1.0,0.0,1.0,0.0,Ended
+4294321,3,2025-02-11T19:45:00Z,2024,Round,6054,48,AFC Wimbledon,Crewe,3.0,0.0,3.0,0.0,Ended
+4158849,3,2025-02-11T19:45:00Z,2024,Round,7196,31,Newport County,Carlisle Utd,1.0,0.0,1.0,0.0,Ended
+4159006,3,2025-02-13T20:00:00Z,2024,Round,51,71,Port Vale,Notts County,1.0,0.0,1.0,0.0,Ended
+4158997,3,2025-02-15T12:30:00Z,2024,Round,6054,22047,AFC Wimbledon,Salford City,1.0,0.0,1.0,0.0,Ended
+4159001,3,2025-02-15T12:30:00Z,2024,Round,30,62,Doncaster,Grimsby,1.0,2.0,1.0,2.0,Ended
+4159000,3,2025-02-15T15:00:00Z,2024,Round,46,101,Cheltenham,Barrow,3.0,2.0,3.0,2.0,Ended
+4158999,3,2025-02-15T15:00:00Z,2024,Round,31,27,Carlisle Utd,Colchester,0.0,0.0,0.0,0.0,Ended
+4159004,3,2025-02-15T15:00:00Z,2024,Round,7196,64,Newport County,Bradford,0.0,0.0,0.0,0.0,Ended
+4158998,3,2025-02-15T15:00:00Z,2024,Round,5998,126,Bromley,Fleetwood Town,1.0,0.0,1.0,0.0,Ended
+4159005,3,2025-02-15T15:00:00Z,2024,Round,61,68,Morecambe,Accrington,2.0,0.0,2.0,0.0,Ended
+4159007,3,2025-02-15T15:00:00Z,2024,Round,33,52,Tranmere,MK Dons,1.0,1.0,1.0,1.0,Ended
+4159002,3,2025-02-15T15:00:00Z,2024,Round,47,48,Gillingham,Crewe,0.0,0.0,0.0,0.0,Ended
+4159008,3,2025-02-15T15:00:00Z,2024,Round,32,59,Walsall,Chesterfield,3.0,1.0,3.0,1.0,Ended
+4159003,3,2025-02-15T15:00:00Z,2024,Round,10026,40,Harrogate Town,Swindon,1.0,0.0,1.0,0.0,Ended
+4158932,3,2025-02-18T19:45:00Z,2024,Round,61,30,Morecambe,Doncaster,0.0,1.0,0.0,1.0,Ended
+4158851,3,2025-02-18T19:45:00Z,2024,Round,71,27,Notts County,Colchester,1.0,1.0,1.0,1.0,Ended
+4158920,3,2025-02-18T19:45:00Z,2024,Round,126,6054,Fleetwood Town,AFC Wimbledon,0.0,0.0,0.0,0.0,Ended
+4159016,3,2025-02-22T12:30:00Z,2024,Round,61,32,Morecambe,Walsall,0.0,2.0,0.0,2.0,Ended
+4159013,3,2025-02-22T12:30:00Z,2024,Round,48,101,Crewe,Barrow,3.0,0.0,3.0,0.0,Ended
+4159011,3,2025-02-22T15:00:00Z,2024,Round,5998,10026,Bromley,Harrogate Town,2.0,0.0,2.0,0.0,Ended
+4159019,3,2025-02-22T15:00:00Z,2024,Round,71,33,Notts County,Tranmere,2.0,1.0,2.0,1.0,Ended
+4159014,3,2025-02-22T15:00:00Z,2024,Round,27,6054,Colchester,AFC Wimbledon,1.0,1.0,1.0,1.0,Ended
+4159021,3,2025-02-22T15:00:00Z,2024,Round,40,59,Swindon,Chesterfield,1.0,0.0,1.0,0.0,Ended
+4159018,3,2025-02-22T15:00:00Z,2024,Round,51,22047,Port Vale,Salford City,2.0,1.0,2.0,1.0,Ended
+4159010,3,2025-02-22T15:00:00Z,2024,Round,64,52,Bradford,MK Dons,2.0,0.0,2.0,0.0,Ended
+4159015,3,2025-02-22T15:00:00Z,2024,Round,62,126,Grimsby,Fleetwood Town,2.0,1.0,2.0,1.0,Ended
+4159012,3,2025-02-22T15:00:00Z,2024,Round,31,47,Carlisle Utd,Gillingham,0.0,0.0,0.0,0.0,Ended
+4159009,3,2025-02-22T15:00:00Z,2024,Round,68,30,Accrington,Doncaster,1.0,2.0,1.0,2.0,Ended
+4159017,3,2025-02-22T15:00:00Z,2024,Round,7196,46,Newport County,Cheltenham,0.0,3.0,0.0,3.0,Ended
+4158927,3,2025-02-25T19:45:00Z,2024,Round,5998,64,Bromley,Bradford,0.0,1.0,0.0,1.0,Ended
+4158929,3,2025-02-25T19:45:00Z,2024,Round,47,126,Gillingham,Fleetwood Town,1.0,2.0,1.0,2.0,Ended
+4158916,3,2025-02-25T19:45:00Z,2024,Round,46,32,Cheltenham,Walsall,2.0,2.0,2.0,2.0,Ended
+4158887,3,2025-02-25T19:45:00Z,2024,Round,33,68,Tranmere,Accrington,0.0,1.0,0.0,1.0,Ended
+4159022,3,2025-02-27T20:00:00Z,2024,Round,101,31,Barrow,Carlisle Utd,0.0,1.0,0.0,1.0,Ended
+4159030,3,2025-03-01T12:30:00Z,2024,Round,22047,64,Salford City,Bradford,1.0,2.0,1.0,2.0,Ended
+4159031,3,2025-03-01T12:30:00Z,2024,Round,33,51,Tranmere,Port Vale,1.0,1.0,1.0,1.0,Ended
+4159027,3,2025-03-01T15:00:00Z,2024,Round,47,61,Gillingham,Morecambe,1.0,0.0,1.0,0.0,Ended
+4159020,3,2025-03-01T15:00:00Z,2024,Round,6054,5998,AFC Wimbledon,Bromley,0.0,1.0,0.0,1.0,Ended
+4159023,3,2025-03-01T15:00:00Z,2024,Round,46,62,Cheltenham,Grimsby,1.0,1.0,1.0,1.0,Ended
+4159024,3,2025-03-01T15:00:00Z,2024,Round,59,48,Chesterfield,Crewe,1.0,3.0,1.0,3.0,Ended
+4159025,3,2025-03-01T15:00:00Z,2024,Round,30,7196,Doncaster,Newport County,3.0,0.0,3.0,0.0,Ended
+4159026,3,2025-03-01T15:00:00Z,2024,Round,126,71,Fleetwood Town,Notts County,2.0,2.0,2.0,2.0,Ended
+4159028,3,2025-03-01T15:00:00Z,2024,Round,10026,68,Harrogate Town,Accrington,2.0,1.0,2.0,1.0,Ended
+4159029,3,2025-03-01T15:00:00Z,2024,Round,52,27,MK Dons,Colchester,0.0,1.0,0.0,1.0,Ended
+4159032,3,2025-03-01T15:00:00Z,2024,Round,32,40,Walsall,Swindon,0.0,1.0,0.0,1.0,Ended
+4159041,3,2025-03-04T19:45:00Z,2024,Round,7196,47,Newport County,Gillingham,3.0,1.0,3.0,1.0,Ended
+4159042,3,2025-03-04T19:45:00Z,2024,Round,71,101,Notts County,Barrow,1.0,2.0,1.0,2.0,Ended
+4159040,3,2025-03-04T19:45:00Z,2024,Round,61,6054,Morecambe,AFC Wimbledon,1.0,0.0,1.0,0.0,Ended
+4159044,3,2025-03-04T19:45:00Z,2024,Round,51,10026,Port Vale,Harrogate Town,0.0,0.0,0.0,0.0,Ended
+4159043,3,2025-03-04T19:45:00Z,2024,Round,40,22047,Swindon,Salford City,2.0,2.0,2.0,2.0,Ended
+4159039,3,2025-03-04T19:45:00Z,2024,Round,48,126,Crewe,Fleetwood Town,1.0,4.0,1.0,4.0,Ended
+4159038,3,2025-03-04T19:45:00Z,2024,Round,62,33,Grimsby,Tranmere,1.0,1.0,1.0,1.0,Ended
+4159037,3,2025-03-04T19:45:00Z,2024,Round,27,59,Colchester,Chesterfield,1.0,0.0,1.0,0.0,Ended
+4159036,3,2025-03-04T19:45:00Z,2024,Round,31,32,Carlisle Utd,Walsall,1.0,1.0,1.0,1.0,Ended
+4159035,3,2025-03-04T19:45:00Z,2024,Round,5998,30,Bromley,Doncaster,1.0,0.0,1.0,0.0,Ended
+4159034,3,2025-03-04T19:45:00Z,2024,Round,64,46,Bradford,Cheltenham,3.0,0.0,3.0,0.0,Ended
+4159033,3,2025-03-04T19:45:00Z,2024,Round,68,52,Accrington,MK Dons,2.0,0.0,2.0,0.0,Ended
+4159045,3,2025-03-08T12:30:00Z,2024,Round,6054,71,AFC Wimbledon,Notts County,2.0,0.0,2.0,0.0,Ended
+4159056,3,2025-03-08T12:30:00Z,2024,Round,32,62,Walsall,Grimsby,1.0,3.0,1.0,3.0,Ended
+4159055,3,2025-03-08T15:00:00Z,2024,Round,22047,48,Salford City,Crewe,1.0,1.0,1.0,1.0,Ended
+4159054,3,2025-03-08T15:00:00Z,2024,Round,33,5998,Tranmere,Bromley,2.0,1.0,2.0,1.0,Ended
+4159052,3,2025-03-08T15:00:00Z,2024,Round,10026,31,Harrogate Town,Carlisle Utd,1.0,0.0,1.0,0.0,Ended
+4159051,3,2025-03-08T15:00:00Z,2024,Round,47,64,Gillingham,Bradford,1.0,0.0,1.0,0.0,Ended
+4159053,3,2025-03-08T15:00:00Z,2024,Round,52,61,MK Dons,Morecambe,2.0,1.0,2.0,1.0,Ended
+4159049,3,2025-03-08T15:00:00Z,2024,Round,59,7196,Chesterfield,Newport County,2.0,1.0,2.0,1.0,Ended
+4159048,3,2025-03-08T15:00:00Z,2024,Round,30,40,Doncaster,Swindon,2.0,2.0,2.0,2.0,Ended
+4159047,3,2025-03-08T15:00:00Z,2024,Round,46,27,Cheltenham,Colchester,0.0,1.0,0.0,1.0,Ended
+4159046,3,2025-03-08T15:00:00Z,2024,Round,101,68,Barrow,Accrington,2.0,0.0,2.0,0.0,Ended
+4159050,3,2025-03-08T15:00:00Z,2024,Round,126,51,Fleetwood Town,Port Vale,1.0,1.0,1.0,1.0,Ended
+4158966,3,2025-03-11T19:45:00Z,2024,Round,27,51,Colchester,Port Vale,2.0,1.0,2.0,1.0,Ended
+4158930,3,2025-03-11T19:45:00Z,2024,Round,62,71,Grimsby,Notts County,0.0,2.0,0.0,2.0,Ended
+4158934,3,2025-03-11T19:45:00Z,2024,Round,22047,59,Salford City,Chesterfield,0.0,4.0,0.0,4.0,Ended
+4158924,3,2025-03-11T19:45:00Z,2024,Round,6054,46,AFC Wimbledon,Cheltenham,1.0,2.0,1.0,2.0,Ended
+4158925,3,2025-03-11T19:45:00Z,2024,Round,68,7196,Accrington,Newport County,5.0,0.0,5.0,0.0,Ended
+4159059,3,2025-03-13T20:00:00Z,2024,Round,5998,32,Bromley,Walsall,2.0,2.0,2.0,2.0,Ended
+4159062,3,2025-03-15T12:30:00Z,2024,Round,48,30,Crewe,Doncaster,1.0,1.0,1.0,1.0,Ended
+4159068,3,2025-03-15T12:30:00Z,2024,Round,40,46,Swindon,Cheltenham,3.0,3.0,3.0,3.0,Ended
+4159064,3,2025-03-15T15:00:00Z,2024,Round,61,101,Morecambe,Barrow,2.0,2.0,2.0,2.0,Ended
+4159067,3,2025-03-15T15:00:00Z,2024,Round,51,52,Port Vale,MK Dons,3.0,0.0,3.0,0.0,Ended
+4159066,3,2025-03-15T15:00:00Z,2024,Round,71,59,Notts County,Chesterfield,1.0,2.0,1.0,2.0,Ended
+4159063,3,2025-03-15T15:00:00Z,2024,Round,62,22047,Grimsby,Salford City,0.0,1.0,0.0,1.0,Ended
+4159065,3,2025-03-15T15:00:00Z,2024,Round,7196,10026,Newport County,Harrogate Town,3.0,0.0,3.0,0.0,Ended
+4159060,3,2025-03-15T15:00:00Z,2024,Round,31,6054,Carlisle Utd,AFC Wimbledon,1.0,2.0,1.0,2.0,Ended
+4159061,3,2025-03-15T15:00:00Z,2024,Round,27,126,Colchester,Fleetwood Town,3.0,0.0,3.0,0.0,Ended
+4159058,3,2025-03-15T15:00:00Z,2024,Round,64,33,Bradford,Tranmere,0.0,1.0,0.0,1.0,Ended
+4159057,3,2025-03-15T15:00:00Z,2024,Round,68,47,Accrington,Gillingham,1.0,1.0,1.0,1.0,Ended
+4159078,3,2025-03-22T12:30:00Z,2024,Round,71,48,Notts County,Crewe,0.0,0.0,0.0,0.0,Ended
+4159069,3,2025-03-22T15:00:00Z,2024,Round,6054,101,AFC Wimbledon,Barrow,2.0,2.0,2.0,2.0,Ended
+4159070,3,2025-03-22T15:00:00Z,2024,Round,64,27,Bradford,Colchester,4.0,1.0,4.0,1.0,Ended
+4159071,3,2025-03-22T15:00:00Z,2024,Round,31,5998,Carlisle Utd,Bromley,2.0,1.0,2.0,1.0,Ended
+4159072,3,2025-03-22T15:00:00Z,2024,Round,46,52,Cheltenham,MK Dons,0.0,1.0,0.0,1.0,Ended
+4159073,3,2025-03-22T15:00:00Z,2024,Round,59,10026,Chesterfield,Harrogate Town,0.0,0.0,0.0,0.0,Ended
+4159074,3,2025-03-22T15:00:00Z,2024,Round,126,33,Fleetwood Town,Tranmere,0.0,0.0,0.0,0.0,Ended
+4159075,3,2025-03-22T15:00:00Z,2024,Round,47,32,Gillingham,Walsall,0.0,0.0,0.0,0.0,Ended
+4159076,3,2025-03-22T15:00:00Z,2024,Round,62,7196,Grimsby,Newport County,1.0,0.0,1.0,0.0,Ended
+4159077,3,2025-03-22T15:00:00Z,2024,Round,51,61,Port Vale,Morecambe,1.0,0.0,1.0,0.0,Ended
+4159080,3,2025-03-22T15:00:00Z,2024,Round,40,68,Swindon,Accrington,0.0,0.0,0.0,0.0,Ended
+4158933,3,2025-03-25T19:30:00Z,2024,Round,51,101,Port Vale,Barrow,0.0,1.0,0.0,1.0,Ended
+4158928,3,2025-03-25T19:45:00Z,2024,Round,31,52,Carlisle Utd,MK Dons,2.0,2.0,2.0,2.0,Ended
+4159084,3,2025-03-28T19:45:00Z,2024,Round,27,62,Colchester,Grimsby,1.0,2.0,1.0,2.0,Ended
+4159091,3,2025-03-28T19:45:00Z,2024,Round,33,46,Tranmere,Cheltenham,2.0,0.0,2.0,0.0,Ended
+4159081,3,2025-03-29T12:30:00Z,2024,Round,68,64,Accrington,Bradford,0.0,0.0,0.0,0.0,Ended
+4159085,3,2025-03-29T12:30:00Z,2024,Round,48,51,Crewe,Port Vale,0.0,1.0,0.0,1.0,Ended
+4159092,3,2025-03-29T15:00:00Z,2024,Round,32,6054,Walsall,AFC Wimbledon,1.0,1.0,1.0,1.0,Ended
+4159090,3,2025-03-29T15:00:00Z,2024,Round,7196,71,Newport County,Notts County,0.0,2.0,0.0,2.0,Ended
+4159089,3,2025-03-29T15:00:00Z,2024,Round,61,40,Morecambe,Swindon,1.0,0.0,1.0,0.0,Ended
+4159088,3,2025-03-29T15:00:00Z,2024,Round,52,126,MK Dons,Fleetwood Town,2.0,4.0,2.0,4.0,Ended
+4159086,3,2025-03-29T15:00:00Z,2024,Round,30,31,Doncaster,Carlisle Utd,3.0,0.0,3.0,0.0,Ended
+4159083,3,2025-03-29T15:00:00Z,2024,Round,5998,22047,Bromley,Salford City,2.0,3.0,2.0,3.0,Ended
+4159082,3,2025-03-29T15:00:00Z,2024,Round,101,59,Barrow,Chesterfield,0.0,1.0,0.0,1.0,Ended
+4159087,3,2025-03-29T15:00:00Z,2024,Round,10026,47,Harrogate Town,Gillingham,1.0,1.0,1.0,1.0,Ended
+4159099,3,2025-04-01T18:45:00Z,2024,Round,10026,33,Harrogate Town,Tranmere,3.0,2.0,3.0,2.0,Ended
+4159104,3,2025-04-01T18:45:00Z,2024,Round,40,6054,Swindon,AFC Wimbledon,2.0,1.0,2.0,1.0,Ended
+4159101,3,2025-04-01T18:45:00Z,2024,Round,7196,5998,Newport County,Bromley,1.0,1.0,1.0,1.0,Ended
+4159100,3,2025-04-01T18:45:00Z,2024,Round,61,46,Morecambe,Cheltenham,2.0,0.0,2.0,0.0,Ended
+4159098,3,2025-04-01T18:45:00Z,2024,Round,30,32,Doncaster,Walsall,2.0,2.0,2.0,2.0,Ended
+4159103,3,2025-04-01T18:45:00Z,2024,Round,51,64,Port Vale,Bradford,2.0,0.0,2.0,0.0,Ended
+4159096,3,2025-04-01T18:45:00Z,2024,Round,48,62,Crewe,Grimsby,2.0,0.0,2.0,0.0,Ended
+4159095,3,2025-04-01T18:45:00Z,2024,Round,59,31,Chesterfield,Carlisle Utd,2.0,1.0,2.0,1.0,Ended
+4159094,3,2025-04-01T18:45:00Z,2024,Round,101,22047,Barrow,Salford City,1.0,1.0,1.0,1.0,Ended
+4159097,3,2025-04-01T18:45:00Z,2024,Round,47,27,Gillingham,Colchester,1.0,1.0,1.0,1.0,Ended
+4159093,3,2025-04-01T18:45:00Z,2024,Round,68,126,Accrington,Fleetwood Town,1.0,4.0,1.0,4.0,Ended
+4159102,3,2025-04-02T18:45:00Z,2024,Round,71,52,Notts County,MK Dons,3.0,0.0,3.0,0.0,Ended
+4159109,3,2025-04-05T11:30:00Z,2024,Round,46,30,Cheltenham,Doncaster,0.0,2.0,0.0,2.0,Ended
+4159116,3,2025-04-05T11:30:00Z,2024,Round,32,51,Walsall,Port Vale,2.0,3.0,2.0,3.0,Ended
+4159115,3,2025-04-05T11:45:00Z,2024,Round,33,59,Tranmere,Chesterfield,4.0,0.0,4.0,0.0,Ended
+4159105,3,2025-04-05T14:00:00Z,2024,Round,6054,10026,AFC Wimbledon,Harrogate Town,1.0,0.0,1.0,0.0,Ended
+4159106,3,2025-04-05T14:00:00Z,2024,Round,64,48,Bradford,Crewe,2.0,0.0,2.0,0.0,Ended
+4159107,3,2025-04-05T14:00:00Z,2024,Round,31,7196,Carlisle Utd,Newport County,3.0,2.0,3.0,2.0,Ended
+4159108,3,2025-04-05T14:00:00Z,2024,Round,5998,68,Bromley,Accrington,4.0,0.0,4.0,0.0,Ended
+4159110,3,2025-04-05T14:00:00Z,2024,Round,27,71,Colchester,Notts County,1.0,0.0,1.0,0.0,Ended
+4159111,3,2025-04-05T14:00:00Z,2024,Round,52,101,MK Dons,Barrow,0.0,3.0,0.0,3.0,Ended
+4159112,3,2025-04-05T14:00:00Z,2024,Round,126,40,Fleetwood Town,Swindon,0.0,4.0,0.0,4.0,Ended
+4159113,3,2025-04-05T14:00:00Z,2024,Round,62,61,Grimsby,Morecambe,3.0,1.0,3.0,1.0,Ended
+4159114,3,2025-04-05T14:00:00Z,2024,Round,22047,47,Salford City,Gillingham,2.0,2.0,2.0,2.0,Ended
+4158915,3,2025-04-08T18:45:00Z,2024,Round,59,47,Chesterfield,Gillingham,1.0,1.0,1.0,1.0,Ended
+4159120,3,2025-04-10T19:00:00Z,2024,Round,48,46,Crewe,Cheltenham,2.0,3.0,2.0,3.0,Ended
+4159126,3,2025-04-11T18:45:00Z,2024,Round,71,22047,Notts County,Salford City,1.0,3.0,1.0,3.0,Ended
+4159121,3,2025-04-12T11:30:00Z,2024,Round,30,6054,Doncaster,AFC Wimbledon,1.0,1.0,1.0,1.0,Ended
+4159129,3,2025-04-12T11:30:00Z,2024,Round,40,64,Swindon,Bradford,5.0,4.0,5.0,4.0,Ended
+4159127,3,2025-04-12T14:00:00Z,2024,Round,51,5998,Port Vale,Bromley,5.0,0.0,5.0,0.0,Ended
+4159125,3,2025-04-12T14:00:00Z,2024,Round,7196,27,Newport County,Colchester,0.0,2.0,0.0,2.0,Ended
+4159123,3,2025-04-12T14:00:00Z,2024,Round,10026,62,Harrogate Town,Grimsby,2.0,2.0,2.0,2.0,Ended
+4159124,3,2025-04-12T14:00:00Z,2024,Round,61,31,Morecambe,Carlisle Utd,0.0,2.0,0.0,2.0,Ended
+4159119,3,2025-04-12T14:00:00Z,2024,Round,101,32,Barrow,Walsall,2.0,0.0,2.0,0.0,Ended
+4159118,3,2025-04-12T14:00:00Z,2024,Round,59,126,Chesterfield,Fleetwood Town,3.0,0.0,3.0,0.0,Ended
+4159117,3,2025-04-12T14:00:00Z,2024,Round,68,33,Accrington,Tranmere,3.0,3.0,3.0,3.0,Ended
+4159122,3,2025-04-12T14:00:00Z,2024,Round,47,52,Gillingham,MK Dons,1.0,0.0,1.0,0.0,Ended
+4159079,3,2025-04-15T18:45:00Z,2024,Round,22047,30,Salford City,Doncaster,1.0,1.0,1.0,1.0,Ended
+4159130,3,2025-04-17T19:00:00Z,2024,Round,64,71,Bradford,Notts County,1.0,1.0,1.0,1.0,Ended
+4159140,3,2025-04-18T14:00:00Z,2024,Round,32,10026,Walsall,Harrogate Town,2.0,2.0,2.0,2.0,Ended
+4159139,3,2025-04-18T14:00:00Z,2024,Round,33,30,Tranmere,Doncaster,0.0,3.0,0.0,3.0,Ended
+4159138,3,2025-04-18T14:00:00Z,2024,Round,22047,68,Salford City,Accrington,1.0,2.0,1.0,2.0,Ended
+4159137,3,2025-04-18T14:00:00Z,2024,Round,52,7196,MK Dons,Newport County,0.0,0.0,0.0,0.0,Ended
+4159136,3,2025-04-18T14:00:00Z,2024,Round,62,40,Grimsby,Swindon,0.0,4.0,0.0,4.0,Ended
+4159133,3,2025-04-18T14:00:00Z,2024,Round,46,47,Cheltenham,Gillingham,1.0,1.0,1.0,1.0,Ended
+4159134,3,2025-04-18T14:00:00Z,2024,Round,126,101,Fleetwood Town,Barrow,0.0,0.0,0.0,0.0,Ended
+4159132,3,2025-04-18T14:00:00Z,2024,Round,31,51,Carlisle Utd,Port Vale,3.0,2.0,3.0,2.0,Ended
+4159131,3,2025-04-18T14:00:00Z,2024,Round,5998,61,Bromley,Morecambe,1.0,0.0,1.0,0.0,Ended
+4159128,3,2025-04-18T14:00:00Z,2024,Round,6054,59,AFC Wimbledon,Chesterfield,0.0,0.0,0.0,0.0,Ended
+4159135,3,2025-04-18T14:00:00Z,2024,Round,27,48,Colchester,Crewe,0.0,0.0,0.0,0.0,Ended
+4159148,3,2025-04-21T11:30:00Z,2024,Round,7196,32,Newport County,Walsall,0.0,0.0,0.0,0.0,Ended
+4159151,3,2025-04-21T14:00:00Z,2024,Round,51,62,Port Vale,Grimsby,2.0,2.0,2.0,2.0,Ended
+4159150,3,2025-04-21T14:00:00Z,2024,Round,47,6054,Gillingham,AFC Wimbledon,1.0,0.0,1.0,0.0,Ended
+4159149,3,2025-04-21T14:00:00Z,2024,Round,71,46,Notts County,Cheltenham,1.0,2.0,1.0,2.0,Ended
+4159147,3,2025-04-21T14:00:00Z,2024,Round,61,22047,Morecambe,Salford City,1.0,3.0,1.0,3.0,Ended
+4159146,3,2025-04-21T14:00:00Z,2024,Round,10026,126,Harrogate Town,Fleetwood Town,3.0,1.0,3.0,1.0,Ended
+4159152,3,2025-04-21T14:00:00Z,2024,Round,40,5998,Swindon,Bromley,0.0,1.0,0.0,1.0,Ended
+4159144,3,2025-04-21T14:00:00Z,2024,Round,30,27,Doncaster,Colchester,3.0,0.0,3.0,0.0,Ended
+4159143,3,2025-04-21T14:00:00Z,2024,Round,59,64,Chesterfield,Bradford,3.0,3.0,3.0,3.0,Ended
+4159142,3,2025-04-21T14:00:00Z,2024,Round,101,33,Barrow,Tranmere,0.0,0.0,0.0,0.0,Ended
+4159141,3,2025-04-21T14:00:00Z,2024,Round,68,31,Accrington,Carlisle Utd,1.0,1.0,1.0,1.0,Ended
+4159145,3,2025-04-21T14:00:00Z,2024,Round,48,52,Crewe,MK Dons,0.0,1.0,0.0,1.0,Ended
+4159153,3,2025-04-26T11:30:00Z,2024,Round,6054,51,AFC Wimbledon,Port Vale,0.0,2.0,0.0,2.0,Ended
+4159157,3,2025-04-26T11:30:00Z,2024,Round,30,64,Doncaster,Bradford,2.0,1.0,2.0,1.0,Ended
+4159160,3,2025-04-26T12:00:00Z,2024,Round,10026,71,Harrogate Town,Notts County,1.0,3.0,1.0,3.0,Ended
+4159164,3,2025-04-26T14:00:00Z,2024,Round,32,68,Walsall,Accrington,0.0,1.0,0.0,1.0,Ended
+4159163,3,2025-04-26T14:00:00Z,2024,Round,33,48,Tranmere,Crewe,2.0,0.0,2.0,0.0,Ended
+4159162,3,2025-04-26T14:00:00Z,2024,Round,22047,27,Salford City,Colchester,4.0,1.0,4.0,1.0,Ended
+4159161,3,2025-04-26T14:00:00Z,2024,Round,52,62,MK Dons,Grimsby,0.0,0.0,0.0,0.0,Ended
+4159156,3,2025-04-26T14:00:00Z,2024,Round,59,61,Chesterfield,Morecambe,4.0,1.0,4.0,1.0,Ended
+4159158,3,2025-04-26T14:00:00Z,2024,Round,126,7196,Fleetwood Town,Newport County,2.0,0.0,2.0,0.0,Ended
+4159155,3,2025-04-26T14:00:00Z,2024,Round,101,5998,Barrow,Bromley,3.0,3.0,3.0,3.0,Ended
+4159154,3,2025-04-26T14:00:00Z,2024,Round,46,31,Cheltenham,Carlisle Utd,3.0,2.0,3.0,2.0,Ended
+4159159,3,2025-04-26T14:00:00Z,2024,Round,47,40,Gillingham,Swindon,1.0,1.0,1.0,1.0,Ended
+4159173,3,2025-05-03T14:00:00Z,2024,Round,7196,33,Newport County,Tranmere,1.0,4.0,1.0,4.0,Ended
+4159176,3,2025-05-03T14:00:00Z,2024,Round,51,47,Port Vale,Gillingham,0.0,1.0,0.0,1.0,Ended
+4159175,3,2025-05-03T14:00:00Z,2024,Round,40,52,Swindon,MK Dons,0.0,0.0,0.0,0.0,Ended
+4159174,3,2025-05-03T14:00:00Z,2024,Round,71,30,Notts County,Doncaster,1.0,2.0,1.0,2.0,Ended
+4159172,3,2025-05-03T14:00:00Z,2024,Round,61,10026,Morecambe,Harrogate Town,1.0,2.0,1.0,2.0,Ended
+4159171,3,2025-05-03T14:00:00Z,2024,Round,62,6054,Grimsby,AFC Wimbledon,0.0,1.0,0.0,1.0,Ended
+4159169,3,2025-05-03T14:00:00Z,2024,Round,5998,46,Bromley,Cheltenham,3.0,0.0,3.0,0.0,Ended
+4159167,3,2025-05-03T14:00:00Z,2024,Round,27,101,Colchester,Barrow,0.0,0.0,0.0,0.0,Ended
+4159166,3,2025-05-03T14:00:00Z,2024,Round,64,126,Bradford,Fleetwood Town,1.0,0.0,1.0,0.0,Ended
+4159170,3,2025-05-03T14:00:00Z,2024,Round,48,32,Crewe,Walsall,0.0,1.0,0.0,1.0,Ended
+4159168,3,2025-05-03T14:00:00Z,2024,Round,31,22047,Carlisle Utd,Salford City,2.0,2.0,2.0,2.0,Ended
+4159165,3,2025-05-03T14:00:00Z,2024,Round,68,59,Accrington,Chesterfield,0.0,1.0,0.0,1.0,Ended
+4423757,3,2025-05-10T19:00:00Z,2024,Round,71,6054,Notts County,AFC Wimbledon,0.0,1.0,0.0,1.0,Ended
+4423755,3,2025-05-11T14:30:00Z,2024,Round,59,32,Chesterfield,Walsall,0.0,2.0,0.0,2.0,Ended
+4423754,3,2025-05-16T19:00:00Z,2024,Round,32,59,Walsall,Chesterfield,2.0,1.0,2.0,1.0,Ended
+4423756,3,2025-05-17T11:30:00Z,2024,Round,6054,71,AFC Wimbledon,Notts County,1.0,0.0,1.0,0.0,Ended
+4428640,3,2025-05-26T14:01:00Z,2024,Round,6054,32,AFC Wimbledon,Walsall,1.0,0.0,1.0,0.0,Ended
+4463141,3,2025-08-02T14:00:00Z,2025,Round,68,47,Accrington,Gillingham,1.0,1.0,1.0,1.0,Ended
+4463140,3,2025-08-02T14:00:00Z,2025,Round,69,126,Barnet,Fleetwood Town,0.0,2.0,0.0,2.0,Ended
+4463139,3,2025-08-02T14:00:00Z,2025,Round,42,10026,Bristol Rovers,Harrogate Town,0.0,1.0,0.0,1.0,Ended
+4463138,3,2025-08-02T14:00:00Z,2025,Round,79,46,Cambridge United,Cheltenham,1.0,0.0,1.0,0.0,Ended
+4463137,3,2025-08-02T14:00:00Z,2025,Round,59,101,Chesterfield,Barrow,1.0,0.0,1.0,0.0,Ended
+4463134,3,2025-08-02T14:00:00Z,2025,Round,62,91,Grimsby,Crawley Town,3.0,0.0,3.0,0.0,Ended
+4463135,3,2025-08-02T14:00:00Z,2025,Round,52,39,MK Dons,Oldham,0.0,0.0,0.0,0.0,Ended
+4463132,3,2025-08-02T14:00:00Z,2025,Round,22047,48,Salford City,Crewe,1.0,3.0,1.0,3.0,Ended
+4463131,3,2025-08-02T14:00:00Z,2025,Round,65,5998,Shrewsbury,Bromley,0.0,0.0,0.0,0.0,Ended
+4463130,3,2025-08-02T14:00:00Z,2025,Round,32,40,Walsall,Swindon,2.0,1.0,2.0,1.0,Ended
+4463136,3,2025-08-02T14:00:00Z,2025,Round,27,33,Colchester,Tranmere,1.0,1.0,1.0,1.0,Ended
+4463133,3,2025-08-02T15:00:00Z,2025,Round,7196,71,Newport County,Notts County,1.0,1.0,1.0,1.0,Ended
+4463118,3,2025-08-09T11:30:00Z,2025,Round,33,65,Tranmere,Shrewsbury,4.0,0.0,4.0,0.0,Ended
+4463121,3,2025-08-09T11:30:00Z,2025,Round,71,22047,Notts County,Salford City,1.0,2.0,1.0,2.0,Ended
+4463127,3,2025-08-09T14:00:00Z,2025,Round,46,59,Cheltenham,Chesterfield,0.0,2.0,0.0,2.0,Ended
+4463129,3,2025-08-09T14:00:00Z,2025,Round,101,52,Barrow,MK Dons,0.0,2.0,0.0,2.0,Ended
+4463128,3,2025-08-09T14:00:00Z,2025,Round,5998,69,Bromley,Barnet,2.0,0.0,2.0,0.0,Ended
+4463125,3,2025-08-09T14:00:00Z,2025,Round,48,68,Crewe,Accrington,2.0,0.0,2.0,0.0,Ended
+4463126,3,2025-08-09T14:00:00Z,2025,Round,91,7196,Crawley Town,Newport County,1.0,2.0,1.0,2.0,Ended
+4463123,3,2025-08-09T14:00:00Z,2025,Round,47,32,Gillingham,Walsall,1.0,0.0,1.0,0.0,Ended
+4463124,3,2025-08-09T14:00:00Z,2025,Round,126,42,Fleetwood Town,Bristol Rovers,2.0,1.0,2.0,1.0,Ended
+4463122,3,2025-08-09T14:00:00Z,2025,Round,10026,62,Harrogate Town,Grimsby,3.0,3.0,3.0,3.0,Ended
+4463120,3,2025-08-09T14:00:00Z,2025,Round,39,27,Oldham,Colchester,1.0,1.0,1.0,1.0,Ended
+4463119,3,2025-08-09T14:00:00Z,2025,Round,40,79,Swindon,Cambridge United,3.0,2.0,3.0,2.0,Ended
+4463109,3,2025-08-16T11:30:00Z,2025,Round,39,40,Oldham,Swindon,1.0,2.0,1.0,2.0,Ended
+4463113,3,2025-08-16T11:30:00Z,2025,Round,59,42,Chesterfield,Bristol Rovers,3.0,1.0,3.0,1.0,Ended
+4463116,3,2025-08-16T14:00:00Z,2025,Round,101,71,Barrow,Notts County,2.0,1.0,2.0,1.0,Ended
+4463115,3,2025-08-16T14:00:00Z,2025,Round,5998,126,Bromley,Fleetwood Town,2.0,2.0,2.0,2.0,Ended
+4463114,3,2025-08-16T14:00:00Z,2025,Round,79,10026,Cambridge United,Harrogate Town,1.0,1.0,1.0,1.0,Ended
+4463112,3,2025-08-16T14:00:00Z,2025,Round,48,91,Crewe,Crawley Town,1.0,0.0,1.0,0.0,Ended
+4463117,3,2025-08-16T14:00:00Z,2025,Round,69,32,Barnet,Walsall,1.0,2.0,1.0,2.0,Ended
+4463110,3,2025-08-16T14:00:00Z,2025,Round,52,46,MK Dons,Cheltenham,5.0,0.0,5.0,0.0,Ended
+4463108,3,2025-08-16T14:00:00Z,2025,Round,22047,68,Salford City,Accrington,2.0,1.0,2.0,1.0,Ended
+4463107,3,2025-08-16T14:00:00Z,2025,Round,65,27,Shrewsbury,Colchester,0.0,2.0,0.0,2.0,Ended
+4463106,3,2025-08-16T14:00:00Z,2025,Round,33,47,Tranmere,Gillingham,1.0,1.0,1.0,1.0,Ended
+4463111,3,2025-08-16T14:00:00Z,2025,Round,62,7196,Grimsby,Newport County,2.0,1.0,2.0,1.0,Ended
+4463105,3,2025-08-19T18:30:00Z,2025,Round,7196,22047,Newport County,Salford City,0.0,1.0,0.0,1.0,Ended
+4463103,3,2025-08-19T18:45:00Z,2025,Round,42,39,Bristol Rovers,Oldham,0.0,0.0,0.0,0.0,Ended
+4463102,3,2025-08-19T18:45:00Z,2025,Round,46,5998,Cheltenham,Bromley,1.0,2.0,1.0,2.0,Ended
+4463101,3,2025-08-19T18:45:00Z,2025,Round,27,79,Colchester,Cambridge United,1.0,2.0,1.0,2.0,Ended
+4463100,3,2025-08-19T18:45:00Z,2025,Round,91,52,Crawley Town,MK Dons,1.0,1.0,1.0,1.0,Ended
+4463098,3,2025-08-19T18:45:00Z,2025,Round,47,59,Gillingham,Chesterfield,4.0,1.0,4.0,1.0,Ended
+4463097,3,2025-08-19T18:45:00Z,2025,Round,10026,101,Harrogate Town,Barrow,1.0,0.0,1.0,0.0,Ended
+4463095,3,2025-08-19T18:45:00Z,2025,Round,40,69,Swindon,Barnet,0.0,2.0,0.0,2.0,Ended
+4463099,3,2025-08-19T18:45:00Z,2025,Round,126,48,Fleetwood Town,Crewe,1.0,4.0,1.0,4.0,Ended
+4463094,3,2025-08-19T19:00:00Z,2025,Round,32,62,Walsall,Grimsby,0.0,1.0,0.0,1.0,Ended
+4463096,3,2025-08-20T18:45:00Z,2025,Round,71,65,Notts County,Shrewsbury,4.0,1.0,4.0,1.0,Ended
+4463082,3,2025-08-23T11:30:00Z,2025,Round,32,22047,Walsall,Salford City,1.0,0.0,1.0,0.0,Ended
+4463085,3,2025-08-23T11:30:00Z,2025,Round,7196,52,Newport County,MK Dons,1.0,2.0,1.0,2.0,Ended
+4463089,3,2025-08-23T14:00:00Z,2025,Round,91,33,Crawley Town,Tranmere,0.0,2.0,0.0,2.0,Ended
+4463093,3,2025-08-23T14:00:00Z,2025,Round,68,62,Accrington,Grimsby,1.0,1.0,1.0,1.0,Ended
+4463092,3,2025-08-23T14:00:00Z,2025,Round,42,79,Bristol Rovers,Cambridge United,1.0,0.0,1.0,0.0,Ended
+4463088,3,2025-08-23T14:00:00Z,2025,Round,126,39,Fleetwood Town,Oldham,1.0,1.0,1.0,1.0,Ended
+4463091,3,2025-08-23T14:00:00Z,2025,Round,46,69,Cheltenham,Barnet,0.0,1.0,0.0,1.0,Ended
+4463086,3,2025-08-23T14:00:00Z,2025,Round,10026,59,Harrogate Town,Chesterfield,1.0,2.0,1.0,2.0,Ended
+4463087,3,2025-08-23T14:00:00Z,2025,Round,47,48,Gillingham,Crewe,1.0,0.0,1.0,0.0,Ended
+4463083,3,2025-08-23T14:00:00Z,2025,Round,40,65,Swindon,Shrewsbury,2.0,1.0,2.0,1.0,Ended
+4463090,3,2025-08-23T14:00:00Z,2025,Round,27,101,Colchester,Barrow,0.0,2.0,0.0,2.0,Ended
+4463084,3,2025-08-23T14:00:00Z,2025,Round,71,5998,Notts County,Bromley,2.0,2.0,2.0,2.0,Ended
+4463072,3,2025-08-29T18:45:00Z,2025,Round,22047,46,Salford City,Cheltenham,1.0,1.0,1.0,1.0,Ended
+4463076,3,2025-08-30T11:30:00Z,2025,Round,48,40,Crewe,Swindon,0.0,3.0,0.0,3.0,Ended
+4463080,3,2025-08-30T11:30:00Z,2025,Round,101,126,Barrow,Fleetwood Town,0.0,1.0,0.0,1.0,Ended
+4463081,3,2025-08-30T14:00:00Z,2025,Round,69,27,Barnet,Colchester,1.0,1.0,1.0,1.0,Ended
+4463079,3,2025-08-30T14:00:00Z,2025,Round,5998,10026,Bromley,Harrogate Town,2.0,0.0,2.0,0.0,Ended
+4463078,3,2025-08-30T14:00:00Z,2025,Round,79,7196,Cambridge United,Newport County,2.0,0.0,2.0,0.0,Ended
+4463075,3,2025-08-30T14:00:00Z,2025,Round,62,42,Grimsby,Bristol Rovers,0.0,1.0,0.0,1.0,Ended
+4463077,3,2025-08-30T14:00:00Z,2025,Round,59,91,Chesterfield,Crawley Town,2.0,2.0,2.0,2.0,Ended
+4463073,3,2025-08-30T14:00:00Z,2025,Round,39,47,Oldham,Gillingham,0.0,1.0,0.0,1.0,Ended
+4463071,3,2025-08-30T14:00:00Z,2025,Round,65,68,Shrewsbury,Accrington,0.0,0.0,0.0,0.0,Ended
+4463070,3,2025-08-30T14:00:00Z,2025,Round,33,71,Tranmere,Notts County,1.0,2.0,1.0,2.0,Ended
+4463074,3,2025-08-30T14:00:00Z,2025,Round,52,32,MK Dons,Walsall,0.0,1.0,0.0,1.0,Ended
+4463061,3,2025-09-06T11:30:00Z,2025,Round,7196,42,Newport County,Bristol Rovers,2.0,3.0,2.0,3.0,Ended
+4463063,3,2025-09-06T14:00:00Z,2025,Round,10026,91,Harrogate Town,Crawley Town,0.0,1.0,0.0,1.0,Ended
+4463068,3,2025-09-06T14:00:00Z,2025,Round,101,40,Barrow,Swindon,1.0,3.0,1.0,3.0,Ended
+4463066,3,2025-09-06T14:00:00Z,2025,Round,79,39,Cambridge United,Oldham,0.0,1.0,0.0,1.0,Ended
+4463065,3,2025-09-06T14:00:00Z,2025,Round,46,68,Cheltenham,Accrington,1.0,0.0,1.0,0.0,Ended
+4463062,3,2025-09-06T14:00:00Z,2025,Round,52,62,MK Dons,Grimsby,2.0,3.0,2.0,3.0,Ended
+4463064,3,2025-09-06T14:00:00Z,2025,Round,27,48,Colchester,Crewe,1.0,1.0,1.0,1.0,Ended
+4463058,3,2025-09-06T14:00:00Z,2025,Round,22047,33,Salford City,Tranmere,3.0,1.0,3.0,1.0,Ended
+4463069,3,2025-09-06T14:00:00Z,2025,Round,69,65,Barnet,Shrewsbury,1.0,3.0,1.0,3.0,Ended
+4463059,3,2025-09-06T14:00:00Z,2025,Round,32,59,Walsall,Chesterfield,1.0,0.0,1.0,0.0,Ended
+4463060,3,2025-09-06T14:00:00Z,2025,Round,71,126,Notts County,Fleetwood Town,1.0,0.0,1.0,0.0,Ended
+4463067,3,2025-09-06T16:30:00Z,2025,Round,5998,47,Bromley,Gillingham,2.0,2.0,2.0,2.0,Ended
+4463057,3,2025-09-13T11:30:00Z,2025,Round,68,27,Accrington,Colchester,1.0,0.0,1.0,0.0,Ended
+4463054,3,2025-09-13T11:30:00Z,2025,Round,91,46,Crawley Town,Cheltenham,2.0,0.0,2.0,0.0,Ended
+4463050,3,2025-09-13T14:00:00Z,2025,Round,62,79,Grimsby,Cambridge United,1.0,1.0,1.0,1.0,Ended
+4463056,3,2025-09-13T14:00:00Z,2025,Round,42,101,Bristol Rovers,Barrow,0.0,0.0,,,Aband.
+4463055,3,2025-09-13T14:00:00Z,2025,Round,59,52,Chesterfield,MK Dons,1.0,1.0,1.0,1.0,Ended
+4463051,3,2025-09-13T14:00:00Z,2025,Round,47,71,Gillingham,Notts County,1.0,0.0,1.0,0.0,Ended
+4463047,3,2025-09-13T14:00:00Z,2025,Round,40,10026,Swindon,Harrogate Town,3.0,1.0,3.0,1.0,Ended
+4463052,3,2025-09-13T14:00:00Z,2025,Round,126,32,Fleetwood Town,Walsall,1.0,1.0,1.0,1.0,Ended
+4463053,3,2025-09-13T14:00:00Z,2025,Round,48,69,Crewe,Barnet,1.0,2.0,1.0,2.0,Ended
+4463049,3,2025-09-13T14:00:00Z,2025,Round,39,5998,Oldham,Bromley,1.0,0.0,1.0,0.0,Ended
+4463048,3,2025-09-13T14:00:00Z,2025,Round,65,22047,Shrewsbury,Salford City,1.0,3.0,1.0,3.0,Ended
+4463046,3,2025-09-13T14:00:00Z,2025,Round,33,7196,Tranmere,Newport County,1.0,1.0,1.0,1.0,Ended
+4463039,3,2025-09-20T11:30:00Z,2025,Round,10026,65,Harrogate Town,Shrewsbury,2.0,0.0,2.0,0.0,Ended
+4463042,3,2025-09-20T11:30:00Z,2025,Round,79,126,Cambridge United,Fleetwood Town,2.0,1.0,2.0,1.0,Ended
+4463043,3,2025-09-20T14:00:00Z,2025,Round,5998,59,Bromley,Chesterfield,2.0,2.0,2.0,2.0,Ended
+4463038,3,2025-09-20T14:00:00Z,2025,Round,52,68,MK Dons,Accrington,1.0,2.0,1.0,2.0,Ended
+4463037,3,2025-09-20T14:00:00Z,2025,Round,7196,47,Newport County,Gillingham,1.0,3.0,1.0,3.0,Ended
+4463036,3,2025-09-20T14:00:00Z,2025,Round,71,91,Notts County,Crawley Town,4.0,0.0,4.0,0.0,Ended
+4463044,3,2025-09-20T14:00:00Z,2025,Round,101,48,Barrow,Crewe,1.0,0.0,1.0,0.0,Ended
+4463045,3,2025-09-20T14:00:00Z,2025,Round,69,62,Barnet,Grimsby,3.0,0.0,3.0,0.0,Ended
+4463041,3,2025-09-20T14:00:00Z,2025,Round,46,39,Cheltenham,Oldham,0.0,3.0,0.0,3.0,Ended
+4463040,3,2025-09-20T14:00:00Z,2025,Round,27,42,Colchester,Bristol Rovers,1.0,1.0,1.0,1.0,Ended
+4463034,3,2025-09-20T14:00:00Z,2025,Round,32,33,Walsall,Tranmere,4.0,2.0,4.0,2.0,Ended
+4463035,3,2025-09-20T14:00:00Z,2025,Round,22047,40,Salford City,Swindon,3.0,2.0,3.0,2.0,Ended
+4463025,3,2025-09-27T11:30:00Z,2025,Round,39,69,Oldham,Barnet,1.0,1.0,1.0,1.0,Ended
+4463029,3,2025-09-27T11:30:00Z,2025,Round,48,71,Crewe,Notts County,2.0,1.0,2.0,1.0,Ended
+4463032,3,2025-09-27T14:00:00Z,2025,Round,42,22047,Bristol Rovers,Salford City,2.0,1.0,2.0,1.0,Ended
+4463031,3,2025-09-27T14:00:00Z,2025,Round,59,7196,Chesterfield,Newport County,4.0,1.0,4.0,1.0,Ended
+4463030,3,2025-09-27T14:00:00Z,2025,Round,91,101,Crawley Town,Barrow,1.0,2.0,1.0,2.0,Ended
+4463027,3,2025-09-27T14:00:00Z,2025,Round,47,10026,Gillingham,Harrogate Town,0.0,1.0,0.0,1.0,Ended
+4463026,3,2025-09-27T14:00:00Z,2025,Round,62,46,Grimsby,Cheltenham,7.0,1.0,7.0,1.0,Ended
+4463022,3,2025-09-27T14:00:00Z,2025,Round,33,79,Tranmere,Cambridge United,0.0,0.0,0.0,0.0,Ended
+4463023,3,2025-09-27T14:00:00Z,2025,Round,40,5998,Swindon,Bromley,2.0,0.0,2.0,0.0,Ended
+4463033,3,2025-09-27T14:00:00Z,2025,Round,68,32,Accrington,Walsall,1.0,3.0,1.0,3.0,Ended
+4463028,3,2025-09-27T14:00:00Z,2025,Round,126,27,Fleetwood Town,Colchester,4.0,2.0,4.0,2.0,Ended
+4463024,3,2025-09-27T14:00:00Z,2025,Round,65,52,Shrewsbury,MK Dons,1.0,2.0,1.0,2.0,Ended
+4463014,3,2025-10-04T11:30:00Z,2025,Round,52,47,MK Dons,Gillingham,3.0,2.0,3.0,2.0,Ended
+4463013,3,2025-10-04T11:30:00Z,2025,Round,7196,40,Newport County,Swindon,0.0,1.0,0.0,1.0,Ended
+4463020,3,2025-10-04T14:00:00Z,2025,Round,101,65,Barrow,Shrewsbury,0.0,0.0,0.0,0.0,Ended
+4463021,3,2025-10-04T14:00:00Z,2025,Round,69,68,Barnet,Accrington,2.0,0.0,2.0,0.0,Ended
+4463018,3,2025-10-04T14:00:00Z,2025,Round,79,91,Cambridge United,Crawley Town,3.0,1.0,3.0,1.0,Ended
+4463017,3,2025-10-04T14:00:00Z,2025,Round,46,126,Cheltenham,Fleetwood Town,2.0,0.0,2.0,0.0,Ended
+4463019,3,2025-10-04T14:00:00Z,2025,Round,5998,33,Bromley,Tranmere,3.0,3.0,3.0,3.0,Ended
+4463012,3,2025-10-04T14:00:00Z,2025,Round,71,39,Notts County,Oldham,3.0,1.0,3.0,1.0,Ended
+4463016,3,2025-10-04T14:00:00Z,2025,Round,27,59,Colchester,Chesterfield,6.0,2.0,6.0,2.0,Ended
+4463011,3,2025-10-04T14:00:00Z,2025,Round,22047,62,Salford City,Grimsby,0.0,2.0,0.0,2.0,Ended
+4463010,3,2025-10-04T14:00:00Z,2025,Round,32,42,Walsall,Bristol Rovers,2.0,1.0,2.0,1.0,Ended
+4463015,3,2025-10-06T19:00:00Z,2025,Round,10026,48,Harrogate Town,Crewe,1.0,2.0,1.0,2.0,Ended
+4462998,3,2025-10-11T14:00:00Z,2025,Round,33,69,Tranmere,Barnet,0.0,2.0,0.0,2.0,Ended
+4463000,3,2025-10-11T14:00:00Z,2025,Round,65,79,Shrewsbury,Cambridge United,2.0,0.0,2.0,0.0,Ended
+4463002,3,2025-10-11T14:00:00Z,2025,Round,62,27,Grimsby,Colchester,1.0,2.0,1.0,2.0,Ended
+4463003,3,2025-10-11T14:00:00Z,2025,Round,47,46,Gillingham,Cheltenham,1.0,1.0,1.0,1.0,Ended
+4463004,3,2025-10-11T14:00:00Z,2025,Round,126,10026,Fleetwood Town,Harrogate Town,3.0,2.0,3.0,2.0,Ended
+4463005,3,2025-10-11T14:00:00Z,2025,Round,48,5998,Crewe,Bromley,0.0,1.0,0.0,1.0,Ended
+4463006,3,2025-10-11T14:00:00Z,2025,Round,91,32,Crawley Town,Walsall,1.0,1.0,1.0,1.0,Ended
+4463007,3,2025-10-11T14:00:00Z,2025,Round,59,22047,Chesterfield,Salford City,2.0,0.0,2.0,0.0,Ended
+4463008,3,2025-10-11T14:00:00Z,2025,Round,42,52,Bristol Rovers,MK Dons,0.0,4.0,0.0,4.0,Ended
+4463009,3,2025-10-11T14:00:00Z,2025,Round,68,7196,Accrington,Newport County,0.0,1.0,0.0,1.0,Ended
+4463001,3,2025-10-11T16:30:00Z,2025,Round,39,101,Oldham,Barrow,0.0,0.0,0.0,0.0,Ended
+4462994,3,2025-10-18T11:30:00Z,2025,Round,79,5998,Cambridge United,Bromley,2.0,1.0,2.0,1.0,Ended
+4462988,3,2025-10-18T11:30:00Z,2025,Round,22047,39,Salford City,Oldham,1.0,0.0,1.0,0.0,Ended
+4462995,3,2025-10-18T14:00:00Z,2025,Round,42,33,Bristol Rovers,Tranmere,1.0,4.0,1.0,4.0,Ended
+4462986,3,2025-10-18T14:00:00Z,2025,Round,32,101,Walsall,Barrow,1.0,2.0,1.0,2.0,Ended
+4462987,3,2025-10-18T14:00:00Z,2025,Round,65,91,Shrewsbury,Crawley Town,1.0,0.0,1.0,0.0,Ended
+4462989,3,2025-10-18T14:00:00Z,2025,Round,7196,46,Newport County,Cheltenham,0.0,2.0,0.0,2.0,Ended
+4462990,3,2025-10-18T14:00:00Z,2025,Round,52,48,MK Dons,Crewe,3.0,1.0,3.0,1.0,Ended
+4462991,3,2025-10-18T14:00:00Z,2025,Round,62,47,Grimsby,Gillingham,1.0,0.0,1.0,0.0,Ended
+4462992,3,2025-10-18T14:00:00Z,2025,Round,27,10026,Colchester,Harrogate Town,3.0,1.0,3.0,1.0,Ended
+4462993,3,2025-10-18T14:00:00Z,2025,Round,59,126,Chesterfield,Fleetwood Town,1.0,1.0,1.0,1.0,Ended
+4462996,3,2025-10-18T14:00:00Z,2025,Round,69,71,Barnet,Notts County,0.0,1.0,0.0,1.0,Ended
+4462997,3,2025-10-18T14:00:00Z,2025,Round,68,40,Accrington,Swindon,4.0,0.0,4.0,0.0,Ended
+4462999,3,2025-10-21T18:45:00Z,2025,Round,40,71,Swindon,Notts County,2.0,2.0,2.0,2.0,Ended
+4462980,3,2025-10-25T11:30:00Z,2025,Round,126,68,Fleetwood Town,Accrington,2.0,1.0,2.0,1.0,Ended
+4462983,3,2025-10-25T11:30:00Z,2025,Round,46,32,Cheltenham,Walsall,1.0,0.0,1.0,0.0,Ended
+4462984,3,2025-10-25T14:00:00Z,2025,Round,5998,52,Bromley,MK Dons,2.0,1.0,2.0,1.0,Ended
+4462982,3,2025-10-25T14:00:00Z,2025,Round,91,42,Crawley Town,Bristol Rovers,4.0,0.0,4.0,0.0,Ended
+4462985,3,2025-10-25T14:00:00Z,2025,Round,101,69,Barrow,Barnet,2.0,2.0,2.0,2.0,Ended
+4462981,3,2025-10-25T14:00:00Z,2025,Round,48,62,Crewe,Grimsby,3.0,2.0,3.0,2.0,Ended
+4462979,3,2025-10-25T14:00:00Z,2025,Round,47,22047,Gillingham,Salford City,1.0,2.0,1.0,2.0,Ended
+4462977,3,2025-10-25T14:00:00Z,2025,Round,71,79,Notts County,Cambridge United,2.0,0.0,2.0,0.0,Ended
+4462976,3,2025-10-25T14:00:00Z,2025,Round,39,65,Oldham,Shrewsbury,2.0,2.0,2.0,2.0,Ended
+4462975,3,2025-10-25T14:00:00Z,2025,Round,40,27,Swindon,Colchester,0.0,0.0,0.0,0.0,Ended
+4462974,3,2025-10-25T14:00:00Z,2025,Round,33,59,Tranmere,Chesterfield,1.0,1.0,1.0,1.0,Ended
+4462978,3,2025-10-25T14:00:00Z,2025,Round,10026,7196,Harrogate Town,Newport County,0.0,3.0,0.0,3.0,Ended
+4463104,3,2025-10-28T19:45:00Z,2025,Round,68,33,Accrington,Tranmere,1.0,1.0,1.0,1.0,Ended
+4462966,3,2025-11-08T12:30:00Z,2025,Round,48,65,Crewe,Shrewsbury,3.0,1.0,3.0,1.0,Ended
+4462968,3,2025-11-08T12:30:00Z,2025,Round,27,5998,Colchester,Bromley,0.0,2.0,0.0,2.0,Ended
+4462973,3,2025-11-08T15:00:00Z,2025,Round,69,52,Barnet,MK Dons,2.0,2.0,2.0,2.0,Ended
+4462972,3,2025-11-08T15:00:00Z,2025,Round,101,62,Barrow,Grimsby,2.0,2.0,2.0,2.0,Ended
+4462971,3,2025-11-08T15:00:00Z,2025,Round,42,47,Bristol Rovers,Gillingham,0.0,1.0,0.0,1.0,Ended
+4462969,3,2025-11-08T15:00:00Z,2025,Round,59,68,Chesterfield,Accrington,3.0,3.0,3.0,3.0,Ended
+4462965,3,2025-11-08T15:00:00Z,2025,Round,10026,39,Harrogate Town,Oldham,0.0,1.0,0.0,1.0,Ended
+4462964,3,2025-11-08T15:00:00Z,2025,Round,7196,32,Newport County,Walsall,2.0,4.0,2.0,4.0,Ended
+4462963,3,2025-11-08T15:00:00Z,2025,Round,22047,79,Salford City,Cambridge United,0.0,0.0,0.0,0.0,Ended
+4462962,3,2025-11-08T15:00:00Z,2025,Round,40,33,Swindon,Tranmere,2.0,1.0,2.0,1.0,Ended
+4462967,3,2025-11-08T15:00:00Z,2025,Round,91,126,Crawley Town,Fleetwood Town,2.0,1.0,2.0,1.0,Ended
+4462970,3,2025-11-10T20:00:00Z,2025,Round,46,71,Cheltenham,Notts County,1.0,2.0,1.0,2.0,Ended
+4462958,3,2025-11-15T15:00:00Z,2025,Round,126,40,Fleetwood Town,Swindon,1.0,1.0,1.0,1.0,Ended
+4462961,3,2025-11-15T15:00:00Z,2025,Round,68,42,Accrington,Bristol Rovers,3.0,1.0,3.0,1.0,Ended
+4462960,3,2025-11-15T15:00:00Z,2025,Round,5998,101,Bromley,Barrow,2.0,1.0,2.0,1.0,Ended
+4462959,3,2025-11-15T15:00:00Z,2025,Round,79,69,Cambridge United,Barnet,0.0,0.0,0.0,0.0,Ended
+4462956,3,2025-11-15T15:00:00Z,2025,Round,62,59,Grimsby,Chesterfield,0.0,1.0,0.0,1.0,Ended
+4462950,3,2025-11-15T15:00:00Z,2025,Round,32,27,Walsall,Colchester,0.0,2.0,0.0,2.0,Ended
+4462954,3,2025-11-15T15:00:00Z,2025,Round,71,10026,Notts County,Harrogate Town,1.0,1.0,1.0,1.0,Ended
+4462953,3,2025-11-15T15:00:00Z,2025,Round,39,48,Oldham,Crewe,0.0,0.0,0.0,0.0,Ended
+4462952,3,2025-11-15T15:00:00Z,2025,Round,65,7196,Shrewsbury,Newport County,1.0,0.0,1.0,0.0,Ended
+4462951,3,2025-11-15T15:00:00Z,2025,Round,33,46,Tranmere,Cheltenham,3.0,2.0,3.0,2.0,Ended
+4462955,3,2025-11-15T15:00:00Z,2025,Round,52,22047,MK Dons,Salford City,2.0,0.0,2.0,0.0,Ended
+4462957,3,2025-11-15T17:30:00Z,2025,Round,47,91,Gillingham,Crawley Town,2.0,2.0,2.0,2.0,Ended
+4462943,3,2025-11-22T12:30:00Z,2025,Round,47,69,Gillingham,Barnet,1.0,1.0,1.0,1.0,Ended
+4462942,3,2025-11-22T12:30:00Z,2025,Round,10026,32,Harrogate Town,Walsall,0.0,2.0,0.0,2.0,Ended
+4462947,3,2025-11-22T15:00:00Z,2025,Round,46,42,Cheltenham,Bristol Rovers,1.0,0.0,1.0,0.0,Ended
+4462946,3,2025-11-22T15:00:00Z,2025,Round,91,68,Crawley Town,Accrington,1.0,1.0,1.0,1.0,Ended
+4462948,3,2025-11-22T15:00:00Z,2025,Round,5998,22047,Bromley,Salford City,2.0,0.0,2.0,0.0,Ended
+4462949,3,2025-11-22T15:00:00Z,2025,Round,101,79,Barrow,Cambridge United,0.0,2.0,0.0,2.0,Ended
+4462945,3,2025-11-22T15:00:00Z,2025,Round,48,59,Crewe,Chesterfield,3.0,3.0,3.0,3.0,Ended
+4462939,3,2025-11-22T15:00:00Z,2025,Round,40,62,Swindon,Grimsby,2.0,2.0,2.0,2.0,Ended
+4462941,3,2025-11-22T15:00:00Z,2025,Round,71,27,Notts County,Colchester,1.0,3.0,1.0,3.0,Ended
+4462940,3,2025-11-22T15:00:00Z,2025,Round,39,7196,Oldham,Newport County,3.0,0.0,3.0,0.0,Ended
+4462938,3,2025-11-22T15:00:00Z,2025,Round,33,52,Tranmere,MK Dons,2.0,2.0,2.0,2.0,Ended
+4462944,3,2025-11-22T15:00:00Z,2025,Round,126,65,Fleetwood Town,Shrewsbury,3.0,1.0,3.0,1.0,Ended
+4462931,3,2025-11-27T20:00:00Z,2025,Round,62,33,Grimsby,Tranmere,1.0,2.0,1.0,2.0,Ended
+4462930,3,2025-11-29T12:30:00Z,2025,Round,52,126,MK Dons,Fleetwood Town,2.0,1.0,2.0,1.0,Ended
+4462937,3,2025-11-29T12:30:00Z,2025,Round,68,39,Accrington,Oldham,1.0,0.0,1.0,0.0,Ended
+4462936,3,2025-11-29T15:00:00Z,2025,Round,69,10026,Barnet,Harrogate Town,1.0,1.0,1.0,1.0,Ended
+4462935,3,2025-11-29T15:00:00Z,2025,Round,42,71,Bristol Rovers,Notts County,0.0,1.0,0.0,1.0,Ended
+4462934,3,2025-11-29T15:00:00Z,2025,Round,79,48,Cambridge United,Crewe,2.0,1.0,2.0,1.0,Ended
+4462933,3,2025-11-29T15:00:00Z,2025,Round,59,40,Chesterfield,Swindon,1.0,2.0,1.0,2.0,Ended
+4462929,3,2025-11-29T15:00:00Z,2025,Round,7196,101,Newport County,Barrow,2.0,2.0,2.0,2.0,Ended
+4462928,3,2025-11-29T15:00:00Z,2025,Round,22047,91,Salford City,Crawley Town,4.0,3.0,4.0,3.0,Ended
+4462927,3,2025-11-29T15:00:00Z,2025,Round,65,47,Shrewsbury,Gillingham,3.0,3.0,3.0,3.0,Ended
+4462926,3,2025-11-29T15:00:00Z,2025,Round,32,5998,Walsall,Bromley,3.0,1.0,3.0,1.0,Ended
+4462932,3,2025-11-29T15:00:00Z,2025,Round,27,46,Colchester,Cheltenham,2.0,0.0,2.0,0.0,Ended
+4462921,3,2025-12-06T12:30:00Z,2025,Round,27,47,Colchester,Gillingham,0.0,0.0,0.0,0.0,Ended
+4462923,3,2025-12-09T19:45:00Z,2025,Round,5998,91,Bromley,Crawley Town,3.0,1.0,3.0,1.0,Ended
+4462925,3,2025-12-09T19:45:00Z,2025,Round,69,42,Barnet,Bristol Rovers,4.0,0.0,4.0,0.0,Ended
+4462924,3,2025-12-09T19:45:00Z,2025,Round,101,33,Barrow,Tranmere,0.0,3.0,0.0,3.0,Ended
+4462922,3,2025-12-09T19:45:00Z,2025,Round,79,59,Cambridge United,Chesterfield,1.0,1.0,1.0,1.0,Ended
+4462914,3,2025-12-09T19:45:00Z,2025,Round,40,46,Swindon,Cheltenham,0.0,1.0,0.0,1.0,Ended
+4462918,3,2025-12-09T19:45:00Z,2025,Round,10026,68,Harrogate Town,Accrington,0.0,2.0,0.0,2.0,Ended
+4462917,3,2025-12-09T19:45:00Z,2025,Round,71,52,Notts County,MK Dons,3.0,2.0,3.0,2.0,Ended
+4462915,3,2025-12-09T19:45:00Z,2025,Round,65,62,Shrewsbury,Grimsby,1.0,1.0,1.0,1.0,Ended
+4462919,3,2025-12-09T19:45:00Z,2025,Round,126,22047,Fleetwood Town,Salford City,1.0,1.0,1.0,1.0,Ended
+4462916,3,2025-12-10T19:45:00Z,2025,Round,39,32,Oldham,Walsall,0.0,1.0,0.0,1.0,Ended
+4462920,3,2025-12-10T19:45:00Z,2025,Round,48,7196,Crewe,Newport County,2.0,2.0,2.0,2.0,Ended
+4462904,3,2025-12-13T12:30:00Z,2025,Round,22047,27,Salford City,Colchester,4.0,3.0,4.0,3.0,Ended
+4462912,3,2025-12-13T12:30:00Z,2025,Round,42,40,Bristol Rovers,Swindon,0.0,3.0,0.0,3.0,Ended
+4462909,3,2025-12-13T15:00:00Z,2025,Round,91,39,Crawley Town,Oldham,2.0,2.0,2.0,2.0,Ended
+4462911,3,2025-12-13T15:00:00Z,2025,Round,46,10026,Cheltenham,Harrogate Town,1.0,1.0,1.0,1.0,Ended
+4462910,3,2025-12-13T15:00:00Z,2025,Round,59,69,Chesterfield,Barnet,3.0,1.0,3.0,1.0,Ended
+4462913,3,2025-12-13T15:00:00Z,2025,Round,68,5998,Accrington,Bromley,0.0,1.0,0.0,1.0,Ended
+4462908,3,2025-12-13T15:00:00Z,2025,Round,47,101,Gillingham,Barrow,2.0,2.0,2.0,2.0,Ended
+4462905,3,2025-12-13T15:00:00Z,2025,Round,7196,126,Newport County,Fleetwood Town,0.0,2.0,0.0,2.0,Ended
+4462906,3,2025-12-13T15:00:00Z,2025,Round,52,79,MK Dons,Cambridge United,1.0,1.0,1.0,1.0,Ended
+4462903,3,2025-12-13T15:00:00Z,2025,Round,33,48,Tranmere,Crewe,1.0,4.0,1.0,4.0,Ended
+4462902,3,2025-12-13T15:00:00Z,2025,Round,32,65,Walsall,Shrewsbury,1.0,1.0,1.0,1.0,Ended
+4462907,3,2025-12-13T15:00:00Z,2025,Round,62,71,Grimsby,Notts County,0.0,2.0,0.0,2.0,Ended
+4462896,3,2025-12-19T19:45:00Z,2025,Round,48,42,Crewe,Bristol Rovers,1.0,1.0,1.0,1.0,Ended
+4462898,3,2025-12-19T19:45:00Z,2025,Round,79,68,Cambridge United,Accrington,2.0,0.0,2.0,0.0,Ended
+4462900,3,2025-12-19T19:45:00Z,2025,Round,101,46,Barrow,Cheltenham,1.0,2.0,1.0,2.0,Ended
+4462893,3,2025-12-20T12:30:00Z,2025,Round,71,32,Notts County,Walsall,0.0,0.0,0.0,0.0,Ended
+4462899,3,2025-12-20T12:30:00Z,2025,Round,5998,62,Bromley,Grimsby,2.0,0.0,2.0,0.0,Ended
+4462901,3,2025-12-20T15:00:00Z,2025,Round,69,22047,Barnet,Salford City,1.0,3.0,1.0,3.0,Ended
+4462895,3,2025-12-20T15:00:00Z,2025,Round,126,47,Fleetwood Town,Gillingham,2.0,1.0,2.0,1.0,Ended
+4462894,3,2025-12-20T15:00:00Z,2025,Round,10026,52,Harrogate Town,MK Dons,0.0,4.0,0.0,4.0,Ended
+4462897,3,2025-12-20T15:00:00Z,2025,Round,27,7196,Colchester,Newport County,4.0,1.0,4.0,1.0,Ended
+4462891,3,2025-12-20T15:00:00Z,2025,Round,65,59,Shrewsbury,Chesterfield,0.0,1.0,0.0,1.0,Ended
+4462890,3,2025-12-20T15:00:00Z,2025,Round,40,91,Swindon,Crawley Town,1.0,0.0,1.0,0.0,Ended
+4462892,3,2025-12-20T15:00:00Z,2025,Round,39,33,Oldham,Tranmere,3.0,1.0,3.0,1.0,Ended
+4462889,3,2025-12-26T15:00:00Z,2025,Round,68,101,Accrington,Barrow,2.0,1.0,2.0,1.0,Ended
+4462888,3,2025-12-26T15:00:00Z,2025,Round,42,5998,Bristol Rovers,Bromley,2.0,3.0,2.0,3.0,Ended
+4462887,3,2025-12-26T15:00:00Z,2025,Round,46,65,Cheltenham,Shrewsbury,3.0,1.0,3.0,1.0,Ended
+4462886,3,2025-12-26T15:00:00Z,2025,Round,59,71,Chesterfield,Notts County,2.0,0.0,2.0,0.0,Ended
+4462885,3,2025-12-26T15:00:00Z,2025,Round,91,27,Crawley Town,Colchester,1.0,1.0,1.0,1.0,Ended
+4462884,3,2025-12-26T15:00:00Z,2025,Round,47,79,Gillingham,Cambridge United,1.0,1.0,1.0,1.0,Ended
+4462883,3,2025-12-26T15:00:00Z,2025,Round,62,39,Grimsby,Oldham,0.0,0.0,0.0,0.0,Ended
+4462881,3,2025-12-26T15:00:00Z,2025,Round,7196,69,Newport County,Barnet,0.0,0.0,0.0,0.0,Ended
+4462880,3,2025-12-26T15:00:00Z,2025,Round,22047,10026,Salford City,Harrogate Town,1.0,0.0,1.0,0.0,Ended
+4462879,3,2025-12-26T15:00:00Z,2025,Round,33,126,Tranmere,Fleetwood Town,1.0,0.0,1.0,0.0,Ended
+4462878,3,2025-12-26T15:00:00Z,2025,Round,32,48,Walsall,Crewe,1.0,0.0,1.0,0.0,Ended
+4462882,3,2025-12-26T15:00:00Z,2025,Round,52,40,MK Dons,Swindon,1.0,0.0,1.0,0.0,Ended
+4462877,3,2025-12-29T19:30:00Z,2025,Round,7196,48,Newport County,Crewe,2.0,0.0,2.0,0.0,Ended
+4462874,3,2025-12-29T19:45:00Z,2025,Round,46,40,Cheltenham,Swindon,0.0,2.0,0.0,2.0,Ended
+4462873,3,2025-12-29T19:45:00Z,2025,Round,59,79,Chesterfield,Cambridge United,0.0,1.0,0.0,1.0,Ended
+4462876,3,2025-12-29T19:45:00Z,2025,Round,68,10026,Accrington,Harrogate Town,1.0,0.0,1.0,0.0,Ended
+4462875,3,2025-12-29T19:45:00Z,2025,Round,42,69,Bristol Rovers,Barnet,0.0,2.0,0.0,2.0,Ended
+4462872,3,2025-12-29T19:45:00Z,2025,Round,91,5998,Crawley Town,Bromley,1.0,3.0,1.0,3.0,Ended
+4462871,3,2025-12-29T19:45:00Z,2025,Round,47,27,Gillingham,Colchester,1.0,1.0,1.0,1.0,Ended
+4462870,3,2025-12-29T19:45:00Z,2025,Round,62,65,Grimsby,Shrewsbury,1.0,0.0,1.0,0.0,Ended
+4462869,3,2025-12-29T19:45:00Z,2025,Round,52,71,MK Dons,Notts County,1.0,1.0,1.0,1.0,Ended
+4462868,3,2025-12-29T19:45:00Z,2025,Round,22047,126,Salford City,Fleetwood Town,0.0,0.0,0.0,0.0,Ended
+4462867,3,2025-12-29T19:45:00Z,2025,Round,32,39,Walsall,Oldham,1.0,2.0,1.0,2.0,Ended
+4462866,3,2025-12-29T19:45:00Z,2025,Round,33,101,Tranmere,Barrow,1.0,3.0,1.0,3.0,Ended
+4462864,3,2026-01-01T15:00:00Z,2025,Round,101,22047,Barrow,Salford City,1.0,2.0,1.0,2.0,Ended
+4462863,3,2026-01-01T15:00:00Z,2025,Round,5998,7196,Bromley,Newport County,2.0,1.0,2.0,1.0,Ended
+4462862,3,2026-01-01T15:00:00Z,2025,Round,79,32,Cambridge United,Walsall,2.0,0.0,2.0,0.0,Ended
+4462861,3,2026-01-01T15:00:00Z,2025,Round,27,52,Colchester,MK Dons,1.0,0.0,1.0,0.0,Ended
+4462860,3,2026-01-01T15:00:00Z,2025,Round,48,46,Crewe,Cheltenham,4.0,1.0,4.0,1.0,Ended
+4462857,3,2026-01-01T15:00:00Z,2025,Round,71,68,Notts County,Accrington,0.0,1.0,0.0,1.0,Ended
+4462858,3,2026-01-01T15:00:00Z,2025,Round,10026,33,Harrogate Town,Tranmere,0.0,2.0,0.0,2.0,Ended
+4462865,3,2026-01-01T15:00:00Z,2025,Round,69,91,Barnet,Crawley Town,2.0,1.0,2.0,1.0,Ended
+4462856,3,2026-01-01T15:00:00Z,2025,Round,39,59,Oldham,Chesterfield,1.0,1.0,1.0,1.0,Ended
+4462855,3,2026-01-01T15:00:00Z,2025,Round,65,42,Shrewsbury,Bristol Rovers,0.0,3.0,0.0,3.0,Ended
+4462854,3,2026-01-01T15:00:00Z,2025,Round,40,47,Swindon,Gillingham,2.0,0.0,2.0,0.0,Ended
+4462859,3,2026-01-01T15:00:00Z,2025,Round,126,62,Fleetwood Town,Grimsby,0.0,1.0,0.0,1.0,Ended
+4462848,3,2026-01-04T12:00:00Z,2025,Round,46,91,Cheltenham,Crawley Town,3.0,0.0,3.0,0.0,Ended
+4462846,3,2026-01-04T12:00:00Z,2025,Round,52,59,MK Dons,Chesterfield,2.0,2.0,2.0,2.0,Ended
+4462835,3,2026-01-10T12:30:00Z,2025,Round,47,52,Gillingham,MK Dons,,,,,Post.
+4462830,3,2026-01-10T15:00:00Z,2025,Round,33,5998,Tranmere,Bromley,0.0,2.0,0.0,2.0,Ended
+4462837,3,2026-01-10T15:00:00Z,2025,Round,48,10026,Crewe,Harrogate Town,1.0,1.0,1.0,1.0,Ended
+4462818,3,2026-01-17T12:30:00Z,2025,Round,33,32,Tranmere,Walsall,1.0,3.0,1.0,3.0,Ended
+4462827,3,2026-01-17T12:30:00Z,2025,Round,59,5998,Chesterfield,Bromley,0.0,0.0,0.0,0.0,Ended
+4462819,3,2026-01-17T15:00:00Z,2025,Round,40,22047,Swindon,Salford City,2.0,3.0,2.0,3.0,Ended
+4462820,3,2026-01-17T15:00:00Z,2025,Round,65,10026,Shrewsbury,Harrogate Town,1.0,0.0,1.0,0.0,Ended
+4462821,3,2026-01-17T15:00:00Z,2025,Round,39,46,Oldham,Cheltenham,2.0,1.0,2.0,1.0,Ended
+4462822,3,2026-01-17T15:00:00Z,2025,Round,62,69,Grimsby,Barnet,1.0,0.0,1.0,0.0,Ended
+4462823,3,2026-01-17T15:00:00Z,2025,Round,47,7196,Gillingham,Newport County,3.0,2.0,3.0,2.0,Ended
+4462824,3,2026-01-17T15:00:00Z,2025,Round,126,79,Fleetwood Town,Cambridge United,1.0,2.0,1.0,2.0,Ended
+4462825,3,2026-01-17T15:00:00Z,2025,Round,48,101,Crewe,Barrow,3.0,1.0,3.0,1.0,Ended
+4462826,3,2026-01-17T15:00:00Z,2025,Round,91,71,Crawley Town,Notts County,1.0,2.0,1.0,2.0,Ended
+4462828,3,2026-01-17T15:00:00Z,2025,Round,42,27,Bristol Rovers,Colchester,0.0,1.0,0.0,1.0,Ended
+4462829,3,2026-01-17T15:00:00Z,2025,Round,68,52,Accrington,MK Dons,0.0,2.0,0.0,2.0,Ended
+4462817,3,2026-01-24T12:30:00Z,2025,Round,69,39,Barnet,Oldham,3.0,2.0,3.0,2.0,Ended
+4462808,3,2026-01-24T12:30:00Z,2025,Round,71,48,Notts County,Crewe,1.0,0.0,1.0,0.0,Ended
+4462806,3,2026-01-24T15:00:00Z,2025,Round,32,68,Walsall,Accrington,0.0,0.0,0.0,0.0,Ended
+4462807,3,2026-01-24T15:00:00Z,2025,Round,22047,42,Salford City,Bristol Rovers,1.0,0.0,1.0,0.0,Ended
+4462809,3,2026-01-24T15:00:00Z,2025,Round,7196,59,Newport County,Chesterfield,2.0,1.0,2.0,1.0,Ended
+4462810,3,2026-01-24T15:00:00Z,2025,Round,52,65,MK Dons,Shrewsbury,5.0,1.0,5.0,1.0,Ended
+4462811,3,2026-01-24T15:00:00Z,2025,Round,10026,47,Harrogate Town,Gillingham,0.0,3.0,0.0,3.0,Ended
+4462812,3,2026-01-24T15:00:00Z,2025,Round,27,126,Colchester,Fleetwood Town,2.0,1.0,2.0,1.0,Ended
+4462813,3,2026-01-24T15:00:00Z,2025,Round,46,62,Cheltenham,Grimsby,0.0,2.0,0.0,2.0,Ended
+4462814,3,2026-01-24T15:00:00Z,2025,Round,79,33,Cambridge United,Tranmere,4.0,2.0,4.0,2.0,Ended
+4462815,3,2026-01-24T15:00:00Z,2025,Round,5998,40,Bromley,Swindon,2.0,1.0,2.0,1.0,Ended
+4462816,3,2026-01-24T15:00:00Z,2025,Round,101,91,Barrow,Crawley Town,0.0,1.0,0.0,1.0,Ended
+4462805,3,2026-01-27T19:30:00Z,2025,Round,7196,68,Newport County,Accrington,1.0,4.0,1.0,4.0,Ended
+4462804,3,2026-01-27T19:45:00Z,2025,Round,69,33,Barnet,Tranmere,1.0,0.0,1.0,0.0,Ended
+4462802,3,2026-01-27T19:45:00Z,2025,Round,5998,48,Bromley,Crewe,2.0,2.0,2.0,2.0,Ended
+4462801,3,2026-01-27T19:45:00Z,2025,Round,79,65,Cambridge United,Shrewsbury,1.0,0.0,1.0,0.0,Ended
+4462798,3,2026-01-27T19:45:00Z,2025,Round,10026,126,Harrogate Town,Fleetwood Town,1.0,2.0,1.0,2.0,Ended
+4462799,3,2026-01-27T19:45:00Z,2025,Round,27,62,Colchester,Grimsby,0.0,1.0,0.0,1.0,Ended
+4462796,3,2026-01-27T19:45:00Z,2025,Round,71,40,Notts County,Swindon,2.0,1.0,2.0,1.0,Ended
+4462795,3,2026-01-27T19:45:00Z,2025,Round,22047,59,Salford City,Chesterfield,0.0,1.0,0.0,1.0,Ended
+4462794,3,2026-01-27T19:45:00Z,2025,Round,32,91,Walsall,Crawley Town,0.0,0.0,0.0,0.0,Ended
+4462797,3,2026-01-27T19:45:00Z,2025,Round,52,42,MK Dons,Bristol Rovers,1.0,0.0,1.0,0.0,Ended
+4462786,3,2026-01-31T12:30:00Z,2025,Round,62,52,Grimsby,MK Dons,2.0,2.0,2.0,2.0,Ended
+4462792,3,2026-01-31T12:30:00Z,2025,Round,42,7196,Bristol Rovers,Newport County,3.0,0.0,3.0,0.0,Ended
+4462784,3,2026-01-31T15:00:00Z,2025,Round,65,69,Shrewsbury,Barnet,0.0,0.0,0.0,0.0,Ended
+4462782,3,2026-01-31T15:00:00Z,2025,Round,40,101,Swindon,Barrow,3.0,1.0,3.0,1.0,Ended
+4462783,3,2026-01-31T15:00:00Z,2025,Round,33,22047,Tranmere,Salford City,0.0,2.0,0.0,2.0,Ended
+4462785,3,2026-01-31T15:00:00Z,2025,Round,39,79,Oldham,Cambridge United,0.0,3.0,0.0,3.0,Ended
+4462787,3,2026-01-31T15:00:00Z,2025,Round,47,5998,Gillingham,Bromley,1.0,4.0,1.0,4.0,Ended
+4462788,3,2026-01-31T15:00:00Z,2025,Round,126,71,Fleetwood Town,Notts County,1.0,2.0,1.0,2.0,Ended
+4462789,3,2026-01-31T15:00:00Z,2025,Round,48,27,Crewe,Colchester,1.0,0.0,1.0,0.0,Ended
+4462790,3,2026-01-31T15:00:00Z,2025,Round,91,10026,Crawley Town,Harrogate Town,2.0,0.0,2.0,0.0,Ended
+4462791,3,2026-01-31T15:00:00Z,2025,Round,59,32,Chesterfield,Walsall,2.0,2.0,2.0,2.0,Ended
+4462793,3,2026-01-31T15:00:00Z,2025,Round,68,46,Accrington,Cheltenham,3.0,1.0,3.0,1.0,Ended
+4462852,3,2026-02-03T19:45:00Z,2025,Round,69,48,Barnet,Crewe,1.0,1.0,1.0,1.0,Ended
+4462847,3,2026-02-03T19:45:00Z,2025,Round,10026,40,Harrogate Town,Swindon,0.0,1.0,0.0,1.0,Ended
+4462840,3,2026-02-03T19:45:00Z,2025,Round,42,32,Bristol Rovers,Walsall,2.0,0.0,2.0,0.0,Ended
+4462844,3,2026-02-03T19:45:00Z,2025,Round,71,47,Notts County,Gillingham,1.0,0.0,1.0,0.0,Ended
+4462781,3,2026-02-05T20:01:00Z,2025,Round,68,22047,Accrington,Salford City,1.0,0.0,1.0,0.0,Ended
+4462772,3,2026-02-07T12:31:00Z,2025,Round,40,39,Swindon,Oldham,3.0,0.0,3.0,0.0,Ended
+4462779,3,2026-02-07T12:31:00Z,2025,Round,91,48,Crawley Town,Crewe,0.0,1.0,0.0,1.0,Ended
+4462770,3,2026-02-07T15:01:00Z,2025,Round,32,69,Walsall,Barnet,1.0,3.0,1.0,3.0,Ended
+4462771,3,2026-02-07T15:01:00Z,2025,Round,71,101,Notts County,Barrow,2.0,1.0,2.0,1.0,Ended
+4462773,3,2026-02-07T15:01:00Z,2025,Round,10026,79,Harrogate Town,Cambridge United,2.0,1.0,2.0,1.0,Ended
+4462774,3,2026-02-07T15:01:00Z,2025,Round,7196,62,Newport County,Grimsby,0.0,0.0,0.0,0.0,Ended
+4462775,3,2026-02-07T15:01:00Z,2025,Round,47,33,Gillingham,Tranmere,2.0,1.0,2.0,1.0,Ended
+4462776,3,2026-02-07T15:01:00Z,2025,Round,126,5998,Fleetwood Town,Bromley,1.0,2.0,1.0,2.0,Ended
+4462777,3,2026-02-07T15:01:00Z,2025,Round,27,65,Colchester,Shrewsbury,2.0,0.0,2.0,0.0,Ended
+4462778,3,2026-02-07T15:01:00Z,2025,Round,46,52,Cheltenham,MK Dons,2.0,3.0,2.0,3.0,Ended
+4462780,3,2026-02-07T15:01:00Z,2025,Round,42,59,Bristol Rovers,Chesterfield,2.0,3.0,2.0,3.0,Ended
+4462832,3,2026-02-10T19:45:00Z,2025,Round,65,101,Shrewsbury,Barrow,2.0,1.0,2.0,1.0,Ended
+4462838,3,2026-02-10T19:45:00Z,2025,Round,91,79,Crawley Town,Cambridge United,0.0,3.0,0.0,3.0,Ended
+4462763,3,2026-02-11T19:45:00Z,2025,Round,62,68,Grimsby,Accrington,1.0,0.0,1.0,0.0,Ended
+4462831,3,2026-02-11T20:00:00Z,2025,Round,40,7196,Swindon,Newport County,2.0,0.0,2.0,0.0,Ended
+4462769,3,2026-02-14T12:30:00Z,2025,Round,69,46,Barnet,Cheltenham,0.0,0.0,0.0,0.0,Ended
+4462758,3,2026-02-14T15:00:00Z,2025,Round,33,91,Tranmere,Crawley Town,2.0,0.0,2.0,0.0,Ended
+4462759,3,2026-02-14T15:00:00Z,2025,Round,65,40,Shrewsbury,Swindon,3.0,1.0,3.0,1.0,Ended
+4462761,3,2026-02-14T15:00:00Z,2025,Round,39,126,Oldham,Fleetwood Town,1.0,1.0,1.0,1.0,Ended
+4462762,3,2026-02-14T15:00:00Z,2025,Round,52,7196,MK Dons,Newport County,1.0,0.0,1.0,0.0,Ended
+4462764,3,2026-02-14T15:00:00Z,2025,Round,48,47,Crewe,Gillingham,1.0,0.0,1.0,0.0,Ended
+4462765,3,2026-02-14T15:00:00Z,2025,Round,59,10026,Chesterfield,Harrogate Town,1.0,1.0,1.0,1.0,Ended
+4462766,3,2026-02-14T15:00:00Z,2025,Round,79,42,Cambridge United,Bristol Rovers,3.0,1.0,3.0,1.0,Ended
+4462767,3,2026-02-14T15:00:00Z,2025,Round,5998,71,Bromley,Notts County,1.0,1.0,1.0,1.0,Ended
+4462768,3,2026-02-14T15:00:00Z,2025,Round,101,27,Barrow,Colchester,1.0,0.0,1.0,0.0,Ended
+4462757,3,2026-02-17T19:45:00Z,2025,Round,69,40,Barnet,Swindon,1.0,2.0,1.0,2.0,Ended
+4462756,3,2026-02-17T19:45:00Z,2025,Round,101,10026,Barrow,Harrogate Town,0.0,1.0,0.0,1.0,Ended
+4462755,3,2026-02-17T19:45:00Z,2025,Round,5998,46,Bromley,Cheltenham,1.0,1.0,1.0,1.0,Ended
+4462754,3,2026-02-17T19:45:00Z,2025,Round,79,27,Cambridge United,Colchester,1.0,1.0,1.0,1.0,Ended
+4462753,3,2026-02-17T19:45:00Z,2025,Round,59,47,Chesterfield,Gillingham,1.0,0.0,1.0,0.0,Ended
+4462752,3,2026-02-17T19:45:00Z,2025,Round,48,126,Crewe,Fleetwood Town,0.0,1.0,0.0,1.0,Ended
+4462750,3,2026-02-17T19:45:00Z,2025,Round,52,91,MK Dons,Crawley Town,0.0,0.0,0.0,0.0,Ended
+4462749,3,2026-02-17T19:45:00Z,2025,Round,39,42,Oldham,Bristol Rovers,2.0,0.0,2.0,0.0,Ended
+4462748,3,2026-02-17T19:45:00Z,2025,Round,22047,7196,Salford City,Newport County,1.0,3.0,1.0,3.0,Ended
+4462747,3,2026-02-17T19:45:00Z,2025,Round,65,71,Shrewsbury,Notts County,1.0,0.0,1.0,0.0,Ended
+4462746,3,2026-02-17T19:45:00Z,2025,Round,33,68,Tranmere,Accrington,0.0,1.0,0.0,1.0,Ended
+4462751,3,2026-02-18T19:45:00Z,2025,Round,62,32,Grimsby,Walsall,2.0,2.0,2.0,2.0,Ended
+4462735,3,2026-02-21T12:30:00Z,2025,Round,40,48,Swindon,Crewe,1.0,2.0,1.0,2.0,Ended
+4462740,3,2026-02-21T12:30:00Z,2025,Round,126,101,Fleetwood Town,Barrow,3.0,2.0,3.0,2.0,Ended
+4462745,3,2026-02-21T15:00:00Z,2025,Round,68,65,Accrington,Shrewsbury,0.0,2.0,0.0,2.0,Ended
+4462743,3,2026-02-21T15:00:00Z,2025,Round,42,62,Bristol Rovers,Grimsby,3.0,1.0,3.0,1.0,Ended
+4462742,3,2026-02-21T15:00:00Z,2025,Round,27,69,Colchester,Barnet,4.0,1.0,4.0,1.0,Ended
+4462741,3,2026-02-21T15:00:00Z,2025,Round,91,59,Crawley Town,Chesterfield,1.0,1.0,1.0,1.0,Ended
+4462744,3,2026-02-21T15:00:00Z,2025,Round,46,22047,Cheltenham,Salford City,3.0,2.0,3.0,2.0,Ended
+4462738,3,2026-02-21T15:00:00Z,2025,Round,10026,5998,Harrogate Town,Bromley,0.0,0.0,0.0,0.0,Ended
+4462737,3,2026-02-21T15:00:00Z,2025,Round,7196,79,Newport County,Cambridge United,0.0,2.0,0.0,2.0,Ended
+4462736,3,2026-02-21T15:00:00Z,2025,Round,71,33,Notts County,Tranmere,5.0,0.0,5.0,0.0,Ended
+4462739,3,2026-02-21T15:00:00Z,2025,Round,47,39,Gillingham,Oldham,0.0,3.0,0.0,3.0,Ended
+4462734,3,2026-02-23T20:00:00Z,2025,Round,32,52,Walsall,MK Dons,0.0,2.0,0.0,2.0,Ended
+4462841,3,2026-02-24T19:45:00Z,2025,Round,68,69,Accrington,Barnet,0.0,1.0,0.0,1.0,Ended
+4462843,3,2026-02-24T19:45:00Z,2025,Round,22047,65,Salford City,Shrewsbury,1.0,2.0,1.0,2.0,Ended
+4462726,3,2026-02-27T19:45:00Z,2025,Round,10026,46,Harrogate Town,Cheltenham,1.0,1.0,1.0,1.0,Ended
+4462730,3,2026-02-28T12:30:00Z,2025,Round,79,52,Cambridge United,MK Dons,1.0,1.0,1.0,1.0,Ended
+4462723,3,2026-02-28T12:30:00Z,2025,Round,65,32,Shrewsbury,Walsall,1.0,2.0,1.0,2.0,Ended
+4462722,3,2026-02-28T12:30:00Z,2025,Round,40,42,Swindon,Bristol Rovers,1.0,1.0,1.0,1.0,Ended
+4462732,3,2026-02-28T15:00:00Z,2025,Round,101,47,Barrow,Gillingham,0.0,1.0,0.0,1.0,Ended
+4462724,3,2026-02-28T15:00:00Z,2025,Round,39,91,Oldham,Crawley Town,2.0,0.0,2.0,0.0,Ended
+4462725,3,2026-02-28T15:00:00Z,2025,Round,71,62,Notts County,Grimsby,0.0,1.0,0.0,1.0,Ended
+4462727,3,2026-02-28T15:00:00Z,2025,Round,126,7196,Fleetwood Town,Newport County,0.0,0.0,0.0,0.0,Ended
+4462728,3,2026-02-28T15:00:00Z,2025,Round,27,22047,Colchester,Salford City,0.0,1.0,0.0,1.0,Ended
+4462729,3,2026-02-28T15:00:00Z,2025,Round,48,33,Crewe,Tranmere,2.0,1.0,2.0,1.0,Ended
+4462731,3,2026-02-28T15:00:00Z,2025,Round,5998,68,Bromley,Accrington,2.0,1.0,2.0,1.0,Ended
+4462733,3,2026-02-28T15:00:00Z,2025,Round,69,59,Barnet,Chesterfield,1.0,0.0,1.0,0.0,Ended
+4462850,3,2026-03-03T19:45:00Z,2025,Round,5998,39,Bromley,Oldham,0.0,0.0,0.0,0.0,Ended
+4462845,3,2026-03-03T19:45:00Z,2025,Round,7196,33,Newport County,Tranmere,3.0,1.0,3.0,1.0,Ended
+4462842,3,2026-03-03T19:45:00Z,2025,Round,32,126,Walsall,Fleetwood Town,0.0,1.0,0.0,1.0,Ended
+4462839,3,2026-03-03T19:45:00Z,2025,Round,59,27,Chesterfield,Colchester,3.0,0.0,3.0,0.0,Ended
+4462834,3,2026-03-03T19:45:00Z,2025,Round,62,22047,Grimsby,Salford City,3.0,1.0,3.0,1.0,Ended
+4462719,3,2026-03-06T19:45:00Z,2025,Round,46,101,Cheltenham,Barrow,2.0,2.0,2.0,2.0,Ended
+4462712,3,2026-03-07T12:30:00Z,2025,Round,22047,69,Salford City,Barnet,2.0,0.0,2.0,0.0,Ended
+4462715,3,2026-03-07T12:30:00Z,2025,Round,62,5998,Grimsby,Bromley,1.0,1.0,1.0,1.0,Ended
+4462710,3,2026-03-07T15:00:00Z,2025,Round,32,71,Walsall,Notts County,1.0,2.0,1.0,2.0,Ended
+4462711,3,2026-03-07T15:00:00Z,2025,Round,33,39,Tranmere,Oldham,1.0,3.0,1.0,3.0,Ended
+4462713,3,2026-03-07T15:00:00Z,2025,Round,7196,27,Newport County,Colchester,1.0,2.0,1.0,2.0,Ended
+4462714,3,2026-03-07T15:00:00Z,2025,Round,52,10026,MK Dons,Harrogate Town,4.0,1.0,4.0,1.0,Ended
+4462716,3,2026-03-07T15:00:00Z,2025,Round,47,126,Gillingham,Fleetwood Town,1.0,1.0,1.0,1.0,Ended
+4462717,3,2026-03-07T15:00:00Z,2025,Round,91,40,Crawley Town,Swindon,2.0,2.0,2.0,2.0,Ended
+4462718,3,2026-03-07T15:00:00Z,2025,Round,59,65,Chesterfield,Shrewsbury,2.0,3.0,2.0,3.0,Ended
+4462720,3,2026-03-07T15:00:00Z,2025,Round,42,48,Bristol Rovers,Crewe,2.0,1.0,2.0,1.0,Ended
+4462721,3,2026-03-07T15:00:00Z,2025,Round,68,79,Accrington,Cambridge United,1.0,1.0,1.0,1.0,Ended
+4462851,3,2026-03-10T19:45:00Z,2025,Round,101,42,Barrow,Bristol Rovers,0.0,2.0,0.0,2.0,Ended
+4653155,3,2026-03-10T19:45:00Z,2025,Round,47,52,Gillingham,MK Dons,1.0,5.0,1.0,5.0,Ended
+4462760,3,2026-03-10T19:45:00Z,2025,Round,22047,32,Salford City,Walsall,1.0,0.0,1.0,0.0,Ended
+4462836,3,2026-03-10T19:45:00Z,2025,Round,126,46,Fleetwood Town,Cheltenham,2.0,2.0,2.0,2.0,Ended
+4462705,3,2026-03-13T19:45:00Z,2025,Round,27,91,Colchester,Crawley Town,0.0,0.0,0.0,0.0,Ended
+4462701,3,2026-03-14T12:30:00Z,2025,Round,71,59,Notts County,Chesterfield,2.0,3.0,2.0,3.0,Ended
+4462702,3,2026-03-14T12:30:00Z,2025,Round,10026,22047,Harrogate Town,Salford City,0.0,1.0,0.0,1.0,Ended
+4462709,3,2026-03-14T15:00:00Z,2025,Round,69,7196,Barnet,Newport County,1.0,2.0,1.0,2.0,Ended
+4462708,3,2026-03-14T15:00:00Z,2025,Round,101,68,Barrow,Accrington,0.0,0.0,0.0,0.0,Ended
+4462707,3,2026-03-14T15:00:00Z,2025,Round,5998,42,Bromley,Bristol Rovers,1.0,0.0,1.0,0.0,Ended
+4462706,3,2026-03-14T15:00:00Z,2025,Round,79,47,Cambridge United,Gillingham,5.0,0.0,5.0,0.0,Ended
+4462704,3,2026-03-14T15:00:00Z,2025,Round,48,32,Crewe,Walsall,0.0,3.0,0.0,3.0,Ended
+4462700,3,2026-03-14T15:00:00Z,2025,Round,39,62,Oldham,Grimsby,1.0,0.0,1.0,0.0,Ended
+4462699,3,2026-03-14T15:00:00Z,2025,Round,65,46,Shrewsbury,Cheltenham,0.0,2.0,0.0,2.0,Ended
+4462698,3,2026-03-14T15:00:00Z,2025,Round,40,52,Swindon,MK Dons,1.0,2.0,1.0,2.0,Ended
+4462703,3,2026-03-14T15:00:00Z,2025,Round,126,33,Fleetwood Town,Tranmere,0.0,0.0,0.0,0.0,Ended
+4462697,3,2026-03-17T19:30:00Z,2025,Round,7196,5998,Newport County,Bromley,0.0,1.0,0.0,1.0,Ended
+4462694,3,2026-03-17T19:45:00Z,2025,Round,46,48,Cheltenham,Crewe,1.0,1.0,1.0,1.0,Ended
+4462696,3,2026-03-17T19:45:00Z,2025,Round,68,71,Accrington,Notts County,0.0,4.0,0.0,4.0,Ended
+4462695,3,2026-03-17T19:45:00Z,2025,Round,42,65,Bristol Rovers,Shrewsbury,1.0,0.0,1.0,0.0,Ended
+4462693,3,2026-03-17T19:45:00Z,2025,Round,59,39,Chesterfield,Oldham,0.0,3.0,0.0,3.0,Ended
+4462692,3,2026-03-17T19:45:00Z,2025,Round,91,69,Crawley Town,Barnet,1.0,1.0,1.0,1.0,Ended
+4462691,3,2026-03-17T19:45:00Z,2025,Round,47,40,Gillingham,Swindon,0.0,2.0,0.0,2.0,Ended
+4462690,3,2026-03-17T19:45:00Z,2025,Round,62,126,Grimsby,Fleetwood Town,1.0,0.0,1.0,0.0,Ended
+4462688,3,2026-03-17T19:45:00Z,2025,Round,22047,101,Salford City,Barrow,3.0,1.0,3.0,1.0,Ended
+4462687,3,2026-03-17T19:45:00Z,2025,Round,33,10026,Tranmere,Harrogate Town,0.0,3.0,0.0,3.0,Ended
+4462686,3,2026-03-17T19:45:00Z,2025,Round,32,79,Walsall,Cambridge United,0.0,0.0,0.0,0.0,Ended
+4462689,3,2026-03-18T20:00:00Z,2025,Round,52,27,MK Dons,Colchester,1.0,0.0,1.0,0.0,Ended
+4462679,3,2026-03-21T12:30:00Z,2025,Round,52,69,MK Dons,Barnet,1.0,3.0,1.0,3.0,Ended
+4462683,3,2026-03-21T12:30:00Z,2025,Round,79,22047,Cambridge United,Salford City,1.0,0.0,1.0,0.0,Ended
+4462682,3,2026-03-21T15:00:00Z,2025,Round,126,91,Fleetwood Town,Crawley Town,1.0,0.0,1.0,0.0,Ended
+4462681,3,2026-03-21T15:00:00Z,2025,Round,47,42,Gillingham,Bristol Rovers,1.0,2.0,1.0,2.0,Ended
+4462680,3,2026-03-21T15:00:00Z,2025,Round,62,101,Grimsby,Barrow,5.0,0.0,5.0,0.0,Ended
+4462678,3,2026-03-21T15:00:00Z,2025,Round,71,46,Notts County,Cheltenham,5.0,2.0,5.0,2.0,Ended
+4462684,3,2026-03-21T15:00:00Z,2025,Round,5998,27,Bromley,Colchester,1.0,0.0,1.0,0.0,Ended
+4462676,3,2026-03-21T15:00:00Z,2025,Round,65,48,Shrewsbury,Crewe,0.0,4.0,0.0,4.0,Ended
+4462685,3,2026-03-21T15:00:00Z,2025,Round,68,59,Accrington,Chesterfield,0.0,1.0,0.0,1.0,Ended
+4462674,3,2026-03-21T15:00:00Z,2025,Round,33,40,Tranmere,Swindon,0.0,1.0,0.0,1.0,Ended
+4462677,3,2026-03-21T15:00:00Z,2025,Round,39,10026,Oldham,Harrogate Town,1.0,0.0,1.0,0.0,Ended
+4462675,3,2026-03-21T15:00:00Z,2025,Round,32,7196,Walsall,Newport County,2.0,1.0,2.0,1.0,Ended
+4462849,3,2026-03-24T19:45:00Z,2025,Round,79,62,Cambridge United,Grimsby,,,,,Post.
+4462833,3,2026-03-24T19:45:00Z,2025,Round,39,71,Oldham,Notts County,3.0,0.0,3.0,0.0,Ended
+4462665,3,2026-03-28T12:30:00Z,2025,Round,10026,71,Harrogate Town,Notts County,0.0,2.0,0.0,2.0,Ended
+4462662,3,2026-03-28T15:00:00Z,2025,Round,40,126,Swindon,Fleetwood Town,1.0,1.0,1.0,1.0,Ended
+4462663,3,2026-03-28T15:00:00Z,2025,Round,22047,52,Salford City,MK Dons,1.0,0.0,1.0,0.0,Ended
+4462664,3,2026-03-28T15:00:00Z,2025,Round,7196,65,Newport County,Shrewsbury,1.0,0.0,1.0,0.0,Ended
+4462666,3,2026-03-28T15:00:00Z,2025,Round,48,39,Crewe,Oldham,2.0,1.0,2.0,1.0,Ended
+4462667,3,2026-03-28T15:00:00Z,2025,Round,91,47,Crawley Town,Gillingham,2.0,0.0,2.0,0.0,Ended
+4462668,3,2026-03-28T15:00:00Z,2025,Round,27,32,Colchester,Walsall,1.0,1.0,1.0,1.0,Ended
+4462669,3,2026-03-28T15:00:00Z,2025,Round,59,62,Chesterfield,Grimsby,,,,,Post.
+4462671,3,2026-03-28T15:00:00Z,2025,Round,42,68,Bristol Rovers,Accrington,2.0,0.0,2.0,0.0,Ended
+4462672,3,2026-03-28T15:00:00Z,2025,Round,101,5998,Barrow,Bromley,2.0,1.0,2.0,1.0,Ended
+4462673,3,2026-03-28T15:00:00Z,2025,Round,69,79,Barnet,Cambridge United,1.0,0.0,1.0,0.0,Ended
+4462658,3,2026-04-02T19:00:00Z,2025,Round,79,40,Cambridge United,Swindon,1.0,1.0,1.0,1.0,Ended
+4462659,3,2026-04-03T14:00:00Z,2025,Round,42,126,Bristol Rovers,Fleetwood Town,1.0,0.0,1.0,0.0,Ended
+4462657,3,2026-04-03T14:00:00Z,2025,Round,59,46,Chesterfield,Cheltenham,1.0,0.0,1.0,0.0,Ended
+4462661,3,2026-04-03T14:00:00Z,2025,Round,68,48,Accrington,Crewe,2.0,0.0,2.0,0.0,Ended
+4462660,3,2026-04-03T14:00:00Z,2025,Round,69,5998,Barnet,Bromley,2.0,2.0,2.0,2.0,Ended
+4462656,3,2026-04-03T14:00:00Z,2025,Round,27,39,Colchester,Oldham,1.0,3.0,1.0,3.0,Ended
+4462650,3,2026-04-03T14:00:00Z,2025,Round,32,47,Walsall,Gillingham,2.0,2.0,2.0,2.0,Ended
+4462654,3,2026-04-03T14:00:00Z,2025,Round,52,101,MK Dons,Barrow,0.0,0.0,0.0,0.0,Ended
+4462651,3,2026-04-03T14:00:00Z,2025,Round,65,33,Shrewsbury,Tranmere,1.0,0.0,1.0,0.0,Ended
+4462655,3,2026-04-03T14:00:00Z,2025,Round,62,10026,Grimsby,Harrogate Town,1.0,3.0,1.0,3.0,Ended
+4462653,3,2026-04-03T14:00:00Z,2025,Round,7196,91,Newport County,Crawley Town,0.0,2.0,0.0,2.0,Ended
+4462652,3,2026-04-03T14:00:00Z,2025,Round,22047,71,Salford City,Notts County,2.0,1.0,2.0,1.0,Ended
+4462649,3,2026-04-06T14:00:00Z,2025,Round,101,59,Barrow,Chesterfield,0.0,1.0,0.0,1.0,Ended
+4462646,3,2026-04-06T14:00:00Z,2025,Round,91,62,Crawley Town,Grimsby,0.0,2.0,0.0,2.0,Ended
+4462645,3,2026-04-06T14:00:00Z,2025,Round,48,22047,Crewe,Salford City,1.0,0.0,1.0,0.0,Ended
+4462644,3,2026-04-06T14:00:00Z,2025,Round,126,69,Fleetwood Town,Barnet,2.0,5.0,2.0,5.0,Ended
+4462643,3,2026-04-06T14:00:00Z,2025,Round,47,68,Gillingham,Accrington,2.0,0.0,2.0,0.0,Ended
+4462647,3,2026-04-06T14:00:00Z,2025,Round,46,79,Cheltenham,Cambridge United,1.0,1.0,1.0,1.0,Ended
+4462641,3,2026-04-06T14:00:00Z,2025,Round,71,7196,Notts County,Newport County,3.0,1.0,3.0,1.0,Ended
+4462640,3,2026-04-06T14:00:00Z,2025,Round,39,52,Oldham,MK Dons,1.0,1.0,1.0,1.0,Ended
+4462639,3,2026-04-06T14:00:00Z,2025,Round,33,27,Tranmere,Colchester,0.0,1.0,0.0,1.0,Ended
+4462642,3,2026-04-06T14:00:00Z,2025,Round,10026,42,Harrogate Town,Bristol Rovers,2.0,3.0,2.0,3.0,Ended
+4462638,3,2026-04-06T14:00:00Z,2025,Round,40,32,Swindon,Walsall,2.0,1.0,2.0,1.0,Ended
+4462648,3,2026-04-07T19:00:00Z,2025,Round,5998,65,Bromley,Shrewsbury,2.0,1.0,2.0,1.0,Ended
+4462632,3,2026-04-10T18:45:00Z,2025,Round,27,40,Colchester,Swindon,3.0,0.0,3.0,0.0,Ended
+4462630,3,2026-04-11T11:30:00Z,2025,Round,52,5998,MK Dons,Bromley,2.0,1.0,2.0,1.0,Ended
+4462635,3,2026-04-11T11:30:00Z,2025,Round,42,91,Bristol Rovers,Crawley Town,3.0,1.0,3.0,1.0,Ended
+4462637,3,2026-04-11T14:00:00Z,2025,Round,68,126,Accrington,Fleetwood Town,1.0,2.0,1.0,2.0,Ended
+4462627,3,2026-04-11T14:00:00Z,2025,Round,65,39,Shrewsbury,Oldham,1.0,0.0,1.0,0.0,Ended
+4462628,3,2026-04-11T14:00:00Z,2025,Round,22047,47,Salford City,Gillingham,0.0,0.0,0.0,0.0,Ended
+4462629,3,2026-04-11T14:00:00Z,2025,Round,7196,10026,Newport County,Harrogate Town,2.0,1.0,2.0,1.0,Ended
+4462631,3,2026-04-11T14:00:00Z,2025,Round,62,48,Grimsby,Crewe,3.0,2.0,3.0,2.0,Ended
+4462633,3,2026-04-11T14:00:00Z,2025,Round,59,33,Chesterfield,Tranmere,1.0,1.0,1.0,1.0,Ended
+4462634,3,2026-04-11T14:00:00Z,2025,Round,79,71,Cambridge United,Notts County,4.0,0.0,4.0,0.0,Ended
+4462636,3,2026-04-11T14:00:00Z,2025,Round,69,101,Barnet,Barrow,3.0,2.0,3.0,2.0,Ended
+4462626,3,2026-04-11T14:00:00Z,2025,Round,32,46,Walsall,Cheltenham,0.0,4.0,0.0,4.0,Ended
+4694559,3,2026-04-14T18:45:00Z,2025,Round,59,62,Chesterfield,Grimsby,2.0,1.0,2.0,1.0,Ended
+4462853,3,2026-04-14T18:45:00Z,2025,Round,27,68,Colchester,Accrington,2.0,1.0,2.0,1.0,Ended
+4462800,3,2026-04-14T18:45:00Z,2025,Round,46,47,Cheltenham,Gillingham,2.0,1.0,2.0,1.0,Ended
+4462803,3,2026-04-14T18:45:00Z,2025,Round,101,39,Barrow,Oldham,3.0,2.0,3.0,2.0,Ended
+4462624,3,2026-04-16T19:00:00Z,2025,Round,5998,79,Bromley,Cambridge United,0.0,0.0,0.0,0.0,Ended
+4462615,3,2026-04-18T11:30:00Z,2025,Round,40,68,Swindon,Accrington,2.0,2.0,2.0,2.0,Ended
+4462625,3,2026-04-18T11:30:00Z,2025,Round,101,32,Barrow,Walsall,1.0,3.0,1.0,3.0,Ended
+4462614,3,2026-04-18T14:00:00Z,2025,Round,33,42,Tranmere,Bristol Rovers,1.0,2.0,1.0,2.0,Ended
+4462616,3,2026-04-18T14:00:00Z,2025,Round,39,22047,Oldham,Salford City,1.0,2.0,1.0,2.0,Ended
+4462617,3,2026-04-18T14:00:00Z,2025,Round,71,69,Notts County,Barnet,1.0,2.0,1.0,2.0,Ended
+4462618,3,2026-04-18T14:00:00Z,2025,Round,10026,27,Harrogate Town,Colchester,1.0,0.0,1.0,0.0,Ended
+4462619,3,2026-04-18T14:00:00Z,2025,Round,47,62,Gillingham,Grimsby,1.0,4.0,1.0,4.0,Ended
+4462620,3,2026-04-18T14:00:00Z,2025,Round,126,59,Fleetwood Town,Chesterfield,1.0,1.0,1.0,1.0,Ended
+4462621,3,2026-04-18T14:00:00Z,2025,Round,48,52,Crewe,MK Dons,1.0,3.0,1.0,3.0,Ended
+4462622,3,2026-04-18T14:00:00Z,2025,Round,91,65,Crawley Town,Shrewsbury,0.0,0.0,0.0,0.0,Ended
+4462623,3,2026-04-18T14:00:00Z,2025,Round,46,7196,Cheltenham,Newport County,1.0,0.0,1.0,0.0,Ended
+4462670,3,2026-04-21T18:45:00Z,2025,Round,46,33,Cheltenham,Tranmere,1.0,3.0,1.0,3.0,Ended
+4694558,3,2026-04-21T18:45:00Z,2025,Round,79,62,Cambridge United,Grimsby,1.0,2.0,1.0,2.0,Ended
+4462604,3,2026-04-23T19:00:00Z,2025,Round,22047,5998,Salford City,Bromley,2.0,0.0,2.0,0.0,Ended
+4462606,3,2026-04-25T11:30:00Z,2025,Round,52,33,MK Dons,Tranmere,3.0,0.0,3.0,0.0,Ended
+4462607,3,2026-04-25T11:30:00Z,2025,Round,62,40,Grimsby,Swindon,4.0,0.0,4.0,0.0,Ended
+4462602,3,2026-04-25T14:00:00Z,2025,Round,32,10026,Walsall,Harrogate Town,0.0,2.0,0.0,2.0,Ended
+4462603,3,2026-04-25T14:00:00Z,2025,Round,65,126,Shrewsbury,Fleetwood Town,2.0,2.0,2.0,2.0,Ended
+4462605,3,2026-04-25T14:00:00Z,2025,Round,7196,39,Newport County,Oldham,3.0,2.0,3.0,2.0,Ended
+4462608,3,2026-04-25T14:00:00Z,2025,Round,59,48,Chesterfield,Crewe,2.0,0.0,2.0,0.0,Ended
+4462609,3,2026-04-25T14:00:00Z,2025,Round,27,71,Colchester,Notts County,0.0,1.0,0.0,1.0,Ended
+4462610,3,2026-04-25T14:00:00Z,2025,Round,79,101,Cambridge United,Barrow,3.0,0.0,3.0,0.0,Ended
+4462611,3,2026-04-25T14:00:00Z,2025,Round,42,46,Bristol Rovers,Cheltenham,4.0,0.0,4.0,0.0,Ended
+4462612,3,2026-04-25T14:00:00Z,2025,Round,69,47,Barnet,Gillingham,6.0,2.0,6.0,2.0,Ended
+4462613,3,2026-04-25T14:00:00Z,2025,Round,68,91,Accrington,Crawley Town,3.0,3.0,3.0,3.0,Ended
+4462601,3,2026-05-02T14:00:00Z,2025,Round,101,7196,Barrow,Newport County,1.0,2.0,1.0,2.0,Ended
+4462600,3,2026-05-02T14:00:00Z,2025,Round,5998,32,Bromley,Walsall,3.0,1.0,3.0,1.0,Ended
+4462599,3,2026-05-02T14:00:00Z,2025,Round,46,27,Cheltenham,Colchester,1.0,4.0,1.0,4.0,Ended
+4462597,3,2026-05-02T14:00:00Z,2025,Round,48,79,Crewe,Cambridge United,0.0,0.0,0.0,0.0,Ended
+4462596,3,2026-05-02T14:00:00Z,2025,Round,126,52,Fleetwood Town,MK Dons,1.0,1.0,1.0,1.0,Ended
+4462598,3,2026-05-02T14:00:00Z,2025,Round,91,22047,Crawley Town,Salford City,0.0,0.0,0.0,0.0,Ended
+4462594,3,2026-05-02T14:00:00Z,2025,Round,10026,69,Harrogate Town,Barnet,1.0,2.0,1.0,2.0,Ended
+4462590,3,2026-05-02T14:00:00Z,2025,Round,40,59,Swindon,Chesterfield,1.0,2.0,1.0,2.0,Ended
+4462591,3,2026-05-02T14:00:00Z,2025,Round,33,62,Tranmere,Grimsby,1.0,1.0,1.0,1.0,Ended
+4462595,3,2026-05-02T14:00:00Z,2025,Round,47,65,Gillingham,Shrewsbury,1.0,0.0,1.0,0.0,Ended
+4462592,3,2026-05-02T14:00:00Z,2025,Round,71,42,Notts County,Bristol Rovers,1.0,1.0,1.0,1.0,Ended
+4462593,3,2026-05-02T14:00:00Z,2025,Round,39,68,Oldham,Accrington,3.0,0.0,3.0,0.0,Ended
+4709958,3,2026-05-10T14:00:00Z,2025,Round,62,22047,Grimsby,Salford City,1.0,2.0,1.0,2.0,Ended
+4709956,3,2026-05-10T17:00:00Z,2025,Round,59,71,Chesterfield,Notts County,0.0,1.0,0.0,1.0,Ended
+4709959,3,2026-05-15T18:15:00Z,2025,Round,22047,62,Salford City,Grimsby,2.0,2.0,1.0,2.0,After ET
+4709957,3,2026-05-15T19:00:00Z,2025,Round,71,59,Notts County,Chesterfield,0.0,0.0,0.0,0.0,Ended
+4715300,3,2026-05-25T14:00:00Z,2025,Round,71,22047,Notts County,Salford City,3.0,0.0,3.0,0.0,Ended
+4747422,3,2026-08-15T11:30:00Z,2026,Round,39,51,Oldham,Port Vale,2.0,0.0,2.0,0.0,Ended
+4747423,3,2026-08-15T11:30:00Z,2026,Round,7196,60,Newport County,Rochdale,3.0,0.0,3.0,0.0,Ended
+4747421,3,2026-08-15T14:00:00Z,2026,Round,68,27,Accrington,Colchester,2.0,2.0,2.0,2.0,Ended
+4747420,3,2026-08-15T14:00:00Z,2026,Round,69,22047,Barnet,Salford City,3.0,1.0,3.0,1.0,Ended
+4747418,3,2026-08-15T14:00:00Z,2026,Round,59,126,Chesterfield,Fleetwood Town,0.0,1.0,0.0,1.0,Ended
+4747417,3,2026-08-15T14:00:00Z,2026,Round,91,48,Crawley Town,Crewe,0.0,1.0,0.0,1.0,Ended
+4747419,3,2026-08-15T14:00:00Z,2026,Round,46,57,Cheltenham,Rotherham,2.0,1.0,2.0,1.0,Ended
+4747415,3,2026-08-15T14:00:00Z,2026,Round,62,77,Grimsby,Exeter,1.0,0.0,1.0,0.0,Ended
+4747414,3,2026-08-15T14:00:00Z,2026,Round,37,40,Northampton,Swindon,0.0,0.0,0.0,0.0,Ended
+4747413,3,2026-08-15T14:00:00Z,2026,Round,33,65,Tranmere,Shrewsbury,2.0,0.0,2.0,0.0,Ended
+4747412,3,2026-08-15T14:00:00Z,2026,Round,86,42,York,Bristol Rovers,3.0,2.0,3.0,2.0,Ended
+4747416,3,2026-08-15T14:00:00Z,2026,Round,47,32,Gillingham,Walsall,0.0,3.0,0.0,3.0,Ended
+4747400,3,2026-08-22T11:30:00Z,2026,Round,32,62,Walsall,Grimsby,0.0,0.0,0.0,0.0,Ended
+4747403,3,2026-08-22T11:30:00Z,2026,Round,22047,59,Salford City,Chesterfield,0.0,1.0,0.0,1.0,Ended
+4747411,3,2026-08-22T11:30:00Z,2026,Round,42,7196,Bristol Rovers,Newport County,5.0,3.0,5.0,3.0,Ended
+4747410,3,2026-08-22T14:00:00Z,2026,Round,27,39,Colchester,Oldham,2.0,1.0,2.0,1.0,Ended
+4747409,3,2026-08-22T14:00:00Z,2026,Round,48,37,Crewe,Northampton,1.0,0.0,1.0,0.0,Ended
+4747408,3,2026-08-22T14:00:00Z,2026,Round,77,68,Exeter,Accrington,2.0,0.0,2.0,0.0,Ended
+4747407,3,2026-08-22T14:00:00Z,2026,Round,126,47,Fleetwood Town,Gillingham,0.0,0.0,0.0,0.0,Ended
+4747402,3,2026-08-22T14:00:00Z,2026,Round,65,69,Shrewsbury,Barnet,1.0,3.0,1.0,3.0,Ended
+4747405,3,2026-08-22T14:00:00Z,2026,Round,60,91,Rochdale,Crawley Town,1.0,2.0,1.0,2.0,Ended
+4747404,3,2026-08-22T14:00:00Z,2026,Round,57,86,Rotherham,York,1.0,1.0,1.0,1.0,Ended
+4747401,3,2026-08-22T14:00:00Z,2026,Round,40,46,Swindon,Cheltenham,2.0,1.0,2.0,1.0,Ended
+4747406,3,2026-08-22T14:00:00Z,2026,Round,51,33,Port Vale,Tranmere,1.0,1.0,1.0,1.0,Ended
+4747392,3,2026-08-29T11:30:00Z,2026,Round,51,48,Port Vale,Crewe,0.0,0.0,0.0,0.0,Ended
+4747398,3,2026-08-29T11:30:00Z,2026,Round,69,46,Barnet,Cheltenham,2.0,2.0,2.0,2.0,Ended
+4747391,3,2026-08-29T12:00:00Z,2026,Round,57,59,Rotherham,Chesterfield,2.0,1.0,2.0,1.0,Ended
+4747388,3,2026-08-29T14:00:00Z,2026,Round,86,77,York,Exeter,2.0,1.0,2.0,1.0,Ended
+4747389,3,2026-08-29T14:00:00Z,2026,Round,32,68,Walsall,Accrington,3.0,2.0,3.0,2.0,Ended
+4747390,3,2026-08-29T14:00:00Z,2026,Round,65,22047,Shrewsbury,Salford City,1.0,0.0,1.0,0.0,Ended
+4747393,3,2026-08-29T14:00:00Z,2026,Round,39,40,Oldham,Swindon,3.0,0.0,3.0,0.0,Ended
+4747394,3,2026-08-29T14:00:00Z,2026,Round,7196,33,Newport County,Tranmere,2.0,2.0,2.0,2.0,Ended
+4747395,3,2026-08-29T14:00:00Z,2026,Round,62,126,Grimsby,Fleetwood Town,2.0,2.0,2.0,2.0,Ended
+4747396,3,2026-08-29T14:00:00Z,2026,Round,47,37,Gillingham,Northampton,1.0,1.0,1.0,1.0,Ended
+4747397,3,2026-08-29T14:00:00Z,2026,Round,91,42,Crawley Town,Bristol Rovers,0.0,2.0,0.0,2.0,Ended
+4747399,3,2026-08-29T14:00:00Z,2026,Round,27,60,Colchester,Rochdale,1.0,0.0,1.0,0.0,Ended
+4747387,3,2026-09-01T18:45:00Z,2026,Round,68,62,Accrington,Grimsby,2.0,2.0,2.0,2.0,Ended
+4747386,3,2026-09-01T18:45:00Z,2026,Round,42,27,Bristol Rovers,Colchester,2.0,0.0,2.0,0.0,Ended
+4747385,3,2026-09-01T18:45:00Z,2026,Round,46,86,Cheltenham,York,3.0,2.0,3.0,2.0,Ended
+4747384,3,2026-09-01T18:45:00Z,2026,Round,59,47,Chesterfield,Gillingham,1.0,1.0,1.0,1.0,Ended
+4747382,3,2026-09-01T18:45:00Z,2026,Round,48,32,Crewe,Walsall,2.0,2.0,2.0,2.0,Ended
+4747383,3,2026-09-01T18:45:00Z,2026,Round,77,69,Exeter,Barnet,1.0,1.0,1.0,1.0,Ended
+4747380,3,2026-09-01T18:45:00Z,2026,Round,37,91,Northampton,Crawley Town,1.0,1.0,1.0,1.0,Ended
+4747379,3,2026-09-01T18:45:00Z,2026,Round,60,65,Rochdale,Shrewsbury,3.0,0.0,3.0,0.0,Ended
+4747378,3,2026-09-01T18:45:00Z,2026,Round,22047,7196,Salford City,Newport County,2.0,1.0,2.0,1.0,Ended
+4747377,3,2026-09-01T18:45:00Z,2026,Round,40,51,Swindon,Port Vale,3.0,1.0,3.0,1.0,Ended
+4747376,3,2026-09-01T18:45:00Z,2026,Round,33,57,Tranmere,Rotherham,2.0,2.0,2.0,2.0,Ended
+4747381,3,2026-09-01T18:45:00Z,2026,Round,126,39,Fleetwood Town,Oldham,1.0,1.0,1.0,1.0,Ended
+4747365,3,2026-09-05T11:30:00Z,2026,Round,22047,51,Salford City,Port Vale,1.0,0.0,1.0,0.0,Ended
+4747368,3,2026-09-05T11:30:00Z,2026,Round,126,65,Fleetwood Town,Shrewsbury,2.0,0.0,2.0,0.0,Ended
+4747373,3,2026-09-05T14:00:00Z,2026,Round,42,57,Bristol Rovers,Rotherham,1.0,0.0,1.0,0.0,Ended
+4747372,3,2026-09-05T14:00:00Z,2026,Round,46,62,Cheltenham,Grimsby,2.0,2.0,2.0,2.0,Ended
+4747371,3,2026-09-05T14:00:00Z,2026,Round,59,69,Chesterfield,Barnet,3.0,3.0,3.0,3.0,Ended
+4747370,3,2026-09-05T14:00:00Z,2026,Round,48,86,Crewe,York,1.0,1.0,1.0,1.0,Ended
+4747364,3,2026-09-05T14:00:00Z,2026,Round,40,27,Swindon,Colchester,3.0,1.0,3.0,1.0,Ended
+4747367,3,2026-09-05T14:00:00Z,2026,Round,37,7196,Northampton,Newport County,2.0,0.0,1.0,0.0,After ET
+4747366,3,2026-09-05T14:00:00Z,2026,Round,60,47,Rochdale,Gillingham,1.0,4.0,1.0,4.0,Ended
+4747374,3,2026-09-05T14:00:00Z,2026,Round,68,91,Accrington,Crawley Town,3.0,2.0,3.0,2.0,Ended
+4747369,3,2026-09-05T14:00:00Z,2026,Round,77,32,Exeter,Walsall,0.0,0.0,0.0,0.0,Ended
+4747375,3,2026-09-05T14:00:00Z,2026,Round,33,39,Tranmere,Oldham,2.0,0.0,2.0,0.0,Ended
+4747361,3,2026-09-12T11:30:00Z,2026,Round,91,46,Crawley Town,Cheltenham,1.0,3.0,1.0,3.0,Ended
+4747359,3,2026-09-12T11:30:00Z,2026,Round,62,42,Grimsby,Bristol Rovers,2.0,0.0,2.0,0.0,Ended
+4747363,3,2026-09-12T14:00:00Z,2026,Round,69,68,Barnet,Accrington,2.0,1.0,2.0,1.0,Ended
+4747362,3,2026-09-12T14:00:00Z,2026,Round,27,48,Colchester,Crewe,1.0,1.0,1.0,1.0,Ended
+4747358,3,2026-09-12T14:00:00Z,2026,Round,7196,126,Newport County,Fleetwood Town,1.0,1.0,1.0,1.0,Ended
+4747357,3,2026-09-12T14:00:00Z,2026,Round,39,59,Oldham,Chesterfield,1.0,2.0,1.0,2.0,Ended
+4747360,3,2026-09-12T14:00:00Z,2026,Round,47,33,Gillingham,Tranmere,2.0,0.0,2.0,0.0,Ended
+4747355,3,2026-09-12T14:00:00Z,2026,Round,57,22047,Rotherham,Salford City,3.0,3.0,3.0,3.0,Ended
+4747354,3,2026-09-12T14:00:00Z,2026,Round,65,37,Shrewsbury,Northampton,2.0,0.0,2.0,0.0,Ended
+4747353,3,2026-09-12T14:00:00Z,2026,Round,32,60,Walsall,Rochdale,0.0,0.0,0.0,0.0,Ended
+4747352,3,2026-09-12T14:00:00Z,2026,Round,86,40,York,Swindon,4.0,0.0,4.0,0.0,Ended
+4747356,3,2026-09-12T14:00:00Z,2026,Round,51,77,Port Vale,Exeter,1.0,0.0,1.0,0.0,Ended
+4747340,3,2026-09-19T11:30:00Z,2026,Round,32,51,Walsall,Port Vale,2.0,0.0,2.0,0.0,Ended
+4747342,3,2026-09-19T11:30:00Z,2026,Round,60,39,Rochdale,Oldham,2.0,0.0,2.0,0.0,Ended
+4747348,3,2026-09-19T14:00:00Z,2026,Round,27,46,Colchester,Cheltenham,1.0,1.0,1.0,1.0,Ended
+4747351,3,2026-09-19T14:00:00Z,2026,Round,68,7196,Accrington,Newport County,0.0,0.0,0.0,0.0,Ended
+4747350,3,2026-09-19T14:00:00Z,2026,Round,69,126,Barnet,Fleetwood Town,3.0,1.0,3.0,1.0,Ended
+4747349,3,2026-09-19T14:00:00Z,2026,Round,59,86,Chesterfield,York,2.0,0.0,2.0,0.0,Ended
+4747347,3,2026-09-19T14:00:00Z,2026,Round,48,65,Crewe,Shrewsbury,1.0,1.0,1.0,1.0,Ended
+4747344,3,2026-09-19T14:00:00Z,2026,Round,62,91,Grimsby,Crawley Town,2.0,0.0,2.0,0.0,Ended
+4747345,3,2026-09-19T14:00:00Z,2026,Round,47,42,Gillingham,Bristol Rovers,3.0,0.0,3.0,0.0,Ended
+4747343,3,2026-09-19T14:00:00Z,2026,Round,37,57,Northampton,Rotherham,0.0,1.0,0.0,1.0,Ended
+4747341,3,2026-09-19T14:00:00Z,2026,Round,22047,40,Salford City,Swindon,1.0,0.0,1.0,0.0,Ended
+4747346,3,2026-09-19T14:00:00Z,2026,Round,77,33,Exeter,Tranmere,0.0,0.0,0.0,0.0,Ended
+4747338,3,2026-09-26T14:00:00Z,2026,Round,46,59,Cheltenham,Chesterfield,2.0,1.0,2.0,1.0,Ended
+4747328,3,2026-09-26T14:00:00Z,2026,Round,86,47,York,Gillingham,3.0,0.0,3.0,0.0,Ended
+4747329,3,2026-09-26T14:00:00Z,2026,Round,33,32,Tranmere,Walsall,1.0,1.0,1.0,1.0,Ended
+4747330,3,2026-09-26T14:00:00Z,2026,Round,40,68,Swindon,Accrington,1.0,1.0,1.0,1.0,Ended
+4747331,3,2026-09-26T14:00:00Z,2026,Round,65,27,Shrewsbury,Colchester,2.0,2.0,2.0,2.0,Ended
+4747332,3,2026-09-26T14:00:00Z,2026,Round,57,48,Rotherham,Crewe,1.0,1.0,1.0,1.0,Ended
+4747335,3,2026-09-26T14:00:00Z,2026,Round,7196,62,Newport County,Grimsby,2.0,1.0,2.0,1.0,Ended
+4747336,3,2026-09-26T14:00:00Z,2026,Round,126,60,Fleetwood Town,Rochdale,1.0,2.0,1.0,2.0,Ended
+4747339,3,2026-09-26T14:00:00Z,2026,Round,42,77,Bristol Rovers,Exeter,1.0,0.0,1.0,0.0,Ended
+4747333,3,2026-09-26T16:30:00Z,2026,Round,39,22047,Oldham,Salford City,1.0,4.0,1.0,4.0,Ended
+4747325,3,2026-10-03T11:30:00Z,2026,Round,59,33,Chesterfield,Tranmere,4.0,2.0,4.0,2.0,Ended
+4747323,3,2026-10-03T14:00:00Z,2026,Round,48,42,Crewe,Bristol Rovers,3.0,1.0,3.0,1.0,Ended
+4747327,3,2026-10-03T14:00:00Z,2026,Round,68,46,Accrington,Cheltenham,2.0,0.0,2.0,0.0,Ended
+4747322,3,2026-10-03T14:00:00Z,2026,Round,77,57,Exeter,Rotherham,1.0,0.0,1.0,0.0,Ended
+4747317,3,2026-10-03T14:00:00Z,2026,Round,22047,126,Salford City,Fleetwood Town,1.0,0.0,1.0,0.0,Ended
+4747320,3,2026-10-03T14:00:00Z,2026,Round,62,65,Grimsby,Shrewsbury,1.0,2.0,1.0,2.0,Ended
+4747318,3,2026-10-03T14:00:00Z,2026,Round,60,40,Rochdale,Swindon,1.0,0.0,1.0,0.0,Ended
+4747321,3,2026-10-03T14:00:00Z,2026,Round,47,7196,Gillingham,Newport County,0.0,0.0,0.0,0.0,Ended
+4747306,3,2026-10-10T11:30:00Z,2026,Round,40,48,Swindon,Crewe,0.0,1.0,0.0,1.0,Ended
+4747310,3,2026-10-10T11:30:00Z,2026,Round,39,68,Oldham,Accrington,0.0,0.0,0.0,0.0,Ended
+4747315,3,2026-10-10T14:00:00Z,2026,Round,42,69,Bristol Rovers,Barnet,1.0,3.0,1.0,3.0,Ended
+4747313,3,2026-10-10T14:00:00Z,2026,Round,91,59,Crawley Town,Chesterfield,2.0,2.0,2.0,2.0,Ended
+4747312,3,2026-10-10T14:00:00Z,2026,Round,126,32,Fleetwood Town,Walsall,1.0,1.0,1.0,1.0,Ended
+4747311,3,2026-10-10T14:00:00Z,2026,Round,7196,27,Newport County,Colchester,1.0,0.0,1.0,0.0,Ended
+4747314,3,2026-10-10T14:00:00Z,2026,Round,46,22047,Cheltenham,Salford City,0.0,2.0,0.0,2.0,Ended
+4747308,3,2026-10-10T14:00:00Z,2026,Round,57,47,Rotherham,Gillingham,1.0,4.0,1.0,4.0,Ended
+4747307,3,2026-10-10T14:00:00Z,2026,Round,65,77,Shrewsbury,Exeter,0.0,1.0,0.0,1.0,Ended
+4747305,3,2026-10-10T14:00:00Z,2026,Round,33,60,Tranmere,Rochdale,1.0,1.0,1.0,1.0,Ended
+4747304,3,2026-10-10T14:00:00Z,2026,Round,86,37,York,Northampton,1.0,1.0,1.0,1.0,Ended
+4747309,3,2026-10-10T14:00:00Z,2026,Round,51,62,Port Vale,Grimsby,1.0,0.0,1.0,0.0,Ended
+4747294,3,2026-10-17T11:30:00Z,2026,Round,65,42,Shrewsbury,Bristol Rovers,1.0,0.0,1.0,0.0,Ended
+4747300,3,2026-10-17T11:30:00Z,2026,Round,126,57,Fleetwood Town,Rotherham,2.0,0.0,2.0,0.0,Ended
+4747302,3,2026-10-17T14:00:00Z,2026,Round,27,77,Colchester,Exeter,0.0,0.0,0.0,0.0,Ended
+4747301,3,2026-10-17T14:00:00Z,2026,Round,48,60,Crewe,Rochdale,3.0,2.0,3.0,2.0,Ended
+4747299,3,2026-10-17T14:00:00Z,2026,Round,62,37,Grimsby,Northampton,0.0,2.0,0.0,2.0,Ended
+4747298,3,2026-10-17T14:00:00Z,2026,Round,7196,86,Newport County,York,1.0,1.0,1.0,1.0,Ended
+4747293,3,2026-10-17T14:00:00Z,2026,Round,40,32,Swindon,Walsall,1.0,1.0,1.0,1.0,Ended
+4747296,3,2026-10-17T14:00:00Z,2026,Round,51,59,Port Vale,Chesterfield,1.0,0.0,1.0,0.0,Ended
+4747295,3,2026-10-17T14:00:00Z,2026,Round,22047,91,Salford City,Crawley Town,2.0,1.0,2.0,1.0,Ended
+4747291,3,2026-10-17T14:00:00Z,2026,Round,33,69,Tranmere,Barnet,1.0,2.0,1.0,2.0,Ended
+4747303,3,2026-10-17T14:00:00Z,2026,Round,68,47,Accrington,Gillingham,3.0,1.0,3.0,1.0,Ended
+4747297,3,2026-10-17T14:00:00Z,2026,Round,39,46,Oldham,Cheltenham,4.0,1.0,4.0,1.0,Ended
+4747288,3,2026-10-20T18:45:00Z,2026,Round,91,65,Crawley Town,Shrewsbury,2.0,3.0,2.0,3.0,Ended
+4747287,3,2026-10-20T18:45:00Z,2026,Round,59,27,Chesterfield,Colchester,1.0,1.0,1.0,1.0,Ended
+4747290,3,2026-10-20T18:45:00Z,2026,Round,42,22047,Bristol Rovers,Salford City,1.0,2.0,1.0,2.0,Ended
+4747289,3,2026-10-20T18:45:00Z,2026,Round,46,126,Cheltenham,Fleetwood Town,4.0,2.0,4.0,2.0,Ended
+4747292,3,2026-10-20T18:45:00Z,2026,Round,69,40,Barnet,Swindon,1.0,3.0,1.0,3.0,Ended
+4747284,3,2026-10-20T18:45:00Z,2026,Round,37,33,Northampton,Tranmere,0.0,1.0,0.0,1.0,Ended
+4747283,3,2026-10-20T18:45:00Z,2026,Round,60,62,Rochdale,Grimsby,2.0,2.0,2.0,2.0,Ended
+4747282,3,2026-10-20T18:45:00Z,2026,Round,57,7196,Rotherham,Newport County,2.0,2.0,2.0,2.0,Ended
+4747281,3,2026-10-20T18:45:00Z,2026,Round,32,39,Walsall,Oldham,3.0,0.0,3.0,0.0,Ended
+4747280,3,2026-10-20T18:45:00Z,2026,Round,86,68,York,Accrington,1.0,1.0,1.0,1.0,Ended
+4747286,3,2026-10-20T18:45:00Z,2026,Round,77,48,Exeter,Crewe,2.0,0.0,2.0,0.0,Ended
+4747285,3,2026-10-20T19:00:00Z,2026,Round,47,51,Gillingham,Port Vale,1.0,1.0,1.0,1.0,Ended
+4747277,3,2026-10-24T11:30:00Z,2026,Round,46,7196,Cheltenham,Newport County,1.0,0.0,1.0,0.0,Ended
+4747278,3,2026-10-24T11:30:00Z,2026,Round,42,40,Bristol Rovers,Swindon,0.0,0.0,0.0,0.0,Ended
+4747272,3,2026-10-24T11:30:00Z,2026,Round,37,27,Northampton,Colchester,2.0,0.0,2.0,0.0,Ended
+4747279,3,2026-10-24T14:00:00Z,2026,Round,69,39,Barnet,Oldham,1.0,1.0,1.0,1.0,Ended
+4747268,3,2026-10-24T14:00:00Z,2026,Round,86,51,York,Port Vale,2.0,0.0,2.0,0.0,Ended
+4747269,3,2026-10-24T14:00:00Z,2026,Round,57,65,Rotherham,Shrewsbury,3.0,3.0,3.0,3.0,Ended
+4747271,3,2026-10-24T14:00:00Z,2026,Round,60,68,Rochdale,Accrington,0.0,5.0,0.0,5.0,Ended
+4747273,3,2026-10-24T14:00:00Z,2026,Round,47,62,Gillingham,Grimsby,1.0,4.0,1.0,4.0,Ended
+4747274,3,2026-10-24T14:00:00Z,2026,Round,77,126,Exeter,Fleetwood Town,2.0,1.0,2.0,1.0,Ended
+4747275,3,2026-10-24T14:00:00Z,2026,Round,91,33,Crawley Town,Tranmere,1.0,1.0,1.0,1.0,Ended
+4747276,3,2026-10-24T14:00:00Z,2026,Round,59,48,Chesterfield,Crewe,5.0,1.0,5.0,1.0,Ended
+4747270,3,2026-10-26T20:00:00Z,2026,Round,32,22047,Walsall,Salford City,2.0,4.0,2.0,4.0,Ended
+4747326,3,2026-10-27T19:45:00Z,2026,Round,69,86,Barnet,York,3.0,1.0,3.0,1.0,Ended
+4747262,3,2026-10-30T19:45:00Z,2026,Round,7196,59,Newport County,Chesterfield,4.0,1.0,4.0,1.0,Ended
+4747260,3,2026-10-31T12:30:00Z,2026,Round,51,60,Port Vale,Rochdale,4.0,2.0,4.0,2.0,Ended
+4747263,3,2026-10-31T12:30:00Z,2026,Round,62,86,Grimsby,York,5.0,2.0,5.0,2.0,Ended
+4747267,3,2026-10-31T15:00:00Z,2026,Round,68,37,Accrington,Northampton,1.0,1.0,1.0,1.0,Ended
+4747266,3,2026-10-31T15:00:00Z,2026,Round,27,32,Colchester,Walsall,1.0,3.0,1.0,3.0,Ended
+4747265,3,2026-10-31T15:00:00Z,2026,Round,48,69,Crewe,Barnet,1.0,1.0,1.0,1.0,Ended
+4747261,3,2026-10-31T15:00:00Z,2026,Round,39,91,Oldham,Crawley Town,0.0,1.0,0.0,1.0,Ended
+4747264,3,2026-10-31T15:00:00Z,2026,Round,126,42,Fleetwood Town,Bristol Rovers,3.0,1.0,3.0,1.0,Ended
+4747258,3,2026-10-31T15:00:00Z,2026,Round,65,47,Shrewsbury,Gillingham,1.0,2.0,1.0,2.0,Ended
+4747257,3,2026-10-31T15:00:00Z,2026,Round,40,57,Swindon,Rotherham,2.0,1.0,2.0,1.0,Ended
+4747256,3,2026-10-31T15:00:00Z,2026,Round,33,46,Tranmere,Cheltenham,3.0,1.0,3.0,1.0,Ended
+4747259,3,2026-10-31T15:00:00Z,2026,Round,22047,77,Salford City,Exeter,2.0,1.0,2.0,1.0,Ended
+4747319,3,2026-11-03T19:45:00Z,2026,Round,37,39,Northampton,Oldham,0.0,1.0,0.0,1.0,Ended
+4747252,3,2026-11-14T12:30:00Z,2026,Round,77,46,Exeter,Cheltenham,1.0,0.0,1.0,0.0,Ended
+4747253,3,2026-11-14T15:00:00Z,2026,Round,48,7196,Crewe,Newport County,2.0,2.0,2.0,2.0,Ended
+4747255,3,2026-11-14T15:00:00Z,2026,Round,42,59,Bristol Rovers,Chesterfield,0.0,2.0,0.0,2.0,Ended
+4747254,3,2026-11-14T15:00:00Z,2026,Round,27,47,Colchester,Gillingham,2.0,0.0,2.0,0.0,Ended
+4747250,3,2026-11-14T15:00:00Z,2026,Round,51,68,Port Vale,Accrington,4.0,2.0,4.0,2.0,Ended
+4747249,3,2026-11-14T15:00:00Z,2026,Round,60,86,Rochdale,York,0.0,1.0,0.0,1.0,Ended
+4747247,3,2026-11-14T15:00:00Z,2026,Round,22047,37,Salford City,Northampton,1.0,1.0,1.0,1.0,Ended
+4747246,3,2026-11-14T15:00:00Z,2026,Round,65,39,Shrewsbury,Oldham,2.0,1.0,2.0,1.0,Ended
+4747245,3,2026-11-14T15:00:00Z,2026,Round,40,62,Swindon,Grimsby,1.0,4.0,1.0,4.0,Ended
+4747251,3,2026-11-14T17:30:00Z,2026,Round,126,33,Fleetwood Town,Tranmere,1.0,0.0,1.0,0.0,Ended
+4747236,3,2026-11-21T12:30:00Z,2026,Round,7196,40,Newport County,Swindon,2.0,0.0,2.0,0.0,Ended
+4747238,3,2026-11-21T12:30:00Z,2026,Round,47,48,Gillingham,Crewe,3.0,3.0,3.0,3.0,Ended
+4747232,3,2026-11-21T15:00:00Z,2026,Round,86,32,York,Walsall,0.0,0.0,0.0,0.0,Ended
+4747233,3,2026-11-21T15:00:00Z,2026,Round,33,27,Tranmere,Colchester,2.0,1.0,2.0,1.0,Ended
+4747234,3,2026-11-21T15:00:00Z,2026,Round,39,77,Oldham,Exeter,1.0,1.0,1.0,1.0,Ended
+4747235,3,2026-11-21T15:00:00Z,2026,Round,37,60,Northampton,Rochdale,3.0,2.0,3.0,2.0,Ended
+4747237,3,2026-11-21T15:00:00Z,2026,Round,62,57,Grimsby,Rotherham,0.0,0.0,0.0,0.0,Ended
+4747239,3,2026-11-21T15:00:00Z,2026,Round,91,126,Crawley Town,Fleetwood Town,2.0,1.0,2.0,1.0,Ended
+4747240,3,2026-11-21T15:00:00Z,2026,Round,59,65,Chesterfield,Shrewsbury,4.0,1.0,4.0,1.0,Ended
+4747241,3,2026-11-21T15:00:00Z,2026,Round,46,42,Cheltenham,Bristol Rovers,0.0,3.0,0.0,3.0,Ended
+4747242,3,2026-11-21T15:00:00Z,2026,Round,69,51,Barnet,Port Vale,2.0,1.0,2.0,1.0,Ended
+4747243,3,2026-11-21T15:00:00Z,2026,Round,68,22047,Accrington,Salford City,1.0,1.0,1.0,1.0,Ended
+4747337,3,2026-11-24T19:45:00Z,2026,Round,91,69,Crawley Town,Barnet,0.0,0.0,0.0,0.0,Ended
+4747334,3,2026-11-24T19:45:00Z,2026,Round,51,37,Port Vale,Northampton,1.0,1.0,1.0,1.0,Ended
+4747228,3,2026-11-28T12:30:00Z,2026,Round,77,91,Exeter,Crawley Town,0.0,0.0,0.0,0.0,Ended
+4747231,3,2026-11-28T12:30:00Z,2026,Round,42,33,Bristol Rovers,Tranmere,1.0,3.0,1.0,3.0,Ended
+4747225,3,2026-11-28T15:00:00Z,2026,Round,60,69,Rochdale,Barnet,2.0,1.0,2.0,1.0,Ended
+4747220,3,2026-11-28T15:00:00Z,2026,Round,32,37,Walsall,Northampton,3.0,0.0,3.0,0.0,Ended
+4747221,3,2026-11-28T15:00:00Z,2026,Round,40,59,Swindon,Chesterfield,0.0,2.0,0.0,2.0,Ended
+4747222,3,2026-11-28T15:00:00Z,2026,Round,65,46,Shrewsbury,Cheltenham,1.0,3.0,1.0,3.0,Ended
+4747223,3,2026-11-28T15:00:00Z,2026,Round,22047,47,Salford City,Gillingham,1.0,2.0,1.0,2.0,Ended
+4747224,3,2026-11-28T15:00:00Z,2026,Round,57,39,Rotherham,Oldham,5.0,0.0,5.0,0.0,Ended
+4747226,3,2026-11-28T15:00:00Z,2026,Round,51,7196,Port Vale,Newport County,3.0,2.0,3.0,2.0,Ended
+4747227,3,2026-11-28T15:00:00Z,2026,Round,126,68,Fleetwood Town,Accrington,1.0,1.0,1.0,1.0,Ended
+4747229,3,2026-11-28T15:00:00Z,2026,Round,48,62,Crewe,Grimsby,2.0,3.0,2.0,3.0,Ended
+4747230,3,2026-11-28T15:00:00Z,2026,Round,27,86,Colchester,York,2.0,1.0,2.0,1.0,Ended
+4747217,3,2026-12-01T19:45:00Z,2026,Round,46,60,Cheltenham,Rochdale,1.0,2.0,1.0,2.0,Ended
+4747216,3,2026-12-01T19:45:00Z,2026,Round,59,77,Chesterfield,Exeter,1.0,0.0,1.0,0.0,Ended
+4747218,3,2026-12-01T19:45:00Z,2026,Round,69,57,Barnet,Rotherham,3.0,0.0,3.0,0.0,Ended
+4747219,3,2026-12-01T19:45:00Z,2026,Round,68,48,Accrington,Crewe,0.0,2.0,0.0,2.0,Ended
+4747215,3,2026-12-01T19:45:00Z,2026,Round,91,51,Crawley Town,Port Vale,0.0,3.0,0.0,3.0,Ended
+4747210,3,2026-12-01T19:45:00Z,2026,Round,39,42,Oldham,Bristol Rovers,0.0,0.0,0.0,0.0,Ended
+4747213,3,2026-12-01T19:45:00Z,2026,Round,62,27,Grimsby,Colchester,2.0,1.0,2.0,1.0,Ended
+4747212,3,2026-12-01T19:45:00Z,2026,Round,7196,32,Newport County,Walsall,2.0,2.0,2.0,2.0,Ended
+4747211,3,2026-12-01T19:45:00Z,2026,Round,37,126,Northampton,Fleetwood Town,0.0,1.0,0.0,1.0,Ended
+4747208,3,2026-12-01T19:45:00Z,2026,Round,86,65,York,Shrewsbury,4.0,1.0,4.0,1.0,Ended
+4747214,3,2026-12-01T19:45:00Z,2026,Round,47,40,Gillingham,Swindon,1.0,0.0,1.0,0.0,Ended
+4747209,3,2026-12-05T15:00:00Z,2026,Round,33,22047,Tranmere,Salford City,2.0,1.0,2.0,1.0,Ended
+4747316,3,2026-12-05T15:00:00Z,2026,Round,32,91,Walsall,Crawley Town,0.0,2.0,0.0,2.0,Ended
+4747196,3,2026-12-12T12:30:00Z,2026,Round,33,86,Tranmere,York,3.0,1.0,3.0,1.0,Ended
+4747204,3,2026-12-12T12:30:00Z,2026,Round,59,62,Chesterfield,Grimsby,1.0,0.0,1.0,0.0,Ended
+4747206,3,2026-12-12T15:00:00Z,2026,Round,42,68,Bristol Rovers,Accrington,0.0,2.0,0.0,2.0,Ended
+4747205,3,2026-12-12T15:00:00Z,2026,Round,46,48,Cheltenham,Crewe,4.0,2.0,4.0,2.0,Ended
+4747203,3,2026-12-12T15:00:00Z,2026,Round,91,7196,Crawley Town,Newport County,2.0,2.0,2.0,2.0,Ended
+4747202,3,2026-12-12T15:00:00Z,2026,Round,77,60,Exeter,Rochdale,3.0,2.0,3.0,2.0,Ended
+4747207,3,2026-12-12T15:00:00Z,2026,Round,69,37,Barnet,Northampton,1.0,0.0,1.0,0.0,Ended
+4747200,3,2026-12-12T15:00:00Z,2026,Round,39,47,Oldham,Gillingham,3.0,1.0,3.0,1.0,Ended
+4747199,3,2026-12-12T15:00:00Z,2026,Round,57,32,Rotherham,Walsall,0.0,2.0,0.0,2.0,Ended
+4747198,3,2026-12-12T15:00:00Z,2026,Round,22047,27,Salford City,Colchester,1.0,0.0,1.0,0.0,Ended
+4747197,3,2026-12-12T15:00:00Z,2026,Round,65,51,Shrewsbury,Port Vale,2.0,3.0,2.0,3.0,Ended
+4747201,3,2026-12-12T15:00:00Z,2026,Round,126,40,Fleetwood Town,Swindon,2.0,0.0,2.0,0.0,Ended
+4747324,3,2026-12-15T19:45:00Z,2026,Round,27,51,Colchester,Port Vale,2.0,1.0,2.0,1.0,Ended
+4747193,3,2026-12-17T20:00:00Z,2026,Round,48,22047,Crewe,Salford City,1.0,1.0,1.0,1.0,Ended
+4747189,3,2026-12-19T12:30:00Z,2026,Round,37,77,Northampton,Exeter,2.0,2.0,2.0,2.0,Ended
+4747195,3,2026-12-19T15:00:00Z,2026,Round,68,59,Accrington,Chesterfield,3.0,1.0,3.0,1.0,Ended
+4747192,3,2026-12-19T15:00:00Z,2026,Round,47,46,Gillingham,Cheltenham,1.0,0.0,1.0,0.0,Ended
+4747191,3,2026-12-19T15:00:00Z,2026,Round,62,69,Grimsby,Barnet,1.0,1.0,1.0,1.0,Ended
+4747190,3,2026-12-19T15:00:00Z,2026,Round,7196,39,Newport County,Oldham,0.0,0.0,0.0,0.0,Ended
+4747187,3,2026-12-19T15:00:00Z,2026,Round,60,42,Rochdale,Bristol Rovers,1.0,0.0,1.0,0.0,Ended
+4747186,3,2026-12-19T15:00:00Z,2026,Round,40,33,Swindon,Tranmere,1.0,1.0,1.0,1.0,Ended
+4747185,3,2026-12-19T15:00:00Z,2026,Round,32,65,Walsall,Shrewsbury,1.0,2.0,1.0,2.0,Ended
+4747184,3,2026-12-19T15:00:00Z,2026,Round,86,91,York,Crawley Town,4.0,1.0,4.0,1.0,Ended
+4747188,3,2026-12-19T15:00:00Z,2026,Round,51,57,Port Vale,Rotherham,3.0,1.0,3.0,1.0,Ended
+4747194,3,2026-12-20T13:00:00Z,2026,Round,27,126,Colchester,Fleetwood Town,0.0,1.0,0.0,1.0,Ended
+4747180,3,2026-12-26T15:00:00Z,2026,Round,46,51,Cheltenham,Port Vale,1.0,1.0,1.0,1.0,Ended
+4747183,3,2026-12-26T15:00:00Z,2026,Round,69,27,Barnet,Colchester,2.0,0.0,2.0,0.0,Ended
+4747182,3,2026-12-26T15:00:00Z,2026,Round,42,32,Bristol Rovers,Walsall,1.0,2.0,1.0,2.0,Ended
+4747181,3,2026-12-26T15:00:00Z,2026,Round,59,37,Chesterfield,Northampton,3.0,0.0,3.0,0.0,Ended
+4747179,3,2026-12-26T15:00:00Z,2026,Round,91,47,Crawley Town,Gillingham,2.0,2.0,2.0,2.0,Ended
+4747172,3,2026-12-26T15:00:00Z,2026,Round,33,68,Tranmere,Accrington,3.0,0.0,3.0,0.0,Ended
+4747176,3,2026-12-26T15:00:00Z,2026,Round,39,86,Oldham,York,5.0,1.0,5.0,1.0,Ended
+4747175,3,2026-12-26T15:00:00Z,2026,Round,57,60,Rotherham,Rochdale,2.0,3.0,2.0,3.0,Ended
+4747174,3,2026-12-26T15:00:00Z,2026,Round,22047,62,Salford City,Grimsby,1.0,1.0,1.0,1.0,Ended
+4747173,3,2026-12-26T15:00:00Z,2026,Round,65,40,Shrewsbury,Swindon,0.0,1.0,0.0,1.0,Ended
+4747178,3,2026-12-26T15:00:00Z,2026,Round,77,7196,Exeter,Newport County,0.0,2.0,0.0,2.0,Ended
+4747177,3,2026-12-26T15:30:00Z,2026,Round,126,48,Fleetwood Town,Crewe,1.0,1.0,1.0,1.0,Ended
+4747171,3,2026-12-29T19:45:00Z,2026,Round,68,57,Accrington,Rotherham,3.0,3.0,3.0,3.0,Ended
+4747170,3,2026-12-29T19:45:00Z,2026,Round,27,91,Colchester,Crawley Town,3.0,0.0,3.0,0.0,Ended
+4747169,3,2026-12-29T19:45:00Z,2026,Round,48,33,Crewe,Tranmere,1.0,0.0,1.0,0.0,Ended
+4747168,3,2026-12-29T19:45:00Z,2026,Round,47,69,Gillingham,Barnet,3.0,1.0,3.0,1.0,Ended
+4747166,3,2026-12-29T19:45:00Z,2026,Round,7196,65,Newport County,Shrewsbury,0.0,0.0,0.0,0.0,Ended
+4747167,3,2026-12-29T19:45:00Z,2026,Round,62,39,Grimsby,Oldham,2.0,1.0,2.0,1.0,Ended
+4747164,3,2026-12-29T19:45:00Z,2026,Round,51,42,Port Vale,Bristol Rovers,1.0,0.0,1.0,0.0,Ended
+4747163,3,2026-12-29T19:45:00Z,2026,Round,60,22047,Rochdale,Salford City,0.0,0.0,0.0,0.0,Ended
+4747162,3,2026-12-29T19:45:00Z,2026,Round,40,77,Swindon,Exeter,0.0,1.0,0.0,1.0,Ended
+4747161,3,2026-12-29T19:45:00Z,2026,Round,32,59,Walsall,Chesterfield,2.0,1.0,2.0,1.0,Ended
+4747160,3,2026-12-29T19:45:00Z,2026,Round,86,126,York,Fleetwood Town,2.0,2.0,2.0,2.0,Ended
+4747165,3,2026-12-29T19:45:00Z,2026,Round,37,46,Northampton,Cheltenham,1.0,0.0,1.0,0.0,Ended
+4747158,3,2027-01-01T15:00:00Z,2026,Round,27,57,Colchester,Rotherham,,,,,Post.
+4747148,3,2027-01-01T15:00:00Z,2026,Round,86,22047,York,Salford City,1.0,2.0,1.0,2.0,Ended
+4747149,3,2027-01-01T15:00:00Z,2026,Round,32,46,Walsall,Cheltenham,3.0,2.0,3.0,2.0,Ended
+4747150,3,2027-01-01T15:00:00Z,2026,Round,40,91,Swindon,Crawley Town,,,,,Post.
+4747151,3,2027-01-01T15:00:00Z,2026,Round,60,59,Rochdale,Chesterfield,0.0,2.0,0.0,2.0,Ended
+4747152,3,2027-01-01T15:00:00Z,2026,Round,51,126,Port Vale,Fleetwood Town,0.0,1.0,0.0,1.0,Ended
+4747154,3,2027-01-01T15:00:00Z,2026,Round,7196,69,Newport County,Barnet,2.0,0.0,2.0,0.0,Ended
+4747155,3,2027-01-01T15:00:00Z,2026,Round,62,33,Grimsby,Tranmere,3.0,2.0,3.0,2.0,Ended
+4747157,3,2027-01-01T15:00:00Z,2026,Round,48,39,Crewe,Oldham,1.0,2.0,1.0,2.0,Ended
+4747159,3,2027-01-01T15:00:00Z,2026,Round,68,65,Accrington,Shrewsbury,1.0,0.0,1.0,0.0,Ended
