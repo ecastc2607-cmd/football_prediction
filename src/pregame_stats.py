@@ -26,7 +26,7 @@ COLUMNS = ["fetched_at", "competition", "game_id", "utc_date", "home_team", "awa
 LANG_ES = 29  # nombres de las estadísticas en español, como en la web de 365
 
 # Lo que va en la columna compacta de la Jornada: (stat_id, etiqueta corta).
-COMPACT = [(141, "Gan"), (142, "Amb"), (143, "+2.5"), (150, "Inv"), (171, "Cor"), (174, "Tar")]
+COMPACT = [(141, "Gan"), (142, "Amb"), (143, "+2.5"), (150, "Inv"), (168, "Puerta"), (171, "Cor"), (174, "Tar")]
 
 
 def fetch(game_id: int, competition: str = "", utc_date: str = "", home: str = "", away: str = "") -> pd.DataFrame:
@@ -99,7 +99,7 @@ def for_match(stats: pd.DataFrame, game_id: int | None) -> pd.DataFrame:
 
 
 def compact(d: pd.DataFrame) -> str:
-    """'Gan 60/48 · Amb 47/24 · +2.5 47/29 · Cor 7.2/5.2 ...' (local/visitante); sin '%' para que quepa en la celda."""
+    """'Gan 60/48 · Amb 47/24 · +2.5 47/29 · Puerta 4.5/3.9 · Cor 7.2/5.2 ...' (local/visitante); sin '%' para que quepa en la celda."""
     if d.empty:
         return "Sin datos"
     partes = []
