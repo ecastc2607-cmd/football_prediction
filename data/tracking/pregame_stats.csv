@@ -11695,3 +11695,37 @@ fetched_at,competition,game_id,utc_date,home_team,away_team,side,stat_id,group,n
 2027-01-02T12:00:28Z,PL,4741920,2027-01-02T15:00:00Z,Arsenal,Ipswich,away,171,2,Saques de Esquina,3.2,Últimos 20 partidos
 2027-01-02T12:00:28Z,PL,4741920,2027-01-02T15:00:00Z,Arsenal,Ipswich,away,174,2,Tarjetas,2.05,Últimos 20 partidos
 2027-01-02T12:00:28Z,PL,4741920,2027-01-02T15:00:00Z,Arsenal,Ipswich,away,175,2,Penales convertidos/penales ejecutados,2/2,Últimos 20 partidos
+2027-01-02T12:15:26Z,PD,4750738,2027-01-02T15:15:00Z,Levante,Valencia,home,141,1,Partidos ganados,2 (11%),Últimos 19 partidos
+2027-01-02T12:15:26Z,PD,4750738,2027-01-02T15:15:00Z,Levante,Valencia,home,142,1,Ambos equipos marcaron,12 (63%),Últimos 19 partidos
+2027-01-02T12:15:26Z,PD,4750738,2027-01-02T15:15:00Z,Levante,Valencia,home,143,1,Más de 2.5 goles,10 (53%),Últimos 19 partidos
+2027-01-02T12:15:26Z,PD,4750738,2027-01-02T15:15:00Z,Levante,Valencia,home,144,1,Marcó primero,4 (21%),Últimos 19 partidos
+2027-01-02T12:15:26Z,PD,4750738,2027-01-02T15:15:00Z,Levante,Valencia,home,146,1,Recibió gol primero,12 (63%),Últimos 19 partidos
+2027-01-02T12:15:26Z,PD,4750738,2027-01-02T15:15:00Z,Levante,Valencia,home,148,1,Empató o Ganó,10 (53%),Últimos 19 partidos
+2027-01-02T12:15:26Z,PD,4750738,2027-01-02T15:15:00Z,Levante,Valencia,home,149,1,Vencedor al entretiempo,3 (16%),Últimos 19 partidos
+2027-01-02T12:15:26Z,PD,4750738,2027-01-02T15:15:00Z,Levante,Valencia,home,150,1,Valla invicta,3 (16%),Últimos 19 partidos
+2027-01-02T12:15:26Z,PD,4750738,2027-01-02T15:15:00Z,Levante,Valencia,home,153,2,Goles convertidos,1.21,Últimos 19 partidos
+2027-01-02T12:15:26Z,PD,4750738,2027-01-02T15:15:00Z,Levante,Valencia,home,156,2,Goles recibidos,1.79,Últimos 19 partidos
+2027-01-02T12:15:26Z,PD,4750738,2027-01-02T15:15:00Z,Levante,Valencia,home,159,2,Goles esperados,1.17,Últimos 19 partidos
+2027-01-02T12:15:26Z,PD,4750738,2027-01-02T15:15:00Z,Levante,Valencia,home,162,2,Goles esperados recibidos,1.75,Últimos 19 partidos
+2027-01-02T12:15:26Z,PD,4750738,2027-01-02T15:15:00Z,Levante,Valencia,home,165,2,Remates,12.42,Últimos 19 partidos
+2027-01-02T12:15:26Z,PD,4750738,2027-01-02T15:15:00Z,Levante,Valencia,home,168,2,Remates al arco,3.58,Últimos 19 partidos
+2027-01-02T12:15:26Z,PD,4750738,2027-01-02T15:15:00Z,Levante,Valencia,home,171,2,Saques de Esquina,3.95,Últimos 19 partidos
+2027-01-02T12:15:26Z,PD,4750738,2027-01-02T15:15:00Z,Levante,Valencia,home,174,2,Tarjetas,1.79,Últimos 19 partidos
+2027-01-02T12:15:26Z,PD,4750738,2027-01-02T15:15:00Z,Levante,Valencia,home,175,2,Penales convertidos/penales ejecutados,0/0,Últimos 19 partidos
+2027-01-02T12:15:26Z,PD,4750738,2027-01-02T15:15:00Z,Levante,Valencia,away,141,1,Partidos ganados,7 (35%),Últimos 20 partidos
+2027-01-02T12:15:26Z,PD,4750738,2027-01-02T15:15:00Z,Levante,Valencia,away,142,1,Ambos equipos marcaron,7 (35%),Últimos 20 partidos
+2027-01-02T12:15:26Z,PD,4750738,2027-01-02T15:15:00Z,Levante,Valencia,away,143,1,Más de 2.5 goles,10 (50%),Últimos 20 partidos
+2027-01-02T12:15:26Z,PD,4750738,2027-01-02T15:15:00Z,Levante,Valencia,away,144,1,Marcó primero,8 (40%),Últimos 20 partidos
+2027-01-02T12:15:26Z,PD,4750738,2027-01-02T15:15:00Z,Levante,Valencia,away,146,1,Recibió gol primero,10 (50%),Últimos 20 partidos
+2027-01-02T12:15:26Z,PD,4750738,2027-01-02T15:15:00Z,Levante,Valencia,away,148,1,Empató o Ganó,12 (60%),Últimos 20 partidos
+2027-01-02T12:15:26Z,PD,4750738,2027-01-02T15:15:00Z,Levante,Valencia,away,149,1,Vencedor al entretiempo,3 (15%),Últimos 20 partidos
+2027-01-02T12:15:26Z,PD,4750738,2027-01-02T15:15:00Z,Levante,Valencia,away,150,1,Valla invicta,8 (40%),Últimos 20 partidos
+2027-01-02T12:15:26Z,PD,4750738,2027-01-02T15:15:00Z,Levante,Valencia,away,153,2,Goles convertidos,1.25,Últimos 20 partidos
+2027-01-02T12:15:26Z,PD,4750738,2027-01-02T15:15:00Z,Levante,Valencia,away,156,2,Goles recibidos,1.3,Últimos 20 partidos
+2027-01-02T12:15:26Z,PD,4750738,2027-01-02T15:15:00Z,Levante,Valencia,away,159,2,Goles esperados,1.17,Últimos 20 partidos
+2027-01-02T12:15:26Z,PD,4750738,2027-01-02T15:15:00Z,Levante,Valencia,away,162,2,Goles esperados recibidos,1.25,Últimos 20 partidos
+2027-01-02T12:15:26Z,PD,4750738,2027-01-02T15:15:00Z,Levante,Valencia,away,165,2,Remates,10.25,Últimos 20 partidos
+2027-01-02T12:15:26Z,PD,4750738,2027-01-02T15:15:00Z,Levante,Valencia,away,168,2,Remates al arco,3.35,Últimos 20 partidos
+2027-01-02T12:15:26Z,PD,4750738,2027-01-02T15:15:00Z,Levante,Valencia,away,171,2,Saques de Esquina,4.2,Últimos 20 partidos
+2027-01-02T12:15:26Z,PD,4750738,2027-01-02T15:15:00Z,Levante,Valencia,away,174,2,Tarjetas,2.5,Últimos 20 partidos
+2027-01-02T12:15:26Z,PD,4750738,2027-01-02T15:15:00Z,Levante,Valencia,away,175,2,Penales convertidos/penales ejecutados,3/4,Últimos 20 partidos
