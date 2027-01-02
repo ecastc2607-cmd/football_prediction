@@ -43688,3 +43688,10 @@ game_id,side,minute,added_time,half,type,subtype,player
 4732573,home,71.0,0,2,Yellow Card,,Daniele Ghilardi
 4732573,away,74.0,0,2,Yellow Card,,Enzo Tchato
 4732573,away,80.0,0,2,Red Card,Second Yellow Card,Enzo Tchato
+4741921,home,17.0,0,1,Goal,Field Goal,Rayan
+4741921,away,21.0,0,1,Yellow Card,,Boubacar Kamara
+4741921,home,25.0,0,1,Goal Disallowed,Var,Goal Disallowed
+4741921,home,32.0,0,1,Yellow Card,,Antonio Silva
+4741921,away,45.0,2,1,Yellow Card,,Victor Lindelof
+4741921,away,59.0,0,2,Goal,Field Goal,John McGinn
+4741921,away,78.0,0,2,Yellow Card,,João Gomes
