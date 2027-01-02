@@ -1497,7 +1497,7 @@ FORMA_TIPS_AYUDA = (
     "partidos el rival no perdió por 2 o más. '–' = sin historial suficiente o mercado que no se mide así "
     "(1er tiempo, primer gol).")
 
-ayuda(titulo="ℹ️ Nombres de los mercados", texto=market_names.GLOSSARY)
+ayuda(titulo="📖 Diccionario de mercados: qué es DC, DNB, SoT, BTTS...", texto=market_names.GLOSSARY)
 tab_jornada, tab_vivo, tab_amistosos, tab_tips, tab_reportes, tab_cuotas, tab_analizador, tab_avanzada = st.tabs(
     ["📅 Jornada", "🔴 En vivo", "🌍 Amistosos", "💡 Tips", "📊 Reportes", "📈 Cuotas", "🧮 Analizador de cuotas",
      "🧪 Avanzada"]
@@ -1863,8 +1863,10 @@ with tab_jornada:
             column_config={"Partido": st.column_config.Column(pinned=True),
                            # Ancho para que se lea el encabezado completo con su flecha.
                            **{c: st.column_config.Column(
-                               f"{'▾' if g in abiertos else '▸'} {c}", width="medium", help=f"Clic para {'plegar' if g in abiertos else 'desplegar'} "
-                                                    f"'{grupos_mas[g][1]}' a su lado.")
+                               f"{'▾' if g in abiertos else '▸'} {c}", width="medium",
+                               help=f"{market_names.RAW}{market_names.header_help(market_names.cell(c)) or ''} "
+                                    f"Clic para {'plegar' if g in abiertos else 'desplegar'} "
+                                    f"'{market_names.cell(grupos_mas[g][1])}' a su lado.")
                               for c, g in principal_de.items()},
                            "Fuerza (mayor → menor)": st.column_config.Column(
                                width=620, help=reports.STRENGTH_HELP + ", Spec = especial de Avanzada. Según Reportes."),

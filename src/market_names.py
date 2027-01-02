@@ -20,20 +20,45 @@ import pandas as pd
 
 RAW = "\u200b"  # un texto que empieza así no se traduce (el glosario)
 
-GLOSSARY = RAW + """Los mercados van con su nombre corto en inglés:
+# nombre: (en español, qué tiene que pasar o cómo se lee)
+DICTIONARY = {
+    "1X2": ("Resultado", "1 = gana el local · X = empate · 2 = gana el visitante"),
+    "DC": ("Doble oportunidad (double chance)", "Cubre dos resultados. 1X = local o empate · X2 = visitante o empate · 12 = gana cualquiera"),
+    "DNB": ("Empate no válido (draw no bet)", "Tu equipo debe ganar; si empatan, te devuelven lo apostado"),
+    "AH": ("Hándicap asiático", "Getafe +1: si pierde por 1, te devuelven; si empata o gana, aciertas"),
+    "Goals": ("Total de goles", "+2.5 = tres goles o más entre los dos · -2.5 = dos o menos"),
+    "BTTS": ("Ambos anotan (both teams to score)", "Los dos equipos hacen al menos un gol"),
+    "CS": ("Valla invicta (clean sheet)", "El equipo no recibe goles"),
+    "Corners": ("Tiros de esquina", "+9.5 = diez o más entre los dos"),
+    "Cards": ("Tarjetas", "-4.5 = cuatro o menos entre los dos; la roja cuenta 2"),
+    "Fouls": ("Faltas", "Faltas cometidas entre los dos"),
+    "Offsides": ("Fueras de juego", "En la columna Fuerza sale como Offs"),
+    "SoT": ("Tiros al arco (shots on target)", "Solo los que van a puerta: gol o atajada del arquero"),
+    "Shots": ("Disparos totales", "Todos: al arco, desviados y bloqueados"),
+    "+Cards, +Corners, +SoT...": ("Quién tiene más", "El equipo que saca más que el otro; no es el total"),
+    "3-way HC": ("Hándicap de 3 vías", "Como el hándicap, pero el empate pierde: no devuelven"),
+    "Win": ("Partidos ganados", "En las columnas resumidas: % de partidos ganados"),
+    "Spec": ("Especial de Avanzada", "El mercado especial más probable del partido"),
+}
 
-| Nombre | Qué es | | Nombre | Qué es |
-|---|---|---|---|---|
-| **1X2** | Resultado: local, empate o visitante | | **Corners** | Tiros de esquina |
-| **DC** | Doble oportunidad (1X, 12 o X2) | | **Cards** | Tarjetas (la roja cuenta 2) |
-| **DNB** | Empate no válido: si empatan, te devuelven | | **Fouls** | Faltas |
-| **AH** | Hándicap asiático | | **Offsides** | Fueras de juego |
-| **Goals** | Total de goles | | **SoT** | Tiros al arco (a puerta) |
-| **+2.5 / -2.5** | Más de 2.5 / menos de 2.5 | | **Shots** | Disparos totales |
-| **BTTS** | Ambos equipos anotan | | **CS** | Valla invicta |
+GLOSSARY = RAW + "\n\n| Nombre | En español | Cómo se lee |\n|---|---|---|\n" + "\n".join(
+    f"| **{k}** | {a} | {b} |" for k, (a, b) in DICTIONARY.items()) + """
 
-**+Cards, +Corners...** = qué equipo tendrá más que el otro. En **AH** el signo va junto al equipo: "Getafe +1" es ventaja \
-de un gol, no más de un gol. En las columnas resumidas, **Win** = partidos ganados y **+2.5** = más de 2.5 goles."""
+**Signos:** **+2.5** = más de 2.5 · **-2.5** = menos de 2.5. En **AH** el signo va junto al equipo y es ventaja, no cantidad. \
+En la columna Fuerza: ▲ fortaleza · ▼ debilidad · = parejo."""
+
+
+def header_help(nombre: str) -> str | None:
+    """Explicación de un encabezado ("Cards (+3.5)", "+SoT", "BTTS %") para el mouse; None si no es un mercado."""
+    base = re.sub(r" \(.*\)$| %$", "", nombre)
+    if base.startswith("+") and base[1:2].isalpha():
+        que = DICTIONARY.get(base[1:].capitalize() if base[1:] != "SoT" else "SoT")
+        return f"{que[0]}: qué equipo tendrá más que el otro." if que else None
+    if re.fullmatch(r"[+-]\d+\.\d+", base):
+        return f"{'Más' if base[0] == '+' else 'Menos'} de {base[1:]} goles."
+    que = DICTIONARY.get(base)
+    return f"{que[0]}. {que[1]}." if que else None
+
 
 # Celda, opción o título que es SOLO el nombre del mercado.
 _ENTERO = {"Resultado (1X2)": "1X2", "Goles": "Goals", "Goles (Over/Under 2.5)": "Goals +/-2.5", "Total de goles": "Total goals", "Goles por equipo": "Team goals",
@@ -144,11 +169,14 @@ def _config(datos, config: dict | None) -> dict | None:
                          **({"help": text(v["help"])} if v.get("help") else {})}
     if isinstance(d, pd.DataFrame) and d.columns.nlevels == 1:
         for c in d.columns:
-            if not isinstance(c, str) or cell(c) == c:
-                continue
             v = salida.get(c, {})
-            if isinstance(v, dict) and not v.get("label"):
-                salida[c] = {**v, "label": cell(c)}
+            if not isinstance(c, str) or not isinstance(v, dict):
+                continue
+            extra = {} if v.get("label") or cell(c) == c else {"label": cell(c)}
+            if not v.get("help") and header_help(cell(c)):
+                extra["help"] = RAW + header_help(cell(c))
+            if extra:
+                salida[c] = {**v, **extra}
     return salida or config
 
 
