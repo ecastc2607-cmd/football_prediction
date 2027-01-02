@@ -11899,3 +11899,173 @@ fetched_at,competition,game_id,utc_date,home_team,away_team,side,stat_id,group,n
 2027-01-02T16:45:37Z,SA,4732575,2027-01-02T19:45:00Z,Monza,AC Milan,away,171,2,Saques de Esquina,3.81,Últimos 21 partidos
 2027-01-02T16:45:37Z,SA,4732575,2027-01-02T19:45:00Z,Monza,AC Milan,away,174,2,Tarjetas,1.67,Últimos 21 partidos
 2027-01-02T16:45:37Z,SA,4732575,2027-01-02T19:45:00Z,Monza,AC Milan,away,175,2,Penales convertidos/penales ejecutados,0/0,Últimos 21 partidos
+2027-01-02T17:00:38Z,PD,4750739,2027-01-02T20:00:00Z,Espanyol,FC Barcelona,home,141,1,Partidos ganados,5 (28%),Últimos 18 partidos
+2027-01-02T17:00:38Z,PD,4750739,2027-01-02T20:00:00Z,Espanyol,FC Barcelona,home,142,1,Ambos equipos marcaron,10 (56%),Últimos 18 partidos
+2027-01-02T17:00:38Z,PD,4750739,2027-01-02T20:00:00Z,Espanyol,FC Barcelona,home,143,1,Más de 2.5 goles,8 (44%),Últimos 18 partidos
+2027-01-02T17:00:38Z,PD,4750739,2027-01-02T20:00:00Z,Espanyol,FC Barcelona,home,144,1,Marcó primero,9 (50%),Últimos 18 partidos
+2027-01-02T17:00:38Z,PD,4750739,2027-01-02T20:00:00Z,Espanyol,FC Barcelona,home,146,1,Recibió gol primero,7 (39%),Últimos 18 partidos
+2027-01-02T17:00:38Z,PD,4750739,2027-01-02T20:00:00Z,Espanyol,FC Barcelona,home,148,1,Empató o Ganó,12 (67%),Últimos 18 partidos
+2027-01-02T17:00:38Z,PD,4750739,2027-01-02T20:00:00Z,Espanyol,FC Barcelona,home,149,1,Vencedor al entretiempo,5 (28%),Últimos 18 partidos
+2027-01-02T17:00:38Z,PD,4750739,2027-01-02T20:00:00Z,Espanyol,FC Barcelona,home,150,1,Valla invicta,7 (39%),Últimos 18 partidos
+2027-01-02T17:00:38Z,PD,4750739,2027-01-02T20:00:00Z,Espanyol,FC Barcelona,home,153,2,Goles convertidos,1.17,Últimos 18 partidos
+2027-01-02T17:00:38Z,PD,4750739,2027-01-02T20:00:00Z,Espanyol,FC Barcelona,home,156,2,Goles recibidos,1.06,Últimos 18 partidos
+2027-01-02T17:00:38Z,PD,4750739,2027-01-02T20:00:00Z,Espanyol,FC Barcelona,home,159,2,Goles esperados,1.18,Últimos 18 partidos
+2027-01-02T17:00:38Z,PD,4750739,2027-01-02T20:00:00Z,Espanyol,FC Barcelona,home,162,2,Goles esperados recibidos,1.18,Últimos 18 partidos
+2027-01-02T17:00:38Z,PD,4750739,2027-01-02T20:00:00Z,Espanyol,FC Barcelona,home,165,2,Remates,12.06,Últimos 18 partidos
+2027-01-02T17:00:38Z,PD,4750739,2027-01-02T20:00:00Z,Espanyol,FC Barcelona,home,168,2,Remates al arco,3.61,Últimos 18 partidos
+2027-01-02T17:00:38Z,PD,4750739,2027-01-02T20:00:00Z,Espanyol,FC Barcelona,home,171,2,Saques de Esquina,4.22,Últimos 18 partidos
+2027-01-02T17:00:38Z,PD,4750739,2027-01-02T20:00:00Z,Espanyol,FC Barcelona,home,174,2,Tarjetas,2.78,Últimos 18 partidos
+2027-01-02T17:00:38Z,PD,4750739,2027-01-02T20:00:00Z,Espanyol,FC Barcelona,home,175,2,Penales convertidos/penales ejecutados,2/3,Últimos 18 partidos
+2027-01-02T17:00:38Z,PD,4750739,2027-01-02T20:00:00Z,Espanyol,FC Barcelona,away,141,1,Partidos ganados,23 (92%),Últimos 25 partidos
+2027-01-02T17:00:38Z,PD,4750739,2027-01-02T20:00:00Z,Espanyol,FC Barcelona,away,142,1,Ambos equipos marcaron,17 (68%),Últimos 25 partidos
+2027-01-02T17:00:38Z,PD,4750739,2027-01-02T20:00:00Z,Espanyol,FC Barcelona,away,143,1,Más de 2.5 goles,24 (96%),Últimos 25 partidos
+2027-01-02T17:00:38Z,PD,4750739,2027-01-02T20:00:00Z,Espanyol,FC Barcelona,away,144,1,Marcó primero,18 (72%),Últimos 25 partidos
+2027-01-02T17:00:38Z,PD,4750739,2027-01-02T20:00:00Z,Espanyol,FC Barcelona,away,146,1,Recibió gol primero,7 (28%),Últimos 25 partidos
+2027-01-02T17:00:38Z,PD,4750739,2027-01-02T20:00:00Z,Espanyol,FC Barcelona,away,148,1,Empató o Ganó,23 (92%),Últimos 25 partidos
+2027-01-02T17:00:38Z,PD,4750739,2027-01-02T20:00:00Z,Espanyol,FC Barcelona,away,149,1,Vencedor al entretiempo,19 (76%),Últimos 25 partidos
+2027-01-02T17:00:38Z,PD,4750739,2027-01-02T20:00:00Z,Espanyol,FC Barcelona,away,150,1,Valla invicta,8 (32%),Últimos 25 partidos
+2027-01-02T17:00:38Z,PD,4750739,2027-01-02T20:00:00Z,Espanyol,FC Barcelona,away,153,2,Goles convertidos,3.64,Últimos 25 partidos
+2027-01-02T17:00:38Z,PD,4750739,2027-01-02T20:00:00Z,Espanyol,FC Barcelona,away,156,2,Goles recibidos,1.04,Últimos 25 partidos
+2027-01-02T17:00:38Z,PD,4750739,2027-01-02T20:00:00Z,Espanyol,FC Barcelona,away,159,2,Goles esperados,2.9,Últimos 25 partidos
+2027-01-02T17:00:38Z,PD,4750739,2027-01-02T20:00:00Z,Espanyol,FC Barcelona,away,162,2,Goles esperados recibidos,1.04,Últimos 25 partidos
+2027-01-02T17:00:38Z,PD,4750739,2027-01-02T20:00:00Z,Espanyol,FC Barcelona,away,165,2,Remates,19.6,Últimos 25 partidos
+2027-01-02T17:00:38Z,PD,4750739,2027-01-02T20:00:00Z,Espanyol,FC Barcelona,away,168,2,Remates al arco,8.08,Últimos 25 partidos
+2027-01-02T17:00:38Z,PD,4750739,2027-01-02T20:00:00Z,Espanyol,FC Barcelona,away,171,2,Saques de Esquina,5.88,Últimos 25 partidos
+2027-01-02T17:00:38Z,PD,4750739,2027-01-02T20:00:00Z,Espanyol,FC Barcelona,away,174,2,Tarjetas,1.24,Últimos 25 partidos
+2027-01-02T17:00:38Z,PD,4750739,2027-01-02T20:00:00Z,Espanyol,FC Barcelona,away,175,2,Penales convertidos/penales ejecutados,7/10,Últimos 25 partidos
+2027-01-02T17:00:38Z,FL1,4735165,2027-01-02T20:00:00Z,Troyes,Rennes,home,141,1,Partidos ganados,5 (33%),Últimos 15 partidos
+2027-01-02T17:00:38Z,FL1,4735165,2027-01-02T20:00:00Z,Troyes,Rennes,home,142,1,Ambos equipos marcaron,6 (40%),Últimos 15 partidos
+2027-01-02T17:00:38Z,FL1,4735165,2027-01-02T20:00:00Z,Troyes,Rennes,home,143,1,Más de 2.5 goles,7 (47%),Últimos 15 partidos
+2027-01-02T17:00:38Z,FL1,4735165,2027-01-02T20:00:00Z,Troyes,Rennes,home,144,1,Marcó primero,5 (33%),Últimos 15 partidos
+2027-01-02T17:00:38Z,FL1,4735165,2027-01-02T20:00:00Z,Troyes,Rennes,home,146,1,Recibió gol primero,8 (53%),Últimos 15 partidos
+2027-01-02T17:00:38Z,FL1,4735165,2027-01-02T20:00:00Z,Troyes,Rennes,home,148,1,Empató o Ganó,7 (47%),Últimos 15 partidos
+2027-01-02T17:00:38Z,FL1,4735165,2027-01-02T20:00:00Z,Troyes,Rennes,home,149,1,Vencedor al entretiempo,3 (20%),Últimos 15 partidos
+2027-01-02T17:00:38Z,FL1,4735165,2027-01-02T20:00:00Z,Troyes,Rennes,home,150,1,Valla invicta,5 (33%),Últimos 15 partidos
+2027-01-02T17:00:38Z,FL1,4735165,2027-01-02T20:00:00Z,Troyes,Rennes,home,153,2,Goles convertidos,1.33,Últimos 15 partidos
+2027-01-02T17:00:38Z,FL1,4735165,2027-01-02T20:00:00Z,Troyes,Rennes,home,156,2,Goles recibidos,1.6,Últimos 15 partidos
+2027-01-02T17:00:38Z,FL1,4735165,2027-01-02T20:00:00Z,Troyes,Rennes,home,159,2,Goles esperados,1.3,Últimos 15 partidos
+2027-01-02T17:00:38Z,FL1,4735165,2027-01-02T20:00:00Z,Troyes,Rennes,home,162,2,Goles esperados recibidos,1.35,Últimos 15 partidos
+2027-01-02T17:00:38Z,FL1,4735165,2027-01-02T20:00:00Z,Troyes,Rennes,home,165,2,Remates,14.93,Últimos 15 partidos
+2027-01-02T17:00:38Z,FL1,4735165,2027-01-02T20:00:00Z,Troyes,Rennes,home,168,2,Remates al arco,4.27,Últimos 15 partidos
+2027-01-02T17:00:38Z,FL1,4735165,2027-01-02T20:00:00Z,Troyes,Rennes,home,171,2,Saques de Esquina,6.27,Últimos 15 partidos
+2027-01-02T17:00:38Z,FL1,4735165,2027-01-02T20:00:00Z,Troyes,Rennes,home,174,2,Tarjetas,1.8,Últimos 15 partidos
+2027-01-02T17:00:38Z,FL1,4735165,2027-01-02T20:00:00Z,Troyes,Rennes,home,175,2,Penales convertidos/penales ejecutados,3/2,Últimos 15 partidos
+2027-01-02T17:00:38Z,FL1,4735165,2027-01-02T20:00:00Z,Troyes,Rennes,away,141,1,Partidos ganados,9 (45%),Últimos 20 partidos
+2027-01-02T17:00:38Z,FL1,4735165,2027-01-02T20:00:00Z,Troyes,Rennes,away,142,1,Ambos equipos marcaron,14 (70%),Últimos 20 partidos
+2027-01-02T17:00:38Z,FL1,4735165,2027-01-02T20:00:00Z,Troyes,Rennes,away,143,1,Más de 2.5 goles,16 (80%),Últimos 20 partidos
+2027-01-02T17:00:38Z,FL1,4735165,2027-01-02T20:00:00Z,Troyes,Rennes,away,144,1,Marcó primero,9 (45%),Últimos 20 partidos
+2027-01-02T17:00:38Z,FL1,4735165,2027-01-02T20:00:00Z,Troyes,Rennes,away,146,1,Recibió gol primero,9 (45%),Últimos 20 partidos
+2027-01-02T17:00:38Z,FL1,4735165,2027-01-02T20:00:00Z,Troyes,Rennes,away,148,1,Empató o Ganó,14 (70%),Últimos 20 partidos
+2027-01-02T17:00:38Z,FL1,4735165,2027-01-02T20:00:00Z,Troyes,Rennes,away,149,1,Vencedor al entretiempo,8 (40%),Últimos 20 partidos
+2027-01-02T17:00:38Z,FL1,4735165,2027-01-02T20:00:00Z,Troyes,Rennes,away,150,1,Valla invicta,5 (25%),Últimos 20 partidos
+2027-01-02T17:00:38Z,FL1,4735165,2027-01-02T20:00:00Z,Troyes,Rennes,away,153,2,Goles convertidos,2.15,Últimos 20 partidos
+2027-01-02T17:00:38Z,FL1,4735165,2027-01-02T20:00:00Z,Troyes,Rennes,away,156,2,Goles recibidos,1.8,Últimos 20 partidos
+2027-01-02T17:00:38Z,FL1,4735165,2027-01-02T20:00:00Z,Troyes,Rennes,away,159,2,Goles esperados,1.95,Últimos 20 partidos
+2027-01-02T17:00:38Z,FL1,4735165,2027-01-02T20:00:00Z,Troyes,Rennes,away,162,2,Goles esperados recibidos,1.77,Últimos 20 partidos
+2027-01-02T17:00:38Z,FL1,4735165,2027-01-02T20:00:00Z,Troyes,Rennes,away,165,2,Remates,17.7,Últimos 20 partidos
+2027-01-02T17:00:38Z,FL1,4735165,2027-01-02T20:00:00Z,Troyes,Rennes,away,168,2,Remates al arco,6.55,Últimos 20 partidos
+2027-01-02T17:00:38Z,FL1,4735165,2027-01-02T20:00:00Z,Troyes,Rennes,away,171,2,Saques de Esquina,5.85,Últimos 20 partidos
+2027-01-02T17:00:38Z,FL1,4735165,2027-01-02T20:00:00Z,Troyes,Rennes,away,174,2,Tarjetas,2.05,Últimos 20 partidos
+2027-01-02T17:00:38Z,FL1,4735165,2027-01-02T20:00:00Z,Troyes,Rennes,away,175,2,Penales convertidos/penales ejecutados,9/10,Últimos 20 partidos
+2027-01-02T17:00:38Z,FL1,4735166,2027-01-02T20:00:00Z,Toulouse,Angers,home,141,1,Partidos ganados,4 (27%),Últimos 15 partidos
+2027-01-02T17:00:38Z,FL1,4735166,2027-01-02T20:00:00Z,Toulouse,Angers,home,142,1,Ambos equipos marcaron,9 (60%),Últimos 15 partidos
+2027-01-02T17:00:38Z,FL1,4735166,2027-01-02T20:00:00Z,Toulouse,Angers,home,143,1,Más de 2.5 goles,8 (53%),Últimos 15 partidos
+2027-01-02T17:00:38Z,FL1,4735166,2027-01-02T20:00:00Z,Toulouse,Angers,home,144,1,Marcó primero,7 (47%),Últimos 15 partidos
+2027-01-02T17:00:38Z,FL1,4735166,2027-01-02T20:00:00Z,Toulouse,Angers,home,146,1,Recibió gol primero,7 (47%),Últimos 15 partidos
+2027-01-02T17:00:38Z,FL1,4735166,2027-01-02T20:00:00Z,Toulouse,Angers,home,148,1,Empató o Ganó,10 (67%),Últimos 15 partidos
+2027-01-02T17:00:38Z,FL1,4735166,2027-01-02T20:00:00Z,Toulouse,Angers,home,149,1,Vencedor al entretiempo,3 (20%),Últimos 15 partidos
+2027-01-02T17:00:38Z,FL1,4735166,2027-01-02T20:00:00Z,Toulouse,Angers,home,150,1,Valla invicta,2 (13%),Últimos 15 partidos
+2027-01-02T17:00:38Z,FL1,4735166,2027-01-02T20:00:00Z,Toulouse,Angers,home,153,2,Goles convertidos,1.4,Últimos 15 partidos
+2027-01-02T17:00:38Z,FL1,4735166,2027-01-02T20:00:00Z,Toulouse,Angers,home,156,2,Goles recibidos,1.53,Últimos 15 partidos
+2027-01-02T17:00:38Z,FL1,4735166,2027-01-02T20:00:00Z,Toulouse,Angers,home,159,2,Goles esperados,1.52,Últimos 15 partidos
+2027-01-02T17:00:38Z,FL1,4735166,2027-01-02T20:00:00Z,Toulouse,Angers,home,162,2,Goles esperados recibidos,1.22,Últimos 15 partidos
+2027-01-02T17:00:38Z,FL1,4735166,2027-01-02T20:00:00Z,Toulouse,Angers,home,165,2,Remates,11.93,Últimos 15 partidos
+2027-01-02T17:00:38Z,FL1,4735166,2027-01-02T20:00:00Z,Toulouse,Angers,home,168,2,Remates al arco,4.67,Últimos 15 partidos
+2027-01-02T17:00:38Z,FL1,4735166,2027-01-02T20:00:00Z,Toulouse,Angers,home,171,2,Saques de Esquina,4.53,Últimos 15 partidos
+2027-01-02T17:00:38Z,FL1,4735166,2027-01-02T20:00:00Z,Toulouse,Angers,home,174,2,Tarjetas,1.87,Últimos 15 partidos
+2027-01-02T17:00:38Z,FL1,4735166,2027-01-02T20:00:00Z,Toulouse,Angers,home,175,2,Penales convertidos/penales ejecutados,3/3,Últimos 15 partidos
+2027-01-02T17:00:38Z,FL1,4735166,2027-01-02T20:00:00Z,Toulouse,Angers,away,141,1,Partidos ganados,3 (20%),Últimos 15 partidos
+2027-01-02T17:00:38Z,FL1,4735166,2027-01-02T20:00:00Z,Toulouse,Angers,away,142,1,Ambos equipos marcaron,6 (40%),Últimos 15 partidos
+2027-01-02T17:00:38Z,FL1,4735166,2027-01-02T20:00:00Z,Toulouse,Angers,away,143,1,Más de 2.5 goles,8 (53%),Últimos 15 partidos
+2027-01-02T17:00:38Z,FL1,4735166,2027-01-02T20:00:00Z,Toulouse,Angers,away,144,1,Marcó primero,6 (40%),Últimos 15 partidos
+2027-01-02T17:00:38Z,FL1,4735166,2027-01-02T20:00:00Z,Toulouse,Angers,away,146,1,Recibió gol primero,7 (47%),Últimos 15 partidos
+2027-01-02T17:00:38Z,FL1,4735166,2027-01-02T20:00:00Z,Toulouse,Angers,away,148,1,Empató o Ganó,5 (33%),Últimos 15 partidos
+2027-01-02T17:00:38Z,FL1,4735166,2027-01-02T20:00:00Z,Toulouse,Angers,away,149,1,Vencedor al entretiempo,2 (13%),Últimos 15 partidos
+2027-01-02T17:00:38Z,FL1,4735166,2027-01-02T20:00:00Z,Toulouse,Angers,away,150,1,Valla invicta,4 (27%),Últimos 15 partidos
+2027-01-02T17:00:38Z,FL1,4735166,2027-01-02T20:00:00Z,Toulouse,Angers,away,153,2,Goles convertidos,0.87,Últimos 15 partidos
+2027-01-02T17:00:38Z,FL1,4735166,2027-01-02T20:00:00Z,Toulouse,Angers,away,156,2,Goles recibidos,2.2,Últimos 15 partidos
+2027-01-02T17:00:38Z,FL1,4735166,2027-01-02T20:00:00Z,Toulouse,Angers,away,159,2,Goles esperados,1.07,Últimos 15 partidos
+2027-01-02T17:00:38Z,FL1,4735166,2027-01-02T20:00:00Z,Toulouse,Angers,away,162,2,Goles esperados recibidos,1.72,Últimos 15 partidos
+2027-01-02T17:00:38Z,FL1,4735166,2027-01-02T20:00:00Z,Toulouse,Angers,away,165,2,Remates,10.73,Últimos 15 partidos
+2027-01-02T17:00:38Z,FL1,4735166,2027-01-02T20:00:00Z,Toulouse,Angers,away,168,2,Remates al arco,2.93,Últimos 15 partidos
+2027-01-02T17:00:38Z,FL1,4735166,2027-01-02T20:00:00Z,Toulouse,Angers,away,171,2,Saques de Esquina,4.87,Últimos 15 partidos
+2027-01-02T17:00:38Z,FL1,4735166,2027-01-02T20:00:00Z,Toulouse,Angers,away,174,2,Tarjetas,1.87,Últimos 15 partidos
+2027-01-02T17:00:38Z,FL1,4735166,2027-01-02T20:00:00Z,Toulouse,Angers,away,175,2,Penales convertidos/penales ejecutados,1/1,Últimos 15 partidos
+2027-01-02T17:00:38Z,FL1,4735168,2027-01-02T20:00:00Z,Monaco,OGC Nice,home,141,1,Partidos ganados,14 (64%),Últimos 22 partidos
+2027-01-02T17:00:38Z,FL1,4735168,2027-01-02T20:00:00Z,Monaco,OGC Nice,home,142,1,Ambos equipos marcaron,16 (73%),Últimos 22 partidos
+2027-01-02T17:00:38Z,FL1,4735168,2027-01-02T20:00:00Z,Monaco,OGC Nice,home,143,1,Más de 2.5 goles,15 (68%),Últimos 22 partidos
+2027-01-02T17:00:38Z,FL1,4735168,2027-01-02T20:00:00Z,Monaco,OGC Nice,home,144,1,Marcó primero,12 (55%),Últimos 22 partidos
+2027-01-02T17:00:38Z,FL1,4735168,2027-01-02T20:00:00Z,Monaco,OGC Nice,home,146,1,Recibió gol primero,10 (45%),Últimos 22 partidos
+2027-01-02T17:00:38Z,FL1,4735168,2027-01-02T20:00:00Z,Monaco,OGC Nice,home,148,1,Empató o Ganó,20 (91%),Últimos 22 partidos
+2027-01-02T17:00:38Z,FL1,4735168,2027-01-02T20:00:00Z,Monaco,OGC Nice,home,149,1,Vencedor al entretiempo,12 (55%),Últimos 22 partidos
+2027-01-02T17:00:38Z,FL1,4735168,2027-01-02T20:00:00Z,Monaco,OGC Nice,home,150,1,Valla invicta,6 (27%),Últimos 22 partidos
+2027-01-02T17:00:38Z,FL1,4735168,2027-01-02T20:00:00Z,Monaco,OGC Nice,home,153,2,Goles convertidos,2.36,Últimos 22 partidos
+2027-01-02T17:00:38Z,FL1,4735168,2027-01-02T20:00:00Z,Monaco,OGC Nice,home,156,2,Goles recibidos,1.14,Últimos 22 partidos
+2027-01-02T17:00:38Z,FL1,4735168,2027-01-02T20:00:00Z,Monaco,OGC Nice,home,159,2,Goles esperados,1.59,Últimos 22 partidos
+2027-01-02T17:00:38Z,FL1,4735168,2027-01-02T20:00:00Z,Monaco,OGC Nice,home,162,2,Goles esperados recibidos,1.05,Últimos 22 partidos
+2027-01-02T17:00:38Z,FL1,4735168,2027-01-02T20:00:00Z,Monaco,OGC Nice,home,165,2,Remates,12.86,Últimos 22 partidos
+2027-01-02T17:00:38Z,FL1,4735168,2027-01-02T20:00:00Z,Monaco,OGC Nice,home,168,2,Remates al arco,5.45,Últimos 22 partidos
+2027-01-02T17:00:38Z,FL1,4735168,2027-01-02T20:00:00Z,Monaco,OGC Nice,home,171,2,Saques de Esquina,4.5,Últimos 22 partidos
+2027-01-02T17:00:38Z,FL1,4735168,2027-01-02T20:00:00Z,Monaco,OGC Nice,home,174,2,Tarjetas,1.59,Últimos 22 partidos
+2027-01-02T17:00:38Z,FL1,4735168,2027-01-02T20:00:00Z,Monaco,OGC Nice,home,175,2,Penales convertidos/penales ejecutados,1/2,Últimos 22 partidos
+2027-01-02T17:00:38Z,FL1,4735168,2027-01-02T20:00:00Z,Monaco,OGC Nice,away,141,1,Partidos ganados,7 (47%),Últimos 15 partidos
+2027-01-02T17:00:38Z,FL1,4735168,2027-01-02T20:00:00Z,Monaco,OGC Nice,away,142,1,Ambos equipos marcaron,10 (67%),Últimos 15 partidos
+2027-01-02T17:00:38Z,FL1,4735168,2027-01-02T20:00:00Z,Monaco,OGC Nice,away,143,1,Más de 2.5 goles,10 (67%),Últimos 15 partidos
+2027-01-02T17:00:38Z,FL1,4735168,2027-01-02T20:00:00Z,Monaco,OGC Nice,away,144,1,Marcó primero,7 (47%),Últimos 15 partidos
+2027-01-02T17:00:38Z,FL1,4735168,2027-01-02T20:00:00Z,Monaco,OGC Nice,away,146,1,Recibió gol primero,7 (47%),Últimos 15 partidos
+2027-01-02T17:00:38Z,FL1,4735168,2027-01-02T20:00:00Z,Monaco,OGC Nice,away,148,1,Empató o Ganó,9 (60%),Últimos 15 partidos
+2027-01-02T17:00:38Z,FL1,4735168,2027-01-02T20:00:00Z,Monaco,OGC Nice,away,149,1,Vencedor al entretiempo,5 (33%),Últimos 15 partidos
+2027-01-02T17:00:38Z,FL1,4735168,2027-01-02T20:00:00Z,Monaco,OGC Nice,away,150,1,Valla invicta,2 (13%),Últimos 15 partidos
+2027-01-02T17:00:38Z,FL1,4735168,2027-01-02T20:00:00Z,Monaco,OGC Nice,away,153,2,Goles convertidos,1.67,Últimos 15 partidos
+2027-01-02T17:00:38Z,FL1,4735168,2027-01-02T20:00:00Z,Monaco,OGC Nice,away,156,2,Goles recibidos,1.33,Últimos 15 partidos
+2027-01-02T17:00:38Z,FL1,4735168,2027-01-02T20:00:00Z,Monaco,OGC Nice,away,159,2,Goles esperados,1.35,Últimos 15 partidos
+2027-01-02T17:00:38Z,FL1,4735168,2027-01-02T20:00:00Z,Monaco,OGC Nice,away,162,2,Goles esperados recibidos,1.5,Últimos 15 partidos
+2027-01-02T17:00:38Z,FL1,4735168,2027-01-02T20:00:00Z,Monaco,OGC Nice,away,165,2,Remates,12.33,Últimos 15 partidos
+2027-01-02T17:00:38Z,FL1,4735168,2027-01-02T20:00:00Z,Monaco,OGC Nice,away,168,2,Remates al arco,4.4,Últimos 15 partidos
+2027-01-02T17:00:38Z,FL1,4735168,2027-01-02T20:00:00Z,Monaco,OGC Nice,away,171,2,Saques de Esquina,5.2,Últimos 15 partidos
+2027-01-02T17:00:38Z,FL1,4735168,2027-01-02T20:00:00Z,Monaco,OGC Nice,away,174,2,Tarjetas,1.93,Últimos 15 partidos
+2027-01-02T17:00:38Z,FL1,4735168,2027-01-02T20:00:00Z,Monaco,OGC Nice,away,175,2,Penales convertidos/penales ejecutados,2/2,Últimos 15 partidos
+2027-01-02T17:00:38Z,FL1,4735169,2027-01-02T20:00:00Z,Lorient,Auxerre,home,141,1,Partidos ganados,8 (50%),Últimos 16 partidos
+2027-01-02T17:00:38Z,FL1,4735169,2027-01-02T20:00:00Z,Lorient,Auxerre,home,142,1,Ambos equipos marcaron,5 (31%),Últimos 16 partidos
+2027-01-02T17:00:38Z,FL1,4735169,2027-01-02T20:00:00Z,Lorient,Auxerre,home,143,1,Más de 2.5 goles,5 (31%),Últimos 16 partidos
+2027-01-02T17:00:38Z,FL1,4735169,2027-01-02T20:00:00Z,Lorient,Auxerre,home,144,1,Marcó primero,9 (56%),Últimos 16 partidos
+2027-01-02T17:00:38Z,FL1,4735169,2027-01-02T20:00:00Z,Lorient,Auxerre,home,146,1,Recibió gol primero,5 (31%),Últimos 16 partidos
+2027-01-02T17:00:38Z,FL1,4735169,2027-01-02T20:00:00Z,Lorient,Auxerre,home,148,1,Empató o Ganó,12 (75%),Últimos 16 partidos
+2027-01-02T17:00:38Z,FL1,4735169,2027-01-02T20:00:00Z,Lorient,Auxerre,home,149,1,Vencedor al entretiempo,3/15 (20%),Últimos 16 partidos
+2027-01-02T17:00:38Z,FL1,4735169,2027-01-02T20:00:00Z,Lorient,Auxerre,home,150,1,Valla invicta,9 (56%),Últimos 16 partidos
+2027-01-02T17:00:38Z,FL1,4735169,2027-01-02T20:00:00Z,Lorient,Auxerre,home,153,2,Goles convertidos,1.38,Últimos 16 partidos
+2027-01-02T17:00:38Z,FL1,4735169,2027-01-02T20:00:00Z,Lorient,Auxerre,home,156,2,Goles recibidos,0.75,Últimos 16 partidos
+2027-01-02T17:00:38Z,FL1,4735169,2027-01-02T20:00:00Z,Lorient,Auxerre,home,159,2,Goles esperados,1.32,Últimos 16 partidos
+2027-01-02T17:00:38Z,FL1,4735169,2027-01-02T20:00:00Z,Lorient,Auxerre,home,162,2,Goles esperados recibidos,0.96,Últimos 16 partidos
+2027-01-02T17:00:38Z,FL1,4735169,2027-01-02T20:00:00Z,Lorient,Auxerre,home,165,2,Remates,11.67,Últimos 16 partidos
+2027-01-02T17:00:38Z,FL1,4735169,2027-01-02T20:00:00Z,Lorient,Auxerre,home,168,2,Remates al arco,3.6,Últimos 16 partidos
+2027-01-02T17:00:38Z,FL1,4735169,2027-01-02T20:00:00Z,Lorient,Auxerre,home,171,2,Saques de Esquina,4.13,Últimos 16 partidos
+2027-01-02T17:00:38Z,FL1,4735169,2027-01-02T20:00:00Z,Lorient,Auxerre,home,174,2,Tarjetas,1.13,Últimos 16 partidos
+2027-01-02T17:00:38Z,FL1,4735169,2027-01-02T20:00:00Z,Lorient,Auxerre,home,175,2,Penales convertidos/penales ejecutados,2/5,Últimos 16 partidos
+2027-01-02T17:00:38Z,FL1,4735169,2027-01-02T20:00:00Z,Lorient,Auxerre,away,141,1,Partidos ganados,3 (19%),Últimos 16 partidos
+2027-01-02T17:00:38Z,FL1,4735169,2027-01-02T20:00:00Z,Lorient,Auxerre,away,142,1,Ambos equipos marcaron,11 (69%),Últimos 16 partidos
+2027-01-02T17:00:38Z,FL1,4735169,2027-01-02T20:00:00Z,Lorient,Auxerre,away,143,1,Más de 2.5 goles,7 (44%),Últimos 16 partidos
+2027-01-02T17:00:38Z,FL1,4735169,2027-01-02T20:00:00Z,Lorient,Auxerre,away,144,1,Marcó primero,4 (25%),Últimos 16 partidos
+2027-01-02T17:00:38Z,FL1,4735169,2027-01-02T20:00:00Z,Lorient,Auxerre,away,146,1,Recibió gol primero,10 (62%),Últimos 16 partidos
+2027-01-02T17:00:38Z,FL1,4735169,2027-01-02T20:00:00Z,Lorient,Auxerre,away,148,1,Empató o Ganó,9 (56%),Últimos 16 partidos
+2027-01-02T17:00:38Z,FL1,4735169,2027-01-02T20:00:00Z,Lorient,Auxerre,away,149,1,Vencedor al entretiempo,3/16 (19%),Últimos 16 partidos
+2027-01-02T17:00:38Z,FL1,4735169,2027-01-02T20:00:00Z,Lorient,Auxerre,away,150,1,Valla invicta,3 (19%),Últimos 16 partidos
+2027-01-02T17:00:38Z,FL1,4735169,2027-01-02T20:00:00Z,Lorient,Auxerre,away,153,2,Goles convertidos,1,Últimos 16 partidos
+2027-01-02T17:00:38Z,FL1,4735169,2027-01-02T20:00:00Z,Lorient,Auxerre,away,156,2,Goles recibidos,1.81,Últimos 16 partidos
+2027-01-02T17:00:38Z,FL1,4735169,2027-01-02T20:00:00Z,Lorient,Auxerre,away,159,2,Goles esperados,1.07,Últimos 16 partidos
+2027-01-02T17:00:38Z,FL1,4735169,2027-01-02T20:00:00Z,Lorient,Auxerre,away,162,2,Goles esperados recibidos,1.85,Últimos 16 partidos
+2027-01-02T17:00:38Z,FL1,4735169,2027-01-02T20:00:00Z,Lorient,Auxerre,away,165,2,Remates,10.67,Últimos 16 partidos
+2027-01-02T17:00:38Z,FL1,4735169,2027-01-02T20:00:00Z,Lorient,Auxerre,away,168,2,Remates al arco,3.93,Últimos 16 partidos
+2027-01-02T17:00:38Z,FL1,4735169,2027-01-02T20:00:00Z,Lorient,Auxerre,away,171,2,Saques de Esquina,4.4,Últimos 16 partidos
+2027-01-02T17:00:38Z,FL1,4735169,2027-01-02T20:00:00Z,Lorient,Auxerre,away,174,2,Tarjetas,2.06,Últimos 16 partidos
+2027-01-02T17:00:38Z,FL1,4735169,2027-01-02T20:00:00Z,Lorient,Auxerre,away,175,2,Penales convertidos/penales ejecutados,1/1,Últimos 16 partidos

@@ -43651,3 +43651,19 @@ game_id,side,minute,added_time,half,type,subtype,player
 4741915,home,90.0,1,2,Goal,Field Goal,Alexis Mac Allister
 4741920,home,54.0,0,2,Goal,Field Goal,Martin Odegaard
 4741920,home,83.0,0,2,Goal,Field Goal,Martin Odegaard
+4741919,away,7.0,0,1,Goal,Field Goal,Darío Osorio
+4741919,home,31.0,0,1,Goal,Field Goal,Igor Thiago
+4741919,away,33.0,0,1,Yellow Card,,Axel Disasi
+4741919,away,35.0,0,1,Yellow Card,,Oscar Mingueza
+4741919,away,38.0,0,1,Goal,Field Goal,Yeremy Pino
+4741919,home,41.0,0,1,Yellow Card,,Yegor Yarmolyuk
+4741919,home,58.0,0,2,Goal,Field Goal,Vitaly Janelt
+4741919,away,62.0,0,2,Yellow Card,,Darío Osorio
+4741919,home,67.0,0,2,Goal,Field Goal,Jaidon Anthony
+4741919,home,78.0,0,2,Goal,Field Goal,Igor Thiago
+4741919,home,83.0,0,2,Yellow Card,,Mamadou Sangaré
+4741919,away,87.0,0,2,Goal,Field Goal,Dwight McNeil
+4741919,away,90.0,2,2,Woodwork,,Yeremy Pino
+4741919,away,90.0,9,2,Goal,Field Goal,Axel Disasi
+4741919,home,90.0,9,2,Yellow Card,,Vitaly Janelt
+4741919,away,90.0,10,2,Yellow Card,,Dean Henderson
