@@ -43678,3 +43678,13 @@ game_id,side,minute,added_time,half,type,subtype,player
 4735172,home,65.0,0,2,Goal,Field Goal,Ludovic Ajorque
 4735172,home,77.0,0,2,Goal,Field Goal,Ludovic Ajorque
 4735172,away,79.0,0,2,Goal,Field Goal,Amine Gouiri
+4732573,away,21.0,0,1,Yellow Card,,Gabriele Calvani
+4732573,away,23.0,0,1,Goal,Field Goal,Antonio Raimondo
+4732573,home,31.0,0,1,Woodwork,,Matías Soulé
+4732573,away,43.0,0,1,Yellow Card,,Alessio Zerbin
+4732573,home,48.0,0,2,Goal,Field Goal,Matías Soulé
+4732573,home,52.0,0,2,Goal,Field Goal,Daniele Ghilardi
+4732573,home,53.0,0,2,Yellow Card,,Bryan Cristante
+4732573,home,71.0,0,2,Yellow Card,,Daniele Ghilardi
+4732573,away,74.0,0,2,Yellow Card,,Enzo Tchato
+4732573,away,80.0,0,2,Red Card,Second Yellow Card,Enzo Tchato
