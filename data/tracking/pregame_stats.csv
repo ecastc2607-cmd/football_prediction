@@ -12069,3 +12069,37 @@ fetched_at,competition,game_id,utc_date,home_team,away_team,side,stat_id,group,n
 2027-01-02T17:00:38Z,FL1,4735169,2027-01-02T20:00:00Z,Lorient,Auxerre,away,171,2,Saques de Esquina,4.4,Últimos 16 partidos
 2027-01-02T17:00:38Z,FL1,4735169,2027-01-02T20:00:00Z,Lorient,Auxerre,away,174,2,Tarjetas,2.06,Últimos 16 partidos
 2027-01-02T17:00:38Z,FL1,4735169,2027-01-02T20:00:00Z,Lorient,Auxerre,away,175,2,Penales convertidos/penales ejecutados,1/1,Últimos 16 partidos
+2027-01-02T17:30:27Z,PPL,4757258,2027-01-02T20:30:00Z,Sporting CP,Santa Clara,home,141,1,Partidos ganados,16 (64%),Últimos 25 partidos
+2027-01-02T17:30:27Z,PPL,4757258,2027-01-02T20:30:00Z,Sporting CP,Santa Clara,home,142,1,Ambos equipos marcaron,15 (60%),Últimos 25 partidos
+2027-01-02T17:30:27Z,PPL,4757258,2027-01-02T20:30:00Z,Sporting CP,Santa Clara,home,143,1,Más de 2.5 goles,18 (72%),Últimos 25 partidos
+2027-01-02T17:30:27Z,PPL,4757258,2027-01-02T20:30:00Z,Sporting CP,Santa Clara,home,144,1,Marcó primero,19 (76%),Últimos 25 partidos
+2027-01-02T17:30:27Z,PPL,4757258,2027-01-02T20:30:00Z,Sporting CP,Santa Clara,home,146,1,Recibió gol primero,5 (20%),Últimos 25 partidos
+2027-01-02T17:30:27Z,PPL,4757258,2027-01-02T20:30:00Z,Sporting CP,Santa Clara,home,148,1,Empató o Ganó,21 (84%),Últimos 25 partidos
+2027-01-02T17:30:27Z,PPL,4757258,2027-01-02T20:30:00Z,Sporting CP,Santa Clara,home,149,1,Vencedor al entretiempo,10 (40%),Últimos 25 partidos
+2027-01-02T17:30:27Z,PPL,4757258,2027-01-02T20:30:00Z,Sporting CP,Santa Clara,home,150,1,Valla invicta,9 (36%),Últimos 25 partidos
+2027-01-02T17:30:27Z,PPL,4757258,2027-01-02T20:30:00Z,Sporting CP,Santa Clara,home,153,2,Goles convertidos,2.32,Últimos 25 partidos
+2027-01-02T17:30:27Z,PPL,4757258,2027-01-02T20:30:00Z,Sporting CP,Santa Clara,home,156,2,Goles recibidos,1.08,Últimos 25 partidos
+2027-01-02T17:30:27Z,PPL,4757258,2027-01-02T20:30:00Z,Sporting CP,Santa Clara,home,159,2,Goles esperados,1.75,Últimos 25 partidos
+2027-01-02T17:30:27Z,PPL,4757258,2027-01-02T20:30:00Z,Sporting CP,Santa Clara,home,162,2,Goles esperados recibidos,1.18,Últimos 25 partidos
+2027-01-02T17:30:27Z,PPL,4757258,2027-01-02T20:30:00Z,Sporting CP,Santa Clara,home,165,2,Remates,15,Últimos 25 partidos
+2027-01-02T17:30:27Z,PPL,4757258,2027-01-02T20:30:00Z,Sporting CP,Santa Clara,home,168,2,Remates al arco,6,Últimos 25 partidos
+2027-01-02T17:30:27Z,PPL,4757258,2027-01-02T20:30:00Z,Sporting CP,Santa Clara,home,171,2,Saques de Esquina,5,Últimos 25 partidos
+2027-01-02T17:30:27Z,PPL,4757258,2027-01-02T20:30:00Z,Sporting CP,Santa Clara,home,174,2,Tarjetas,2.08,Últimos 25 partidos
+2027-01-02T17:30:27Z,PPL,4757258,2027-01-02T20:30:00Z,Sporting CP,Santa Clara,home,175,2,Penales convertidos/penales ejecutados,6/7,Últimos 25 partidos
+2027-01-02T17:30:27Z,PPL,4757258,2027-01-02T20:30:00Z,Sporting CP,Santa Clara,away,141,1,Partidos ganados,8 (47%),Últimos 17 partidos
+2027-01-02T17:30:27Z,PPL,4757258,2027-01-02T20:30:00Z,Sporting CP,Santa Clara,away,142,1,Ambos equipos marcaron,8 (47%),Últimos 17 partidos
+2027-01-02T17:30:27Z,PPL,4757258,2027-01-02T20:30:00Z,Sporting CP,Santa Clara,away,143,1,Más de 2.5 goles,8 (47%),Últimos 17 partidos
+2027-01-02T17:30:27Z,PPL,4757258,2027-01-02T20:30:00Z,Sporting CP,Santa Clara,away,144,1,Marcó primero,12 (71%),Últimos 17 partidos
+2027-01-02T17:30:27Z,PPL,4757258,2027-01-02T20:30:00Z,Sporting CP,Santa Clara,away,146,1,Recibió gol primero,4 (24%),Últimos 17 partidos
+2027-01-02T17:30:27Z,PPL,4757258,2027-01-02T20:30:00Z,Sporting CP,Santa Clara,away,148,1,Empató o Ganó,14 (82%),Últimos 17 partidos
+2027-01-02T17:30:27Z,PPL,4757258,2027-01-02T20:30:00Z,Sporting CP,Santa Clara,away,149,1,Vencedor al entretiempo,9 (53%),Últimos 17 partidos
+2027-01-02T17:30:27Z,PPL,4757258,2027-01-02T20:30:00Z,Sporting CP,Santa Clara,away,150,1,Valla invicta,8 (47%),Últimos 17 partidos
+2027-01-02T17:30:27Z,PPL,4757258,2027-01-02T20:30:00Z,Sporting CP,Santa Clara,away,153,2,Goles convertidos,1.59,Últimos 17 partidos
+2027-01-02T17:30:27Z,PPL,4757258,2027-01-02T20:30:00Z,Sporting CP,Santa Clara,away,156,2,Goles recibidos,0.88,Últimos 17 partidos
+2027-01-02T17:30:27Z,PPL,4757258,2027-01-02T20:30:00Z,Sporting CP,Santa Clara,away,159,2,Goles esperados,1.17,Últimos 17 partidos
+2027-01-02T17:30:27Z,PPL,4757258,2027-01-02T20:30:00Z,Sporting CP,Santa Clara,away,162,2,Goles esperados recibidos,1,Últimos 17 partidos
+2027-01-02T17:30:27Z,PPL,4757258,2027-01-02T20:30:00Z,Sporting CP,Santa Clara,away,165,2,Remates,13.12,Últimos 17 partidos
+2027-01-02T17:30:27Z,PPL,4757258,2027-01-02T20:30:00Z,Sporting CP,Santa Clara,away,168,2,Remates al arco,3.88,Últimos 17 partidos
+2027-01-02T17:30:27Z,PPL,4757258,2027-01-02T20:30:00Z,Sporting CP,Santa Clara,away,171,2,Saques de Esquina,4.62,Últimos 17 partidos
+2027-01-02T17:30:27Z,PPL,4757258,2027-01-02T20:30:00Z,Sporting CP,Santa Clara,away,174,2,Tarjetas,3.06,Últimos 17 partidos
+2027-01-02T17:30:27Z,PPL,4757258,2027-01-02T20:30:00Z,Sporting CP,Santa Clara,away,175,2,Penales convertidos/penales ejecutados,3/3,Últimos 17 partidos
