@@ -8741,3 +8741,11 @@ SA,2026,17.0,2027-01-02T14:00:00Z,Torino FC,Venezia FC,Torino FC,True,4.0,7.0,2.
 SA,2026,17.0,2027-01-02T14:00:00Z,Torino FC,Venezia FC,Venezia FC,False,3.0,6.0,2.0,0.0,39.0,6.0,13.0,5.0,2.0
 SA,2026,17.0,2027-01-02T14:00:00Z,ACF Fiorentina,SS Lazio,ACF Fiorentina,True,11.0,16.0,2.0,0.0,42.0,8.0,18.0,4.0,3.0
 SA,2026,17.0,2027-01-02T14:00:00Z,ACF Fiorentina,SS Lazio,SS Lazio,False,4.0,11.0,3.0,0.0,58.0,5.0,21.0,1.0,3.0
+PL,2026,19.0,2027-01-02T15:00:00Z,Sunderland AFC,Hull City AFC,Sunderland AFC,True,5.0,18.0,4.0,0.0,65.0,3.0,17.0,3.0,2.0
+PL,2026,19.0,2027-01-02T15:00:00Z,Sunderland AFC,Hull City AFC,Hull City AFC,False,1.0,9.0,2.0,0.0,35.0,3.0,6.0,0.0,3.0
+PL,2026,19.0,2027-01-02T15:00:00Z,Nottingham Forest FC,Fulham FC,Nottingham Forest FC,True,3.0,11.0,1.0,1.0,36.0,4.0,15.0,3.0,2.0
+PL,2026,19.0,2027-01-02T15:00:00Z,Nottingham Forest FC,Fulham FC,Fulham FC,False,4.0,11.0,2.0,0.0,64.0,1.0,5.0,1.0,2.0
+PL,2026,19.0,2027-01-02T15:00:00Z,Liverpool FC,Coventry City FC,Liverpool FC,True,16.0,11.0,2.0,0.0,77.0,10.0,30.0,0.0,3.0
+PL,2026,19.0,2027-01-02T15:00:00Z,Liverpool FC,Coventry City FC,Coventry City FC,False,5.0,3.0,1.0,0.0,23.0,4.0,14.0,3.0,8.0
+PL,2026,19.0,2027-01-02T15:00:00Z,Arsenal FC,Ipswich Town FC,Arsenal FC,True,11.0,6.0,0.0,0.0,70.0,11.0,24.0,3.0,5.0
+PL,2026,19.0,2027-01-02T15:00:00Z,Arsenal FC,Ipswich Town FC,Ipswich Town FC,False,7.0,12.0,0.0,0.0,30.0,5.0,8.0,0.0,9.0
