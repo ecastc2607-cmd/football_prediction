@@ -43675,3 +43675,6 @@ game_id,side,minute,added_time,half,type,subtype,player
 4750738,away,60.0,0,2,Yellow Card,,Pablo Maffeo
 4750738,away,71.0,0,2,Goal Disallowed,Var,Goal Disallowed
 4750738,home,84.0,0,2,Yellow Card,,Jon Ander Olasagasti
+4735172,home,65.0,0,2,Goal,Field Goal,Ludovic Ajorque
+4735172,home,77.0,0,2,Goal,Field Goal,Ludovic Ajorque
+4735172,away,79.0,0,2,Goal,Field Goal,Amine Gouiri
