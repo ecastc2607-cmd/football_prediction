@@ -11355,3 +11355,37 @@ fetched_at,competition,game_id,utc_date,home_team,away_team,side,stat_id,group,n
 2027-01-01T17:00:31Z,PL,4741916,2027-01-01T20:00:00Z,Leeds United,Everton,away,171,2,Saques de Esquina,5.23,Últimos 22 partidos
 2027-01-01T17:00:31Z,PL,4741916,2027-01-01T20:00:00Z,Leeds United,Everton,away,174,2,Tarjetas,1.86,Últimos 22 partidos
 2027-01-01T17:00:31Z,PL,4741916,2027-01-01T20:00:00Z,Leeds United,Everton,away,175,2,Penales convertidos/penales ejecutados,0/0,Últimos 22 partidos
+2027-01-02T08:30:27Z,SA,4732579,2027-01-02T11:30:00Z,Cagliari,Genoa,home,141,1,Partidos ganados,6 (33%),Últimos 18 partidos
+2027-01-02T08:30:27Z,SA,4732579,2027-01-02T11:30:00Z,Cagliari,Genoa,home,142,1,Ambos equipos marcaron,6 (33%),Últimos 18 partidos
+2027-01-02T08:30:27Z,SA,4732579,2027-01-02T11:30:00Z,Cagliari,Genoa,home,143,1,Más de 2.5 goles,6 (33%),Últimos 18 partidos
+2027-01-02T08:30:27Z,SA,4732579,2027-01-02T11:30:00Z,Cagliari,Genoa,home,144,1,Marcó primero,10 (56%),Últimos 18 partidos
+2027-01-02T08:30:27Z,SA,4732579,2027-01-02T11:30:00Z,Cagliari,Genoa,home,146,1,Recibió gol primero,7 (39%),Últimos 18 partidos
+2027-01-02T08:30:27Z,SA,4732579,2027-01-02T11:30:00Z,Cagliari,Genoa,home,148,1,Empató o Ganó,8 (44%),Últimos 18 partidos
+2027-01-02T08:30:27Z,SA,4732579,2027-01-02T11:30:00Z,Cagliari,Genoa,home,149,1,Vencedor al entretiempo,4 (22%),Últimos 18 partidos
+2027-01-02T08:30:27Z,SA,4732579,2027-01-02T11:30:00Z,Cagliari,Genoa,home,150,1,Valla invicta,6 (33%),Últimos 18 partidos
+2027-01-02T08:30:27Z,SA,4732579,2027-01-02T11:30:00Z,Cagliari,Genoa,home,153,2,Goles convertidos,0.72,Últimos 18 partidos
+2027-01-02T08:30:27Z,SA,4732579,2027-01-02T11:30:00Z,Cagliari,Genoa,home,156,2,Goles recibidos,1.33,Últimos 18 partidos
+2027-01-02T08:30:27Z,SA,4732579,2027-01-02T11:30:00Z,Cagliari,Genoa,home,159,2,Goles esperados,0.99,Últimos 18 partidos
+2027-01-02T08:30:27Z,SA,4732579,2027-01-02T11:30:00Z,Cagliari,Genoa,home,162,2,Goles esperados recibidos,1.56,Últimos 18 partidos
+2027-01-02T08:30:27Z,SA,4732579,2027-01-02T11:30:00Z,Cagliari,Genoa,home,165,2,Remates,11.17,Últimos 18 partidos
+2027-01-02T08:30:27Z,SA,4732579,2027-01-02T11:30:00Z,Cagliari,Genoa,home,168,2,Remates al arco,3.72,Últimos 18 partidos
+2027-01-02T08:30:27Z,SA,4732579,2027-01-02T11:30:00Z,Cagliari,Genoa,home,171,2,Saques de Esquina,3.94,Últimos 18 partidos
+2027-01-02T08:30:27Z,SA,4732579,2027-01-02T11:30:00Z,Cagliari,Genoa,home,174,2,Tarjetas,1.67,Últimos 18 partidos
+2027-01-02T08:30:27Z,SA,4732579,2027-01-02T11:30:00Z,Cagliari,Genoa,home,175,2,Penales convertidos/penales ejecutados,3/3,Últimos 18 partidos
+2027-01-02T08:30:27Z,SA,4732579,2027-01-02T11:30:00Z,Cagliari,Genoa,away,141,1,Partidos ganados,6 (33%),Últimos 18 partidos
+2027-01-02T08:30:27Z,SA,4732579,2027-01-02T11:30:00Z,Cagliari,Genoa,away,142,1,Ambos equipos marcaron,8 (44%),Últimos 18 partidos
+2027-01-02T08:30:27Z,SA,4732579,2027-01-02T11:30:00Z,Cagliari,Genoa,away,143,1,Más de 2.5 goles,9 (50%),Últimos 18 partidos
+2027-01-02T08:30:27Z,SA,4732579,2027-01-02T11:30:00Z,Cagliari,Genoa,away,144,1,Marcó primero,6 (33%),Últimos 18 partidos
+2027-01-02T08:30:27Z,SA,4732579,2027-01-02T11:30:00Z,Cagliari,Genoa,away,146,1,Recibió gol primero,12 (67%),Últimos 18 partidos
+2027-01-02T08:30:27Z,SA,4732579,2027-01-02T11:30:00Z,Cagliari,Genoa,away,148,1,Empató o Ganó,8 (44%),Últimos 18 partidos
+2027-01-02T08:30:27Z,SA,4732579,2027-01-02T11:30:00Z,Cagliari,Genoa,away,149,1,Vencedor al entretiempo,6 (33%),Últimos 18 partidos
+2027-01-02T08:30:27Z,SA,4732579,2027-01-02T11:30:00Z,Cagliari,Genoa,away,150,1,Valla invicta,3 (17%),Últimos 18 partidos
+2027-01-02T08:30:27Z,SA,4732579,2027-01-02T11:30:00Z,Cagliari,Genoa,away,153,2,Goles convertidos,1.06,Últimos 18 partidos
+2027-01-02T08:30:27Z,SA,4732579,2027-01-02T11:30:00Z,Cagliari,Genoa,away,156,2,Goles recibidos,1.61,Últimos 18 partidos
+2027-01-02T08:30:27Z,SA,4732579,2027-01-02T11:30:00Z,Cagliari,Genoa,away,159,2,Goles esperados,1.01,Últimos 18 partidos
+2027-01-02T08:30:27Z,SA,4732579,2027-01-02T11:30:00Z,Cagliari,Genoa,away,162,2,Goles esperados recibidos,1.36,Últimos 18 partidos
+2027-01-02T08:30:27Z,SA,4732579,2027-01-02T11:30:00Z,Cagliari,Genoa,away,165,2,Remates,12.06,Últimos 18 partidos
+2027-01-02T08:30:27Z,SA,4732579,2027-01-02T11:30:00Z,Cagliari,Genoa,away,168,2,Remates al arco,3.5,Últimos 18 partidos
+2027-01-02T08:30:27Z,SA,4732579,2027-01-02T11:30:00Z,Cagliari,Genoa,away,171,2,Saques de Esquina,4.28,Últimos 18 partidos
+2027-01-02T08:30:27Z,SA,4732579,2027-01-02T11:30:00Z,Cagliari,Genoa,away,174,2,Tarjetas,1.56,Últimos 18 partidos
+2027-01-02T08:30:27Z,SA,4732579,2027-01-02T11:30:00Z,Cagliari,Genoa,away,175,2,Penales convertidos/penales ejecutados,0/2,Últimos 18 partidos
